@@ -124,7 +124,7 @@
     if (first && !params.size && setting('ricorda')) params = new URLSearchParams(store.get('filtri')||'');
     lang = ['it','en'].includes(wanted('lang')) ? wanted('lang') : store.get('lang')==='en'?'en':'it';
     if (geo && !['world','it'].includes(wanted('edition'))) params.set('edition',store.get('edition')==='it'?'it':'world');
-    if (params.get('order') !== 'latest') params.delete('order');
+    if (!orderChoices().includes(params.get('order'))) params.delete('order');
     if (!['regions','abroad'].includes(section())) params.delete('section');
     if (!inItaly()) params.delete('section');
     for (const k of ['tipo','fonte']) if (wanted(k)==='-') params.delete(k);
@@ -205,14 +205,55 @@
     return groups.every(k=>k===except || !params.has(k) || geo && k in articleFields ||
       selected(k).some(v=>it.values[k].includes(v)));
   }
+  function orderChoices() { return geo?['latest']:['latest','advisories']; }
+  function officialAdvisoryUrl(raw) {
+    const paths={
+      'sec.cloudapps.cisco.com':/^\/security\/center\/content\/CiscoSecurityAdvisory\/cisco-sa-[\w-]+\/?$/i,
+      'www.mitel.com':/^\/support\/security-advisories\/[\w-]+(?:\/[\w-]+)*\/?$/i,
+      'msrc.microsoft.com':/^\/update-guide\/(?:[a-z-]+\/)?(?:vulnerability\/CVE-\d{4}-\d{4,}|advisory\/ADV\d+)\/?$/i,
+      'www.cisa.gov':/^\/news-events\/(?:ics-(?:medical-)?advisories\/icsm?a-[\w-]+|cybersecurity-advisories\/(?:aa|ar)\d{2}-\d{3}[a-z]?|alerts\/\d{4}\/\d{2}\/\d{2}\/[\w-]+)\/?$/i,
+      'www.mozilla.org':/^\/(?:[a-z-]+\/)?security\/advisories\/mfsa\d{4}-\d+\/?$/i,
+      'nodejs.org':/^\/(?:[a-z-]+\/)?blog\/vulnerability\/[\w-]+\/?$/i,
+      'www.oracle.com':/^\/security-alerts\/(?:[\w-]+\/)*[\w-]+\.html$/i,
+      'www.zyxel.com':/^\/(?:[a-z-]+\/)?support\/security-advisories\/[\w-]+\/?$/i,
+      'security.paloaltonetworks.com':/^\/CVE-\d{4}-\d{4,}\/?$/i,
+      'github.com':/^\/vercel\/next\.js\/security\/advisories\/GHSA-[a-z0-9]{4}(?:-[a-z0-9]{4}){2}\/?$/i
+    };
+    try {
+      const u=new URL(raw);
+      if (u.protocol!=='https:' || u.port || u.username || u.password || u.search || u.hash) return '';
+      if (!Object.hasOwn(paths,u.hostname) || !paths[u.hostname].test(u.pathname)) return '';
+      return u.origin+u.pathname.replace(/\/$/,'');
+    } catch { return ''; }
+  }
+  function storyAdvisory(it) {
+    const direct=officialAdvisoryUrl(it.url);
+    if (direct) return {url:direct,direct:true};
+    const candidates=[it.review?.target,...(it.fixes||[])];
+    for (const f of candidates) {
+      const url=f?.kind==='advisory' && officialAdvisoryUrl(f.url);
+      if (url) return {url,direct:false};
+    }
+    return null;
+  }
   function ranked(items) {
-    if (wanted('order')==='latest') return items.slice().sort((a,b)=>b.added-a.added);
+    const order=wanted('order');
+    const newest=(a,b)=>b.added-a.added;
+    if (order==='latest') return items.slice().sort(newest);
     if (!geo) {
-      if (enabled('pref')) return items;
-      const urgent = items.filter(it=>it.review.urgent && it.review.target);
-      const first = urgent.find(it=>it.story && it.title_it) || urgent[0];
-      const priority=it=>it===first?4:it.breaking?3:it.hot && DATA.newest-it.added<3*86400?1:0;
-      return items.slice().sort((a,b)=>priority(b)-priority(a));
+      const docs=new Map();
+      for (const it of items) {
+        const advisory=storyAdvisory(it);
+        if (!advisory) continue;
+        const known=docs.get(advisory.url);
+        if (!known || (advisory.direct!==known.direct ? advisory.direct : it.added>known.item.added)) {
+          docs.set(advisory.url,{...advisory,item:it});
+        }
+      }
+      const verified=Array.from(docs.values(),entry=>entry.item).sort(newest);
+      if (order==='advisories') return verified;
+      const promoted=new Set(verified);
+      return verified.concat(items.filter(it=>!promoted.has(it)).sort(newest));
     }
     const pool=items.map(it=>{
       const a=lead(it);
@@ -259,9 +300,9 @@
       <div id="dock"><aside id="aside" aria-label="${t('filters')}"></aside></div>
       <section id="feed" aria-labelledby="edition">
         <div class="bar">${button('calendar','','id="edition" '+label(t('calendar')))}
-          <label class="order"><select id="order" aria-label="${text('Ordine','Order')}">
+          ${geo?`<label class="order"><select id="order" aria-label="${text('Ordine','Order')}">
             <option value="featured">${t('featured')}</option><option value="latest">${t('latest')}</option>
-          </select>${icon('down')}</label>
+          </select>${icon('down')}</label>`:storyOrderControls()}
         </div>
         <button id="updates" data-do="accept" hidden></button>
         <div id="count" role="status"${geo?'':' class="security-filter-strip"'}></div>
@@ -285,7 +326,7 @@
     $('#panel').addEventListener('close',returnAside);
     $('#panel').addEventListener('click',e=>{ if(e.target===$('#panel')) closePanel(); });
     $('#q').oninput=e=>change({q:e.target.value},wanted('q')?'replaceState':'pushState');
-    $('#order').onchange=e=>change({order:e.target.value==='latest'?'latest':''});
+    if (geo) $('#order').onchange=e=>change({order:e.target.value==='latest'?'latest':''});
     updateTheme();
     freshness();
   }
@@ -508,6 +549,15 @@
     const n=unique(it.articles.map(a=>a.publisher)).length;
     return n===1?text('Una fonte','One source'):text(`Confronta ${n} fonti`,`Compare ${n} sources`);
   }
+  function storyOrderControls() {
+    const options=[['featured','save',text('Advisory prima','Advisories first')],
+      ['latest','cal',text('Cronologico','Chronological')],
+      ['advisories','check',text('Solo advisory','Advisories only')]];
+    return `<div id="story-order" class="story-order" role="group" aria-label="${esc(text('Ordina notizie','Sort stories'))}">
+      ${options.map(([value,glyph,name])=>button('storyOrder',icon(glyph)+'<span>'+esc(name)+'</span>',
+        `data-value="${value}" ${on((wanted('order')||'featured')===value)}`)).join('')}
+    </div>`;
+  }
   function storyQuickHeader(it, dayHeading) {
     const isRead=read.has(it.id);
     const shareHint=text('Copia link alla notizia','Copy story link');
@@ -529,6 +579,7 @@
     const date=wanted('order')!=='latest' && it.date!==dateOf(DATA.newest)?`<small>${day(it.date,true)}</small>`:'';
     const marked=it.breaking?'Breaking':it.scartata?t('scartate'):since && it.added>since && !read.has(id)?text('Nuova','New'):'';
     const sentence=why(it);
+    const advisory=!geo && storyAdvisory(it);
     return `<article id="n-${id}" data-k="${id}" tabindex="-1" class="it ${expanded?'expanded':''} ${read.has(id)?'read':''}">
       ${geo?'':urgent(it,false)}
       ${geo?'':storyQuickHeader(it,dayHeading)}
@@ -536,7 +587,7 @@
       ${button('expand',icon('down'),controls+' class="toggle" '+label(text('Dettagli','Details')+' · '+title(it),expandHint(expanded)))}
       ${marked?'<small class="tag">'+marked+'</small>':''}</div>
       <div class="copy">
-        <div class="headline"><h2 class="ttl" dir="auto">${external(target,esc(title(it)),'original',title(it)!==it.title?tip(it.title):'')}</h2>
+        <div class="headline"><h2 class="ttl" dir="auto">${external(target,esc(title(it)),'original',title(it)!==it.title?tip(it.title):'')}${advisory?` <small class="story-official-advisory">${text('Advisory ufficiale','Official advisory')}</small>`:''}</h2>
           <span class="category">${icon(it.cat)}${t(it.cat)}</span></div>
         ${sentence?`<p class="why" dir="auto">${esc(sentence)}</p>`:''}
         ${geo?'':urgent(it,true)}
@@ -667,10 +718,13 @@
   function render() {
     sidebar();
     if ($('#q').value!==(wanted('q')||'')) $('#q').value=wanted('q')||'';
-    $('#order').value=wanted('order')||'featured';
+    if (geo) $('#order').value=wanted('order')||'featured';
+    else for (const choice of $$('#story-order > button')) {
+      choice.setAttribute('aria-pressed',String(choice.dataset.value===(wanted('order')||'featured')));
+    }
     visible=ranked(DATA.items.filter(it=>matches(it)));
     const direct=byId.get(wanted('item'));
-    if (direct && !visible.includes(direct) && !enabled('pref') && !enabled('unread')) visible.unshift(direct);
+    if (direct && wanted('order')!=='advisories' && !visible.includes(direct) && !enabled('pref') && !enabled('unread')) visible.unshift(direct);
     limit=Math.max(limit,visible.indexOf(direct)+1);
     $('#edition').textContent=day(wanted('order')==='latest'||activeDay() ? visible[0]?.date||dateOf(DATA.newest) : dateOf(DATA.newest));
     const active=['exploit','scartate','poc','hot','breaking','unread',...groups].filter(k=>params.has(k));
@@ -1460,6 +1514,11 @@
     jump:({key,value})=>jump(key,value),
     cve:({key})=>showCve(key),
     expand:({el})=>expand(el,!el.classList.contains('expanded')),
+    storyOrder({value}) {
+      if (geo || !['featured',...orderChoices()].includes(value)) return;
+      const order=value==='featured'?'':value;
+      if ((wanted('order')||'')!==order) change({order});
+    },
     fav:({it,btn})=>favorite(it,btn),
     read({it}) { mark(it,!read.has(it.id));if (enabled('unread')) render(); },
     story:({it})=>showStory(it),
