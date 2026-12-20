@@ -1,19 +1,130 @@
-// The scale owns one animation frame loop. Only the day buttons are transformed.
+// The scale owns one animation frame loop. Hover shifts the glyph, not the day hit area.
 function createTimeline(nav, { geo, text, summary, category, shortDate, escape, score, jump, filter }) {
   const scale = nav.querySelector('.scale');
   const label = nav.querySelector('.peek');
   const detail = nav.querySelector('.day-lines');
+  const controls = geo ? null : document.createElement('div');
+  const recent = geo ? null : document.createElement('button');
+  const older = geo ? null : document.createElement('button');
+  const olderLabel = geo ? null : document.createElement('span');
+  const status = geo ? null : document.createElement('span');
+  if (controls) {
+    nav.dataset.progressiveRail = '';
+    controls.className = 'timeline-inline-controls';
+    recent.type = older.type = 'button';
+    recent.className = 'timeline-recent';
+    recent.textContent = '↑';
+    recent.setAttribute('aria-label', text('Giorni recenti','Recent days'));
+    const mark = document.createElement('span');
+    mark.className = 'timeline-more-tick';
+    mark.setAttribute('aria-hidden','true');
+    older.append(olderLabel,mark);
+    controls.append(recent,older);
+    scale.append(controls);
+    status.className = 'sr';
+    status.setAttribute('role','status');
+    status.setAttribute('aria-atomic','true');
+    nav.append(status);
+  }
   const reduce = matchMedia('(prefers-reduced-motion: reduce)');
   const SEV_RANK = { unknown: 0, low: 1, medium: 2, high: 3, critical: 4 };
   let ticks = [], dates = [], days = new Map(), active = -1, pointer = null, previewIndex = -1;
   let height, step, origin, gap, up, frame, hoverTimer, selectedY;
   const count = day => geo ? summary(day.items.length) : `${day.rows.length} CVE`;
-  const nearest = y => ticks.reduce((best, t, i) =>
-    Math.abs(t.y - y) < Math.abs(ticks[best].y - y) ? i : best, 0);
+  const inset = 22, controlHeight = 32, initialCount = 5, growBy = 6;
+  let requested = initialCount, offset = 0, wheelAt = -Infinity;
+  const zoomed = () => requested > initialCount;
+  const inlineGap = (wide = zoomed()) => wide ? 10 : 14;
+  const trackEnd = (wide = zoomed()) => Math.max(inset,height-controlHeight-inlineGap(wide)-3);
+  const viewportLimit = (wide = zoomed()) =>
+    Math.max(1,1+Math.floor((trackEnd(wide)-inset)/(wide ? 14 : 32)));
+  const pageSize = () => Math.min(days.size,viewportLimit(),requested);
+  const maxOffset = () => Math.max(0,days.size-pageSize());
+  const canOlder = () => offset < maxOffset();
+  const canGrow = () => dates.length < viewportLimit(true) && offset+dates.length < days.size;
+  const legacyNearest = y => ticks.reduce((best, t, i) =>
+    Math.abs(t.y-y) < Math.abs(ticks[best].y-y) ? i : best, 0);
+
+  function updateNav() {
+    recent.disabled = recent.hidden = !offset;
+    older.disabled = !canGrow() && !canOlder();
+    olderLabel.textContent = canGrow() ? text('Più giorni','More days') :
+      canOlder() ? text('Scorri indietro ↓','Older dates ↓') : text('Fine timeline','End of timeline');
+    const range = [dates[0],dates.length > 1 ? dates.at(-1) : null].filter(Boolean).map(shortDate).join('–');
+    older.setAttribute('aria-label',[olderLabel.textContent,range].filter(Boolean).join(' · '));
+  }
+  function turn(delta, amount) {
+    const next = Math.max(0,Math.min(maxOffset(),offset+delta*amount));
+    if (next !== offset) layout(next,true);
+  }
+  function grow() {
+    requested = Math.min(days.size-offset,viewportLimit(true),Math.max(requested,dates.length)+growBy);
+    layout(offset,true);
+  }
   const position = i => origin + step * i;
   const px = v => v + 'px';
 
+  const occupied = y => active>=0 &&
+    y >= selectedY-(up?gap:12) && y <= selectedY+(up?12:gap);
+  function nearest(y) {
+    let pick=-1, distance=Infinity;
+    ticks.forEach((t,i)=>{
+      const anchor=i===active?selectedY:position(i);
+      if (i!==active&&occupied(anchor)) return;
+      if (Math.abs(anchor-y)<distance) { pick=i;distance=Math.abs(anchor-y); }
+    });
+    return pick;
+  }
+
+  function placeControls() {
+    const last=ticks.at(-1);
+    // Keep the command attached to the last displayed tick during the zoom animation.
+    const bottom=last?(active>=0?position(ticks.length-1):last.y):trackEnd();
+    const top=Math.max(0,Math.min(height-controlHeight,bottom+inlineGap()));
+    controls.style.top=px(top);
+    scale.style.height=px(top+controlHeight);
+    controls.inert=occupied(top+controlHeight/2);
+  }
+  function anchorPreview() {
+    const t=ticks[previewIndex];
+    if (!label.hidden && t) label.style.top=px(Math.min(height-inset,Math.max(inset,t.y)));
+  }
   function animate() {
+    if (geo) { animateGeo(); return; }
+    frame = null;
+    let moving = false;
+    const center = pointer == null ? -100 : nearest(pointer);
+    const mix = reduce.matches ? 1 : .26;
+    const density=1-Math.exp(-Math.max(0,dates.length-initialCount)/16);
+    ticks.forEach((t, i) => {
+      const d = i - center;
+      const weight = active >= 0 ? +(i === active) : center<0 ? 0 : Math.exp(-d*d/2);
+      const y = i===active?selectedY:position(i);
+      // The hit region does not shift on hover. Opening a day clears only the space it occupies.
+      const obscure = i!==active && occupied(y);
+      const idle = i%7 ? (i%3 ? 9 : 12) : 18;
+      const width=idle*(1-.44*density)*(1-weight)+(56-10*density)*weight;
+      const thick=1-.44*density+weight*(1-.22*density);
+      // The lens affects only the line inside the button, not its hit area.
+      const lens=reduce.matches||active>=0||center<0||i===0||i===ticks.length-1 ? 0 :
+        Math.sign(d)*Math.min(7,step*.24)*Math.exp(-((Math.abs(d)-1)**2)/2.4);
+      const alpha = obscure?0:.78+.22*weight;
+      t.y += (y-t.y)*mix;
+      t.width += (width-t.width)*mix;
+      t.thick += (thick-t.thick)*mix;
+      t.lens += (lens-t.lens)*mix;
+      t.alpha += (alpha-t.alpha)*mix;
+      moving ||= Math.abs(y-t.y)+Math.abs(width-t.width)+Math.abs(thick-t.thick)*6+Math.abs(alpha-t.alpha)*8+Math.abs(lens-t.lens) > .13;
+      t.el.style.transform = `translateY(${t.y-t.hit/2}px)`;
+      t.el.firstChild.style.transform = `translateY(${t.lens}px) scale(${t.width/60},${t.thick})`;
+      t.el.style.opacity = t.alpha;
+      t.el.toggleAttribute('inert',obscure);
+    });
+    anchorPreview();
+    placeControls();
+    if (moving) schedule();
+  }
+  function animateGeo() {
     frame = null;
     let moving = false;
     const center = pointer == null ? -100 : Math.min(ticks.length-1,Math.max(0,(pointer-origin)/step));
@@ -52,12 +163,14 @@ function createTimeline(nav, { geo, text, summary, category, shortDate, escape, 
     if (active >= 0 || !ticks[i]) return;
     const day = days.get(dates[i]);
     label.innerHTML = `<strong>${shortDate(dates[i])}</strong>${count(day)}`;
-    label.style.top = px(Math.min(height-18, Math.max(18, ticks[i].y)));
-    label.hidden = false;
     previewIndex = i;
+    label.hidden = false;
+    if (geo) label.style.top = px(Math.min(height-18,Math.max(18,ticks[i].y)));
+    else anchorPreview();
   }
   function open(i) {
-    const y = ticks[i].y;
+    if (!ticks[i]) return;
+    const y = geo ? ticks[i].y : position(i);
     const closing = active === i;
     clear();
     if (closing) return;
@@ -68,12 +181,17 @@ function createTimeline(nav, { geo, text, summary, category, shortDate, escape, 
     const line = Math.max(34, size*2.35);
     const extra = rest || !rows.length;
     gap = line*(rows.length + (extra ? 1 : 0)) + 18;
-    selectedY = Math.max(17,Math.min(height-17,y));
-    up = selectedY+gap > height && selectedY > height/2;
+    const pad = geo ? 17 : inset;
+    const pinnedY = Math.max(pad,Math.min(height-pad,y));
+    up = pinnedY > height/2 && pinnedY+gap > (geo ? height : height-pad);
+    selectedY = geo ? pinnedY : up ?
+      Math.min(height-pad,Math.max(pad+gap,pinnedY)) :
+      Math.max(pad,Math.min(height-pad-gap,pinnedY));
     active = i;
     ticks[i].el.setAttribute('aria-expanded','true');
     const head = document.createElement('button');
     head.className = 'pinned';
+    head.type = 'button';
     head.innerHTML = `<strong>${shortDate(day.date)}</strong>${count(day)}`;
     head.style.top = px(selectedY);
     head.onclick = () => filter(day.date);
@@ -140,7 +258,7 @@ function createTimeline(nav, { geo, text, summary, category, shortDate, escape, 
           detail.getAnimations({subtree:true}).forEach(a=>a.cancel());
           if (opening) {
             // Reserve real room in the rail, and scroll only the list on low screens.
-            const headSize=30, controlSize=30, pad=4;
+            const headSize=30, controlSize=30, pad=geo ? 4 : inset;
             const tall=Math.min(line*day.rows.length,Math.max(line,height-headSize-controlSize-2*pad));
             const anchor=closedLayout.up ? closedLayout.selectedY-tall-headSize+controlSize/2 :
               closedLayout.selectedY-headSize/2;
@@ -186,39 +304,82 @@ function createTimeline(nav, { geo, text, summary, category, shortDate, escape, 
     }
     schedule();
   }
-  function layout(start = 0) {
+  function layout(start = offset, announce = false) {
+    const previous=new Map(ticks.map(t=>[t.el.dataset.date,t]));
+    const focused=scale.contains(document.activeElement)?document.activeElement.dataset.date:null;
+    const inlineFocus=controls?.contains(document.activeElement)?document.activeElement:null;
     clear();
     height = nav.clientHeight;
     if (!height) return;
-    const length = Math.min(days.size, Math.max(4,Math.floor(height/17)));
-    dates = Array.from(days.keys()).slice(start,start+length);
-    origin = 16;
-    step = (height-origin*2)/Math.max(1,dates.length-1);
-    scale.replaceChildren();
+    const length=geo ? Math.min(days.size,Math.max(4,Math.floor(height/17))) : pageSize();
+    offset=geo ? 0 : Math.max(0,Math.min(maxOffset(),start));
+    dates = Array.from(days.keys()).slice(offset,offset+length);
+    const end=geo ? height-16 : trackEnd();
+    origin=geo ? 16 : length===1 ? end : inset;
+    step=(end-origin)/Math.max(1,length-1);
+    if (controls) updateNav();
     ticks = dates.map((date,i) => {
-      const el = document.createElement('button');
+      const old=geo ? null : previous.get(date);
+      const el = old?.el || document.createElement('button');
       const day = days.get(date);
       const sev = geo ? null : (day?.severity || 'unknown');
+      const hit=geo ? step+.5 : Math.min(30,Math.max(9,step-1));
+      el.type='button';
       el.className = 'tick' + (sev ? ' sev-' + sev : '');
-      el.style.height = px(step+.5);
+      el.style.height = px(hit);
       el.dataset.date = date;
       if (sev) el.dataset.severity = sev;
-      el.tabIndex = i ? -1 : 0;
+      el.tabIndex = (focused && dates.includes(focused)?date===focused:i===0) ? 0 : -1;
       el.setAttribute('aria-label', shortDate(date)+' · '+count(day) + (sev && sev !== 'unknown' ? ' · ' + sev : ''));
       el.setAttribute('aria-expanded','false');
       el.setAttribute('aria-controls','day-lines');
-      el.append(document.createElement('i'));
-      scale.append(el);
-      return {el,y:position(i),width:10};
+      if (!old) el.append(document.createElement('i'));
+      return {el,hit,y:old?.y??position(i),width:old?.width??10,thick:old?.thick??1,lens:old?.lens??0,
+        alpha:old?.alpha??(previous.size?0:.78)};
     });
+    scale.replaceChildren(...ticks.map(t=>t.el),...(controls?[controls]:[]));
     cancelAnimationFrame(frame);
     animate();
+    if (focused && dates.includes(focused)) ticks[dates.indexOf(focused)].el.focus({preventScroll:true});
+    else if (inlineFocus) (!inlineFocus.disabled?inlineFocus:!older.disabled?older:ticks.at(-1)?.el)?.focus({preventScroll:true});
+    if (announce && dates.length) status.textContent =
+      dates.length+' '+text('giorni visualizzati','days shown')+' · '+
+      [dates[0],dates.at(-1)].map(shortDate).join('–');
+  }
+  if (controls) {
+    older.onclick = () => {
+      if (canGrow()) grow();
+      else turn(1,Math.min(growBy,Math.max(1,pageSize()-2)));
+    };
+    recent.onclick = () => turn(-1,Math.min(growBy,Math.max(1,pageSize()-2)));
+    nav.addEventListener('wheel',e => {
+      // While the rail can grow, keep normal page scrolling. After reaching its
+      // physical limit, the scale can also scroll through dates already in the feed.
+      if (canGrow() && !offset || e.ctrlKey || e.metaKey || Math.abs(e.deltaY)<=Math.abs(e.deltaX) ||
+          !scale.contains(e.target) || e.target.closest('.day-expanded-rows')) return;
+      const delta=Math.sign(e.deltaY);
+      if ((delta<0 && !offset) || (delta>0 && !canOlder())) return;
+      e.preventDefault();
+      const now=performance.now();
+      if (now-wheelAt<140) return;
+      wheelAt=now;
+      turn(delta,Math.min(4,Math.max(1,pageSize()-2)));
+    },{passive:false});
   }
   scale.addEventListener('pointermove', e => {
     if (active >= 0 || e.pointerType !== 'mouse') return;
+    if (controls?.contains(e.target)) {
+      if (pointer!==null || !label.hidden) clear();
+      return;
+    }
     const rect = nav.getBoundingClientRect();
     pointer = Math.min(height, Math.max(0, e.clientY - rect.top));
-    const i = nearest(pointer);
+    const i = geo ? legacyNearest(pointer) : nearest(pointer);
+    if (!geo) {
+      if (i !== previewIndex) preview(i);
+      schedule();
+      return;
+    }
     if (i !== previewIndex) {
       clearTimeout(hoverTimer);
       hoverTimer = setTimeout(() => preview(i), 55);
@@ -227,12 +388,14 @@ function createTimeline(nav, { geo, text, summary, category, shortDate, escape, 
   });
   scale.addEventListener('pointerleave', () => { if (active < 0) clear(); });
   scale.addEventListener('click', e => {
-    if (e.target.closest('.day-lines')) return;
+    if (!ticks.length || controls?.contains(e.target) || e.target.closest('.day-lines')) return;
     const rect = nav.getBoundingClientRect();
     const y = Math.min(height, Math.max(0, e.clientY - rect.top));
     let i = ticks.findIndex(t => t.el === e.target.closest('.tick'));
-    if (i < 0) i = nearest(y);
-    open(i);
+    if (geo) { open(i < 0 ? legacyNearest(y) : i); return; }
+    if (e.detail===0 && i>=0) { open(i); return; }
+    if (active>=0 && occupied(y) && i!==active) return;
+    open(nearest(y));
   });
   nav.addEventListener('keydown', e => {
     const i = ticks.findIndex(t=>t.el === e.target);
@@ -254,7 +417,8 @@ function createTimeline(nav, { geo, text, summary, category, shortDate, escape, 
     }
   });
   scale.addEventListener('focusin', e => {
-    if (e.target.matches(':focus-visible')) preview(ticks.findIndex(t=>t.el===e.target));
+    if (controls?.contains(e.target)) { if (active<0) clear(); }
+    else if (e.target.matches(':focus-visible')) preview(ticks.findIndex(t=>t.el===e.target));
   });
   nav.addEventListener('focusout', e => { if (!nav.contains(e.relatedTarget) && active < 0) clear(); });
   const dismissOutside = e => {
@@ -270,6 +434,12 @@ function createTimeline(nav, { geo, text, summary, category, shortDate, escape, 
       observer.disconnect();
       clearTimeout(hoverTimer);
       cancelAnimationFrame(frame);
+      controls?.remove();
+      status?.remove();
+      if (controls) {
+        delete nav.dataset.progressiveRail;
+        scale.style.removeProperty('height');
+      }
     },
     set(items, today) {
       const buckets = new Map();
@@ -299,7 +469,7 @@ function createTimeline(nav, { geo, text, summary, category, shortDate, escape, 
         }
         days.set(date,{date,items:stories,rows,severity});
       }
-      layout();
+      layout(0);
       return Array.from(days.values()).filter(d=>d.items.length);
     }
   };

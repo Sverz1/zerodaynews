@@ -350,6 +350,22 @@ footer a { color:var(--ink); font-weight:550 }
 .tick.sev-medium { --sev:var(--medium) }
 .tick.sev-low { --sev:var(--low) }
 .tick.sev-unknown { --sev:var(--meta) }
+/* Progressive CVE date rail. Its visible track reaches the viewport bottom. */
+#timeline[data-progressive-rail] { height:calc(100dvh - var(--top) - 24px) }
+#timeline[data-progressive-rail] .scale { inset:0 0 auto }
+#timeline .timeline-inline-controls { position:absolute; inset-inline:0; z-index:1; min-height:32px;
+  display:flex; align-items:center; justify-content:flex-end; gap:4px; cursor:default; transition:opacity .15s }
+#timeline .timeline-inline-controls[inert] { opacity:0 }
+#timeline .timeline-inline-controls button { min-height:32px; border:0; border-radius:0; padding:2px 0 2px 5px;
+  color:var(--ink); background:transparent; font-size:.8rem; font-weight:550; gap:8px; text-underline-offset:.25em }
+#timeline .timeline-inline-controls button:is(:hover,:focus-visible):enabled { text-decoration:underline; background:transparent }
+#timeline .timeline-inline-controls button:focus-visible { outline-offset:-2px }
+#timeline .timeline-inline-controls button:disabled { color:var(--meta); opacity:.72 }
+#timeline .timeline-inline-controls .timeline-recent { color:var(--body); min-width:32px; padding:2px 5px }
+#timeline .timeline-more-tick { width:21px; height:1px; border-radius:2px; background:var(--meta); flex:none }
+#timeline .timeline-inline-controls button:is(:hover,:focus-visible):enabled .timeline-more-tick { background:currentColor }
+@media (prefers-reduced-motion:reduce) { #timeline .timeline-inline-controls { transition:none } }
+
 .day-lines { position:absolute; inset:0; z-index:2; pointer-events:none }
 .day-lines > * { pointer-events:auto }
 .peek,.pinned,.day-entry,.tl-more { position:absolute; left:0; transform:translateY(-50%); display:flex; justify-content:space-between; align-items:center; padding-left:6px; outline-offset:-2px }
@@ -956,4 +972,17 @@ textarea { min-height:28dvh }
   color:var(--meta);
   font-size:.76rem;
   line-height:1.4;
+}
+
+/* Keep daily headings near the rule and align CVE, publisher and discussion metadata. */
+#list > .date { padding-block-start:8px }
+#list .it .byline, #list .it .byline > .credit { align-items:center }
+#list .it .byline > .credit { column-gap:4px }
+#list .it .byline .codes .risk { align-items:center }
+#list .it .byline .codes .risk > :is(a.cve-code[data-official-nvd], button.cve-code[data-do="cve"]) {
+  display:inline-flex; align-items:center; justify-content:center;
+}
+@media (max-width:760px) {
+  #list .it .byline > .codes:not(:empty) { flex:0 1 auto }
+  #list .it .byline > .credit { flex:0 1 auto; margin-inline-start:auto }
 }
