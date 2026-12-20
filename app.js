@@ -508,7 +508,18 @@
     const n=unique(it.articles.map(a=>a.publisher)).length;
     return n===1?text('Una fonte','One source'):text(`Confronta ${n} fonti`,`Compare ${n} sources`);
   }
-  function article(it) {
+  function storyQuickHeader(it, dayHeading) {
+    const isRead=read.has(it.id);
+    const shareHint=text('Copia link alla notizia','Copy story link');
+    const heading=dayHeading?`<h2 class="date quiet-story-date">${esc(day(it.date))}</h2>`:'';
+    return `<div class="quiet-story-head">${heading}
+      <div class="quiet-story-controls" role="group" aria-label="${esc(text('Azioni sulla notizia','Story actions'))}">
+        ${button('fav',icon('cuore'),'class="fav" '+on(saved(it))+' '+label(saveHint(it),saveHint(it)))}
+        ${button('share',icon('link'),label(shareHint,shareHint))}
+        ${button('read',icon('check'),label(readHint(isRead),readHint(isRead)))}
+      </div></div>`;
+  }
+  function article(it, dayHeading=false) {
     const a=geo?lead(it):null;
     const id=it.id;
     const target=geo?a.url:it.url;
@@ -520,6 +531,7 @@
     const sentence=why(it);
     return `<article id="n-${id}" data-k="${id}" tabindex="-1" class="it ${expanded?'expanded':''} ${read.has(id)?'read':''}">
       ${geo?'':urgent(it,false)}
+      ${geo?'':storyQuickHeader(it,dayHeading)}
       <div class="when"><time datetime="${new Date(stamp*1000).toISOString()}" ${tip(full(stamp))}>${time(stamp)}${date}</time>
       ${button('expand',icon('down'),controls+' class="toggle" '+label(text('Dettagli','Details')+' · '+title(it),expandHint(expanded)))}
       ${marked?'<small class="tag">'+marked+'</small>':''}</div>
@@ -631,9 +643,9 @@
           ${showPrompts?button('red',promptLabel('red'),`aria-expanded="false" aria-controls="prompt-${esc(it.id)}" `+tip(promptHint('red'))):''}
           ${showPrompts?button('purple',promptLabel('purple'),`aria-expanded="false" aria-controls="prompt-${esc(it.id)}" `+tip(promptHint('purple'))):''}
         </div>`:''}
-        ${button('fav',saveLabel(it),'class="fav" '+on(saved(it))+' '+tip(saveHint(it)))}
-        ${button('share',t('share'),tip(text('Copia link alla notizia','Copy story link')))}
-        ${button('read',readLabel(isRead),tip(readHint(isRead)))}
+      ${geo?button('fav',saveLabel(it),'class="fav" '+on(saved(it))+' '+tip(saveHint(it))):''}
+        ${geo?button('share',t('share'),tip(text('Copia link alla notizia','Copy story link'))):''}
+        ${geo?button('read',readLabel(isRead),tip(readHint(isRead))):''}
         ${external(geo?lead(it).url:it.url,`<span>${t('source')}</span>`+icon('link'),'story-source',
           label(text('Apri la fonte originale','Open original source'),text('Apri la fonte originale','Open original source')))}
       </div>${showPrompts?`<section class="defensive-prompt" tabindex="-1" id="prompt-${esc(it.id)}" aria-labelledby="prompt-${esc(it.id)}-title" hidden></section>`:''}</div>`;
@@ -642,9 +654,10 @@
     let html='';
     for (let i=start;i<Math.min(limit,visible.length);i++) {
       const it=visible[i];
-      if (wanted('order')==='latest' && i && it.date!==visible[i-1].date)
-        html+=`<h2 class="date">${day(it.date)}</h2>`;
-      html+=article(it);
+      const dayChanged=i>0 && it.date!==visible[i-1].date;
+      const startsDay=dayChanged && (!geo || wanted('order')==='latest');
+      if (geo && startsDay) html+=`<h2 class="date">${day(it.date)}</h2>`;
+      html+=article(it,!i || startsDay);
     }
     $('#list').insertAdjacentHTML('beforeend',html);
     $('#more').hidden=limit>=visible.length;
@@ -1270,7 +1283,8 @@
     row?.classList.toggle('read',on);
     const btn=row && $('[data-do=read]',row);
     if (btn) {
-      btn.textContent=readLabel(on);
+      if (btn.closest('.quiet-story-controls')) btn.setAttribute('aria-label',readHint(on));
+      else btn.textContent=readLabel(on);
       btn.dataset.tip=readHint(on);
     }
   }
@@ -1280,7 +1294,8 @@
     for (const b of [btn,document.querySelector('#n-'+it.id+' .fav')].filter(Boolean)) {
       b.setAttribute('aria-pressed',saved(it));
       b.dataset.tip=saveHint(it);
-      b.innerHTML=saveLabel(it);
+      if (b.closest('.quiet-story-controls')) b.setAttribute('aria-label',saveHint(it));
+      else b.innerHTML=saveLabel(it);
     }
     if (enabled('pref') && !saved(it)) {
       if (byId.get(wanted('item'))===it) { params.delete('item');sync('replaceState'); }

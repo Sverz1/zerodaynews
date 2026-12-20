@@ -986,3 +986,44 @@ textarea { min-height:28dvh }
   #list .it .byline > .codes:not(:empty) { flex:0 1 auto }
   #list .it .byline > .credit { flex:0 1 auto; margin-inline-start:auto }
 }
+
+/* Compact day heading and neutral story controls share their leading row. */
+#list > .it:has(> .quiet-story-head) { padding-block-start:4px }
+#list > .it:first-child:has(> .quiet-story-head > .quiet-story-date) { border-block-start:1px solid var(--line) }
+#list > .it > .quiet-story-head {
+  display:grid; grid-column:1/-1; grid-template-columns:minmax(0,1fr) max-content;
+  align-items:center; gap:0 6px; min-inline-size:0;
+}
+#list .quiet-story-head > .quiet-story-date {
+  grid-column:1; border:0; margin:0; padding:0;
+  color:var(--ink); font-size:.925rem; font-weight:550; line-height:1.2; text-wrap:balance;
+}
+#list .quiet-story-head > .quiet-story-controls {
+  grid-column:2; display:flex; align-items:center; justify-self:end;
+}
+#list .quiet-story-controls > button {
+  display:inline-grid; place-items:center; inline-size:44px; block-size:44px;
+  flex:none; margin:0; padding:0; border:0; background:transparent; color:var(--body);
+}
+#list .quiet-story-controls > button > .ic { inline-size:16px; block-size:16px }
+#list .quiet-story-controls > button:is(:hover,:focus-visible) { color:var(--ink) }
+#list .quiet-story-controls > button:focus-visible { outline:2px solid var(--low); outline-offset:-2px }
+#list .quiet-story-controls > .fav[aria-pressed="true"],
+#list > .it.read .quiet-story-controls > button[data-do="read"] { color:var(--low) }
+@media (max-width:650px) {
+  #list > .it > .quiet-story-head { grid-row:1 }
+  #list > .it:has(> .quiet-story-head) > .when {
+    grid-row:2; grid-column:1/-1; position:relative;
+    min-block-size:44px; padding-inline-end:min(56%,11rem);
+  }
+  #list > .it:has(> .quiet-story-head) > .when > .toggle {
+    inset-block-start:0; inset-inline-end:0; inline-size:44px; block-size:44px;
+  }
+  #list > .it:has(> .quiet-story-head) .headline > .category { grid-row:2 }
+}
+
+/* The story summary remains readable whether the extra details are open or closed. */
+#list > .it:has(> .quiet-story-head) .why {
+  display:block; -webkit-line-clamp:unset; overflow:visible; overflow-wrap:anywhere;
+}
+#list > .it:has(> .quiet-story-head):has(.why) .reveal .full-summary { display:none }

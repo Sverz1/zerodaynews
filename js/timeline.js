@@ -31,35 +31,26 @@ function createTimeline(nav, { geo, text, summary, category, shortDate, escape, 
   let ticks = [], dates = [], days = new Map(), active = -1, pointer = null, previewIndex = -1;
   let height, step, origin, gap, up, frame, hoverTimer, selectedY;
   const count = day => geo ? summary(day.items.length) : `${day.rows.length} CVE`;
-  const inset = 22, controlHeight = 32, initialCount = 5, growBy = 6;
-  let requested = initialCount, offset = 0, wheelAt = -Infinity;
-  const zoomed = () => requested > initialCount;
-  const inlineGap = (wide = zoomed()) => wide ? 10 : 14;
-  const trackEnd = (wide = zoomed()) => Math.max(inset,height-controlHeight-inlineGap(wide)-3);
-  const viewportLimit = (wide = zoomed()) =>
-    Math.max(1,1+Math.floor((trackEnd(wide)-inset)/(wide ? 14 : 32)));
-  const pageSize = () => Math.min(days.size,viewportLimit(),requested);
+  const inset = 22, controlHeight = 32, inlineGap = 10, pageAdvance = 6;
+  let offset = 0, wheelAt = -Infinity;
+  const trackEnd = () => Math.max(inset,height-controlHeight-inlineGap-3);
+  const viewportLimit = () => Math.max(1,1+Math.floor((trackEnd()-inset)/14));
+  const pageSize = () => Math.min(days.size,viewportLimit());
   const maxOffset = () => Math.max(0,days.size-pageSize());
   const canOlder = () => offset < maxOffset();
-  const canGrow = () => dates.length < viewportLimit(true) && offset+dates.length < days.size;
   const legacyNearest = y => ticks.reduce((best, t, i) =>
     Math.abs(t.y-y) < Math.abs(ticks[best].y-y) ? i : best, 0);
 
   function updateNav() {
     recent.disabled = recent.hidden = !offset;
-    older.disabled = !canGrow() && !canOlder();
-    olderLabel.textContent = canGrow() ? text('Più giorni','More days') :
-      canOlder() ? text('Scorri indietro ↓','Older dates ↓') : text('Fine timeline','End of timeline');
+    older.disabled = older.hidden = !canOlder();
+    olderLabel.textContent = text('Più giorni','More days');
     const range = [dates[0],dates.length > 1 ? dates.at(-1) : null].filter(Boolean).map(shortDate).join('–');
     older.setAttribute('aria-label',[olderLabel.textContent,range].filter(Boolean).join(' · '));
   }
   function turn(delta, amount) {
     const next = Math.max(0,Math.min(maxOffset(),offset+delta*amount));
     if (next !== offset) layout(next,true);
-  }
-  function grow() {
-    requested = Math.min(days.size-offset,viewportLimit(true),Math.max(requested,dates.length)+growBy);
-    layout(offset,true);
   }
   const position = i => origin + step * i;
   const px = v => v + 'px';
@@ -78,9 +69,9 @@ function createTimeline(nav, { geo, text, summary, category, shortDate, escape, 
 
   function placeControls() {
     const last=ticks.at(-1);
-    // Keep the command attached to the last displayed tick during the zoom animation.
-    const bottom=last?(active>=0?position(ticks.length-1):last.y):trackEnd();
-    const top=Math.max(0,Math.min(height-controlHeight,bottom+inlineGap()));
+    // Keep the command attached to the final mark at the bottom of the visible track.
+    const bottom=ticks.length>1 ? (active>=0 ? position(ticks.length-1) : last.y) : trackEnd();
+    const top=Math.max(0,Math.min(height-controlHeight,bottom+inlineGap));
     controls.style.top=px(top);
     scale.style.height=px(top+controlHeight);
     controls.inert=occupied(top+controlHeight/2);
@@ -95,7 +86,7 @@ function createTimeline(nav, { geo, text, summary, category, shortDate, escape, 
     let moving = false;
     const center = pointer == null ? -100 : nearest(pointer);
     const mix = reduce.matches ? 1 : .26;
-    const density=1-Math.exp(-Math.max(0,dates.length-initialCount)/16);
+    const density=1-Math.exp(-Math.max(0,dates.length-5)/16);
     ticks.forEach((t, i) => {
       const d = i - center;
       const weight = active >= 0 ? +(i === active) : center<0 ? 0 : Math.exp(-d*d/2);
@@ -315,7 +306,7 @@ function createTimeline(nav, { geo, text, summary, category, shortDate, escape, 
     offset=geo ? 0 : Math.max(0,Math.min(maxOffset(),start));
     dates = Array.from(days.keys()).slice(offset,offset+length);
     const end=geo ? height-16 : trackEnd();
-    origin=geo ? 16 : length===1 ? end : inset;
+    origin=geo ? 16 : inset;
     step=(end-origin)/Math.max(1,length-1);
     if (controls) updateNav();
     ticks = dates.map((date,i) => {
@@ -341,21 +332,19 @@ function createTimeline(nav, { geo, text, summary, category, shortDate, escape, 
     cancelAnimationFrame(frame);
     animate();
     if (focused && dates.includes(focused)) ticks[dates.indexOf(focused)].el.focus({preventScroll:true});
-    else if (inlineFocus) (!inlineFocus.disabled?inlineFocus:!older.disabled?older:ticks.at(-1)?.el)?.focus({preventScroll:true});
+    else if (inlineFocus) {
+      const fallback=[inlineFocus,older,recent].find(button=>!button.disabled) || ticks.at(-1)?.el;
+      fallback?.focus({preventScroll:true});
+    }
     if (announce && dates.length) status.textContent =
       dates.length+' '+text('giorni visualizzati','days shown')+' · '+
       [dates[0],dates.at(-1)].map(shortDate).join('–');
   }
   if (controls) {
-    older.onclick = () => {
-      if (canGrow()) grow();
-      else turn(1,Math.min(growBy,Math.max(1,pageSize()-2)));
-    };
-    recent.onclick = () => turn(-1,Math.min(growBy,Math.max(1,pageSize()-2)));
+    older.onclick = () => turn(1,Math.min(pageAdvance,Math.max(1,pageSize()-2)));
+    recent.onclick = () => turn(-1,Math.min(pageAdvance,Math.max(1,pageSize()-2)));
     nav.addEventListener('wheel',e => {
-      // While the rail can grow, keep normal page scrolling. After reaching its
-      // physical limit, the scale can also scroll through dates already in the feed.
-      if (canGrow() && !offset || e.ctrlKey || e.metaKey || Math.abs(e.deltaY)<=Math.abs(e.deltaX) ||
+      if (e.ctrlKey || e.metaKey || Math.abs(e.deltaY)<=Math.abs(e.deltaX) ||
           !scale.contains(e.target) || e.target.closest('.day-expanded-rows')) return;
       const delta=Math.sign(e.deltaY);
       if ((delta<0 && !offset) || (delta>0 && !canOlder())) return;
