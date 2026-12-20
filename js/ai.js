@@ -1,0 +1,221 @@
+// 0dayNews · OpenRouter prompt generator helpers
+// Builds a focused meta-prompt for the configured OpenRouter model. The model
+// returns the operational prompt that the reader can copy and run in an
+// authorized lab or assessment scope.
+(function(root) {
+  'use strict';
+
+  const MODES = ['fix', 'defense', 'red', 'purple'];
+  const MAX_POCS = 16;
+  const MAX_FIXES = 12;
+  const MAX_REFS = 8;
+
+  const clean = (value, max=500) => {
+    if (typeof value !== 'string') return '';
+    return value.replace(/\s+/g, ' ').trim().slice(0, max);
+  };
+
+  function validUrl(raw) {
+    if (typeof raw !== 'string') return '';
+    try {
+      const u = new URL(raw.trim());
+      if (!/^https?:$/.test(u.protocol) || u.username || u.password) return '';
+      if (u.href.length > 700) return '';
+      return u.href;
+    } catch {
+      return '';
+    }
+  }
+
+  function cveCodes(item) {
+    return [...new Set((item?.cve || [])
+      .filter(code => typeof code === 'string' && /^CVE-\d{4}-\d{4,}$/i.test(code.trim()))
+      .map(code => code.trim().toUpperCase()))];
+  }
+
+  function compactContext(item, requestedCode, data, lang) {
+    const codes = cveCodes(item);
+    const selected = codes.includes(String(requestedCode || '').toUpperCase())
+      ? String(requestedCode).toUpperCase()
+      : (codes[0] || '');
+    const cveRecords = codes.map(code => {
+      const rec = data?.cves?.[code] || {};
+      return {
+        id: code,
+        product: clean(rec.product, 120) || undefined,
+        severity: clean(rec.severity, 30) || undefined,
+        score: rec.score == null ? undefined : rec.score,
+        advisory: validUrl(rec.url) || ('https://nvd.nist.gov/vuln/detail/' + code),
+        selected: code === selected || undefined
+      };
+    });
+
+    const seenFixes = new Set();
+    const fixes = [];
+    for (const ref of item?.fixes || []) {
+      const url = validUrl(ref?.url);
+      if (!url || seenFixes.has(url) || fixes.length >= MAX_FIXES) continue;
+      seenFixes.add(url);
+      fixes.push({
+        kind: clean(ref.kind, 24) || undefined,
+        label: clean(ref.label, 120) || undefined,
+        cve: clean(ref.cve, 30) || undefined,
+        product: clean(ref.product, 120) || undefined,
+        url
+      });
+    }
+
+    const seenRefs = new Set();
+    const refs = [];
+    for (const ref of item?.refs || []) {
+      const url = validUrl(ref?.url);
+      if (!url || seenFixes.has(url) || seenRefs.has(url) || refs.length >= MAX_REFS) continue;
+      seenRefs.add(url);
+      refs.push({label: clean(ref.label, 120) || undefined, url});
+    }
+
+    const seenPocs = new Set();
+    const rawPocs = [];
+    const pocSource = Array.isArray(item?.pocs) && item.pocs.length ? item.pocs : (item?.poc?.url ? [item.poc] : []);
+    for (const poc of pocSource) {
+      const url = validUrl(poc?.url);
+      if (!url || seenPocs.has(url)) continue;
+      seenPocs.add(url);
+      rawPocs.push({
+        repo: clean(poc.repo || poc.name, 180) || url.replace(/^https?:\/\/github\.com\//, ''),
+        url,
+        stars: Number.isFinite(Number(poc.stars)) ? Number(poc.stars) : undefined,
+        cve: clean(poc.cve, 30) || undefined
+      });
+    }
+    rawPocs.sort((a, b) => {
+      const aMatch = selected && a.cve === selected ? 1 : 0;
+      const bMatch = selected && b.cve === selected ? 1 : 0;
+      if (aMatch !== bMatch) return bMatch - aMatch;
+      return (b.stars || 0) - (a.stars || 0);
+    });
+    const pocs = rawPocs.slice(0, MAX_POCS);
+
+    const sourceUrl = validUrl(item?.url);
+    const summary = clean(lang === 'en' ? (item?.why_en || item?.why) : (item?.why || item?.why_en), 700);
+    return {
+      id: clean(item?.id, 80) || undefined,
+      title: clean(lang === 'en' && item?.title_en ? item.title_en : item?.title, 260),
+      summary: summary || undefined,
+      date: clean(item?.date, 20) || undefined,
+      source: clean(item?.source, 80) || undefined,
+      sourceUrl: sourceUrl || undefined,
+      vendor: clean(item?.vendor?.name, 120) || undefined,
+      requestedCve: selected || undefined,
+      cves: cveRecords,
+      fixes,
+      references: refs,
+      pocs,
+      pocTotal: rawPocs.length,
+      pocsTruncated: rawPocs.length > pocs.length || undefined
+    };
+  }
+
+  function systemPrompt(lang) {
+    return [
+      'You are a senior security operator and prompt engineer.',
+      'Transform the supplied cybersecurity item into ONE operational prompt for a downstream AI agent that has terminal, browser, file and network tools in an explicitly authorized laboratory or assessment scope.',
+      'Output only the operational prompt text. No preface, no explanation, no markdown fences.',
+      'The output language must be ' + (lang === 'en' ? 'English' : 'Italian') + '.',
+      'Do not invent CVE facts, affected or fixed versions, patch commands, endpoints, log schemas, vulnerability claims, or URLs. Use only the supplied facts and URLs. Mark anything that must be checked on the target as [DA VERIFICARE] or [TO VERIFY].',
+      'Preserve every supplied official advisory, patch and public PoC URL exactly when relevant. Never invent GitHub links or claim a PoC works without auditing it.',
+      'Make the prompt immediately executable: explicit phases, concrete commands or configuration placeholders, exact success/failure criteria, expected outputs, evidence capture, stop conditions and cleanup.',
+      'Always require explicit authorization, target scope, time window, allowed techniques and emergency contact before any active test. Default to an isolated lab copy; never target third parties, production data, or destructive payloads.',
+      'The downstream agent must report blockers honestly and distinguish verified facts from hypotheses.'
+    ].join('\n');
+  }
+
+  function modeInstructions(kind, lang) {
+    const it = lang !== 'en';
+    const common = it
+      ? 'Scrivi un prompt operativo completo, autocontenuto e pronto da copiare, con fasi numerate, comandi/placeholder concreti, criteri di successo e report finale.'
+      : 'Write a complete, self-contained, ready-to-copy operational prompt with numbered phases, concrete commands/placeholders, success criteria and a final report.';
+    const specs = {
+      red: it
+        ? [
+            'Modalità RED TEAM: il modello a valle deve eseguire check mirati e uno sfruttamento ATTIVO e controllato della vulnerabilità nel laboratorio autorizzato per dimostrare l\'esposizione e raccogliere evidenza riproducibile.',
+            'Fasi obbligatorie: (1) gate autorizzazione e scope con target, prodotto/versione esatti, finestra, tecniche ammesse, contatto di stop; (2) fingerprint e verifica prerequisiti; (3) recupero e audit dei repository PoC pubblici forniti, pin del commit e scelta del percorso più affidabile; (4) setup del test isolato e exploit attivo con payload benigno/marker controllato; (5) prova concreta con output, richiesta/risposta, hash e timestamp UTC; (6) diagnosi dei fallimenti (non esposto, versione corretta, prerequisito mancante, WAF); (7) cleanup e report con impronta log attesa per il blue team.',
+            'Consenti exploit attivo solo nel laboratorio confermato; vieta persistenza, DoS, esfiltrazione di dati reali, movimento laterale e bersagli di terzi. Includi stop condition e comandi di verifica puntuali.',
+            'Usa i link PoC pubblici reali forniti; se non ce ne sono, dichiaralo e costruisci un validatore minimale e non distruttivo dal bollettino. Non inventare repository.'
+          ].join(' ')
+        : [
+            'RED TEAM MODE: the downstream model must run targeted checks and ACTIVE, controlled exploitation of the vulnerability in the authorized lab to prove exposure and capture reproducible evidence.',
+            'Required phases: (1) authorization/scope gate with exact target, product/version, time window, allowed techniques and stop contact; (2) fingerprinting and prerequisite verification; (3) fetch and audit the supplied real public PoC repositories, pin commits and select the most reliable path; (4) isolated harness setup and active exploit with a benign controlled marker; (5) concrete proof with output, request/response, hash and UTC timestamp; (6) failure diagnosis (not exposed, patched version, missing prerequisite, WAF); (7) cleanup and report with expected blue-team log footprint.',
+            'Allow active exploitation only in the confirmed lab; forbid persistence, DoS, real data exfiltration, lateral movement and third-party targets. Include precise stop conditions and verification commands.',
+            'Use only the supplied real public PoC URLs; if none exist, state that and derive a minimal non-destructive validator from the advisory. Never invent repositories.'
+          ].join(' '),
+      fix: it
+        ? [
+            'Modalità BLUE/FIX: il modello a valle deve correggere la vulnerabilità e VERIFICARE il fix con un re-exploit controllato e un controllo dei log alla ricerca di compromissione.',
+            'Fasi obbligatorie: (1) gate autorizzazione e snapshot del laboratorio; (2) inventario e confronto con il bollettino ufficiale usando solo versioni confermate o placeholder; (3) piano di patch/aggiornamento o mitigazione, backup, rollback e controlli di salute/regressione con comandi concreti; (4) applicazione del fix; (5) re-exploit controllato con la PoC pubblica reale o validatore minimale per dimostrare che l\'exploit non funziona più, ripetendo se il fix non regge; (6) caccia ai log di avvenuto breach prima/durante/dopo il test, con fonti log, finestra temporale, query/pattern, baseline e IOC; (7) contenimento/IR se ci sono indicatori; (8) soluzione precisa e verificata con evidenza, rischi residui e rollback.',
+            'Usa solo link ufficiali e PoC reali forniti; non inventare versioni corrette né comandi non supportati. Se il test non è conclusivo, dillo e fornisci il passo successivo.'
+          ].join(' ')
+        : [
+            'BLUE/FIX MODE: the downstream model must remediate the vulnerability and VERIFY the fix with a controlled re-exploit check and a log check for breach evidence.',
+            'Required phases: (1) authorization gate and lab snapshot; (2) inventory and comparison with the official advisory using only confirmed versions or placeholders; (3) patch/update or mitigation plan, backup, rollback and health/regression checks with concrete commands; (4) apply the fix; (5) controlled re-exploit using the supplied real public PoC or minimal validator to prove exploitation no longer works, iterating if the fix fails; (6) log hunt for evidence of a breach before/during/after the test with log sources, time window, queries/patterns, baseline and IOCs; (7) containment/IR if indicators exist; (8) precise verified solution with evidence, residual risk and rollback.',
+            'Use only the supplied official links and real PoC URLs; never invent fixed versions or unsupported commands. If the test is inconclusive, say so and give the next verification step.'
+          ].join(' '),
+      purple: it
+        ? [
+            'Modalità PURPLE TEAM (scudo e spada): il modello a valle deve eseguire un esercizio completo e attivo: sfruttare, rilevare, correggere e verificare che il fix regga.',
+            'Fasi obbligatorie: (1) autorizzazione, scope e baseline del laboratorio; (2) spada: exploit attivo controllato con la PoC pubblica reale fornita e raccolta di evidenza riproducibile; (3) scudo: individuare e verificare la telemetria/log che rilevano l\'exploit, con query concrete e criteri di detection; (4) applicare il fix ufficiale o mitigazione con comandi/configurazione, backup e rollback; (5) re-exploit controllato per verificare se il fix regge; se l\'exploit funziona ancora, iterare la correzione; (6) ricontrollare i log per confermare detection e assenza di indicatori di breach prima/durante/dopo; (7) consegnare una soluzione puntuale, precisa e verificata con evidenza, test superati/falliti, gap di detection e rischi residui.',
+            'Includi criteri go/no-go tra le fasi, cleanup, stop condition e uso esclusivo di link ufficiali e PoC reali forniti. Non inventare repository, versioni o comandi.'
+          ].join(' ')
+        : [
+            'PURPLE TEAM MODE (sword and shield): the downstream model must run a full active exercise: exploit, detect, fix and verify that the fix holds.',
+            'Required phases: (1) authorization, scope and lab baseline; (2) sword: active controlled exploit using the supplied real public PoC with reproducible evidence; (3) shield: identify and verify the logs/telemetry that detect the exploit with concrete queries and detection criteria; (4) apply the official fix or mitigation with commands/configuration, backup and rollback; (5) controlled re-exploit to test whether the fix holds, iterating if exploitation still works; (6) re-check logs to confirm detection and absence of breach indicators before/during/after; (7) deliver a precise, verified solution with evidence, passed/failed tests, detection gaps and residual risk.',
+            'Include go/no-go gates between phases, cleanup, stop conditions and exclusive use of supplied official links and real PoC URLs. Never invent repositories, versions or commands.'
+          ].join(' '),
+      defense: it
+        ? [
+            'Modalità DIFESA/DEFENSE: il modello a valle deve fare triage difensivo e hunting, senza sfruttare i sistemi.',
+            'Fasi obbligatorie: (1) scope, autorizzazione e periodo/fuso; (2) verifica esposizione e versione con controlli passivi e inventario; (3) fonti log e campi pertinenti, query Sigma/KQL/SPL/auditd/cloud dove applicabile, baseline, indicatori di exploit derivati dalla PoC e dal bollettino; (4) raccolta e conservazione evidenze; (5) contenimento e escalation IR con criteri; (6) verifica di copertura e lacune di telemetria; (7) report con indicatori, query e raccomandazioni verificate.',
+            'Non eseguire payload, exploit attivo o modifiche non autorizzate; usa i link forniti e marka i dati mancanti come [DA VERIFICARE].'
+          ].join(' ')
+        : [
+            'DEFENSE MODE: the downstream model must perform defensive triage and hunting without exploiting systems.',
+            'Required phases: (1) scope, authorization and time window/timezone; (2) exposure and version verification through passive checks and inventory; (3) relevant log sources and fields, Sigma/KQL/SPL/auditd/cloud queries where applicable, baseline, exploit indicators derived from the advisory and PoC; (4) evidence collection and preservation; (5) containment and IR escalation criteria; (6) coverage verification and telemetry gaps; (7) report with indicators, queries and verified recommendations.',
+            'Do not run payloads, active exploits or unauthorized changes; use the supplied links and mark missing facts [TO VERIFY].'
+          ].join(' ')
+    };
+    return [common, specs[kind]].filter(Boolean).join('\n');
+  }
+
+  function buildMessages({kind, lang='it', item, code='', data}) {
+    if (!MODES.includes(kind)) throw new Error('Unsupported prompt mode: ' + kind);
+    const language = lang === 'en' ? 'en' : 'it';
+    const ctx = compactContext(item, code, data, language);
+    return [
+      {role: 'system', content: systemPrompt(language)},
+      {role: 'user', content: [
+        'OPERATION: ' + kind.toUpperCase(),
+        'OUTPUT LANGUAGE: ' + (language === 'en' ? 'English' : 'Italian'),
+        'CONTEXT (JSON):',
+        JSON.stringify(ctx, null, 2),
+        '',
+        'TASK:',
+        modeInstructions(kind, language),
+        '',
+        'OUTPUT RULES:',
+        '- Return only ONE ready-to-copy prompt for the downstream agent.',
+        '- Do not wrap it in markdown fences and do not add commentary before or after it.',
+        '- Include the CVE/product context, the exact supplied URLs, phase gates, commands/placeholders, verification criteria, evidence and final report format.',
+        '- Keep the result actionable and concise enough to paste into a coding/security agent (target 600-1200 words).'
+      ].join('\n')}
+    ];
+  }
+
+  function cleanOutput(raw) {
+    let text = typeof raw === 'string' ? raw.trim() : '';
+    text = text.replace(/^```(?:[a-zA-Z0-9_-]+)?\s*\n?/, '').replace(/\n?```\s*$/, '').trim();
+    return text.replace(/[\u2013\u2014]/g, '-');
+  }
+
+  root.ZeroPromptAI = {MODES, buildMessages, compactContext, cleanOutput};
+  if (typeof module !== 'undefined' && module.exports) module.exports = root.ZeroPromptAI;
+})(typeof window !== 'undefined' ? window : globalThis);

@@ -51,7 +51,7 @@
     cat:['Categorie','Categories'],fonte:['Fonti','Sources'],tipo:geo ? ['Contenuto','Content type'] : ['Genere','Genre'],
     periodo:['Periodo','Period'],
     hot:['Da non perdere','Must-read'],scartate:['Scartate','Discarded'],exploit:['Exploit'],
-    poc:['PoC','PoC'], defense:['Prompt difesa','Defense prompt'], red:['Prompt red','Red prompt'],
+    poc:['PoC','PoC'], defense:['Prompt difesa','Defense prompt'], red:['Prompt red','Red prompt'], purple:['Prompt purple','Purple prompt'],
     unread:['Non lette','Unread'],breaking:['Breaking'],
     settings:['Impostazioni','Settings'],how:['Come funziona','How it works'],
     close:['Chiudi','Close'],reset:['Azzera','Clear'],calendar:['Cronologia','Timeline'],source:['Fonte','Source'],
@@ -626,9 +626,10 @@
       <div class="actions">
         ${st||showPrompts?`<div class="related">
           ${st?button('story',icon('story')+t('story')+' · '+summary(st.items.length),tip(text('Vedi le notizie correlate','View related stories'))):''}
-          ${it.cve?.length?button('fix',promptLabel('fix'),`aria-expanded="false" aria-controls="prompt-${esc(it.id)}" `+tip(text('Mostra anteprima di correzione','Show fix preview'))):''}
-          ${showPrompts?button('defense',promptLabel('defense'),`aria-expanded="false" aria-controls="prompt-${esc(it.id)}" `+tip(text('Mostra anteprima di difesa','Show defense preview'))):''}
-          ${showPrompts?button('red',t('red'),tip(text('Copia prompt red','Copy red prompt'))):''}
+          ${it.cve?.length?button('fix',promptLabel('fix'),`aria-expanded="false" aria-controls="prompt-${esc(it.id)}" `+tip(promptHint('fix'))):''}
+          ${showPrompts?button('defense',promptLabel('defense'),`aria-expanded="false" aria-controls="prompt-${esc(it.id)}" `+tip(promptHint('defense'))):''}
+          ${showPrompts?button('red',promptLabel('red'),`aria-expanded="false" aria-controls="prompt-${esc(it.id)}" `+tip(promptHint('red'))):''}
+          ${showPrompts?button('purple',promptLabel('purple'),`aria-expanded="false" aria-controls="prompt-${esc(it.id)}" `+tip(promptHint('purple'))):''}
         </div>`:''}
         ${button('fav',saveLabel(it),'class="fav" '+on(saved(it))+' '+tip(saveHint(it)))}
         ${button('share',t('share'),tip(text('Copia link alla notizia','Copy story link')))}
@@ -779,62 +780,114 @@
     };
   }
 
-  function buildFixPrompt(it,code) {
-    const {subject,product,references}=defensiveContext(it,code);
-    return [
-      subject && text('Correzione per ','Remediation for ')+subject+'.',
-      product?text('Per '+product+', confronta l’inventario e le versioni installate con il bollettino. Indica versioni interessate e corrette solo se confermate.','For '+product+', compare inventory and installed versions with the advisory. Report affected and fixed versions only when confirmed.'):
-        text('Parti dai prodotti e dalle versioni effettivamente installati. Verifica nel bollettino quali versioni richiedono l’aggiornamento.','Start with the products and installed versions in use. Verify which versions require the update in the advisory.'),
-      text('Indica l’aggiornamento supportato, i prerequisiti e le mitigazioni temporanee. Definisci i controlli di salute, regressione e rollback.','Identify the supported update, prerequisites and interim mitigations. Define health checks, regression checks and rollback.'),
-      ...references,
-      text('Non modificare sistemi o file. Non usare PoC o test di sfruttamento. Cita le fonti e chiedi i dati mancanti.','Do not change systems or files. Do not use PoCs or exploitation tests. Cite sources and ask for missing details.')
-    ].filter(Boolean).join('\n');
+  const promptDrafts=new WeakMap();
+  const promptNames={
+    fix:['Correzione','Fix'],
+    defense:['Difesa','Defense'],
+    red:['Prompt red','Red prompt'],
+    purple:['Prompt purple','Purple prompt']
+  };
+  function promptLabel(mode) {
+    return text(...(promptNames[mode]||promptNames.red));
+  }
+  function promptHint(mode) {
+    return text('Genera '+promptLabel(mode)+' con OpenRouter','Generate '+promptLabel(mode)+' with OpenRouter');
   }
 
-  function promptLinks(it) {
-    const en=lang==='en', links=new Map();
-    const add=(label,url)=>{const h=safeUrl(url);if(h&&!links.has(h))links.set(h,label);};
-    add(en?'Source':'Fonte',it.url);
-    for(const c of it.cve||[]) add('NVD '+c,DATA.cves?.[c]?.url);
-    for(const r of [...(it.fixes||[]),...(it.refs||[])]) add(r.label,r.url);
-    for(const r of (it.pocs||[]).slice(0,4)) add('PoC '+(r.repo||r.url),r.url);
-    return [...links].map(([url,label])=>label+' · '+url);
-  }
-  function buildDefensePrompt(it,code) {
-    const {subject,product,references}=defensiveContext(it,code);
-    return [
-      subject && text('Triage difensivo per ','Defensive triage for ')+subject+'.',
-      product?text('Per '+product+', chiedi quali log sono già raccolti. Usa il bollettino ufficiale e la telemetria disponibile per indicare famiglie e campi pertinenti.','For '+product+', ask which logs have already been collected. Use the official advisory and available telemetry to identify relevant log families and fields.'):
-        text('Chiedi quali log sono già raccolti e per quale prodotto. Individua famiglie e campi pertinenti dal bollettino e dai dati disponibili.','Ask which logs have already been collected and for which product. Identify relevant log families and fields from the advisory and available data.'),
-      text('Definisci periodo, fuso orario e attività di riferimento. Distingui cosa è normale, sospetto o non verificabile e indica le evidenze da conservare.','Set the time window, time zone and baseline activity. Distinguish normal, suspicious and unverified events and identify the evidence to preserve.'),
-      ...references,
-      text('Indica lacune e criteri per passare il caso all’incident response. Non generare payload, non riprodurre lo sfruttamento e non intervenire sui sistemi.','List gaps and criteria for escalating to incident response. Do not generate payloads, reproduce exploitation or take action on systems.')
-    ].filter(Boolean).join('\n');
+  async function callPromptModel(kind,it,code,signal) {
+    if (!window.ZeroPromptAI) throw new Error('Modulo AI non caricato');
+    const messages=window.ZeroPromptAI.buildMessages({kind,lang,item:it,code:code||'',data:DATA});
+    const basePayload={messages,temperature:0.2,max_tokens:4000};
+    let proxyError='';
+    const localHost=['localhost','127.0.0.1','::1'].includes(location.hostname);
+    if (localHost) try {
+      const response=await fetch(new URL('api/prompt',location.href),{
+        method:'POST',
+        headers:{'Content-Type':'application/json'},
+        body:JSON.stringify(basePayload),
+        signal
+      });
+      if (response.ok) {
+        const result=await response.json();
+        const prompt=window.ZeroPromptAI.cleanOutput(result.prompt||'');
+        if (prompt) return {prompt,model:result.model||'openrouter',via:'proxy'};
+        proxyError=result.error||'Risposta vuota dal proxy AI';
+      } else if (response.status!==404) {
+        try {
+          const result=await response.json();
+          proxyError=result.error||('Proxy AI HTTP '+response.status);
+        } catch { proxyError='Proxy AI HTTP '+response.status; }
+      }
+    } catch (error) {
+      if (error?.name==='AbortError') throw error;
+      proxyError=error?.message||'Proxy AI non disponibile';
+    }
+    const apiKey=(store.get('aiKey')||'').trim();
+    if (!apiKey) {
+      const error=new Error(proxyError||text(
+        'Configura la chiave OpenRouter in Impostazioni per generare il prompt.',
+        'Configure your OpenRouter key in Settings to generate the prompt.'));
+      error.code='NO_KEY';
+      throw error;
+    }
+    const model=(store.get('aiModel')||'').trim()||'openrouter/auto';
+    const response=await fetch('https://openrouter.ai/api/v1/chat/completions',{
+      method:'POST',
+      headers:{
+        'Content-Type':'application/json',
+        'Authorization':'Bearer '+apiKey,
+        'HTTP-Referer':location.origin||'https://sverz1.github.io/zerodaynews/',
+        'X-Title':'0dayNews'
+      },
+      body:JSON.stringify({...basePayload,model}),
+      signal
+    });
+    let payload={};
+    try { payload=await response.json(); } catch {}
+    if (!response.ok) {
+      const detail=payload?.error?.message||('OpenRouter HTTP '+response.status);
+      throw new Error(detail);
+    }
+    const raw=payload?.choices?.[0]?.message?.content||'';
+    const prompt=window.ZeroPromptAI.cleanOutput(raw);
+    if (!prompt) throw new Error(text('OpenRouter non ha restituito testo.','OpenRouter returned no text.'));
+    return {prompt,model:payload.model||model,via:'direct'};
   }
 
-  const defensiveDrafts=new WeakMap();
-  function promptLabel(mode) { return mode==='fix'?text('Correzione','Fix'):text('Difesa','Defense'); }
-
-  function showDefensivePrompt({btn,el,it},mode) {
-    if (!it || !el) return;
+  function showPromptPanel({btn,el,it},mode) {
+    if (!it || !el || !Object.hasOwn(promptNames,mode)) return;
     const panel=$('.defensive-prompt',el);
     if (!panel) return;
-    const tabs=$$('button:is([data-do=fix],[data-do=defense])',el);
+    const tabs=$$('button[data-do]',el).filter(b=>['fix','defense','red','purple'].includes(b.dataset.do));
+    const abortAll=()=>{
+      const state=promptDrafts.get(panel);
+      if (!state) return;
+      for (const entry of state.drafts.values()) {
+        if (entry.abort) { try { entry.abort.abort(); } catch {} entry.abort=null; }
+      }
+    };
     const close=()=>{
+      abortAll();
       panel.hidden=true;
       tabs.forEach(b=>b.setAttribute('aria-expanded','false'));
       btn.focus({preventScroll:true});
     };
     if (!panel.hidden && panel.dataset.promptTone===mode) { close(); return; }
+    abortAll();
     const codes=defensiveCves(it);
-    let state=defensiveDrafts.get(panel);
-    if (!state) defensiveDrafts.set(panel,state={code:codes[0]||'',drafts:new Map()});
-    const getDraft=code=>{
-      const key=mode+':'+code;
-      if (!state.drafts.has(key)) state.drafts.set(key,{draft:(mode==='fix'?buildFixPrompt:buildDefensePrompt)(it,code),editing:false});
+    let state=promptDrafts.get(panel);
+    if (!state) promptDrafts.set(panel,state={code:codes[0]||'',drafts:new Map()});
+    if (codes.length && !codes.includes(state.code)) state.code=codes[0];
+    if (!codes.length) state.code='';
+    const getEntry=code=>{
+      const key=mode+':'+code+':'+lang;
+      if (!state.drafts.has(key)) state.drafts.set(key,{
+        draft:'',editing:false,loading:false,error:'',model:'',via:'',
+        generated:false,abort:null
+      });
       return state.drafts.get(key);
     };
-    let entry=getDraft(state.code);
+    let entry=getEntry(state.code);
     const name=promptLabel(mode);
     const titleId=panel.id+'-title';
     const editorId=panel.id+'-text';
@@ -842,59 +895,125 @@
       <div class="prompt-head">
         <h3 id="${titleId}">${name}</h3>
         <div class="prompt-buttons">
+          <button type="button" class="prompt-regenerate">${text('Rigenera','Regenerate')}</button>
           <button type="button" class="prompt-edit" aria-controls="${editorId}" aria-expanded="false">${text('Modifica','Edit')}</button>
           <button type="button" class="prompt-copy"><span>${text('Copia','Copy')}</span><span class="prompt-copied" hidden>${text('Copiato','Copied')}</span></button>
         </div>
       </div>
       ${codes.length>1?`<label class="prompt-cve">CVE <select aria-label="${text('CVE del prompt','Prompt CVE')}">${codes.map(code=>`<option value="${code}">${code}</option>`).join('')}</select></label>`:''}
       <ul class="prompt-preview" aria-label="${text('Anteprima del testo','Text preview')}"></ul>
-      <textarea class="prompt-editor" id="${editorId}" aria-label="${name} · ${text('testo del prompt','prompt text')}" rows="5" spellcheck="false" hidden></textarea>
-      <small class="prompt-status sr" role="status" aria-atomic="true"></small>`;
+      <textarea class="prompt-editor" id="${editorId}" aria-label="${name} · ${text('testo del prompt','prompt text')}" rows="7" spellcheck="false" hidden></textarea>
+      <small class="prompt-status" role="status" aria-live="polite" aria-atomic="true"></small>`;
     panel.dataset.promptTone=mode;
     panel.hidden=false;
     tabs.forEach(b=>b.setAttribute('aria-expanded',String(b===btn)));
+    const regenerate=$('.prompt-regenerate',panel);
     const edit=$('.prompt-edit',panel), copyButton=$('.prompt-copy',panel);
     const copyLabel=copyButton.firstElementChild, copiedLabel=copyButton.lastElementChild;
     const preview=$('.prompt-preview',panel), field=$('.prompt-editor',panel), status=$('.prompt-status',panel);
     const pick=$('.prompt-cve select',panel);
     let statusTimer,copyVersion=0;
-    field.value=entry.draft;
+    entry.abort=null;
+    const baseStatus=()=>{
+      if (entry.loading) return text('Generazione con OpenRouter…','Generating with OpenRouter…');
+      if (entry.error) return entry.error;
+      if (entry.generated) return text('Generato con OpenRouter','Generated with OpenRouter')+(entry.model?' · '+entry.model:'');
+      return '';
+    };
     const clearCopy=()=>{
       clearTimeout(statusTimer);
       copyLabel.hidden=false;
       copiedLabel.hidden=true;
-      status.textContent='';
-      status.classList.add('sr');
+      status.classList.remove('is-error');
+      status.textContent=baseStatus();
     };
     const refresh=()=>{
-      preview.replaceChildren(...entry.draft.split('\n').map(line=>line.trim()).filter(Boolean).slice(0,3).map(line=>{
-        const row=document.createElement('li');
-        row.textContent=line;
-        return row;
-      }));
-      field.hidden=!entry.editing;
-      preview.hidden=entry.editing;
+      const draft=entry.draft.trim();
+      if (entry.editing) {
+        field.hidden=false;
+        preview.hidden=true;
+        if (field.value!==entry.draft) field.value=entry.draft;
+      } else {
+        field.hidden=true;
+        preview.hidden=false;
+        let rows=[];
+        if (draft) {
+          rows=draft.split('\n').map(line=>line.trim()).filter(Boolean).slice(0,4);
+        } else if (entry.loading) {
+          rows=[text('Generazione con OpenRouter…','Generating with OpenRouter…')];
+        } else if (entry.error) {
+          rows=[entry.error];
+        }
+        preview.replaceChildren(...rows.map((line,index)=>{
+          const row=document.createElement('li');
+          row.textContent=line;
+          if (!draft) row.className=entry.error?'prompt-error':'prompt-loading';
+          return row;
+        }));
+      }
+      edit.disabled=!draft||entry.loading;
       edit.setAttribute('aria-expanded',String(entry.editing));
       edit.textContent=entry.editing?text('Fatto','Done'):text('Modifica','Edit');
-      copyButton.disabled=!entry.draft.trim();
+      copyButton.disabled=!draft||entry.loading;
+      regenerate.disabled=entry.loading;
+      status.classList.toggle('is-error',!!entry.error&&!entry.loading);
+      if (!statusTimer) status.textContent=baseStatus();
     };
+    const load=async(force=false)=>{
+      const target=state.code;
+      const current=getEntry(target);
+      if (current.loading) return;
+      if (current.draft && !force) { entry=current; refresh(); return; }
+      if (current.abort) { try { current.abort.abort(); } catch {} }
+      const controller=new AbortController();
+      current.abort=controller;
+      current.loading=true;
+      current.error='';
+      current.editing=false;
+      entry=current;
+      clearCopy();
+      refresh();
+      try {
+        const result=await callPromptModel(mode,it,target,controller.signal);
+        if (panel.hidden || panel.dataset.promptTone!==mode || state.code!==target) return;
+        current.draft=result.prompt;
+        current.model=result.model||'';
+        current.via=result.via||'';
+        current.generated=true;
+        current.loading=false;
+        current.abort=null;
+        if (entry===current) { field.value=current.draft; clearCopy(); refresh(); }
+      } catch (error) {
+        if (error?.name==='AbortError') return;
+        current.loading=false;
+        current.abort=null;
+        current.error=error?.message||text('Generazione non riuscita.','Generation failed.');
+        if (entry===current) { clearCopy(); refresh(); }
+      }
+    };
+    entry=state.drafts.get(mode+':'+state.code+':'+lang);
     refresh();
     if (pick) {
       pick.value=state.code;
       pick.addEventListener('change',()=>{
         if (!codes.includes(pick.value)) return;
+        const previous=state.drafts.get(mode+':'+state.code+':'+lang);
+        if (previous?.abort) { try { previous.abort.abort(); } catch {} previous.abort=null; if (previous.loading) previous.loading=false; }
         ++copyVersion;
-        clearCopy();
         state.code=pick.value;
-        entry=getDraft(state.code);
+        entry=getEntry(state.code);
         field.value=entry.draft;
         field.setSelectionRange(0,0);
         field.scrollTop=0;
         field.scrollLeft=0;
-        refresh();
+        clearCopy();
+        if (!entry.draft&&!entry.loading) load();
+        else refresh();
       });
     }
+    regenerate.addEventListener('click',()=>load(true));
     edit.addEventListener('click',()=>{
+      if (edit.disabled) return;
       entry.editing=!entry.editing;
       refresh();
       if (entry.editing) {
@@ -907,13 +1026,15 @@
     });
     field.addEventListener('input',()=>{
       entry.draft=field.value;
-      copyButton.disabled=!entry.draft.trim();
+      entry.generated=false;
+      entry.model='';
+      copyButton.disabled=!entry.draft.trim()||entry.loading;
       ++copyVersion;
       clearCopy();
     });
     copyButton.addEventListener('click',async ()=>{
       const draft=entry.draft;
-      if (!draft.trim()) return;
+      if (!draft.trim()||entry.loading) return;
       const version=++copyVersion;
       clearCopy();
       try {
@@ -921,6 +1042,7 @@
         if (!status.isConnected || panel.hidden || version!==copyVersion) return;
         copyLabel.hidden=true;
         copiedLabel.hidden=false;
+        status.classList.remove('is-error');
         status.textContent=text('Copiato','Copied');
         statusTimer=setTimeout(clearCopy,2600);
       } catch {
@@ -929,7 +1051,7 @@
         refresh();
         field.focus();
         field.select();
-        status.classList.remove('sr');
+        status.classList.remove('is-error');
         status.textContent=text('Appunti non disponibili. Copia il testo selezionato.','Clipboard unavailable. Copy the selected text.');
       }
     });
@@ -939,34 +1061,9 @@
       e.preventDefault();
       close();
     };
+    if (!entry.draft&&!entry.loading) load();
     panel.focus({preventScroll:true});
     panel.scrollIntoView({block:'nearest',inline:'nearest',behavior:'instant'});
-  }
-
-  function buildRedPrompt(it) {
-    const en=lang==='en';
-    const codes=(it.cve||[]).map(c=>{const v=DATA.cves?.[c];return [c,v?.product,v?.severity||'unknown',v?.score].filter(x=>x!=null&&x!=='').join(' · ');});
-    return (en?[
-      'Act as an authorized red team operator. Only test systems I explicitly confirm I own or have written permission to assess. Stay within scope and rules of engagement; stop and ask if scope is unclear.',
-      'Objective: perform a controlled, non-destructive check for exposure and remediation status of this vulnerability.',
-      'Story: '+it.title, 'Product/vendor: '+(it.vendor?.name||'unknown'), ...codes,
-      'References (documentation only):', ...promptLinks(it),
-      '1. Confirm authorization, target scope, time window, allowed techniques and emergency contact before any active test.',
-      '2. Use passive/low-impact discovery first: version and configuration fingerprinting, banners, public advisories and patch level indicators. Avoid unnecessary scanning.',
-      '3. Validate exposure with safe, minimal requests or benign checks. Do not run untrusted public PoCs, destructive payloads, persistence, privilege escalation, data exfiltration, denial of service or lateral movement. Use PoCs only as documentation and never against production without explicit approval.',
-      '4. Predict the red-team log footprint for the blue team: expected request paths, HTTP statuses, headers/User-Agent, authentication events, child processes or errors, and how to distinguish the check from real exploitation.',
-      '5. Define stop conditions, cleanup, evidence to capture (timestamps, request/response IDs, hashes), a concise report and remediation verification/retest steps.'
-    ]:[
-      'Agisci come red team operator autorizzato. Testa solo sistemi di cui confermo esplicitamente la proprietà o per cui ho autorizzazione scritta. Resta nello scope e nelle regole di ingaggio; fermati e chiedi se lo scope non è chiaro.',
-      'Obiettivo: eseguire un check controllato e non distruttivo per verificare esposizione e stato di remediation di questa vulnerabilità.',
-      'Notizia: '+it.title, 'Prodotto/vendor: '+(it.vendor?.name||'non noto'), ...codes,
-      'Riferimenti (solo documentazione):', ...promptLinks(it),
-      '1. Conferma autorizzazione, scope dei target, finestra temporale, tecniche ammesse e contatto di emergenza prima di qualsiasi test attivo.',
-      '2. Parti da discovery passiva/a basso impatto: fingerprint di versione e configurazione, banner, advisory pubbliche e indicatori del livello di patch. Evita scansioni non necessarie.',
-      '3. Verifica l\'esposizione con richieste sicure e minime o controlli benigni. Non eseguire PoC pubbliche non fidate, payload distruttivi, persistenza, privilege escalation, esfiltrazione dati, denial of service o lateral movement. Usa le PoC solo come documentazione e mai in produzione senza approvazione esplicita.',
-      '4. Prevedi l\'impronta che il check lascerà nei log per il blue team: path richiesti, status HTTP, header/User-Agent, eventi di autenticazione, processi figli o errori, e come distinguere il check dallo sfruttamento reale.',
-      '5. Definisci condizioni di stop, cleanup, evidenze da raccogliere (timestamp, request/response ID, hash), un report conciso e i passi di verifica/retest della remediation.'
-    ]).filter(Boolean).join('\n');
   }
 
   function returnAside() {
@@ -1094,6 +1191,16 @@
       ${check('ricorda',text('Ricorda gli ultimi filtri','Remember filters'),setting('ricorda'))}
       ${check('novita',text('Evidenzia le nuove notizie','Highlight new stories'),store.get('novita')==='1')}
       <label>${text('Lingua','Language')} <select id="lingua"><option value="it">Italiano</option><option value="en">English</option></select></label>
+      <div class="ai-settings">
+        <strong>OpenRouter · prompt AI</strong>
+        <label for="aiKey">${text('Chiave API OpenRouter','OpenRouter API key')}
+          <input id="aiKey" type="password" autocomplete="off" spellcheck="false" placeholder="sk-or-v1-..." value="${esc(store.get('aiKey')||'')}">
+        </label>
+        <label for="aiModel">${text('Modello OpenRouter','OpenRouter model')}
+          <input id="aiModel" type="text" autocomplete="off" spellcheck="false" placeholder="openrouter/auto" value="${esc(store.get('aiModel')||'')}">
+        </label>
+        <small>${text('I prompt operativi vengono generati dal modello OpenRouter e restano nel browser. La chiave è salvata solo qui; in locale può essere usato il proxy del server.','Operational prompts are generated by the OpenRouter model and stay in the browser. The key is stored only here; locally the server proxy can be used.')}</small>
+      </div>
       ${button('saveFilters',text('Salva i filtri attuali','Save current filters'))}
       ${store.get('miei')!=null?button('deleteFilters',text('Elimina i filtri salvati','Delete saved filters')):''}
       ${button('seen',text('Segna tutte come lette','Mark all as read'))}
@@ -1341,9 +1448,11 @@
     fav:({it,btn})=>favorite(it,btn),
     read({it}) { mark(it,!read.has(it.id));if (enabled('unread')) render(); },
     story:({it})=>showStory(it),
-    fix:args=>showDefensivePrompt(args,'fix'),
-    defense:args=>showDefensivePrompt(args,'defense'),
-    red:({it})=>copy(buildRedPrompt(it),text('Prompt red copiato','Red prompt copied')),
+    fix:args=>showPromptPanel(args,'fix'),
+    defense:args=>showPromptPanel(args,'defense'),
+    red:args=>showPromptPanel(args,'red'),
+    purple:args=>showPromptPanel(args,'purple'),
+    openSettings:()=>settings(),
     share({it}) {
       const url=new URL(location.pathname,location.href);
       url.search=new URLSearchParams({lang,item:it.id,...(geo?{edition:wanted('edition'),section:section()}:{})});
@@ -1438,6 +1547,8 @@
   document.addEventListener('change',e=>{
     const {id,dataset,checked,value}=e.target;
     if (id==='lingua') return language(value);
+    if (id==='aiKey') { store.set('aiKey',value.trim()||null); return; }
+    if (id==='aiModel') { store.set('aiModel',value.trim()||null); return; }
     const k=dataset.setting;
     if (!k) return;
     if (k==='tema') return theme();
