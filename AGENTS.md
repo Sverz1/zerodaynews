@@ -6,7 +6,7 @@ Queste regole valgono per le modifiche alla UI. Prima di cambiare aspetto o comp
 
 - Titolo e sintesi breve sono la gerarchia primaria. Data, fonte, CVE e comandi restano leggibili ma secondari.
 - Ridurre l’altezza tra il separatore giornaliero e la prima notizia, e tra le notizie dello stesso giorno. Stringere i vuoti prima di rimpicciolire il testo o i bersagli di clic. Evitare contenitori e righe vuote solo per decorazione.
-- L’Advisory in evidenza conserva la struttura approvata. Il resto del feed segue data e ora in ordine decrescente. Distinguere “Advisory first” da “Latest”, che è cronologico senza pin.
+- L’Advisory in evidenza usa la stessa griglia e gli stessi allineamenti delle notizie ordinarie. Si distingue con una sola barretta arancione e la dicitura Advisory al passaggio o da tastiera, non con un banner che aggiunge altezza. Il contenuto del dettaglio resta disponibile. Il resto del feed segue data e ora in ordine decrescente. Distinguere “Advisory first” da “Latest”, che è cronologico senza pin.
 - Nelle schede ordinarie tenere la data del giorno sulla fascia dei comandi, una sola volta per gruppo. L’orario della singola notizia è più in basso a sinistra; la freccia discreta è sotto l’orario, all’altezza dell’inizio della sintesi, non accanto al titolo. Su schermi stretti dare priorità alla leggibilità e al bersaglio touch, senza mettere data e orario sulla stessa riga. Preservare focus, nome accessibile e `aria-expanded`. I dettagli danno contesto o informazioni aggiuntive, non duplicano la scheda.
 
 ## Azioni, fonti e categorie
