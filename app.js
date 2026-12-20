@@ -319,11 +319,11 @@
       (k==='fonte' && sourceSort==='count' && ((counts.get(b)||0)-(counts.get(a)||0))) ||
       filterLabel(k,a).localeCompare(filterLabel(k,b),locale()));
     const clear=button('clear',t('reset'),`data-key="${k}"`);
-    const tools=`<div class="group-tools">${clear}
+    const tools=`<div class="group-tools">${k==='tipo'?'':clear}
       ${['cat','tipo','fonte'].includes(k)?button('none',text('Nessuna','None'),`data-key="${k}"`):''}
       ${k==='fonte'?button('sort',sourceSort==='count'?'A–Z':'#'):''}</div>`;
     const search=searchable?`<input type="search" data-search="${k}" placeholder="${t(k)}" aria-label="${text('Cerca','Find')} · ${t(k)}">`:'';
-    const content=rows.map((v,i)=>{
+    const renderRows=list=>list.map((v,i)=>{
       const name=filterLabel(k,v);
       const active=chosen.includes(v);
       const hide=cat && i>=6 && !showAll && !active;
@@ -333,10 +333,18 @@
         <span class="num">${count}</span>${active?icon('check'):''}`,
         `class="choice" data-key="${k}" data-value="${esc(v)}" ${on(active)} ${hide?'hidden':''}`);
     }).join('');
+    let content;
+    if (k==='fonte') {
+      const primary=v=>(counts.get(v)||0)>=5 || chosen.includes(v);
+      const others=rows.filter(v=>!primary(v));
+      content=renderRows(rows.filter(primary))+(others.length?`<details data-group="source-other"><summary>${text('Altre fonti','Other sources')} · ${others.length} ${icon('down')}</summary>${renderRows(others)}</details>`:'');
+    } else content=renderRows(rows);
     if (cat) return `<section class="cats"><div class="cap">${t(k)}
       ${button('catTools',icon('filtri'),label(t('filters'))+` aria-expanded="${!!chosen.length}"`)}</div>
       <div id="catTools" ${chosen.length?'':'hidden'}>${tools}</div>${content}
       ${button('all',(showAll?text('Meno','Less'):text('Altro','More'))+icon('down'),`aria-expanded="${showAll}"`)}</section>`;
+    if (k==='tipo') return `<div class="genre-facet"><details data-group="tipo"><summary>${t(k)} ${chosen.length?'· '+chosen.length:''} ${icon('down')}</summary>
+      ${tools}${content}</details>${chosen.length?clear:''}</div>`;
     return `<details data-group="${k}"><summary>${t(k)} ${chosen.length?'· '+chosen.length:''} ${icon('down')}</summary>
       ${search}${tools}${content}
       ${k==='periodo'?button('calendar',icon('cal')+t('calendar')):''}</details>`;
@@ -352,6 +360,7 @@
     const y=sc?.scrollTop||0;
     const opened=$$('details[open]',a).map(d=>d.dataset.group);
     const inputs=$$('[data-search]',a).map(e=>[e.dataset.search,e.value]);
+    const otherBeforeSearch=$('[data-group="source-other"]',a)?.dataset.beforeSearch;
     const current=document.activeElement;
     const summaryGroup=current.closest('summary')?.parentElement.dataset.group;
     const focus=a.contains(current)?[current.dataset.do,current.dataset.key,current.dataset.value]:null;
@@ -370,15 +379,34 @@
     for (const d of $$('details',a)) d.open=opened.includes(d.dataset.group);
     for (const [k,v] of inputs) {
       const input=$('[data-search="'+k+'"]',a);
+      if (k==='fonte' && otherBeforeSearch!=null) {
+        const other=$('[data-group="source-other"]',a);
+        if (other) other.dataset.beforeSearch=otherBeforeSearch;
+      }
       input.value=v;
       filterChoices(input);
     }
     $('.scroll',a).scrollTop=y;
     if (summaryGroup) $('[data-group="'+summaryGroup+'"] summary',a)?.focus({preventScroll:true});
-    if (focus) $$('button',a).find(el=>el.dataset.do===focus[0] && el.dataset.key===focus[1] && el.dataset.value===focus[2])?.focus({preventScroll:true});
+    if (focus?.[0]==='clear' && focus[1]==='tipo' && !selected('tipo').length) {
+      $('[data-group="tipo"] > summary',a)?.focus({preventScroll:true});
+    } else if (focus) $$('button',a).find(el=>el.dataset.do===focus[0] && el.dataset.key===focus[1] && el.dataset.value===focus[2])?.focus({preventScroll:true});
   }
   function filterChoices(input) {
-    for (const b of $$('.choice',input.parentElement)) b.hidden=!norm(b.textContent).includes(norm(input.value));
+    const term=norm(input.value);
+    for (const b of $$('.choice',input.parentElement)) b.hidden=!norm(b.textContent).includes(term);
+    if (input.dataset.search!=='fonte') return;
+    const other=$('[data-group="source-other"]',input.parentElement);
+    if (!other) return;
+    if (term) {
+      if (other.dataset.beforeSearch==null) other.dataset.beforeSearch=String(other.open);
+      other.hidden=!$('.choice:not([hidden])',other);
+      other.open=!other.hidden;
+    } else {
+      other.hidden=false;
+      if (other.dataset.beforeSearch!=null) other.open=other.dataset.beforeSearch==='true';
+      delete other.dataset.beforeSearch;
+    }
   }
   function paper(it,a) {
     const name=geo?a.publisher:sources.get(it.source)?.name||it.source;
