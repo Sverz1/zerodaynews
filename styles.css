@@ -489,3 +489,48 @@ textarea { min-height:28dvh }
 .theme-swap *, .theme-swap *::before, .theme-swap *::after { transition:none !important }
 .it:focus-visible { outline:0 }
 .it:focus-visible .toggle { outline:2px solid var(--low) }
+
+/* Quiet reader controls. Keep the existing layout and actions. */
+:is(
+  .it .actions > button[data-do="fav"],
+  .it .actions > button[data-do="share"],
+  .it .actions > button[data-do="read"],
+  .it .when > button.toggle[data-do="expand"],
+  .it .inside .remedy > a.official,
+  .it .actions > button[data-do="read"] + a.ext,
+  .it .actions .related > button:is([data-do="fix"],[data-do="defense"])
+) {
+  min-height:44px;
+  min-width:44px;
+  border:1px solid transparent;
+  border-radius:4px;
+  background:transparent;
+  color:var(--body);
+  box-shadow:none;
+  transition:border-color .14s, color .14s;
+}
+:is(
+  .it .actions > button[data-do="fav"],
+  .it .actions > button[data-do="share"],
+  .it .actions > button[data-do="read"],
+  .it .when > button.toggle[data-do="expand"],
+  .it .inside .remedy > a.official,
+  .it .actions > button[data-do="read"] + a.ext,
+  .it .actions .related > button:is([data-do="fix"],[data-do="defense"])
+):is(:hover,:focus-visible) {
+  border-color:var(--border);
+  background:transparent;
+  color:var(--ink);
+  text-decoration:none;
+}
+@media (prefers-reduced-motion: reduce) {
+  :is(
+    .it .actions > button[data-do="fav"],
+    .it .actions > button[data-do="share"],
+    .it .actions > button[data-do="read"],
+    .it .when > button.toggle[data-do="expand"],
+    .it .inside .remedy > a.official,
+    .it .actions > button[data-do="read"] + a.ext,
+    .it .actions .related > button:is([data-do="fix"],[data-do="defense"])
+  ) { transition:none }
+}
