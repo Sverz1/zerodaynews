@@ -132,6 +132,10 @@ kbd { font:inherit }
 button:enabled:active,summary:active,.order select:active,.actions a:active,.bottom .apply:active { background:var(--active); transition:none }
 .choice[aria-pressed=true],.review a[aria-current] { color:var(--ink); background:var(--hover) }
 .cats { margin:24px 0 }
+#aside .stable-category-tools { display:grid; grid-template-columns:minmax(0,1fr) 5.5rem; min-block-size:44px }
+#aside .stable-category-tools > button { justify-self:end; width:auto; min-block-size:44px; padding-inline:10px; font-size:.8125rem; border:1px solid transparent; background:transparent }
+#aside .stable-category-tools > button:hover { text-decoration-line:underline; text-underline-offset:.28em }
+#aside .stable-category-tools > button:focus-visible { outline-offset:2px }
 .choice,.editions button,.review a { width:calc(100% + 20px); max-width:none; margin:0 -10px; min-height:34px; padding:3px 10px; border-radius:8px; justify-content:flex-start; gap:10px }
 .choice { font-size:.9rem; color:var(--ink) }
 .choice .ic:first-child,.category .ic { width:23px; height:23px; stroke-width:1.3 }
@@ -166,7 +170,11 @@ summary .ic { transform:rotate(-90deg); transition:transform .18s }
 option { background:var(--bg) }
 #count { font-size:.84rem; color:var(--meta) }
 #count button { margin:4px 0 4px 4px; min-height:32px; padding:4px 8px }
-#count:empty { display:none }
+#count:empty:not(.security-filter-strip) { display:none }
+#count.security-filter-strip { display:flex; align-items:center; gap:4px; block-size:44px; overflow-x:auto; overflow-y:hidden; white-space:nowrap; scrollbar-width:thin }
+#count.security-filter-strip > * { flex:none }
+#count.security-filter-strip > button { margin:0; max-inline-size:100%; overflow:hidden; text-overflow:ellipsis }
+#count.security-filter-strip > button:focus-visible { outline-offset:-2px }
 #updates { position:sticky; top:var(--top); padding:8px 12px; z-index:3; background:var(--ink); color:var(--bg) }
 .it { display:grid; grid-template-columns:clamp(68px,5.45vw,86px) minmax(0,1fr); position:relative; padding:30px 0 32px; transition:background-color .35s }
 .it+.it,.date,footer { border-top:1px solid var(--line) }
@@ -795,4 +803,47 @@ textarea { min-height:28dvh }
 @media (prefers-reduced-motion: reduce) {
   .it .inside > .defensive-prompt,
   .it .defensive-prompt :is(.prompt-edit,.prompt-copy) { transition:none }
+}
+
+/* Keep the Copy button's footprint while its confirmation is shown. */
+.it .defensive-prompt .prompt-copy {
+  display:inline-grid;
+  place-items:center;
+  grid-template-areas:"label";
+}
+.it .defensive-prompt .prompt-copy > span { grid-area:label }
+.it .defensive-prompt .prompt-copy > .prompt-copied:not([hidden]) { color:var(--prompt-accent) }
+.it .defensive-prompt .prompt-copy > span[hidden] {
+  display:block!important;
+  visibility:hidden;
+}
+.it .defensive-prompt .prompt-status.sr {
+  min-height:0;
+  margin:0;
+  padding:0;
+}
+.it .defensive-prompt .prompt-cve {
+  display:flex;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:4px 8px;
+  min-height:44px;
+  padding-inline:4px;
+  margin-block:2px 6px;
+  color:var(--meta);
+  font-size:.8rem;
+}
+.it .defensive-prompt .prompt-cve select {
+  min-height:44px;
+  padding:4px 8px;
+  border:1px solid transparent;
+  background:transparent;
+  color:var(--body);
+  font:500 .84rem var(--mono);
+  text-underline-offset:.28em;
+}
+.it .defensive-prompt .prompt-cve select:hover { text-decoration:underline }
+.it .defensive-prompt .prompt-cve select:focus-visible {
+  outline:2px solid var(--low);
+  outline-offset:2px;
 }
