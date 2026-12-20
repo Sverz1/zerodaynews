@@ -86,7 +86,9 @@ function createTimeline(nav, { geo, text, summary, category, shortDate, escape, 
       el.style.top = px(end);
       el.style.height = px(line);
       el.innerHTML = `<span>${escape(geo ? category(r.code) : r.code)}</span><b>${geo ? r.total : score(r.score)}</b><i></i>`;
-      el.onclick = () => geo ? filter(day.date, r.code) : jump(r.id);
+      el.type = 'button';
+      if (!geo) el.setAttribute('aria-haspopup','dialog');
+      el.onclick = () => geo ? filter(day.date, r.code) : jump(r.id, r.code);
       detail.append(el);
       if (!reduce.matches) el.animate([
         {translate:`0 ${height-end+line}px`,opacity:0}, {opacity:1, offset:.35}, {translate:'0 0',opacity:1}
