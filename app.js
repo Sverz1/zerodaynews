@@ -397,7 +397,8 @@
   function codeRow(code,extra=false) {
     const {url,severity='unknown',score:n,product}=DATA.cves[code]||{};
     const name=esc(code);
-    const link=external(url,name,'cve-code',tip(text('Apri su NVD','Open on NVD')));
+    const link=extra ? external(url,name,'cve-code',tip(text('Apri su NVD','Open on NVD'))) :
+      button('cve',name,`class="cve-code" data-key="${name}" aria-haspopup="dialog" ${tip(text('Mostra dettagli CVE','Show CVE details'))}`);
     return `<span class="risk sev-${severity}">${link===name?'<span class="cve-code">'+name+'</span>':link}
       <span class="${extra?'':'sr'}">${t(severity)}</span>${n==null?'':`<span>CVSS ${score(n)}</span>`}
       ${extra?esc(product):''}</span>`;
@@ -584,7 +585,7 @@
     if (direct) $$('.expanded').forEach(syncSummary);
     dates=timeline.set(visible,dateOf(DATA.newest));
   }
-  function jump(id) {
+  function jump(id,code) {
     closePanel();
     timeline.clear();
     const idx=visible.findIndex(it=>it.id===id);
@@ -594,11 +595,12 @@
       append(start);
     }
     const el=document.getElementById('n-'+id);
-    if (!el) return;
+    if (!el) { if (code) showCve(code); return; }
     el.focus({preventScroll:true});
     el.scrollIntoView({block:'center',behavior:reduced.matches?'instant':'smooth'});
     el.classList.add('flash');
     setTimeout(()=>el.classList.remove('flash'),1900);
+    if (code) showCve(code);
   }
   function syncSummary(el) {
     const short=$('.why',el), full=$('.full-summary',el);
@@ -727,12 +729,15 @@
         `<span>${geo?summary(d.items.length):d.rows.length+' CVE'}</span>`,`data-key="${d.date}"`)).join('')}</div>`);
     $('#date').onchange=e=>filterDay(e.target.value);
   }
+  function showCve(code) {
+    panel(code,`<div class="technical">${codeRow(code,true)}</div>`);
+  }
   function dayContents(d) {
     if (!d.rows.length) return filterDay(d.date);
     const all=button('day',summary(d.items.length)+' →',`data-key="${d.date}"`);
     panel(day(d.date),all+`<div class="days">${d.rows.map(r=>geo?
       button('groupDay',t(r.code)+`<span>${summary(r.total)}</span>`,`data-key="${d.date}" data-value="${r.code}"`):
-      button('jump',`<span class="cve-code">${r.code}</span>${score(r.score)}`,`class="sev-${r.severity}" data-key="${r.id}"`)).join('')}</div>`);
+      button('jump',`<span class="cve-code">${esc(r.code)}</span>${score(r.score)}`,`class="sev-${r.severity}" data-key="${r.id}" data-value="${esc(r.code)}" aria-haspopup="dialog"`)).join('')}</div>`);
   }
   function filterDay(periodo,cat) {
     closePanel();
@@ -966,7 +971,8 @@
     date:({key})=>dayContents(dates.find(d=>d.date===key)),
     day:({key})=>filterDay(key),
     groupDay:({key,value})=>filterDay(key,value),
-    jump:({key})=>jump(key),
+    jump:({key,value})=>jump(key,value),
+    cve:({key})=>showCve(key),
     expand:({el})=>expand(el,!el.classList.contains('expanded')),
     fav:({it,btn})=>favorite(it,btn),
     read({it}) { mark(it,!read.has(it.id));if (enabled('unread')) render(); },

@@ -1,4 +1,6 @@
 """Verifiche offline del formato usato dall'interfaccia e dal workflow."""
+import datetime
+import json
 import unittest
 from unittest.mock import patch
 
@@ -81,6 +83,56 @@ class LinkTests(unittest.TestCase):
             build.verify_items(items, cves, False)
         self.assertNotIn("url", cves[cve])
         self.assertEqual(items[0]["poc"], {"available": False})
+
+
+class EditorialCoverageTests(unittest.TestCase):
+    def test_kev_batch_and_editorial_archive(self):
+        today = build.NOW.date()
+        due = (today + datetime.timedelta(days=7)).isoformat()
+        codes = [f"CVE-2000-{i:04d}" for i in range(1, 13)]
+        def advisory(cve, age=0):
+            return {"cveID": cve, "dateAdded": (today - datetime.timedelta(days=age)).isoformat(),
+                    "vendorProject": "Fictional Vendor", "product": "Example", "dueDate": due}
+        records = [advisory(cve) for cve in codes] + [advisory(codes[0]), advisory("CVE-2000-9999", 31)]
+        expected_hn_url = "https://news.ycombinator.com/item?id=100000"
+        def article(title, url):
+            return {"source": "hackernews", "title": title, "url": url,
+                    "dt": build.NOW - datetime.timedelta(minutes=1), "desc": "Software release discussion"}
+        articles = [
+            article("Tell HN: A synthetic role-playing discussion", expected_hn_url),
+            article("Tell HN: A “synthetic” discussion", expected_hn_url + "&utm_source=rss"),
+            article("Tell HN: Security update for an editor", "https://news.ycombinator.com/item?id=200000"),
+        ]
+        archive = [
+            {"source": "hackernews", "id": entry_id, "url": url,
+             "title": "Tell HN: Previous article", "date": today.isoformat(),
+             "added": int(build.NOW.timestamp()), "cat": "altro", "genre": "media",
+             "hot": True, "breaking": True, "scartata": False, "story": None, "refs": []}
+            for entry_id, url in [("archived-duplicate", expected_hn_url),
+                                  ("archived-only", "https://news.ycombinator.com/item?id=300000")]
+        ]
+        raw = json.dumps({"vulnerabilities": records}).encode()
+        with patch.object(build, "load_feeds", return_value={"hackernews": b"rss"}), \
+             patch.object(build, "parse_feed", return_value=articles), \
+             patch.object(build, "fetch", side_effect=[OSError("blocked"), raw]) as get, \
+             patch.object(build, "read_snapshot", return_value={"items": archive}), \
+             patch.object(build, "fetch_cve_severity", return_value={}), \
+             patch.object(build, "check_links", side_effect=lambda urls: urls), \
+             patch.object(build, "fetch_poc_map") as no_lookup:
+            data = build.build()
+        self.assertEqual([call.args[0] for call in get.call_args_list], [build.KEV_URL, build.KEV_MIRROR_URL])
+        kev = [it for it in data["items"] if it["source"] == "kev"]
+        self.assertEqual(len(kev), len(codes))
+        self.assertEqual({it["cve"][0] for it in kev}, set(codes))
+        self.assertEqual(set(data["cves"]), set(codes))
+        self.assertTrue(all(not it["scartata"] and "pocs" not in it for it in kev))
+        no_lookup.assert_not_called()
+        hn = {build.hn_item_id(it): it for it in data["items"] if it["source"] == "hackernews"}
+        self.assertEqual(sum(it["source"] == "hackernews" for it in data["items"]), 3)
+        self.assertTrue(hn["100000"]["scartata"])
+        self.assertFalse(hn["200000"]["scartata"])
+        self.assertTrue(hn["300000"]["scartata"])
+        self.assertNotIn("breaking", hn["300000"])
 
 
 if __name__ == "__main__":

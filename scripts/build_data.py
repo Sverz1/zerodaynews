@@ -56,6 +56,36 @@ FEEDS = {
     "rapid7": ("https://www.rapid7.com/blog/rss/", "Rapid7", "R7", "analisi", "rapid7.com"),
 }
 KEV_URL = "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+KEV_MIRROR_URL = "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json"
+KEV_DAYS = 30
+
+def recent_kev(raw, today):
+    records = json.loads(raw)["vulnerabilities"]
+    if not isinstance(records, list) or not records:
+        raise ValueError("Invalid or empty CISA KEV catalog")
+    start = today - datetime.timedelta(days=KEV_DAYS)
+    rows = {}
+    for entry in records:
+        cve = entry["cveID"]
+        date_added = datetime.date.fromisoformat(entry["dateAdded"])
+        if start <= date_added <= today and re.fullmatch(r"CVE-\d{4}-\d{4,}", cve):
+            if cve not in rows or entry["dateAdded"] > rows[cve]["dateAdded"]:
+                rows[cve] = entry
+    return sorted(rows.values(), key=lambda entry: (entry["dateAdded"], entry["cveID"]), reverse=True)
+
+def load_recent_kev(cache_dir, today):
+    if cache_dir:
+        cached_path = os.path.join(cache_dir, "feed_kev.xml")
+        if os.path.exists(cached_path):
+            with open(cached_path, "rb") as cached:
+                return recent_kev(cached.read(), today)
+    for url in (KEV_URL, KEV_MIRROR_URL):
+        try:
+            return recent_kev(fetch(url, timeout=30), today)
+        except (OSError, ValueError, KeyError, TypeError) as exc:
+            print(f"  ! KEV {url}: {exc}", file=sys.stderr)
+    print("  ! KEV non aggiornato: mantengo le schede disponibili nello snapshot precedente.", file=sys.stderr)
+    return []
 
 CATS = [
     ("vulnerabilita", "Vulnerabilità", "i-vuln"),
@@ -740,7 +770,7 @@ def era_scartata(it, cat):
         return False
     if it.get("genre") == "advisory" or ANNOUNCEMENT_RX.search(it["title"]):
         return False
-    if SCARTATA_RX.search(it["title"]):
+    if hn_off_topic(it, cat) or SCARTATA_RX.search(it["title"]):
         return True
     # avvisi ICS molto generici o vecchi: utili ma non in prima pagina
     if it["source"] == "cisa" and cat == "ot":
@@ -1046,8 +1076,24 @@ def link_key(url):
     parts = urllib.parse.urlsplit(url)
     return parts.netloc.lower(), parts.path.rstrip("/"), parts.query
 
+def hn_item_id(item):
+    if item["source"] != "hackernews":
+        return None
+    parts = urllib.parse.urlsplit(item["url"])
+    if parts.hostname != "news.ycombinator.com" or parts.path.rstrip("/") != "/item":
+        return None
+    ids = urllib.parse.parse_qs(parts.query).get("id", [])
+    return ids[0] if len(ids) == 1 and ids[0].isdigit() else None
+
+def hn_off_topic(item, cat):
+    return (item["source"] == "hackernews" and cat == "altro"
+            and re.match(r"^Tell HN\s*:", item["title"], re.I)
+            and not ANNOUNCEMENT_RX.search(item["title"]))
+
 def verify_items(items, cves, skip_poc):
-    repos = {} if skip_poc else fetch_poc_map(sorted(cves))
+    # Le schede KEV sono avvisi per remediation, non input alla ricerca PoC.
+    news_cves = {cve for it in items if it.get("source") != "kev" for cve in it.get("cve", [])}
+    repos = {} if skip_poc or not news_cves else fetch_poc_map(sorted(news_cves))
     urls = set(SITE_LINKS.values())
     urls.update(info["url"] for info in cves.values())
     urls.update(repo["url"] for group in repos.values() for repo in group)
@@ -1070,7 +1116,7 @@ def verify_items(items, cves, skip_poc):
         ids = it.get("cve", [])
         seen = {link_key(it["url"]), *(link_key(NVD + c) for c in ids)}
         candidates = {}
-        for cve in ids:
+        for cve in (ids if it.get("source") != "kev" else []):
             for repo in repos.get(cve, []):
                 if repo["url"] in valid and link_key(repo["url"]) not in seen:
                     candidates.setdefault(repo["url"], (cve, repo))
@@ -1083,7 +1129,7 @@ def verify_items(items, cves, skip_poc):
                          "stars": repo["stars"], "count": len(ordered), "cve": cve}
             for _, r in ordered:
                 seen.add(link_key(r["url"]))
-        elif ids and not skip_poc:
+        elif ids and not skip_poc and it.get("source") != "kev":
             it["poc"] = {"available": False}
             it["pocs"] = []
         # Un link per CVE e tipo, dando precedenza ai riferimenti CNA rispetto alle refs generiche.
@@ -1124,6 +1170,7 @@ def build(cache_dir=None, skip_poc=False):
 
     pool = []
     seen_keys = set()
+    seen_hn = set()
     for it in all_items:
         if not it["dt"]:
             continue
@@ -1141,9 +1188,12 @@ def build(cache_dir=None, skip_poc=False):
             continue
         norm = re.sub(r"[^a-z0-9 ]", "", title.lower())
         key = (it["source"], norm)
-        if key in seen_keys:
+        hn_id = hn_item_id(it)
+        if key in seen_keys or (hn_id and hn_id in seen_hn):
             continue
         seen_keys.add(key)
+        if hn_id:
+            seen_hn.add(hn_id)
         it["_norm"] = norm
         it["_sig"] = " ".join(sorted(set(norm.split())))
         it["cat"] = classify(it)
@@ -1151,7 +1201,7 @@ def build(cache_dir=None, skip_poc=False):
         it["story"] = story_for(it)
         it["low"] = era_scartata(it, it["cat"])
         it["forced"] = bool(FORCED_RX.search(title))
-        if it["forced"]:
+        if it["forced"] and not hn_off_topic(it, it["cat"]):
             it["low"] = False
         it["hot"] = bool(hot_rx.search(title))
         it["breaking"] = bool(breaking_pat.search(title))
@@ -1253,55 +1303,36 @@ def build(cache_dir=None, skip_poc=False):
         it["story"] = None
         scartate.append(it)
 
-    # KEV recenti (dati reali)
-    kev_raw = b""
-    if cache_dir:
-        p = os.path.join(cache_dir, "feed_kev.xml")
-        if os.path.exists(p):
-            kev_raw = open(p, "rb").read()
-    if not kev_raw:
-        try:
-            kev_raw = fetch(KEV_URL, timeout=30)
-        except Exception as e:
-            print("  ! KEV:", e, file=sys.stderr)
+    # Tutti gli avvisi ufficiali della finestra, anche se pubblicati in blocco.
     kev_items = []
-    if kev_raw:
-        try:
-            kde = json.loads(kev_raw)
-            vulns = kde.get("vulnerabilities", [])
-            start = (NOW.date() - datetime.timedelta(days=30)).isoformat()
-            recent = [v for v in vulns if v.get("dateAdded", "") >= start]
-            recent.sort(key=lambda v: v.get("dateAdded", ""), reverse=True)
-            for v in recent[:8]:
-                cve = v.get("cveID", "")
-                title = f"CISA KEV: {v.get('vendorProject','')} {v.get('product','')} - {cve}"
-                dt = datetime.datetime.fromisoformat(v.get("dateAdded", "2026-12-01") + "T12:00:00+00:00")
-                due = v.get("dueDate", "")
-                why = (f"{cve} è stata aggiunta al catalogo KEV il {v.get('dateAdded','')}: sfruttamento attivo "
-                       f"confermato su {v.get('vendorProject','')} {v.get('product','')}. "
-                       + ("Ransomware noto. " if v.get("knownRansomwareCampaignUse") == "Known" else "")
-                       + f"Patch obbligatoria entro il {due}. {v.get('shortDescription','')[:170]}")
-                why = re.sub(r"\s+", " ", why).strip()
-                why_en = (f"{cve} was added to the KEV catalog on {v.get('dateAdded','')}: active exploitation "
-                          f"confirmed on {v.get('vendorProject','')} {v.get('product','')}. "
-                          + ("Known ransomware use. " if v.get("knownRansomwareCampaignUse") == "Known" else "")
-                          + f"Mandatory patch due {due}. {v.get('shortDescription','')[:170]}")
-                why_en = re.sub(r"\s+", " ", why_en).strip()
-                kev_items.append({
-                    "source": "kev", "title": title,
-                    "url": f"https://nvd.nist.gov/vuln/detail/{cve}",
-                    "dt": dt, "desc": v.get("shortDescription", ""),
-                    "cat": "vulnerabilita", "genre": "advisory", "story": None,
-                    "scartata": False, "hot": False, "low": False, "breaking": False,
-                    "why_override": why,
-                    "why_override_en": why_en,
-                    "refs": [
-                        {"label": "CISA KEV", "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"},
-                    ],
-                    "cve": [cve],
-                })
-        except Exception as e:
-            print("  ! KEV parse:", e, file=sys.stderr)
+    for v in load_recent_kev(cache_dir, NOW.date()):
+        cve = v.get("cveID", "")
+        title = f"CISA KEV: {v.get('vendorProject','')} {v.get('product','')} - {cve}"
+        dt = datetime.datetime.fromisoformat(v.get("dateAdded", "2026-12-01") + "T12:00:00+00:00")
+        due = v.get("dueDate", "")
+        why = (f"{cve} è stata aggiunta al catalogo KEV il {v.get('dateAdded','')}: sfruttamento attivo "
+               f"confermato su {v.get('vendorProject','')} {v.get('product','')}. "
+               + ("Ransomware noto. " if v.get("knownRansomwareCampaignUse") == "Known" else "")
+               + f"Patch obbligatoria entro il {due}. {v.get('shortDescription','')[:170]}")
+        why = re.sub(r"\s+", " ", why).strip()
+        why_en = (f"{cve} was added to the KEV catalog on {v.get('dateAdded','')}: active exploitation "
+                  f"confirmed on {v.get('vendorProject','')} {v.get('product','')}. "
+                  + ("Known ransomware use. " if v.get("knownRansomwareCampaignUse") == "Known" else "")
+                  + f"Mandatory patch due {due}. {v.get('shortDescription','')[:170]}")
+        why_en = re.sub(r"\s+", " ", why_en).strip()
+        kev_items.append({
+            "source": "kev", "title": title,
+            "url": f"https://nvd.nist.gov/vuln/detail/{cve}",
+            "dt": dt, "desc": v.get("shortDescription", ""),
+            "cat": "vulnerabilita", "genre": "advisory", "story": None,
+            "scartata": False, "hot": False, "low": False, "breaking": False,
+            "why_override": why,
+            "why_override_en": why_en,
+            "refs": [
+                {"label": "CISA KEV", "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"},
+            ],
+            "cve": [cve],
+        })
 
     # Output
     items_out = []
@@ -1396,6 +1427,7 @@ def build(cache_dir=None, skip_poc=False):
         except (OSError, ValueError, IndexError):
             old = {"items": []}
         ids = {it["id"] for it in items_out}
+        hn_ids = {value for it in items_out if (value := hn_item_id(it))}
         cutoff = (NOW.date() - datetime.timedelta(days=ARCHIVE_DAYS)).isoformat()
         # Conserva lo snapshot precedente: se un feed fallisce o risponde
         # parzialmente non perdiamo notizie, advisory o annunci già raccolti.
@@ -1405,8 +1437,18 @@ def build(cache_dir=None, skip_poc=False):
                 continue
             if it["source"] not in FEEDS and it["source"] != "kev":
                 continue
+            hn_id = hn_item_id(it)
+            if hn_id and hn_id in hn_ids:
+                continue
+            if hn_id:
+                hn_ids.add(hn_id)
             kept = dict(it)
-            for key in ("poc", "severity", "cvss", "fixes"):
+            if hn_off_topic(kept, kept["cat"]):
+                kept.update(scartata=True, story=None, hot=False)
+                kept.pop("breaking", None)
+                kept.pop("note", None)
+                kept.pop("note_en", None)
+            for key in ("poc", "pocs", "severity", "cvss", "fixes"):
                 kept.pop(key, None)
             items_out.append(kept)
             archived += 1
