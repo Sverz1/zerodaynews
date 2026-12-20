@@ -591,3 +591,127 @@ textarea { min-height:28dvh }
   pointer-events:none;
 }
 .it .when > button.toggle[data-do="expand"]:hover::after { opacity:1 }
+
+/* Settings: flat rows and deliberate grouping, without changing dialog behavior. */
+#panel:has(> .panel-body > .content > .settings) {
+  --settings-gutter:clamp(16px,5vw,28px);
+  width:min(94vw,480px);
+  border-radius:var(--radius);
+}
+#panel:has(> .panel-body > .content > .settings) .panel-title {
+  padding:10px var(--settings-gutter);
+}
+#panel:has(> .panel-body > .content > .settings) .panel-title h2 {
+  font-size:1.16rem;
+  font-weight:550;
+  letter-spacing:-.015em;
+}
+#panel:has(> .panel-body > .content > .settings) .panel-title > button[data-do="close"] {
+  width:44px;
+  height:44px;
+  color:var(--meta);
+  border-color:transparent;
+  background:transparent;
+}
+#panel:has(> .panel-body > .content > .settings) .panel-title > button[data-do="close"]:hover {
+  color:var(--ink);
+  border-color:transparent;
+  background:transparent;
+}
+#panel > .panel-body > .content:has(> .settings) {
+  padding:8px var(--settings-gutter) 18px;
+  scroll-padding-block:10px;
+}
+#panel .settings { gap:0 }
+#panel .settings > label {
+  min-height:46px;
+  min-width:0;
+  justify-content:space-between;
+  align-items:center;
+  gap:14px;
+  padding:6px 6px 6px 0;
+  border-radius:0;
+  color:var(--body);
+}
+#panel .settings > label:has(> input[type="checkbox"][data-setting]) {
+  flex-direction:row-reverse;
+  flex-wrap:nowrap;
+  cursor:pointer;
+}
+#panel .settings > label:has(> input[type="checkbox"][data-setting]):hover { color:var(--ink) }
+#panel .settings > label > input[type="checkbox"][data-setting] {
+  width:18px;
+  height:18px;
+  flex:none;
+  margin:0 10px 0 0;
+  accent-color:var(--ink);
+  cursor:pointer;
+}
+#panel .settings > label:has(> #lingua) {
+  margin-bottom:5px;
+  padding-block:4px 9px;
+  border-bottom:1px solid var(--line);
+}
+#panel .settings #lingua {
+  min-height:44px;
+  max-width:60%;
+  padding:6px 8px;
+  border:1px solid transparent;
+  background:transparent;
+  color:var(--ink);
+  text-align:right;
+}
+#panel .settings #lingua:hover {
+  background:transparent;
+  text-decoration:underline;
+  text-underline-offset:.28em;
+}
+#panel .settings > button:is([data-do="saveFilters"],[data-do="deleteFilters"],[data-do="seen"],[data-do="reset"],[data-do="how"]) {
+  position:relative;
+  min-height:44px;
+  padding:6px 10px;
+  margin-inline:-10px;
+  border:1px solid transparent;
+  border-radius:var(--radius);
+  background:transparent;
+  color:var(--body);
+  text-decoration:none;
+  text-underline-offset:.28em;
+  text-decoration-thickness:1px;
+  line-height:1.35;
+}
+#panel .settings > button:is([data-do="saveFilters"],[data-do="deleteFilters"],[data-do="seen"],[data-do="reset"],[data-do="how"]):hover {
+  border-color:transparent;
+  color:var(--ink);
+  text-decoration-line:underline;
+}
+#panel .settings > button:is([data-do="seen"],[data-do="how"]) {
+  margin-top:5px;
+}
+#panel .settings > button:is([data-do="seen"],[data-do="how"])::before {
+  content:"";
+  position:absolute;
+  inset:-3px 9px auto;
+  border-top:1px solid var(--line);
+  pointer-events:none;
+}
+#panel .settings > button[data-do="reset"],
+#panel .settings > button[data-do="how"] {
+  color:var(--meta);
+}
+#panel .settings > small {
+  margin-top:8px;
+  color:var(--meta);
+  font-size:.8rem;
+}
+#panel:has(> .panel-body > .content > .settings) .panel-title > button[data-do="close"]:focus-visible,
+#panel .settings :is(button,input,select):focus-visible {
+  outline:2px solid var(--low);
+  outline-offset:2px;
+}
+@media (prefers-reduced-motion: reduce) {
+  #panel .settings :is(button,input,select),
+  #panel:has(> .panel-body > .content > .settings) .panel-title > button[data-do="close"] {
+    transition:none;
+  }
+}
