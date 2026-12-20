@@ -499,7 +499,7 @@ textarea { min-height:28dvh }
 @media (prefers-reduced-motion: reduce) {
   .it,#aside { --quiet-control-motion:0s }
 }
-.it .codes button.cve-code[data-do="cve"] {
+.it .codes :is(button.cve-code[data-do="cve"],a.cve-code[data-official-nvd]) {
   --quiet-control-color:var(--sev,var(--meta));
   --quiet-control-size:1rem;
 }
@@ -508,7 +508,7 @@ textarea { min-height:28dvh }
   .it .actions > button[data-do="read"] + a.ext,
   .it .actions .related > button:is([data-do="fix"],[data-do="defense"]),
   .it .when > button.toggle[data-do="expand"],
-  .it .codes button.cve-code[data-do="cve"],
+  .it .codes :is(button.cve-code[data-do="cve"],a.cve-code[data-official-nvd]),
   .it .inside .remedy > a.official,
   #aside .quick button[data-do="toggle"][data-key="scartate"],
   #aside details[data-group="extra"] > .extra > button[data-do="toggle"]:is([data-key="hot"],[data-key="breaking"],[data-key="unread"]),
@@ -539,7 +539,7 @@ textarea { min-height:28dvh }
   .it .actions > button[data-do="read"] + a.ext,
   .it .actions .related > button:is([data-do="fix"],[data-do="defense"]),
   .it .when > button.toggle[data-do="expand"],
-  .it .codes button.cve-code[data-do="cve"],
+  .it .codes :is(button.cve-code[data-do="cve"],a.cve-code[data-official-nvd]),
   .it .inside .remedy > a.official,
   #aside .quick button[data-do="toggle"][data-key="scartate"],
   #aside details[data-group="extra"] > .extra > button[data-do="toggle"]:is([data-key="hot"],[data-key="breaking"],[data-key="unread"]),
@@ -555,7 +555,7 @@ textarea { min-height:28dvh }
   .it .actions > button[data-do="read"] + a.ext,
   .it .actions .related > button:is([data-do="fix"],[data-do="defense"]),
   .it .when > button.toggle[data-do="expand"],
-  .it .codes button.cve-code[data-do="cve"],
+  .it .codes :is(button.cve-code[data-do="cve"],a.cve-code[data-official-nvd]),
   .it .inside .remedy > a.official,
   #aside .quick button[data-do="toggle"][data-key="scartate"],
   #aside details[data-group="extra"] > .extra > button[data-do="toggle"]:is([data-key="hot"],[data-key="breaking"],[data-key="unread"]),
@@ -714,4 +714,85 @@ textarea { min-height:28dvh }
   #panel:has(> .panel-body > .content > .settings) .panel-title > button[data-do="close"] {
     transition:none;
   }
+}
+
+/* Inline editor for the two defensive reading actions. */
+.it .inside > .defensive-prompt {
+  --prompt-accent:var(--ink);
+  margin:12px 0 0;
+  padding:10px 0 0;
+  border-top:1px solid var(--line);
+  min-width:0;
+}
+.it .inside > .defensive-prompt[data-prompt-tone="defense"] { --prompt-accent:var(--low) }
+.it .defensive-prompt:focus { outline:none }
+.it .defensive-prompt .prompt-head {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:4px 16px;
+}
+.it .defensive-prompt h3 {
+  color:var(--prompt-accent);
+  font-size:.96rem;
+  font-weight:550;
+  padding-inline:4px;
+}
+.it .defensive-prompt .prompt-buttons { display:flex; gap:4px }
+.it .defensive-prompt :is(.prompt-edit,.prompt-copy) {
+  min-width:44px;
+  min-height:44px;
+  padding:6px 10px;
+  border:1px solid transparent;
+  border-radius:var(--radius);
+  background:transparent;
+  color:var(--body);
+  text-underline-offset:.28em;
+  text-decoration-thickness:1px;
+  font-size:.875rem;
+}
+.it .defensive-prompt :is(.prompt-edit,.prompt-copy):enabled:hover {
+  background:transparent;
+  color:var(--ink);
+  text-decoration:underline;
+}
+.it .defensive-prompt :is(.prompt-edit,.prompt-copy):disabled { opacity:.5 }
+.it .defensive-prompt .prompt-preview {
+  color:var(--body);
+  margin:2px 0 0;
+  padding-inline-start:1.35rem;
+  font-size:.875rem;
+  line-height:1.5;
+}
+.it .defensive-prompt .prompt-preview li { padding-inline-start:1px }
+.it .defensive-prompt .prompt-preview li + li { margin-top:4px }
+.it .defensive-prompt .prompt-preview li::marker { color:var(--meta) }
+.it .defensive-prompt .prompt-editor {
+  display:block;
+  width:100%;
+  min-height:108px;
+  resize:vertical;
+  margin:4px 0 0;
+  padding:9px 10px;
+  border:1px solid var(--border);
+  border-radius:var(--radius);
+  background:var(--bg);
+  color:var(--body);
+  font-size:.9rem;
+  line-height:1.5;
+}
+.it .defensive-prompt :is(.prompt-edit,.prompt-copy,.prompt-editor):focus-visible {
+  outline:2px solid var(--low);
+  outline-offset:2px;
+}
+.it .defensive-prompt .prompt-status {
+  min-height:1.3em;
+  margin-top:5px;
+  padding-inline:4px;
+  color:var(--meta);
+}
+@media (prefers-reduced-motion: reduce) {
+  .it .inside > .defensive-prompt,
+  .it .defensive-prompt :is(.prompt-edit,.prompt-copy) { transition:none }
 }
