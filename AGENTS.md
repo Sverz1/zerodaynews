@@ -20,7 +20,7 @@ Queste regole valgono per le modifiche alla UI. Prima di cambiare aspetto o comp
 ## CVE, timeline e movimento
 
 - Sulla scheda mostrare una CVE primaria secondo i dati di severità disponibili, più **+N** per le altre. Non inferire score mancanti, esposizione o compromissione. Espandere le altre CVE in riga, andando a capo se necessario, senza popup, overflow laterale o spostamenti di fonte e comandi. Mantenere i riferimenti NIST/NVD disponibili.
-- La timeline parte compatta, con **More days** subito dopo l’ultima tacca. Il clic avvicina e assottiglia le tacche mostrando più giorni nello stesso spazio; non aggiungere giorni privi di dati verificati. La timeline non intercetta lo scroll del feed fuori dalla propria area.
+- Su desktop la timeline occupa tutta l’altezza disponibile, fino in fondo alla finestra. Mostrare **More days** subito dopo l’ultima tacca. Il clic avvicina e assottiglia le tacche mostrando più giorni nella stessa barra; non aggiungere giorni privi di dati verificati. La timeline non intercetta lo scroll del feed fuori dalla propria area.
 - Usare transizioni brevi e prevedibili. Rispettare `prefers-reduced-motion`, focus visibile e bersagli touch da 44 px. Animare il feedback, non far saltare il layout.
 
 ## Prima di consegnare
