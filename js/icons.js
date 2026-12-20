@@ -6,15 +6,29 @@ document.body.insertAdjacentHTML('afterbegin', `<svg width="0" height="0" aria-h
   <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
   <symbol id="i-link" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></symbol>
   <symbol id="i-story" viewBox="0 0 24 24"><path d="m2 7 10-5 10 5-10 5ZM2 12l10 5 10-5M2 17l10 5 10-5"/></symbol>
+  <symbol id="i-share-nodes" viewBox="0 0 24 24"><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="5" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="m8.2 10.7 7.6-4.4m-7.6 7 7.6 4.4"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></symbol>
+  <symbol id="i-breach-identify" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.8"/><path d="m15.4 15.4 4.7 4.7M7.4 10.1a3.1 3.1 0 1 1 6.2 0c0 1.3-.2 2.3-.6 3.3m-4.1.1c.3-.8.5-2 .5-3.1a1.1 1.1 0 1 1 2.2 0c0 1.5-.3 2.9-.8 4"/></symbol>
+  <symbol id="i-recovery" viewBox="0 0 24 24"><path d="M3 11a9 9 0 1 1 2.3 6M3 6v5h5m4-4v5l3 2"/></symbol>
+  <symbol id="i-terminal-outline" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m7 9 3 3-3 3m6 0h4"/></symbol>
   <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7.5 3V7M16.5 3V7M3 10H21"/></symbol>
+  <symbol id="i-archive-outline" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="5" rx="1"/><path d="M5 9v9a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V9m-9 4h4"/></symbol>
+  <symbol id="i-breaking-outline" viewBox="0 0 24 24"><circle cx="12" cy="12" r="2"/><path d="M7.8 7.8a6 6 0 0 0 0 8.4m8.4-8.4a6 6 0 0 1 0 8.4M5 5a10 10 0 0 0 0 14M19 5a10 10 0 0 1 0 14"/></symbol>
+  <symbol id="i-calendar-outline" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18m-14 4h2m4 0h2m-8 3h2"/></symbol>
   <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"/></symbol>
   <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5"/><path d="M12 2V4M12 20V22M2 12H4M20 12H22M4.93 4.93l1.42 1.42M17.65 17.65l1.42 1.42M4.93 19.07l1.42-1.42M17.65 6.35l1.42-1.42"/></symbol>
   <symbol id="i-ricerca" viewBox="0 0 24 24"><path d="M10 2v7.53a2 2 0 0 1-.21.9L4.72 20.55A1 1 0 0 0 5.62 22h12.76a1 1 0 0 0 .9-1.45l-5.07-10.12a2 2 0 0 1-.21-.9V2"/><path d="M8.5 2h7"/><path d="M7 16h10"/></symbol>
   <symbol id="i-difesa" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-story-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></symbol>
+  <symbol id="i-reproduce-preview-emblem" viewBox="0 0 24 24"><path d="M11 19c-4-1.6-7-4.1-7-8V6l6-3 5 2m-5 14 2 1m1-8 7-7 2-1-1 3-7 7m-2-3 4 4m-2-2-3 3"/></symbol>
+  <symbol id="i-poc-preview-emblem" viewBox="0 0 15 18"><path d="M9.6.7 2.3 10h4l-1.6 7.3 8-10h-4L9.6.7Z"/></symbol>
+  <symbol id="i-red-preview-emblem" viewBox="0 0 24 24"><path d="m7.5 13.5 9.5-9.5 4-1-1 4-9.5 9.5Z"/><path fill="none" d="m9.5 14.5 8-8M5.5 12.5l6 6m-4-3-4 4 1 1 4-4"/></symbol>
   <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M17.5 19a4.5 4.5 0 0 0 .5-8.97A7 7 0 0 0 5.06 9.6 5.5 5.5 0 0 0 6.5 19z"/></symbol>
   <symbol id="i-identita" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="m11 12 8-8M16 7l3 3M18 5l2 2"/></symbol>
   <symbol id="i-policy" viewBox="0 0 24 24"><path d="M12 3v18M7 21h10"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1z"/><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1z"/></symbol>
   <symbol id="i-feed" viewBox="0 0 24 24"><path d="M1 5h4m2 0h16M1 12h4m2 0h16M1 19h4m2 0h16"/></symbol>
+  <symbol id="i-funnel" viewBox="0 0 24 24"><path d="M3 5h18l-7 8v5l-4 2v-7L3 5Z"/></symbol>
+  <symbol id="i-broom" viewBox="0 0 24 24"><path d="m14 10 5-7m-9 6 6 4-2.5 5.5C11 21 6 21 3 20c1.6-2.5 1.6-4.5 2.8-6.7L10 9Zm-.5 6-2 4m5-2-1.6 3"/></symbol>
   <symbol id="i-filtri" viewBox="0 0 24 24"><path d="M1 6h12m6 0h4M1 18h6m6 0h10"/><circle cx="16" cy="6" r="3"/><circle cx="10" cy="18" r="3"/></symbol>
   <symbol id="i-vulnerabilita" viewBox="0 0 24 24"><ellipse cx="12" cy="13" rx="7" ry="8"/><path d="M9 5 7 2m8 3 2-3M5 10 2 7V6m3 8H1m5 3-3 3v1m16-11 3-3V6m-3 8h4m-5 3 3 3v1"/></symbol>
   <symbol id="i-malware" viewBox="0 0 24 24"><path d="M2.5 21V11a9.5 9.5 0 0 1 19 0v10q0 2-2 1l-2.7-2-2.4 2-2.4-2-2.4 2-2.4-2-2.7 2q-2 1-2-1Z"/><circle cx="8.5" cy="11" r="1.25"/><circle cx="15.5" cy="11" r="1.25"/></symbol>
@@ -32,3 +46,4 @@ document.body.insertAdjacentHTML('afterbegin', `<svg width="0" height="0" aria-h
   <symbol id="i-ambiente" viewBox="0 0 24 24"><path d="M5 19C0 7 11 6 20 2q4 19-15 17zm-3 3L15 10"/></symbol>
   <symbol id="i-sport" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10.5"/><path d="M2 12h20M12 2v20M5 5q7 7 0 14M19 5q-7 7 0 14"/></symbol>
 </svg>`);
+

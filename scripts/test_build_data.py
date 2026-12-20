@@ -7,6 +7,15 @@ from unittest.mock import patch
 import build_data as build
 
 
+class SourceTests(unittest.TestCase):
+    def test_offensive_sources_registered(self):
+        for source in ("exploitdb", "fulldisclosure", "osssec", "watchtowr",
+                       "projectdiscovery", "offsec", "hackthebox", "metasploit"):
+            self.assertIn(source, build.FEEDS)
+            self.assertTrue(build.FEEDS[source][0].startswith("https://"))
+            self.assertIn(source, build.BADGE)
+
+
 class LinkTests(unittest.TestCase):
     def test_http_policy(self):
         for code in (200, 206, 301, 308, 401, 403, 405, 429):

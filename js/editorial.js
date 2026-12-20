@@ -35,3 +35,4 @@ window.newsReview = (() => {
     return { urgent: urgent && review, target, reported: !!reported, observed: item.source === 'kev' || !!review?.observed };
   };
 })();
+

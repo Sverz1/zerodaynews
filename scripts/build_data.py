@@ -6,7 +6,7 @@ Uso:
     python3 scripts/build_data.py --cache /tmp       # usa i feed già scaricati in /tmp/feed_*.xml
 """
 from __future__ import annotations
-import argparse, datetime, email.utils, glob, hashlib, html, json, os, re, sys, time
+import argparse, datetime, email.utils, glob, gzip, hashlib, html, json, os, re, sys, time
 import http.client, ipaddress, socket, urllib.error, urllib.request, urllib.parse
 from collections import Counter
 import xml.etree.ElementTree as ET
@@ -31,6 +31,14 @@ FEEDS = {
     "certagid": ("https://cert-agid.gov.it/feed/", "CERT-AGID", "AGID", "advisory", "cert-agid.gov.it"),
     "cisa": ("https://www.cisa.gov/cybersecurity-advisories/all.xml", "CISA", "CISA", "advisory", "cisa.gov"),
     "portswiggerresearch": ("https://portswigger.net/research/rss", "PortSwigger Research", "PWR", "ricerca", "portswigger.net"),
+    "exploitdb": ("https://www.exploit-db.com/rss.xml", "Exploit-DB", "EDB", "strumenti", "exploit-db.com"),
+    "fulldisclosure": ("https://seclists.org/rss/fulldisclosure.rss", "Full Disclosure", "FD", "ricerca", "seclists.org"),
+    "osssec": ("https://seclists.org/rss/oss-sec.rss", "oss-sec", "OSS", "ricerca", "seclists.org"),
+    "watchtowr": ("https://labs.watchtowr.com/rss/", "watchTowr Labs", "WT", "ricerca", "labs.watchtowr.com"),
+    "projectdiscovery": ("https://blog.projectdiscovery.io/rss/", "ProjectDiscovery", "PD", "strumenti", "projectdiscovery.io"),
+    "offsec": ("https://www.offsec.com/feed/", "OffSec", "OFF", "ricerca", "offsec.com"),
+    "hackthebox": ("https://www.hackthebox.com/blog/rss.xml", "Hack The Box", "HTB", "ricerca", "hackthebox.com"),
+    "metasploit": ("https://github.com/rapid7/metasploit-framework/releases.atom", "Metasploit", "MSF", "strumenti", "github.com"),
     "projectzero": ("https://googleprojectzero.blogspot.com/feeds/posts/default", "Google Project Zero", "P0", "ricerca", "projectzero.google"),
     "trailofbits": ("https://blog.trailofbits.com/feed/", "Trail of Bits", "TOB", "ricerca", "blog.trailofbits.com"),
     "unit42": ("https://unit42.paloaltonetworks.com/feed/", "Unit 42", "U42", "threatintel", "unit42.paloaltonetworks.com"),
@@ -238,7 +246,9 @@ FORCED_RX = re.compile("|".join(FORCED_TITLES), re.I)
 STORY_PRIORITY = ["theregister", "thn", "unit42", "bleeping_gnews", "securityweek_gnews",
                   "darkreading", "record", "cyberscoop", "cisa", "certagid", "cybersecurity360",
                   "krebsonsecurity", "helpnet", "cloudflareblog", "githubsecurity", "sansisc",
-                  "projectzero", "trailofbits", "portswiggerresearch", "sentinellabs",
+                  "projectzero", "trailofbits", "portswiggerresearch", "watchtowr",
+                  "exploitdb", "fulldisclosure", "osssec", "projectdiscovery", "offsec",
+                  "hackthebox", "metasploit", "sentinellabs",
                   "thedfirreport", "hackernews", "securityaffairs", "infosecuritymag",
                   "wired", "hackread", "thecyberexpress", "welivesecurity", "securelist",
                   "malwarebytes", "agendadigitale", "talos", "google_online_security",
@@ -475,6 +485,8 @@ BADGE = {
     "thecyberexpress": "TCE", "welivesecurity": "WLS", "securelist": "KL", "malwarebytes": "MB",
     "agendadigitale": "AD", "talos": "TALOS", "google_online_security": "GSB",
     "microsoft_security": "MSRC", "cisanews": "CISA", "rapid7": "R7",
+    "exploitdb": "EDB", "fulldisclosure": "FD", "osssec": "OSS", "watchtowr": "WT",
+    "projectdiscovery": "PD", "offsec": "OFF", "hackthebox": "HTB", "metasploit": "MSF",
 }
 
 
@@ -597,9 +609,12 @@ def clean_summary(s):
     return s
 
 def fetch(url, timeout=25):
-    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml, application/json, */*"})
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml, application/json, */*", "Accept-Encoding": "gzip"})
     with urllib.request.urlopen(req, timeout=timeout) as response:
-        return response.read()
+        data = response.read()
+        if data[:2] == b"\x1f\x8b":
+            data = gzip.decompress(data)
+        return data
 
 def load_feeds(cache_dir=None):
     raw = {}
@@ -681,7 +696,7 @@ def classify(it):
            r"lantronix|dps telecom|crebri|tenda|tozed|tycon|offis|netis|imaris|lpd-max|"
            r"inductive automation|powerlogic|modicon|pacedrive|scalance|tecnomatix|polarion"):
         return "ot"
-    if has(r"defen[cs]e|defenders only|titanium|zero-day hunting|\bpqc\b|post-quantum|"
+    if has(r"defen[cs]e|defenders only|blue team|purple team|investigation|titanium|zero-day hunting|\bpqc\b|post-quantum|"
            r"mitigation|playbook|bug bounty|security-audit|open-source security|hardening script|"
            r"secure your repository|gh secure|programmable flow protection|risk of consumer"):
         return "difesa"
@@ -701,11 +716,18 @@ def classify(it):
            r"targets? |targeting|phishing kit|malicious|supply chain attack|"
            r"crime|arrested|takedown|dismantle|disrupted"):
         return "malware"
+    if it["source"] in ("exploitdb", "fulldisclosure", "osssec", "watchtowr",
+                        "projectdiscovery", "offsec", "hackthebox", "metasploit") and has(
+           r"cve-|vulnerab|flaw|exploit|poc|\brce\b|remote code|code execution|"
+           r"ssrf|sql injection|traversal|overflow|bypass|xss|csrf|deserial|"
+           r"memory leak|use.after.free|out.of.bounds|privilege|arbitrary|"
+           r"authentication|authorization|request forgery|injection"):
+        return "vulnerabilita"
     if has(r"oauth|\bsso\b|keycloak|password|passkey|\bmfa\b|2fa|two-factor|identity|"
            r"autofill|credential|account hijack|session hijack|\bsaml\b|\boidc\b|"
            r"email authentication|spoof \d+ brands|spoof over 100 brands"):
         return "identita"
-    if has(r"cve-|vulnerab|zero-day|0-day|flaw|\brce\b|remote code|privilege escalation|"
+    if has(r"cve-|vulnerab|zero-day|0-day|flaw|\brce\b|remote code|execute code|executes code|privilege escalation|"
            r"authentication bypass|bypass|injection|overflow|xss|csrf|exploit|patch|"
            r"critical bug|advisory|actively exploited|security update|unpatched|"
            r"root across|sandbox escape|bug alarms|bugs|out-of-band|kev|catalog|"
@@ -748,16 +770,22 @@ def classify(it):
         "welivesecurity": "malware", "securelist": "malware", "malwarebytes": "malware",
         "agendadigitale": "difesa", "talos": "malware", "google_online_security": "ricerca",
         "microsoft_security": "ricerca", "cisanews": "policy", "rapid7": "vulnerabilita",
+        "exploitdb": "vulnerabilita", "fulldisclosure": "vulnerabilita", "osssec": "vulnerabilita",
+        "watchtowr": "vulnerabilita", "projectdiscovery": "ricerca", "offsec": "ricerca",
+        "hackthebox": "ricerca", "metasploit": "ricerca",
     }
     return fallback.get(it["source"], "altro")
 
 def genre_for(it, cat):
     src_genre = FEEDS[it["source"]][3]
     title = it["title"].lower()
-    if it["source"] in ("githubsecurity", "portswiggerresearch", "trailofbits", "cloudflareblog", "projectzero"):
-        if re.search(r"tool|open.sourc|open source|release|scanner|invader|playbook|gh secure|security-audit|framework|extensions?|hardening|skill", title):
+    if it["source"] in ("githubsecurity", "portswiggerresearch", "trailofbits", "cloudflareblog", "projectzero",
+                        "exploitdb", "fulldisclosure", "osssec", "watchtowr", "projectdiscovery",
+                        "offsec", "hackthebox", "metasploit"):
+        if re.search(r"tool|open.sourc|open source|release|scanner|invader|playbook|gh secure|security-audit|framework|extensions?|hardening|skill|exploit|poc|payload|fuzzer", title):
             return "strumenti"
-        if it["source"] in ("githubsecurity", "portswiggerresearch", "trailofbits", "projectzero"):
+        if it["source"] in ("githubsecurity", "portswiggerresearch", "trailofbits", "projectzero",
+                            "fulldisclosure", "osssec", "watchtowr", "offsec", "hackthebox"):
             return "ricerca"
     if src_genre == "media" and cat == "ricerca":
         return "ricerca"
@@ -1250,7 +1278,8 @@ def build(cache_dir=None, skip_poc=False):
     # forza almeno un paio di voci dalle fonti appena aggiunte
     new_sources = ["securityaffairs", "hackread", "wired", "infosecuritymag", "thecyberexpress",
                    "welivesecurity", "securelist", "malwarebytes", "agendadigitale", "talos",
-                   "microsoft_security", "cisanews", "rapid7"]
+                   "microsoft_security", "cisanews", "rapid7", "exploitdb", "fulldisclosure",
+                   "osssec", "watchtowr", "projectdiscovery", "offsec", "hackthebox", "metasploit"]
     for src in new_sources:
         fresh = [it for it in uniq if it["source"] == src and not it["low"]]
         fresh.sort(key=lambda x: -x["dt"].timestamp())
