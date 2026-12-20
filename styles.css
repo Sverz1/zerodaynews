@@ -146,11 +146,57 @@ button:enabled:active,summary:active,.order select:active,.actions a:active,.bot
 [data-do=all],#aside summary,#aside [data-do=calendar],.bottom [data-do=settings] { min-height:34px; padding-inline:10px; margin-inline:-10px }
 #aside details { margin:0 0 4px }
 #aside .genre-facet { position:relative; --genre-clear-space:5.5rem }
-#aside .genre-facet > details > summary { margin-inline-end:var(--genre-clear-space); min-height:44px }
-#aside .genre-facet > button { position:absolute; inset-block-start:0; inset-inline-end:0; min-height:44px; padding-inline:10px; font-size:.8125rem; border:1px solid transparent; background:transparent }
+#aside .genre-facet:has(> button[data-do="clear"]) > details > summary { padding-inline-end:var(--genre-clear-space) }
+#aside .genre-facet > details > summary { min-height:44px; cursor:pointer }
+#aside .genre-facet:has(> button:is(:hover,:focus-visible)) > details > summary { background:var(--hover); color:var(--ink) }
+#aside .genre-facet > button { position:absolute; z-index:1; inset-block-start:0; inset-inline-end:-10px; min-height:44px; padding-inline:10px; font-size:.8125rem; border:1px solid transparent; background:transparent }
 #aside .genre-facet > button:hover { text-decoration-line:underline; text-underline-offset:.28em }
-#aside .genre-facet > button:focus-visible { outline-offset:2px }
+#aside .genre-facet > button:focus-visible { outline-offset:-2px }
 summary { display:flex; align-items:center; gap:8px; list-style:none; color:var(--ink); min-height:36px }
+#aside .period-calendar-toggle { display:flex; width:100%; min-height:44px; padding-inline:8px; justify-content:flex-start; text-align:left }
+#aside .period-calendar-toggle .ic:last-child { margin-inline-start:auto; width:14px; transform:rotate(-90deg); transition:transform .19s ease }
+#aside .period-calendar-toggle[aria-expanded="true"] .ic:last-child { transform:none }
+#aside .period-calendar { display:grid; grid-template-rows:0fr; transition:grid-template-rows .2s cubic-bezier(.25,.65,.3,1) }
+#aside .period-calendar:not([inert]) { grid-template-rows:1fr }
+#aside .period-calendar > div { min-height:0; overflow:hidden }
+#aside .period-calendar [data-month] { padding-block:5px 8px; border-block-start:1px solid var(--line) }
+#aside .period-month { display:grid; grid-template-columns:32px minmax(0,1fr) 32px; align-items:center }
+#aside .period-month [data-month-label] { text-align:center; font-size:.8rem; color:var(--ink) }
+#aside .period-month button { width:100%; min-height:32px }
+#aside .period-month button:first-child .ic { transform:rotate(90deg) }
+#aside .period-month button:last-child .ic { transform:rotate(-90deg) }
+#aside .period-calendar table { width:100%; table-layout:fixed; border-spacing:0; text-align:center; font-size:.78rem }
+#aside .period-calendar th { font-weight:400; color:var(--meta); padding-block:3px }
+#aside .period-calendar td { padding:0 }
+#aside .period-calendar td button { width:100%; min-height:32px; font-variant-numeric:tabular-nums }
+#aside .period-calendar button:focus-visible { outline-offset:-2px }
+#aside .period-calendar button:disabled { opacity:.35 }
+#aside .period-calendar button[aria-current="date"] { text-decoration:underline; text-underline-offset:.2em }
+#aside .period-calendar button[aria-pressed="true"] { color:var(--ink); background:var(--active); font-weight:600 }
+#aside .source-facet { margin-block-end:4px }
+#aside .source-facet-row { display:flex; align-items:center; min-block-size:44px }
+#aside .source-facet-row .source-search { flex:1; display:block; min-inline-size:0; cursor:text }
+#aside .source-facet-row > button { flex:none; white-space:nowrap }
+#aside .source-facet-row [data-do="sourceChoices"] { min-inline-size:24px }
+#aside .source-facet-row [data-do="sort"] { min-inline-size:32px }
+#aside .source-facet-row input { appearance:none; display:block; width:100%; min-height:44px; margin:0; padding:0; border:0; border-radius:0; background:transparent; color:var(--ink); caret-color:currentColor; font:inherit; font-size:.8125rem; cursor:text }
+#aside .source-search[data-pointer-focus] input:focus { outline:none }
+#aside .source-facet-row input::placeholder { color:var(--body); opacity:1 }
+#aside .source-facet-row input::-webkit-search-cancel-button { display:none }
+#aside .source-facet-row button { min-block-size:44px; padding-inline:4px; background:transparent; border:0; font-size:.8125rem }
+#aside .source-facet-row button:hover { text-decoration:underline; text-underline-offset:.28em }
+#aside .source-facet-row :focus-visible { outline-offset:-2px }
+#aside .source-facet-row [data-do="clear"] { padding-inline:8px 0 }
+#aside .source-facet-row [data-do="sourceChoices"] .ic { width:14px; transform:rotate(-90deg) }
+#aside .source-facet-row [data-do="sourceChoices"][aria-expanded="true"] .ic { transform:none }
+#aside .scroll:has(#source-other[data-moving]) { overflow-anchor:none }
+#aside #source-other[data-moving] { overflow-y:clip }
+#aside .source-facet [data-do="moreSources"] { display:block; min-height:44px; margin-inline:auto; padding-inline:12px; font-size:1.125rem; border:0; background:transparent }
+#aside .source-facet [data-do="moreSources"] { width:100%; min-height:34px; border-block-end:1px solid var(--line); border-radius:0 }
+#aside .source-search:focus-within { box-shadow:inset 0 -1px var(--line) }
+@media (prefers-reduced-motion: reduce) {
+  #aside :is(.period-calendar,.period-calendar-toggle .ic:last-child) { transition:none }
+}
 summary::-webkit-details-marker { display:none }
 summary .ic { transform:rotate(-90deg); transition:transform .18s }
 .group-tools { display:flex; flex-wrap:wrap; gap:4px; font-size:.8125rem; padding:4px 0 8px }
@@ -202,7 +248,8 @@ option { background:var(--bg) }
 .credit .source { max-width:min(100%,15rem) }
 /* Wrap the source as a unit before separating the badge from a CVE. */
 .codes { flex:1 1 max-content; min-width:0 }
-.codes .risk { column-gap:12px }
+.codes .risk { align-items:baseline; column-gap:12px }
+@media (max-width:360px) { .it .codes .risk { column-gap:6px } }
 .risk { color:var(--body); font-size:.94rem; gap:4px 18px; max-width:100% }
 .sev-critical { --sev:var(--critical) }
 .sev-high { --sev:var(--high) }
@@ -210,6 +257,7 @@ option { background:var(--bg) }
 .sev-low { --sev:var(--low) }
 .sev-unknown { --sev:var(--meta) }
 .cve-code { color:var(--sev); font:500 1rem/1.4 var(--mono); word-break:keep-all }
+.cve-score { font-variant-numeric:tabular-nums; white-space:nowrap }
 .compare { font-size:.96rem; min-height:30px }
 .compare .ic { width:17px }
 .date { font-size:1.05rem; font-weight:500; padding-top:28px }
@@ -234,6 +282,7 @@ option { background:var(--bg) }
 .actions:has(.related>:nth-child(4)) { grid-template-columns:1.65fr 1fr 1.25fr 1fr }
 .related:has(>:nth-child(4)) { grid-template-columns:subgrid }
 .actions :is(button,a) { min-width:0; padding-inline:8px }
+.actions > a.story-source { display:inline-flex; align-items:center; justify-content:center; gap:6px; white-space:nowrap }
 .resources { color:var(--body) }
 .resources a,.remedy a { min-height:32px; display:inline-flex; align-items:center; gap:5px }
 .official { margin-left:auto }
@@ -249,8 +298,8 @@ option { background:var(--bg) }
 .urgency span,.hot-action span { display:inline-flex; align-items:center; gap:5px; font:700 .78rem/1.4 var(--mono) }
 .urgency span { writing-mode:vertical-rl; transform:rotate(180deg) translateX(-6px); opacity:0; transition:transform .19s,opacity .19s; margin-top:23px }
 .urgency .ic { transform:rotate(90deg) }
-.it:is(:hover,:focus-within) .urgency::after { transform:none }
-.it:is(:hover,:focus-within) .urgency span { opacity:1; transform:rotate(180deg) }
+:is(.it.advisory-hover:hover,.it:has(:focus-visible)) .urgency::after { transform:none }
+:is(.it.advisory-hover:hover,.it:has(:focus-visible)) .urgency span { opacity:1; transform:rotate(180deg) }
 .hot-action { display:none }
 /* The label unfolds into its reserved space. */
 .mz-slot { display:flex; justify-content:flex-end; width:9.2rem; max-width:100% }

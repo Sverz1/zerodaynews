@@ -87,7 +87,10 @@ function createTimeline(nav, { geo, text, summary, category, shortDate, escape, 
       el.style.height = px(line);
       el.innerHTML = `<span>${escape(geo ? category(r.code) : r.code)}</span><b>${geo ? r.total : score(r.score)}</b><i></i>`;
       el.type = 'button';
-      if (!geo) el.setAttribute('aria-haspopup','dialog');
+      if (!geo) {
+        const rating = r.score == null ? '' : ' · CVSS '+score(r.score);
+        el.setAttribute('aria-label', r.code+rating+' · '+text('Vai alla notizia','Go to story'));
+      }
       el.onclick = () => geo ? filter(day.date, r.code) : jump(r.id, r.code);
       detail.append(el);
       if (!reduce.matches) el.animate([

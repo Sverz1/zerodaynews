@@ -127,6 +127,7 @@
     if (params.get('order') !== 'latest') params.delete('order');
     if (!['regions','abroad'].includes(section())) params.delete('section');
     if (!inItaly()) params.delete('section');
+    for (const k of ['tipo','fonte']) if (wanted(k)==='-') params.delete(k);
     limit = PAGE;
   }
   function filterString() {
@@ -273,13 +274,14 @@
       </section>
       <nav id="timeline" aria-label="${t('calendar')}">
         <div class="scale"></div><div class="peek" hidden></div><div class="day-lines" id="day-lines"></div>
+        <span class="sr" id="timeline-status" role="status" aria-atomic="true"></span>
       </nav>
     </div>
     <dialog id="panel" aria-labelledby="heading"></dialog><div id="toast" role="status"></div>`;
     $('#reader').setAttribute('aria-busy','false');
     timeline?.destroy();
     timeline=createTimeline($('#timeline'), {geo,text,summary,category:t,shortDate:d=>day(d,true),escape:esc,score,
-      jump,filter:filterDay,more:dayContents});
+      jump:jumpFromTimeline,filter:filterDay,more:dayContents});
     $('#panel').addEventListener('close',returnAside);
     $('#panel').addEventListener('click',e=>{ if(e.target===$('#panel')) closePanel(); });
     $('#q').oninput=e=>change({q:e.target.value},wanted('q')?'replaceState':'pushState');
@@ -313,15 +315,15 @@
       for (const v of vals) counts.set(v,(counts.get(v)||0)+1);
     }
     const cat=k==='cat';
-    const searchable=['country','publisher','fonte','region'].includes(k);
+    const searchable=['country','publisher','region'].includes(k);
     const rows=[...values];
     if (!cat && k!=='periodo') rows.sort((a,b)=>
       (k==='fonte' && sourceSort==='count' && ((counts.get(b)||0)-(counts.get(a)||0))) ||
       filterLabel(k,a).localeCompare(filterLabel(k,b),locale()));
     const clear=button('clear',t('reset'),`data-key="${k}"`);
-    const tools=`<div class="group-tools">${k==='tipo'?'':clear}
-      ${['cat','tipo','fonte'].includes(k)?button('none',text('Nessuna','None'),`data-key="${k}"`):''}
-      ${k==='fonte'?button('sort',sourceSort==='count'?'A–Z':'#'):''}</div>`;
+    const inlineClear=k==='tipo' || k==='periodo';
+    const tools=`<div class="group-tools">${inlineClear?'':clear}
+      ${cat?button('none',text('Nessuna','None'),`data-key="${k}"`):''}</div>`;
     const search=searchable?`<input type="search" data-search="${k}" placeholder="${t(k)}" aria-label="${text('Cerca','Find')} · ${t(k)}">`:'';
     const renderRows=list=>list.map((v,i)=>{
       const name=filterLabel(k,v);
@@ -335,17 +337,25 @@
     }).join('');
     let content;
     if (k==='fonte') {
-      const primary=v=>(counts.get(v)||0)>=5 || chosen.includes(v);
+      const leading=rows.filter(v=>(counts.get(v)||0)>=5 || chosen.includes(v));
+      const most=[...rows].sort((a,b)=>(counts.get(b)||0)-(counts.get(a)||0)).slice(0,3);
+      const primary=v=>(leading.length?leading:most).includes(v);
       const others=rows.filter(v=>!primary(v));
-      content=renderRows(rows.filter(primary))+(others.length?`<details data-group="source-other"><summary>${text('Altre fonti','Other sources')} · ${others.length} ${icon('down')}</summary>${renderRows(others)}</details>`:'');
+      content=renderRows(rows.filter(primary))+(others.length?`<div id="source-other" hidden inert>${renderRows(others)}</div>`+button('moreSources','…',label(text('Mostra tutte le fonti','Show all sources'))+' aria-controls="source-other" aria-expanded="false"'):'');
     } else content=renderRows(rows);
+    if (k==='fonte') return `<section class="source-facet"><div class="source-facet-row">
+      <label class="source-search"><input type="search" data-search="fonte" placeholder="${text('Cerca…','Search…')}" aria-label="${text('Cerca fonti','Search sources')}" aria-controls="source-choices" autocomplete="off"></label>
+      ${button('sourceChoices',icon('down'),label(t(k))+' aria-controls="source-choices" aria-expanded="true"')}
+      ${button('sort',sourceSort==='count'?'A–Z':'#',label(sourceSort==='count'?text('Ordina per nome','Sort by name'):text('Ordina per numero di notizie','Sort by story count')))}
+      ${button('clear',t('reset'),'data-key="fonte" '+(chosen.length?'':'hidden'))}
+      </div><div id="source-choices">${content}</div></section>`;
     if (cat) return `<section class="cats">${geo?`<div class="cap">${t(k)}
       ${button('catTools',icon('filtri'),label(t('filters'))+` aria-expanded="${!!chosen.length}"`)}</div>
       <div id="catTools" ${chosen.length?'':'hidden'}>${tools}</div>`:
       `<div class="cap stable-category-tools"><span tabindex="-1">${t(k)}</span>${chosen.length?clear:''}</div>`}${content}
       ${button('all',(showAll?text('Meno','Less'):text('Altro','More'))+icon('down'),`aria-expanded="${showAll}"`)}</section>`;
-    if (k==='tipo') return `<div class="genre-facet"><details data-group="tipo"><summary>${t(k)} ${chosen.length?'· '+chosen.length:''} ${icon('down')}</summary>
-      ${tools}${content}</details>${chosen.length?clear:''}</div>`;
+    if (inlineClear) return `<div class="genre-facet"><details data-group="${k}"><summary>${t(k)} ${chosen.length?'· '+chosen.length:''} ${icon('down')}</summary>
+      ${content}${k==='periodo'?periodCalendar():''}</details>${chosen.length?clear:''}</div>`;
     return `<details data-group="${k}"><summary>${t(k)} ${chosen.length?'· '+chosen.length:''} ${icon('down')}</summary>
       ${search}${tools}${content}
       ${k==='periodo'?button('calendar',icon('cal')+t('calendar')):''}</details>`;
@@ -361,7 +371,11 @@
     const y=sc?.scrollTop||0;
     const opened=$$('details[open]',a).map(d=>d.dataset.group);
     const inputs=$$('[data-search]',a).map(e=>[e.dataset.search,e.value]);
-    const otherBeforeSearch=$('[data-group="source-other"]',a)?.dataset.beforeSearch;
+    const sourceOpen=$('#source-choices',a)?.hidden!==true;
+    const allSources=$('#source-other',a)?.dataset.expanded==='true';
+    const oldMonth=$('#period-calendar [data-month]',a);
+    const openMonth=oldMonth && !oldMonth.closest('.period-calendar').inert && oldMonth.dataset.month;
+    const monthCursor=openMonth && oldMonth.dataset.cursor;
     const current=document.activeElement;
     const summaryGroup=current.closest('summary')?.parentElement.dataset.group;
     const focus=a.contains(current)?[current.dataset.do,current.dataset.key,current.dataset.value]:null;
@@ -377,39 +391,77 @@
         ${button('clearAll',text('Azzera filtri','Clear filters'))}</div></details>
       </div><div class="bottom">${button('settings',t('settings'))}
       ${button('how','?',label(t('how')))}${button('apply',text('Applica','Apply'),'class="apply"')}</div>`;
+    if (openMonth) {
+      const calendar=$('#period-calendar',a);
+      calendar.inert=false;
+      $('[data-do="periodCalendar"]',a).setAttribute('aria-expanded','true');
+      drawPeriodMonth(calendar,openMonth,monthCursor);
+    }
     for (const d of $$('details',a)) d.open=opened.includes(d.dataset.group);
     for (const [k,v] of inputs) {
       const input=$('[data-search="'+k+'"]',a);
-      if (k==='fonte' && otherBeforeSearch!=null) {
-        const other=$('[data-group="source-other"]',a);
-        if (other) other.dataset.beforeSearch=otherBeforeSearch;
-      }
+      if (k==='fonte' && allSources && $('#source-other',a)) $('#source-other',a).dataset.expanded='true';
       input.value=v;
       filterChoices(input);
     }
+    setSourcesOpen(sourceOpen);
     $('.scroll',a).scrollTop=y;
+    if (focus && (current.dataset.search==='fonte' || focus[0]==='clear' && focus[1]==='fonte'))
+      $('[data-search="fonte"]',a)?.focus({preventScroll:true});
     if (summaryGroup) $('[data-group="'+summaryGroup+'"] summary',a)?.focus({preventScroll:true});
-    if (focus?.[0]==='clear' && focus[1]==='tipo' && !selected('tipo').length) {
-      $('[data-group="tipo"] > summary',a)?.focus({preventScroll:true});
+    if (focus?.[0]==='clear' && ['tipo','periodo'].includes(focus[1]) && !selected(focus[1]).length) {
+      $(`[data-group="${focus[1]}"] > summary`,a)?.focus({preventScroll:true});
     } else if (!geo && focus?.[0]==='clear' && focus[1]==='cat' && !selected('cat').length) {
       $('.stable-category-tools > span',a)?.focus({preventScroll:true});
     } else if (focus) $$('button',a).find(el=>el.dataset.do===focus[0] && el.dataset.key===focus[1] && el.dataset.value===focus[2])?.focus({preventScroll:true});
   }
-  function filterChoices(input) {
+  function setSourcesOpen(open) {
+    const choices=$('#source-choices');
+    if (!choices) return;
+    choices.hidden=!open;
+    $('[data-do="sourceChoices"]').setAttribute('aria-expanded',open);
+  }
+  function showSourceTail(other, more, visible, animate) {
+    const from=other.getBoundingClientRect().height;
+    // Search, redraws and interrupted toggles must supersede any old animation.
+    other.getAnimations().forEach(a=>{ a.onfinish=null; a.cancel(); });
+    other.inert=!visible;
+    const scroller=more.closest('.scroll');
+    const keepFocusVisible=()=>{
+      if (visible || document.activeElement!==more || !scroller) return;
+      const limit=scroller.getBoundingClientRect(), box=more.getBoundingClientRect();
+      if (box.top<limit.top) scroller.scrollTop+=box.top-limit.top-4;
+      else if (box.bottom>limit.bottom) scroller.scrollTop+=box.bottom-limit.bottom+4;
+    };
+    const finish=()=>{
+      other.hidden=!visible;
+      delete other.dataset.moving;
+      if (animate) keepFocusVisible();
+    };
+    if (!animate || reduced.matches || !other.animate) { finish(); return; }
+    other.dataset.moving='';
+    other.hidden=false;
+    const to=visible?other.scrollHeight:0;
+    if (Math.abs(to-from)<1) { finish(); return; }
+    const a=other.animate([{height:from+'px'},{height:to+'px'}],
+      {duration:220,easing:'cubic-bezier(.25,.65,.3,1)',fill:'both'});
+    a.onfinish=()=>{ finish(); a.cancel(); };
+  }
+  function filterChoices(input, animate=false) {
     const term=norm(input.value);
-    for (const b of $$('.choice',input.parentElement)) b.hidden=!norm(b.textContent).includes(term);
-    if (input.dataset.search!=='fonte') return;
-    const other=$('[data-group="source-other"]',input.parentElement);
+    const source=input.dataset.search==='fonte';
+    const container=source?$('#source-choices'):input.parentElement;
+    for (const b of $$('.choice',container)) b.hidden=!norm(b.textContent).includes(term);
+    if (!source) return;
+    $('.source-facet [data-do="clear"]').hidden=!(input.value || selected('fonte').length);
+    const other=$('#source-other',container);
     if (!other) return;
-    if (term) {
-      if (other.dataset.beforeSearch==null) other.dataset.beforeSearch=String(other.open);
-      other.hidden=!$('.choice:not([hidden])',other);
-      other.open=!other.hidden;
-    } else {
-      other.hidden=false;
-      if (other.dataset.beforeSearch!=null) other.open=other.dataset.beforeSearch==='true';
-      delete other.dataset.beforeSearch;
-    }
+    const expanded=other.dataset.expanded==='true';
+    const more=$('[data-do="moreSources"]',container);
+    more.hidden=!!term;
+    showSourceTail(other,more,!!term || expanded,animate);
+    more.setAttribute('aria-expanded',expanded);
+    more.setAttribute('aria-label',expanded?text('Mostra meno fonti','Show fewer sources'):text('Mostra tutte le fonti','Show all sources'));
   }
   function paper(it,a) {
     const name=geo?a.publisher:sources.get(it.source)?.name||it.source;
@@ -434,7 +486,7 @@
       verified ? external(canonical,name,'cve-code',`data-official-nvd ${tip(text('Apri su NVD','Open on NVD'))}`) :
       button('cve',name,`class="cve-code" data-key="${name}" aria-haspopup="dialog" ${tip(text('Mostra dettagli CVE','Show CVE details'))}`);
     return `<span class="risk sev-${severity}">${link===name?'<span class="cve-code">'+name+'</span>':link}
-      <span class="${extra?'':'sr'}">${t(severity)}</span>${n==null?'':`<span>CVSS ${score(n)}</span>`}
+      <span class="${extra?'':'sr'}">${t(severity)}</span>${n==null?'':`<span class="cve-score">CVSS ${score(n)}</span>`}
       ${extra?esc(product):''}</span>`;
   }
   const repositories = n => `${n} ${text('repository',n===1?'repository':'repositories')}`;
@@ -539,7 +591,7 @@
       ${why(it)?`<p class="full-summary">${esc(why(it))}</p>`:''}
       <small>${esc([full(it.added),t(it.genre),it.hot?t('hot'):'',!u?context:''].filter(Boolean).join(' · '))}</small>
       ${it.cve?.length?`<div class="technical">${it.cve.map(c=>codeRow(c,true)).join('')}
-        <small>${text('Punteggi da CVE Services · CNA e ADP','Scores from CVE Services · CNA and ADP')}</small></div>`:''}
+        ${it.cve.some(c=>DATA.cves[c]?.score!=null)?`<small>${text('Punteggi da CVE Services · CNA e ADP','Scores from CVE Services · CNA and ADP')}</small>`:''}</div>`:''}
       ${p?.available?`<div class="poc-section">
         <div class="poc-head"><b>${text('PoC pubbliche','Public PoCs')}</b><span>${repositories(it.pocs?.length||p.count||1)}</span></div>
         <ul class="poc-repos">${repos.slice(0,6).map(pocRepo).join('')}</ul>
@@ -553,7 +605,7 @@
       </div>
       ${note(it)?`<details><summary>${t('note')} ${icon('down')}</summary><p>${esc(note(it))}</p></details>`:''}`;
   }
-  function saveLabel(it) { return icon('save')+t(saved(it)?'saved':'save'); }
+  function saveLabel(it) { return icon('cuore')+t(saved(it)?'saved':'save'); }
   function saveHint(it) {
     return saved(it)?text('Rimuovi dai preferiti','Remove from favourites'):text('Aggiungi ai preferiti','Add to favourites');
   }
@@ -581,7 +633,8 @@
         ${button('fav',saveLabel(it),'class="fav" '+on(saved(it))+' '+tip(saveHint(it)))}
         ${button('share',t('share'),tip(text('Copia link alla notizia','Copy story link')))}
         ${button('read',readLabel(isRead),tip(readHint(isRead)))}
-        ${external(geo?lead(it).url:it.url,t('source')+icon('link'),'',tip(text('Apri la fonte originale','Open original source')))}
+        ${external(geo?lead(it).url:it.url,`<span>${t('source')}</span>`+icon('link'),'story-source',
+          label(text('Apri la fonte originale','Open original source'),text('Apri la fonte originale','Open original source')))}
       </div>${showPrompts?`<section class="defensive-prompt" tabindex="-1" id="prompt-${esc(it.id)}" aria-labelledby="prompt-${esc(it.id)}-title" hidden></section>`:''}</div>`;
   }
   function append(start) {
@@ -619,21 +672,38 @@
     if (direct) $$('.expanded').forEach(syncSummary);
     dates=timeline.set(visible,dateOf(DATA.newest));
   }
-  function jump(id,code) {
-    closePanel();
-    timeline.clear();
+  function storyElement(id) {
     const idx=visible.findIndex(it=>it.id===id);
     if (idx>=limit) {
       const start=limit;
       limit=idx+PAGE;
       append(start);
     }
-    const el=document.getElementById('n-'+id);
-    if (!el) { if (code) showCve(code); return; }
+    return document.getElementById('n-'+id);
+  }
+  function focusStory(el) {
     el.focus({preventScroll:true});
     el.scrollIntoView({block:'center',behavior:reduced.matches?'instant':'smooth'});
     el.classList.add('flash');
     setTimeout(()=>el.classList.remove('flash'),1900);
+  }
+  function jumpFromTimeline(id,code) {
+    const status=$('#timeline-status');
+    const el=storyElement(id);
+    status.textContent='';
+    if (!el) {
+      requestAnimationFrame(()=>{
+        status.textContent=code+' · '+text('Notizia non disponibile con i filtri attuali','Story unavailable with the current filters');
+      });
+      return;
+    }
+    focusStory(el);
+  }
+  function jump(id,code) {
+    closePanel();
+    timeline.clear();
+    const el=storyElement(id);
+    if (el) focusStory(el);
     if (code) showCve(code);
   }
   function syncSummary(el) {
@@ -915,6 +985,79 @@
     if (!modal.open) modal.showModal();
     else $('[data-do=close]',modal).focus();
   }
+  function periodCalendar() {
+    return button('periodCalendar',icon('cal')+t('calendar')+icon('down'),
+      'class="period-calendar-toggle" aria-controls="period-calendar" aria-expanded="false"')
+      +`<div id="period-calendar" class="period-calendar" inert><div><div data-month="">
+        <div class="period-month">
+          ${button('periodMove',icon('down'),'data-value="-1" '+label(text('Mese precedente','Previous month')))}
+          <span id="period-month-label" data-month-label aria-live="polite"></span>
+          ${button('periodMove',icon('down'),'data-value="1" '+label(text('Mese successivo','Next month')))}
+        </div><table aria-labelledby="period-month-label"></table>
+      </div></div></div>`;
+  }
+  const calendarDate=(date)=>new Date(date+'T12:00:00Z');
+  const calendarKey=date=>date.toISOString().slice(0,10);
+  const calendarWeekday=date=>(date.getUTCDay()+6)%7;
+  function calendarMonthDate(date,n) {
+    const next=new Date(date);
+    next.setUTCDate(1);
+    next.setUTCMonth(next.getUTCMonth()+n);
+    const end=new Date(next);
+    end.setUTCMonth(end.getUTCMonth()+1,0);
+    next.setUTCDate(Math.min(date.getUTCDate(),end.getUTCDate()));
+    return next;
+  }
+  function drawPeriodMonth(cal,month,cursor='') {
+    const first=calendarDate(month+'-01');
+    const latest=dateOf(DATA.newest), today=dateOf(Date.now()/1000);
+    const dayLabel=new Intl.DateTimeFormat(locale(),{timeZone:'UTC',dateStyle:'full'});
+    const monthLabel=new Intl.DateTimeFormat(locale(),{timeZone:'UTC',month:'long',year:'numeric'});
+    const weekdayLabel=new Intl.DateTimeFormat(locale(),{timeZone:'UTC',weekday:'long'});
+    cursor=cursor.startsWith(month)?cursor:month===latest.slice(0,7)?latest:month+'-01';
+    const state=$('[data-month]',cal);
+    state.dataset.month=month;
+    state.dataset.cursor=cursor;
+    $('[data-month-label]',cal).textContent=monthLabel.format(first);
+    $('[data-do="periodMove"][data-value="1"]',cal).disabled=month>=latest.slice(0,7);
+    const cols=Array.from({length:7},(_,i)=>{
+      const name=weekdayLabel.format(new Date(Date.UTC(2026,0,i+5,12)));
+      return `<th scope="col"><abbr title="${esc(name)}">${esc(name.slice(0,2))}</abbr></th>`;
+    });
+    let row='', body='';
+    const offset=calendarWeekday(first);
+    for (let i=0;i<42;i++) {
+      const date=new Date(first);
+      date.setUTCDate(i-offset+1);
+      const key=calendarKey(date);
+      if (key.startsWith(month)) {
+        const attrs=`data-key="${key}" aria-label="${esc(dayLabel.format(date))}" tabindex="${key===cursor?'0':'-1'}"
+          ${key>latest?'disabled':''} ${key===today?'aria-current="date"':''} ${on(wanted('periodo')===key)}`;
+        row+=`<td>${button('periodDate',date.getUTCDate(),attrs)}</td>`;
+      } else row+='<td></td>';
+      if (i%7===6) {
+        body+='<tr>'+row+'</tr>';
+        row='';
+        const following=new Date(date);
+        following.setUTCDate(following.getUTCDate()+1);
+        if (!calendarKey(following).startsWith(month)) break;
+      }
+    }
+    $('table',cal).innerHTML='<thead><tr>'+cols.join('')+'</tr></thead><tbody>'+body+'</tbody>';
+  }
+  function togglePeriodCalendar(btn,open=$('#period-calendar').inert) {
+    const cal=$('#period-calendar');
+    if (open && !$('[data-month]',cal).dataset.month) {
+      const latest=dateOf(DATA.newest);
+      const selected=wanted('periodo')||'';
+      const hasMonth=/^\d{4}-(0[1-9]|1[0-2])(?:-[0-3]\d)?$/.test(selected) && selected.slice(0,7)<=latest.slice(0,7);
+      const cursor=hasMonth && selected.length===10 && selected<=latest && Number.isFinite(+calendarDate(selected)) && calendarKey(calendarDate(selected))===selected?selected:'';
+      drawPeriodMonth(cal,hasMonth?selected.slice(0,7):latest.slice(0,7),cursor);
+    }
+    cal.inert=!open;
+    btn.setAttribute('aria-expanded',open);
+    if (!open) btn.focus({preventScroll:true});
+  }
   function calendar() {
     panel(t('calendar'),`<input type="date" id="date" aria-label="${t('calendar')}" max="${dateOf(DATA.newest)}">
       <div class="days">${dates.map(d=>button('date',day(d.date)+
@@ -1143,12 +1286,41 @@
   const actions={
     theme, settings, how:about, status:showStatus, calendar, accept,close:closePanel,apply:closePanel,
     filters() { panel(t('filters')); $('#panel .content').append($('#aside')); },
+    periodCalendar({btn}) { togglePeriodCalendar(btn); },
+    periodMove({btn,value}) {
+      const cal=btn.closest('.period-calendar'), state=$('[data-month]',cal);
+      const next=calendarKey(calendarMonthDate(calendarDate(state.dataset.month+'-01'),Number(value))).slice(0,7);
+      drawPeriodMonth(cal,next);
+      if (btn.disabled) $('[data-do="periodDate"][tabindex="0"]',cal)?.focus();
+    },
+    periodDate({key}) {
+      const mobile=$('#panel').contains($('#aside'));
+      togglePeriodCalendar($('[data-do="periodCalendar"]'),false);
+      filterDay(key);
+      if (mobile) $('#filt').focus({preventScroll:true});
+    },
     lang:()=>language(text('en','it')),
     more() { const start=limit;limit+=PAGE;append(start); },
     view:({key})=>view(key),
     facet:({key,value})=>toggleFacet(key,value),
     toggle:({key})=>change({[key]:enabled(key)?null:'1'}),
-    clear:({key})=>change({[key]:null}),
+    clear:({key})=>{
+      if (key!=='fonte') return change({[key]:null});
+      const input=$('[data-search="fonte"]');
+      input.value='';
+      filterChoices(input);
+      if (params.has('fonte')) {
+        change({fonte:null});
+      }
+      $('[data-search="fonte"]').focus({preventScroll:true});
+    },
+    sourceChoices() { setSourcesOpen($('#source-choices').hidden); },
+    moreSources({btn}) {
+      const other=$('#source-other');
+      btn.focus({preventScroll:true});
+      other.dataset.expanded=String(other.dataset.expanded!=='true');
+      filterChoices($('[data-search="fonte"]'),true);
+    },
     none:({key})=>change({[key]:'-'}),
     clearAll() {
       params=new URLSearchParams(geo?{edition:wanted('edition'),section:section()}:{});
@@ -1196,6 +1368,7 @@
     }
   };
   document.addEventListener('click',e=>{
+    if (e.target.matches('[data-search="fonte"]')) setSourcesOpen(true);
     const el=e.target.closest('.it');
     const btn=e.target.closest('[data-do]');
     const link=e.target.closest('a');
@@ -1209,7 +1382,59 @@
       actions[cmd]({btn,key,value,el,it:byId.get(el?.dataset.k||key)});
     } else if (el && !e.target.closest('button,a,summary,.inside') && getSelection().isCollapsed) actions.expand({el});
   });
-  document.addEventListener('input',e=>{ if (e.target.matches('[data-search]')) filterChoices(e.target); });
+  document.addEventListener('pointerdown',e=>{
+    const source=e.target.closest('.source-search');
+    if (source) source.dataset.pointerFocus='';
+  });
+  document.addEventListener('focusout',e=>{
+    if (e.target.matches('[data-search="fonte"]')) delete e.target.closest('.source-search').dataset.pointerFocus;
+  });
+  document.addEventListener('input',e=>{
+    if (e.target.matches('[data-search="fonte"]')) setSourcesOpen(true);
+    if (e.target.matches('[data-search]')) filterChoices(e.target);
+  });
+  document.addEventListener('keydown',e=>{
+    const button=e.target.closest('.period-calendar button, .period-calendar-toggle');
+    if (!button) return;
+    const cal=$('#period-calendar');
+    if (e.key==='Escape' && !cal.inert) {
+      e.preventDefault();
+      e.stopImmediatePropagation();
+      togglePeriodCalendar($('[data-do="periodCalendar"]'),false);
+      return;
+    }
+    if (!button.matches('[data-do="periodDate"]') || e.ctrlKey || e.metaKey || e.altKey) return;
+    const current=calendarDate(button.dataset.key);
+    const offsets={ArrowLeft:-1,ArrowRight:1,ArrowUp:-7,ArrowDown:7,Home:-calendarWeekday(current),End:6-calendarWeekday(current)};
+    let next;
+    if (Object.hasOwn(offsets,e.key)) {
+      next=new Date(current);
+      next.setUTCDate(current.getUTCDate()+offsets[e.key]);
+    } else if (e.key==='PageUp'||e.key==='PageDown') {
+      next=calendarMonthDate(current,e.key==='PageUp'?-1:1);
+    } else return;
+    e.preventDefault();
+    let key=calendarKey(next);
+    const latest=dateOf(DATA.newest);
+    if (key>latest) key=latest;
+    const month=key.slice(0,7), state=$('[data-month]',cal);
+    if (month!==state.dataset.month) drawPeriodMonth(cal,month,key);
+    button.tabIndex=-1;
+    const target=$(`[data-do="periodDate"][data-key="${key}"]`,cal);
+    if (target) {
+      state.dataset.cursor=key;
+      target.tabIndex=0;
+      target.focus();
+    }
+  });
+  document.addEventListener('keydown',e=>{
+    if (!e.target.matches('[data-search="fonte"]') || !['ArrowDown','Enter','Escape'].includes(e.key)) return;
+    if (e.key==='Escape' && $('#source-choices').hidden) return;
+    e.preventDefault();
+    e.stopImmediatePropagation();
+    setSourcesOpen(e.key!=='Escape');
+    if (e.key==='ArrowDown') $('#source-choices .choice:not([hidden]), #source-choices summary')?.focus();
+  });
   document.addEventListener('change',e=>{
     const {id,dataset,checked,value}=e.target;
     if (id==='lingua') return language(value);
@@ -1254,6 +1479,15 @@
     $('#reader').textContent=brand+' · Dati non disponibili / Data unavailable';
     throw error;
   }
+  let advisoryHover;
+  addEventListener('pointermove',e=>{
+    if (e.pointerType!=='mouse' || (!e.movementX && !e.movementY)) return;
+    const story=e.target.closest('.it:has(> .urgency)');
+    if (story===advisoryHover) return;
+    advisoryHover?.classList.remove('advisory-hover');
+    advisoryHover=story;
+    advisoryHover?.classList.add('advisory-hover');
+  },{passive:true});
   addEventListener('resize',()=>$$('.expanded').forEach(syncSummary));
   addEventListener('popstate',()=>start(false));
   document.addEventListener('visibilitychange',checkLive);
