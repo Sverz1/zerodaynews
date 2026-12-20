@@ -560,10 +560,17 @@
   }
   function storyQuickHeader(it, dayHeading) {
     const isRead=read.has(it.id);
+    const showPrompts=it.cve?.length||it.poc?.available;
     const shareHint=text('Copia link alla notizia','Copy story link');
     const heading=dayHeading?`<h2 class="date quiet-story-date">${esc(day(it.date))}</h2>`:'';
+    const promptControl=(mode,glyph,enabled=true)=>enabled?button(mode,icon(glyph),
+      `class="prompt-control" aria-expanded="false" aria-controls="prompt-${esc(it.id)}" `+label(promptHint(mode),promptHint(mode))):'';
+    const promptControls=geo?'':(promptControl('fix','chiave',it.cve?.length)+
+      promptControl('defense','scudo',showPrompts)+promptControl('red','spada',showPrompts)+
+      promptControl('purple','purple',showPrompts));
     return `<div class="quiet-story-head">${heading}
       <div class="quiet-story-controls" role="group" aria-label="${esc(text('Azioni sulla notizia','Story actions'))}">
+        ${promptControls}
         ${button('fav',icon('cuore'),'class="fav" '+on(saved(it))+' '+label(saveHint(it),saveHint(it)))}
         ${button('share',icon('link'),label(shareHint,shareHint))}
         ${button('read',icon('check'),label(readHint(isRead),readHint(isRead)))}
@@ -687,12 +694,8 @@
     const isRead=read.has(it.id);
     return `<div class="inside">${geo?coverage(it):technical(it)}
       <div class="actions">
-        ${st||showPrompts?`<div class="related">
-          ${st?button('story',icon('story')+t('story')+' · '+summary(st.items.length),tip(text('Vedi le notizie correlate','View related stories'))):''}
-          ${it.cve?.length?button('fix',promptLabel('fix'),`aria-expanded="false" aria-controls="prompt-${esc(it.id)}" `+tip(promptHint('fix'))):''}
-          ${showPrompts?button('defense',promptLabel('defense'),`aria-expanded="false" aria-controls="prompt-${esc(it.id)}" `+tip(promptHint('defense'))):''}
-          ${showPrompts?button('red',promptLabel('red'),`aria-expanded="false" aria-controls="prompt-${esc(it.id)}" `+tip(promptHint('red'))):''}
-          ${showPrompts?button('purple',promptLabel('purple'),`aria-expanded="false" aria-controls="prompt-${esc(it.id)}" `+tip(promptHint('purple'))):''}
+        ${st?`<div class="related">
+          ${button('story',icon('story')+t('story')+' · '+summary(st.items.length),tip(text('Vedi le notizie correlate','View related stories')))}
         </div>`:''}
       ${geo?button('fav',saveLabel(it),'class="fav" '+on(saved(it))+' '+tip(saveHint(it))):''}
         ${geo?button('share',t('share'),tip(text('Copia link alla notizia','Copy story link'))):''}

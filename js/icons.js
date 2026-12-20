@@ -24,6 +24,10 @@ document.body.insertAdjacentHTML('afterbegin', `<svg width="0" height="0" aria-h
   <symbol id="i-check" viewBox="0 0 24 24"><path d="m3 12 6 6L21 5"/></symbol>
   <symbol id="i-save" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></symbol>
   <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M21 7a6 6 0 0 1-8 7l-8 8-3-3 8-8a6 6 0 0 1 7-8l-4 4 4 4z"/></symbol>
+  <symbol id="i-chiave" viewBox="0 0 24 24"><circle cx="7.5" cy="15.5" r="3.5"/><path d="m10 13 8-8M15 8l3 3M17 6l2 2"/></symbol>
+  <symbol id="i-scudo" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></symbol>
+  <symbol id="i-spada" viewBox="0 0 24 24"><path d="M20 4h-5L7 12l-4 8 8-4 8-8zM13 11l4 4M4 20l3-3"/></symbol>
+  <symbol id="i-purple" viewBox="0 0 24 24"><path d="M12 3l7 2.5v5.8c0 4.4-3 7.4-7 8.7-4-1.3-7-4.3-7-8.7V5.5z"/><path d="M12 8v7M9.5 10.5 12 8l2.5 2.5"/></symbol>
   <symbol id="i-politica" viewBox="0 0 24 24"><path d="M1 8h22L12 2zM4 9v12m5-12v12m6-12v12m5-12v12M1 22h22"/></symbol>
   <symbol id="i-economia" viewBox="0 0 24 24"><path d="m1 19 8-8 5 5 9-10m-6 0h6v6"/></symbol>
   <symbol id="i-cronaca" viewBox="0 0 24 24"><rect x="1" y="3" width="22" height="18" rx="2"/><path d="M5 7h6v7H5zM14 7h5m-5 4h5M5 17h14"/></symbol>
