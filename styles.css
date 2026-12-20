@@ -491,46 +491,98 @@ textarea { min-height:28dvh }
 .it:focus-visible .toggle { outline:2px solid var(--low) }
 
 /* Quiet reader controls. Keep the existing layout and actions. */
+@media (prefers-reduced-motion: reduce) {
+  .it,#aside { --quiet-control-motion:0s }
+}
+.it .codes button.cve-code[data-do="cve"] {
+  --quiet-control-color:var(--sev,var(--meta));
+  --quiet-control-size:1rem;
+}
 :is(
-  .it .actions > button[data-do="fav"],
-  .it .actions > button[data-do="share"],
-  .it .actions > button[data-do="read"],
-  .it .when > button.toggle[data-do="expand"],
-  .it .inside .remedy > a.official,
+  .it .actions > button:is([data-do="fav"],[data-do="share"],[data-do="read"]),
   .it .actions > button[data-do="read"] + a.ext,
-  .it .actions .related > button:is([data-do="fix"],[data-do="defense"])
+  .it .actions .related > button:is([data-do="fix"],[data-do="defense"]),
+  .it .when > button.toggle[data-do="expand"],
+  .it .codes button.cve-code[data-do="cve"],
+  .it .inside .remedy > a.official,
+  #aside .quick button[data-do="toggle"][data-key="scartate"],
+  #aside details[data-group="extra"] > .extra > button[data-do="toggle"]:is([data-key="hot"],[data-key="breaking"],[data-key="unread"]),
+  #aside details[data-group="extra"] > .extra > button[data-do="clearAll"]
 ) {
-  min-height:44px;
-  min-width:44px;
+  min-block-size:44px;
+  min-inline-size:min(44px,100%);
+  max-inline-size:100%;
+  padding:6px 10px;
+  gap:6px;
   border:1px solid transparent;
-  border-radius:4px;
+  border-radius:var(--radius);
   background:transparent;
-  color:var(--body);
   box-shadow:none;
-  transition:border-color .14s, color .14s;
+  color:var(--quiet-control-color,var(--body));
+  font-size:var(--quiet-control-size,.875rem);
+  font-weight:500;
+  line-height:1.35;
+  text-align:center;
+  text-decoration:none;
+  text-underline-offset:.28em;
+  text-decoration-thickness:1px;
+  overflow-wrap:anywhere;
+  transition:color var(--quiet-control-motion,.14s);
+}
+:is(
+  .it .actions > button:is([data-do="fav"],[data-do="share"],[data-do="read"]),
+  .it .actions > button[data-do="read"] + a.ext,
+  .it .actions .related > button:is([data-do="fix"],[data-do="defense"]),
+  .it .when > button.toggle[data-do="expand"],
+  .it .codes button.cve-code[data-do="cve"],
+  .it .inside .remedy > a.official,
+  #aside .quick button[data-do="toggle"][data-key="scartate"],
+  #aside details[data-group="extra"] > .extra > button[data-do="toggle"]:is([data-key="hot"],[data-key="breaking"],[data-key="unread"]),
+  #aside details[data-group="extra"] > .extra > button[data-do="clearAll"]
+):hover {
+  border-color:transparent;
+  background:transparent;
+  color:var(--quiet-control-color,var(--ink));
+  text-decoration-line:underline;
+}
+:is(
+  .it .actions > button:is([data-do="fav"],[data-do="share"],[data-do="read"]),
+  .it .actions > button[data-do="read"] + a.ext,
+  .it .actions .related > button:is([data-do="fix"],[data-do="defense"]),
+  .it .when > button.toggle[data-do="expand"],
+  .it .codes button.cve-code[data-do="cve"],
+  .it .inside .remedy > a.official,
+  #aside .quick button[data-do="toggle"][data-key="scartate"],
+  #aside details[data-group="extra"] > .extra > button[data-do="toggle"]:is([data-key="hot"],[data-key="breaking"],[data-key="unread"]),
+  #aside details[data-group="extra"] > .extra > button[data-do="clearAll"]
+):focus-visible {
+  outline:2px solid var(--low);
+  outline-offset:2px;
 }
 :is(
   .it .actions > button[data-do="fav"],
-  .it .actions > button[data-do="share"],
-  .it .actions > button[data-do="read"],
-  .it .when > button.toggle[data-do="expand"],
-  .it .inside .remedy > a.official,
-  .it .actions > button[data-do="read"] + a.ext,
-  .it .actions .related > button:is([data-do="fix"],[data-do="defense"])
-):is(:hover,:focus-visible) {
-  border-color:var(--border);
+  #aside .quick button[data-do="toggle"][data-key="scartate"],
+  #aside details[data-group="extra"] > .extra > button[data-do="toggle"]:is([data-key="hot"],[data-key="breaking"],[data-key="unread"])
+)[aria-pressed="true"] {
+  border-color:transparent;
   background:transparent;
   color:var(--ink);
-  text-decoration:none;
+  text-decoration-line:underline;
 }
-@media (prefers-reduced-motion: reduce) {
-  :is(
-    .it .actions > button[data-do="fav"],
-    .it .actions > button[data-do="share"],
-    .it .actions > button[data-do="read"],
-    .it .when > button.toggle[data-do="expand"],
-    .it .inside .remedy > a.official,
-    .it .actions > button[data-do="read"] + a.ext,
-    .it .actions .related > button:is([data-do="fix"],[data-do="defense"])
-  ) { transition:none }
+.it .when > button.toggle[data-do="expand"] {
+  display:inline-grid;
+  place-items:center;
+  grid-template-areas:"glyph";
 }
+.it .when > button.toggle[data-do="expand"] > .ic,
+.it .when > button.toggle[data-do="expand"]::after { grid-area:glyph }
+.it .when > button.toggle[data-do="expand"]::after {
+  content:"";
+  inline-size:12px;
+  block-size:1px;
+  background:currentColor;
+  transform:translateY(.82em);
+  opacity:0;
+  pointer-events:none;
+}
+.it .when > button.toggle[data-do="expand"]:hover::after { opacity:1 }
