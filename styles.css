@@ -363,6 +363,9 @@ footer a { color:var(--ink); font-weight:550 }
 .day-entry:is(:hover,:focus-visible) i { transform:scale(1.9,2) }
 .tl-more { min-height:28px; color:var(--meta); font-size:.81rem }
 .tl-more:hover,.pinned:hover { text-decoration:underline }
+.day-expanded-rows { position:absolute; inset-inline:0; overflow-y:auto; overscroll-behavior-y:contain; scrollbar-width:thin }
+.day-expanded-rows .day-entry { position:relative; width:100%; transform:none; min-width:0 }
+.tl-more[aria-expanded="true"] { z-index:1 }
 dialog { background:var(--bg); color:var(--body); border-radius:14px; padding:0; width:min(94vw,560px); max-width:none; border:1px solid var(--border); max-height:90dvh }
 dialog::backdrop { background:#0008 }
 .panel-body { display:flex; flex-direction:column; max-height:89dvh }

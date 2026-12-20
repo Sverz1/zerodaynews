@@ -1,5 +1,5 @@
 // The scale owns one animation frame loop. Only the day buttons are transformed.
-function createTimeline(nav, { geo, text, summary, category, shortDate, escape, score, jump, filter, more }) {
+function createTimeline(nav, { geo, text, summary, category, shortDate, escape, score, jump, filter }) {
   const scale = nav.querySelector('.scale');
   const label = nav.querySelector('.peek');
   const detail = nav.querySelector('.day-lines');
@@ -79,11 +79,9 @@ function createTimeline(nav, { geo, text, summary, category, shortDate, escape, 
     head.onclick = () => filter(day.date);
     detail.append(head);
     const first = up ? selectedY-gap+line/2+6 : selectedY+line+4;
-    rows.forEach((r, n) => {
+    function makeRow(r) {
       const el = document.createElement('button');
-      const end = first + line*n;
       el.className = 'day-entry ' + (geo ? '' : 'sev-'+r.severity);
-      el.style.top = px(end);
       el.style.height = px(line);
       el.innerHTML = `<span>${escape(geo ? category(r.code) : r.code)}</span><b>${geo ? r.total : score(r.score)}</b><i></i>`;
       el.type = 'button';
@@ -92,21 +90,99 @@ function createTimeline(nav, { geo, text, summary, category, shortDate, escape, 
         el.setAttribute('aria-label', r.code+rating+' · '+text('Vai alla notizia','Go to story'));
       }
       el.onclick = () => geo ? filter(day.date, r.code) : jump(r.id, r.code);
+      return el;
+    }
+    const original = rows.map((r, n) => {
+      const el = makeRow(r), end = first + line*n;
+      el.style.top = px(end);
       detail.append(el);
       if (!reduce.matches) el.animate([
         {translate:`0 ${height-end+line}px`,opacity:0}, {opacity:1, offset:.35}, {translate:'0 0',opacity:1}
       ], {duration:Math.min(920, 600 + (height-end)*.34),delay:n*88,fill:'backwards',easing:'cubic-bezier(.16,.76,.22,1)'});
+      return el;
     });
     if (extra) {
       const el = document.createElement('button');
       el.className = 'tl-more';
-      el.style.top = px(first + rows.length*line);
-      el.textContent = rest ? `+${rest} ${text('altre','more')}  →` :
+      const closedTop = first + rows.length*line;
+      const closedText = rest ? `+${rest} ${text('altre','more')}  →` :
         day.items.length ? summary(day.items.length)+' →' : text('Nessuna notizia', 'No stories');
+      el.style.top = px(closedTop);
+      el.textContent = closedText;
       el.disabled = !day.items.length;
-      el.onclick = () => rest ? more(day) : filter(day.date);
+      el.type = 'button';
       detail.append(el);
       if (!reduce.matches) el.animate([{opacity:0},{opacity:1}],{delay:500,duration:260,fill:'backwards'});
+      if (!rest) {
+        el.onclick = () => filter(day.date);
+      } else {
+        const closedLayout = {selectedY,gap,up};
+        const list = document.createElement('div');
+        list.id = 'timeline-expanded-day';
+        list.className = 'day-expanded-rows';
+        list.hidden = true;
+        list.setAttribute('role','group');
+        list.setAttribute('aria-label',shortDate(day.date)+' · '+count(day));
+        detail.insertBefore(list,el);
+        el.setAttribute('aria-expanded','false');
+        el.setAttribute('aria-controls',list.id);
+        const others=day.rows.slice(rows.length).map(makeRow);
+        const slide = (node,before) => {
+          if (reduce.matches) return;
+          const dy=before-node.getBoundingClientRect().top;
+          if (Math.abs(dy)>1) node.animate([{translate:`0 ${dy}px`},{translate:'0 0'}],
+            {duration:220,easing:'cubic-bezier(.2,.8,.25,1)'});
+        };
+        el.onclick = e => {
+          const opening=list.hidden;
+          const previous=el.getBoundingClientRect().top;
+          const previousHead=head.getBoundingClientRect().top;
+          detail.getAnimations({subtree:true}).forEach(a=>a.cancel());
+          if (opening) {
+            // Reserve real room in the rail, and scroll only the list on low screens.
+            const headSize=30, controlSize=30, pad=4;
+            const tall=Math.min(line*day.rows.length,Math.max(line,height-headSize-controlSize-2*pad));
+            const anchor=closedLayout.up ? closedLayout.selectedY-tall-headSize+controlSize/2 :
+              closedLayout.selectedY-headSize/2;
+            const top=Math.max(pad,Math.min(height-headSize-tall-controlSize-pad,anchor));
+            selectedY=top+headSize/2;
+            gap=tall+controlSize+18;
+            up=false;
+            head.style.top=px(selectedY);
+            list.style.top=px(top+headSize);
+            list.style.height=px(tall);
+            for (const row of original) row.style.top='';
+            list.append(...original,...others);
+            list.hidden=false;
+            list.scrollTop=0;
+            el.style.top=px(top+headSize+tall+controlSize/2);
+            el.textContent=text('Mostra meno','Show fewer')+' ↑';
+            el.setAttribute('aria-expanded','true');
+            if (!reduce.matches) {
+              const crop=Math.max(0,100-rows.length*line*100/tall);
+              list.animate([{clipPath:`inset(0 0 ${crop}% 0)`},{clipPath:'inset(0)'}],
+                {duration:230,easing:'cubic-bezier(.2,.8,.25,1)'});
+              for (const [j,row] of others.entries()) row.animate([{opacity:0,translate:'0 -8px'},{opacity:1,translate:'0 0'}],
+                {duration:190,delay:Math.min(120,j*14),fill:'backwards',easing:'ease-out'});
+            }
+            if (e.detail===0) others[0]?.focus({preventScroll:false});
+          } else {
+            ({selectedY,gap,up}=closedLayout);
+            head.style.top=px(selectedY);
+            list.hidden=true;
+            original.forEach((row,n)=>{
+              row.style.top=px(first+line*n);
+              detail.insertBefore(row,list);
+            });
+            el.style.top=px(closedTop);
+            el.textContent=closedText;
+            el.setAttribute('aria-expanded','false');
+          }
+          slide(head,previousHead);
+          slide(el,previous);
+          schedule();
+        };
+      }
     }
     schedule();
   }
@@ -181,11 +257,20 @@ function createTimeline(nav, { geo, text, summary, category, shortDate, escape, 
     if (e.target.matches(':focus-visible')) preview(ticks.findIndex(t=>t.el===e.target));
   });
   nav.addEventListener('focusout', e => { if (!nav.contains(e.relatedTarget) && active < 0) clear(); });
+  const dismissOutside = e => {
+    if (active >= 0 && e.isTrusted && e.detail > 0 && !e.composedPath().includes(nav)) clear();
+  };
+  document.addEventListener('click',dismissOutside,true);
   const observer = new ResizeObserver(()=>layout());
   observer.observe(nav);
   return {
     clear,
-    destroy() { observer.disconnect(); clearTimeout(hoverTimer); cancelAnimationFrame(frame); },
+    destroy() {
+      document.removeEventListener('click',dismissOutside,true);
+      observer.disconnect();
+      clearTimeout(hoverTimer);
+      cancelAnimationFrame(frame);
+    },
     set(items, today) {
       const buckets = new Map();
       for (const it of items) {
