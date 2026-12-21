@@ -691,13 +691,23 @@
     const n=unique(it.articles.map(a=>a.publisher)).length;
     return n===1?text('Una fonte','One source'):text(`Confronta ${n} fonti`,`Compare ${n} sources`);
   }
-  // Fictional labels. Only the displayed count determines the length.
-  const exampleNames=['Girasole','Marea','Meridiana','Filo rosso','Orizzonte','Brina','Lampione','Segnalibro','Brezza'];
+  // The illustration uses only the display count. No story identifiers or links.
+  function sampleReferences(count) {
+    const names=['Alba','Marea','Luce','Tiglio','Vela','Brina','Faro','Luna','Brezza'];
+    const rows=Array.from({length:count},(_,i)=>{
+      const name=names[i%names.length]+(i<names.length?'':' '+(i+1));
+      const slug=name.toLowerCase().replace(' ','-');
+      return `<tr><td>CVE-DEMO-${String(i+1).padStart(2,'0')}</td><td>${name}</td><td>https://<wbr>example.invalid/<wbr>diario/<wbr>${slug}</td></tr>`;
+    });
+    return `<table><caption>${text('Esempi simulati','Simulated examples')}</caption>
+      <thead><tr><th scope="col">CVE</th><th scope="col">${text('Progetto','Project')}</th><th scope="col">URL</th></tr></thead>
+      <tbody>${rows.join('')}</tbody></table>`;
+  }
   function staticPocIndicator(it) {
     if(it.poc?.available!==true)return '';
     const n=Number.isSafeInteger(it.poc.count) && it.poc.count>0?it.poc.count:1;
-    const hint=text('Mostra o nascondi nomi di esempio','Show or hide example names');
-    return button('exampleNames',icon('filter-bolt')+'PoC ×'+n,
+    const hint=text('Mostra o nascondi esempi simulati','Show or hide simulated examples');
+    return button('examples',icon('filter-bolt')+'PoC ×'+n,
       `class="reported-poc" data-size="${n}" aria-expanded="false" aria-controls="examples-${esc(it.id)}" ${label('PoC ×'+n+' · '+hint,hint)}`);
   }
   const companyMarks=Object.freeze({
@@ -1882,19 +1892,14 @@
       if (mobile) $('#filt').focus({preventScroll:true});
     },
     lang:()=>language(text('en','it')),
-    exampleNames({btn}) {
+    examples({btn}) {
       const box=document.getElementById(btn.getAttribute('aria-controls'));
       const open=box.inert;
       if(open && !box.firstElementChild.childElementCount) {
-        const labels=Array.from({length:Number(btn.dataset.size)},(_,i)=>
-          button('highlightName',exampleNames[i%exampleNames.length]+(i<exampleNames.length?'':' '+(i+1)),on(false)));
-        box.firstElementChild.innerHTML=`<small>${text('Esempi inventati','Fictional examples')}</small>${labels.join('')}`;
+        box.firstElementChild.innerHTML=sampleReferences(Number(btn.dataset.size));
       }
       box.inert=!open;
       btn.setAttribute('aria-expanded',open);
-    },
-    highlightName({btn}) {
-      btn.setAttribute('aria-pressed',String(btn.getAttribute('aria-pressed')!=='true'));
     },
     more() { removeHistoryResult(); const start=limit;limit+=PAGE;append(start); },
     view:({key})=>view(key),

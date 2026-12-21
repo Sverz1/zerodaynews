@@ -1742,11 +1742,24 @@ textarea { min-height:28dvh }
 }
 .sample-drawer {display:grid;grid-template-rows:1fr;transition:grid-template-rows .19s ease-out,opacity .16s ease-out}
 .sample-drawer[inert] {grid-template-rows:0fr;opacity:0}
-.sample-drawer>div {display:flex;flex-wrap:wrap;gap:0 13px;align-items:center;overflow:hidden;min-height:0}
-.sample-drawer small {font-size:.75rem;color:var(--meta)}
-.sample-drawer button {background:none;min-height:34px;padding:0 1px;color:var(--low);font-size:.81rem;text-decoration:underline;text-underline-offset:3px}
-.sample-drawer button:is(:hover,[aria-pressed=true]) {color:var(--medium);text-decoration-thickness:2px}
-.sample-drawer button:focus-visible {outline-offset:-1px}
-@media(max-width:650px){#list .it>.copy>.sample-drawer{grid-column:1/-1}}
-@media(pointer:coarse){#reader .codes button.reported-poc,.sample-drawer button,.group-link{min-height:44px}}
+.sample-drawer>div { overflow:hidden; min-height:0; min-width:0 }
+.sample-drawer table { width:100%; table-layout:fixed; border-collapse:collapse; text-align:left;
+  color:var(--body); font:400 .8125rem/1.45 Inter,system-ui,sans-serif; margin-bottom:8px }
+.sample-drawer caption { color:var(--medium); font-size:.78rem; font-weight:520; padding-block:6px; text-align:left }
+.sample-drawer :is(td,th) { padding:7px 4px; vertical-align:top; border-bottom:1px solid var(--line);
+  overflow-wrap:anywhere; white-space:normal; user-select:text; cursor:text }
+.sample-drawer th { color:var(--meta); font-weight:530; font-size:.75rem }
+.sample-drawer th:first-child { width:26% }
+.sample-drawer th:nth-child(2) { width:21% }
+.sample-drawer td:first-child { font:400 .75rem/1.55 var(--mono) }
+.sample-drawer td:last-child { direction:ltr; unicode-bidi:isolate }
+@media(max-width:650px){
+  #list .it>.copy>.sample-drawer { grid-column:1/-1 }
+  .sample-drawer table { font-size:.75rem }
+  .sample-drawer :is(td,th) { padding:6px 3px }
+  .sample-drawer th:first-child { width:7em }
+  .sample-drawer th:nth-child(2) { width:22% }
+  .sample-drawer td:first-child { font-size:.6875rem }
+}
+@media(pointer:coarse){#reader .codes button.reported-poc,.group-link{min-height:44px}}
 #live .time-value{font-family:var(--mono);font-variant-numeric:tabular-nums;white-space:pre}
