@@ -95,7 +95,10 @@
     const ts=Date.parse(raw);
     if (!Number.isFinite(ts)) return raw;
     const withTime=/T\d{2}:\d{2}/.test(raw);
-    return formatted(ts/1000, withTime?{day:'numeric',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit'}:{day:'numeric',month:'short',year:'numeric'});
+    const label=formatted(ts/1000, withTime
+      ? {year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}
+      : {year:'numeric',month:'2-digit',day:'2-digit'});
+    return label.replace(/,\s*/, ' ');
   };
   const time = n => formatted(n,{hour:'2-digit',minute:'2-digit'});
   const full = n => formatted(n,{dateStyle:'medium',timeStyle:'short'})+' · Europe/Rome';
@@ -1305,15 +1308,13 @@
         : external(target.href,linkHtml,'poc-link',label(title,title));
       const stars=r.stars!=null?`<small class="ref-stars">★ ${Number(r.stars)}</small>`:'';
       const copyUrl=target.archive||target.local;
-      const local=target.localOnly
-        ? `<span class="ref-local">${esc(text('Locale · presa il ','Local · captured on ')+captured)}</span>`
-        : copyUrl
-          ? (target.archive
-              ? archiveDownload(target.archive,esc(text('Scarica copia locale','Download local copy')+(captured?' · '+captured:'')),'poc-local-link',
-                  label(text('Scarica la copia locale della PoC: ','Download the local PoC copy: ')+captured,text('Scarica la copia locale della PoC: ','Download the local PoC copy: ')+captured))
-              : downloadExternal(target.local,esc(text('Scarica copia locale','Download local copy')+(captured?' · '+captured:'')),'poc-local-link',
-                  label(text('Scarica la copia locale della PoC: ','Download the local PoC copy: ')+captured,text('Scarica la copia locale della PoC: ','Download the local PoC copy: ')+captured)))
-          : `<span class="ref-missing">${esc(text('Non archiviata','Not archived'))}</span>`;
+      const downloadText=esc('Download'+(captured?' · '+captured:''));
+      const downloadLabel=label('Download'+(captured?' · '+captured:''));
+      const local=copyUrl
+        ? (target.archive
+            ? archiveDownload(target.archive,downloadText,'poc-local-link',downloadLabel)
+            : downloadExternal(target.local,downloadText,'poc-local-link',downloadLabel))
+        : `<span class="ref-missing">${esc(text('Non archiviata','Not archived'))}</span>`;
       const codes=(Array.isArray(r.cves)&&r.cves.length?r.cves:[r.cve]).filter(Boolean);
       return `<tr><td><span class="cve-code">${esc(unique(codes).join(', '))}</span></td>
         <td><div class="ref-repo">${primary}${stars}</div></td>
@@ -1322,7 +1323,7 @@
     const caption=text('PoC pubbliche','Public PoCs')+' · '+repositories(repos.length);
     return `<table class="ref-table">
       <caption>${esc(caption)}</caption>
-      <thead><tr><th scope="col">CVE</th><th scope="col">${esc(text('Repository','Repository'))}</th><th scope="col">${esc(text('Copia locale','Local copy'))}</th></tr></thead>
+      <thead><tr><th scope="col">CVE</th><th scope="col">${esc(text('Repository','Repository'))}</th><th scope="col">Download</th></tr></thead>
       <tbody>${rows}</tbody>
     </table>`;
   }

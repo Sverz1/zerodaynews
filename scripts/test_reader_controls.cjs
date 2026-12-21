@@ -95,19 +95,18 @@ async function check(browser,width,lang){
     assert.equal(await p.locator('#list .it').first().locator('.toggle').count(),1);
     assert.doesNotMatch(await p.locator('#list').innerText(),/Read here|Leggi qui|example\.invalid|CVE-DEMO/);
     assert.equal(await loc(badge).getAttribute('aria-expanded'),String(showRefs));
-    assert.equal(await loc('#list .ref-trigger').getAttribute('aria-expanded'),String(showRefs));
     assert.equal(await loc(detail).getAttribute('aria-expanded'),String(showDetails));
     assert.equal(await loc(drawer).evaluate(n=>n.inert),!showRefs);
     if(showRefs){
       assert.equal(await loc(drawer).locator('table.ref-table').count(),1);
       assert.equal(await loc(drawer).locator('tbody tr').count(),2);
       assert.equal(await loc(drawer).locator('.ref-empty').count(),0);
-      assert.equal(await loc(drawer).locator('a').count(),3);
+      assert.equal(await loc(drawer).locator('a').count(),4);
       assert.equal(await loc(drawer).locator('a[href="https://github.com/acme/demo-poc"]').count(),1);
-      assert.equal(await loc(drawer).locator('a[href="archive/pocs/acme/local-only-poc.md"]').count(),1);
+      assert.equal(await loc(drawer).locator('a[href="archive/pocs/acme/local-only-poc.md"]').count(),2);
       assert.match(await loc(drawer).textContent(),/2026/);
       assert.match(await loc(drawer).textContent(),/\d{2}:\d{2}/);
-      assert.equal(await loc(drawer).locator('a[download]').count(),2);
+      assert.equal(await loc(drawer).locator('a[download]').count(),4);
       assert.equal(await loc(drawer).evaluate(n=>n.scrollWidth<=n.clientWidth+1),true);
       assert.ok(await loc(drawer).evaluate(n=>n.getBoundingClientRect().bottom<=n.parentElement.querySelector('.reveal').getBoundingClientRect().top+1));
     }
@@ -117,7 +116,7 @@ async function check(browser,width,lang){
   await tap(badge);await checkState(true,true);
   await tap(detail);await checkState(true,false);
   await tap(badge);await checkState(false,false);
-  await tap('#list .ref-trigger');await checkState(true,false);
+  await tap(badge);await checkState(true,false);
   await tap('#list .toggle');await checkState(true,true);
   await tap(badge);await checkState(false,true);
   await tap(detail);
