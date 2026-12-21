@@ -1,13 +1,13 @@
 # 0dayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-21T08:50:47.467387Z
-- Notizie: 1304 · selezionate: 1278 · scartate: 26
+- Snapshot: 2026-12-21T09:01:21.207055Z
+- Notizie: 1305 · selezionate: 1279 · scartate: 26
 - Notizie con PoC: 73 · link PoC archiviati: 3452
 - PoC locali: 765
 
 ## Giorni
 
-- [2026-12-21](2026-12-21.md) — 14 notizie
+- [2026-12-21](2026-12-21.md) — 15 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
 - [2026-12-18](2026-12-18.md) — 121 notizie
@@ -77,12 +77,12 @@
 - **mobile** — 48 notizie
 - **network** — 127 notizie
 - **ot** — 46 notizie
-- **policy** — 93 notizie
-- **redteam** — 379 notizie
+- **policy** — 94 notizie
+- **redteam** — 380 notizie
 - **ricerca** — 184 notizie
 - **supply** — 41 notizie
 - **threatintel** — 5 notizie
-- **vulnerabilita** — 601 notizie
+- **vulnerabilita** — 602 notizie
 - **webapp** — 188 notizie
 
 ## Fonti
@@ -109,7 +109,7 @@
 - **hackthebox** — 10 notizie
 - **helpnet** — 19 notizie
 - **helpnet_mobile** — 5 notizie
-- **infosecuritymag** — 241 notizie
+- **infosecuritymag** — 242 notizie
 - **intruder** — 5 notizie
 - **jfrog** — 10 notizie
 - **kev** — 75 notizie
@@ -349,6 +349,7 @@
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | helpnet | Your compromised AI agent may look like a productive one |
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | helpnet | Your browser tabs can spy on each other through the GPU |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | helpnet | Why fake a customer when you can hijack a real one? |
+| [2026-12-21](2026-12-21.md) | Selezionata | vulnerabilita | infosecuritymag | VulnCheck Flags Sharp Rise in Exploited Bugs, Exceeding CISA Figures |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | helpnet | Signs of sensitive data keep turning up in workplace AI prompts |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | helpnet | RedAmon: Open-source AI penetration testing |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | helpnet | Native Instruments discloses customer data breach caused by an unrevoked credential |
