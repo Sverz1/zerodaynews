@@ -1,13 +1,13 @@
 # 0dayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-21T04:40:46.048218Z
-- Notizie: 1289 · selezionate: 1263 · scartate: 26
+- Snapshot: 2026-12-21T05:01:16.225648Z
+- Notizie: 1290 · selezionate: 1264 · scartate: 26
 - Notizie con PoC: 73 · link PoC archiviati: 4488
 - PoC locali: 761
 
 ## Giorni
 
-- [2026-12-21](2026-12-21.md) — 2 notizie
+- [2026-12-21](2026-12-21.md) — 3 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
 - [2026-12-18](2026-12-18.md) — 120 notizie
@@ -72,24 +72,24 @@
 - **cloud** — 137 notizie
 - **crypto** — 68 notizie
 - **difesa** — 232 notizie
-- **identita** — 84 notizie
+- **identita** — 85 notizie
 - **malware** — 442 notizie
 - **mobile** — 48 notizie
 - **network** — 127 notizie
 - **ot** — 46 notizie
 - **policy** — 91 notizie
-- **redteam** — 376 notizie
+- **redteam** — 377 notizie
 - **ricerca** — 183 notizie
 - **supply** — 41 notizie
 - **threatintel** — 5 notizie
-- **vulnerabilita** — 596 notizie
+- **vulnerabilita** — 597 notizie
 - **webapp** — 187 notizie
 
 ## Fonti
 
 - **agendadigitale** — 10 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 122 notizie
+- **bleeping_gnews** — 123 notizie
 - **bleeping_mobile** — 4 notizie
 - **certagid** — 10 notizie
 - **checkpoint** — 15 notizie
@@ -347,6 +347,7 @@
 | Data | Stato | Categoria | Fonte | Titolo |
 | --- | --- | --- | --- | --- |
 | [2026-12-21](2026-12-21.md) | Selezionata | cloud | helpnet | GitHub AI Scan now flags weak cryptography by default |
+| [2026-12-21](2026-12-21.md) | Selezionata | identita | bleeping_gnews | Critical Keycloak flaw reportedly exploited to hijack accounts |
 | [2026-12-21](2026-12-21.md) | Selezionata | policy | hackernews | Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography |
 | [2026-12-20](2026-12-20.md) | Selezionata | breach | helpnet | Week in review: Deloitte breach exposes staff data, NemesIIS attacks escalate to ransomware |
 | [2026-12-20](2026-12-20.md) | Selezionata | policy | record | Senate approves FISA renewal, sending it to Trump |
