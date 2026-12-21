@@ -139,6 +139,7 @@
     params = new URLSearchParams(location.search);
     const explicitOrder=params.get('order');
     if (first && !params.size && setting('ricorda')) params = new URLSearchParams(store.get('filtri')||'');
+    params.delete('demo');
     if (wanted('tipo')==='-') params.delete('tipo');
     if (wanted('fonte')==='-') params.delete('fonte');
     if (enabled('unread')) params.delete('read');
@@ -159,7 +160,6 @@
     const copy = new URLSearchParams(params);
     for (const k of ['q','pref','lang','item','mine']) copy.delete(k);
     if(!geo)copy.delete('order');
-    copy.delete('demo');
     return copy.toString();
   }
   function sync(mode='pushState') {
@@ -170,8 +170,8 @@
     if (location.protocol!=='file:' && location.search!=='?'+params) history[mode](null,'','?'+params);
   }
   function change(values,mode) {
-    // Category changes update results in place. Keep the viewport and previously loaded pages.
-    const keepPlace=Object.hasOwn(values,'cat');
+    // Update category and editorial filters in place. Keep the viewport and previously loaded pages.
+    const keepPlace=['cat','poc','exploit'].some(k=>Object.hasOwn(values,k));
     const before=keepPlace?window.scrollY:0;
     params.delete('item');
     params.delete('mine');
@@ -229,7 +229,7 @@
     if (!geo) {
       if (enabled('scartate') ? !it.scartata : !enabled('pref') && it.scartata) return false;
       if (enabled('hot') && !it.hot || enabled('breaking') && !it.breaking ||
-          enabled('exploit') && !it.review.reported || enabled('poc') && !it.poc?.available) return false;
+          enabled('exploit') && it.review?.observed!==true || enabled('poc') && it.poc?.available!==true) return false;
     } else {
       if (inItaly() && (!it.event_countries.includes('IT') ||
           section()==='abroad' && !it.foreign || section()==='regions' && !it.regions.length ||
@@ -429,12 +429,12 @@
   const filterGlyphs={poc:'filter-bolt',exploit:'filter-code',read:'check',unread:'mail',hot:'save',breaking:'breaking-outline',scartate:'archive-outline',
     fonte:'cerca',periodo:'calendar-outline',tipo:'story'};
   function flag(k) {
-    const hint=k==='poc'?text('Solo notizie con una PoC pubblica','Only stories with a public PoC'):
-      k==='exploit'?text('Exploit pubblico segnalato dalla fonte','Public exploit reported by the source'):
+    const hint=k==='poc'?text('Segnalazione di PoC pubblica','Public PoC reported'):
+      k==='exploit'?text('Sfruttamento documentato in attacchi reali','Documented exploitation in real-world attacks'):
       k==='scartate'?text('Mostra solo le notizie scartate','Show only discarded stories'):t(k);
     const glyph=filterGlyphs[k];
     return button('toggle',glyph?icon(glyph)+'<span>'+t(k)+'</span>':t(k),
-      `data-key="${k}" ${glyph?'class="filter-with-glyph" ':''}${on(enabled(k))} ${tip(hint)}`);
+      `data-key="${k}" ${glyph?'class="filter-with-glyph" ':''}${on(enabled(k))} ${k==='poc'||k==='exploit'?label(t(k)+' · '+hint,hint):tip(hint)}`);
   }
   const viewKey=()=>enabled('pref')?'preferiti':enabled('hot')?'hot':'selezione';
   const viewName=k=>k==='hot'?text('Da non perdere','Must read'):k==='preferiti'?text('Preferiti','Favorites'):t(k);
@@ -457,57 +457,6 @@
     setDisclosureName(el,open);
     el.innerHTML='<span aria-hidden="true">…</span>';
     return el.outerHTML;
-  }
-  // A local UI example. It has no connection to news items, filters or remote destinations.
-  function sampleList() {
-    const samples=[
-      [text('Lune di carta','Paper moons'), 'JavaScript', text('Un cielo di origami.','An origami sky.'),
-        text('Tre lune di carta illuminano un paesaggio immaginario.','Three paper moons light up an imaginary landscape.')],
-      [text('Giardino quieto','Quiet garden'), 'CSS', text('Un diario di fiori.','A flower journal.'),
-        text('Una pagina per ogni fiore del giardino, dal primo croco alle rose.','One page for each garden flower, from the first crocus to summer roses.')],
-      [text('Marea di vetro','Glass tide'), 'HTML', text('Cartoline dal mare.','Seaside postcards.'),
-        text('Una raccolta di cartoline dedicate ai colori delle onde.','A collection of postcards about the colours of the waves.')]
-    ];
-    return `<section id="sample-list" inert aria-labelledby="sample-note">
-      <div class="sample-wrap"><div class="sample-inner">
-      <div class="sample-top"><p id="sample-note">${text('Voci e fonti simulate','Simulated entries and sources')}</p>
-        ${button('demoList',icon('chiudi'),label(text('Chiudi la demo','Close demo')))}</div>
-      ${samples.map(([name,language,excerpt,note],i)=>`<div class="sample-entry">
-        ${button('demoPick',`<span>${name}</span>${icon('down')}`,`class="sample-title" aria-expanded="false" aria-controls="sample-info-${i}"`)}
-        <div class="sample-info" id="sample-info-${i}" hidden>
-          <div class="sample-origin"><span>GitHub · Demo</span><span>${language}</span></div>
-          <p><b>README</b> ${excerpt}</p>
-          ${button('demoDetail',text('Apri esempio','View sample'),`class="sample-link" aria-expanded="false" aria-controls="sample-note-${i}"`)}
-          <div class="sample-story" id="sample-note-${i}" hidden><p>${note}</p>
-            ${button('demoBack',text('Torna alla lista','Back to list'),'class="sample-link"')}</div>
-        </div></div>`).join('')}
-      </div></div></section>`;
-  }
-  function selectExample(target) {
-    for(const choice of $$('#sample-list .sample-title')) {
-      const current=choice===target;
-      choice.setAttribute('aria-expanded',String(current));
-      const info=choice.nextElementSibling;
-      info.hidden=!current;
-      $('.sample-link',info).setAttribute('aria-expanded','false');
-      $('.sample-story',info).hidden=true;
-    }
-  }
-  function revealExample(node) {
-    const scroller=node.closest('.scroll');
-    const box=node.getBoundingClientRect(),area=scroller.getBoundingClientRect();
-    if(box.bottom>area.bottom)scroller.scrollTop+=box.bottom-area.bottom+4;
-    else if(box.top<area.top)scroller.scrollTop-=area.top-box.top+4;
-  }
-  function showExamples(open) {
-    const trigger=$('#demo-trigger'),list=$('#sample-list');
-    trigger.setAttribute('aria-expanded',String(open));
-    list.inert=!open;
-    if(!open) {
-      selectExample(null);
-      trigger.focus({preventScroll:true});
-      if(wanted('demo')==='poc') { params.delete('demo');sync('replaceState'); }
-    }
   }
   function sidebar() {
     const a=$('#aside'), sc=$('.scroll',a);
@@ -536,13 +485,10 @@
       <section class="quick"><div class="cap filter-heading">
         <span id="sidebar-filter-title">${icon('funnel')}<span>${t('filters')}</span></span>
         ${button('clearAll',icon('broom')+`<span>${text('Azzera filtri','Clear filters')}</span>`,'class="sidebar-clear" '+(canClearFilters()?'':'hidden'))}
-      </div><div class="quick-options">${button('demoList',icon('filter-bolt')+'<span>PoC</span><small>Demo</small>',
-        'id="demo-trigger" class="filter-with-glyph" aria-controls="sample-list" aria-expanded="false"')}
-        ${flag('exploit')+flag('scartate')+flag('breaking')}</div>${sampleList()}</section>
+      </div><div class="quick-options">${flag('poc')+flag('exploit')+flag('scartate')+flag('breaking')}</div></section>
       ${groups.map(facet).join('')}
       </div><div class="bottom">${button('settings',t('settings'))}
       ${button('how','?',label(t('how')))}${button('apply',text('Applica','Apply'),'class="apply"')}</div>`;
-    if (wanted('demo')==='poc')showExamples(true);
     if (openMonth) {
       const calendar=$('#period-calendar',a);
       calendar.inert=false;
@@ -741,6 +687,7 @@
   function staticPocIndicator(it) {
     const p=it.poc;
     if (p?.available!==true) return '';
+    if (enabled('poc') || enabled('exploit')) return '<span class="reported-poc">PoC</span>';
     const repos=publicPocs(it);
     const target=safeUrl(p.url)||safeUrl(repos[0]?.url);
     const n=Number(p.count)||repos.length||1;
@@ -750,6 +697,7 @@
       `<span class="reported-poc" aria-label="${esc(hint)}">${inner}</span>`;
   }
   function pocSection(it) {
+    if (enabled('poc') || enabled('exploit')) return '';
     const repos=publicPocs(it);
     if (!repos.length) return '';
     return `<div class="poc-section">
@@ -1069,7 +1017,7 @@
     else for (const button of $$('[data-order-mode]')) button.setAttribute('aria-pressed',String(button.dataset.orderMode===order));
     const matching=DATA.items.filter(it=>matches(it));
     const direct=byId.get(wanted('item'));
-    const includeDirect=direct && !matching.includes(direct) && !enabled('hot') && !enabled('pref') && !enabled('read') && !enabled('unread') && !enabled('scartate');
+    const includeDirect=direct && !enabled('exploit') && !enabled('poc') && !matching.includes(direct) && !enabled('hot') && !enabled('pref') && !enabled('read') && !enabled('unread') && !enabled('scartate');
     if (!geo && includeDirect) matching.push(direct);
     visible=ranked(matching);
     if (geo && includeDirect) visible.unshift(direct);
@@ -1080,7 +1028,10 @@
     const status=viewKey()!=='selezione'?viewName(viewKey()):inItaly()?t(section()):'';
     const regionInfo=inItaly() && section()==='regions' && !wanted('region') ? text('Le regioni con 0 notizie non hanno aggiornamenti verificati.','Regions with 0 stories have no verified updates.') : '';
     $('#count').innerHTML=`${status?status+' · ':''}${!geo||active.length||status||wanted('q')?`<span>${summary(visible.length)}</span>`:''} ${regionInfo?'<small>'+regionInfo+'</small>':''}`;
-    $('#list').innerHTML=visible.length?'':`<p class="empty">${inItaly() && section()==='regions'?
+    $('#list').innerHTML=visible.length?'':`<p class="empty" role="status">${enabled('exploit')?
+      text('Nessuna notizia con sfruttamento documentato per questi filtri.','No stories with documented exploitation match these filters.'):
+      enabled('poc')?text('Nessuna segnalazione di PoC pubblica per questi filtri.','No public PoC reports match these filters.'):
+      inItaly() && section()==='regions'?
       text('Nessun aggiornamento regionale verificato.','No verified regional updates.'):
       text('Nessuna notizia con questi filtri.','No stories match these filters.')}</p>`;
     if (enabled('pref') && historySaves.size) limit=Math.max(limit,visible.length);
@@ -1848,29 +1799,6 @@
   }
   const actions={
     theme, settings, how:about, refreshNews,close:closePanel,apply:closePanel,
-    demoList({btn}) {
-      const opening=$('#sample-list').inert;
-      showExamples(opening);
-      if(opening && btn.matches(':focus-visible'))$('#sample-list .sample-title').focus({preventScroll:true});
-    },
-    demoPick({btn}) {
-      selectExample(btn.getAttribute('aria-expanded')==='true'?null:btn);
-      if(!btn.nextElementSibling.hidden)revealExample(btn.nextElementSibling);
-    },
-    demoDetail({btn}) {
-      const detail=btn.nextElementSibling;
-      detail.hidden=!detail.hidden;
-      btn.setAttribute('aria-expanded',String(!detail.hidden));
-      if(!detail.hidden) {
-        revealExample(detail);
-        $('button',detail).focus({preventScroll:true});
-      }
-    },
-    demoBack({btn}) {
-      const entry=btn.closest('.sample-entry');
-      selectExample(null);
-      $('.sample-title',entry).focus({preventScroll:true});
-    },
     compactTimeline() {
       panel(text('Cronologia CVE','CVE timeline'),'<div class="compact-days"></div>');
       timeline.compact($('.compact-days'));
@@ -2087,11 +2015,6 @@
     render();
   });
   document.addEventListener('keydown',e=>{
-    if(e.key==='Escape' && e.target.closest('#demo-trigger,#sample-list') && !$('#sample-list').inert) {
-      e.preventDefault();
-      showExamples(false);
-      return;
-    }
     if ($('#panel').open) return;
     if (e.key==='/' && !e.metaKey && !e.ctrlKey && !e.altKey && !e.target.closest('input,textarea,select')) {
       e.preventDefault();$('#q').focus();
@@ -2124,7 +2047,6 @@
   try {
     DATA=window.OBS_DATA;
     start(true);
-    if(wanted('demo')==='poc' && $('#filt').getClientRects().length)actions.filters();
   } catch (error) {
     $('#reader').textContent=brand+' · Dati non disponibili / Data unavailable';
     throw error;
