@@ -28,6 +28,7 @@ document.body.insertAdjacentHTML('afterbegin', `<svg width="0" height="0" aria-h
   <symbol id="i-terminal-outline" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m7 9 3 3-3 3m6 0h4"/></symbol>
   <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7.5 3V7M16.5 3V7M3 10H21"/></symbol>
   <symbol id="i-archive-outline" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="5" rx="1"/><path d="M5 9v9a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V9m-9 4h4"/></symbol>
+  <symbol id="i-archived-filled" viewBox="0 0 24 24"><path d="M3.5 8h17v11a1.5 1.5 0 0 1-1.5 1.5H5A1.5 1.5 0 0 1 3.5 19Z"/><rect x="2" y="3.5" width="20" height="5" rx="1.25"/><path d="M3.7 8.5h16.6M9 13h6" fill="none" stroke="var(--read-cut,currentColor)" stroke-width="2"/></symbol>
   <symbol id="i-breaking-outline" viewBox="0 0 24 24"><path d="M3 9h5l9-5v15l-9-5H3zM8 9v5m-3 0 1.5 6H10l-1.6-5.7M20 9a4 4 0 0 1 0 5"/></symbol>
   <symbol id="i-discard-outline" viewBox="0 0 24 24"><path d="M3 6h18M9 6V3h6v3M5 6l1 13a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2l1-13M10 10v7m4-7v7"/></symbol>
   <symbol id="i-advisory-outline" viewBox="0 0 24 24"><path d="M12 2.5 20.5 6v5c0 5.1-3.8 8.5-8.5 10.5C7.3 19.5 3.5 16.1 3.5 11V6zM12 8v4.5m0 3v.2"/></symbol>

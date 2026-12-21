@@ -27,7 +27,7 @@
     }
     store.set('reader-v2',1);
   }
-  const prefs = store.list('pref'), read = store.list('lette');
+  const prefs = store.list('pref'), read = store.list('lette'), archived = store.list('archiviate');
   let batchRead, batchTimer;
   const visits = (+store.get('visite') || 0)+1;
   store.set('visite', visits);
@@ -57,7 +57,8 @@
     periodo:['Periodo','Period'],
     hot:['Segnalibri','Must-read'],scartate:['Scartate','Discarded'],exploit:['Exploited'],
     poc:['PoC','PoC'], defense:['Prompt difesa','Defense prompt'], red:['Prompt red','Red prompt'],
-    read:['Lette','Read'],unread:['Non lette','Unread'],breaking:['Breaking'],advisory:['Advisory'],cve:['CVE'],
+    read:['Lette','Read'],unread:['Non lette','Unread'],archived:['Archiviate','Archived'],
+    breaking:['Breaking'],advisory:['Advisory'],cve:['CVE'],
     settings:['Impostazioni','Settings'],how:['Come funziona','How it works'],
     close:['Chiudi','Close'],reset:['Azzera','Clear'],calendar:['Cronologia','Timeline'],source:['Fonte','Source'],
     latest:['Più recenti','Latest'],featured:['In evidenza','Featured'],
@@ -167,7 +168,10 @@
   };
 
   // Keep the existing deep links. Reading views never become remembered filters.
-  const readingView=()=>enabled('unread')?'unread':enabled('read')?'read':null;
+  const readingTabs=['read','unread','archived'];
+  const readingView=()=>enabled('unread')?'unread':enabled('read')?'read':enabled('archived')?'archived':null;
+  // Archiving keeps an article read and available in the main feed and saved views.
+  const readingState=id=>!read.has(id)?'unread':archived.has(id)?'archived':'read';
   // Keep the historical keys in storage and accept links in either language.
   const filterAliases=[['periodo','period'],['scartate','discarded']];
   function normalizeView() {
@@ -185,13 +189,12 @@
       params.delete('pref');
       params.delete('hot');
     } else if(enabled('pref')) params.delete('hot');
-    for(const key of ['read','unread'])if(key!==active)params.delete(key);
+    for(const key of readingTabs)if(key!==active)params.delete(key);
   }
   function storedFilters(name) {
     const stored=new URLSearchParams(store.get(name)||'');
     // Older versions saved the reading state alongside the facets.
-    stored.delete('read');
-    stored.delete('unread');
+    for(const key of readingTabs)stored.delete(key);
     return stored;
   }
   function restore(first=false) {
@@ -217,7 +220,7 @@
   }
   function filterString() {
     const copy = new URLSearchParams(params);
-    for (const k of ['q','pref','lang','item','mine','read','unread']) copy.delete(k);
+    for (const k of ['q','pref','lang','item','mine',...readingTabs]) copy.delete(k);
     if(!geo)copy.delete('order');
     return copy.toString();
   }
@@ -311,11 +314,12 @@
   let lastQuery, terms;
   function countReading(counts,it) {
     // Same scope as a clean feed, across all pages. Discarded stories remain opt-in.
-    if(!it.scartata) counts[read.has(it.id)?'read':'unread']++;
+    if(!it.scartata) counts[readingState(it.id)]++;
   }
   function matchesBase(it,except) {
     if (enabled('pref') && !saved(it)) return false;
-    if (enabled('read') && !read.has(it.id) || enabled('unread') && read.has(it.id)) return false;
+    const tab=readingView();
+    if(tab && readingState(it.id)!==tab)return false;
     if (!geo) {
       if (enabled('scartate') ? !it.scartata : !enabled('pref') && it.scartata) return false;
       if (enabled('cve') && !(Array.isArray(it.cve) && it.cve.some(id=>typeof id==='string' && id.trim()))) return false;
@@ -366,7 +370,7 @@
   function newsView() {
     const counts=Object.fromEntries(groups.map(k=>[k,new Map()]));
     const active=groups.filter(k=>params.has(k)).map(k=>[k,selected(k)]);
-    const matching=[], reading={read:0,unread:0};
+    const matching=[], reading={read:0,unread:0,archived:0};
     // Count each bulletin once per facet value, even across multiple sources.
     const onlyAdvisories=enabled('advisory');
     items: for(const it of DATA.items) {
@@ -656,7 +660,7 @@
   const filterGlyphs={poc:'filter-bolt',exploit:'broken-wall',read:'check',unread:'mail',hot:'save',breaking:'breaking-outline',scartate:'discard-outline',advisory:'advisory-outline',cve:'cve-mark',
     fonte:'cerca',periodo:'calendar-outline',tipo:'story'};
   function readingButton(k) {
-    const glyph=k==='read'?'read-filled':'unread-filled';
+    const glyph=k+'-filled';
     return button('view',icon(glyph)+'<span>'+t(k)+'</span>',`data-key="${k}" ${on(enabled(k))}`);
   }
   const breakingHelpTitle=()=>text('Come funziona Breaking','How Breaking is selected');
@@ -788,8 +792,11 @@
       <div class="view-caption">
         <span class="view-name" aria-live="polite">${viewName(view)}${view==='hot'&&!geo?'<span class="must-count"></span>':''}</span>
       </div>
-      <div class="mode-state" role="group" aria-label="${text('Viste di lettura','Reading views')}">${readingButton('read')+readingButton('unread')}</div>
-      ${geo?'':button('readView','','id="mark-view" aria-live="polite"')}
+      <div class="mode-state" role="group" aria-label="${text('Viste di lettura','Reading views')}">${readingTabs.map(readingButton).join('')}</div>
+      ${geo?'':`<div class="reading-actions">
+        ${button('readView','','id="mark-view" aria-live="polite"')}
+        ${view==='read'?button('archiveRead',text('Archivia tutte','Archive all'),'id="archive-view" '+tip(text('Sposta in Archiviate le lette di questa vista','Move the read stories in this view to Archived'))):''}
+      </div>`}
       </div>
       <section class="quick"><div class="cap filter-heading">
         <span id="sidebar-filter-title">${icon('funnel')}<span>${t('filters')}</span>
@@ -1740,7 +1747,7 @@
     else for (const button of $$('[data-order-mode]')) button.setAttribute('aria-pressed',String(button.dataset.orderMode===order));
     const matching=snapshot?.matching || DATA.items.filter(it=>matches(it));
     const direct=byId.get(wanted('item'));
-    const includeDirect=direct && !enabled('advisory') && !enabled('cve') && !enabled('breaking') && !enabled('exploit') && !enabled('poc') && !matching.includes(direct) && !enabled('hot') && !enabled('pref') && !enabled('read') && !enabled('unread') && !enabled('scartate');
+    const includeDirect=direct && !enabled('advisory') && !enabled('cve') && !enabled('breaking') && !enabled('exploit') && !enabled('poc') && !matching.includes(direct) && !enabled('hot') && !enabled('pref') && !readingView() && !enabled('scartate');
     if (!geo && includeDirect) matching.push(direct);
     visible=ranked(matching);
     const mustCount=$('#aside .must-count');
@@ -1765,7 +1772,8 @@
       inItaly() && section()==='regions'?
       text('Nessun aggiornamento regionale verificato.','No verified regional updates.'):
       readingView() && !canClearFilters()?
-      (enabled('read')?text('Non hai ancora letto nessuna notizia.','You haven’t read any stories yet.'):
+      (enabled('archived')?text('Nessuna notizia archiviata. Puoi archiviarle da Lette.','No archived stories. You can archive them from Read.'):
+        enabled('read')?text('Nessuna notizia in Lette.','No stories in Read.'):
         text('Non ci sono notizie da leggere.','No unread stories.')):
       text('Nessuna notizia con questi filtri.','No stories match these filters.')}</p>`;
     if (enabled('pref') && historySaves.size) limit=Math.max(limit,visible.length);
@@ -2478,7 +2486,7 @@
     }
   }
   function updateReadingCounts(tallies) {
-    const counts=tallies || {read:0,unread:0};
+    const counts=tallies || {read:0,unread:0,archived:0};
     if(!tallies)for(const it of DATA.items)countReading(counts,it);
     for(const btn of $$('#aside .mode-state button')){
       const key=btn.dataset.key,count=counts[key];
@@ -2486,19 +2494,27 @@
       btn.setAttribute('aria-label',t(key)+' · '+count);
     }
   }
+  const pendingReadUndo=()=>batchRead?.view===viewKey() ? batchRead.ids.size : 0;
   function updateMarkView() {
     const control=$('#mark-view');
     if(!control)return;
-    const count=batchRead?.size || 0;
-    const caption=count?text('Annulla','Undo')+' · '+count:text('Segna tutte come lette','Mark all as read');
+    const count=pendingReadUndo();
+    const tab=readingView();
+    const caption=count?text('Annulla','Undo')+' · '+count:
+      tab==='archived'?text('Riporta tutte in Lette','Restore all to Read'):
+      tab==='read'?text('Tutte da leggere','Mark all as unread'):text('Segna tutte come lette','Mark all as read');
     if(control.textContent!==caption)control.textContent=caption;
-    control.setAttribute('aria-disabled',String(!count && !visible.some(it=>!read.has(it.id))));
-    control.dataset.tip=count?text('Annulla l’ultima lettura collettiva','Undo marking these stories read'):
+    const from=tab||'unread';
+    const available=visible.some(it=>readingState(it.id)===from);
+    control.setAttribute('aria-disabled',String(!count && !available));
+    $('#archive-view')?.setAttribute('aria-disabled',String(!available));
+    control.dataset.tip=count?text('Ripristina lo stato di lettura precedente','Restore the previous read status'):
+      tab==='read'?text('Segna come non lette tutte le notizie di questa vista, incluse le altre pagine','Mark all stories in this view as unread, including unloaded stories'):
       text('Solo le notizie di questa vista, incluse le altre pagine','Only this view, including unloaded stories');
   }
   // Storage events can be delayed in background tabs. Merge against current
   // browser state before writing too, without replacing an open article.
-  const personalLists={pref:prefs,lette:read,mustIncluded,mustExcluded};
+  const personalLists={pref:prefs,lette:read,archiviate:archived,mustIncluded,mustExcluded};
   const personalKeys=new Set([...Object.keys(personalLists),'past-saves'].map(k=>store.key(k)));
   let personalFrame;
   function syncPersonal() {
@@ -2511,10 +2527,11 @@
         list.clear();
         for(const v of values)list.add(v);
         changed=true;
-        if(list===read)for(const id of batchRead||[])if(!read.has(id))batchRead.delete(id);
       } catch { /* Storage unavailable. Keep this tab's in-memory state. */ }
     }
     if(!changed)return;
+    if(batchRead)for(const id of batchRead.ids)
+      if(readingState(id)!==batchRead.to)batchRead.ids.delete(id);
     restoreSaves();
     if(!personalFrame)personalFrame=requestAnimationFrame(()=>{
       personalFrame=null;
@@ -2536,27 +2553,34 @@
       }
     });
   }
-  function markCurrentView() {
+  function markCurrentView({btn}) {
+    if(btn.getAttribute('aria-disabled')==='true')return;
+    const archive=btn.id==='archive-view';
+    const undo=!archive && !!pendingReadUndo();
     syncPersonal();
-    clearTimeout(batchTimer);
-    if(batchRead?.size) {
-      for(const id of batchRead)read.delete(id);
-      batchRead=null;
-    } else {
-      const ids=visible.filter(it=>!read.has(it.id)).map(it=>it.id);
-      if(!ids.length)return;
-      batchRead=new Set(ids);
-      for(const id of batchRead)read.add(id);
-      batchTimer=setTimeout(()=>{batchRead=null;updateMarkView()},10000);
+    const from=undo?batchRead.to:readingView()||'unread';
+    const to=undo?batchRead.from:archive?'archived':from==='read'?'unread':'read';
+    const ids=undo?batchRead.ids:new Set(visible.filter(it=>readingState(it.id)===from).map(it=>it.id));
+    if(!ids.size)return;
+    const list=from==='archived'||to==='archived'?archived:read;
+    const add=list===archived?to==='archived':to==='read';
+    for(const id of ids) {
+      if(add)list.add(id);else list.delete(id);
     }
-    store.set('lette',JSON.stringify([...read]));
+    store.set(list===archived?'archiviate':'lette',JSON.stringify([...list]));
+    clearTimeout(batchTimer);
+    batchRead=undo?null:{ids,from,to,view:viewKey()};
+    if(batchRead)batchTimer=setTimeout(()=>{batchRead=null;updateMarkView()},10000);
+    const focus=archive && btn.matches(':focus-visible');
     render();
+    if(focus)$('#mark-view').focus({preventScroll:true});
   }
   function mark(it,on=true) {
     syncPersonal();
     // A later explicit action on an individual story takes precedence over Undo.
-    batchRead?.delete(it.id);
+    batchRead?.ids.delete(it.id);
     const changed=read.has(it.id)!==on;
+    if(!on && archived.delete(it.id))store.set('archiviate',JSON.stringify([...archived]));
     if (on) read.add(it.id); else read.delete(it.id);
     if(changed && !readingView())updateReadingCounts();
     store.set('lette',JSON.stringify([...read]));
@@ -2780,17 +2804,17 @@
       return;
     }
     const tab=readingView();
-    if (!['selezione','preferiti','hot','read','unread'].includes(key))return;
+    if (!['selezione','preferiti','hot',...readingTabs].includes(key))return;
     if (key===tab) key='selezione';
     if (key===viewKey())return;
     // A user-initiated switch starts clean. Back/Forward and reload instead
     // restore the explicit tab and its own temporary filters from the URL.
-    if(tab || key==='read' || key==='unread') {
+    if(tab || readingTabs.includes(key)) {
       params=new URLSearchParams();
       for(const field of $$('#aside [data-search]'))field.value='';
       const calendar=$('#period-calendar');
       if(calendar)calendar.inert=true;
-      if(key==='read' || key==='unread')params.set(key,'1');
+      if(readingTabs.includes(key))params.set(key,'1');
     }
     change({pref:key==='preferiti'?'1':null,hot:key==='hot'?'1':null,mine:wanted('mine')});
   }
@@ -2998,6 +3022,7 @@
       }
     },
     readView:markCurrentView,
+    archiveRead:markCurrentView,
     seen() {
       syncPersonal();
       DATA.items.forEach(it=>read.add(it.id));
@@ -3007,11 +3032,11 @@
       closePanel();render();
     },
     reset() {
-      if (!confirm(text('Azzera preferiti, letti e filtri di questa edizione?','Reset favourites, read state and filters for this edition?'))) return;
+      if (!confirm(text('Azzera preferiti, letture, archiviate e filtri di questa edizione?','Reset favorites, read status, archived status and filters for this edition?'))) return;
       clearTimeout(batchTimer);batchRead=null;
-      prefs.clear();read.clear();since=0;
+      prefs.clear();read.clear();archived.clear();since=0;
       historySaves.clear();store.set('past-saves',null);
-      for (const k of ['miei','filtri','pref','lette','ultimaVisita']) store.set(k,null);
+      for (const k of ['miei','filtri','pref','lette','archiviate','ultimaVisita']) store.set(k,null);
       closePanel();
       actions.clearAll();
     }
