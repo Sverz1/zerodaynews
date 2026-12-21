@@ -99,10 +99,10 @@ small { color:var(--meta); font-size:.8125rem; display:block }
   #reader #list .it :is(.why,.full-summary,.story-context,.editorial-brief) { max-inline-size:120ch }
   @media (prefers-reduced-motion:no-preference) {
     #reader-width .monitor rect { transition:x .32s linear,width .32s linear }
-    #reader { transition:width .32s linear,padding-inline .32s linear }
-    #reader > .columns { transition:grid-template-columns .32s linear }
-    :root:not(.large-type) #reader .top::before { transition:inset-inline .32s linear }
-    #reader #list > :is(.it,.day-divider) { transition:max-inline-size .32s linear }
+    #reader.width-interactive { transition:width .32s linear,padding-inline .32s linear }
+    #reader.width-interactive > .columns { transition:grid-template-columns .32s linear }
+    :root:not(.large-type) #reader.width-interactive .top::before { transition:inset-inline .32s linear }
+    #reader.width-interactive #list > :is(.it,.day-divider) { transition:max-inline-size .32s linear }
   }
 }
 .columns { display:grid; grid-template-columns:var(--left) var(--space) minmax(0,1fr) var(--air) var(--right) }
@@ -120,20 +120,17 @@ h1 { font-size:1.68rem; font-weight:550; letter-spacing:-.05em; display:flex }
 }
 .find { display:grid; grid-column:3; min-width:0; gap:0 }
 .find-controls { display:flex; align-items:center; min-width:0; gap:6px }
-#active-filters { display:flex; align-items:center; gap:4px; min-width:0; block-size:var(--filter-slot);
-  overflow-x:auto; overflow-y:hidden; overscroll-behavior-inline:contain; scrollbar-width:thin; scrollbar-color:var(--border) transparent; white-space:nowrap }
-#active-filters > button { flex:none; min-inline-size:0; max-inline-size:100%; min-block-size:30px; padding:2px 6px;
-  border:1px solid transparent; border-radius:0; background:transparent; color:var(--body); font-size:.8125rem; gap:4px }
-#active-filters > button > span { min-inline-size:0; overflow:hidden; text-overflow:ellipsis }
-#active-filters > button:hover { border-color:transparent; color:var(--ink); text-decoration:underline; text-underline-offset:.2em }
-#active-filters > button:focus-visible { outline-offset:-2px }
-#active-filters > button.active-filter-with-icon { color:var(--ink); font-weight:570; border-block-end-color:var(--line) }
-#active-filters > button.active-filter-with-icon:is(:hover,:focus-visible) { border-block-end-color:var(--meta) }
-#active-filters > button > .ic { flex:none }
-#active-filters > button > .active-filter-values { display:flex; align-items:center; gap:5px }
-.active-filter-val { display:inline-flex; align-items:center; gap:4px }
-.active-filter-val,.active-filter-val > span { min-inline-size:0; overflow:hidden; text-overflow:ellipsis }
-.active-filter-val .ic { flex:none; width:15px; height:15px; stroke-width:1.65 }
+#refresh-status {
+  min-inline-size:0; block-size:var(--filter-slot); display:grid; place-content:center;
+  text-align:center; font-size:.8rem; line-height:1.28; font-variant-numeric:tabular-nums;
+  color:var(--body); white-space:pre-line;
+}
+@media (max-width:920px) {
+  #refresh-status { font-size:.76rem }
+}
+@media (max-width:380px) {
+  #refresh-status { font-size:.72rem }
+}
 .search { background:var(--field); border-radius:13px; border:1px solid var(--border); flex:1; height:3rem; padding:0 18px; gap:16px; min-width:0; color:var(--body) }
 .search:focus-within { border-color:var(--low); box-shadow:0 0 0 1px var(--low) }
 .search input { flex:1; height:100%; outline:none; color:var(--ink); font-size:1rem }
@@ -193,8 +190,7 @@ kbd { font:inherit }
 #aside .facet-glyph { display:inline-flex; color:var(--meta) }
 #aside summary .facet-glyph .ic { transform:none }
 #aside details[data-group="periodo"] > summary .facet-glyph .ic,
-#aside .quick-options > button:is([data-key="scartate"],[data-key="breaking"]) > .ic,
-#active-filters > button:is([data-key="scartate"],[data-key="breaking"],[data-key="periodo"]) .active-filter-val > .ic { stroke-width:1.5 }
+#aside .quick-options > button:is([data-key="scartate"],[data-key="breaking"]) > .ic { stroke-width:1.5 }
 
 #aside .source-facet-row .source-search input { flex:1; min-inline-size:0 }
 @container view-modes (max-width:12rem) { #aside .mode-state button .ic { width:13px; height:13px } }
@@ -1580,9 +1576,9 @@ textarea { min-height:28dvh }
   padding:0; justify-content:center; color:var(--meta); line-height:1;
 }
 #aside .mode-views > button > .ic {
-  display:block; width:17px; height:17px; stroke-width:1.9;
+  display:block; width:18px; height:18px; stroke-width:1.9;
 }
-#aside .mode-views > button[data-key="preferiti"] > .ic { width:16px; height:16px }
+#aside .mode-views > button[data-key="preferiti"] > .ic { width:17px; height:17px }
 #aside .mode-views > button:is(:hover,:focus-visible) { color:var(--ink); background:transparent }
 #aside .mode-views {
   padding:4px; background:none; border:0; border-radius:0; box-shadow:none;
@@ -1602,7 +1598,7 @@ textarea { min-height:28dvh }
   inset-block-end:6px; border-radius:2px; background:currentColor;
 }
 #aside .view-caption { display:flex; align-items:center; justify-content:center; min-block-size:30px }
-#aside .view-name { color:var(--ink); font-size:.9375rem; font-weight:550 }
+#aside .view-name { color:var(--ink); font-size:1rem; line-height:1.35; font-weight:550 }
 #aside .mode-views button:focus-visible {
   outline:2px solid var(--low); outline-offset:-2px;
 }
@@ -1620,7 +1616,6 @@ textarea { min-height:28dvh }
 :root { --header-size:calc(max(82px,var(--top)) + var(--filter-slot)); scrollbar-gutter:stable }
 #reader { overflow-anchor:none }
 .layout { min-block-size:calc(100dvh - var(--header-size)) }
-#active-filters { scrollbar-width:none }
 #aside .quick .filter-heading { grid-template-columns:1fr auto }
 #aside .quick .quick-options > button { font-weight:400 }
 #aside .quick .sidebar-clear { justify-self:end }
@@ -1645,17 +1640,14 @@ textarea { min-height:28dvh }
 }
 #reader .edition-stamp #live:is(:hover,:focus-visible):not([aria-disabled=true]) { color:var(--ink) }
 #reader .edition-stamp #live[aria-busy=true] { color:var(--low) }
-#reader .edition-stamp #live[data-result=success] { color:var(--state-read) }
+#reader .edition-stamp #live[data-result=edition] { color:var(--low) }
 #reader .edition-stamp #live[data-result=error] { color:var(--heart) }
 #reader .edition-stamp #live[aria-disabled=true] { cursor:default }
 @media (pointer:coarse),(max-width:920px) {
   #reader .edition-stamp #live { min-height:44px; min-width:44px }
 }
-/* Reserve the strip at all times. Only its contents animate. */
-#active-filters[aria-hidden="true"] { visibility:hidden }
 @media (prefers-reduced-motion:no-preference) {
   @keyframes filter-in { from { opacity:0; transform:translateY(-4px) } }
-  #active-filters[aria-hidden="false"] > button { animation:filter-in .16s ease-out }
   #aside .cats .choice[aria-pressed=true] .choice-status .ic { animation:filter-in .16s ease-out }
 }
 #count.security-filter-strip {
@@ -1722,7 +1714,6 @@ textarea { min-height:28dvh }
     transparent calc(50% + 12px),black calc(50% + 13px));
 }
 #list > .it:has(> .edge-like[aria-pressed=false])::after { opacity:0 }
-#list > .it:has(> .edge-like[aria-pressed=false]):is(:hover,:focus-within)::after { opacity:.58 }
 @media (max-width:1399px) {
   #list > .it { --rail-end:-8px }
   #list > .it:is(.ordinary-story,.featured-reading) { padding-inline-end:32px }
@@ -1909,8 +1900,7 @@ textarea { min-height:28dvh }
 }
 #list .topic-strip > button > .ic { width:19px; height:19px; stroke-width:1.7 }
 #list .topic-strip > button:is(:hover,:focus-visible) { color:var(--ink) }
-#list .topic-strip > button[aria-pressed=true], #aside .cats .choice[aria-pressed=true] > .ic:first-child,
-#active-filters [data-key=cat] .active-filter-val > .ic {
+#list .topic-strip > button[aria-pressed=true], #aside .cats .choice[aria-pressed=true] > .ic:first-child {
   color:var(--topic-accent); stroke-width:2;
 }
 #list .topic-strip > button[aria-pressed=true]::after {
@@ -1945,8 +1935,7 @@ textarea { min-height:28dvh }
   cursor:pointer; font:550 .8125rem/1.35 Inter,system-ui,sans-serif; color:var(--heart);
 }
 #reader .codes button.reported-poc:is(:hover,:focus-visible,[aria-expanded=true]) { text-decoration:underline; text-underline-offset:3px }
-#reader .reported-poc .ic,#aside .quick-options button[data-key=poc] > .ic,
-#active-filters [data-key=poc] .active-filter-val > .ic {
+#reader .reported-poc .ic,#aside .quick-options button[data-key=poc] > .ic {
   width:16px; height:16px; overflow:visible; flex:none; transform:none; fill:currentColor; stroke:none;
 }
 #reader .it .actions .story-action.toggle {

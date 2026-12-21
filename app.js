@@ -324,13 +324,18 @@
         'class="order-mode" data-key="breaking" '+on(enabled('breaking'))+' '+tip(text('Filtra le notizie Breaking','Filter breaking stories')))}
     </div>`;
   }
+  // Restore before the first row is painted. The media query decides whether
+  // the preference fits this viewport without erasing it on smaller screens.
+  $('#reader').classList.toggle('wide',store.get('wide')==='1');
   let widthFrame;
   function changeWidth(){
     const reader=$('#reader');
     const edge=$('.top').getBoundingClientRect().bottom+24;
     const anchor=scrollY>0 && $$('#list > .it').find(row=>row.getBoundingClientRect().bottom>edge);
     const top=anchor && anchor.getBoundingClientRect().top;
+    reader.classList.add('width-interactive');
     const wide=reader.classList.toggle('wide');
+    store.set('wide',wide?'1':null);
     cancelAnimationFrame(widthFrame);
     if(!anchor)return wide;
     const started=performance.now();
@@ -363,12 +368,12 @@
         <div class="find-controls">
           <div class="search-stack"><label class="search">${icon('cerca')}<input type="search" autocomplete="off" id="q" placeholder="${search}" aria-label="${search}" aria-keyshortcuts="/" value="${esc(wanted('q'))}"><kbd>/</kbd></label>
             <div class="edition-stamp"><time id="edition-clock"><span></span><span class="time-value"></span></time>
-              ${button('refreshNews','','id="live"')}<span id="refresh-status" class="sr" role="status" aria-atomic="true"></span>
+              ${button('refreshNews','','id="live"')}
             </div>
           </div>
           ${button('filters',icon('filtri'),'id="filt" '+label(t('filters')))}
         </div>
-        <div id="active-filters" role="group" aria-label="${text('Filtri attivi','Active filters')}" aria-hidden="true"></div>
+        <div id="refresh-status" role="status" aria-atomic="true"></div>
       </div>
       <div class="tools">
         ${button('compactTimeline','CVE','id="compact-timeline" aria-haspopup="dialog" '+label(text('Cronologia CVE','CVE timeline')))}
@@ -1200,36 +1205,6 @@
     $('#more').hidden=limit>=visible.length;
     $('#more').textContent=text('Altre notizie','More stories')+' · '+Math.max(0,visible.length-limit);
   }
-  function renderActiveFilters(active) {
-    const strip=$('#active-filters');
-    const before=[...strip.children];
-    const focused=document.activeElement.matches(':focus-visible')?before.indexOf(document.activeElement):-1;
-    const scroll=strip.scrollLeft;
-    strip.setAttribute('aria-hidden',!active.length);
-    const markup=active.map(k=>{
-      const ids=k==='cat'?selected(k):[];
-      const value=groups.includes(k)?selected(k).map(v=>v==='-'?'∅':filterLabel(k,v)).join(', '):t(k);
-      const many=ids.length>1;
-      const single=ids.length===1 && options('cat').includes(ids[0])?ids[0]:null;
-      const glyph=k==='cat'?(many?'filtri':single):filterGlyphs[k];
-      const summary=many?ids.length+text(' categorie',' categories'):value;
-      const shown=`<span class="active-filter-val">${glyph?icon(glyph):''}<span>${esc(summary)}</span></span>`;
-      return button('clear',`<span class="active-filter-values">${shown}</span>`+icon('chiudi'),
-        `data-key="${k}" ${glyph?'class="active-filter-with-icon" ':''}${label(text('Rimuovi filtro: ','Remove filter: ')+value,many?value:'')}`);
-    }).join('');
-    if (strip.renderedFilters===markup) return;
-    strip.renderedFilters=markup;
-    strip.innerHTML=markup;
-    strip.scrollLeft=scroll;
-    if (focused<0) return;
-    if (!active.length) { $('#q').focus({preventScroll:true}); return; }
-    const key=before[focused].dataset.key;
-    const target=[...strip.children].find(el=>el.dataset.key===key)||strip.children[Math.min(focused,active.length-1)];
-    target.focus({preventScroll:true});
-    const outer=strip.getBoundingClientRect(), inner=target.getBoundingClientRect();
-    if (inner.left<outer.left) strip.scrollLeft+=inner.left-outer.left;
-    else if (inner.right>outer.right) strip.scrollLeft+=inner.right-outer.right;
-  }
   function render() {
     // All read controls share this path, including Clear, saved items and refresh.
     // The browser may clamp scrollTop while replacing the rows. Restore only a
@@ -1252,7 +1227,6 @@
     limit=Math.max(limit,visible.indexOf(direct)+1);
     const active=activeFilterKeys();
     $('#filt').classList.toggle('filtered',!!active.length);
-    renderActiveFilters(active);
     const status=viewKey()!=='selezione'?viewName(viewKey()):inItaly()?t(section()):'';
     const regionInfo=inItaly() && section()==='regions' && !wanted('region') ? text('Le regioni con 0 notizie non hanno aggiornamenti verificati.','Regions with 0 stories have no verified updates.') : '';
     $('#count').innerHTML=`${status?status+' · ':''}${!geo||active.length||status||wanted('q')?`<span>${summary(visible.length)}</span>`:''} ${regionInfo?'<small>'+regionInfo+'</small>':''}`;
@@ -2013,7 +1987,7 @@
     const stamp=new Date(DATA.generatedAt);
     const clock=stamp.toLocaleTimeString(locale(),{hour:'2-digit',minute:'2-digit'});
     const prefix=text('Aggiornato alle ','Updated at '),caption=prefix+clock;
-    const hint=text('Aggiorna notizie','Refresh news');
+    const hint=text('Controlla l’ultima edizione pubblicata','Check the latest published edition');
     if (!live.firstElementChild) live.innerHTML=`<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 5v6h-6M4 19v-6h6M5 8a8 8 0 0 1 15 3M19 16a8 8 0 0 1-15-3"/></svg>`;
     const time=$('#edition-clock');
     if(time.dateTime!==stamp.toISOString())time.dateTime=stamp.toISOString();
@@ -2039,7 +2013,7 @@
     const status=$('#refresh-status');
     if(!status)return;
     status.textContent=message;
-    if(!persist)noticeTimer=setTimeout(()=>{status.textContent=''},3600);
+    if(!persist)noticeTimer=setTimeout(()=>{status.textContent=''},8500);
   }
   function parseEdition(raw) {
     // Parse the static assignment as JSON. Never evaluate downloaded JavaScript.
@@ -2056,7 +2030,7 @@
     if(checking)return;
     const now=Date.now();
     if(manual && now<nextManual){
-      refreshNotice(text('Attendi ','Wait ')+Math.ceil((nextManual-now)/1000)+' s');
+      if(!$('#refresh-status').textContent)refreshNotice(text('Attendi ','Wait ')+Math.ceil((nextManual-now)/1000)+' s');
       return;
     }
     if(!manual && (document.hidden || now-lastCheck<autoDelay || geo))return;
@@ -2071,7 +2045,7 @@
     delete $('#live').dataset.result;
     let outcome='error';
     lastCheck=now;
-    if(manual)refreshNotice(text('Controllo in corso…','Checking for updates…'),true);
+    if(manual)refreshNotice(text('Consulto l’ultima edizione…','Checking the latest edition…'),true);
     freshness();
     const controller=new AbortController();
     const stop=setTimeout(()=>controller.abort(),15000);
@@ -2087,10 +2061,15 @@
       const snapshot=parseEdition(raw);
       const delta=Date.parse(snapshot.generatedAt)-Date.parse(DATA.generatedAt);
       if(delta<0){
-        outcome='success';
-        if(manual)refreshNotice(text('In attesa dell’edizione più recente','Waiting for the latest edition'));
+        outcome='stale';
+        if(manual)refreshNotice(text('Edizione precedente. Riprova tra poco.','Older edition received. Try again shortly.'));
         return;
       }
+      // Compare the entire edition, including off-screen items. A changed
+      // timestamp, reordering or a correction to a title is not a new story.
+      const previous=new Set(DATA.items.map(row=>row.id));
+      const added=new Set(snapshot.items.filter(row=>row.id && !row.scartata &&
+        !previous.has(row.id)).map(row=>row.id)).size;
       const changed=editionContent(snapshot)!==lastEdition;
       issue=text('Errore di visualizzazione','Unable to display this edition');
       if(changed)accept(snapshot);
@@ -2098,9 +2077,15 @@
         DATA.generatedAt=snapshot.generatedAt;
         DATA.generatedLabel=snapshot.generatedLabel;
       }
-      outcome='success';
-      if(manual || changed)refreshNotice(changed || delta>0?text('Edizione aggiornata','Edition updated'):
-        text('Già aggiornato','Already up to date'));
+      // Static hosting can confirm publication only. Do not report a source check.
+      outcome='edition';
+      if(manual || added) {
+        const at=new Date().toLocaleTimeString(locale(),{hour:'2-digit',minute:'2-digit'});
+        const news=added===0?text('Nessuna novità pubblicata','No new stories published'):
+          added===1?text('1 nuova notizia pubblicata','1 new story published'):
+          added+text(' nuove notizie pubblicate',' new stories published');
+        refreshNotice(at+' · '+news+'\n'+text('Fonti non ricontrollate','Sources not rechecked'));
+      }
     } catch {
       if(manual)refreshNotice(controller.signal.aborted?text('Tempo di attesa scaduto','Request timed out'):issue);
     } finally {
@@ -2201,16 +2186,15 @@
       const choice=$$('#aside .cats .choice').find(node=>node.dataset.value===value &&
         node.getClientRects().length);
       // The clicked story can disappear when its category is deselected.
-      const next=same||choice||$('#active-filters button[data-key="cat"]')||$('#q');
+      const next=same||choice||$('#q');
       next?.focus({preventScroll:true});
     },
     toggle({key}) {
       const reading=key==='read'||key==='unread';
       change({[key]:enabled(key)?null:'1',...(reading?{[key==='read'?'unread':'read']:null}:{})});
     },
-    clear:({key,btn})=>{
+    clear:({key})=>{
       if (key!=='fonte') return change({[key]:null});
-      const inHeader=btn?.closest('#active-filters');
       const input=$('[data-search="fonte"]');
       input.value='';
       filterChoices(input);
@@ -2219,7 +2203,7 @@
         sync();
         render();
       }
-      if (!inHeader) $('[data-search="fonte"]').focus({preventScroll:true});
+      $('[data-search="fonte"]').focus({preventScroll:true});
     },
     sourceChoices() { setSourcesOpen($('#source-choices').hidden); },
     moreSources({btn}) {

@@ -53,6 +53,17 @@ async function check(browser,width,lang){
   await amounts(0,80);
   // The actual topic buttons, the sidebar and the filtered set stay in sync.
   const first='#n-s0000000';
+  const heart=first+' .edge-like';
+  const rail=()=>loc(first).evaluate(row=>getComputedStyle(row,'::after').opacity);
+  for(const key of [false,true]){
+    if(key)await loc(heart).press('Space');else await tap(heart);
+    assert.equal(await rail(),'1');
+    if(key)await loc(heart).press('Enter');else await tap(heart);
+    assert.equal(await rail(),'0');
+    await p.mouse.move(0,0);
+    assert.equal(await rail(),'0');
+    if(key)assert.ok(await loc(heart).evaluate(h=>h.matches(':focus-visible')));
+  }
   const topics=first+' .topic-strip';
   assert.equal(await p.locator(topics+' button').count(),3);
   assert.equal(await p.locator('#n-s0000004 .topic-strip button').count(),2);
@@ -109,8 +120,9 @@ async function check(browser,width,lang){
   await tap(reset);
   await tap('.quick-options [data-key=poc]');
   await side(false);
-  assert.notEqual(await loc('#active-filters [data-key=poc] > .ic').evaluate(n=>getComputedStyle(n).stroke),'none');
-  await tap('#active-filters [data-key=poc]');await amounts(0,80);
+  assert.equal(await p.locator('.top [data-key=poc],#active-filters').count(),0);
+  assert.equal(await loc('.quick-options [data-key=poc]').getAttribute('aria-pressed'),'true');
+  await side(true);await tap('.quick-options [data-key=poc]');await side(false);await amounts(0,80);
   for(let mode=0;mode<2;mode++){
     await p.fill('#q','nonexistent');await amounts(0,0);
     await p.fill('#q','Report');await amounts(0,1);
@@ -166,26 +178,93 @@ async function check(browser,width,lang){
   await tap('#live');await clickLive();
   assert.equal(await loc('#live').getAttribute('aria-busy'),'true');
   assert.equal(await loc('#live .ic').evaluate(n=>getComputedStyle(n).animationName),touch?'none':'news-refresh');
-  await complete('success');await clickLive();assert.equal(requests,1);
+  await complete('edition');await clickLive();assert.equal(requests,1);
   assert.deepEqual(await stamp(),before);
   await p.reload();await loc('#live').waitFor();await clickLive();assert.equal(requests,1);
   await clock(5100);broken=true;await clickLive();await complete('error');assert.equal(requests,2);
   assert.deepEqual(await stamp(),before);
   broken=false;data.generatedAt='2026-12-21T01:05:00Z';data.items[1].title='Orchid updated';
-  await clock(5100);await clickLive();await complete('success');assert.equal(requests,3);
+  await clock(5100);await clickLive();await complete('edition');assert.equal(requests,3);
   assert.ok((await loc('.it .ttl').textContent()).includes('updated'));
   assert.notEqual((await stamp())[0],before[0]);
-  assert.equal(await loc('#refresh-status').evaluate(n=>n.offsetWidth),1);
+  const notice=()=>loc('#refresh-status').innerText();
+  assert.match(await notice(),lang==='it'?/Nessuna novità pubblicata/:/No new stories published/);
+  assert.match(await notice(),lang==='it'?/Fonti non ricontrollate/:/Sources not rechecked/);
+  assert.equal(await loc('#refresh-status').evaluate(n=>n.scrollWidth<=n.clientWidth && n.scrollHeight<=n.clientHeight),true);
+  data.items.push({...data.items[1],id:'new1'}, {...data.items[1],id:'new2'}, {...data.items[1],id:'new3',scartata:true});
+  data.generatedAt='2026-12-21T01:06:00Z';
+  await clock(5100);await clickLive();await complete('edition');assert.equal(requests,4);
+  assert.match(await notice(),lang==='it'?/2 nuove notizie pubblicate/:/2 new stories published/);
+  assert.deepEqual((await stamp()).slice(1),before.slice(1));
+  data.generatedAt='2026-12-21T01:00:00Z';
+  await clock(5100);await clickLive();await complete('stale');assert.equal(requests,5);
+  assert.match(await notice(),lang==='it'?/Edizione precedente/:/Older edition/);
+  data.generatedAt='2026-12-21T01:06:00Z';
   await clock(601000);
   await p.evaluate(()=>document.dispatchEvent(new Event('visibilitychange')));
-  await complete('success');assert.equal(requests,4);
+  await complete('edition');assert.equal(requests,6);
   assert.deepEqual(errors,[]);
   console.log(width,lang,'filters, mark view, undo, reload, cooldown, refresh and recovery OK');
   await p.close();
 }
+async function persistentWidth(browser){
+  const c=await browser.newContext({viewport:{width:3440,height:1080}});
+  const fixture={generatedAt:'2026-12-21T01:00:00Z',categories:[{id:'ricerca'}],
+    sources:[{id:'journal',name:'Journal'}],links:{},stories:[],cves:{},
+    items:Array.from({length:5},(_,i)=>({id:'s000000'+i,title:'Autumn issue '+i,
+      added:1797814800-600*i,cat:'ricerca',genre:'media',source:'journal',why:'Sommario',cve:[],refs:[],fixes:[]}))};
+  fixture.newest=fixture.items[0].added;
+  await c.route('**/*',r=>{
+    const url=new URL(r.request().url());
+    if(url.origin!==root||r.request().method()!=='GET')return r.abort();
+    if(url.pathname==='/data.js')return r.fulfill({contentType:'application/javascript',body:'window.OBS_DATA = '+JSON.stringify(fixture)+';'});
+    if(url.pathname.startsWith('/prompts/'))return r.fulfill({contentType:'application/javascript',body:''});
+    if(url.pathname.startsWith('/archive/'))return r.fulfill({json:{}});
+    return r.continue();
+  });
+  await c.addInitScript(()=>{
+    window.openWidths=[];
+    const frame=()=>{
+      const row=document.querySelector('#list .it');
+      if(row)window.openWidths.push(row.getBoundingClientRect().width);
+      if(window.openWidths.length<24)requestAnimationFrame(frame);
+    };
+    requestAnimationFrame(frame);
+  });
+  let p=await c.newPage();
+  const go=async()=>{await p.goto(root+'/?lang=it');await p.locator('#list .it').first().waitFor()};
+  const toggle=async()=>{await p.locator('#reader-width').click();await p.waitForTimeout(460)};
+  const checkWide=async on=>{
+    assert.equal(await p.locator('#reader-width').getAttribute('aria-pressed'),String(on));
+    const box=await p.locator('#list .it').first().boundingBox();
+    assert.equal(box.width>1000,on);
+  };
+  const still=async()=>{
+    await p.waitForFunction(()=>window.openWidths.length===24);
+    const spread=await p.evaluate(()=>Math.max(...window.openWidths)-Math.min(...window.openWidths));
+    assert.ok(spread<1,'Initial width changed by '+spread);
+  };
+  await go();await checkWide(false);await toggle();await checkWide(true);
+  await p.reload();await still();await checkWide(true);
+  fixture.generatedAt='2026-12-21T01:05:00Z';fixture.items[0].title='Winter issue';
+  await p.locator('#live').click();
+  await p.waitForSelector('#live[data-result=edition]');
+  assert.equal(await p.locator('#list .it .ttl').first().innerText(),'Winter issue');
+  await checkWide(true);
+  await p.setViewportSize({width:390,height:840});
+  assert.equal(await p.locator('#reader-width').isVisible(),false);
+  assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+  await p.reload();await p.locator('#list .it').first().waitFor();
+  await p.setViewportSize({width:3440,height:1080});await p.waitForTimeout(390);await checkWide(true);
+  await p.close();p=await c.newPage();await go();await still();await checkWide(true);
+  await toggle();await checkWide(false);
+  await p.reload();await still();await checkWide(false);
+  await p.close();p=await c.newPage();await go();await checkWide(false);await c.close();
+  console.log('3440 → 390 → 3440, first paint, refresh, reload, reopen, opt-out OK');
+}
 (async()=>{
   const browser=await chromium.launch({executablePath:process.env.CHROME_BIN||undefined});
-  try {await Promise.all([[320,'en'],[390,'it'],[1024,'it'],[1440,'en']].map(args=>check(browser,...args)))}
+  try {await persistentWidth(browser);await Promise.all([[320,'en'],[390,'it'],[1024,'it'],[1440,'en']].map(args=>check(browser,...args)))}
   finally {await browser.close()}
 })().catch(err=>{console.error(err);process.exitCode=1});
 
