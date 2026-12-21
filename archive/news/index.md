@@ -1,8 +1,8 @@
 # 0dayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-21T05:10:42.101131Z
-- Notizie: 1292 · selezionate: 1266 · scartate: 26
-- Notizie con PoC: 73 · link PoC archiviati: 3414
+- Snapshot: 2026-12-21T05:31:02.904875Z
+- Notizie: 1293 · selezionate: 1267 · scartate: 26
+- Notizie con PoC: 73 · link PoC archiviati: 3416
 - PoC locali: 761
 
 ## Giorni
@@ -10,7 +10,7 @@
 - [2026-12-21](2026-12-21.md) — 4 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
-- [2026-12-18](2026-12-18.md) — 120 notizie
+- [2026-12-18](2026-12-18.md) — 121 notizie
 - [2026-12-17](2026-12-17.md) — 130 notizie
 - [2026-12-16](2026-12-16.md) — 105 notizie
 - [2026-12-15](2026-12-15.md) — 82 notizie
@@ -78,11 +78,11 @@
 - **network** — 127 notizie
 - **ot** — 46 notizie
 - **policy** — 91 notizie
-- **redteam** — 377 notizie
+- **redteam** — 378 notizie
 - **ricerca** — 183 notizie
 - **supply** — 41 notizie
 - **threatintel** — 5 notizie
-- **vulnerabilita** — 598 notizie
+- **vulnerabilita** — 599 notizie
 - **webapp** — 187 notizie
 
 ## Fonti
@@ -90,7 +90,7 @@
 - **agendadigitale** — 10 notizie
 - **amnesty** — 3 notizie
 - **bleeping_gnews** — 123 notizie
-- **bleeping_mobile** — 4 notizie
+- **bleeping_mobile** — 5 notizie
 - **certagid** — 10 notizie
 - **checkpoint** — 15 notizie
 - **cisa** — 30 notizie
@@ -432,6 +432,7 @@
 | [2026-12-18](2026-12-18.md) | Selezionata | vulnerabilita | offsec | OffSec Offers Free Monthly Labs as Exploit Timelines Shrink Heading Into 2027 |
 | [2026-12-18](2026-12-18.md) | Selezionata | malware | infosecuritymag | North Korean Hackers Set Up Fake Company to Target Crypto Firms: FBI |
 | [2026-12-18](2026-12-18.md) | Selezionata | malware | thn | New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks |
+| [2026-12-18](2026-12-18.md) | Selezionata | vulnerabilita | bleeping_mobile | New Barracuda ESG vulnerability exploited in zero-day attacks |
 | [2026-12-18](2026-12-18.md) | Selezionata | vulnerabilita | bleeping_gnews | New Barracuda ESG vulnerability exploited in zero-day attacks |
 | [2026-12-18](2026-12-18.md) | Selezionata | policy | helpnet | NIST wants forensic labs’ deepfake findings to stand up in court |
 | [2026-12-18](2026-12-18.md) | Selezionata | difesa | cybersecurity360 | NIS2, il timoniere e il generale: che cosa significa governare la sicurezza |
