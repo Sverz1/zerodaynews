@@ -1,13 +1,13 @@
 # 0dayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-21T07:40:43.255439Z
-- Notizie: 1298 · selezionate: 1272 · scartate: 26
+- Snapshot: 2026-12-21T07:50:42.251873Z
+- Notizie: 1299 · selezionate: 1273 · scartate: 26
 - Notizie con PoC: 73 · link PoC archiviati: 3452
 - PoC locali: 765
 
 ## Giorni
 
-- [2026-12-21](2026-12-21.md) — 8 notizie
+- [2026-12-21](2026-12-21.md) — 9 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
 - [2026-12-18](2026-12-18.md) — 121 notizie
@@ -68,12 +68,12 @@
 - **ai** — 293 notizie
 - **altro** — 22 notizie
 - **analisi** — 2 notizie
-- **breach** — 245 notizie
+- **breach** — 246 notizie
 - **cloud** — 138 notizie
-- **crypto** — 68 notizie
+- **crypto** — 69 notizie
 - **difesa** — 236 notizie
 - **identita** — 88 notizie
-- **malware** — 444 notizie
+- **malware** — 445 notizie
 - **mobile** — 48 notizie
 - **network** — 127 notizie
 - **ot** — 46 notizie
@@ -138,7 +138,7 @@
 - **tenable** — 10 notizie
 - **thecyberexpress** — 10 notizie
 - **theregister** — 43 notizie
-- **thn** — 47 notizie
+- **thn** — 48 notizie
 - **trailofbits** — 7 notizie
 - **unit42** — 15 notizie
 - **watchtowr** — 1 notizie
@@ -352,6 +352,7 @@
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | helpnet | Signs of sensitive data keep turning up in workplace AI prompts |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | helpnet | RedAmon: Open-source AI penetration testing |
 | [2026-12-21](2026-12-21.md) | Selezionata | cloud | helpnet | GitHub AI Scan now flags weak cryptography by default |
+| [2026-12-21](2026-12-21.md) | Selezionata | breach | thn | FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist |
 | [2026-12-21](2026-12-21.md) | Selezionata | identita | bleeping_gnews | Critical Keycloak flaw reportedly exploited to hijack accounts |
 | [2026-12-21](2026-12-21.md) | Selezionata | policy | hackernews | Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography |
 | [2026-12-20](2026-12-20.md) | Selezionata | breach | helpnet | Week in review: Deloitte breach exposes staff data, NemesIIS attacks escalate to ransomware |
