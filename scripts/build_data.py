@@ -1787,12 +1787,14 @@ def main():
             raise SystemExit(1)
         return
     data = build(args.cache, skip_poc=args.skip_poc)
+    from reader_english import localize
+    try:
+        previous = read_snapshot(args.out)
+    except (OSError, ValueError, IndexError):
+        previous = {}
+    print("English reader copy:", localize(data, previous))
     if not args.cache:
         from catalog_status import refresh_status
-        try:
-            previous = read_snapshot(args.out)
-        except (OSError, ValueError, IndexError):
-            previous = {}
         refresh_status(data, previous)
     js = "// Generato da scripts/build_data.py - non modificare a mano.\nwindow.OBS_DATA = " + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + ";\n"
     # Il polling deve leggere uno snapshot intero anche durante l'aggiornamento.
