@@ -601,10 +601,10 @@ option { background:var(--bg) }
 .hot-action { display:none }
 /* Keep the right-hand slot fixed; the logo travels with the leading edge. */
 .mz-slot { display:flex; justify-content:flex-end; width:9.2rem; max-width:100% }
-/* Macchina Zero. Original 9-row bitmap capitals, one grid unit per CSS pixel at 12px. */
+/* Macchina Zero. Original 9-row bitmap type, one grid unit per CSS pixel at 12px. */
 @font-face {
   font-family:"MZ Raster"; font-style:normal; font-weight:400; font-display:swap;
-  src:url("data:font/woff2;base64,d09GMgABAAAAAAOoAAoAAAAACnAAAANdAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAABmAAaAqMFIhXATYCJANMCygABCAFgiAHgVgb3AdIrgZstwuDWBRCxGK0SlmggGu5cW8+//nD3zn3vvnHWkItgTUWBp5wlnBCBRJ3uKZXcN1YTe1l4UrkxpwfYG6Muj5xcyLxOecTHj5v728tSeSfTyzOOx9ZnYcZdB5hYhXAf+P4ApfLWtxd///XWh17u4tYiOJ1Q0Esxj/j9+95qGnDW8UTVTsp0gqlJlTUOUUjdlp2kb/d+43Q8hVaY5wrkzqrwMqeg/ob8Oj0Ar6jZ+2BHgAgAAWUpNAjLW0eudufkQL0oVmL1u06+IMeNGnBqm37f/5fv4Qcw4VAvahOog8Bb2SpRgv/5XuRF1iWSgqcSBiOJxSMGX1jGtuy+TySWK5JOXKO3jILD7pWH9V7easxwUe08lCf+ZS4TM9r0SX71jT2BYves2y+WCQ0yq6L5XQBSxwLdpHumcQzvznxCk6XFUuatDweMK9x9G5+ppcf28vzTq/+hR+RFivqxHn9rDQ7GUuWAWtWH7e0oU2atLFgR7n5WH2KpFhlzd+vabHM14/vyt/FUW1Js0wQNP/e1JGEpCQFEo6ZnUfGgve8agpsGXLEJNStgCFLRkilRQFqweFamNceaRpL3eq8SSMFo2Xg4BQxzYZoBBqfNvvp2pAK5kEnkREsxyzMjn0xAnBJJyFo1jW2PT7EpVezMtb9BRc4QA6mvvd0m2X6t/HOlCX8zOlMEGkSy9PfIyHLv0tEyd1yxpjZmDrCIV46K4XZbr9Nu7rIAlAcjZm731p4sCusWnvamUTz7rNs2RuLFt4bUAITQ7GaHI07I0KKNCBIH/agUho1PBxxLfmoL4ih3ec6AbhzPFqAQSmJWuxve+8mfK9n/08Hp/6Cmk+An7WzHDg74Z97l5KU/sbYCvvRF4T3wmIENOUCeZw2z/k0PrNP2Pmq6WQRymy6+7w7Uz7qMUkRvNnCi9kqKXfS6GCjqPmAE0ykcErZWVBitsiYy1YVaycNYUn0hpPztx1EW+fvH5dv/8sTQUaxsVj9SW6plioRzv5LsOpAZMu5dx8uvdly6dqnh72jKVocL6ra84jA/LeePYnaSir63cdrJL1/ughYqDS0dPQMjEwwyRTTzDDLHIc5wlH/eXlbqTSqTqpRnRrUpA51aYZmjbmkZp0a1KSuMZlUq9K0rAAA") format("woff2");
+  src:url("data:font/woff2;base64,d09GMgABAAAAAARgAAoAAAAADRAAAAQSAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAABmAAgRIKkBSLMAE2AiQDaAs2AAQgBYIgB4IeG8EJiC4HbGMeUocUogohdd3g1uns8ClDuevwn9VsPNQv3du/KU22Ov5kCqiq0cn4U45mURaP8+DBn1VrOb3LPw9hVo8+gJaYhU9Fsk/58zkls23vm061F550qidU54J+9y/pXMJ9D85DxyRO9g46AOCgvuqGSEV2uicJDOMUjkCOf/9rLm02l18i4YCNApTydi97Oy+ZXyR0JMWdK+vq2hrBvkLo+rPamwffKsoklLWxNTlWj/2NsvyEpym36kHcWWPt3ln+N1X01E0Ag/maDZ8CCmcmMvah6cr9W8/lkZx6SX1WbTtUQy7ceWnKXlKXFZv2HXsybj092bz0+/UevL9NjsoMv2ggiiyUsgyxzMBSHKyPuLJOLl/cUpR4oaExrlhefFdul9jAPLULSoX9ByRqvUbWYJpts5pBjFZlej+YRq0Yp5nx40jQIZR/HMmCgVFgv04sYoHEJC/HYxHh3OLrYEDW2Yu6G76Jxy4wybyhakhh+VDEuTjl46F4g8SNuORtP/ZzecZXttXLk/Yi3SXGGZJD01CqAV2PTcEyMi2YLvlGcQ2ODeMzpee3q7bHjdVdSeLzpfKohqde/JxjW3J2d2oyfq/43D00rd9sxxQ0qxhJuPW6C97dbrHYt5oxwX7+1Hib9sm4bLOaZAEexd2BSApWLNAfF87arTSJhRMV44l0s53bHFuy9VISERB/81KaZSzrZniXruHcAzpJEafZs15h7KrDs8MFGeq1AUpP6cRWd7wZoi97xlVHo1OdrsgYov5mcdASBVSKcUUCRw7Gc/fQENo1UaD9qW7V86hUo7BDwGwqUpJjYZoPqi483XM+LKYDVzVFTYQhQmDFBMe5jyCQ0qahePGT1UZjXvTigousU5ECqhbueNl/lMMZO1l1R8a3eVUns2cJGTS2OTS0rNmbqoeYEJEQpoc/JFBS0XLJZjn71kcBKK5fdmwWigxOPdV60yls5hYhRskhYoR7eWmTGBqtaNO4rUJE8Uw8GF6ujuqcRw+BksXmp0Zt9vWQ+ynAq9iDAmCYiHmx5lPnrwLdXv57F7pb76T6Rfxs0ZI2N/nYk0SW+VxqB7XvCnj96DJKEFVUvuXM1TbkHgZG4+P/kl+/Yes1OSr+XMD4UhIzm95+Hjbyiungkc0tLJ+bWN7ZVgza9VQ53uG0RKaj5bsLpDlXiOvMlUr0n1UMzbT6hJHn+rmmhutPzyeP/2UYLDszzTO5PzDacpMe3dOrYFONMqzuybMTj/acOPPi+uT6S85MzsgZN/7TZ/7mW0pOWjZ23+UWzV7fd4miQEJBw8DCwSMCRhQxxJFAnl59+g0YNGTYiFFje9m/mM96aVIoeXIYo54vnE4Gk5ASyCip6FDrbptNQSCjclayMG2PAAAAAA==") format("woff2");
 }
 .mz-link {
   --mz-key:#ffdc76; --mz-ink:#1f1b48; --mz-edge:#ffc058; --mz-shadow:#8179b5; --mz-depth:5px;
@@ -612,7 +612,7 @@ option { background:var(--bg) }
   color:var(--mz-ink); background:transparent; isolation:isolate;
   border:0; border-radius:0; padding:0 7px; height:32px; max-width:100%;
   font:400 12px/14px "MZ Raster",ui-monospace,monospace;
-  text-transform:uppercase; font-synthesis:none; letter-spacing:0; text-decoration:none !important;
+  text-transform:none; font-synthesis:none; letter-spacing:0; text-decoration:none !important;
 }
 :root[data-theme=light] .mz-link { --mz-shadow:var(--mz-ink); --mz-depth:4px }
 
@@ -636,89 +636,43 @@ option { background:var(--bg) }
 .mz-link:active { --mz-key:#ffc058; --mz-edge:#dc9549 }
 .mz-link .mac { display:grid; place-items:center; flex:none; position:relative; width:18px; height:22px; pointer-events:none }
 .mz-link .mac img { display:block; width:16px; height:16px; image-rendering:pixelated; z-index:1; transform-origin:50% 100% }
-.mz-link .mac::before,.mz-link .mac::after {
-  content:""; position:absolute; bottom:1px; width:6px; height:6px; background:var(--mz-ink); opacity:0;
-  clip-path:polygon(50% 0,100% 0,100% 100%,0 100%,0 60%,50% 60%);
-  transform-origin:75% 0;
+.mz-link .letters {
+  display:block; width:0; min-width:0; overflow:hidden; opacity:0;
+  white-space:nowrap; text-align:center; text-indent:3px;
 }
-.mz-link .mac::before { left:3px }
-.mz-link .mac::after { left:12px }
-.mz-link .letters { display:block; width:0; min-width:0; overflow:hidden; opacity:0; white-space:nowrap; text-indent:8px }
-.mz-link:lang(en) .letters { position:relative; color:transparent }
-.mz-link:lang(en) .letters::after { position:absolute; inset:0; text-indent:8px; color:var(--mz-ink); content:"MZ discussion" }
 .mz-link:is(:hover,:focus-visible) .letters { width:109px; opacity:1 }
 @media (hover:hover) and (pointer:fine) and (min-width:651px) and (prefers-reduced-motion:no-preference) {
-  :root:not(.large-type) .mz-link .letters { transition:width .18s ease-out,opacity .08s linear }
+  /* Right anchor keeps the actor in the square while the track opens to the left.
+     Original 129 × 20 px frames, one pass at 25 fps, with no interpolation. */
+  :root:not(.large-type) .mz-link {
+    --mz-runtime:3.52s;
+  }
+  :root:not(.large-type) .mz-link .letters {
+    transition:width .18s ease-out,opacity .08s linear;
+  }
   :root:not(.large-type) .mz-link:is(:hover,:focus-visible) .letters {
-    transition:width .87s cubic-bezier(.36,.04,.48,.95) .32s,opacity .13s ease-out 2.45s;
+    transition:width .52s linear .10s,opacity .10s linear var(--mz-runtime);
   }
-  :root:not(.large-type) .mz-link:is(:hover,:focus-visible) .mac { animation:mz-brake 2.45s linear both }
-  :root:not(.large-type) .mz-link:is(:hover,:focus-visible) .mac img { animation:mz-lift 2.45s linear both }
-  :root:not(.large-type) .mz-link:is(:hover,:focus-visible) .mac::before,
-  :root:not(.large-type) .mz-link:is(:hover,:focus-visible) .mac::after {
-    animation:mz-unfold 2.45s steps(2,end) both, mz-stride .22s steps(4,end) .34s 4;
-  }
-  :root:not(.large-type) .mz-link:is(:hover,:focus-visible) .mac::after { animation-direction:normal,reverse }
-  :root:not(.large-type) .mz-link:is(:hover,:focus-visible)::before {
-    content:""; position:absolute; pointer-events:none; left:23px; bottom:6px;
-    width:3px; height:2px; opacity:0; background:#fff8e6;
-    box-shadow:3px -2px #fff8e6,6px -2px #fff8e6,6px 0 #b7754b,3px -4px #fff8e6,10px -5px #fff8e6,14px -2px #b7754b;
-    animation:mz-dust .27s steps(7,end) .41s 3,mz-bonk .19s steps(3,end) 1.21s;
+  :root:not(.large-type) .mz-link::after {
+    content:""; position:absolute; inset:6px; pointer-events:none;
+    background:url("assets/mz-orchard.png") right -1760px no-repeat;
+    image-rendering:pixelated;
   }
   :root:not(.large-type) .mz-link:is(:hover,:focus-visible)::after {
-    content:"Ouch, my bits!"; position:absolute; left:31px; white-space:nowrap;
-    background:var(--mz-ink); color:#ffdc76; padding:2px 4px 2px 6px; font:inherit;
-    pointer-events:none; opacity:0; animation:mz-yelp 1.16s steps(6,end) 1.24s both;
-    clip-path:polygon(0 6px,3px 6px,3px 2px,5px 2px,5px 0,calc(100% - 2px) 0,calc(100% - 2px) 2px,100% 2px,100% calc(100% - 2px),calc(100% - 2px) calc(100% - 2px),calc(100% - 2px) 100%,5px 100%,5px calc(100% - 2px),3px calc(100% - 2px),3px 10px,0 10px);
+    animation:mz-orchard var(--mz-runtime) steps(88,end);
   }
-  :root:not(.large-type) .mz-link:lang(it):is(:hover,:focus-visible)::after { content:"Ahi, i bit!" }
-}
-@keyframes mz-yelp {
-  0%,100% { opacity:0; transform:translateY(2px) }
-  9% { opacity:1; transform:translateY(-2px) }
-  17%,88% { opacity:1; transform:none }
-}
-@keyframes mz-lift {
-  0%,4%,96%,100% { transform:none }
-  8%,93% { transform:scale(1.09,.77) }
-  14%,23%,32%,41%,59%,88% { transform:translateY(-4px) scale(.89) }
-  18%,27%,36%,45% { transform:translateY(-3px) scale(.9,.86) rotate(-5deg) }
-  48% { transform:translateY(-4px) scale(.88,.9) rotate(7deg) }
-  50%,52% { transform:translateY(-4px) scale(.69,.98) }
-  55% { transform:translateY(-4px) scale(.92,.8) rotate(7deg) }
-  61% { transform:translateY(-3px) scale(.96,.82) }
-}
-@keyframes mz-unfold {
-  0%,9%,92%,100% { opacity:0 }
-  13%,88% { opacity:1 }
-}
-@keyframes mz-stride {
-  0%,50%,100% { transform:none }
-  25% { transform:translate(0,-1px) rotate(23deg) }
-  75% { transform:translate(0,-2px) rotate(-18deg) }
-}
-@keyframes mz-brake {
-  0%,12%,43%,68%,100% { left:0; top:0 }
-  8%,47% { left:2px }
-  50%,52% { left:-6px; top:0 }
-  56% { left:5px; top:0 }
-  60% { left:-2px; top:0 }
-  64% { left:1px }
-}
-@keyframes mz-dust {
-  0% { opacity:0; left:23px }
-  24% { opacity:1; left:27px }
-  60% { opacity:.9; left:33px; bottom:7px }
-  100% { opacity:0; left:41px; bottom:10px }
-}
-@keyframes mz-bonk {
-  0%,100% { opacity:0 }
-  15%,80% {
-    opacity:1; background:#1f1b48; bottom:22px; left:18px; width:2px; height:2px;
-    box-shadow:2px -2px #1f1b48,4px 1px #1f1b48,6px 1px #1f1b48,1px 4px #1f1b48,3px 6px #1f1b48;
+  :root:not(.large-type) .mz-link:is(:hover,:focus-visible) .mac {
+    animation:mz-actor var(--mz-runtime) step-end;
+  }
+  @keyframes mz-orchard {
+    from { background-position-y:0 }
+    to { background-position-y:-1760px }
+  }
+  @keyframes mz-actor {
+    from { opacity:0 }
+    to { opacity:1 }
   }
 }
-
 
 footer { margin-top:48px; color:var(--meta); padding:24px 0 52px; font-size:.875rem; display:flex; gap:6px; align-items:center; flex-wrap:wrap }
 footer a { color:var(--ink); font-weight:550 }
