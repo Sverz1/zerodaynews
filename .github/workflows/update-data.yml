@@ -25,7 +25,8 @@ jobs:
           cache-dependency-path: .github/workflows/update-data.yml
 
       - name: Install local Italian to English translator for news copy
-        run: python3 -m pip install --only-binary=:all: ctranslate2==4.6.3 sentencepiece==0.2.1
+        run: >-
+          python3 -m pip install --only-binary=:all: ctranslate2==4.6.3 sentencepiece==0.2.1
 
       - name: Test ingestion and editorial rules
         run: |
