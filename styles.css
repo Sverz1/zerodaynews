@@ -2186,7 +2186,7 @@ h1 .brand { display:inline-flex; align-items:center; min-block-size:44px }
 h1 .brand:hover { text-decoration:none; color:var(--ink) }
 /* Keep filter accents local to the reader controls. */
 #aside,#filt,.order-mode[data-key=breaking] { --filter-accent:#ffb782 }
-[data-theme=light] :is(#aside,#filt,.order-mode[data-key=breaking]) { --filter-accent:#a34d1c }
+[data-theme=light] :is(#aside,#filt,.order-mode[data-key=breaking]) { --filter-accent:#5652b5 }
 .order-mode[data-key=breaking][aria-pressed=true] > .ic { color:var(--filter-accent) }
 .order-mode[data-key=breaking][aria-pressed=true]::after { background:var(--filter-accent) }
 #filt { position:relative }
@@ -2206,31 +2206,31 @@ h1 .brand:hover { text-decoration:none; color:var(--ink) }
   #aside .quick .sidebar-clear .ic { display:none }
 }
 #aside .quick .quick-options > button.filter-with-glyph {
-  position:relative; justify-content:flex-start; padding-inline:0; gap:5px;
+  --icon-slot:16px;
+  position:relative; justify-content:flex-start; align-items:center; padding-inline:0; gap:5px;
   color:var(--body); border:0; background:transparent; box-shadow:none;
-  font-weight:400; text-decoration:none; white-space:nowrap; transition:none;
+  font-weight:400; line-height:1.25rem; text-decoration:none; white-space:nowrap; transition:none;
 }
 #aside .quick .quick-options > button.filter-with-glyph > .ic {
-  width:16px; height:16px; stroke-width:1.9;
+  width:var(--icon-slot); height:var(--icon-slot); stroke-width:1.9;
 }
 #aside .quick .quick-options > button.filter-with-glyph[data-key=cve] > .ic {
-  width:44px; height:14px; fill:currentColor; stroke:none;
+  width:44px; fill:currentColor; stroke:none;
 }
-#aside .quick-options > button[data-key=cve][aria-pressed=true]::after { inset-inline-start:16px }
 #aside .quick .quick-options > button.filter-with-glyph:is(:hover,:focus-visible) {
   color:var(--ink); text-decoration:none;
 }
 #aside .quick .quick-options > button.filter-with-glyph[aria-pressed=true] {
   color:var(--filter-accent); text-decoration:none;
 }
+/* The C of the wordmark occupies the same leading slot as the other icons. */
 #aside .quick-options > button[aria-pressed=true]::after {
-  content:""; position:absolute; inset-inline-start:2px; top:calc(50% + 11px);
+  content:""; position:absolute; inset-inline-start:calc(var(--icon-slot) / 2 - 6px); top:calc(50% + 11px);
   width:12px; height:2px; border-radius:1px; background:currentColor;
 }
 #aside .quick + .cats { margin-block-start:12px }
 #aside .choice { transition:none }
 #aside .choice[aria-pressed=true] { color:var(--filter-accent); background:transparent }
-:root[data-theme=light] #aside .cats .choice[aria-pressed=true] { --filter-accent:#5652b5 }
 #aside .cats .choice[aria-pressed=true] {
   color:var(--ink); background:color-mix(in srgb,var(--filter-accent) 9%,transparent);
 }
@@ -2256,7 +2256,8 @@ h1 .brand:hover { text-decoration:none; color:var(--ink) }
   box-shadow:inset 0 -2px color-mix(in srgb,var(--filter-accent) 60%,transparent);
 }
 #aside .period-calendar td button.endpoint { box-shadow:inset 0 0 0 1px var(--filter-accent) }
-#aside .genre-facet > details:has(.choice[aria-pressed=true]) > summary { color:var(--filter-accent) }
+#aside .genre-facet > details:has(.choice[aria-pressed=true]) > summary,
+#aside .genre-facet > details:has(.choice[aria-pressed=true]) > summary .facet-glyph { color:var(--filter-accent) }
 @media (pointer:coarse) {
   #aside .date-modes button,#aside .period-month button,#aside .period-calendar td button { min-height:44px }
 }
