@@ -1,13 +1,13 @@
 # 0dayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-21T08:01:35.069667Z
-- Notizie: 1299 · selezionate: 1273 · scartate: 26
+- Snapshot: 2026-12-21T08:10:46.410750Z
+- Notizie: 1301 · selezionate: 1275 · scartate: 26
 - Notizie con PoC: 73 · link PoC archiviati: 3452
 - PoC locali: 765
 
 ## Giorni
 
-- [2026-12-21](2026-12-21.md) — 9 notizie
+- [2026-12-21](2026-12-21.md) — 11 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
 - [2026-12-18](2026-12-18.md) — 121 notizie
@@ -71,13 +71,13 @@
 - **breach** — 246 notizie
 - **cloud** — 138 notizie
 - **crypto** — 69 notizie
-- **difesa** — 236 notizie
+- **difesa** — 237 notizie
 - **identita** — 88 notizie
-- **malware** — 445 notizie
+- **malware** — 446 notizie
 - **mobile** — 48 notizie
 - **network** — 127 notizie
 - **ot** — 46 notizie
-- **policy** — 92 notizie
+- **policy** — 93 notizie
 - **redteam** — 379 notizie
 - **ricerca** — 184 notizie
 - **supply** — 41 notizie
@@ -87,7 +87,7 @@
 
 ## Fonti
 
-- **agendadigitale** — 10 notizie
+- **agendadigitale** — 11 notizie
 - **amnesty** — 3 notizie
 - **bleeping_gnews** — 123 notizie
 - **bleeping_mobile** — 5 notizie
@@ -114,7 +114,7 @@
 - **jfrog** — 10 notizie
 - **kev** — 75 notizie
 - **krebsonsecurity** — 10 notizie
-- **malwarebytes** — 20 notizie
+- **malwarebytes** — 21 notizie
 - **metasploit** — 8 notizie
 - **metasploit_blog** — 3 notizie
 - **microsoft_security** — 12 notizie
@@ -353,8 +353,10 @@
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | helpnet | RedAmon: Open-source AI penetration testing |
 | [2026-12-21](2026-12-21.md) | Selezionata | cloud | helpnet | GitHub AI Scan now flags weak cryptography by default |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | thn | FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist |
+| [2026-12-21](2026-12-21.md) | Selezionata | difesa | agendadigitale | Cybersecurity, quando il legittimo interesse giustifica i controlli sui dati |
 | [2026-12-21](2026-12-21.md) | Selezionata | identita | bleeping_gnews | Critical Keycloak flaw reportedly exploited to hijack accounts |
 | [2026-12-21](2026-12-21.md) | Selezionata | policy | hackernews | Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography |
+| [2026-12-21](2026-12-21.md) | Selezionata | malware | malwarebytes | A week in security (December 14 - December 20) |
 | [2026-12-20](2026-12-20.md) | Selezionata | breach | helpnet | Week in review: Deloitte breach exposes staff data, NemesIIS attacks escalate to ransomware |
 | [2026-12-20](2026-12-20.md) | Selezionata | policy | record | Senate approves FISA renewal, sending it to Trump |
 | [2026-12-20](2026-12-20.md) | Selezionata | policy | cyberscoop | Senate GOP signals Davies’ nomination for national cyber director is dead |
