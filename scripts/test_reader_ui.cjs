@@ -3,10 +3,10 @@ const { chromium }=require('playwright');
 const assert=require('node:assert/strict');
 const origin=process.env.READER_BASE||'http://127.0.0.1:4188';
 assert.equal(new URL(origin).hostname,'127.0.0.1');
-const cats=['vulnerabilita','malware','breach','ricerca','difesa','cloud','mobile','identita','policy','ot','altro'];
+const cats=['vulnerabilita','malware','webapp','redteam','breach','difesa','mobile','cloud','ai','network','supply','crypto','identita','ricerca','policy','ot','altro'];
 const data={newest:1797814800,generatedAt:'2026-12-21T01:00:00Z',categories:cats.map(id=>({id})),
  sources:Array.from({length:24},(_,i)=>({id:'journal'+i,name:'Journal '+i})),links:{},stories:[],cves:{},
- items:Array.from({length:346},(_,i)=>({id:'a'+String(i).padStart(7,'0'),cat:cats[i%11],genre:'media',
+ items:Array.from({length:346},(_,i)=>({id:'a'+String(i).padStart(7,'0'),cat:cats[i%17],cats:[cats[i%17],cats[(i+5)%17]],genre:'media',
  source:'journal'+(i<150?i%10:10+Math.floor((i-150)/14)),title:'Paper moon '+i,added:1797814800-i*600,why:'Edizione di dicembre',
  why_en:'December edition',hot:i%3===0,scartata:false,refs:[],fixes:[],cve:[],poc:{available:i%2===0},known:i%3===0}))};
 async function test(browser,width,lang){
@@ -57,7 +57,7 @@ async function test(browser,width,lang){
  await page.evaluate(()=>scrollTo(0,680));
  if(touch)await click('#filt');
  if(await loc('#source-choices').isHidden())await click('[data-do=sourceChoices]');
- for(const [selector,rows,small,large] of [[all,'.cats',6,11],['[data-do=moreSources]','#source-choices',10,24]]){
+ for(const [selector,rows,small,large] of [[all,'.cats',10,17],['[data-do=moreSources]','#source-choices',10,24]]){
   const button=loc(selector);
   await button.evaluate(n=>{
    const sc=n.closest('.scroll');
@@ -104,9 +104,9 @@ async function test(browser,width,lang){
   assert.equal(await page.locator('#list .empty').count(),1);
   await stable(selection);
   await click(all);await page.waitForTimeout(330);
-  assert.equal(await page.locator('.cats .choice:visible').count(),11);
-  for(const c of ['identita','mobile','altro','ot','altro','policy'])await stable(category(c));
-  await click(all);await page.waitForTimeout(330);assert.equal(await page.locator('.cats .choice:visible').count(),6);
+  assert.equal(await page.locator('.cats .choice:visible').count(),17);
+  for(const c of ['webapp','redteam','ai','network','supply','crypto','identita','mobile','altro','ot','altro','policy'])await stable(category(c));
+  await click(all);await page.waitForTimeout(330);assert.equal(await page.locator('.cats .choice:visible').count(),10);
   await stable('.cats [data-do=clear]');
   if(touch)await click('#aside [data-do=apply]');
   await stable('[data-order-mode=featured]');await stable('[data-order-mode=featured]');

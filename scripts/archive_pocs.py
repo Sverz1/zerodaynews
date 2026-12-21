@@ -212,8 +212,10 @@ def render_markdown(data, index):
             title = it.get("title") or "Senza titolo"
             status = "Scartata" if it.get("scartata") else "Selezionata"
             cat = it.get("cat") or "altro"
+            cats = list(dict.fromkeys([cat, *(it.get("cats") or [])]))
             src = it.get("source") or "sconosciuta"
-            categories.setdefault(cat, []).append((date, title, it.get("id")))
+            for category in cats:
+                categories.setdefault(category, []).append((date, title, it.get("id")))
             sources.setdefault(src, []).append((date, title, it.get("id")))
             for code in it.get("cve") or []:
                 cve_items.setdefault(code, []).append((date, title, it.get("id")))
@@ -221,7 +223,7 @@ def render_markdown(data, index):
             lines.append("")
             lines.append(f"- **Data:** {date} · `{it.get('id','')}`")
             lines.append(f"- **Stato:** {status}")
-            lines.append(f"- **Fonte:** {md_escape(src)} · **Categoria:** {md_escape(cat)}")
+            lines.append(f"- **Fonte:** {md_escape(src)} · **Categorie:** {md_escape(', '.join(cats))}")
             if it.get("url"):
                 lines.append(f"- **Articolo:** {md_link('Apri fonte', it['url'])}")
             if it.get("cve"):

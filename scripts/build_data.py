@@ -101,12 +101,18 @@ def load_recent_kev(cache_dir, today):
 CATS = [
     ("vulnerabilita", "Vulnerabilità", "i-vuln"),
     ("malware", "Malware & Ransomware", "i-malware"),
+    ("webapp", "Web App", "i-webapp"),
+    ("redteam", "Red Team", "i-redteam"),
     ("breach", "Data breach", "i-breach"),
-    ("ricerca", "Ricerca", "i-ricerca"),
     ("difesa", "Difesa", "i-difesa"),
     ("mobile", "Mobile", "i-mobile"),
     ("cloud", "Cloud & Infra", "i-cloud"),
+    ("ai", "AI & LLM", "i-ai"),
+    ("network", "Network", "i-network"),
+    ("supply", "Supply Chain", "i-supply"),
+    ("crypto", "Crittografia & Quantum", "i-crypto"),
     ("identita", "Identità & Accessi", "i-identita"),
+    ("ricerca", "Ricerca", "i-ricerca"),
     ("policy", "Policy & Privacy", "i-policy"),
     ("ot", "OT & ICS", "i-ot"),
     ("altro", "Altro", "i-altro"),
@@ -846,6 +852,49 @@ def classify(it):
     }
     return fallback.get(it["source"], "altro")
 
+# Segnali per categorie sovrapponibili. La categoria primaria resta quella
+# editoriale storica; le categorie aggiuntive descrivono tecnologie, attori e
+# superfici coinvolte nella stessa notizia.
+CAT_SIGNALS = {
+    "vulnerabilita": r"cve-|vulnerab|zero-day|0-day|flaw|\brce\b|remote code|privilege escalation|authentication bypass|\binjection\b|\boverflow\b|\bxss\b|\bcsrf\b|exploit|\bpatch\b|security update|\badvisory\b|actively exploited|unpatched|out-of-bounds|use.after.free|deserial|arbitrary code|command injection|path traversal|\bssrf\b|bypass",
+    "malware": r"ransomware|malware|trojan|botnet|backdoor|wiper|infostealer|stealer|rootkit|\brat\b|spyware|phish|worm|zero-click|extortion|threat actor|\bapt\b|campaign|hacking|hackers|cybercrime|destructive|malicious|loader|dropper",
+    "webapp": r"web app|webapp|web application|browser|chrome|firefox|safari|microsoft edge|javascript|typescript|node\.?js|react|next\.?js|nuxt|vue|angular|svelte|wordpress|drupal|joomla|django|flask|rails|laravel|\bphp\b|asp\.?net|\biis\b|exchange|\bowa\b|sharepoint|confluence|jira|citrix|netscaler|fortiweb|\bf5\b|apache|nginx|tomcat|spring|struts|web server|http/2|http2|websocket|cross-site|\bxss\b|\bcsrf\b|sql injection|\bsqli\b|\bssrf\b|graphql|rest api|api endpoint|postman|api security|ckeditor|tinymce|vite|webpack|browser extension|oauth|saml",
+    "redteam": r"red team|red-team|offensive|exploit|exploitdb|metasploit|penetration test|pentest|hackthebox|offsec|command and control|\bc2\b|payload|privilege escalation|lateral movement|credential dumping|kerberoast|bloodhound|nuclei|fuzzing|bug bounty|writeup|proof.of.concept|\bpoc\b|attack chain|active exploitation|weaponized|exploit kit|post-exploitation|reverse shell|web shell|amsi|edr bypass|av evasion|initial access|persistence",
+    "breach": r"data breach|\bbreach\b|data leak|leaked|exposed|stolen data|data exposure|customer data|database dump|records|\bpii\b|personal data|data theft|unauthorized access|compromise",
+    "difesa": r"defen[cs]e|defenders only|blue team|purple team|mitigation|playbook|hardening|detection|monitoring|\bsoc\b|incident response|remediation|security audit|zero trust|post-quantum|secure your|best practices|how to|guide|checklist",
+    "mobile": r"android|\bios\b|iphone|ipad|ipados|smartphone|mobile|whatsapp|telegram|\bsignal\b|\bapk\b|samsung|galaxy|pixel|oneplus|xiaomi|harmonyos|\bmdm\b|\bbyod\b|sim swap|smishing|mobile carrier",
+    "cloud": r"cloud|kubernetes|container|docker|\baws\b|azure|google cloud|\bgcp\b|terraform|hashicorp|serverless|data center|virtualization|vmware|vcenter|hypervisor|storage bucket|ci/cd|github|gitlab|saas",
+    "ai": r"\bllm\b|large language model|chatgpt|openai|claude|gemini|copilot|prompt injection|jailbreak|agentic|machine learning|neural|model context protocol|\bmcp\b|deepfake|generative|hugging face|langchain|ollama|vllm|ai model|ai agent|ai-powered|ai-driven|litellm|\brag\b|vector database|anthropic|mistral|grok|deepseek",
+    "network": r"network|router|firewall|\bvpn\b|gateway|cisco|juniper|fortinet|palo alto|check point|sonicwall|netgear|\btp-link\b|d-link|mikrotik|adguard|\bdns\b|\bbgp\b|\btcp\b|\budp\b|ipv4|ipv6|\btls\b|\bssl\b|wi-?fi|\b5g\b|\blte\b|proxy|load balancer|netscaler|citrix|\bf5\b|\bsmb\b|\bssh\b|\brdp\b|port forwarding|perimeter|edge device|zero trust|network access|base station|wireless|bluetooth|rfid|\bnfc\b",
+    "supply": r"supply chain|dependenc|package registry|\bnpm\b|pypi|rubygems|cargo|crates\.io|nuget|maven|open.source package|typosquat|dependency confusion|malicious package|third.party component|\bsbom\b|provenance|build pipeline|ci/cd|github action|compromised package|software supply|open vsx|marketplace",
+    "crypto": r"cryptograph|cryptanalysis|encryption|decryption|\btls\b|\bssl\b|\bpgp\b|\bgpg\b|certificate|private key|public key|\brsa\b|\becc\b|elliptic|post.quantum|\bpqc\b|quantum|bitcoin|cryptocurrency|blockchain|wallet|taproot|kerberos|\bhash(?:ing|es)?\b|digital signature|zero.knowledge|passkey",
+    "identita": r"oauth|\bsso\b|keycloak|password|passkey|\bmfa\b|2fa|two-factor|identity|credential|account hijack|session hijack|\bsaml\b|\boidc\b|authentication|authorization|access token|directory service|active directory",
+    "ricerca": r"research|\bpaper\b|\bstudy\b|\banalysis\b|we found|fuzzer|fuzzing|benchmark|researchers|disclosed details|\baudit\b|reverse engineer|teardown|exploit chain|proof of concept|vulnerability research|writeup",
+    "policy": r"policy|regulation|regulatory|\blaw\b|legal|gdpr|privacy|\bftc\b|antitrust|congress|senate|lawmakers|sanction|export control|settlement|fined|lawsuit|probe|\bbill\b|white house|regulator|\beu\b|european|data protection|\bcourt\b|treasury|federal cybersecurity|compliance",
+    "ot": r"\bics\b|scada|\bplc\b|industrial|operational technology|substation|water utilit|power grid|energy sector|simatic|schneider|siemens|lantronix|modicon|scalance|ot network|building automation",
+}
+RED_SOURCES = {"exploitdb", "fulldisclosure", "osssec", "watchtowr", "projectdiscovery",
+               "offsec", "hackthebox", "metasploit"}
+
+def classify_categories(it, primary, extra_text=""):
+    text = " ".join(filter(None, [it.get("title", ""), it.get("desc", ""), extra_text])).lower()
+    cats = [primary]
+    ai_signal = bool(re.search(r"\bAI\b", " ".join(filter(None, [it.get("title", ""), it.get("desc", ""), extra_text]))) or
+                     re.search(CAT_SIGNALS["ai"], text, re.I))
+    for key, rx in CAT_SIGNALS.items():
+        if key == "ai":
+            matched = ai_signal
+        else:
+            matched = bool(re.search(rx, text, re.I))
+        if matched and key not in cats:
+            cats.append(key)
+    if it.get("source") in RED_SOURCES and "redteam" not in cats:
+        cats.append("redteam")
+    order = {c[0]: i for i, c in enumerate(CATS)}
+    # La primaria resta in testa; le secondarie seguono l'ordine delle categorie.
+    extras = sorted((c for c in cats[1:] if c != primary), key=lambda c: order.get(c, 99))
+    return [primary] + extras[:4]
+
 def genre_for(it, cat):
     src_genre = FEEDS[it["source"]][3]
     title = it["title"].lower()
@@ -1346,6 +1395,7 @@ def build(cache_dir=None, skip_poc=False):
         it["_norm"] = norm
         it["_sig"] = " ".join(sorted(set(norm.split())))
         it["cat"] = classify(it)
+        it["cats"] = classify_categories(it, it["cat"])
         it["genre"] = genre_for(it, it["cat"])
         it["story"] = story_for(it)
         it["low"] = era_scartata(it, it["cat"])
@@ -1547,6 +1597,7 @@ def build(cache_dir=None, skip_poc=False):
             "url": it["url"],
             "source": it["source"],
             "cat": it["cat"],
+            "cats": list(dict.fromkeys(it.get("cats") or [it["cat"]])),
             "genre": it["genre"],
             "date": it["dt"].strftime("%Y-%m-%d"),
             "added": int(it["dt"].timestamp()),
@@ -1594,6 +1645,9 @@ def build(cache_dir=None, skip_poc=False):
             if hn_id:
                 hn_ids.add(hn_id)
             kept = dict(it)
+            if not kept.get("cats"):
+                kept["cats"] = classify_categories(kept, kept["cat"],
+                    " ".join([kept.get("why", ""), kept.get("why_en", "")]))
             if hn_off_topic(kept, kept["cat"]):
                 kept.update(scartata=True, story=None, hot=False)
                 kept.pop("breaking", None)
@@ -1609,6 +1663,11 @@ def build(cache_dir=None, skip_poc=False):
 
     cve_map = enrich_severity(items_out)
     links = verify_items(items_out, cve_map, skip_poc)
+    for it in items_out:
+        if it.get("pocs") or it.get("poc", {}).get("available"):
+            cats = list(dict.fromkeys([*(it.get("cats") or [it["cat"]]), "redteam"]))
+            it["cats"] = [it["cat"]] + sorted((c for c in cats if c != it["cat"]),
+                key=lambda c: {x[0]: i for i, x in enumerate(CATS)}.get(c, 99))
 
     # storie: ricalcola main e membri dopo il dedupe finale
     stories = []
@@ -1642,7 +1701,8 @@ def build(cache_dir=None, skip_poc=False):
                 it["breaking"] = True
 
     # categorie, generi, fonti
-    used_cats = {it["cat"] for it in items_out}
+    all_item_cats = {c for it in items_out for c in (it.get("cats") or [it["cat"]])}
+    used_cats = all_item_cats | {it["cat"] for it in items_out}
     used_genres = {it["genre"] for it in items_out}
     used_sources = sorted({it["source"] for it in items_out})
     sources_meta = []
@@ -1669,6 +1729,7 @@ def build(cache_dir=None, skip_poc=False):
     data = strip_dashes_deep(data)
     for it in data["items"]:
         assert it["cat"] in used_cats, (it["cat"], it["title"])
+        assert all(c in used_cats for c in (it.get("cats") or [])), (it.get("cats"), it["title"])
         assert it["source"] in {s["id"] for s in sources_meta}, it["source"]
     return data
 

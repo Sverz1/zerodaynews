@@ -36,7 +36,10 @@
   let visible, leadAdvisory, pinnedAdvisories=new Set(), limit = PAGE, sourceSort = 'count';
   const names = {
     vulnerabilita:['Vulnerabilità','Vulnerabilities'], malware:['Malware'], breach:['Data breach'],
+    webapp:['Web App','Web App'], redteam:['Red Team','Red Team'],
     ricerca:['Ricerca','Research'], difesa:['Difesa','Defense'], cloud:['Cloud & Infra'],
+    ai:['AI & LLM','AI & LLM'], network:['Network','Network'], supply:['Supply Chain','Supply Chain'],
+    crypto:['Crittografia & Quantum','Cryptography & Quantum'],
     identita:['Identità e accessi','Identity & Access'], mobile:['Mobile','Mobile'], policy:['Policy e privacy','Policy & Privacy'],
     ot:['OT & ICS'], altro:['Altro','Other'], media:['Media'], advisory:['Advisory'],
     threatintel:['Threat Intel'], strumenti:['Strumenti','Tools'], analisi:['Analisi','Analysis'],
@@ -212,10 +215,10 @@
         region:it.regions,
         ...Object.fromEntries(Object.entries(articleFields).map(([k,f])=>[k,unique(it.articles.map(a=>a[f]))]))
       } : {fonte:[it.source],tipo:[it.genre]};
-      it.values.cat=[it.cat];
+      it.values.cat=unique([it.cat,...(it.cats||[])]);
       it.values.periodo=[it.date,it.date.slice(0,7),...(it.added>=DATA.newest-604800?['7g']:[])];
       it.query = norm([it.title,it.title_it,it.why,it.why_en,it.note,it.note_en,it.vendor?.name,
-        ...names[it.cat],...(names[it.genre]||[]),sources.get(it.source)?.name,
+        ...it.values.cat.flatMap(c=>names[c]||[]),...(names[it.genre]||[]),sources.get(it.source)?.name,
         ...(it.cve||[]).map(c=>c+' '+DATA.cves[c]?.product),...(it.fixes||[]).map(f=>f.label),
         ...(it.refs||[]).map(r=>r.label),...(it.articles||[]).flatMap(a=>[a.title,a.summary,a.publisher,a.author]),
         ...(it.values.country||[]).flatMap(c=>[c,display(c)]),...(it.regions||[])].join(' '));
@@ -393,7 +396,7 @@
     if (k==='periodo') return unique(['7g',...DATA.items.map(it=>it.date.slice(0,7)),...selected(k)]);
     return unique(DATA.items.flatMap(it=>it.values[k]));
   }
-  const compactCategoryCount=6, compactSourceMinimum=15;
+  const compactCategoryCount=10, compactSourceMinimum=15;
   let showAll=false;
   function facet(k) {
     const values=options(k);
@@ -919,7 +922,7 @@
           ${geo?`<span class="category">${icon(it.cat)}${esc(t(it.cat))}</span>`:
             button('facet',icon(it.cat)+esc(t(it.cat)),
               `class="category category-toggle" data-key="cat" data-value="${esc(it.cat)}" ${on(selected('cat').includes(it.cat))}
-              aria-label="${esc(text('Filtra per: ','Filter by: ')+t(it.cat))}"`)}</div>
+              aria-label="${esc(text('Filtra per: ','Filter by: ')+it.values.cat.map(c=>t(c)).join(', '))}"`)}</div>
         ${sentence?`<p class="why" dir="auto">${esc(sentence)}</p>`:''}
         ${reading?`<div class="story-disclosure">${disclosure}</div>`:''}
         ${geo||featured?'':urgent(it,true)}
@@ -1027,7 +1030,7 @@
         ? `<ul class="editorial-brief">${editorialBriefs[it.id].points.map(([itLabel,enLabel,itText,enText])=>
           `<li><strong>${esc(text(itLabel,enLabel))}.</strong> ${esc(text(itText,enText))}</li>`).join('')}</ul>`
         : why(it)?`<p class="full-summary">${esc(why(it))}</p>`:''}
-      <small>${esc([full(it.added),t(it.genre),it.hot?t('hot'):'',!u?context:''].filter(Boolean).join(' · '))}</small>
+      <small>${esc([full(it.added),t(it.genre),it.values.cat.length>1?it.values.cat.map(c=>t(c)).join(', '):'',it.hot?t('hot'):'',!u?context:''].filter(Boolean).join(' · '))}</small>
       ${cveDetails(it)}
       ${pocSection(it)}
       <div class="resources">
