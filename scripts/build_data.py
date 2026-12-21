@@ -65,6 +65,21 @@ FEEDS = {
     "helpnet_mobile": ("https://www.helpnetsecurity.com/tag/mobile-security/feed/", "Help Net Security Mobile", "HNM", "media", "helpnetsecurity.com"),
     "bleeping_mobile": ("https://news.google.com/rss/search?q=site:bleepingcomputer.com+(android+OR+ios+OR+iphone+OR+mobile+security)&hl=en-US&gl=US&ceid=US:en", "BleepingComputer Mobile", "BCM", "media", "bleepingcomputer.com"),
     "nuclei": ("https://github.com/projectdiscovery/nuclei/releases.atom", "ProjectDiscovery Nuclei", "NUC", "strumenti", "github.com"),
+    "ret2": ("https://blog.ret2.io/feed.xml", "ret2 Systems", "RET2", "ricerca", "ret2.io"),
+    "snyk": ("https://snyk.io/blog/feed/", "Snyk", "SNYK", "ricerca", "snyk.io"),
+    "wiz": ("https://www.wiz.io/feed/rss.xml", "Wiz", "WIZ", "ricerca", "wiz.io"),
+    "crowdstrike": ("https://www.crowdstrike.com/en-us/blog/feed/", "CrowdStrike", "CRWD", "threatintel", "crowdstrike.com"),
+    "tenable": ("https://www.tenable.com/blog/feed", "Tenable", "TEN", "ricerca", "tenable.com"),
+    "qualys": ("https://blog.qualys.com/feed", "Qualys", "QLYS", "ricerca", "qualys.com"),
+    "checkpoint": ("https://research.checkpoint.com/feed/", "Check Point Research", "CPR", "threatintel", "research.checkpoint.com"),
+    "jfrog": ("https://jfrog.com/blog/feed/", "JFrog", "JF", "analisi", "jfrog.com"),
+    "sonatype": ("https://blog.sonatype.com/rss.xml", "Sonatype", "SNT", "ricerca", "sonatype.com"),
+    "aqua": ("https://blog.aquasec.com/rss.xml", "Aqua Security", "AQUA", "ricerca", "aquasec.com"),
+    "sysdig": ("https://sysdig.com/blog/feed/", "Sysdig", "SYSD", "threatintel", "sysdig.com"),
+    "intruder": ("https://www.intruder.io/research/rss.xml", "Intruder", "INT", "ricerca", "intruder.io"),
+    "citizenlab": ("https://citizenlab.ca/feed/", "Citizen Lab", "CIT", "ricerca", "citizenlab.ca"),
+    "amnesty": ("https://securitylab.amnesty.org/feed/", "Amnesty Security Lab", "ASL", "ricerca", "securitylab.amnesty.org"),
+    "metasploit_blog": ("https://www.rapid7.com/blog/tag/metasploit/rss/", "Metasploit Blog", "MSFB", "strumenti", "rapid7.com"),
 }
 KEV_URL = "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
 KEV_MIRROR_URL = "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json"
@@ -498,6 +513,10 @@ BADGE = {
     "exploitdb": "EDB", "fulldisclosure": "FD", "osssec": "OSS", "watchtowr": "WT",
     "projectdiscovery": "PD", "offsec": "OFF", "hackthebox": "HTB", "metasploit": "MSF",
     "helpnet_mobile": "HNM", "bleeping_mobile": "BCM", "nuclei": "NUC",
+    "ret2": "RET2", "snyk": "SNYK", "wiz": "WIZ", "crowdstrike": "CRWD",
+    "tenable": "TEN", "qualys": "QLYS", "checkpoint": "CPR", "jfrog": "JF",
+    "sonatype": "SNT", "aqua": "AQUA", "sysdig": "SYSD", "intruder": "INT",
+    "citizenlab": "CIT", "amnesty": "ASL", "metasploit_blog": "MSFB",
 }
 
 
@@ -849,6 +868,11 @@ def classify(it):
         "watchtowr": "vulnerabilita", "projectdiscovery": "ricerca", "offsec": "ricerca",
         "hackthebox": "ricerca", "metasploit": "ricerca",
         "helpnet_mobile": "mobile", "bleeping_mobile": "mobile", "nuclei": "ricerca",
+        "ret2": "ricerca", "snyk": "ricerca", "wiz": "ricerca",
+        "crowdstrike": "threatintel", "tenable": "ricerca", "qualys": "ricerca",
+        "checkpoint": "ricerca", "jfrog": "analisi", "sonatype": "ricerca",
+        "aqua": "ricerca", "sysdig": "ricerca", "intruder": "ricerca",
+        "citizenlab": "ricerca", "amnesty": "ricerca", "metasploit_blog": "strumenti",
     }
     return fallback.get(it["source"], "altro")
 
@@ -874,7 +898,7 @@ CAT_SIGNALS = {
     "ot": r"\bics\b|scada|\bplc\b|industrial|operational technology|substation|water utilit|power grid|energy sector|simatic|schneider|siemens|lantronix|modicon|scalance|ot network|building automation",
 }
 RED_SOURCES = {"exploitdb", "fulldisclosure", "osssec", "watchtowr", "projectdiscovery",
-               "offsec", "hackthebox", "metasploit"}
+               "offsec", "hackthebox", "metasploit", "metasploit_blog", "ret2", "intruder"}
 
 def classify_categories(it, primary, extra_text=""):
     text = " ".join(filter(None, [it.get("title", ""), it.get("desc", ""), extra_text])).lower()
@@ -1451,7 +1475,10 @@ def build(cache_dir=None, skip_poc=False):
                    "welivesecurity", "securelist", "malwarebytes", "agendadigitale", "talos",
                    "microsoft_security", "cisanews", "rapid7", "exploitdb", "fulldisclosure",
                    "osssec", "watchtowr", "projectdiscovery", "offsec", "hackthebox", "metasploit",
-                   "helpnet_mobile", "bleeping_mobile", "nuclei"]
+                   "helpnet_mobile", "bleeping_mobile", "nuclei",
+                   "ret2", "snyk", "wiz", "crowdstrike", "tenable", "qualys",
+                   "checkpoint", "jfrog", "sonatype", "aqua", "sysdig", "intruder",
+                   "citizenlab", "amnesty", "metasploit_blog"]
     for src in new_sources:
         fresh = [it for it in uniq if it["source"] == src and not it["low"]]
         fresh.sort(key=lambda x: -x["dt"].timestamp())

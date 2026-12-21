@@ -38,7 +38,7 @@ for (const kind of ['fix', 'defense', 'red', 'purple']) {
   assert(text.includes('https://nvd.nist.gov/vuln/detail/CVE-2026-12345'));
   assert(!text.includes('github.com/evil'));
   if (kind === 'red') assert(text.includes('RED TEAM') && /attivo|ACTIVE/.test(text));
-  if (kind === 'fix') assert(text.includes('BLUE/FIX') && /re-exploit|log/i.test(text));
+  if (kind === 'fix') assert(text.includes('FIX') && /senza eseguire exploit|without executing any exploit|CLI|log/i.test(text));
   if (kind === 'purple') assert(text.includes('PURPLE TEAM') && /scudo e spada|sword and shield/i.test(text));
   if (kind === 'defense') assert(text.includes('DEFENSE') && /senza sfruttare|without exploiting/i.test(text));
 }

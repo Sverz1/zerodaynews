@@ -10,10 +10,25 @@ import build_data as build
 class SourceTests(unittest.TestCase):
     def test_offensive_sources_registered(self):
         for source in ("exploitdb", "fulldisclosure", "osssec", "watchtowr",
-                       "projectdiscovery", "offsec", "hackthebox", "metasploit"):
+                       "projectdiscovery", "offsec", "hackthebox", "metasploit",
+                       "intruder", "snyk", "wiz", "crowdstrike", "tenable", "qualys",
+                       "checkpoint", "jfrog", "sonatype", "sysdig", "citizenlab",
+                       "amnesty", "metasploit_blog"):
             self.assertIn(source, build.FEEDS)
             self.assertTrue(build.FEEDS[source][0].startswith("https://"))
             self.assertIn(source, build.BADGE)
+
+    def test_overlapping_categories(self):
+        it = {"title": "WordPress plugin exploit gives remote code execution with public PoC",
+              "desc": "A web app vulnerability in a WordPress plugin, exploited by red team operators against internet-facing servers.",
+              "source": "snyk", "url": "https://example.org/advisory"}
+        cats = build.classify_categories(it, build.classify(it))
+        self.assertEqual(cats[0], build.classify(it))
+        self.assertIn("webapp", cats)
+        self.assertIn("redteam", cats)
+        self.assertLessEqual(len(cats), 5)
+        self.assertIn("webapp", [c[0] for c in build.CATS])
+        self.assertIn("redteam", [c[0] for c in build.CATS])
 
 
 class LinkTests(unittest.TestCase):

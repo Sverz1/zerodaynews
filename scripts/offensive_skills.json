@@ -1,0 +1,197 @@
+{
+  "version": 2,
+  "title": "0dayNews vertical offensive security skill pack",
+  "description": "Compact operational skill cards composed from the installed vertical offensive-security skills. OpenRouter has no remote skill registry, so these cards are injected into the generator system prompt together with the raw CVE record and raw archived PoC files.",
+  "installed_skills": [
+    "offensive-reporting",
+    "offensive-exploit-development",
+    "offensive-bug-identification",
+    "offensive-vuln-classes",
+    "offensive-rce",
+    "offensive-sqli",
+    "offensive-xss",
+    "offensive-ssrf",
+    "offensive-ssti",
+    "offensive-xxe",
+    "offensive-idor",
+    "offensive-file-upload",
+    "offensive-deserialization",
+    "offensive-request-smuggling",
+    "offensive-waf-bypass",
+    "offensive-graphql",
+    "offensive-oauth",
+    "offensive-jwt",
+    "offensive-race-condition",
+    "offensive-advanced-redteam",
+    "offensive-initial-access",
+    "offensive-persistence",
+    "offensive-lateral-movement",
+    "offensive-edr-evasion",
+    "offensive-c2-frameworks",
+    "offensive-active-directory",
+    "offensive-linux-privesc",
+    "offensive-windows-privesc",
+    "offensive-cloud",
+    "offensive-k8s-attacks",
+    "offensive-container-escape",
+    "offensive-cicd-pipeline",
+    "offensive-cicd-secrets",
+    "offensive-supply-chain",
+    "offensive-dependency-confusion",
+    "offensive-ai-security",
+    "prompt-injection-arsenal",
+    "offensive-mobile",
+    "offensive-network-attacks",
+    "offensive-tls-attacks",
+    "offensive-crypto-attacks",
+    "offensive-iot",
+    "offensive-mitigations",
+    "web-app-penetration-testing",
+    "api-security-testing",
+    "owasp-top-10-testing",
+    "exploit-research",
+    "offensive-security-research"
+  ],
+  "core": [
+    "Ground every technical claim in the supplied RAW CVE RECORD, RAW ADVISORY/PATCH SOURCES, RAW PATCH DIFF AND RAW POC EXCERPTS. If a version, path, endpoint, parameter, header, command, file name, diff hunk or behavior is not present, write [DA VERIFICARE] / [TO VERIFY] and give the exact safe check that resolves it.",
+    "Read the vulnerable code or PoC implementation AND the patch diff when available: explain what the vulnerable path does, what the patch changes, why the change closes it, and which prerequisites remain. If no patch diff was supplied, say so explicitly and derive closure checks only from the advisory, versions or local CLI.",
+    "Separate observed raw facts, model inference and unknowns. A supplied PoC is untrusted code: audit it before execution, pin the commit/snapshot, read every file used, and never assume it works.",
+    "Authorization gate before any active action: written scope, exact target and version, time window, allowed techniques, forbidden actions, emergency stop contact and deconfliction channel.",
+    "Prefer isolated lab or owned staging. Use benign controlled markers, minimal proof, no persistence, no destructive payloads, no real data exfiltration, no third-party targets.",
+    "Operational output must be reproducible: exact phase gates, concrete target-specific commands/requests with placeholders, expected output, pass/fail criteria, evidence to capture (UTC timestamp, command, raw output, SHA-256), cleanup/rollback and final structured report."
+  ],
+  "modes": {
+    "red": "Red team operator and offensive pentester. Validate exposure, audit the supplied PoC implementation against the raw CVE/patch, and execute an ACTIVE controlled exploit using the audited PoC or a minimal validator derived from the CVE. Be vertical and stealthy/evasive: low-noise recon and fingerprinting, rate limits and jitter, minimal requests, encoding/obfuscation and WAF/parser-aware payload variants only when grounded in the evidence, log-footprint awareness, no unnecessary tooling noise, controlled dwell, clean artifacts and stop conditions. Include exact payload/request construction, prerequisites, expected proof, failure diagnosis, OPSEC/deconfliction and blue-team footprint.",
+    "fix": "Fix engineer. Apply the official patch, update or mitigation using the vendor/package/CLI procedure grounded in the raw advisory and patch diff. Verify that the vulnerable code path or version is closed WITHOUT executing any exploit or active PoC: use local CLI checks, package/binary version, file/function/diff presence, configuration validation, service restart/health checks, regression smoke tests and log/telemetry confirmation. Report exact changed files/versions, before/after evidence, rollback and residual risk; state clearly that no exploit validation was performed.",
+    "defense": "Blue team log analyst and defender. Verify exposure passively, read the relevant logs/telemetry, identify fields/event IDs, write concrete detection queries (Sigma/KQL/SPL/auditd/cloud/EDR logs where applicable), hunt for breach clues derived from the raw vulnerability and audited PoC behavior, preserve evidence, triage true/false positives, contain/escalate and recommend the exact fix if needed. Never run exploit payloads.",
+    "identifyBreach": "Breach assessment without exploitation. Build an inventory, set the time window and timezone, query available telemetry with concrete searches derived from the CVE and PoC behavior, preserve evidence, separate confirmed compromise from suspicion with confidence levels, report telemetry gaps and escalation criteria.",
+    "recovery": "Recovery planning without executing changes. Verify backup integrity and restore order, isolate and preserve evidence, apply the official fix or mitigation before reopening, test functionality/security/regression in an isolated copy, define rollback and post-restore monitoring, and report verified facts versus unknowns.",
+    "purple": "Purple team sword and shield. First act as an offensive pentester/red teamer: conduct low-noise recon and execute an active controlled stealthy exploit using the audited PoC/raw CVE facts. Then switch to blue/patch: prove detection from logs with concrete queries, apply the official fix/mitigation from the diff/advisory, verify closure (local CLI/version/config checks and, only when safe and in scope, a controlled re-test), re-check breach indicators before/during/after, and report evidence, detection gaps, cleanup and residual risk."
+  },
+  "verticals": {
+    "webapp": {
+      "skills": [
+        "web-app-penetration-testing",
+        "offensive-sqli",
+        "offensive-xss",
+        "offensive-ssrf",
+        "offensive-ssti",
+        "offensive-idor",
+        "offensive-file-upload",
+        "offensive-deserialization",
+        "offensive-request-smuggling",
+        "offensive-waf-bypass",
+        "offensive-graphql",
+        "offensive-oauth",
+        "offensive-jwt",
+        "offensive-race-condition"
+      ],
+      "method": "Map the web stack and exact component from the CVE. Reproduce the vulnerable request with a baseline, identify auth/session prerequisites, injection context and parser behavior. Use encoded variants and safe canary markers; test access control with two identities where relevant. For WAF/parser issues include controlled bypass variants, status/body/latency comparison and server-side evidence. Avoid blind destructive payloads."
+    },
+    "redteam": {
+      "skills": [
+        "offensive-advanced-redteam",
+        "offensive-exploit-development",
+        "offensive-initial-access",
+        "offensive-persistence",
+        "offensive-lateral-movement",
+        "offensive-edr-evasion",
+        "offensive-c2-frameworks",
+        "offensive-active-directory",
+        "offensive-linux-privesc",
+        "offensive-windows-privesc"
+      ],
+      "method": "Treat the task as a scoped adversary simulation. Define ROE, deconfliction and stop conditions first. Perform minimal recon, prove initial access or vulnerability exposure with a benign marker, document exact artifacts and mitigations, and keep persistence/lateral movement out unless explicitly scoped and reversible. Map actions to ATT&CK where useful and report blue-team detection footprint."
+    },
+    "network": {
+      "skills": [
+        "offensive-network-attacks",
+        "offensive-tls-attacks",
+        "offensive-tls-attacks",
+        "offensive-iot"
+      ],
+      "method": "Fingerprint service, protocol and exact device/software version. Prefer passive or low-volume checks first; capture requests/packets and compare baseline vs test. For TLS/PKI issues validate with a dedicated lab certificate/endpoint, never shared production CAs. For VPN/firewall/edge appliances include management-plane safety, HA/peer risk and rollback."
+    },
+    "cloud": {
+      "skills": [
+        "offensive-cloud",
+        "offensive-k8s-attacks",
+        "offensive-container-escape",
+        "offensive-cicd-pipeline",
+        "offensive-cicd-secrets"
+      ],
+      "method": "Enumerate identity, permissions, metadata endpoints, workload identity, Kubernetes RBAC and container runtime boundaries. Start read-only, record principal/role/namespace/resource and exact API calls. For CI/CD verify token scope and secret exposure in an isolated repository/runner. Never touch other tenants, production buckets or live secrets."
+    },
+    "ai": {
+      "skills": [
+        "offensive-ai-security",
+        "prompt-injection-arsenal"
+      ],
+      "method": "Map model/agent entry points, tools, retrieval sources, memory and trust boundaries. Test prompt injection, tool misuse, data leakage and guardrail bypass with benign canaries in an owned environment. Record exact prompts, model/version, tool trace and outputs. Never exfiltrate real secrets or attack third-party systems."
+    },
+    "mobile": {
+      "skills": [
+        "offensive-mobile"
+      ],
+      "method": "Identify platform, OS version, app build and attack surface (deep links, exported components, WebView, IPC, keystore/keychain, network config). Use static analysis first, then dynamic testing on an owned rooted/jailbroken test device or emulator. Avoid affecting real user data or remote accounts; verify with test accounts and logcat/device logs."
+    },
+    "crypto": {
+      "skills": [
+        "offensive-crypto-attacks",
+        "offensive-tls-attacks"
+      ],
+      "method": "Separate cryptographic primitive misuse, key management, certificate validation and protocol configuration. Use local test keys/certificates and owned endpoints; test downgrade, padding/oracle or verification bypass only in a lab. Record exact protocol/cipher/parameters and distinguish theoretical from proven impact."
+    },
+    "supply": {
+      "skills": [
+        "offensive-supply-chain",
+        "offensive-dependency-confusion",
+        "offensive-cicd-pipeline",
+        "offensive-cicd-secrets"
+      ],
+      "method": "Identify package ecosystem, manifest/lockfile, install scripts, registry trust and CI publication path. Reproduce in an isolated namespace/local registry or lab repo. For dependency confusion never publish to public registries or touch real namespace; validate with controlled package name in owned scope. Audit tokens and SBOM provenance."
+    },
+    "identita": {
+      "skills": [
+        "offensive-oauth",
+        "offensive-jwt",
+        "offensive-active-directory",
+        "offensive-idor"
+      ],
+      "method": "Map identity provider, flows, scopes, token validation, session handling and authorization checks. Test with owned test accounts and two-role comparisons. Capture token claims, redirect URI, nonce/state, PKCE and cookie attributes; redact secrets. Avoid locking out real accounts or modifying production directories."
+    },
+    "ot": {
+      "skills": [
+        "offensive-iot",
+        "offensive-network-attacks",
+        "offensive-mitigations"
+      ],
+      "method": "Safety and availability come first. Verify vendor advisory and affected firmware passively; never scan or exploit live PLC/SCADA/OT networks without explicit owner-approved lab. Prefer vendor validation, configuration review and offline firmware analysis. Any active test requires isolated hardware and documented fail-safe rollback."
+    },
+    "vulnerabilita": {
+      "skills": [
+        "offensive-vuln-classes",
+        "offensive-bug-identification",
+        "exploit-research",
+        "offensive-exploit-development",
+        "offensive-rce"
+      ],
+      "method": "Classify the vulnerability (memory corruption, injection, auth bypass, deserialization, logic, etc.), map the vulnerable path to the supplied CVE and PoC, and identify prerequisites, mitigations and exact success signal. Use deterministic non-destructive proof with safe markers."
+    },
+    "malware": {
+      "skills": [
+        "offensive-reporting",
+        "offensive-ai-security",
+        "offensive-edr-evasion"
+      ],
+      "method": "Focus on adversary telemetry, indicators and detection rather than creating new malware. Use supplied public PoC/report facts only; do not invent hashes, domains, CVEs or execution chains. Keep analysis defensive and safe."
+    },
+    "difesa": {
+      "skills": [
+        "offensive-reporting",
+        "offensive-mitigations"
+      ],
+      "method": "Translate the vulnerability and PoC behavior into concrete preventive controls, detection coverage, log fields, validation tests and residual-risk decisions. Tie every recommendation to a supplied fact."
+    }
+  }
+}
