@@ -26,7 +26,7 @@ document.body.insertAdjacentHTML('afterbegin', `<svg width="0" height="0" aria-h
   <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M17.5 19a4.5 4.5 0 0 0 .5-8.97A7 7 0 0 0 5.06 9.6 5.5 5.5 0 0 0 6.5 19z"/></symbol>
   <symbol id="i-identita" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="m11 12 8-8M16 7l3 3M18 5l2 2"/></symbol>
   <symbol id="i-policy" viewBox="0 0 24 24"><path d="M12 3v18M7 21h10"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1z"/><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1z"/></symbol>
-  <symbol id="i-filter-bolt" viewBox="0 0 24 24"><path d="M14 2 4.5 13h6.7L10 22l9.5-11h-6.7L14 2Z"/></symbol>
+  <symbol id="i-filter-bolt" viewBox="0 0 24 24"><path d="M14 2 4 14h7l-1 8 10-12h-7z"/></symbol>
   <symbol id="i-filter-code" viewBox="0 0 24 24"><path d="m7 6.5-5 5.5 5 5.5M14.4 4 9.6 20M17 6.5l5 5.5-5 5.5"/></symbol>
   <symbol id="i-feed" viewBox="0 0 24 24"><path d="M1 5h4m2 0h16M1 12h4m2 0h16M1 19h4m2 0h16"/></symbol>
   <symbol id="i-funnel" viewBox="0 0 24 24"><path d="M3 5h18l-7 8v5l-4 2v-7L3 5Z"/></symbol>

@@ -20,6 +20,11 @@ Per un intervento autorizzato, confronta prima la vista interessata con queste r
 3. **Bollettino ufficiale.** Usa la griglia ordinaria anche per l’Advisory in evidenza. Un’unica barretta arancione da 2 px sulla sinistra collega al bollettino. La dicitura “Advisory” compare centrata al passaggio o al focus, verticale su desktop e orizzontale fino a 920 px. Evita banner aggiuntivi.
 4. **Metadati.** Allinea CVE, discussione e fonte. Mantieni fermi fonte e comandi durante l’espansione su desktop. Mostra la CVE di severità maggiore secondo i dati disponibili, poi `+N`. Espandi le altre in linea, a capo se necessario, senza popup, scorrimento laterale o spostamenti dei comandi. Su mobile la fonte può passare sotto. Conserva i riferimenti NIST/NVD. Non dedurre punteggi, esposizione o compromissione.
 
+5. **Titolo e vicenda.** Titolo selezionabile e credito portano alla stessa notizia editoriale quando la destinazione è attendibile. Altrimenti il titolo apre il dettaglio interno come la freccia. Integra le correlate nello stesso dettaglio, con data breve, titolo e fonte. Segna con puntina e “Principale” soltanto la capofila indicata dai dati. Sulle secondarie usa “Vai alla vicenda”. Escludi la riga corrente e ometti il gruppo per gli articoli isolati.
+6. **Marchi.** Usa le icone originali locali delle testate in uno spazio di 22 px, 20 px su mobile e 24 px sui monitor grandi. Mantieni il nome accanto. Presenta separatamente il produttore o la tecnologia accanto ai codici, soltanto dal campo editoriale già assegnato alla scheda. Spazio di 16 px per il marchio ufficiale. Solo nome se manca il marchio, nessuna attribuzione se manca il dato.
+7. **Badge nella notizia.** Colora di rosso il fulmine pieno da 16 px, la sigla PoC e il conteggio. Un solo clic apre o chiude un elenco leggero di nomi inventati, sottolineati e contrassegnati come esempi. La selezione evidenzia il nome localmente. Nessuna tabella, destinazione esterna o corrispondenza con risorse reali. Nella barra laterale mantieni il testo neutro e colora solo il fulmine attivo.
+8. **Aggiornamento.** Mostra subito i caratteri definitivi e il tema salvato. Lascia intatti i nodi del lettore se i dati sono invariati. Se cambia solo l’orario aggiorna le cifre a larghezza fissa.
+
 ## Una sola barra di azioni
 
 Usa lo stesso gruppo in tutte e tre le viste, per notizie ordinarie e bollettini, a dettaglio chiuso o aperto. Allinea verticalmente i centri delle icone. Mantieni questo ordine da sinistra a destra, omettendo le voci non pertinenti senza lasciare buchi.
@@ -27,11 +32,10 @@ Usa lo stesso gruppo in tutte e tre le viste, per notizie ordinarie e bollettini
 | Posizione | Elemento | Aspetto e stato |
 | --- | --- | --- |
 | 1–2 | Red Prompt e Reproduce & Fix | Spada rossa e scudo con spada viola. Due segnaposto grafici inattivi, affiancati quando è presente una CVE o una PoC segnalata. |
-| 3 | La vicenda | Solo per notizie correlate. |
-| 4–5 | Correzione e Difesa | Chiave inglese per le CVE, con accento ambra al passaggio o al focus. Scudo blu per CVE o PoC segnalata, pieno solo a pannello aperto. |
-| 6 | Condividi | Icona neutra. Al passaggio il blu scende dall’alto, all’uscita torna neutra. Mantieni la copia del link, il focus visibile e il colore senza animazione con movimento ridotto. |
-| 7 | Stato di lettura | Spunta verde per letta, busta gialla per da leggere. L’icona indica lo stato corrente. Testo e nome accessibile chiariscono l’azione inversa. |
-| 8 | Fonte | Indica destinazione e dominio al passaggio e al focus. Distingui articolo originale, riferimento ufficiale, scheda NVD, link della testata e sua homepage. Senza link verificabile mostra l’indicazione inattiva con icona distinta. |
+| 3–4 | Correzione e Difesa | Chiave inglese per le CVE, con accento ambra al passaggio o al focus. Scudo blu per CVE o PoC segnalata, pieno solo a pannello aperto. |
+| 5 | Condividi | Icona neutra. Al passaggio il blu scende dall’alto, all’uscita torna neutra. Mantieni la copia del link, il focus visibile e il colore senza animazione con movimento ridotto. |
+| 6 | Stato di lettura | Spunta verde per letta, busta gialla per da leggere. L’icona indica lo stato corrente. Testo e nome accessibile chiariscono l’azione inversa. |
+| 7 | Fonte | Indica destinazione e dominio al passaggio e al focus. Distingui articolo originale, riferimento ufficiale, scheda NVD, link della testata e sua homepage. Senza link verificabile mostra l’indicazione inattiva con icona distinta. |
 
 - **Preferito.** Un solo comando sul margine destro della notizia, separato dalla barra delle azioni. Su mouse appare al passaggio sulla riga o al focus. Su touch resta raggiungibile. Da salvato mostra sia il cuore rosso pieno sia la linea verticale rossa al suo fianco, visibili anche fuori hover e dopo la ricarica. Un secondo clic annulla il salvataggio senza spostare il testo.
 - **Segnaposto.** Usa due immagini semantiche con nome e dicitura “Solo anteprima”, ciascuna in 30 × 44 px, distanti 2 px. Escludile dalla tabulazione. Nessun link, gestore, chiamata o apertura del dettaglio al tocco.
