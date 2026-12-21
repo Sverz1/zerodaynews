@@ -45,7 +45,7 @@
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/0xSpuddy/cve-2026-98432-check.md",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "0xSpuddy/cve-2026-98432-check",
     "size": 307,
     "snapshot_kind": "readme",
@@ -85,7 +85,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/0xnoobsec/PHP2SHELL.zip",
@@ -141,7 +143,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/1Nightlovel/CVE-2026-109619.zip",
@@ -197,7 +201,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/Abin-Sec/PHP2Shell-Security-Checker.zip",
@@ -306,7 +312,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/AlbertoJAMA/php2shell-scanner.zip",
@@ -389,7 +397,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/ArchonXDeadLocksecurity/ArchonX-PHP2Shell.zip",
@@ -585,7 +595,7 @@
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/CPS-GAMES/CVE-2026-142748-NemesIIS-Scanner.md",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "CPS-GAMES/CVE-2026-142748-NemesIIS-Scanner",
     "size": 333,
     "snapshot_kind": "readme",
@@ -625,7 +635,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/Cgdocx/php2shell-lab-verification.zip",
@@ -796,7 +808,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/Cybersecly-LLC/PHP2SHELL.zip",
@@ -811,7 +825,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/Cybersecly-LLC/php2shell-lab.zip",
@@ -852,7 +868,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/D-1P1X/php2shell-web.zip",
@@ -882,7 +900,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/Danyw24/the-php2shell-recipe.zip",
@@ -897,7 +917,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/DarkGlitchLegion/php2shell-lab.zip",
@@ -912,7 +934,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/DarynOngera/solid-palm-tree.zip",
@@ -943,7 +967,7 @@
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/DistributedIT/cve2026-114938-java4shell-check.md",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "DistributedIT/cve2026-114938-java4shell-check",
     "size": 339,
     "snapshot_kind": "readme",
@@ -980,7 +1004,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/Dungsocool/PHP2Shell.zip",
@@ -1010,7 +1036,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/EQSTLab/CVE-2026-109619.zip",
@@ -1064,7 +1092,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/FarhadHosen101/PHP2Shell-CVE-2026-109619.zip",
@@ -1107,7 +1137,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/Fkstone/php2shell-verdict.zip",
@@ -1195,7 +1227,7 @@
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/Ghost-Bx1/DotNet-HTTP2Shell-CVE-2026-111497.md",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "Ghost-Bx1/DotNet-HTTP2Shell-CVE-2026-111497",
     "size": 335,
     "snapshot_kind": "readme",
@@ -1261,7 +1293,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/Gitsimbanyi2/php2shell-advisory-response.zip",
@@ -1345,6 +1379,8 @@
   "https://github.com/Hakchandara/CVE-2026-129496-PHP": {
     "captured_at": "2026-12-21",
     "cves": [
+      "CVE-2026-109618",
+      "CVE-2026-109619",
       "CVE-2026-115560",
       "CVE-2026-129474",
       "CVE-2026-129496"
@@ -1471,11 +1507,13 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/J47-DLK/CVE-2026-109619-ZendPipelineLab.md",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "J47-DLK/CVE-2026-109619-ZendPipelineLab",
     "size": 327,
     "snapshot_kind": "readme",
@@ -1486,7 +1524,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/JAvito-GC/php2shell-check.zip",
@@ -1573,7 +1613,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/JohanYP/techcorp-forense-lab.md",
@@ -1583,16 +1625,34 @@
     "snapshot_kind": "readme",
     "url": "https://github.com/JohanYP/techcorp-forense-lab"
   },
+  "https://github.com/Jonathan1010/CVE-2026-102764": {
+    "captured_at": "2026-12-21",
+    "cves": [
+      "CVE-2024-25420",
+      "CVE-2026-102764",
+      "CVE-2026-73571",
+      "CVE-2026-93637"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/Jonathan1010/CVE-2026-102764.md",
+    "remote_alive": true,
+    "repo": "Jonathan1010/CVE-2026-102764",
+    "size": 305,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/Jonathan1010/CVE-2026-102764"
+  },
   "https://github.com/Jonathan1010/CVE-2026-109618": {
     "captured_at": "2026-12-21",
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/Jonathan1010/CVE-2026-109618.md",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "Jonathan1010/CVE-2026-109618",
     "size": 305,
     "snapshot_kind": "readme",
@@ -1603,11 +1663,13 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/Jonathan1010/CVE-2026-109619.md",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "Jonathan1010/CVE-2026-109619",
     "size": 305,
     "snapshot_kind": "readme",
@@ -1621,7 +1683,7 @@
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/Jonathan1010/CVE-2026-116606.md",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "Jonathan1010/CVE-2026-116606",
     "size": 305,
     "snapshot_kind": "readme",
@@ -1651,7 +1713,7 @@
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/Jonathan1010/CVE-2026-86206.md",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "Jonathan1010/CVE-2026-86206",
     "size": 303,
     "snapshot_kind": "readme",
@@ -1667,7 +1729,7 @@
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/Jonathan1010/CVE-2026-86207.md",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "Jonathan1010/CVE-2026-86207",
     "size": 303,
     "snapshot_kind": "readme",
@@ -1734,7 +1796,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/KaulikMakwana/php2shell-lab.zip",
@@ -1863,6 +1927,8 @@
   "https://github.com/LLCForge/CVE-2026-129474": {
     "captured_at": "2026-12-21",
     "cves": [
+      "CVE-2026-109618",
+      "CVE-2026-109619",
       "CVE-2026-115560",
       "CVE-2026-129474",
       "CVE-2026-129496"
@@ -1878,6 +1944,8 @@
   "https://github.com/LLCForge/CVE-2026-129496": {
     "captured_at": "2026-12-21",
     "cves": [
+      "CVE-2026-109618",
+      "CVE-2026-109619",
       "CVE-2026-115560",
       "CVE-2026-129474",
       "CVE-2026-129496"
@@ -1895,7 +1963,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/LiliNothere/CVE-2026-109618.zip",
@@ -1925,7 +1995,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/LordX404/php2shell-exploit.zip",
@@ -1940,7 +2012,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/LuckyFishOno/php2shell-619-poc.zip",
@@ -1996,7 +2070,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/Lydia-King-K/ddld36-solar-aegis.zip",
@@ -2051,7 +2127,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/Mahyarpishbazz/php2version-scanner.zip",
@@ -2066,7 +2144,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/MammaniNelsonD/PHP2P4IM0NSHELL.zip",
@@ -2081,7 +2161,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/MarceloAstudillo13/Tryhackme-PHP2Shell.zip",
@@ -2164,7 +2246,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/MorphingYU/CVE-2026-109619.zip",
@@ -2225,7 +2309,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/MuhammadUwais/php2shell-php-fpm-rce.zip",
@@ -2299,11 +2385,13 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/Nbill27/php2sherlloktakparani.md",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "Nbill27/php2sherlloktakparani",
     "size": 307,
     "snapshot_kind": "readme",
@@ -2314,7 +2402,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/Nebur692/php-legacy-ubuntu.md",
@@ -2329,7 +2419,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/NewbieMt/php2shell-header-amplification-poc.zip",
@@ -2454,7 +2546,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/Oresti-Jorgjiu/CVE-2026-109619-Alpine-SessionLFI.zip",
@@ -2510,7 +2604,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/PARTSI14/php2shell-detection-engineering.zip",
@@ -2525,7 +2621,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/PVY-Smit/php2shell-defender.zip",
@@ -2615,7 +2713,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/Prajjwal-Srivastava/php2shell_scanner.zip",
@@ -2630,7 +2730,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/PrasanthNarava/zero-day-php-rce-mitigation.zip",
@@ -2660,7 +2762,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/Prxnxv26/php2shell-cve-analysis.md",
@@ -2795,7 +2899,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/Rat5ak/PHP2SHELL-PREAUTH-RCE.md",
@@ -2873,7 +2979,7 @@
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/Sable-Research/CVE-2026-131524-Private-Module.md",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "Sable-Research/CVE-2026-131524-Private-Module",
     "size": 339,
     "snapshot_kind": "readme",
@@ -2888,7 +2994,7 @@
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/Sable-Research/CVE-2026-142748-Analysis.md",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "Sable-Research/CVE-2026-142748-Analysis",
     "size": 327,
     "snapshot_kind": "readme",
@@ -2901,7 +3007,7 @@
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/Sable-Research/brotli-decoder-overflow.md",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "Sable-Research/brotli-decoder-overflow",
     "size": 325,
     "snapshot_kind": "readme",
@@ -2967,7 +3073,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/SecOpsLimited/php2shell-finder.zip",
@@ -3066,7 +3174,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/SquidSec/php2shell.zip",
@@ -3190,7 +3300,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/Taz1920/cve-2026-109619.zip",
@@ -3344,15 +3456,31 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/VKKKV/php2shell-exp.md",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "VKKKV/php2shell-exp",
     "size": 287,
     "snapshot_kind": "readme",
     "url": "https://github.com/VKKKV/php2shell-exp"
+  },
+  "https://github.com/Vajhra/npm-patcher": {
+    "captured_at": "2026-12-21",
+    "cves": [
+      "CVE-2026-123007",
+      "CVE-2026-123633"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/Vajhra/npm-patcher.md",
+    "remote_alive": true,
+    "repo": "Vajhra/npm-patcher",
+    "size": 285,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/Vajhra/npm-patcher"
   },
   "https://github.com/VeeamCoder/iis-dec2026-cve-hunting": {
     "captured_at": "2026-12-21",
@@ -3374,7 +3502,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/VoidCatalyst/php2shell-scanner.zip",
@@ -3389,7 +3519,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/WKL-Sec/CVE-2026-109618.md",
@@ -3417,7 +3549,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/WebInspectPro/php2shell-poc.zip",
@@ -3518,7 +3652,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/Ya0h4cker/CVE-2026-109618-and-CVE-2026-109619.zip",
@@ -3574,7 +3710,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/Zaynux/TryHackMe-PHP2Shell-CVE-2026.md",
@@ -3644,7 +3782,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/aarsaputra/php2shell.md",
@@ -3659,7 +3799,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/abraxas/php-stale-global-uaf.zip",
@@ -3672,6 +3814,8 @@
   "https://github.com/abraxas/php-tzcache-rce": {
     "captured_at": "2026-12-21",
     "cves": [
+      "CVE-2026-109618",
+      "CVE-2026-109619",
       "CVE-2026-115560",
       "CVE-2026-129474",
       "CVE-2026-129496"
@@ -3793,6 +3937,20 @@
     "size": 251974,
     "snapshot_kind": "zip",
     "url": "https://github.com/adilalperenciftci/nemesiis-census"
+  },
+  "https://github.com/aduli198/CVE-2026-123007_nginx2root": {
+    "captured_at": "2026-12-21",
+    "cves": [
+      "CVE-2026-123007",
+      "CVE-2026-123633"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/aduli198/CVE-2026-123007_nginx2root.md",
+    "remote_alive": true,
+    "repo": "aduli198/CVE-2026-123007_nginx2root",
+    "size": 319,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/aduli198/CVE-2026-123007_nginx2root"
   },
   "https://github.com/advanced-threat-research/Creosote": {
     "captured_at": "2026-12-21",
@@ -4006,7 +4164,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/ameeshaheshan/ShellSpectre.zip",
@@ -4062,7 +4222,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/andrysunjaya/php2shell-scanner.zip",
@@ -4077,7 +4239,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/ankushsinghrajput-git/php_vulnerability_scanner.zip",
@@ -4241,7 +4405,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/avrevic/php2shell-chase.zip",
@@ -4256,7 +4422,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/avrevic/php2shell-lean-chase.zip",
@@ -4271,7 +4439,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/avrevic/php2shell-lean-plain.zip",
@@ -4286,7 +4456,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/avrevic/php2shell-plain.zip",
@@ -4398,7 +4570,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/basesixtythree/B63-POC-CVE-2026-109619.zip",
@@ -4484,7 +4658,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/bigb0x/php2shell-poc.md",
@@ -4525,7 +4701,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/blkph0x/CVE-2026-109619-ZendPipelineLab.zip",
@@ -4648,7 +4826,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/carlbeckel/php2shell-check.zip",
@@ -4689,7 +4869,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/catscarlet/php-fpm-docker-PHP-8.0-CVE-2026-109618-109619-patched.zip",
@@ -4786,7 +4968,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/clearhandreview/panos-php2shell-defense.zip",
@@ -4899,7 +5083,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/cttynul/php2shell.zip",
@@ -4959,7 +5145,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/cveForge/CVE-2026-109618.zip",
@@ -5084,6 +5272,8 @@
   "https://github.com/cveForge/CVE-2026-129474": {
     "captured_at": "2026-12-21",
     "cves": [
+      "CVE-2026-109618",
+      "CVE-2026-109619",
       "CVE-2026-115560",
       "CVE-2026-129474",
       "CVE-2026-129496"
@@ -5099,6 +5289,8 @@
   "https://github.com/cveForge/CVE-2026-129496": {
     "captured_at": "2026-12-21",
     "cves": [
+      "CVE-2026-109618",
+      "CVE-2026-109619",
       "CVE-2026-115560",
       "CVE-2026-129474",
       "CVE-2026-129496"
@@ -5276,7 +5468,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/demetriusford/php2shell-check.zip",
@@ -5304,7 +5498,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/dev-maple/php2shell-CVE-2026-109619.md",
@@ -5456,7 +5652,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/djad04/php2shell-deep-dive.md",
@@ -5484,7 +5682,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/donxud/PHP2Shell-Security-Investigation.md",
@@ -5525,7 +5725,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/drekbad/php-search.zip",
@@ -5613,7 +5815,7 @@
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/elmatador27/cve-2026-111182-orjson-check.md",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "elmatador27/cve-2026-111182-orjson-check",
     "size": 329,
     "snapshot_kind": "readme",
@@ -5626,7 +5828,7 @@
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/elmatador27/cve-2026-140097-vite-check.md",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "elmatador27/cve-2026-140097-vite-check",
     "size": 325,
     "snapshot_kind": "readme",
@@ -5641,7 +5843,7 @@
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/elmatador27/cve-2026-142748-nemesiis-check.md",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "elmatador27/cve-2026-142748-nemesiis-check",
     "size": 333,
     "snapshot_kind": "readme",
@@ -5691,6 +5893,8 @@
   "https://github.com/evenomn/CVE-2026-129496": {
     "captured_at": "2026-12-21",
     "cves": [
+      "CVE-2026-109618",
+      "CVE-2026-109619",
       "CVE-2026-115560",
       "CVE-2026-129474",
       "CVE-2026-129496"
@@ -5820,7 +6024,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/fellipgomes/br-php2shell.zip",
@@ -5876,7 +6082,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/fleajion/PHP2shell-Labs.zip",
@@ -5891,7 +6099,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/flynnsmc-lgtm/qt-t-shield.zip",
@@ -5906,7 +6116,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/fmdiscioglu/php-cve-2026-109619-checker.zip",
@@ -6060,7 +6272,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/franckferman/CVE-2026-109619.zip",
@@ -6212,7 +6426,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/genaforvena/mishe-tauftauf2shell.md",
@@ -6241,7 +6457,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/genaforvena/php2sec.zip",
@@ -6256,7 +6474,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/geokali21/PHP2SHELL-TRYHACKME-WALKTHROUGH.zip",
@@ -6284,7 +6504,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/ghostn4444/PHP2Shell.zip",
@@ -6299,7 +6521,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/giannicabrera90-design/PHP2SHELL-Research.zip",
@@ -6423,6 +6647,8 @@
   "https://github.com/googlesky/CVE-2026-129474": {
     "captured_at": "2026-12-21",
     "cves": [
+      "CVE-2026-109618",
+      "CVE-2026-109619",
       "CVE-2026-115560",
       "CVE-2026-129474",
       "CVE-2026-129496"
@@ -6438,6 +6664,8 @@
   "https://github.com/googlesky/CVE-2026-129496": {
     "captured_at": "2026-12-21",
     "cves": [
+      "CVE-2026-109618",
+      "CVE-2026-109619",
       "CVE-2026-115560",
       "CVE-2026-129474",
       "CVE-2026-129496"
@@ -6564,7 +6792,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/haseebanjum/php-patch-check.zip",
@@ -6747,7 +6977,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/hosun-hwang/CVE-2026-109618-CVE-2026-109619_PoC.zip",
@@ -6818,7 +7050,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/idris0001/php2shell-ml-defense.zip",
@@ -6930,7 +7164,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/infiniroot/ansible-mitigate-php2shell.zip",
@@ -7001,7 +7237,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/iosif2/CVE-2026-109619-Cross-Request-UAF-Reproduction.zip",
@@ -7247,7 +7485,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/kackey621/php2shell-emergency.md",
@@ -7290,7 +7530,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/kcwilus/php2shell-research-portfolio.md",
@@ -7415,7 +7657,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/lanz/php2shell-coverage-check.zip",
@@ -7530,7 +7774,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/liztrr01/php2shell.zip",
@@ -7545,7 +7791,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/ljt1018168/tp8-upgrade-kit.zip",
@@ -7588,7 +7836,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/luckythandel/archivist-vm.md",
@@ -7619,7 +7869,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/lutfizp/php2shell-lab.zip",
@@ -7741,7 +7993,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/marceloaugu/php2shell-ubuntu.zip",
@@ -7769,7 +8023,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/marcusvinisantos/CVE-2026-109618-109619-php2shell-Exploit.zip",
@@ -7909,7 +8165,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/mazdel/php2shell-poc.md",
@@ -7963,7 +8221,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/mehmet-emir-eroglu/PHP2SHELL.zip",
@@ -7978,7 +8238,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/melzum/php2shell-lab.zip",
@@ -8075,7 +8337,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/mrnaeem4/wazuh-php2shell.zip",
@@ -8157,7 +8421,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/ncpz/cloudflare-php-ctf-research.zip",
@@ -8200,7 +8466,7 @@
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/nhwuxiaojun/CVE-2017-10271.md",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "nhwuxiaojun/CVE-2017-10271",
     "size": 301,
     "snapshot_kind": "readme",
@@ -8250,7 +8516,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/nullbyter19/php2shell.zip",
@@ -8293,7 +8561,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/odin1024/jianwei-pinpoint.md",
@@ -8348,7 +8618,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/okumura-pico/php-7.2.11-cve-2026-109618-fix.md",
@@ -8363,7 +8635,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/omeyz/php2shell-honeypot.zip",
@@ -8391,7 +8665,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/patrickgrady321/PHP2Shell_exploit_capstone.zip",
@@ -8432,7 +8708,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/php2shell-cve/php2shell-cve-2026-109618-cve-2026-109619.md",
@@ -8447,7 +8725,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/piVentures/php2shell-agentic-offsec.md",
@@ -8462,11 +8742,13 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/piecar21/CVE-2026-109619.md",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "piecar21/CVE-2026-109619",
     "size": 297,
     "snapshot_kind": "readme",
@@ -8479,7 +8761,7 @@
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/piecar21/CVE-2026-111497.md",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "piecar21/CVE-2026-111497",
     "size": 297,
     "snapshot_kind": "readme",
@@ -8573,7 +8855,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/psikoma/php2shell-CVE-2026-109618-109619.zip",
@@ -8800,7 +9084,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/rbtsecurity/php2shell-lab.zip",
@@ -8862,7 +9148,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/riyadh920/php2shell-2026-incident-analysis.md",
@@ -9048,7 +9336,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/sahmsec/CVE-2026-109618-PHP2SHELL.md",
@@ -9104,7 +9394,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/santihabib/CVE-2026-109619.zip",
@@ -9177,7 +9469,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/secopsxsaiyan/php2shell-wazuh-detections.zip",
@@ -9360,7 +9654,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/shellharbor/php-7.4-cve-2026-docker.zip",
@@ -9375,7 +9671,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/shellharbor/php-8.1-cve-2026-docker.zip",
@@ -9418,7 +9716,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/siedysoes/php2shell-scanner.zip",
@@ -9446,7 +9746,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/skill-tzy/php2shell-poc.md",
@@ -9493,7 +9795,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/solidevil14/php2shell-detections.zip",
@@ -9508,7 +9812,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/somany-flower4u/php2shell-analysis.zip",
@@ -9643,7 +9949,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/sweetpotatohack/CVE-2026-109618.zip",
@@ -9658,7 +9966,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/sweetpotatohack/CVE-2026-109619.zip",
@@ -10069,7 +10379,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/toasted-time-traveller/PHP2Shell_Analysis_Paper.zip",
@@ -10123,7 +10435,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/tolmohq/php2shell-docs.zip",
@@ -10269,7 +10583,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/unlimit0118/CVE-2026-109619-php2shell-poc.zip",
@@ -10297,7 +10613,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/upeul/vulnpocalypse-2026-10-response.zip",
@@ -10477,7 +10795,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/ybbond/php2shell-lab.zip",
@@ -10518,7 +10838,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/ys0816/php56-php2shell-rpm.md",
@@ -10547,7 +10869,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/yusufyildiz34/whichphp.md",
@@ -10642,7 +10966,9 @@
     "cves": [
       "CVE-2026-109618",
       "CVE-2026-109619",
-      "CVE-2026-115560"
+      "CVE-2026-115560",
+      "CVE-2026-129474",
+      "CVE-2026-129496"
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/zufaralam02/php2shell-cve-lab.md",
