@@ -1,13 +1,13 @@
 # 0dayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-21T15:50:45.743880Z
-- Notizie: 1409 · selezionate: 1381 · scartate: 28
+- Snapshot: 2026-12-21T16:01:26.500341Z
+- Notizie: 1411 · selezionate: 1383 · scartate: 28
 - Notizie con PoC: 74 · link PoC archiviati: 3522
 - PoC locali: 835
 
 ## Giorni
 
-- [2026-12-21](2026-12-21.md) — 74 notizie
+- [2026-12-21](2026-12-21.md) — 76 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
 - [2026-12-18](2026-12-18.md) — 123 notizie
@@ -71,18 +71,18 @@
 - **breach** — 266 notizie
 - **cloud** — 144 notizie
 - **crypto** — 75 notizie
-- **difesa** — 272 notizie
-- **identita** — 92 notizie
+- **difesa** — 273 notizie
+- **identita** — 93 notizie
 - **malware** — 488 notizie
 - **mobile** — 55 notizie
 - **network** — 130 notizie
 - **ot** — 46 notizie
 - **policy** — 107 notizie
-- **redteam** — 392 notizie
+- **redteam** — 393 notizie
 - **ricerca** — 197 notizie
 - **supply** — 45 notizie
 - **threatintel** — 5 notizie
-- **vulnerabilita** — 618 notizie
+- **vulnerabilita** — 620 notizie
 - **webapp** — 193 notizie
 
 ## Fonti
@@ -98,7 +98,7 @@
 - **citizenlab** — 10 notizie
 - **cloudflareblog** — 11 notizie
 - **crowdstrike** — 10 notizie
-- **cyberscoop** — 8 notizie
+- **cyberscoop** — 9 notizie
 - **cybersecurity360** — 16 notizie
 - **darkreading** — 53 notizie
 - **exploitdb** — 12 notizie
@@ -109,7 +109,7 @@
 - **hackthebox** — 10 notizie
 - **helpnet** — 22 notizie
 - **helpnet_mobile** — 5 notizie
-- **infosecuritymag** — 246 notizie
+- **infosecuritymag** — 247 notizie
 - **intruder** — 5 notizie
 - **jfrog** — 10 notizie
 - **kev** — 75 notizie
@@ -379,6 +379,7 @@
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | agendadigitale | Multe del digitale, come funzionano gli incassi e la riassegnazione |
 | [2026-12-21](2026-12-21.md) | Selezionata | policy | agendadigitale | Minori online, l’EU KIDS Act cambia le regole del design: cosa prevede |
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | thecyberexpress | Microsoft’s Satya Nadella Asks If AI Is Breaking More Than It Builds |
+| [2026-12-21](2026-12-21.md) | Selezionata | difesa | cyberscoop | Microsoft’s Nadella says cyber defense is becoming a ‘permanent tax’ on the world |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | infosecuritymag | Microsoft Moves Post-Quantum Target to 2027, Citing AI Risks |
 | [2026-12-21](2026-12-21.md) | Selezionata | vulnerabilita | securityweek_gnews | Max-Severity Vulnerabilities Patched in Apache Traffic Server |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | cybersecurity360 | Manovra 2027, incentivi alla cybersecurity ma tagli ai fondi strategici |
@@ -403,6 +404,7 @@
 | [2026-12-21](2026-12-21.md) | Selezionata | vulnerabilita | infosecuritymag | Fake IT Support Call Precedes Mass SharePoint Download |
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | securityaffairs | Fake Christmas invitations used to install remote control software ScreenConnect |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | thn | FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist |
+| [2026-12-21](2026-12-21.md) | Selezionata | vulnerabilita | infosecuritymag | Eurostar Warns Travelers of Scams After Supplier App Incident |
 | [2026-12-21](2026-12-21.md) | Selezionata | policy | bleeping_gnews | European railway operator Eurostar discloses data breach |
 | [2026-12-21](2026-12-21.md) | Selezionata | mobile | securityaffairs | DarkSword iPhone Exploit Kit Hid on Lavazza’s Websites. Volvo May Be Next |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | agendadigitale | Cybersecurity, quando il legittimo interesse giustifica i controlli sui dati |
