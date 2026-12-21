@@ -1,13 +1,13 @@
 # 0dayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-21T13:01:15.664853Z
-- Notizie: 1339 · selezionate: 1312 · scartate: 27
+- Snapshot: 2026-12-21T13:10:45.073152Z
+- Notizie: 1342 · selezionate: 1315 · scartate: 27
 - Notizie con PoC: 73 · link PoC archiviati: 3452
 - PoC locali: 765
 
 ## Giorni
 
-- [2026-12-21](2026-12-21.md) — 49 notizie
+- [2026-12-21](2026-12-21.md) — 52 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
 - [2026-12-18](2026-12-18.md) — 121 notizie
@@ -65,22 +65,22 @@
 
 ## Categorie
 
-- **ai** — 305 notizie
+- **ai** — 307 notizie
 - **altro** — 24 notizie
 - **analisi** — 2 notizie
-- **breach** — 257 notizie
+- **breach** — 258 notizie
 - **cloud** — 139 notizie
 - **crypto** — 72 notizie
 - **difesa** — 251 notizie
 - **identita** — 90 notizie
-- **malware** — 453 notizie
+- **malware** — 455 notizie
 - **mobile** — 51 notizie
 - **network** — 127 notizie
 - **ot** — 46 notizie
 - **policy** — 103 notizie
 - **redteam** — 385 notizie
-- **ricerca** — 189 notizie
-- **supply** — 41 notizie
+- **ricerca** — 191 notizie
+- **supply** — 42 notizie
 - **threatintel** — 5 notizie
 - **vulnerabilita** — 606 notizie
 - **webapp** — 190 notizie
@@ -107,7 +107,7 @@
 - **hackernews** — 18 notizie
 - **hackread** — 13 notizie
 - **hackthebox** — 10 notizie
-- **helpnet** — 20 notizie
+- **helpnet** — 21 notizie
 - **helpnet_mobile** — 5 notizie
 - **infosecuritymag** — 244 notizie
 - **intruder** — 5 notizie
@@ -138,7 +138,7 @@
 - **tenable** — 10 notizie
 - **thecyberexpress** — 11 notizie
 - **theregister** — 43 notizie
-- **thn** — 50 notizie
+- **thn** — 52 notizie
 - **trailofbits** — 7 notizie
 - **unit42** — 15 notizie
 - **watchtowr** — 1 notizie
@@ -362,6 +362,7 @@
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | agendadigitale | Perché l’Aeronautica lancia l’allarme sugli attacchi con agenti AI |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | cybersecurity360 | Penetration testing con AI: automatizzare le operazioni, non il giudizio strategico |
 | [2026-12-21](2026-12-21.md) | Selezionata | ricerca | securityweek_gnews | OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities |
+| [2026-12-21](2026-12-21.md) | Selezionata | malware | thn | Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | helpnet | Native Instruments discloses customer data breach caused by an unrevoked credential |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | hackernews | Multiple Bangladeshi banks suspend digital services to address cyberattack risks |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | agendadigitale | Multe del digitale, come funzionano gli incassi e la riassegnazione |
@@ -384,6 +385,7 @@
 | [2026-12-21](2026-12-21.md) | Selezionata | policy | bleeping_gnews | European railway operator Eurostar discloses data breach |
 | [2026-12-21](2026-12-21.md) | Selezionata | mobile | securityaffairs | DarkSword iPhone Exploit Kit Hid on Lavazza’s Websites. Volvo May Be Next |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | agendadigitale | Cybersecurity, quando il legittimo interesse giustifica i controlli sui dati |
+| [2026-12-21](2026-12-21.md) | Selezionata | breach | helpnet | Cyberattacks hit two Polish energy firms, causing service disruptions and possible data theft |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | cybersecurity360 | Cyber Solidarity Act, la risposta agli attacchi informatici diventa una responsabilità condivisa |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | cybersecurity360 | Crittografia post quantica, perché le banche non possono più aspettare |
 | [2026-12-21](2026-12-21.md) | Selezionata | identita | bleeping_gnews | Critical Keycloak flaw reportedly exploited to hijack accounts |
@@ -391,6 +393,7 @@
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | agendadigitale | Conservazione dei documenti HR: il nodo dei dati particolari |
 | [2026-12-21](2026-12-21.md) | Selezionata | policy | securityweek_gnews | Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | securityweek_gnews | British Tax Agency Data Breach Impacts 8.5 Million |
+| [2026-12-21](2026-12-21.md) | Selezionata | malware | thn | Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests |
 | [2026-12-21](2026-12-21.md) | Selezionata | policy | hackernews | Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | agendadigitale | AI Act e deepfake non consensuali, perché il divieto europeo non basta |
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | malwarebytes | A week in security (December 14 - December 20) |
