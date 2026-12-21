@@ -12,7 +12,13 @@ async function check(browser,width,lang){
   const items=Array.from({length:80},(_,i)=>({id:'s'+String(i).padStart(7,'0'),cat:'ricerca',
     source:'journal',genre:'media',title:(i%2?'Orchid ':'Tulip ')+i,added:1797814800-i*600,
     why:'Notizia di esempio',why_en:'Sample story',refs:[],fixes:[],breaking:i%5===0,cve:i%2?[]:['SAMPLE']}));
-  const data={newest:items[0].added,generatedAt:'2026-12-21T01:00:00Z',categories:[{id:'ricerca'}],
+  items[0].poc={available:true,count:8};
+  items[0].why='Notizia di esempio. Report AI per una web app. Coppia unica.';
+  items[1].why='Notizia di esempio. Accesso ai musei. Coppia unica.';
+  items[2].why_en='Sample story. Red Team training and network security.';
+  items[3].why='Filiera digitale e crittografia. Notizia di esempio.';
+  items[4].cats=['ricerca','webapp','webapp'];
+  const data={newest:items[0].added,generatedAt:'2026-12-21T01:00:00Z',categories:['ricerca','webapp','redteam','ai','network','supply','crypto'].map(id=>({id})),
     sources:[{id:'journal',name:'Journal'}],links:{},stories:[],cves:{},items};
   let requests=0,broken=false;
   await p.route('**/*',async r=>{
@@ -39,7 +45,55 @@ async function check(browser,width,lang){
   const reset='.sidebar-clear',all='#mark-view';
   await p.goto(root+'/?lang='+lang);
   await loc('.it').waitFor();
-  await tap('#list [data-do=read]');
+  const amounts=async (seen,newItems)=>{
+    assert.deepEqual(await p.locator('.mode-state button').evaluateAll(ns=>ns.map(n=>[
+      Number(n.dataset.count),getComputedStyle(n.querySelector('svg')).fill!=='none'
+    ])),[[seen,!!seen],[newItems,!!newItems]]);
+  };
+  await amounts(0,80);
+  const badge='#list .reported-poc',detail='#list .title-detail',drawer='#list .sample-drawer';
+  async function checkState(showExamples,showDetails){
+    await p.waitForTimeout(350);
+    assert.equal(await loc(badge).getAttribute('aria-expanded'),String(showExamples));
+    assert.equal(await loc(detail).getAttribute('aria-expanded'),String(showDetails));
+    assert.equal(await loc(drawer).evaluate(n=>n.inert),!showExamples);
+    assert.equal(await p.locator(drawer+' a').count(),0);
+    if(showExamples){
+      assert.equal(await loc(drawer).locator('tbody tr').count(),8);
+      assert.equal(await loc(drawer).locator('th').count(),3);
+      assert.equal(await loc(drawer).evaluate(n=>n.scrollWidth<=n.clientWidth+1),true);
+      assert.ok(await loc(drawer).evaluate(n=>n.getBoundingClientRect().bottom<=n.parentElement.querySelector('.reveal').getBoundingClientRect().top+1));
+    }
+  }
+  await tap(detail);await checkState(false,true);
+  await tap(badge);await checkState(true,true);
+  await tap(detail);await checkState(true,false);
+  await tap(badge);await checkState(false,false);
+  await tap(badge);await tap('#list .toggle');await checkState(true,true);
+  await tap(badge);await checkState(false,true);
+  await tap(detail);
+  await side(true);
+  for(const [key,n] of Object.entries({webapp:2,ai:1,redteam:1,network:1,supply:1,crypto:1}))
+    assert.equal(await loc('.cats [data-value='+key+'] .num').textContent(),String(n));
+  await tap('.cats [data-value=webapp]');
+  await tap('.cats [data-value=ai]');
+  assert.equal(await p.locator('#list .it').count(),2);
+  await tap(reset);
+  await tap('.quick-options [data-key=poc]');
+  await side(false);
+  assert.notEqual(await loc('#active-filters [data-key=poc] > .ic').evaluate(n=>getComputedStyle(n).stroke),'none');
+  await tap('#active-filters [data-key=poc]');await amounts(0,80);
+  for(let mode=0;mode<2;mode++){
+    await p.fill('#q','nonexistent');await amounts(0,0);
+    await p.fill('#q','Report');await amounts(0,1);
+    await tap('#list [data-do=read]');await amounts(1,0);
+    await p.fill('#q','Coppia unica');await amounts(1,1);
+    await side(true);await tap(unread);await amounts(1,1);
+    await tap(unread);await side(false);
+    await tap('#list [data-do=read]');await amounts(0,2);
+    await p.fill('#q','');await amounts(0,80);await tap('#theme');
+  }
+  await tap('#list [data-do=read]');await amounts(1,79);
   await tap('#list .edge-like');
   await side(true);
   await tap(cve);
@@ -56,7 +110,8 @@ async function check(browser,width,lang){
   await tap(all);
   assert.equal(await p.locator('.it').count(),0);
   assert.match(await loc(all).textContent(),/39/);
-  await tap(all);
+  await amounts(40,0);
+  await tap(all);await amounts(1,39);
   assert.equal(await p.locator('.it').count(),24);
   await tap(reset);
   await side(false);

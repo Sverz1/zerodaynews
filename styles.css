@@ -95,6 +95,11 @@ small { color:var(--meta); font-size:.8125rem; display:block }
     width:min(100%,calc(2 * (var(--edge) + var(--left) + var(--space)) + var(--reading)));
   }
   #reader.wide #list > :is(.it,.day-divider) { max-inline-size:var(--reading,704px) }
+  @media (prefers-reduced-motion:no-preference) {
+    #reader { transition:width .24s ease-in-out,padding-inline .24s ease-in-out }
+    #reader > .columns { transition:grid-template-columns .24s ease-in-out }
+    #reader #list > :is(.it,.day-divider) { transition:max-inline-size .24s ease-in-out }
+  }
 }
 .columns { display:grid; grid-template-columns:var(--left) var(--space) minmax(0,1fr) var(--air) var(--right) }
 .columns>* { min-width:0 }
@@ -593,6 +598,10 @@ option { background:var(--bg) }
 /* Keep the right-hand slot fixed; the logo travels with the leading edge. */
 .mz-slot { display:flex; justify-content:flex-end; width:9.2rem; max-width:100% }
 .mz-link { display:inline-flex; align-items:center; background:#9cddc4; color:#1f2031; border:1px solid currentColor; box-shadow:3px 3px #030306; padding:4px 6px; height:29px; font:700 .74rem/1.3 var(--mono); max-width:100%; text-decoration:none !important }
+:root:not([data-theme=light]) .mz-link {
+  border-color:#426b62;
+  box-shadow:inset 1px 1px #e6fff6,inset -1px -1px #65af99,1px 1px #43756b,2px 2px #386157,3px 3px #31554e,4px 5px 1px #000b;
+}
 .mz-link .mac { display:block; flex:none; position:relative; width:18px; height:18px }
 .mz-link .mac img { display:block; image-rendering:pixelated }
 .mz-link .letters { display:block; width:0; min-width:0; overflow:hidden; opacity:0; white-space:nowrap; text-indent:.5rem; transition:width 360ms cubic-bezier(.25,.55,.25,1), opacity 150ms ease }
@@ -1358,7 +1367,10 @@ textarea { min-height:28dvh }
   display:inline-flex; align-items:center; justify-content:center;
 }
 #list .it .byline .codes .risk { align-items:center }
-#list .it .byline > .credit { column-gap:4px }
+#list .it .byline > .credit { gap:10px 12px }
+#list .credit .mz-slot { align-items:center; flex-shrink:0; min-height:44px }
+#list .credit .mz-link { max-inline-size:100%; margin-inline-end:5px }
+#list .credit .mz-link:focus-visible { outline:2px solid var(--low); outline-offset:3px }
 @media (min-width:651px) {
   #list .it .byline:has(> .codes:not(.cve-summary) > .risk) {
     display:grid; grid-template-columns:minmax(0,1fr) max-content;
@@ -1572,6 +1584,10 @@ textarea { min-height:28dvh }
 #aside .mode-views > button[aria-pressed="true"] {
   color:var(--low); background:transparent;
 }
+:root { --favorite:#e3425a; --must-read:#9961d2 }
+#aside .mode-views > [data-key=preferiti][aria-pressed=true] { color:var(--favorite) }
+#aside .mode-views > [data-key=hot][aria-pressed=true] { color:var(--must-read) }
+#aside .mode-views > :is([data-key=preferiti],[data-key=hot])[aria-pressed=true] .ic { fill:currentColor }
 #aside .mode-views > button[aria-pressed="true"]::after {
   content:""; inline-size:12px; block-size:2px; inset-inline-start:calc(50% - 6px);
   inset-block-end:6px; border-radius:2px; background:currentColor;
@@ -1683,7 +1699,7 @@ textarea { min-height:28dvh }
 /* The marker stays in the margin. Its hit area is part of the article. */
 #list > .it > .edge-like {
   position:absolute; inset-block:6px; inset-inline-end:-44px; inline-size:44px;
-  min-block-size:44px; padding:0 6px 0 0; z-index:1; color:var(--heart);
+  min-block-size:44px; padding:0 6px 0 0; z-index:1; color:var(--favorite);
   background:none; border-radius:4px; outline-offset:-2px; gap:0;
 }
 /* The first three tracks hold actions, heading and summary. The expanded
@@ -1697,7 +1713,18 @@ textarea { min-height:28dvh }
 }
 .edge-like > .ic { width:17px; height:17px; stroke-width:1.75 }
 .edge-like[aria-pressed=true] > .ic { fill:currentColor }
-.edge-like[aria-pressed=true]::after { inline-size:3px }
+.edge-like[aria-pressed=true]::after { display:none }
+/* The rule follows the entire article. Only the original heart is a hit target. */
+#list > .it:has(> .edge-like[aria-pressed=true])::after {
+  content:""; position:absolute; inset-block:8px; inset-inline-end:-40px;
+  inline-size:3px; border-radius:3px; background:var(--favorite); pointer-events:none;
+}
+@media (max-width:1399px) {
+  #list > .it:has(> .edge-like[aria-pressed=true])::after { inset-inline-end:-8px }
+}
+@media (forced-colors:active) {
+  #list > .it:has(> .edge-like[aria-pressed=true])::after { background:Highlight }
+}
 @media (hover:none), (any-pointer:coarse) {
   #list > .it > .edge-like[aria-pressed=false] { color:var(--meta) }
   .edge-like[aria-pressed=false]::after { opacity:.32; inline-size:1px }
@@ -1778,10 +1805,11 @@ textarea { min-height:28dvh }
 
 #aside .mode-state button { color:var(--body); text-decoration:none }
 #aside .mode-state button > .ic { color:var(--meta); fill:none }
-#aside .mode-state button[aria-pressed=true] > .ic {
+#aside .mode-state button[aria-pressed=true] span { text-decoration:underline; text-underline-offset:.25em }
+#aside .mode-state button[data-count]:not([data-count="0"]) > .ic {
   fill:currentColor; color:var(--state-read); --read-cut:var(--bg);
 }
-#aside .mode-state [data-key=unread][aria-pressed=true] > .ic { color:var(--state-new) }
+#aside .mode-state [data-key=unread][data-count]:not([data-count="0"]) > .ic { color:var(--state-new) }
 #aside #mark-view {
   width:100%; min-height:36px; border:0; background:none; padding:0 2px;
   font:500 .78rem/1.3 var(--side-font,system-ui,sans-serif); color:var(--body);
@@ -1791,6 +1819,13 @@ textarea { min-height:28dvh }
 #aside #mark-view:focus-visible { outline-offset:-2px }
 @media (pointer:coarse) { #aside #mark-view { min-height:44px } }
 
+/* Keep neutral glyphs distinct from both muted and status colours on light paper. */
+:root[data-theme=light] :is(#aside,#reader .tools,#reader .find,#list .it .story-tools,.order-modes) {
+  --meta:#503d39;
+}
+:root[data-theme=light] :is(#aside,#reader) button:is(:disabled,[aria-disabled=true]) > .ic {
+  color:#846f68;
+}
 /* Reading filters. The PoC state changes only the glyph. */
 #aside .quick .quick-options > button[data-key="poc"] {
   color:var(--ink); font-weight:400; background:transparent; border-color:transparent;
@@ -1854,8 +1889,39 @@ textarea { min-height:28dvh }
 }
 #reader .codes button.reported-poc:is(:hover,:focus-visible,[aria-expanded=true]) { text-decoration:underline; text-underline-offset:3px }
 #reader .reported-poc .ic,#aside .quick-options button[data-key=poc] > .ic,
-#active-filters [data-key=poc] .ic {
+#active-filters [data-key=poc] .active-filter-val > .ic {
   width:16px; height:16px; overflow:visible; flex:none; transform:none; fill:currentColor; stroke:none;
+}
+#reader .it .story-tools .actions .local-story > .ic { transform:none }
+#reader .it .story-tools .actions .local-story[aria-expanded=true] > .ic { color:var(--low) }
+#list .it>.copy>.sample-drawer { grid-column:2; min-width:0; cursor:default }
+.sample-drawer {display:grid;grid-template-rows:1fr;transition:grid-template-rows .19s ease-out,opacity .16s ease-out}
+.sample-drawer[inert] {grid-template-rows:0fr;opacity:0}
+.sample-drawer>div { overflow:hidden; min-height:0; min-width:0 }
+.sample-drawer table { width:100%; table-layout:fixed; border-collapse:collapse; text-align:left;
+  color:var(--body); font:400 .8125rem/1.45 Inter,system-ui,sans-serif; margin-bottom:8px }
+.sample-drawer caption { color:var(--medium); font-size:.78rem; font-weight:520; padding-block:6px; text-align:left }
+.sample-drawer :is(td,th) { padding:7px 4px; vertical-align:top; border-bottom:1px solid var(--line);
+  overflow-wrap:anywhere; white-space:normal; user-select:text; cursor:text }
+.sample-drawer th { color:var(--meta); font-weight:530; font-size:.75rem }
+.sample-drawer th:first-child { width:26% }
+.sample-drawer th:nth-child(2) { width:21% }
+.sample-drawer td:first-child { font:400 .75rem/1.55 var(--mono) }
+.sample-drawer td:last-child { direction:ltr; unicode-bidi:isolate }
+@media(max-width:650px){
+  #list .it>.copy>.sample-drawer { grid-column:1/-1 }
+  .sample-drawer table { font-size:.75rem }
+  .sample-drawer :is(td,th) { padding:6px 3px }
+  .sample-drawer th:first-child { width:7em }
+  .sample-drawer th:nth-child(2) { width:22% }
+  .sample-drawer td:first-child { font-size:.6875rem }
+}
+@media(pointer:coarse){#reader .codes button.reported-poc,.group-link{min-height:44px}}
+@media(prefers-reduced-motion:reduce){.sample-drawer {transition:none}}
+.codes .score-status { display:inline-flex; align-items:center; flex:none; gap:3px; white-space:nowrap }
+.codes .risk:has(.score-status) { flex-wrap:wrap; row-gap:0 }
+@media (max-width:650px) {
+  .codes .score-status .score-label { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%) }
 }
 #edition-clock .time-value{font-family:var(--mono);font-variant-numeric:tabular-nums;white-space:pre}
 
