@@ -258,7 +258,7 @@ summary { display:flex; align-items:center; gap:8px; list-style:none; color:var(
 #aside .source-facet-row [data-do="clear"] { padding-inline:8px 0 }
 #aside .source-facet-row [data-do="sourceChoices"] .ic { width:14px; transform:rotate(-90deg) }
 #aside .source-facet-row [data-do="sourceChoices"][aria-expanded="true"] .ic { transform:none }
-#aside .scroll:has(#source-other[data-moving]) { overflow-anchor:none }
+#aside .scroll { overflow-anchor:none; scrollbar-gutter:stable }
 #aside #source-other[data-moving] { overflow-y:clip }
 #aside .scroll button.facet-more {
   display:flex; align-items:center; justify-content:center;
@@ -268,6 +268,14 @@ summary { display:flex; align-items:center; gap:8px; list-style:none; color:var(
   letter-spacing:0; text-align:center;
 }
 #aside .scroll button.facet-more > span { transform:translateY(-.16em) }
+#aside .scroll button.facet-more[aria-expanded=true] { color:var(--low) }
+#aside .scroll button.facet-more[aria-expanded=true] > span::after {
+  content:""; position:absolute; inset-inline:3px; bottom:-3px; height:2px; border-radius:2px; background:var(--low);
+}
+#category-choices .choice { column-gap:6px }
+#category-choices .choice-status { display:inline-flex; flex:0 0 14px; align-items:center }
+#aside #category-choices .choice-status .ic { width:14px; height:14px; margin:0 }
+
 #aside .scroll button.facet-more:focus-visible { color:var(--ink); background:var(--hover) }
 @media (hover:hover) { #aside .scroll button.facet-more:hover { color:var(--ink); background:var(--hover) } }
 #aside .scroll button.facet-more:focus-visible, .story-source:focus-visible { outline:2px solid var(--low); outline-offset:-2px }
@@ -1474,7 +1482,7 @@ textarea { min-height:28dvh }
 
 /* Reading views and the update control */
 #aside {
-  --side-copy:.875rem; --side-note:.75rem; --side-glyph:15px;
+  --side-copy:.875rem; --side-note:.75rem; --side-heading:.875rem; --side-glyph:15px;
   font:400 .9375rem/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
 }
 #aside :is(.choice, .bottom button, .quick-options > button),
@@ -1532,7 +1540,15 @@ textarea { min-height:28dvh }
 #aside .mode-state button { min-block-size:44px; column-gap:5px }
 /* Put the actual snapshot time on its own row aligned with the search field. */
 :root { --header-size:calc(max(82px,var(--top)) + var(--filter-slot)); scrollbar-gutter:stable }
-#list,#dock { overflow-anchor:none }
+#reader { overflow-anchor:none }
+.layout { min-block-size:calc(100dvh - var(--header-size)) }
+#active-filters { scrollbar-width:none }
+#aside .quick .filter-heading { grid-template-columns:1fr auto }
+#aside .quick .quick-options > button { font-weight:400 }
+#aside .quick .sidebar-clear { justify-self:end }
+#aside .choice > .num { flex:none }
+#aside .cats .stable-category-tools > button { inline-size:auto; min-inline-size:44px }
+
 @media (min-width:921px) {
   :root:not(.large-type) .top > :is(.word,.tools) { align-self:center; margin-bottom:var(--filter-slot) }
 }
@@ -1551,7 +1567,7 @@ textarea { min-height:28dvh }
 @media (prefers-reduced-motion:no-preference) {
   @keyframes filter-in { from { opacity:0; transform:translateY(-4px) } }
   #active-filters[aria-hidden="false"] > button { animation:filter-in .16s ease-out }
-  #aside .cats .choice[aria-pressed=true] > .ic:last-child { animation:filter-in .16s ease-out }
+  #aside .cats .choice[aria-pressed=true] .choice-status .ic { animation:filter-in .16s ease-out }
 }
 #count.security-filter-strip {
   position:absolute; inline-size:1px; block-size:1px; margin:-1px; padding:0;
@@ -1703,9 +1719,10 @@ textarea { min-height:28dvh }
 #aside .quick .quick-options > button[data-key="poc"][aria-pressed="true"] > .ic { color:var(--heart) }
 
 /* One type scale for the three section headings, their choices and their counts. */
+#aside .quick .filter-heading,
 #aside .cats > .stable-category-tools,
 #aside .genre-facet > details[data-group] > summary {
-  font-family:inherit; font-size:var(--side-note); font-weight:600;
+  font-family:inherit; font-size:var(--side-heading); font-weight:600;
   line-height:1.5; letter-spacing:normal; color:var(--ink); min-block-size:44px;
 }
 #aside :is(.cats,.genre-facet) .choice {

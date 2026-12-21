@@ -1,0 +1,84 @@
+// Run against a local static build with Playwright. No live articles or external requests.
+const { chromium }=require('playwright');
+const assert=require('node:assert/strict');
+const origin=process.env.READER_BASE||'http://127.0.0.1:4188';
+assert.equal(new URL(origin).hostname,'127.0.0.1');
+const cats=['vulnerabilita','malware','breach','ricerca','difesa','cloud','identita','policy','ot','altro'];
+const data={newest:1797814800,generatedAt:'2026-12-21T01:00:00Z',categories:cats.map(id=>({id})),
+ sources:Array.from({length:11},(_,i)=>({id:'journal'+i,name:'Journal '+i})),links:{},stories:[],cves:{},
+ items:Array.from({length:150},(_,i)=>({id:'a'+String(i).padStart(7,'0'),cat:cats[i%10],genre:'media',
+ source:'journal'+(i%11),title:'Paper moon '+i,added:1797814800-i*600,why:'Edizione di dicembre',
+ why_en:'December edition',hot:i%3===0,scartata:false,refs:[],fixes:[],cve:[],poc:{available:i%2===0},known:i%3===0}))};
+async function test(browser,width,lang){
+ const touch=width<600, errors=[];
+ const page=await browser.newPage({viewport:{width,height:830},hasTouch:touch,isMobile:touch,locale:lang});
+ page.on('pageerror',err=>errors.push(err.message));
+ page.setDefaultTimeout(2800);
+ await page.route('**/*',r=>{
+  const u=new URL(r.request().url());
+  if(u.origin!==origin || r.request().method()!=='GET')return r.abort();
+  const script=body=>r.fulfill({contentType:'application/javascript',body});
+  if(u.pathname==='/data.js')return script('window.OBS_DATA = '+JSON.stringify(data)+';');
+  if(u.pathname==='/js/editorial.js')return script('window.newsReview=it=>({observed:it.known,reported:!it.known});');
+  if(u.pathname==='/prompts/index.js')return script('');
+  if(u.pathname.includes('/archive/'))return r.fulfill({json:{}});
+  return r.continue();
+ });
+ await page.goto(origin+'/?demo=poc&v=10&lang='+lang);
+ await page.evaluate(()=>document.fonts.ready);
+ const loc=s=>page.locator(s).first(),click=async s=>touch?loc(s).tap():loc(s).click();
+ const aside='#aside ',po=aside+'.quick-options [data-key=poc]',ex=po.replace('=poc','=exploit'),all='.cats [data-do=all]';
+ const favorite=aside+'[data-key=preferiti]',selection=aside+'[data-key=selezione]';
+ const category=v=>'.cats [data-value='+v+']';
+ const measure=()=>page.evaluate(()=>{
+  const box=s=>{const b=document.querySelector(s).getBoundingClientRect();return [b.x,b.y,b.width,b.height].map(Math.round)};
+  const sc=document.querySelector('#aside .scroll');
+  return [box('.top'),box('#live'),box('.quick'),box('.cats'),box('.mode-views'),box('.sidebar-clear')[1]||0,sc.scrollTop,sc.clientWidth,window.scrollY,document.documentElement.scrollWidth];
+ });
+ let checks=0;
+ async function stable(s){
+  await loc(s).evaluate(n=>n.scrollIntoView({block:'nearest',behavior:'instant'}));
+  await page.waitForTimeout(70);
+  const old=await measure();
+  await click(s);
+  for(const ms of [0,70,140]){
+   if(ms)await page.waitForTimeout(ms);
+   const now=await measure();
+   const max=await page.evaluate(()=>Math.max(0,document.scrollingElement.scrollHeight-document.scrollingElement.clientHeight));
+   const expected=old.slice();expected[8]=Math.min(old[8],max);
+   if(!old[5]||!now[5])expected[5]=now[5];
+   assert.deepEqual(now,expected,JSON.stringify({width,s,now,expected}));checks++;
+  }
+ }
+ assert.equal(await page.locator('#demo-trigger,#sample-list').count(),0);
+ assert.equal((await loc(po).textContent()).trim(),'PoC');
+ assert.ok(!new URL(page.url()).searchParams.has('demo'));
+ for(const top of [670,100000]){
+  await page.evaluate(y=>scrollTo(0,y),top);
+  if(touch)await click('#filt');
+  await stable(po);
+  assert.equal(await page.locator('#list .it').count(),24);
+  assert.equal(await page.locator('#list .reported-poc').count(),24);
+  await stable(ex);
+  assert.ok(await page.locator('#list .it').evaluateAll(ns=>ns.every(n=>Number(n.dataset.k.slice(1))%6===0)));
+  await stable('.sidebar-clear');await stable(favorite);
+  assert.equal(await page.locator('#list .empty').count(),1);
+  await stable(selection);
+  await click(all);
+  assert.equal(await page.locator('.cats .choice:visible').count(),10);
+  for(const c of ['identita','altro','ot','altro','policy'])await stable(category(c));
+  await click(all);assert.equal(await page.locator('.cats .choice:visible').count(),6);
+  await stable('.cats [data-do=clear]');
+  if(touch)await click('#aside [data-do=apply]');
+  await stable('[data-order-mode=featured]');await stable('[data-order-mode=featured]');
+  await stable('[data-order-mode=advisories]');await stable('[data-order-mode=advisories]');
+ }
+ assert.deepEqual(errors,[]);
+ console.log(width,lang,checks,'stable frames');
+ await page.close();
+}
+(async()=>{
+ const browser=await chromium.launch({executablePath:process.env.CHROME_BIN||undefined});
+ try {await Promise.all([[1440,'en'],[1024,'it'],[390,'en'],[320,'it']].map(args=>test(browser,...args)))}
+ finally {await browser.close()}
+})().catch(err=>{console.error(err);process.exitCode=1});

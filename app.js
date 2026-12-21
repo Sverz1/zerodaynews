@@ -139,7 +139,7 @@
     params = new URLSearchParams(location.search);
     const explicitOrder=params.get('order');
     if (first && !params.size && setting('ricorda')) params = new URLSearchParams(store.get('filtri')||'');
-    params.delete('demo');
+    for (const obsolete of ['demo','prova','loghi','v']) params.delete(obsolete);
     if (wanted('tipo')==='-') params.delete('tipo');
     if (wanted('fonte')==='-') params.delete('fonte');
     if (enabled('unread')) params.delete('read');
@@ -170,9 +170,7 @@
     if (location.protocol!=='file:' && location.search!=='?'+params) history[mode](null,'','?'+params);
   }
   function change(values,mode) {
-    // Update category and editorial filters in place. Keep the viewport and previously loaded pages.
-    const keepPlace=['cat','poc','exploit'].some(k=>Object.hasOwn(values,k));
-    const before=keepPlace?window.scrollY:0;
+    // Keep already loaded pages for every in-place change.
     params.delete('item');
     params.delete('mine');
     for (const [k,v] of Object.entries(values)) {
@@ -180,10 +178,8 @@
     }
     if (enabled('unread')) params.delete('read');
     if (enabled('pref')) params.delete('hot');
-    if(!keepPlace)limit=PAGE;
     sync(mode);
     render();
-    if(window.scrollY!==before)window.scrollTo({top:before,behavior:'instant'});
   }
   function index(data) {
     DATA=data;
@@ -385,8 +381,14 @@
     const cat=k==='cat';
     const searchable=['country','publisher','region'].includes(k);
     const rows=[...values];
+    // Keep the source list and its scrollbar in place. Only displayed counts
+    // are contextual. Rank and fold by the edition totals until a new snapshot.
+    const totals=new Map();
+    if (k==='fonte') for (const item of DATA.items) {
+      if (!item.scartata) totals.set(item.source,(totals.get(item.source)||0)+1);
+    }
     if (!cat && k!=='periodo') rows.sort((a,b)=>
-      (k==='fonte' && sourceSort==='count' && ((counts.get(b)||0)-(counts.get(a)||0))) ||
+      (k==='fonte' && sourceSort==='count' && ((totals.get(b)||0)-(totals.get(a)||0))) ||
       filterLabel(k,a).localeCompare(filterLabel(k,b),locale()));
     const clear=button('clear',t('reset'),`data-key="${k}"`);
     const inlineClear=k==='tipo' || k==='periodo';
@@ -396,16 +398,16 @@
     const renderRows=list=>list.map((v,i)=>{
       const name=filterLabel(k,v);
       const active=chosen.includes(v);
-      const hide=cat && i>=6 && !showAll && !active;
+      const hide=cat && i>=6 && !showAll;
       const code=['country','publisher'].includes(k)?' '+v:'';
       const count=counts.get(v)||0;
       return button('facet',`${cat?icon(v):''}<span>${esc(name)}${code?` <small>${code}</small>`:''}</span>
-        <span class="num">${count}</span>${active?icon('check'):''}`,
+        <span class="num">${count}</span>${cat?`<span class="choice-status" aria-hidden="true">${active?icon('check'):''}</span>`:active?icon('check'):''}`,
         `class="choice" data-key="${k}" data-value="${esc(v)}" ${on(active)} ${hide?'hidden':''}`);
     }).join('');
     let content;
     if (k==='fonte') {
-      const primary=v=>(counts.get(v)||0)>=5 || chosen.includes(v);
+      const primary=v=>(totals.get(v)||0)>=5;
       const others=rows.filter(v=>!primary(v));
       content=renderRows(rows.filter(primary))+(others.length?`<div id="source-other" hidden inert>${renderRows(others)}</div>`+moreChoices('moreSources'):'');
     } else content=renderRows(rows);
@@ -418,8 +420,8 @@
     if (cat) return `<section class="cats">${geo?`<div class="cap">${t(k)}
       ${button('catTools',icon('filtri'),label(t('filters'))+` aria-expanded="${!!chosen.length}"`)}</div>
       <div id="catTools" ${chosen.length?'':'hidden'}>${tools}</div>`:
-      `<div class="cap stable-category-tools"><span>${t(k)}</span>${chosen.length?clear:''}</div>`}${content}
-      ${moreChoices('all',showAll)}</section>`;
+      `<div class="cap stable-category-tools"><span>${t(k)}</span>${chosen.length?clear:''}</div>`}<div id="category-choices">${content}</div>
+      ${rows.length>6?moreChoices('all',showAll):''}</section>`;
     if (inlineClear) return `<div class="genre-facet"><details data-group="${k}"><summary><span class="facet-glyph">${icon(filterGlyphs[k])}</span>${t(k)} ${chosen.length?'· '+chosen.length:''} ${icon('down')}</summary>
       ${content}${k==='periodo'?periodCalendar():''}</details>${chosen.length?clear:''}</div>`;
     return `<details data-group="${k}"><summary>${t(k)} ${chosen.length?'· '+chosen.length:''} ${icon('down')}</summary>
@@ -441,11 +443,10 @@
   const activeFilterKeys=()=>['exploit','scartate','poc','breaking','read','unread',...groups].filter(k=>params.has(k));
   const canClearFilters=()=>activeFilterKeys().length>0 || !!wanted('q')?.trim();
   function setDisclosureName(button,open) {
-    const categories=button.dataset.do==='all';
-    const name=categories
-      ? (open?text('Mostra meno categorie','Show fewer categories'):text('Mostra tutte le categorie','Show all categories'))
-      : (open?text('Mostra meno fonti','Show fewer sources'):text('Mostra tutte le fonti','Show all sources'));
-    button.setAttribute('aria-label',name);
+    const group=button.dataset.do==='all'?text('Categorie','Categories'):text('Fonti','Sources');
+    const action=open?text('Chiudi tutto','Collapse all'):text('Espandi tutto','Expand all');
+    button.setAttribute('aria-label',action+' · '+group);
+    button.dataset.tip=action;
     button.setAttribute('aria-expanded',String(open));
   }
   function moreChoices(action,open=false) {
@@ -453,7 +454,7 @@
     el.type='button';
     el.className='facet-more';
     el.dataset.do=action;
-    if(action==='moreSources')el.setAttribute('aria-controls','source-other');
+    el.setAttribute('aria-controls',action==='moreSources'?'source-other':'category-choices');
     setDisclosureName(el,open);
     el.innerHTML='<span aria-hidden="true">…</span>';
     return el.outerHTML;
@@ -1008,6 +1009,10 @@
     else if (inner.right>outer.right) strip.scrollLeft+=inner.right-outer.right;
   }
   function render() {
+    // All read controls share this path, including Clear, saved items and refresh.
+    // The browser may clamp scrollTop while replacing the rows. Restore only a
+    // valid position in the finished document, with no trailing blank spacer.
+    const viewport=document.scrollingElement, before=viewport.scrollTop;
     sidebar();
     if ($('#q').value!==(wanted('q')||'')) $('#q').value=wanted('q')||'';
     const order=wanted('order')||(geo?'featured':'latest');
@@ -1037,6 +1042,8 @@
     addSavedHistory();
     if (direct) $$('.expanded').forEach(syncSummary);
     timeline.set(visible,dateOf(DATA.newest));
+    const top=Math.max(0,Math.min(before,viewport.scrollHeight-viewport.clientHeight));
+    if (Math.abs(viewport.scrollTop-top)>1) viewport.scrollTo({top,behavior:'instant'});
   }
   function storyElement(id) {
     const idx=visible.findIndex(it=>it.id===id);
@@ -1764,7 +1771,10 @@
       if (row && !row.classList.contains('expanded')) expand(row,true);
     }
     const next=anchor && document.getElementById(anchor.id);
-    if (next && scrollY>100) window.scrollBy(0,next.getBoundingClientRect().top-top);
+    if (next && scrollY>100) {
+      const delta=next.getBoundingClientRect().top-top;
+      if (Math.abs(delta)>1) window.scrollBy({top:delta,behavior:'instant'});
+    }
   }
   function view(key) {
     if (key==='miei') {
@@ -1821,15 +1831,10 @@
     facet({key,value,btn,el}) {
       const badge=btn?.classList.contains('category-toggle');
       const storyId=badge&&el?.id;
-      const before=badge?btn.getBoundingClientRect().top:null;
       toggleFacet(key,value);
       if (!badge) return;
       const story=storyId?document.getElementById(storyId):null;
       const same=story?.querySelector('.category-toggle');
-      if (same) {
-        const shift=same.getBoundingClientRect().top-before;
-        if(Math.abs(shift)>1)window.scrollBy({top:shift,behavior:'instant'});
-      }
       const choice=$$('#aside .cats .choice').find(node=>node.dataset.value===value &&
         node.getClientRects().length);
       // The clicked story can disappear when its category is deselected.
@@ -1881,7 +1886,12 @@
       params=new URLSearchParams(geo?{edition:wanted('edition'),section:section()}:{});
       change({});
     },
-    all() { showAll=!showAll; sidebar(); },
+    all({btn}) {
+      showAll=!showAll;
+      for (const row of $$('#category-choices .choice').slice(6)) row.hidden=!showAll;
+      setDisclosureName(btn,showAll);
+      if(btn.matches(':focus-visible'))btn.scrollIntoView({block:'nearest'});
+    },
     sort() { sourceSort=sourceSort==='count'?'name':'count'; sidebar(); },
     catTools({btn}) {
       $('#catTools').hidden=!$('#catTools').hidden;

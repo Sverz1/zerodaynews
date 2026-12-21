@@ -36,7 +36,7 @@ document.body.insertAdjacentHTML('afterbegin', `<svg width="0" height="0" aria-h
   <symbol id="i-malware" viewBox="0 0 24 24"><path d="M2.5 21V11a9.5 9.5 0 0 1 19 0v10q0 2-2 1l-2.7-2-2.4 2-2.4-2-2.4 2-2.4-2-2.7 2q-2 1-2-1Z"/><circle cx="8.5" cy="11" r="1.25"/><circle cx="15.5" cy="11" r="1.25"/></symbol>
   <symbol id="i-breach" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 4 18 4 18 0V5M3 12q4 4 13 2m5-5-5 5 3-.5-3 4"/></symbol>
   <symbol id="i-ot" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="2"/><path d="M8 1v4m4-4v4m4-4v4M8 19v4m4-4v4m4-4v4M1 8h4m-4 4h4m-4 4h4M19 8h4m-4 4h4m-4 4h4M9 9h6v6H9z"/></symbol>
-  <symbol id="i-altro" viewBox="0 0 24 24"><path stroke-width="3" d="M4 12h.2M12 12h.2M20 12h.2"/></symbol>
+  <symbol id="i-altro" viewBox="0 0 24 24"><path d="M12 2 17 10H7Z"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1.5"/><circle cx="17.5" cy="17.25" r="3.75"/></symbol>
   <symbol id="i-check" viewBox="0 0 24 24"><path d="m3 12 6 6L21 5"/></symbol>
   <symbol id="i-save" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></symbol>
   <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M21 7a6 6 0 0 1-8 7l-8 8-3-3 8-8a6 6 0 0 1 7-8l-4 4 4 4z"/></symbol>
