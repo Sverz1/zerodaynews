@@ -1,13 +1,13 @@
 # 0dayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-21T05:01:16.225648Z
-- Notizie: 1290 · selezionate: 1264 · scartate: 26
+- Snapshot: 2026-12-21T05:10:42.101131Z
+- Notizie: 1292 · selezionate: 1266 · scartate: 26
 - Notizie con PoC: 73 · link PoC archiviati: 4488
 - PoC locali: 761
 
 ## Giorni
 
-- [2026-12-21](2026-12-21.md) — 3 notizie
+- [2026-12-21](2026-12-21.md) — 4 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
 - [2026-12-18](2026-12-18.md) — 120 notizie
@@ -32,7 +32,7 @@
 - [2026-11-29](2026-11-29.md) — 1 notizie
 - [2026-11-27](2026-11-27.md) — 9 notizie
 - [2026-11-26](2026-11-26.md) — 10 notizie
-- [2026-11-25](2026-11-25.md) — 26 notizie
+- [2026-11-25](2026-11-25.md) — 27 notizie
 - [2026-11-24](2026-11-24.md) — 21 notizie
 - [2026-11-23](2026-11-23.md) — 16 notizie
 - [2026-11-21](2026-11-21.md) — 1 notizie
@@ -65,13 +65,13 @@
 
 ## Categorie
 
-- **ai** — 290 notizie
+- **ai** — 291 notizie
 - **altro** — 22 notizie
 - **analisi** — 2 notizie
 - **breach** — 243 notizie
 - **cloud** — 137 notizie
 - **crypto** — 68 notizie
-- **difesa** — 232 notizie
+- **difesa** — 233 notizie
 - **identita** — 85 notizie
 - **malware** — 442 notizie
 - **mobile** — 48 notizie
@@ -82,7 +82,7 @@
 - **ricerca** — 183 notizie
 - **supply** — 41 notizie
 - **threatintel** — 5 notizie
-- **vulnerabilita** — 597 notizie
+- **vulnerabilita** — 598 notizie
 - **webapp** — 187 notizie
 
 ## Fonti
@@ -107,7 +107,7 @@
 - **hackernews** — 16 notizie
 - **hackread** — 12 notizie
 - **hackthebox** — 10 notizie
-- **helpnet** — 13 notizie
+- **helpnet** — 14 notizie
 - **helpnet_mobile** — 5 notizie
 - **infosecuritymag** — 241 notizie
 - **intruder** — 5 notizie
@@ -129,7 +129,7 @@
 - **sansisc** — 6 notizie
 - **securelist** — 10 notizie
 - **securityaffairs** — 18 notizie
-- **securityweek_gnews** — 106 notizie
+- **securityweek_gnews** — 107 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 20 notizie
 - **sonatype** — 10 notizie
@@ -346,6 +346,7 @@
 
 | Data | Stato | Categoria | Fonte | Titolo |
 | --- | --- | --- | --- | --- |
+| [2026-12-21](2026-12-21.md) | Selezionata | difesa | helpnet | Signs of sensitive data keep turning up in workplace AI prompts |
 | [2026-12-21](2026-12-21.md) | Selezionata | cloud | helpnet | GitHub AI Scan now flags weak cryptography by default |
 | [2026-12-21](2026-12-21.md) | Selezionata | identita | bleeping_gnews | Critical Keycloak flaw reportedly exploited to hijack accounts |
 | [2026-12-21](2026-12-21.md) | Selezionata | policy | hackernews | Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography |
@@ -1303,6 +1304,7 @@
 | [2026-11-25](2026-11-25.md) | Selezionata | breach | infosecuritymag | US Treasury Investigates Cyber Incident Amid Reported Federal Agency Breaches |
 | [2026-11-25](2026-11-25.md) | Selezionata | vulnerabilita | infosecuritymag | US Anti-Scam Surge Hits 800 Defendants and 29 Scam Compounds |
 | [2026-11-25](2026-11-25.md) | Selezionata | vulnerabilita | infosecuritymag | UK Authorized Push Payment Losses Surge 22% as Fraudsters Steal £660m |
+| [2026-11-25](2026-11-25.md) | Selezionata | vulnerabilita | securityweek_gnews | Two Newly Disclosed GeoServer Vulnerabilities Under Attack |
 | [2026-11-25](2026-11-25.md) | Selezionata | malware | talos | The Great Escape: Tradecraft insights from an agentic swarm |
 | [2026-11-25](2026-11-25.md) | Selezionata | difesa | unit42 | The AI Threat Horizon: Why Speed, Edge AI and Baselines Are Our Best Defense |
 | [2026-11-25](2026-11-25.md) | Selezionata | difesa | talos | Securing Grandma's groceries with Pierre Cadieux |
