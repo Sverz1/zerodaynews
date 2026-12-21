@@ -1,13 +1,13 @@
 # 0dayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-21T16:10:54.504039Z
-- Notizie: 1412 · selezionate: 1384 · scartate: 28
+- Snapshot: 2026-12-21T16:20:51.018204Z
+- Notizie: 1415 · selezionate: 1387 · scartate: 28
 - Notizie con PoC: 74 · link PoC archiviati: 3522
 - PoC locali: 835
 
 ## Giorni
 
-- [2026-12-21](2026-12-21.md) — 77 notizie
+- [2026-12-21](2026-12-21.md) — 80 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
 - [2026-12-18](2026-12-18.md) — 123 notizie
@@ -65,15 +65,15 @@
 
 ## Categorie
 
-- **ai** — 325 notizie
+- **ai** — 326 notizie
 - **altro** — 27 notizie
 - **analisi** — 2 notizie
-- **breach** — 266 notizie
+- **breach** — 267 notizie
 - **cloud** — 144 notizie
 - **crypto** — 75 notizie
-- **difesa** — 273 notizie
-- **identita** — 94 notizie
-- **malware** — 489 notizie
+- **difesa** — 274 notizie
+- **identita** — 95 notizie
+- **malware** — 491 notizie
 - **mobile** — 55 notizie
 - **network** — 130 notizie
 - **ot** — 46 notizie
@@ -83,13 +83,13 @@
 - **supply** — 45 notizie
 - **threatintel** — 5 notizie
 - **vulnerabilita** — 620 notizie
-- **webapp** — 193 notizie
+- **webapp** — 194 notizie
 
 ## Fonti
 
 - **agendadigitale** — 17 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 128 notizie
+- **bleeping_gnews** — 129 notizie
 - **bleeping_mobile** — 6 notizie
 - **certagid** — 10 notizie
 - **checkpoint** — 15 notizie
@@ -105,7 +105,7 @@
 - **fulldisclosure** — 15 notizie
 - **githubsecurity** — 3 notizie
 - **hackernews** — 19 notizie
-- **hackread** — 16 notizie
+- **hackread** — 17 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 22 notizie
 - **helpnet_mobile** — 5 notizie
@@ -125,7 +125,7 @@
 - **projectzero** — 5 notizie
 - **qualys** — 10 notizie
 - **rapid7** — 19 notizie
-- **record** — 9 notizie
+- **record** — 10 notizie
 - **sansisc** — 7 notizie
 - **securelist** — 11 notizie
 - **securityaffairs** — 21 notizie
@@ -356,6 +356,7 @@
 | [2026-12-21](2026-12-21.md) | Selezionata | ricerca | sysdig | Your AI agents are grading their own homework |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | helpnet | Why fake a customer when you can hijack a real one? |
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | bleeping_gnews | Why Infostealer-Stolen Passwords Outlive the Infection |
+| [2026-12-21](2026-12-21.md) | Selezionata | malware | hackread | What Happens to Agentic AI Security When Nobody Owns the Agent? |
 | [2026-12-21](2026-12-21.md) | Selezionata | vulnerabilita | infosecuritymag | VulnCheck Flags Sharp Rise in Exploited Bugs, Exceeding CISA Figures |
 | [2026-12-21](2026-12-21.md) | Selezionata | altro | hackernews | Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll) |
 | [2026-12-21](2026-12-21.md) | Scartata | vulnerabilita | darkreading | Theresa Lanowitz on AI-driven offensive security and cyber resilience |
@@ -365,6 +366,7 @@
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | hackread | Reflectiz Finds Payment Card Skimmer Hidden in ArrowPOS Code, Exposing 290 Restaurant Ordering Pages |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | helpnet | RedAmon: Open-source AI penetration testing |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | record | Rail operator Eurostar discloses data breach involving third-party software provider |
+| [2026-12-21](2026-12-21.md) | Selezionata | malware | record | Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | malwarebytes | Quest Diagnostics reveals scale of breach as 2.45 million patients are notified |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | securityweek_gnews | Quest Diagnostics Data Breach Impacts 2.45 Million People |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | agendadigitale | Perché l’Aeronautica lancia l’allarme sugli attacchi con agenti AI |
@@ -416,6 +418,7 @@
 | [2026-12-21](2026-12-21.md) | Selezionata | policy | wired | Credit Card Skimmer Attacks on Ecommerce Are Back in a Big Way |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | agendadigitale | Conservazione dei documenti HR: il nodo dei dati particolari |
 | [2026-12-21](2026-12-21.md) | Selezionata | policy | securityweek_gnews | Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations |
+| [2026-12-21](2026-12-21.md) | Selezionata | breach | bleeping_gnews | Coinbase data breach exposes customer KYC verification information |
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | helpnet | China-linked attackers used AI agents to target nearly 300 organizations |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | securityweek_gnews | British Tax Agency Data Breach Impacts 8.5 Million |
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | thn | Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests |
