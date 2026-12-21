@@ -156,6 +156,10 @@
     const safe=safeArchive(path);
     return safe ? `<a class="ext ${cls}" href="${esc(safe)}" download rel="noopener noreferrer" ${attr}>${html}</a>` : html;
   };
+  const archiveDownload = (url, html, cls='', attr='') => {
+    const safe=safeUrl(url);
+    return safe ? `<a class="ext ${cls}" href="${esc(safe)}" download rel="noopener noreferrer" ${attr}>${html}</a>` : html;
+  };
   const tip = s => `data-tip="${esc(s)}"`;
   const label = (s,hint='') => `aria-label="${esc(s)}" ${tip(hint)}`;
   const on = flag => `aria-pressed="${!!flag}"`;
@@ -1244,17 +1248,19 @@
     const seen=new Set();
     return (Array.isArray(it.pocs)?it.pocs:[]).filter(r=>{
       if (!r) return false;
-      const key=safeUrl(r.url)||safeUrl(r.remote_url)||safeArchive(r.local);
+      const key=safeUrl(r.url)||safeUrl(r.remote_url)||safeUrl(r.archive_url)||safeArchive(r.local);
       if (!key || seen.has(key)) return false;
       seen.add(key);
       return true;
     });
   }
   function pocTarget(poc) {
+    const archive=safeUrl(poc?.archive_url)||safeUrl(poc?.r2_url);
     const local=safeArchive(poc?.local);
     const remote=safeUrl(poc?.url)||safeUrl(poc?.remote_url);
-    const localOnly=poc?.remote_alive===false || (!remote && !!local);
-    return {local,remote,localOnly,href:localOnly?local:(remote||local)};
+    const copy=archive||local;
+    const localOnly=poc?.remote_alive===false || (!remote && !!copy);
+    return {archive,local,remote,localOnly,href:localOnly?copy:(remote||copy)};
   }
   function tablePocs(it) {
     const repos=publicPocs(it);
@@ -1277,7 +1283,8 @@
       : `PoC${n>1?' ×'+n:''}`);
     if (!target.href) return `<span class="reported-poc" aria-label="${esc(hint)}">${inner}</span>`;
     return target.localOnly
-      ? localExternal(target.href,inner,'reported-poc',label(hint,hint))
+      ? (target.archive ? archiveDownload(target.href,inner,'reported-poc',label(hint,hint))
+          : localExternal(target.href,inner,'reported-poc',label(hint,hint)))
       : external(target.href,inner,'reported-poc',label(hint,hint));
   }
   function pocTable(it) {
@@ -1292,14 +1299,20 @@
         ? text('PoC locale, preso il ','Local PoC, captured on ')+captured
         : text('Apri repository PoC pubblico','Open public PoC repository');
       const primary=target.localOnly
-        ? downloadExternal(target.href,linkHtml,'poc-link',label(title,title))
+        ? (target.archive
+            ? archiveDownload(target.href,linkHtml,'poc-link',label(title,title))
+            : downloadExternal(target.href,linkHtml,'poc-link',label(title,title)))
         : external(target.href,linkHtml,'poc-link',label(title,title));
       const stars=r.stars!=null?`<small class="ref-stars">★ ${Number(r.stars)}</small>`:'';
+      const copyUrl=target.archive||target.local;
       const local=target.localOnly
         ? `<span class="ref-local">${esc(text('Locale · presa il ','Local · captured on ')+captured)}</span>`
-        : target.local
-          ? downloadExternal(target.local,esc(text('Scarica copia locale','Download local copy')+(captured?' · '+captured:'')),'poc-local-link',
-              label(text('Scarica la copia locale della PoC: ','Download the local PoC copy: ')+captured,text('Scarica la copia locale della PoC: ','Download the local PoC copy: ')+captured))
+        : copyUrl
+          ? (target.archive
+              ? archiveDownload(target.archive,esc(text('Scarica copia locale','Download local copy')+(captured?' · '+captured:'')),'poc-local-link',
+                  label(text('Scarica la copia locale della PoC: ','Download the local PoC copy: ')+captured,text('Scarica la copia locale della PoC: ','Download the local PoC copy: ')+captured))
+              : downloadExternal(target.local,esc(text('Scarica copia locale','Download local copy')+(captured?' · '+captured:'')),'poc-local-link',
+                  label(text('Scarica la copia locale della PoC: ','Download the local PoC copy: ')+captured,text('Scarica la copia locale della PoC: ','Download the local PoC copy: ')+captured)))
           : `<span class="ref-missing">${esc(text('Non archiviata','Not archived'))}</span>`;
       const codes=(Array.isArray(r.cves)&&r.cves.length?r.cves:[r.cve]).filter(Boolean);
       return `<tr><td><span class="cve-code">${esc(unique(codes).join(', '))}</span></td>

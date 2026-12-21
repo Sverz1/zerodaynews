@@ -9,6 +9,7 @@
 from __future__ import annotations
 import concurrent.futures
 import datetime
+import hashlib
 import html
 import json
 import os
@@ -413,6 +414,53 @@ def main():
             if i % 100 == 0:
                 print(f"Archivio PoC: {i}/{len(urls)} ({time.time()-start:.1f}s)", file=sys.stderr)
     save_index(index)
+    # Upload archived copies to independent R2 storage when configured.
+    try:
+        from r2_storage import R2Client, load_config
+        r2 = R2Client(load_config())
+    except Exception:
+        r2 = None
+    if r2 and r2.configured:
+        upload_entries = [(url, entry) for url, entry in index.items()
+                          if entry.get("local") and (ROOT / entry["local"]).exists()]
+
+        def upload_one(pair):
+            url, entry = pair
+            local = entry["local"]
+            path = ROOT / local
+            data = path.read_bytes()
+            digest = hashlib.sha256(data).hexdigest()
+            public = r2.public_url(local)
+            if entry.get("archive_sha256") == digest and entry.get("archive_url") == public:
+                return "skip", url, entry
+            ctype = "application/zip" if local.endswith(".zip") else "text/markdown; charset=utf-8"
+            saved = None
+            last_error = None
+            for attempt in range(3):
+                try:
+                    saved = r2.put_file(local, str(path), content_type=ctype)
+                    break
+                except Exception as exc:
+                    last_error = exc
+                    time.sleep(1.5 * (attempt + 1))
+            if saved is None:
+                print(f"  ! R2 upload {local}: {str(last_error)[:180]}", file=sys.stderr)
+                return "fail", url, entry
+            entry["archive_url"] = public
+            entry["archive_sha256"] = saved
+            entry["archive_size"] = len(data)
+            entry["archive_uploaded_at"] = datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
+            return "upload", url, entry
+
+        counts = {"upload": 0, "skip": 0, "fail": 0}
+        with concurrent.futures.ThreadPoolExecutor(max_workers=8) as ex:
+            for i, (status, url, entry) in enumerate(ex.map(upload_one, upload_entries), 1):
+                index[url] = entry
+                counts[status] += 1
+                if i % 100 == 0:
+                    print(f"R2 archivio: {i}/{len(upload_entries)} {counts}", file=sys.stderr)
+        save_index(index)
+        print(f"R2 archivio: {counts['upload']} caricati, {counts['skip']} invariati, {counts['fail']} errori")
     # Apply archive metadata to data.js.
     for item in items:
         pocs = []
@@ -440,6 +488,14 @@ def main():
                 p.pop("local", None)
                 p.pop("captured_at", None)
                 p.pop("captured_time", None)
+            if entry.get("archive_url"):
+                p["archive_url"] = entry.get("archive_url")
+                p["archive_sha256"] = entry.get("archive_sha256", "")
+                p["archive_uploaded_at"] = entry.get("archive_uploaded_at", "")
+            else:
+                p.pop("archive_url", None)
+                p.pop("archive_sha256", None)
+                p.pop("archive_uploaded_at", None)
             pocs.append(p)
         item["pocs"] = pocs
         if pocs:
@@ -458,6 +514,10 @@ def main():
                 poc["local"] = first["local"]
                 poc["captured_at"] = first.get("captured_at", "")
                 poc["captured_time"] = first.get("captured_time", "")
+            if first.get("archive_url"):
+                poc["archive_url"] = first["archive_url"]
+                poc["archive_sha256"] = first.get("archive_sha256", "")
+                poc["archive_uploaded_at"] = first.get("archive_uploaded_at", "")
             item["poc"] = poc
         elif item.get("poc", {}).get("available"):
             item["poc"] = {"available": False}

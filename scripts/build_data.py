@@ -921,6 +921,8 @@ def verify_items(items, cves, skip_poc):
                 "local": local,
                 "captured_at": entry.get("captured_at") or "",
                 "captured_time": entry.get("captured_time") or "",
+                "archive_url": entry.get("archive_url") or "",
+                "archive_sha256": entry.get("archive_sha256") or "",
             })
     urls = set(SITE_LINKS.values())
     urls.update(info["url"] for info in cves.values())
@@ -963,7 +965,9 @@ def verify_items(items, cves, skip_poc):
                         "url": repo["url"], "name": repo["name"], "stars": repo["stars"],
                         "remote_alive": True,
                         **({"local": local, "captured_at": entry.get("captured_at") or "",
-                            "captured_time": entry.get("captured_time") or ""} if local else {})
+                            "captured_time": entry.get("captured_time") or "",
+                            "archive_url": entry.get("archive_url") or "",
+                            "archive_sha256": entry.get("archive_sha256") or ""} if local else {})
                     })
             if not skip_poc:
                 for archived in archived_by_cve.get(cve, []):
@@ -973,6 +977,8 @@ def verify_items(items, cves, skip_poc):
                         "url": archived["url"], "name": archived["name"], "stars": archived["stars"],
                         "local": archived["local"], "captured_at": archived["captured_at"],
                         "captured_time": archived.get("captured_time") or "",
+                        "archive_url": archived.get("archive_url") or "",
+                        "archive_sha256": archived.get("archive_sha256") or "",
                         "remote_alive": archived["url"] in valid
                     })
         if candidates:
@@ -988,6 +994,9 @@ def verify_items(items, cves, skip_poc):
                     out["local"] = r["local"]
                     out["captured_at"] = r.get("captured_at") or ""
                     out["captured_time"] = r.get("captured_time") or ""
+                if r.get("archive_url"):
+                    out["archive_url"] = r.get("archive_url")
+                    out["archive_sha256"] = r.get("archive_sha256") or ""
                 return out
             it["pocs"] = [poc_entry(cs, r) for cs, r in ordered]
             it["poc"] = {"available": True, "url": repo["url"], "repo": repo["name"],
@@ -997,6 +1006,9 @@ def verify_items(items, cves, skip_poc):
                 it["poc"]["local"] = repo["local"]
                 it["poc"]["captured_at"] = repo.get("captured_at") or ""
                 it["poc"]["captured_time"] = repo.get("captured_time") or ""
+            if repo.get("archive_url"):
+                it["poc"]["archive_url"] = repo["archive_url"]
+                it["poc"]["archive_sha256"] = repo.get("archive_sha256") or ""
             for _, r in ordered:
                 seen.add(link_key(r["url"]))
         elif ids and not skip_poc:
