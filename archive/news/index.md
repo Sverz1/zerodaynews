@@ -1,12 +1,13 @@
 # 0dayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-21T03:01:39.151399Z
-- Notizie: 1097 · selezionate: 1073 · scartate: 24
+- Snapshot: 2026-12-21T03:10:45.597211Z
+- Notizie: 1098 · selezionate: 1074 · scartate: 24
 - Notizie con PoC: 51 · link PoC archiviati: 2249
 - PoC locali: 680
 
 ## Giorni
 
+- [2026-12-21](2026-12-21.md) — 1 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
 - [2026-12-18](2026-12-18.md) — 113 notizie
@@ -63,23 +64,23 @@
 
 ## Categorie
 
-- **ai** — 216 notizie
+- **ai** — 217 notizie
 - **altro** — 22 notizie
 - **breach** — 218 notizie
 - **cloud** — 92 notizie
-- **crypto** — 56 notizie
+- **crypto** — 57 notizie
 - **difesa** — 161 notizie
 - **identita** — 72 notizie
 - **malware** — 397 notizie
 - **mobile** — 46 notizie
 - **network** — 103 notizie
 - **ot** — 46 notizie
-- **policy** — 79 notizie
+- **policy** — 80 notizie
 - **redteam** — 316 notizie
 - **ricerca** — 126 notizie
 - **supply** — 21 notizie
 - **vulnerabilita** — 520 notizie
-- **webapp** — 148 notizie
+- **webapp** — 149 notizie
 
 ## Fonti
 
@@ -96,7 +97,7 @@
 - **exploitdb** — 12 notizie
 - **fulldisclosure** — 15 notizie
 - **githubsecurity** — 3 notizie
-- **hackernews** — 15 notizie
+- **hackernews** — 16 notizie
 - **hackread** — 12 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 12 notizie
@@ -315,6 +316,7 @@
 
 | Data | Stato | Categoria | Fonte | Titolo |
 | --- | --- | --- | --- | --- |
+| [2026-12-21](2026-12-21.md) | Selezionata | policy | hackernews | Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography |
 | [2026-12-20](2026-12-20.md) | Selezionata | breach | helpnet | Week in review: Deloitte breach exposes staff data, NemesIIS attacks escalate to ransomware |
 | [2026-12-20](2026-12-20.md) | Selezionata | policy | record | Senate approves FISA renewal, sending it to Trump |
 | [2026-12-20](2026-12-20.md) | Selezionata | policy | cyberscoop | Senate GOP signals Davies’ nomination for national cyber director is dead |
