@@ -2,7 +2,7 @@
 
 - Snapshot: 2026-12-21T05:10:42.101131Z
 - Notizie: 1292 · selezionate: 1266 · scartate: 26
-- Notizie con PoC: 73 · link PoC archiviati: 4488
+- Notizie con PoC: 73 · link PoC archiviati: 3414
 - PoC locali: 761
 
 ## Giorni

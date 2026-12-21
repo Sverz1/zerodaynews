@@ -345,9 +345,9 @@ def main():
     # Preserve CVEs previously attached to archive entries.
     for remote, cves in remote_to_cves.items():
         entry = index.setdefault(remote, {"url": remote})
-        existing = set(entry.get("cves") or [])
-        existing.update(cves)
-        entry["cves"] = sorted(existing)
+        # Replace the mapping with the current per-PoC CVEs so stale labels
+        # from older multi-CVE snapshots never survive a refresh.
+        entry["cves"] = sorted(cves)
         owner_repo = github_parts(remote)
         if owner_repo:
             entry["repo"] = "/".join(owner_repo)
