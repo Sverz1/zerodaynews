@@ -1319,6 +1319,10 @@
     const date=geo && wanted('order')!=='latest' && it.date!==dateOf(DATA.newest)?
       `<small>${day(it.date,true)}</small>`:'';
     const marked=it.breaking?'Breaking':it.scartata?t('scartate'):since && it.added>since && !read.has(id)?text('Nuova','New'):'';
+    const breakHint=it.breaking?editorialHint(it):'';
+    const markedHtml=it.breaking
+      ? `<small class="tag">Breaking<button type="button" class="breaking-info" ${label(breakHint,breakHint)}>${icon('info')}</button></small>`
+      : marked?`<small class="tag">${marked}</small>`:'';
     const sentence=why(it);
     const group=stories.get(it.story);
     const hasGroup=group && relatedItems(it).length;
@@ -1336,9 +1340,9 @@
     return `<article id="n-${id}" data-k="${id}" tabindex="-1" class="it ${ordinary?'ordinary-story ':featured?'featured-reading ':''}${expanded?'expanded':''} ${read.has(id)?'read':''}${advisoryLink?' has-advisory':''}">
       ${edgeLike(it)}
       ${geo||advisoryLink?'':urgent(it,false)}
-      <div class="story-head">${reading?`<div class="ordinary-head-meta">${advisoryLink}${marked?'<small class="tag">'+marked+'</small>':''}</div>`:`<div class="when"><time datetime="${new Date(stamp*1000).toISOString()}" ${tip(full(stamp))}>${time(stamp)}${date}</time>
+      <div class="story-head">${reading?`<div class="ordinary-head-meta">${advisoryLink}${markedHtml}</div>`:`<div class="when"><time datetime="${new Date(stamp*1000).toISOString()}" ${tip(full(stamp))}>${time(stamp)}${date}</time>
       ${ordinary?'':disclosure}
-      ${marked?'<small class="tag">'+marked+'</small>':''}</div>`}
+      ${markedHtml}</div>`}
       ${storyActions(it,target,controls)}</div>
       ${reading?`<div class="story-clock">${clock}</div>`:''}
       <div class="copy">
@@ -1561,21 +1565,12 @@
       ${action('purple','reproduce-preview-emblem','reproduce-preview-emblem',text('Reproduce & Fix','Reproduce & Fix')+' · '+text('Genera un prompt dinamico per riprodurre, correggere e verificare','Generate a dynamic reproduce, fix and verify prompt'))}
     </span>`;
   }
-  function editorialBasis(it) {
+  function editorialHint(it) {
     const ed=it.editorial;
-    if(!ed) return '';
-    const s=ed.signals||{};
-    const parts=[];
-    if(ed.score!=null) parts.push(text('Punteggio '+Math.round(ed.score)+'/100','Score '+Math.round(ed.score)+'/100'));
-    if(s.kev) parts.push('CISA KEV');
-    if(s.exploited && !s.kev) parts.push(text('sfruttamento segnalato','reported exploitation'));
-    if(s.critical) parts.push(text('gravità critica','critical severity'));
-    if(s.poc_count) parts.push(text(s.poc_count+' PoC pubbliche',s.poc_count+' public PoC'));
-    if(s.has_patch) parts.push(text('patch ufficiale','official patch'));
-    if(s.has_advisory) parts.push(text('advisory ufficiale','official advisory'));
-    if(ed.low_signal && ed.reason) parts.push(ed.reason);
-    if(!parts.length) return '';
-    return `<small class="editorial-basis">${esc(text('Perché è qui: ','Why it is here: ')+parts.join(' · '))}</small>`;
+    if(!ed || ed.score==null) return '';
+    const score=Math.round(ed.score);
+    return text(`Punteggio ${score}/100 · fonte, CVE, KEV, exploit, PoC, patch + LLM`,
+      `Score ${score}/100 · source, CVE, KEV, exploit, PoC, patch + LLM`);
   }
   function details(it) {
     const showPrompts=it.cve?.length||it.poc?.available;
@@ -1595,7 +1590,6 @@
     if(!geo && !context && !why(it) && !relatedItems(it).length)
       context=text('La fonte ha fornito solo il titolo.','Only the headline is available from the source.');
     return `<div class="inside">${context?`<p class="story-context">${esc(context)}</p>`:''}${geo?coverage(it):relatedNews(it)+technical(it,showPrompts)}
-      ${geo?'':editorialBasis(it)}
       ${status?`<small class="article-original-status" data-editorial-status="${status}">${statusLabel}</small>`:''}</div>`;
   }
   function dayDivider(date) {
@@ -2347,8 +2341,8 @@
     const explanation=geo?text(
       'Ogni riga raccoglie le coperture di un fatto. Titoli originali ed eventuali estratti sono della fonte indicata. Un gruppo editoriale o una ripresa di agenzia conta al massimo una volta. Comunicati e analisi non sono conferme indipendenti.',
       'Each row groups coverage of one event. Headlines and excerpts come from the named publisher. An ownership group or wire report counts at most once. Releases and analysis do not count as independent confirmation.') :
-      text('In evidenza usa un punteggio editoriale basato su autorevolezza della fonte, gravità CVE, KEV, sfruttamento, PoC, patch e classificazione semantica in cache. Breaking richiede segnali verificabili recenti, non una regex sul titolo. Scartate include le notizie escluse dalla selezione. Exploit richiede una segnalazione pubblica della fonte. Una semplice PoC non basta.',
-        'Featured uses an editorial score based on source authority, CVE severity, KEV, exploitation, PoC, patch and cached semantic classification. Breaking requires recent verifiable evidence, not a title regex. Discarded includes items outside the selection. Exploit requires a public report from the source. A PoC alone does not qualify.');
+      text('In evidenza dà precedenza a Breaking, agli aggiornamenti urgenti verificati e alla selezione recente. Scartate include le notizie escluse dalla selezione. Exploit richiede una segnalazione pubblica della fonte. Una semplice PoC non basta.',
+        'Featured prioritises breaking stories, reviewed urgent updates and recent highlights. Discarded includes items outside the selection. Exploit requires a public report from the source. A PoC alone does not qualify.');
     panel(t('how'),`<p>${explanation}</p>${geo?`<p>${text(
       'In evidenza bilancia freschezza, aggiornamenti, provenienza e pluralità, limitando le ripetizioni. Il luogo del fatto è stimato dal contenuto. I filtri della fonte devono corrispondere alla stessa copertura. Più recenti usa la data dell’ultima copertura.',
       'Featured balances recency, updates, provenance and plurality while limiting repetition. Event locations are estimated from content. Publisher filters must match the same report. Latest uses the most recent report.')}</p>

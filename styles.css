@@ -2266,4 +2266,10 @@ h1 .brand:hover { text-decoration:none; color:var(--ink) }
   #aside .choice[aria-pressed=true] { outline:2px solid Highlight; outline-offset:-3px }
 }
 
-.editorial-basis { display:block; margin-top:10px; color:var(--meta); font-size:.78rem; line-height:1.4; }
+
+.tag:has(.breaking-info) { display:inline-flex; align-items:center; gap:3px; }
+.breaking-info { display:inline-flex; align-items:center; justify-content:center; width:18px; height:18px; padding:0; border:0; background:none; color:inherit; cursor:help; vertical-align:middle; }
+.breaking-info .ic { width:13px; height:13px; stroke-width:1.7; }
+.breaking-info:is(:hover,:focus-visible) { color:var(--ink); }
+.breaking-info:focus-visible { outline:2px solid var(--low); outline-offset:1px; }
+@media(pointer:coarse){ .breaking-info { width:28px; height:28px; margin-block:-5px; } }
