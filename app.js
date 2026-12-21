@@ -1206,61 +1206,7 @@
     const cache=await promptCacheFiles.get(it.id);
     const entry=cache?.[`${code||'-'}:${lang}:${mode}`];
     if (!entry?.prompt) return null;
-    return {prompt:window.ZeroPromptAI.cleanOutput(entry.prompt),model:entry.model||'openrouter',via:'cache'};
-  }
-
-  async function callPromptModel(mode,it,code,signal,force=false) {
-    if (!window.ZeroPromptAI) throw new Error('Modulo AI non caricato');
-    if (!force) {
-      const cached=await cachedPrompt(mode,it,code);
-      if (cached) return cached;
-    }
-    const messages=window.ZeroPromptAI.buildMessages({kind:mode,lang,item:it,code:code||'',data:DATA});
-    const basePayload={messages,temperature:0.2,max_tokens:4000};
-    let proxyError='';
-    const localHost=['localhost','127.0.0.1','::1'].includes(location.hostname);
-    if (localHost) try {
-      const response=await fetch(new URL('api/prompt',location.href),{
-        method:'POST',headers:{'Content-Type':'application/json'},
-        body:JSON.stringify(basePayload),signal
-      });
-      if (response.ok) {
-        const result=await response.json();
-        const prompt=window.ZeroPromptAI.cleanOutput(result.prompt||'');
-        if (prompt) return {prompt,model:result.model||'openrouter',via:'proxy'};
-        proxyError=result.error||text('Risposta vuota dal proxy AI','Empty response from AI proxy');
-      } else if (response.status!==404) {
-        try { const result=await response.json(); proxyError=result.error||('Proxy AI HTTP '+response.status); }
-        catch { proxyError='Proxy AI HTTP '+response.status; }
-      }
-    } catch (error) {
-      if (error?.name==='AbortError') throw error;
-      proxyError=error?.message||text('Proxy AI non disponibile','AI proxy unavailable');
-    }
-    const apiKey=(store.get('aiKey')||'').trim();
-    if (!apiKey) {
-      const error=new Error(proxyError||text('Configura la chiave OpenRouter in Impostazioni per generare il prompt.','Configure your OpenRouter key in Settings to generate the prompt.'));
-      error.code='NO_KEY';
-      throw error;
-    }
-    const model=(store.get('aiModel')||'').trim()||'openrouter/auto';
-    const response=await fetch('https://openrouter.ai/api/v1/chat/completions',{
-      method:'POST',
-      headers:{
-        'Content-Type':'application/json',
-        'Authorization':'Bearer '+apiKey,
-        'HTTP-Referer':location.origin||'https://sverz1.github.io/zerodaynews/',
-        'X-Title':'0dayNews'
-      },
-      body:JSON.stringify({...basePayload,model}),signal
-    });
-    let payload={};
-    try { payload=await response.json(); } catch {}
-    if (!response.ok) throw new Error(payload?.error?.message||('OpenRouter HTTP '+response.status));
-    const raw=payload?.choices?.[0]?.message?.content||'';
-    const prompt=window.ZeroPromptAI.cleanOutput(raw);
-    if (!prompt) throw new Error(text('OpenRouter non ha restituito testo.','OpenRouter returned no text.'));
-    return {prompt,model:payload.model||model,via:'direct'};
+    return {prompt:entry.prompt,model:entry.model||'openrouter',via:'cache'};
   }
 
   function showDefensivePrompt({btn,el,it},mode) {
@@ -1310,7 +1256,6 @@
       <div class="prompt-head">
         <h3 id="${titleId}">${name}</h3>
         <div class="prompt-buttons">
-          <button type="button" class="prompt-regenerate">${text('Rigenera','Regenerate')}</button>
           <button type="button" class="prompt-edit" aria-controls="${editorId}" aria-expanded="false">${text('Modifica','Edit')}</button>
           <button type="button" class="prompt-copy"><span>${text('Copia','Copy')}</span><span class="prompt-copied" hidden>${text('Copiato','Copied')}</span></button>
         </div>
@@ -1325,7 +1270,6 @@
     panel.dataset.promptTone=mode;
     panel.hidden=false;
     tabs.forEach(b=>b.setAttribute('aria-expanded',String(b===btn || (featured && b.dataset.do==='defense' && featuredDefensiveModes.includes(mode)))));
-    const regenerate=$('.prompt-regenerate',panel);
     const edit=$('.prompt-edit',panel), copyButton=$('.prompt-copy',panel);
     const copyLabel=copyButton.firstElementChild, copiedLabel=copyButton.lastElementChild;
     const preview=$('.prompt-preview',panel), field=$('.prompt-editor',panel), status=$('.prompt-status',panel);
@@ -1333,9 +1277,9 @@
     let statusTimer,copyVersion=0;
     entry.abort=null;
     const baseStatus=()=>{
-      if (entry.loading) return text('Generazione con OpenRouter…','Generating with OpenRouter…');
+      if (entry.loading) return text('Caricamento prompt…','Loading prompt…');
       if (entry.error) return entry.error;
-      if (entry.generated) return text('Generato con OpenRouter','Generated with OpenRouter')+(entry.model?' · '+entry.model:'');
+      if (entry.generated) return text('Prompt pronto','Prompt ready')+(entry.model?' · '+entry.model:'');
       return '';
     };
     const clearCopy=()=>{
@@ -1354,7 +1298,7 @@
         field.hidden=true; preview.hidden=false;
         let rows=[];
         if (draft) rows=draft.split('\n').map(line=>line.trim()).filter(Boolean).slice(0,4);
-        else if (entry.loading) rows=[text('Generazione con OpenRouter…','Generating with OpenRouter…')];
+        else if (entry.loading) rows=[text('Caricamento prompt…','Loading prompt…')];
         else if (entry.error) rows=[entry.error];
         preview.replaceChildren(...rows.map(line=>{
           const row=document.createElement('li'); row.textContent=line;
@@ -1366,29 +1310,26 @@
       edit.setAttribute('aria-expanded',String(entry.editing));
       edit.textContent=entry.editing?text('Fatto','Done'):text('Modifica','Edit');
       copyButton.disabled=!draft||entry.loading;
-      regenerate.disabled=entry.loading;
       status.classList.toggle('is-error',!!entry.error&&!entry.loading);
       status.textContent=baseStatus();
     };
-    const load=async(force=false)=>{
+    const load=async()=>{
       const target=state.code;
       const current=getEntry(target);
       if (current.loading) return;
-      if (current.draft && !force) { entry=current; refresh(); return; }
-      if (current.abort) { try { current.abort.abort(); } catch {} }
-      const controller=new AbortController();
-      current.abort=controller; current.loading=true; current.error=''; current.editing=false;
+      if (current.draft) { entry=current; refresh(); return; }
+      current.loading=true; current.error=''; current.editing=false;
       entry=current; clearCopy(); refresh();
       try {
-        const result=await callPromptModel(mode,it,target,controller.signal,force);
+        const result=await cachedPrompt(mode,it,target);
         if (panel.hidden || panel.dataset.promptTone!==mode || state.code!==target) return;
-        current.draft=result.prompt; current.model=result.model||''; current.via=result.via||'';
-        current.generated=true; current.loading=false; current.abort=null;
+        if (!result?.prompt) throw new Error(text('Prompt non ancora disponibile per questa notizia.','Prompt not available yet for this story.'));
+        current.draft=result.prompt; current.model=result.model||''; current.via='cache';
+        current.generated=true; current.loading=false;
         if (entry===current) { field.value=current.draft; clearCopy(); refresh(); }
       } catch (error) {
-        if (error?.name==='AbortError') return;
-        current.loading=false; current.abort=null;
-        current.error=error?.message||text('Generazione non riuscita.','Generation failed.');
+        current.loading=false;
+        current.error=error?.message||text('Caricamento non riuscito.','Loading failed.');
         if (entry===current) { clearCopy(); refresh(); }
       }
     };
@@ -1408,7 +1349,6 @@
         if (!entry.draft&&!entry.loading) load(); else refresh();
       });
     }
-    regenerate.addEventListener('click',()=>load(true));
     edit.addEventListener('click',()=>{
       if (edit.disabled) return;
       entry.editing=!entry.editing;
@@ -1420,7 +1360,7 @@
       }
     });
     field.addEventListener('input',()=>{
-      entry.draft=field.value; entry.generated=false; entry.model='';
+      entry.draft=field.value;
       copyButton.disabled=!entry.draft.trim()||entry.loading;
       ++copyVersion; clearCopy();
     });
@@ -1577,16 +1517,6 @@
       ${check('ricorda',text('Ricorda gli ultimi filtri','Remember filters'),setting('ricorda'))}
       ${check('novita',text('Evidenzia le nuove notizie','Highlight new stories'),store.get('novita')==='1')}
       <label>${text('Lingua','Language')} <select id="lingua"><option value="it">Italiano</option><option value="en">English</option></select></label>
-      <div class="ai-settings">
-        <strong>OpenRouter · prompt AI</strong>
-        <label for="aiKey">${text('Chiave API OpenRouter','OpenRouter API key')}
-          <input id="aiKey" type="password" autocomplete="off" spellcheck="false" placeholder="sk-or-v1-..." value="${esc(store.get('aiKey')||'')}">
-        </label>
-        <label for="aiModel">${text('Modello OpenRouter','OpenRouter model')}
-          <input id="aiModel" type="text" autocomplete="off" spellcheck="false" placeholder="openrouter/auto" value="${esc(store.get('aiModel')||'')}">
-        </label>
-        <small>${text('I prompt operativi vengono generati dal modello OpenRouter in modo dinamico per la singola vulnerabilità. La chiave resta in questo browser; in locale viene usato il proxy del server.','Operational prompts are generated dynamically per vulnerability by the OpenRouter model. The key stays in this browser; locally the server proxy is used.')}</small>
-      </div>
       ${store.get('miei')!=null?button('view',t('miei')+' →','data-key="miei"'):''}
       ${button('saveFilters',text('Salva i filtri attuali','Save current filters'))}
       ${store.get('miei')!=null?button('deleteFilters',text('Elimina i filtri salvati','Delete saved filters')):''}
@@ -2001,8 +1931,6 @@
   document.addEventListener('change',e=>{
     const {id,dataset,checked,value}=e.target;
     if (id==='lingua') return language(value);
-    if (id==='aiKey') { store.set('aiKey',value.trim()||null); return; }
-    if (id==='aiModel') { store.set('aiModel',value.trim()||null); return; }
     const k=dataset.setting;
     if (!k) return;
     if (k==='tema') return theme();
