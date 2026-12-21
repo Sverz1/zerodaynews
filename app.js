@@ -418,7 +418,7 @@
     if (cat) return `<section class="cats">${geo?`<div class="cap">${t(k)}
       ${button('catTools',icon('filtri'),label(t('filters'))+` aria-expanded="${!!chosen.length}"`)}</div>
       <div id="catTools" ${chosen.length?'':'hidden'}>${tools}</div>`:
-      `<div class="cap stable-category-tools"><span tabindex="-1">${t(k)}</span>${chosen.length?clear:''}</div>`}${content}
+      `<div class="cap stable-category-tools"><span>${t(k)}</span>${chosen.length?clear:''}</div>`}${content}
       ${moreChoices('all',showAll)}</section>`;
     if (inlineClear) return `<div class="genre-facet"><details data-group="${k}"><summary><span class="facet-glyph">${icon(filterGlyphs[k])}</span>${t(k)} ${chosen.length?'· '+chosen.length:''} ${icon('down')}</summary>
       ${content}${k==='periodo'?periodCalendar():''}</details>${chosen.length?clear:''}</div>`;
@@ -520,6 +520,7 @@
     const openMonth=oldMonth && !oldMonth.closest('.period-calendar').inert && oldMonth.dataset.month;
     const monthCursor=openMonth && oldMonth.dataset.cursor;
     const current=document.activeElement;
+    const keyboard=current.matches(':focus-visible');
     const summaryGroup=current.closest('summary')?.parentElement.dataset.group;
     const focus=a.contains(current)?[current.dataset.do,current.dataset.key,current.dataset.value]:null;
     const view=viewKey();
@@ -533,7 +534,7 @@
       <div class="mode-state" role="group" aria-label="${text('Filtri di lettura','Reading filters')}">${flag('read')+flag('unread')}</div>
       </div>
       <section class="quick"><div class="cap filter-heading">
-        <span id="sidebar-filter-title" tabindex="-1">${icon('funnel')}<span>${t('filters')}</span></span>
+        <span id="sidebar-filter-title">${icon('funnel')}<span>${t('filters')}</span></span>
         ${button('clearAll',icon('broom')+`<span>${text('Azzera filtri','Clear filters')}</span>`,'class="sidebar-clear" '+(canClearFilters()?'':'hidden'))}
       </div><div class="quick-options">${button('demoList',icon('filter-bolt')+'<span>PoC</span><small>Demo</small>',
         'id="demo-trigger" class="filter-with-glyph" aria-controls="sample-list" aria-expanded="false"')}
@@ -563,7 +564,7 @@
     if (focus?.[0]==='clear' && ['tipo','periodo'].includes(focus[1]) && !selected(focus[1]).length) {
       $(`[data-group="${focus[1]}"] > summary`,a)?.focus({preventScroll:true});
     } else if (!geo && focus?.[0]==='clear' && focus[1]==='cat' && !selected('cat').length) {
-      $('.stable-category-tools > span',a)?.focus({preventScroll:true});
+      if(keyboard)$('.cats button.choice:not([hidden])',a)?.focus({preventScroll:true});
     } else if (focus) $$('button',a).find(el=>el.dataset.do===focus[0] && el.dataset.key===focus[1] && el.dataset.value===focus[2])?.focus({preventScroll:true});
   }
   function setSourcesOpen(open) {
@@ -1036,7 +1037,7 @@
   function renderActiveFilters(active) {
     const strip=$('#active-filters');
     const before=[...strip.children];
-    const focused=before.indexOf(document.activeElement);
+    const focused=document.activeElement.matches(':focus-visible')?before.indexOf(document.activeElement):-1;
     const scroll=strip.scrollLeft;
     strip.setAttribute('aria-hidden',!active.length);
     strip.innerHTML=active.map(k=>{
@@ -1937,12 +1938,18 @@
     clearAll({btn}={}) {
       const inSidebar=btn?.classList.contains('sidebar-clear');
       if (inSidebar) {
+        const keyboard=btn.matches(':focus-visible');
         const source=$('#aside [data-search="fonte"]');
         if (source) source.value='';
         for (const key of [...activeFilterKeys(),'q']) params.delete(key);
         sync();
         render();
-        $('#sidebar-filter-title')?.focus({preventScroll:true});
+        if (keyboard) {
+          const sc=$('#aside .scroll').getBoundingClientRect();
+          const control=$$('#aside .quick-options button:enabled,#aside .mode-state button,#aside .cats .choice:not([hidden])')
+            .find(b=>{const box=b.getBoundingClientRect();return box.top>=sc.top && box.bottom<=sc.bottom});
+          control?.focus({preventScroll:true});
+        }
         return;
       }
       params=new URLSearchParams(geo?{edition:wanted('edition'),section:section()}:{});

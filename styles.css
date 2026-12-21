@@ -1517,7 +1517,7 @@ textarea { min-height:28dvh }
 }
 #aside .view-caption { display:flex; align-items:center; justify-content:center; min-block-size:30px }
 #aside .view-name { color:var(--ink); font-size:var(--side-copy); font-weight:550 }
-#aside .mode-views button:focus-visible, #sidebar-filter-title:focus {
+#aside .mode-views button:focus-visible {
   outline:2px solid var(--low); outline-offset:-2px;
 }
 #aside #sidebar-filter-title { min-height:38px; scroll-margin-top:6px }
