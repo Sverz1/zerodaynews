@@ -54,7 +54,7 @@
     critical:['Critica','Critical'],high:['Alta','High'],medium:['Media','Medium'],low:['Bassa','Low'],unknown:['Non nota','Unknown'],
     cat:['Categorie','Categories'],fonte:['Fonti','Sources'],tipo:geo ? ['Contenuto','Content type'] : ['Genere','Genre'],
     periodo:['Periodo','Period'],
-    hot:['Da non perdere','Must-read'],scartate:['Scartate','Discarded'],exploit:['Exploit'],
+    hot:['Segnalibri','Must-read'],scartate:['Scartate','Discarded'],exploit:['Exploit'],
     poc:['PoC','PoC'], defense:['Prompt difesa','Defense prompt'], red:['Prompt red','Red prompt'],
     read:['Lette','Read'],unread:['Non lette','Unread'],breaking:['Breaking'],cve:['CVE'],
     settings:['Impostazioni','Settings'],how:['Come funziona','How it works'],
@@ -532,7 +532,7 @@
       `data-key="${k}" ${glyph?'class="filter-with-glyph" ':''}${on(enabled(k))} ${k==='poc'||k==='exploit'?label(t(k)+' · '+hint,hint):tip(hint)}`);
   }
   const viewKey=()=>enabled('pref')?'preferiti':enabled('hot')?'hot':'selezione';
-  const viewName=k=>k==='hot'?text('Da non perdere','Must read'):k==='preferiti'?text('Preferiti','Favorites'):t(k);
+  const viewName=k=>k==='hot'?text('Segnalibri','Bookmarks'):k==='preferiti'?text('Preferiti','Favorites'):t(k);
   const activeFilterKeys=()=>['exploit','scartate','poc','cve','breaking','read','unread',...groups].filter(k=>params.has(k));
   const canClearFilters=()=>activeFilterKeys().length>0 || !!wanted('q')?.trim();
   function setDisclosureName(button,open) {
@@ -1117,7 +1117,7 @@
         ? `<ul class="editorial-brief">${editorialBriefs[it.id].points.map(([itLabel,enLabel,itText,enText])=>
           `<li><strong>${esc(text(itLabel,enLabel))}.</strong> ${esc(text(itText,enText))}</li>`).join('')}</ul>`
         : why(it)?`<p class="full-summary">${esc(why(it))}</p>`:''}
-      <small>${esc([full(it.added),t(it.genre),it.values.cat.length>1?it.values.cat.map(c=>t(c)).join(', '):'',mustRead(it)?t('hot'):'',!u?context:''].filter(Boolean).join(' · '))}</small>
+      <small>${esc([full(it.added),t(it.genre),it.values.cat.length>1?it.values.cat.map(c=>t(c)).join(', '):'',mustRead(it)?viewName('hot'):'',!u?context:''].filter(Boolean).join(' · '))}</small>
       ${cveDetails(it)}
       <div class="resources">
         ${observed?text('Sfruttamento osservato','Exploitation observed'):''}
@@ -1127,6 +1127,20 @@
       ${note(it)?`<details><summary>${t('note')} ${icon('down')}</summary><p>${esc(note(it))}</p></details>`:''}`;
   }
   const storyActionLabel = (glyph,name) => icon(glyph)+`<span class="action-label">${esc(name)}</span>`;
+  // Local presentation only for the two defensive notes.
+  function sizeDefensiveEditor(field) {
+    field.style.height='auto';
+    field.style.height=Math.ceil(field.scrollHeight+field.offsetHeight-field.clientHeight)+'px';
+  }
+  function bindDefensiveEditor(field,edit) {
+    field.addEventListener('keydown',e=>{
+      if(e.key!=='Escape' || e.isComposing || edit.getAttribute('aria-expanded')!=='true')return;
+      e.preventDefault();
+      e.stopPropagation();
+      edit.click();
+      edit.focus({preventScroll:true});
+    });
+  }
   function saveLabel(it) { return storyActionLabel('cuore',t(saved(it)?'saved':'save')); }
   function edgeLike(it) {
     return button('fav',icon('cuore'),'class="fav edge-like" '+on(saved(it))+' '+label(saveHint(it),saveHint(it)));
@@ -1164,8 +1178,8 @@
       `class="story-source story-action toggle" ${controls} ${label(hint+' · '+title(it),hint)}`);
   }
   function mustHint(it) {
-    return mustRead(it)?text('Rimuovi da «Da non perdere»','Remove from Must read'):
-      text('Aggiungi a «Da non perdere»','Add to Must read');
+    return mustRead(it)?text('Rimuovi dai segnalibri','Remove from bookmarks'):
+      text('Aggiungi ai segnalibri','Add to bookmarks');
   }
   function mustAction(it){
     const title=viewName('hot'),hint=mustHint(it);
@@ -1619,6 +1633,8 @@
     const copyLabel=copyButton.firstElementChild, copiedLabel=copyButton.lastElementChild;
     const preview=$('.prompt-preview',panel), field=$('.prompt-editor',panel), status=$('.prompt-status',panel);
     const pick=$('.prompt-cve select',panel);
+    const readableNote=mode==='fix'||mode==='defense';
+    if(readableNote)bindDefensiveEditor(field,edit);
     let statusTimer,copyVersion=0;
     entry.abort=null;
     const baseStatus=()=>{
@@ -1639,6 +1655,11 @@
       if (entry.editing) {
         field.hidden=false; preview.hidden=true;
         if (field.value!==entry.draft) field.value=entry.draft;
+        if(readableNote)sizeDefensiveEditor(field);
+      } else if(readableNote && draft) {
+        field.hidden=true; preview.hidden=false;
+        preview.setAttribute('role','presentation');
+        preview.textContent=entry.draft;
       } else {
         field.hidden=true; preview.hidden=false;
         let rows=[];
