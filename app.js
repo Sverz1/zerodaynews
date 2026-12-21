@@ -327,7 +327,7 @@
   let widthFrame;
   function changeWidth(){
     const reader=$('#reader');
-    const edge=$('.top').getBoundingClientRect().bottom;
+    const edge=$('.top').getBoundingClientRect().bottom+24;
     const anchor=scrollY>0 && $$('#list > .it').find(row=>row.getBoundingClientRect().bottom>edge);
     const top=anchor && anchor.getBoundingClientRect().top;
     const wide=reader.classList.toggle('wide');
@@ -340,7 +340,7 @@
       const delta=anchor.getBoundingClientRect().top-top;
       if(Math.abs(delta)>.5)window.scrollBy({top:delta,behavior:'instant'});
       lastY=scrollY;
-      if(!reduced.matches && performance.now()-started<310)widthFrame=requestAnimationFrame(holdPosition);
+      if(!reduced.matches && performance.now()-started<390)widthFrame=requestAnimationFrame(holdPosition);
     }
     holdPosition();
     return wide;
@@ -373,7 +373,7 @@
       <div class="tools">
         ${button('compactTimeline','CVE','id="compact-timeline" aria-haspopup="dialog" '+label(text('Cronologia CVE','CVE timeline')))}
         ${button('lang',text('EN','IT'),'id="langbtn" '+label(text('English','Italiano')))}
-        ${button('readerWidth',icon('widen')+icon('narrow'),'id="reader-width" '+on(wide)+' '+label(widthLabel(wide),widthLabel(wide)))}
+        ${button('readerWidth','<svg class="ic monitor" aria-hidden="true" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="13" rx="1.7"/><path d="M12 17v3M8 20h8"/></svg>','id="reader-width" '+on(wide)+' '+label(widthLabel(wide),widthLabel(wide)))}
         ${button('theme',icon('sun')+icon('moon'),'id="theme" '+label(theme))}
       </div>
     </header>
@@ -760,7 +760,8 @@
       `<span class="mac"><img src="assets/macchinazero.svg" width="18" height="18" alt=""></span><span class="letters" aria-hidden="true">${esc(name)}</span>`,
       'mz-link',`data-mz="${it.id}" ${label(name+' · '+text('Copia titolo e link','Copy title and link'))}`)}</span>`;
   }
-  function codeRow(code,extra=false,omitRepeatedId=false,compactScore=false,indicator='') {
+  function codeRow(code,extra=false,omitRepeatedId=false,compactScore=false,exampleStory=null) {
+    const indicator=exampleStory?reportNotice(exampleStory):'';
     const {url,severity='unknown',score:n,product}=DATA.cves[code]||{};
     const name=esc(code);
     const unrated=severity==='unknown' && n==null;
@@ -787,7 +788,8 @@
       ${verified?external(recordURL,text('Scheda '+registry,registry+' record')+' '+icon('link'),'cve-detail-reference'):''}
       </span>`;
     const officialLabel=label(code+' · '+registry,text('Apri su ','Open on ')+registry);
-    const link=extra ? external(verified?recordURL:'',name,'cve-code',officialLabel) :
+    const link=indicator ? reportNotice(exampleStory,name) :
+      extra ? external(verified?recordURL:'',name,'cve-code',officialLabel) :
       verified ? external(recordURL,name,'cve-code',`data-official-record ${officialLabel}`) :
       button('cve',name,`class="cve-code" data-key="${name}" aria-haspopup="dialog" ${tip(text('Mostra dettagli CVE','Show CVE details'))}`);
     const points=n==null?'':`<span class="score"><span class="${compactScore?'sr':'score-label'}">CVSS </span>${score(n)}</span>`;
@@ -917,17 +919,19 @@
       <thead><tr><th scope="col">CVE</th><th scope="col">${text('Progetto','Project')}</th><th scope="col">URL</th></tr></thead>
       <tbody>${rows.join('')}</tbody></table>`;
   }
-  function reportNotice(it) {
+  function reportNotice(it,codeLabel) {
     if(it.poc?.available!==true)return '';
     const n=Number.isSafeInteger(it.poc.count) && it.poc.count>0 && it.poc.count<=1000?it.poc.count:1;
     const hint=text('Mostra o nascondi esempi simulati','Show or hide simulated examples');
+    if(codeLabel)return button('examples',codeLabel,
+      `class="cve-code sample-trigger" data-size="${n}" aria-expanded="false" aria-controls="examples-${esc(it.id)}" ${label(codeLabel+' · '+hint,hint)}`);
     return button('examples',icon('filter-bolt')+'PoC ×'+n,
       `class="reported-poc" data-size="${n}" aria-expanded="false" aria-controls="examples-${esc(it.id)}" ${label('PoC ×'+n+' · '+hint,hint)}`);
   }
   function cveSummary(it) {
     const ids=unique(it.cve||[]);
-    const poc=reportNotice(it);
-    if (ids.length<2) return `<div class="codes">${ids.length?codeRow(ids[0],false,false,false,poc):poc}</div>`;
+    const examples=it.poc?.available===true?it:null;
+    if (ids.length<2) return `<div class="codes">${ids.length?codeRow(ids[0],false,false,false,examples):reportNotice(it)}</div>`;
     const levels={critical:4,high:3,medium:2,low:1};
     const metrics=code=>{
       const record=DATA.cves[code];
@@ -944,7 +948,7 @@
     const id=`cve-extra-${esc(it.id)}`;
     const more=label(text('Mostra altre CVE','Show more CVEs')+' · '+rest.length);
     return `<div class="codes cve-summary">
-      <div class="cve-head"><div class="cve-primary">${codeRow(primary,false,false,false,poc)}${button('cveOverflow','+'+rest.length,
+      <div class="cve-head"><div class="cve-primary">${codeRow(primary,false,false,false,examples)}${button('cveOverflow','+'+rest.length,
         `class="cve-more" aria-controls="${id}" aria-expanded="false" `+more)}</div></div>
       <div class="cve-drawer" id="${id}" inert><div class="cve-extra">${rest.map(c=>codeRow(c,false,false,true)).join('')}</div></div>
     </div>`;
@@ -2301,7 +2305,9 @@
         box.firstElementChild.innerHTML=sampleReferences(Number(btn.dataset.size));
       }
       box.inert=!open;
-      btn.setAttribute('aria-expanded',open);
+      for(const control of $$('[data-do=examples]',btn.closest('.it'))){
+        if(control.getAttribute('aria-controls')===box.id)control.setAttribute('aria-expanded',String(open));
+      }
     },
     readView:markCurrentView,
     seen() {
