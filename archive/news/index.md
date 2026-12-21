@@ -1,13 +1,13 @@
 # 0dayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-21T11:01:30.157403Z
-- Notizie: 1324 · selezionate: 1298 · scartate: 26
+- Snapshot: 2026-12-21T11:10:49.861759Z
+- Notizie: 1326 · selezionate: 1300 · scartate: 26
 - Notizie con PoC: 73 · link PoC archiviati: 3452
 - PoC locali: 765
 
 ## Giorni
 
-- [2026-12-21](2026-12-21.md) — 34 notizie
+- [2026-12-21](2026-12-21.md) — 36 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
 - [2026-12-18](2026-12-18.md) — 121 notizie
@@ -65,19 +65,19 @@
 
 ## Categorie
 
-- **ai** — 297 notizie
+- **ai** — 298 notizie
 - **altro** — 23 notizie
 - **analisi** — 2 notizie
 - **breach** — 253 notizie
 - **cloud** — 138 notizie
 - **crypto** — 69 notizie
-- **difesa** — 247 notizie
+- **difesa** — 248 notizie
 - **identita** — 89 notizie
 - **malware** — 450 notizie
 - **mobile** — 50 notizie
 - **network** — 127 notizie
 - **ot** — 46 notizie
-- **policy** — 100 notizie
+- **policy** — 101 notizie
 - **redteam** — 384 notizie
 - **ricerca** — 186 notizie
 - **supply** — 41 notizie
@@ -87,7 +87,7 @@
 
 ## Fonti
 
-- **agendadigitale** — 15 notizie
+- **agendadigitale** — 16 notizie
 - **amnesty** — 3 notizie
 - **bleeping_gnews** — 123 notizie
 - **bleeping_mobile** — 5 notizie
@@ -143,7 +143,7 @@
 - **unit42** — 15 notizie
 - **watchtowr** — 1 notizie
 - **welivesecurity** — 15 notizie
-- **wired** — 21 notizie
+- **wired** — 22 notizie
 - **wiz** — 57 notizie
 
 ## CVE
@@ -355,6 +355,7 @@
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | cybersecurity360 | Sistemi IoT e OT: infrastrutture critiche europee sempre più esposte a cyber attacchi |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | helpnet | Signs of sensitive data keep turning up in workplace AI prompts |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | helpnet | RedAmon: Open-source AI penetration testing |
+| [2026-12-21](2026-12-21.md) | Selezionata | difesa | agendadigitale | Perché l’Aeronautica lancia l’allarme sugli attacchi con agenti AI |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | cybersecurity360 | Penetration testing con AI: automatizzare le operazioni, non il giudizio strategico |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | helpnet | Native Instruments discloses customer data breach caused by an unrevoked credential |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | hackernews | Multiple Bangladeshi banks suspend digital services to address cyberattack risks |
@@ -374,6 +375,7 @@
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | cybersecurity360 | Cyber Solidarity Act, la risposta agli attacchi informatici diventa una responsabilità condivisa |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | cybersecurity360 | Crittografia post quantica, perché le banche non possono più aspettare |
 | [2026-12-21](2026-12-21.md) | Selezionata | identita | bleeping_gnews | Critical Keycloak flaw reportedly exploited to hijack accounts |
+| [2026-12-21](2026-12-21.md) | Selezionata | policy | wired | Credit Card Skimmer Attacks on Ecommerce Are Back in a Big Way |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | agendadigitale | Conservazione dei documenti HR: il nodo dei dati particolari |
 | [2026-12-21](2026-12-21.md) | Selezionata | policy | securityweek_gnews | Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations |
 | [2026-12-21](2026-12-21.md) | Selezionata | policy | hackernews | Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography |
