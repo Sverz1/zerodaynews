@@ -170,6 +170,9 @@
     if (location.protocol!=='file:' && location.search!=='?'+params) history[mode](null,'','?'+params);
   }
   function change(values,mode) {
+    // Category changes update results in place. Keep the viewport and previously loaded pages.
+    const keepPlace=Object.hasOwn(values,'cat');
+    const before=keepPlace?window.scrollY:0;
     params.delete('item');
     params.delete('mine');
     for (const [k,v] of Object.entries(values)) {
@@ -177,10 +180,10 @@
     }
     if (enabled('unread')) params.delete('read');
     if (enabled('pref')) params.delete('hot');
-    limit=PAGE;
+    if(!keepPlace)limit=PAGE;
     sync(mode);
     render();
-    window.scrollTo(0,0);
+    if(window.scrollY!==before)window.scrollTo({top:before,behavior:'instant'});
   }
   function index(data) {
     DATA=data;
@@ -1891,10 +1894,15 @@
     facet({key,value,btn,el}) {
       const badge=btn?.classList.contains('category-toggle');
       const storyId=badge&&el?.id;
+      const before=badge?btn.getBoundingClientRect().top:null;
       toggleFacet(key,value);
       if (!badge) return;
       const story=storyId?document.getElementById(storyId):null;
       const same=story?.querySelector('.category-toggle');
+      if (same) {
+        const shift=same.getBoundingClientRect().top-before;
+        if(Math.abs(shift)>1)window.scrollBy({top:shift,behavior:'instant'});
+      }
       const choice=$$('#aside .cats .choice').find(node=>node.dataset.value===value &&
         node.getClientRects().length);
       // The clicked story can disappear when its category is deselected.

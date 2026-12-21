@@ -6,7 +6,7 @@ Per un intervento autorizzato, confronta prima la vista interessata con queste r
 
 ## Griglia e densità
 
-- Testata fissa durante lo scorrimento. Marchio a sinistra, ricerca allineata al feed, lingua e tema a destra. Centra sotto la ricerca “Updated at …” o “Aggiornato alle …” con una piccola icona di aggiornamento. Usa l’ora locale della generazione effettiva dei dati. Il clic su testo o icona ricarica il feed senza aprire pannelli e mantiene filtri, preferiti, stato di lettura e impostazioni. Riserva 36 px ai filtri attivi solo quando presenti.
+- Testata fissa durante lo scorrimento. Marchio a sinistra, ricerca allineata al feed, lingua e tema a destra. Centra sotto la ricerca “Updated at …” o “Aggiornato alle …” con una piccola icona di aggiornamento. Usa l’ora locale della generazione effettiva dei dati. Il clic su testo o icona ricarica il feed senza aprire pannelli e mantiene filtri, preferiti, stato di lettura e impostazioni. Riserva sempre la riga dei filtri attivi sotto la ricerca, 36 px con mouse e 44 px su touch. Alla selezione e deselezione di una categoria anima soltanto il contenuto, mantieni fermi testata e comandi e conserva lo scorrimento dove i risultati lo consentono.
 - Da 1221 px, filtri a sinistra, lettura al centro e timeline a destra. Contenitore centrato fino a 1590 px. Riga di lettura fino a 704 px, con colonna dell’ora larga `clamp(52px, 4.12vw, 60px)` e testo nello spazio restante.
 - Fino a 1220 px, il comando CVE in testata dà accesso alla cronologia. Fino a 920 px, ricerca su seconda riga e filtri in un pannello. Fino a 650 px, riserva 48 px all’ora, sposta la categoria in alto a destra e lascia spazio al preferito a destra anche quando i metadati passano su più righe.
 - Separa le notizie con un filetto da 1 px. Lascia 4 px sopra la barra, 3 px fra titolo e sintesi, 4 px prima dei metadati e 10 px in fondo, ridotti a 9 px su mobile. Riduci i vuoti prima di comprimere testo e aree cliccabili.
@@ -39,7 +39,7 @@ Usa lo stesso gruppo in tutte e tre le viste, per notizie ordinarie e bollettini
 
 ## Tipografia e temi
 
-Inter 400 con interlinea 1,5. Titoli di peso 540, interlinea 1,35 e dimensione `clamp(1.125rem, 1.34vw, 1.25rem)`. Sintesi da 1 rem. Fino a 650 px usa rispettivamente 1,1 e 0,95 rem. Divisore da 1,04 rem, peso 600. Data breve da 0,75 rem e ora da 0,875 rem con cifre tabulari. IBM Plex Mono per le CVE. Barra laterale in carattere di sistema, voci da 14 px e conteggi da 12 px.
+Inter 400 con interlinea 1,5. Titoli di peso 540, interlinea 1,35 e dimensione `clamp(1.125rem, 1.34vw, 1.25rem)`. Sintesi da 1 rem. Fino a 650 px usa rispettivamente 1,1 e 0,95 rem. Divisore da 1,04 rem, peso 600. Data breve da 0,75 rem e ora da 0,875 rem con cifre tabulari. IBM Plex Mono per le CVE. Barra laterale in carattere di sistema, interlinea 1,5 e spaziatura normale. Categorie, Periodo e Genere condividono titoli da 12 px di peso 600, opzioni da 14 px di peso 400, conteggi e comandi di azzeramento da 12 px di peso 400.
 
 | Ruolo | Scuro | Chiaro |
 | --- | --- | --- |
