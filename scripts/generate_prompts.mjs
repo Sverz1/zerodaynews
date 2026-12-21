@@ -91,25 +91,41 @@ function modesFor(item, codes) {
 async function main() {
   if (!API_KEY) throw new Error('OPENROUTER_API_KEY is required (repository secret OPENROUTERAPI)');
   fs.mkdirSync(OUT_DIR, { recursive: true });
-  const items = (DATA.items || []).filter(it => (it.cve?.length || it.poc?.available));
+  const modeOrder = ['red', 'purple', 'fix', 'defense', 'identifyBreach', 'recovery'];
+  const langOrder = ['en', 'it'];
+  const items = (DATA.items || []).filter(it => (it.cve?.length || it.poc?.available))
+    .slice().sort((a, b) => (b.added || 0) - (a.added || 0));
+  const priority = (process.env.PROMPT_PRIORITY_IDS || '').split(',').map(x => x.trim()).filter(Boolean);
+  const priorityRank = id => priority.includes(id) ? priority.indexOf(id) : 10000;
+  items.sort((a, b) => priorityRank(a.id) - priorityRank(b.id) || (b.added || 0) - (a.added || 0));
   const tasks = [];
   for (const item of items) {
     const codes = codesFor(item);
     const codeList = codes.length ? codes : [''];
-    for (const mode of modesFor(item, codes)) {
-      for (const code of codeList) {
-        for (const lang of LANGS) tasks.push({ item, mode, code, lang });
+    const modes = modesFor(item, codes).sort((a, b) => modeOrder.indexOf(a) - modeOrder.indexOf(b));
+    for (const mode of modes) {
+      for (const lang of LANGS.slice().sort((a, b) => langOrder.indexOf(a) - langOrder.indexOf(b))) {
+        for (const code of codeList) tasks.push({ item, mode, code, lang });
       }
     }
   }
   const limited = LIMIT > 0 ? tasks.slice(0, LIMIT) : tasks;
   const caches = new Map();
+  const writtenIds = new Set(fs.readdirSync(OUT_DIR).filter(name => /^[a-f0-9]{8}\.json$/.test(name)).map(name => name.replace(/\.json$/, '')));
+  const writeIndex = () => {
+    const ids = {};
+    for (const id of [...writtenIds].sort()) ids[id] = 1;
+    fs.writeFileSync(INDEX_FILE, 'window.OBS_PROMPT_ITEMS = ' + JSON.stringify(ids) + ';\n');
+  };
   const loadCache = item => {
     if (!caches.has(item.id)) caches.set(item.id, readItemCache(item.id));
     return caches.get(item.id);
   };
-  const pending = [];
-  const modified = new Set();
+  const persist = id => {
+    const file = path.join(OUT_DIR, id + '.json');
+    fs.writeFileSync(file, JSON.stringify(caches.get(id)) + '\n');
+    if (!writtenIds.has(id)) { writtenIds.add(id); writeIndex(); }
+  };
   let done = 0, generated = 0, failed = 0;
   let cursor = 0;
   async function worker() {
@@ -123,7 +139,7 @@ async function main() {
       try {
         const entry = await requestPrompt(task.mode, task.lang, task.item, task.code);
         cache[key] = entry;
-        modified.add(task.item.id);
+        persist(task.item.id);
         generated++;
       } catch (error) {
         failed++;
@@ -135,14 +151,7 @@ async function main() {
     }
   }
   await Promise.all(Array.from({ length: Math.min(CONCURRENCY, limited.length || 1) }, worker));
-  for (const id of modified) {
-    const file = path.join(OUT_DIR, id + '.json');
-    fs.writeFileSync(file, JSON.stringify(caches.get(id)) + '\n');
-  }
-  const files = fs.readdirSync(OUT_DIR).filter(name => /^[a-f0-9]{8}\.json$/.test(name));
-  const ids = {};
-  for (const name of files.sort()) ids[name.replace(/\.json$/, '')] = 1;
-  fs.writeFileSync(INDEX_FILE, 'window.OBS_PROMPT_ITEMS = ' + JSON.stringify(ids) + ';\n');
-  console.log(`Done: ${generated} generated, ${failed} failed, ${files.length} cached items`);
+  writeIndex();
+  console.log(`Done: ${generated} generated, ${failed} failed, ${writtenIds.size} cached items`);
 }
 main().catch(error => { console.error(error?.message || error); process.exit(1); });
