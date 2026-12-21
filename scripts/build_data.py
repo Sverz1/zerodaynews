@@ -601,6 +601,66 @@ def parse_date(s):
             pass
     return None
 
+# Feed descriptions from mailing lists often start with the entire mail header.
+# Keep the signed public byline. Never reuse the message body as an article lead.
+_LIST_HEADER = re.compile(
+    r"^Posted by (.{1,100}?) on (?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]* \d{1,2}\b",
+    re.I,
+)
+_LISTS = {"osssec": "oss-sec", "fulldisclosure": "Full Disclosure"}
+_LIST_LEADS = {
+    "e6e56b02": (
+        "Nelle vecchie versioni di Cache::FileCache per Perl, un utente locale poteva ottenere i permessi del servizio che gestisce la cache.",
+        "In older versions of the Perl module Cache::FileCache, a local user could gain the permissions of the service managing the cache.",
+    ),
+    "9ec827cc": ("Samba ha pubblicato aggiornamenti di sicurezza per tre serie del software.",
+                 "Samba has published security updates for three release lines."),
+    "cc6c3d50": ("Un aggiornamento di Apache Traffic Server corregge più problemi di sicurezza.",
+                 "An Apache Traffic Server update addresses several security issues."),
+    "917b4ff8": ("La versione 13.0.9 del servizio di messaggistica Prosody contiene correzioni di sicurezza.",
+                 "The Prosody messaging service has released version 13.0.9 with security fixes."),
+    "edb763ea": ("È disponibile la versione 1.22.5 del software di autenticazione Kerberos.",
+                 "Version 1.22.5 of the Kerberos authentication software is now available."),
+    "58476da5": ("Il bollettino riguarda due edizioni del motore web, WebKitGTK e WPE WebKit.",
+                 "The bulletin covers two editions of the browser engine, WebKitGTK and WPE WebKit."),
+    "e31bff68": ("La segnalazione riguarda le versioni di Template Toolkit per Perl precedenti alla 3.107.",
+                 "The report covers releases of the Perl Template Toolkit before version 3.107."),
+}
+
+
+def edit_mailing_list_leads(data):
+    for item in data["items"]:
+        publication = _LISTS.get(item["source"])
+        if not publication:
+            continue
+        lead = item.get("why_en") or item.get("why") or ""
+        if not re.match(r"^Posted by\b", lead, re.I):
+            continue
+        match = _LIST_HEADER.match(lead)
+        name = match[1].strip() if match else ""
+        if not re.fullmatch(r"[\w .’'(),-]{1,70}", name) or re.search(r"\b(?:at|dot)\b|@|\w\.\w{2,}", name, re.I):
+            name = ""
+        if name:
+            item["byline"] = name
+        title = item["title"]
+        about = next((p for p in ("Golang", "Node.js", "Apache Pinot", "Apache Druid", "Apache Camel", "Net::SSLeay",
+                                   "MediaTek", "Vim", "ProcessWire", "MySQL", "unixODBC", "Apple", "Windows")
+                      if re.search(r"\b" + re.escape(p) + r"\b", title, re.I)), "")
+        it, en = _LIST_LEADS.get(item["id"], ("", ""))
+        if not it:
+            if title.lower().startswith("re:"):
+                it, en = "La discussione prosegue", "The discussion continues"
+            elif re.search(r"\badvisor(?:y|ies)\b|APPLE-SA-", title, re.I):
+                it, en = "È stato pubblicato un bollettino di sicurezza", "A security bulletin has been published"
+            else:
+                it, en = "La lista ha ricevuto una segnalazione di sicurezza", "The list received a security report"
+            it += (f" su {about}" if about else "") + "."
+            en += (f" about {about}" if about else "") + "."
+        item["why"] = it + (f" Segnalazione di {name} su {publication}." if name else f" Lo riferisce {publication}.")
+        item["why_en"] = en + (f" Reported by {name} on {publication}." if name else f" Reported on {publication}.")
+
+
+
 def clean_summary(s):
     s = re.sub(r"<[^>]+>", " ", s or "")
     s = html.unescape(s)
@@ -1543,6 +1603,7 @@ def build(cache_dir=None, skip_poc=False):
         "cves": cve_map,
         "items": items_out,
     }
+    edit_mailing_list_leads(data)
     data = strip_dashes_deep(data)
     for it in data["items"]:
         assert it["cat"] in used_cats, (it["cat"], it["title"])
