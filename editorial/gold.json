@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "description": "Small manual gold set for editorial zero-shot validation. Labels describe editorial use for 0DayNews, not model output.",
+  "items": [
+    {"id": "e7394ed2", "use": "noise", "low_signal": true, "note": "business leadership interview, not security news"},
+    {"id": "1215d2d0", "use": "promotional", "low_signal": true, "note": "VPN affiliate shopping promo"},
+    {"id": "b39be126", "use": "noise", "low_signal": true, "note": "security vendor M&A valuation"},
+    {"id": "8a71aeb3", "use": "noise", "low_signal": true, "note": "funding round / valuation"},
+    {"id": "43f9b725", "use": "noise", "low_signal": true, "note": "unrelated crime story"},
+    {"id": "b022aa7a", "use": "noise", "low_signal": true, "note": "gaming performance post"},
+    {"id": "bf75c717", "use": "promotional", "low_signal": true, "note": "lifetime software deal"},
+    {"id": "877f17e9", "use": "promotional", "low_signal": true, "note": "vendor product launch"},
+    {"id": "17ceee96", "use": "promotional", "low_signal": true, "note": "VPN promo code"},
+    {"id": "668ee88b", "use": "promotional", "low_signal": true, "note": "vendor analyst report marketing"},
+    {"id": "289c19b2", "use": "promotional", "low_signal": true, "note": "vendor product marketing"},
+    {"id": "db6c3b07", "use": "promotional", "low_signal": true, "note": "vendor awards promotion"},
+    {"id": "c905f782", "use": "context", "low_signal": false, "note": "crime/context around hackers"},
+    {"id": "8d6f0440", "use": "context", "low_signal": false, "note": "executive/policy context"},
+    {"id": "21a08225", "use": "context", "low_signal": false, "note": "SOC/AI analysis"},
+    {"id": "741cf856", "use": "context", "low_signal": false, "note": "AI privacy analysis"},
+    {"id": "27de8ed1", "use": "context", "low_signal": false, "note": "cybersecurity editorial"},
+    {"id": "1ecfacfa", "use": "context", "low_signal": false, "note": "tooling analysis/listicle"},
+    {"id": "9ea2d2eb", "use": "actionable", "low_signal": false, "note": "data breach affecting millions"},
+    {"id": "85350ee3", "use": "actionable", "low_signal": false, "note": "active malware campaign"},
+    {"id": "99808192", "use": "actionable", "low_signal": false, "note": "data breach KYC exposure"},
+    {"id": "bd9e3e51", "use": "actionable", "low_signal": false, "note": "malicious apps stealing sessions"},
+    {"id": "f2641e84", "use": "actionable", "low_signal": false, "note": "incident involving SharePoint downloads"},
+    {"id": "a5d14af0", "use": "actionable", "low_signal": false, "note": "payment card skimmer in POS"},
+    {"id": "132c2b62", "use": "actionable", "low_signal": false, "note": "AI agents targeting organizations"},
+    {"id": "6c60b8ce", "use": "actionable", "low_signal": false, "note": "telecom disruption incident"}
+  ]
+}

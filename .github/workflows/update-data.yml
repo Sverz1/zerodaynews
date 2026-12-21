@@ -15,7 +15,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 18
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -43,15 +43,28 @@ jobs:
       - name: Archive PoCs and generate indexed Markdown
         run: python3 -B scripts/archive_pocs.py
 
-      - name: Commit data.js and archive when changed
+      - name: Audit sources and evaluate editorial classifier
+        run: |
+          python3 -B scripts/source_audit.py
+          python3 -B scripts/evaluate_editorial.py
+
+      - name: Commit generated data when changed
         shell: bash
         run: |
-          if [ -z "$(git status --porcelain data.js archive editorial)" ]; then
+          if [ -z "$(git status --porcelain data.js archive editorial config/sources_audit.json)" ]; then
             echo "No changes"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data.js archive editorial
-          git commit -m "Refresh news snapshot and archive"
-          git push
+          git add data.js archive editorial config/sources_audit.json
+          git commit -m "Refresh news snapshot, archive and editorial reports"
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin main
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            sleep 5
+          done
+          echo "Unable to push generated data" >&2
+          exit 1

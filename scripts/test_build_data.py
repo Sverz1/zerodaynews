@@ -126,6 +126,23 @@ class LinkTests(unittest.TestCase):
         self.assertEqual(items[0]["poc"], {"available": False})
 
 
+class StoryTests(unittest.TestCase):
+    def test_auto_story_clustering(self):
+        items = [
+            {"id": "a", "source": "thn", "added": 3, "date": "2026-12-21", "cve": ["CVE-2026-1111"],
+             "editorial": {"story_subject": "example breach"}, "scartata": False},
+            {"id": "b", "source": "helpnet", "added": 2, "date": "2026-12-20", "cve": ["CVE-2026-1111"],
+             "editorial": {"story_subject": "example breach"}, "scartata": False},
+            {"id": "c", "source": "wired", "added": 1, "date": "2026-12-20", "cve": ["CVE-2026-2222"],
+             "editorial": {"story_subject": "other issue"}, "scartata": False},
+            {"id": "d", "source": "wired", "added": 0, "date": "2026-12-20", "cve": ["CVE-2026-2222"],
+             "editorial": {"story_subject": "other issue"}, "scartata": False},
+        ]
+        stories = build.auto_cluster_stories(items, {})
+        self.assertEqual(len(stories), 2)
+        self.assertEqual({tuple(s["items"]) for s in stories}, {("a", "b"), ("c", "d")})
+        self.assertTrue(all(it.get("story") for it in items))
+
 class EditorialCoverageTests(unittest.TestCase):
     def test_kev_batch_and_editorial_archive(self):
         today = build.NOW.date()

@@ -2265,3 +2265,5 @@ h1 .brand:hover { text-decoration:none; color:var(--ink) }
   #aside .quick-options button[aria-pressed=true], #aside .period-calendar button[aria-pressed=true],
   #aside .choice[aria-pressed=true] { outline:2px solid Highlight; outline-offset:-3px }
 }
+
+.editorial-basis { display:block; margin-top:10px; color:var(--meta); font-size:.78rem; line-height:1.4; }

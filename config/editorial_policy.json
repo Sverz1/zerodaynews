@@ -10,7 +10,15 @@
     "timeout_seconds": 60,
     "cache_file": "editorial/cache.json",
     "max_tokens": 3200,
-    "temperature": 0
+    "temperature": 0,
+    "cache_ttl_days": 45,
+    "max_items_per_run": 300,
+    "budget": {
+      "currency": "USD",
+      "daily": 0.25,
+      "monthly": 2.0,
+      "usage_file": "editorial/usage.json"
+    }
   },
   "selection": {
     "discard": {

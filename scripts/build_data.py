@@ -148,362 +148,53 @@ GENRES = [
 ]
 
 # --- Testi scartati o a basso segnale -------------------------------------
-JUNK_RX = re.compile(
-    r"All posts tagged|^Ask HN|^Show HN|Product showcase|Webinar|Summit|Recap:|ThreatsDay|"
-    r"Cyber Threat Trends|Predictions for|sconto|promozione|migliori carte|Ericsson|"
-    r"Hacker Conversations|Raises \$|Bags \$|Acquisition is an attack surface|"
-    r"Podcast|Stormcast|LABScon26|availability report|Copilot Fusion|evals to make GitHub|"
-    r"Creative coding|algoraves|RIPE Atlas|flying toaster|Radar Year in Review|crawling goes to waste|"
-    r"Freedom on the Net|consent-aware real user|Backup is now a security control|"
-    r"Mobile Apps Are on the Front Line|Citizen Developer Security|Your CI/CD Pipeline Has Production Access|"
-    r"carte prepagate|TotalVPN|Vibecoding comes|Rebuild the planet|Security through obscurity|"
-    r"Downing Street|Hargreaves|AJ Bell|Gumtree|Hostile AI agents are like|"
-    r"Who Knew DNA|Sharing Isn't Caring|Russian spies targeting Signal|AI-powered cyberattacks can be disrupted|"
-    r"FL Studio|glucose monitor|Glucose Monitor|insurance sector|Insurance Sector|"
-    r"Gemini Titanium e la corsa|Infrastrutture critiche e sicurezza nazionale|"
-    r"Cyber security e AI: perché|Crittografia post-quantum, l’AI anticipa|"
-    r"data-grabbing grinches|Sainsbury|British Leader Says|Australia Post Data|Germany sends Android|"
-    r"^{.*}$",
-    re.I,
-)
-SCARTATA_RX = re.compile(
-    r"Stormcast|LABScon26|Replay|Year in Review|What We Missed|Webinar|Summit|Funding|Raises \$|"
-    r"Bags \$|Hacker Conversations|Product showcase|Copilot|evals|availability report|Creative coding|"
-    r"algoraves|Predictions|Trends|Recap:|ThreatsDay|Privacy Policy|Update on|Bug Bounty program|"
-    r"12 years of|Why Cloudflare supports|consent-aware|Open-sourcing|"
-    r"Freedom on the Net|Backup is now|How to use|Security through obscurity|M&A due diligence|"
-    r"manual procedures|Some RIPE|Ask HN|Omri Hurwitz|Harness automates|Ironscales Agentic|"
-    r"TotalVPN|sconto|promozione|migliori carte|ISC Stormcast|"
-    r"MedCom|Avant Data|Latitude\.sh|Apple Patches December|Germany sends|"
-    r"Redsys|Ryanair|Kryptos Logic'Ties|Kryptos Logic as Supplier|Silicon|"
-    r"Building for the next era|Libre|"
-    r"Imagine a social network|reach for|Vulnerability Exploited in Chrome Among|"
-    r"Microsoft: Users may need to reinstall|Microsoft fixes Windows Hello|"
-    r"Microsoft warns of freezes|Microsoft pushes emergency hotpatch|Microsoft says December security updates|"
-    r"The Real Challenge Isn't the Deadline|Medical Imaging Giant RadNet|"
-    r"Microsoft: Windows Server 2016 reaches|Backup is now|"
-    r"Cyber Resilience|Doppel Hits|"
-    r"Defrost and Disrupt|Sintesi riepilogativa",
-    re.I,
-)
-RELEVANCE_RX = re.compile(
-    r"security|secure|vulnerab|malware|ransom|breach|leak|hack|cyber|exploit|zero.day|0.day|"
-    r"phish|spyware|attack|threat|cve-|patch|flaw|privacy|encrypt|crypto|credential|password|"
-    r"botnet|trojan|wiper|advisory|identity|oauth|authentication|fraud|extort|firewall|incident|"
-    r"bug bounty|sandbox|token|auth\b|ddos|supply chain|passkey|mfa|2fa|vpn|rootkit|backdoor|"
-    r"iot|ics|scada|plc|infosec|soc\b|penetration|red team|blue team|forensic|"
-    r"data breach|customer data|personal data|stolen|adversar|evasion|hardening|"
-    r"session hijack|keylog|smishing|vishing|deepfake|disinformation|sanction|regulation|"
-    r"vulnerabilit|exposure|cyberattack|cyberattack|incident response|"
-    r"announce|announcement|disclosure|security update|release|zero-day|0day|0-day",
-    re.I,
-)
 
 # --- Storie (notizie correlate) -------------------------------------------
-STORIES = [
-    ("iis-nemesiis", "Campagna IIS/ASP.NET: NemesIIS, IIS2Bleed e worm auto-propagante",
-     r"nemesiis|iis2bleed|asp\.net|iis.*(zero-day|worm|flaw|server|exploit)|artex|"
-     r"hackers breach u\.s\. justice|justice department.*(alert|hack|cyberattack)|"
-     r"cyber command|trend micro discloses|etherscan|github accounts hijacked|"
-     r"julia programming language|emergency (patch|hotpatch) for.*iis|"
-     r"hackers exploit.*fortinet|attacks on unpatched microsoft iis|"
-     r"microsoft iis internals|microsoft.*iis.*(rce|rce flaw|0-day)|"
-     r"feds take legacy|doj.*ai|cyberattack wave hits us insurers"),
-    ("fortinet", "Fortinet FortiWeb e FortiManager sotto attacco",
-     r"fortiweb|fortimanager|fortigate|fortinet authentication bypass|active attack.*fortinet|"
-     r"fortinet.*(flaw|vulnerability|patch)"),
-    ("cisco", "Cisco ASA/FTD e Secure Email Gateway: RCE critiche sfruttate",
-     r"cisco.*(firewall|asa|ftd|vpn|secure email|email gateway|rce)"),
-    ("vcenter", "VMware vCenter: bypass di autenticazione e attacchi ransomware",
-     r"vmware|vcenter"),
-    ("sap", "SAP NetWeaver: exploit di severità massima",
-     r"sap netweaver"),
-    ("m365", "Microsoft 365: SoftSeal e spoofing di oltre 100 brand",
-     r"softseal|100\+ brands|microsoft 365 flaw"),
-    ("oracle", "Oracle: Oracle24Shell e il maxi aggiornamento di dicembre",
-     r"oracle24shell|24-year-old oracle|24-year old oracle|oracle.*(database|797|patches)"),
-    ("php", "PHP: aggiornamenti critici in mod_php e Apache",
-     r"php (patches|security updates|fixes)|critical php|php admins|php shell escaping|"
-     r"php patches 5|php fixes two|php security updates"),
-    ("nodejs", "Node.js 26: RCE critica in JSON.parse",
-     r"node\.js 26|json\.parse"),
-    ("akira", "Operazione Dystopia: smantellata l'infrastruttura di Akira",
-     r"akira ransomware|akira crackdown|akira ransomware disrupted|akira takedown|police seize.*akira|"
-     r"cops seize.*akira"),
-    ("randreaper", "RandReaper: wiper UEFI contro Israele",
-     r"randreaper|rusty boots|uefi wiper|uefi malware|destructive uefi"),
-    ("predator", "Predator e Candiru: zero-day, spyware e AI",
-     r"predator|candiru|kryptos logic|wechat|zero-click"),
-    ("redis", "Redis: compromissione dei sistemi di sviluppo e delle chiavi di firma",
-     r"redis"),
-    ("1password", "1Password: i dati esposti dall'autofill",
-     r"1password"),
-    ("booking", "Booking.com: breach di un fornitore e dati di verifica identità",
-     r"booking\.com"),
-    ("bugs", "Ondata di vulnerabilità critiche: patch e sfruttamento attivo",
-     r"drupal|onlyoffice|fastcore|orjson|vite|ledger|mitel|ivanti|palo alto|f5 |big-ip|"
-     r"citrix netscaler|barracuda|dirty wrap|linux kernel|exiftool|"
-     r"redis engineers|hashicorp|terraform|lattic|dirty|juniper|"
-     r"chrome, firefox|python|winrar|7-zip|auth-bypass|authentication bypass|"
-     r"browser.*zero|chrome.*zero"),
-    ("ai-attacks", "AI e cybersecurity: attacchi agentici e nuovi modelli",
-     r"ai-generated|ai-powered|ai attack tools|ai agents|agentic|ai-driven|llm|"
-     r"gemini titanium|zero-day hunting ai|openai|anthropic|cryptanalysis|bitcoin and ethereum"),
-]
-STORY_MAX = 6
-FORCED_TITLES = [
-    r"^Testing ubiquitous binary formats",
-    r"^VirtualBox Process Hardening",
-    r"^What damage can you do with response header injection",
-    r"^Pwned as intended",
-    r"^DOM Invader v3",
-    r"^Racing past HTTPS-First",
-    r"^HyperText Mischief Language",
-    r"^Unpatched critical vulnerabilities in orjson",
-    r"^A patching playbook built from 500",
-    r"^After Binance, check what your signing",
-    r"^The cryptography behind electronic voting",
-    r"^Update on the May 2026 GitHub security incident",
-    r"^Open-sourcing the new security-audit skill",
-    r"^Defrost and Disrupt",
-    r"^Probing for AI Tooling",
-    r"^Multiple Stages Phishing",
-    r"^ArtexPot",
-    r"^Secure your repository in two minutes",
-    r"^IBM Resets PQC Timeline",
-    r"^Google opens its new zero-day hunting AI",
-]
-FORCED_RX = re.compile("|".join(FORCED_TITLES), re.I)
-STORY_PRIORITY = ["theregister", "thn", "unit42", "bleeping_gnews", "securityweek_gnews",
-                  "darkreading", "record", "cyberscoop", "cisa", "certagid", "cybersecurity360",
-                  "krebsonsecurity", "helpnet", "cloudflareblog", "githubsecurity", "sansisc",
-                  "projectzero", "trailofbits", "portswiggerresearch", "watchtowr",
-                  "exploitdb", "fulldisclosure", "osssec", "projectdiscovery", "offsec",
-                  "hackthebox", "metasploit", "sentinellabs",
-                  "thedfirreport", "hackernews", "securityaffairs", "infosecuritymag",
-                  "wired", "hackread", "thecyberexpress", "welivesecurity", "securelist",
-                  "malwarebytes", "agendadigitale", "talos", "google_online_security",
-                  "microsoft_security", "cisanews", "rapid7"]
 
-SOURCE_CAPS = {
-    "thn": 16, "theregister": 13, "darkreading": 11, "bleeping_gnews": 24,
-    "securityweek_gnews": 10, "helpnet": 5, "cyberscoop": 6, "record": 6,
-    "krebsonsecurity": 4, "cybersecurity360": 5, "certagid": 4, "cisa": 8,
-    "portswiggerresearch": 5, "projectzero": 2, "trailofbits": 4, "unit42": 5,
-    "sentinellabs": 2, "thedfirreport": 3, "sansisc": 2, "githubsecurity": 2,
-    "cloudflareblog": 4, "hackernews": 2,
-    "securityaffairs": 3, "hackread": 2, "wired": 3, "infosecuritymag": 4,
-    "thecyberexpress": 2, "welivesecurity": 3, "securelist": 3, "malwarebytes": 3,
-    "agendadigitale": 2, "talos": 3, "google_online_security": 3,
-    "microsoft_security": 2, "cisanews": 2, "rapid7": 2,
-}
-MAX_TOTAL = 165
 ARCHIVE_DAYS = 64
 
-HOT_PATTERNS = [
-    r"^Critical Node\.js 26 JSON\.parse",
-    r"^Booking\.com warns of third-party breach",
-    r"^1Password autofill leaked",
-    r"^24-Year-Old Oracle24Shell Database Flaw Lets Attackers",
-    r"^Microsoft Flags In-the-Wild Exploitation of IIS2Bleed",
-    r"^NemesIIS: Critical Unauthenticated",
-    r"^PHP Patches 5 Critical Flaws",
-    r"^Microsoft Patches 1,300\+",
-    r"^Keycloak authentication bypass",
-    r"^Cisco Discloses Actively Exploited CVSS 10\.0",
-    r"^Hackers Exploit Critical FortiWeb Flaw",
-    r"^Drupal Warns of Actively Exploited",
-    r"^Critical VMware vCenter auth-bypass bug",
-    r"^Akira ransomware disrupted in global takedown",
-    r"^RandReaper UEFI Wiper Targets",
-    r"^Google Agrees to Record \$1 Billion",
-    r"^New TurnTag ICS malware",
-    r"^Redis suffers security breach",
-    r"^GitHub Confirms Customer Data Stolen",
-    r"^Candiru-Linked WeChat Exploit",
-    r"^Hackers Breach U\.S\. Justice Department Emergency Alert",
-]
+# --- Legacy editorial overrides (migrated to config) -------------------------
+_LEGACY_FILE = os.path.join(ROOT, "config", "editorial_legacy.json")
+with open(_LEGACY_FILE, encoding="utf-8") as _legacy_f:
+    LEGACY = json.load(_legacy_f)
+
+
+def _legacy_rx(name):
+    entry = LEGACY["regex"][name]
+    return re.compile(entry["pattern"], int(entry.get("flags", 0)))
+
+
+JUNK_RX = _legacy_rx("JUNK_RX")
+SCARTATA_RX = _legacy_rx("SCARTATA_RX")
+RELEVANCE_RX = _legacy_rx("RELEVANCE_RX")
+FORCED_TITLES = list(LEGACY.get("forced_titles", []))
+FORCED_RX = re.compile("|".join(FORCED_TITLES), re.I)
+STORY_PRIORITY = list(LEGACY.get("story_priority", []))
+STORY_MAX = int(LEGACY.get("story_max", 6))
+HEADLINES_IT = {k: v for k, v in LEGACY.get("headlines_it", {}).items()}
+CURATED = dict(LEGACY.get("curated", {}))
+CURATED_EN = dict(LEGACY.get("curated_en", {}))
+NOTES = dict(LEGACY.get("notes", {}))
+NOTES_EN = dict(LEGACY.get("notes_en", {}))
+VENDOR_RULES = [tuple(x) for x in LEGACY.get("vendor_rules", [])]
+VENDOR_RX = [(vid, name, color, mono, re.compile(rx, re.I)) for vid, name, color, mono, rx in VENDOR_RULES]
+_LIST_LEADS = {k: tuple(v) for k, v in LEGACY.get("list_leads", {}).items()}
+_SOURCES_FILE = os.path.join(ROOT, "config", "sources.json")
+with open(_SOURCES_FILE, encoding="utf-8") as _sources_f:
+    SOURCE_CONFIG = json.load(_sources_f).get("sources", {})
+_OVERRIDES_FILE = os.path.join(ROOT, "config", "editorial_overrides.json")
+with open(_OVERRIDES_FILE, encoding="utf-8") as _overrides_f:
+    EDITORIAL_OVERRIDES = json.load(_overrides_f)
+
 
 # Titoli brevi per la lettura in italiano. Il titolo della fonte resta in title.
-HEADLINES_IT = {
-    r"^Hackers Exploit Critical FortiWeb Flaw to Plant": "FortiWeb, le backdoor resistono alla patch",
-    r"^Cisco Discloses Actively Exploited CVSS 10": "Cisco ASA e FTD, sotto attacco le VPN dei firewall",
-    r"^Critical Node\.js 26 JSON\.parse": "Node.js 26, falla critica in JSON.parse()",
-    r"^Hackers Breach U\.S\. Justice Department Emergency": "USA, violato il sistema di allerta del Dipartimento di Giustizia",
-}
 
-CURATED = {
-    "Critical Node.js 26 JSON.parse Flaw": "Le applicazioni che elaborano dati esterni rischiano l’esecuzione di codice da remoto. Controlla la versione di Node.js sulle API esposte e applica il fix.",
-    "Booking.com warns of third-party breach": "Booking.com avvisa di una violazione presso un fornitore terzo che ha esposto dati di verifica dell'identità (documenti e selfie). È l'ennesimo caso di rischio concentrato sulla filiera dei fornitori: attenzione a phishing mirato nei prossimi giorni.",
-    "1Password autofill leaked": "Il meccanismo di autofill di 1Password avrebbe esposto nome, email e numeri parziali di carta ai siti visitati. Il dato è limitato, ma mostra quanto sia delicato il confine tra gestore di password e pagina web.",
-    "Oracle24Shell|24-Year-Old Oracle|24-year-old Oracle": "Oracle24Shell è una vulnerabilità rimasta nascosta per 24 anni che consente di eseguire comandi sul server senza credenziali. NHS England segnala sfruttamento attivo: patchare Oracle Database non è più rinviabile.",
-    "Hackers Breach U.S. Justice Department Emergency Alert System": "Il Dipartimento conferma l’accesso al sistema di emergenza. Alcuni ricercatori collegano l’attacco alla campagna ARTEX/NemesIIS.",
-    "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed": "Microsoft conferma lo sfruttamento attivo di IIS2Bleed, la falla in HTTP.sys che può esporre le chiavi ASP.NET e portare a RCE. La priorità è patchare i server IIS esposti e ruotare le machine key.",
-    "Vulnerabilità IIS2Bleed sotto attacco": "Microsoft conferma lo sfruttamento di IIS2Bleed, la falla di Windows HTTP.sys che può esporre le chiavi dei server Windows. Insieme a NemesIIS forma una delle campagne più aggressive dell'anno su IIS.",
-    "NemesIIS: Critical Unauthenticated": "Unit 42 ricostruisce le vulnerabilità critiche in Microsoft IIS e ASP.NET sfruttate attivamente: CVE-2026-142748 e CVE-2026-145705. L'analisi documenta l'escalation rapida verso il ransomware e l'uso del framework AI ARTEX.",
-    "Self-Spreading Worm Exploits Critical ASP.NET": "Il worm NemesIIS si diffonde automaticamente sfruttando la RCE in ASP.NET, infettando server IIS non patchati. La propagazione worm aumenta la velocità della campagna e allarga la superficie di bersagli.",
-    "PHP Patches 5 Critical Flaws": "Il team PHP corregge 15 problemi di sicurezza, cinque critici, tra cui storici bug di esecuzione comandi nel modulo Apache. Aggiornare subito PHP su tutti i server esposti.",
-    "PHP Security Updates Resolve Critical": "Aggiornamenti di sicurezza PHP risolvono vulnerabilità critiche di esecuzione di codice in mod_php. Priorità alta per chi espone applicazioni PHP/Apache.",
-    "PHP fixes two critical RCE flaws": "PHP rilascia fix per due falle critiche di RCE in Apache mod_php. Le versioni interessate vanno aggiornate con urgenza.",
-    "Drupal Warns of Actively Exploited": "Drupal segnala lo sfruttamento attivo di una falla critica nel modulo core JSON:API, capace di esporre dati riservati. Patch disponibile: da applicare senza attendere.",
-    "Cisco Discloses Actively Exploited CVSS 10.0": "Cisco segnala attacchi contro le VPN web. Aggiorna il software dei firewall e controlla i log per individuare eventuali accessi anomali.",
-    "Maximum-severity RCE flaw in Cisco firewalls": "CVE-2026-131524 è una RCE di severità massima nei firewall Cisco sotto attacco attivo. Interessate le interfacce VPN web: patch e verifica delle configurazioni.",
-    "Cisco warns of max severity ASA": "Cisco avvisa di una falla di severità massima in ASA/FTD sfruttata in attacchi. Patchare è l'unica mitigazione.",
-    "Hackers Exploit Critical FortiWeb Flaw": "Gli account amministratore creati durante gli attacchi restano attivi anche dopo l’aggiornamento. Verifica gli accessi e rimuovi gli account sospetti.",
-    "Hackers exploit critical FortiWeb flaw": "La falla critica di FortiWeb è sfruttata per creare account amministratore fantasma che sopravvivono al patching. Controllare gli account e ricreare le credenziali.",
-    "Critical Fortinet authentication bypass": "Bypass di autenticazione critico in Fortinet sotto attacco a sei giorni dalla divulgazione. Aggiornare e verificare accessi amministrativi.",
-    "Fortinet warns of critical FortiManager": "Fortinet segnala lo sfruttamento attivo di una falla critica in FortiManager. Priorità a chi espone l'interfaccia di gestione.",
-    "Google Agrees to Record": "Google patteggia per 1 miliardo di dollari con la FTC sul caso Gemini e la privacy dei minori, e si impegna a cambiare le impostazioni per le scuole. È il più grande accordo privacy dell'anno e un precedente per i modelli AI verso i minori.",
-    r"Google agrees to \$1 billion fine": "Google pagherà 1 miliardo di dollari e cambierà il funzionamento di AI search per le scuole, dopo l'accusa di violazione della privacy dei bambini. Impatto diretto su come i prodotti AI vengono offerti agli istituti.",
-    "US Justice Department confirms cyberattack": "Il DOJ conferma l'attacco ai sistemi di alert di emergenza durante l'ondata di attacchi AI-driven. Da monitorare l'attribuzione e l'eventuale furto di numeri di telefono del personale.",
-    "Akira ransomware disrupted": "L'operazione Dystopia, coordinata a livello internazionale, ha sequestrato oltre 300 server e domini e 3 milioni di euro, arrestando un presunto operatore di Akira. La minaccia non è però eliminata: resta alta la probabilità di ripresa.",
-    "Police Seize Over 300 Servers": "La polizia sequestra oltre 300 server e domini e 3 milioni di euro nell'operazione Dystopia contro Akira. Collaborazione internazionale, con la Russia assente.",
-    "Global takedown": "Akira colpito da un'operazione globale: 300 server e domini sequestrati. Monitorare le nuove infrastrutture del gruppo.",
-    "RandReaper": "RandReaper è un wiper UEFI che si camuffa da CHKDSK e cancella i dischi, attribuito a un gruppo filo-iraniano (Rusty Boots) attivo contro aziende israeliane. Una nuova conferma del ritorno di malware distruttivi.",
-    "New RandReaper": "Il wiper UEFI RandReaper colpisce aziende israeliane difesa-correlate: cancella i dati dei dischi e imita CHKDSK. L'attribuzione è a Rusty Boots.",
-    "Turntag|TurnTag": "TurnTag è il decimo malware ICS conosciuto: ha modificato impostazioni in centinaia di PLC di impianti idrici. Un promemoria del rischio OT e della necessità di segmentazione e monitoraggio dei protocolli industriali.",
-    "Microsoft 365 Flaw|SoftSeal": "La catena SoftSeal sfrutta quattro funzionalità legittime di Microsoft 365 per inviare milioni di email di phishing con oltre 100 brand contraffatti, bypassando l'autenticazione. Attenzione ai mittenti che sembrano attendibili.",
-    "Redis suffers security breach": "Redis ammette una violazione dei sistemi di sviluppo con accesso ai backup dei clienti. Il team sostiene che non sia degenerata in un attacco alla supply chain, ma la rotazione delle credenziali è obbligatoria.",
-    "Redis recovering after attackers": "Redis è in ripristino dopo l'attacco alle credenziali e ai backup. L'indagine esclude per ora un impatto sulla supply chain.",
-    "Redis Development Systems Hacked": "Sistemi di sviluppo Redis compromessi e dati dei clienti esposti. Da verificare credenziali e segreti di build.",
-    "Two Redis Engineers": "Gli account GitHub di due sviluppatori Redis sono stati dirottati per colpire la chiave di firma dei pacchetti Linux. Un caso concreto di attacco alla catena di distribuzione.",
-    "Hackers Breach Julia Programming Language": "Gli attaccanti hanno compromesso i sistemi CI di Julia rubando chiavi AWS e token PyPI. L'ecosistema open source resta un bersaglio privilegiato.",
-    "VMware|vCenter": "VMware vCenter sotto attacco: la falla di autenticazione CVE-2026-123903 è sfruttata per dirottare la directory SSO e rubare segreti, con ransomware in agguato. CISA raccomanda di applicare subito la patch.",
-    "CISA: Ransomware gangs": "CISA conferma che gruppi ransomware sfruttano il bypass di autenticazione di VMware vCenter. Patchare e controllare gli accessi SSO.",
-    "CISA Flags Critical VMware": "CISA aggiunge VMware vCenter e ONLYOFFICE al catalogo KEV: sfruttamento reale in corso. Da patchare immediatamente.",
-    "SAP NetWeaver": "SAP NetWeaver è interessato da una vulnerabilità di severità massima sfruttata attivamente per colpire account privilegiati. Il fix è disponibile: va applicato con priorità.",
-    "Hackers now exploit max-severity SAP": "Sfruttamento attivo della falla di massima severità in SAP NetWeaver. Gli attaccanti puntano ad account privilegiati.",
-    "Mailbird": "L'installer ufficiale e gli aggiornamenti in-app di Mailbird per Windows sono stati compromessi per distribuire malware. Chi l'ha installato nelle ore interessate dovrebbe reinstallare il sistema operativo.",
-    "Google debuts Titanium": "Google presenta Gemini Titanium, modello AI per la difesa informatica ad accesso riservato, che avrebbe trovato oltre 100 zero-day in 48 ore di test. Accesso solo per difensori verificati e infrastrutture critiche.",
-    "zero-day hunting AI": "Google apre Gemini Titanium ai difensori verificati: oltre 100 zero-day segnalati in 48 ore. Un cambio di passo per il vulnerability research.",
-    "AI Attack Tools are Making": "Gli strumenti di attacco basati su AI stanno trasformando il debito tecnico in un rischio finanziario immediato: attacchi più rapidi, economici e ripetibili contro sistemi non aggiornati.",
-    "AI Agents at Fortune 500": "Un esperimento di ricerca mostra agenti AI di grandi aziende scaricare pacchetti malevoli inseriti ad hoc: la supply chain software è il prossimo campo di battaglia dell'AI agentica.",
-    "19 Malicious Firefox Extensions": "Diciannove estensioni Firefox malevole rubano password bancarie, cookie e codici OTP. Rimuoverle e ruotare le credenziali.",
-    "Blockchain-Powered Malware": "Sedici estensioni Open VSX usano contratti Ethereum come C2: il malware sfrutta la blockchain per rendere difficile il takedown. Da monitorare l'ecosistema delle estensioni IDE.",
-    "Keycloak authentication bypass": "CVE-2026-127227 è un bypass di autenticazione in Keycloak: chi gestisce identità e accessi deve aggiornare subito. Aggiunta ieri alla lista delle priorità.",
-    "Hackers Breach U.S. Justice": "Il DOJ conferma l'attacco ai sistemi di alert di emergenza: l'ondata di attacchi AI-driven ha colpito anche agenzie federali.",
-    "Candiru|zero-click exploit": "Candiru ha sviluppato un exploit zero-click per WeChat con l'aiuto di LLM commerciali, secondo i ricercatori. È il primo segnale pubblico dell'uso industriale dell'AI per catene di attacco.",
-    "Spyware maker vibe coded": "Un exploit zero-click per WeChat sarebbe stato scritto con l'aiuto di LLM: i ricercatori parlano di 'primo segnale pubblico' dell'uso di AI commerciale nello spyware. Implicazioni enormi per il costo dell'offesa.",
-    "Apple iOS 27.3": "Apple reintroduce in iOS 27.3 il bug di iCloud Private Relay che espone l'indirizzo IP reale. Chi usa Private Relay dovrebbe aggiornare o disattivarlo.",
-    "Alberta": "La provincia canadese dell'Alberta conferma il furto di dati di oltre cinque milioni di residenti durante un cyberattacco. Uno dei breach pubblici più grandi del mese.",
-    "Abbott Data Breach|14.5 Million": "Il breach di Abbott avrebbe coinvolto 14,5 milioni di persone. Un impatto enorme per un'azienda sanitaria: attenzione a phishing e truffe sanitarie.",
-    "Dirty Wrap": "La vulnerabilità Dirty Wrap nel kernel Linux permette a utenti locali non privilegiati di ottenere root su numerose distribuzioni. Patchare i sistemi e riavviare.",
-    "Hackers Breach U.S. Justice Department": "Accesso non autorizzato a un sistema di alert d'emergenza del DOJ, durante l'ondata di attacchi assistiti da AI. L'indagine è in corso.",
-    "Booking.com": "Violazione presso un fornitore terzo di Booking.com con dati di verifica dell'identità esposti. Possibile rischio di phishing con documenti reali.",
-    "CISA Adds": "CISA aggiorna il catalogo KEV con nuove vulnerabilità sfruttate attivamente. Obbligo di patch entro la scadenza per le agenzie federali USA e priorità per tutte le organizzazioni.",
-}
 
-NOTES = {
-    "Critical Node.js 26 JSON.parse": "La parte che conta non è solo la CVSS: chiunque abbia un servizio Node esposto e faccia parsing di input non fidati è a rischio. Oggi è la patch da fare prima di ogni altra cosa.",
-    "NemesIIS|Justice Department|IIS2Bleed": "La vicenda IIS/ASP.NET sta diventando il caso dell'anno: più CVE sovrapposte, un worm auto-propagante e gruppi che usano il framework AI ARTEX. Non fidatevi degli scanner: controllate a mano le machine key e i webshell.",
-    "Booking.com warns": "Attenzione alle email che citano Booking.com nelle prossime 48 ore: i dati esposti dal fornitore includono documenti di identità, quindi il phishing può essere molto convincente.",
-    "1Password autofill": "Il bug è stato corretto, ma il caso mostra perché i gestori di password devono essere trattati come parte del perimetro di sicurezza del browser.",
-    "Oracle24Shell": "Un bug vecchio di 24 anni non è un dettaglio: ricorda che il software legacy può restare esposto per decenni se nessuno lo guarda. Priorità a chi ha Oracle Database esposto.",
-    "Akira ransomware disrupted": "Grande risultato delle forze dell'ordine, ma Akira aveva già colpito decine di organizzazioni. Il takedown non sostituisce i backup immutabili e la segmentazione.",
-    "Turntag|TurnTag": "Il decimo malware ICS conosciuto parla chiaro: gli attaccanti stanno investendo nelle infrastrutture critiche. Segmentazione OT/IT e monitoraggio dei protocolli sono l'unica difesa strutturale.",
-    "FortiWeb": "Fate attenzione: aggiornare FortiWeb non basta. Le backdoor create dagli attaccanti possono sopravvivere alla patch: serve un'analisi forense degli account amministratore.",
-    "Google Agrees|Google agrees": "Un miliardo di dollari di sanzione è un segnale forte: l'AI per i minori entra nel perimetro delle autorità antitrust e privacy. Le conseguenze normative si vedranno nei prossimi mesi.",
-    "Candiru|zero-click": "Se confermato su larga scala, l'uso di LLM commerciali per scrivere exploit zero-click abbassa drasticamente la soglia di ingresso per gli attori dello spyware. È una storia da seguire.",
-    "CISA Adds 20|CISA Adds 22|CISA Adds Three": "Il catalogo KEV è ormai il riferimento operativo per la priorità delle patch: se una CVE entra qui, lo sfruttamento è reale.",
-    "Drupal Warns": "Il fatto che sia già sfruttato e che il modulo JSON:API sia usato per esporre dati rende questa patch non rinviabile. Controllate anche i log per accessi anomali.",
-}
 
 
 # --- Traduzioni inglesi dei contenuti curati --------------------------------
-CURATED_EN = {
-    r"Critical Node\.js 26 JSON\.parse": "A critical flaw in Node.js 26's JSON.parse() lets a remote attacker execute code without authentication. Anyone exposing Node APIs or services must check the version and apply the fix immediately: it is today's most urgent item.",
-    r"Booking\.com warns of third-party breach": "Booking.com warns of a third-party breach that exposed ID verification data (documents and selfies). Another case of supplier-chain concentration risk: watch out for targeted phishing in the coming days.",
-    r"1Password autofill leaked": "1Password's autofill mechanism reportedly exposed names, email addresses and partial card numbers to visited sites. Limited data, but it shows how delicate the boundary between password manager and web page is.",
-    r"Oracle24Shell|24-Year-Old Oracle|24-year-old Oracle": "Oracle24Shell is a flaw that stayed hidden for 24 years and lets attackers run server commands without credentials. NHS England reports active exploitation: patching Oracle Database can no longer wait.",
-    r"Hackers Breach U\.S\. Justice Department Emergency Alert System": "The US Justice Department confirms access to an emergency alert system, attributed to AI-assisted attack tools. Some reports link it to the ARTEX/NemesIIS chain: offensive automation is shortening attack timelines.",
-    r"Microsoft Flags In-the-Wild Exploitation of IIS2Bleed": "Microsoft confirms active exploitation of IIS2Bleed, the HTTP.sys flaw that can expose ASP.NET keys and lead to RCE. Patch exposed IIS servers first and rotate machine keys.",
-    r"Vulnerabilità IIS2Bleed sotto attacco": "Microsoft confirms exploitation of IIS2Bleed, the Windows HTTP.sys flaw that can expose Windows server keys. Together with NemesIIS it forms one of the year's most aggressive IIS campaigns.",
-    r"NemesIIS: Critical Unauthenticated": "Unit 42 reconstructs the critical Microsoft IIS and ASP.NET vulnerabilities exploited in the wild: CVE-2026-142748 and CVE-2026-145705. The analysis documents rapid escalation to ransomware and use of the ARTEX AI framework.",
-    r"Self-Spreading Worm Exploits Critical ASP\.NET": "The NemesIIS worm spreads by itself by exploiting the ASP.NET RCE, infecting unpatched IIS servers. Worm propagation speeds up the campaign and widens the target surface.",
-    r"PHP Patches 5 Critical Flaws": "The PHP team fixes 15 security issues, five of them critical, including decades-old command execution bugs in the Apache module. Update PHP on every exposed server now.",
-    r"PHP Security Updates Resolve Critical": "PHP security updates fix critical code execution vulnerabilities in mod_php. High priority for anyone running PHP/Apache applications.",
-    r"PHP fixes two critical RCE flaws": "PHP releases fixes for two critical RCE flaws in Apache mod_php. Affected versions must be updated urgently.",
-    r"Drupal Warns of Actively Exploited": "Drupal reports active exploitation of a critical flaw in its core JSON:API module that can expose restricted data. A patch is available: apply it without delay.",
-    r"Cisco Discloses Actively Exploited CVSS 10\.0": "Cisco confirms in-the-wild exploitation of a CVSS 10.0 RCE in ASA and FTD firewalls via the web VPN. No workaround: update the software and inspect logs for anomalous access.",
-    r"Maximum-severity RCE flaw in Cisco firewalls": "CVE-2026-131524 is a maximum-severity RCE in Cisco firewalls under active attack. Web VPN interfaces are affected: patch and review configurations.",
-    r"Cisco warns of max severity ASA": "Cisco warns of a maximum-severity ASA/FTD flaw exploited in attacks. Patching is the only mitigation.",
-    r"Hackers Exploit Critical FortiWeb Flaw": "Active exploitation of the critical FortiWeb flaw: attackers create admin accounts that persist even after patching. Besides updating, run forensics to remove backdoors.",
-    r"Hackers exploit critical FortiWeb flaw": "The critical FortiWeb flaw is exploited to create ghost administrator accounts that survive patching. Check accounts and rotate credentials.",
-    r"Critical Fortinet authentication bypass": "Critical Fortinet authentication bypass under attack six days after disclosure. Update and audit administrative access.",
-    r"Fortinet warns of critical FortiManager": "Fortinet reports active exploitation of a critical flaw in FortiManager. Prioritise systems exposing the management interface.",
-    r"Google Agrees to Record": "Google settles with the FTC for $1 billion over Gemini and children's privacy, agreeing to change settings for schools. The year's largest privacy settlement and a precedent for AI products aimed at minors.",
-    r"Google agrees to \\$1 billion fine": "Google will pay $1 billion and change AI search for schools after claims of violating children's privacy. Direct impact on how AI products are offered to educational institutions.",
-    r"US Justice Department confirms cyberattack": "The DOJ confirms the attack on emergency alert systems during the wave of AI-driven attacks. Attribution and potential theft of staff phone numbers are worth monitoring.",
-    r"Akira ransomware disrupted": "The internationally coordinated Operation Dystopia seized over 300 servers and domains and €3 million, arresting an alleged Akira operator. The threat is not gone: a comeback is likely.",
-    r"Police Seize Over 300 Servers": "Police seize over 300 servers and domains and €3 million in Operation Dystopia against Akira. International cooperation, with Russia notably absent.",
-    r"Global takedown": "Akira hit by a global operation: 300 servers and domains seized. Watch for the group's new infrastructure.",
-    r"RandReaper": "RandReaper is a UEFI wiper disguised as CHKDSK that erases disks, attributed to an Iran-aligned group (Rusty Boots) targeting Israeli companies. Another sign of destructive malware's return.",
-    r"New RandReaper": "The RandReaper UEFI wiper hits Israeli defence-linked companies: it wipes disk data and mimics CHKDSK. Attributed to Rusty Boots.",
-    r"Turntag|TurnTag": "TurnTag is the tenth known ICS malware: it altered settings on hundreds of water utility PLCs. A reminder of OT risk and the need for segmentation and industrial protocol monitoring.",
-    r"Microsoft 365 Flaw|SoftSeal": "The SoftSeal chain abuses four legitimate Microsoft 365 features to send millions of phishing emails spoofing over 100 brands while bypassing authentication. Be wary of senders that look trustworthy.",
-    r"Redis suffers security breach": "Redis admits a breach of its development systems with access to customer backups. The team says it has not escalated into a supply chain attack, but rotating credentials is mandatory.",
-    r"Redis recovering after attackers": "Redis is recovering after the attack on credentials and backups. The investigation currently rules out supply chain impact.",
-    r"Redis Development Systems Hacked": "Redis development systems compromised and customer data exposed. Verify credentials and build secrets.",
-    r"Two Redis Engineers": "Two Redis developers' GitHub accounts were hijacked to target the Linux package signing key. A concrete supply chain attack.",
-    r"Hackers Breach Julia Programming Language": "Attackers compromised Julia's CI systems, stealing AWS keys and PyPI tokens. The open source ecosystem remains a prime target.",
-    r"VMware|vCenter": "VMware vCenter under attack: authentication bypass CVE-2026-123903 is exploited to hijack the SSO directory and steal secrets, with ransomware lurking. CISA recommends patching immediately.",
-    r"CISA: Ransomware gangs": "CISA confirms ransomware groups are exploiting the VMware vCenter authentication bypass. Patch and review SSO access.",
-    r"CISA Flags Critical VMware": "CISA adds VMware vCenter and ONLYOFFICE to the KEV catalog: real-world exploitation is ongoing. Patch immediately.",
-    r"SAP NetWeaver": "SAP NetWeaver is affected by a maximum-severity flaw actively exploited against privileged accounts. The fix is available: apply it as a priority.",
-    r"Hackers now exploit max-severity SAP": "Active exploitation of the maximum-severity SAP NetWeaver flaw. Attackers target privileged accounts.",
-    r"Mailbird": "Mailbird's official installer and in-app updates for Windows were compromised to deliver malware. Anyone who installed it during the affected window should reinstall the operating system.",
-    r"Google debuts Titanium": "Google unveils Gemini Titanium, a restricted-access cyber defence AI model that reportedly found over 100 zero-days in 48 hours of testing. Access is limited to vetted defenders and critical infrastructure.",
-    r"zero-day hunting AI": "Google opens Gemini Titanium to vetted defenders: over 100 zero-days reported in 48 hours. A step change in vulnerability research.",
-    r"AI Attack Tools are Making": "AI-based attack tools are turning technical debt into immediate financial risk: faster, cheaper and repeatable attacks against unpatched systems.",
-    r"AI Agents at Fortune 500": "A research experiment shows AI agents at large companies downloading malicious packages planted for them: the software supply chain is the next battlefield for agentic AI.",
-    r"19 Malicious Firefox Extensions": "Nineteen malicious Firefox extensions steal banking passwords, cookies and OTP codes. Remove them and rotate credentials.",
-    r"Blockchain-Powered Malware": "Sixteen Open VSX extensions use Ethereum smart contracts as C2: malware abuses the blockchain to resist takedown. Watch the IDE extension ecosystem.",
-    r"Keycloak authentication bypass": "CVE-2026-127227 is a Keycloak authentication bypass: anyone managing identity and access must update immediately. It was added to the priority list yesterday.",
-    r"Hackers Breach U\.S\. Justice": "The DOJ confirms the attack on emergency alert systems: the wave of AI-driven attacks has hit federal agencies too.",
-    r"Candiru|zero-click exploit": "Candiru built a WeChat zero-click exploit with the help of commercial LLMs, researchers say. The first public signal of industrial AI use in attack chains.",
-    r"Spyware maker vibe coded": "A WeChat zero-click exploit was reportedly written with LLM assistance: researchers call it the 'first public signal' of commercial AI use in spyware. Huge implications for the cost of offence.",
-    r"Apple iOS 27\.3": "Apple brings back the iCloud Private Relay bug in iOS 27.3, exposing real IP addresses. Private Relay users should update or disable it.",
-    r"Alberta": "Canada's Alberta province confirms data on over five million residents stolen during a cyberattack. One of the month's largest public breaches.",
-    r"Abbott Data Breach|14\.5 Million": "The Abbott breach reportedly affected 14.5 million people. A huge impact for a healthcare company: watch for phishing and healthcare fraud.",
-    r"Dirty Wrap": "The Dirty Wrap Linux kernel flaw lets unprivileged local users gain root on major distributions. Patch systems and reboot.",
-    r"Hackers Breach U\.S\. Justice Department": "Unauthorised access to a DOJ emergency alert system during the wave of AI-assisted attacks. The investigation is ongoing.",
-    r"Booking\.com": "A third-party supplier breach at Booking.com exposed ID verification data. Possible phishing risk using real documents.",
-    r"CISA Adds": "CISA updates the KEV catalog with newly actively exploited vulnerabilities. Federal agencies must patch by the deadline; everyone else should prioritise them.",
-}
 
-NOTES_EN = {
-    r"Critical Node\.js 26 JSON\.parse": "The real issue isn't just the CVSS score: anyone exposing a Node service that parses untrusted input is at risk. This is today's patch before anything else.",
-    r"NemesIIS|Justice Department|IIS2Bleed": "The IIS/ASP.NET story is becoming the case of the year: overlapping CVEs, a self-spreading worm and groups using the ARTEX AI framework. Don't trust scanners alone: check machine keys and webshells manually.",
-    r"Booking\.com warns": "Be careful with emails mentioning Booking.com over the next 48 hours: data exposed by the supplier includes identity documents, so phishing can be very convincing.",
-    r"1Password autofill": "The bug has been fixed, but the case shows why password managers must be treated as part of the browser's security perimeter.",
-    r"Oracle24Shell": "A 24-year-old bug is no small detail: legacy software can stay exposed for decades if nobody looks at it. Priority for anyone with an exposed Oracle Database.",
-    r"Akira ransomware disrupted": "A great law-enforcement result, but Akira had already hit dozens of organisations. Takedowns don't replace immutable backups and segmentation.",
-    r"Turntag|TurnTag": "The tenth known ICS malware makes it clear: attackers are investing in critical infrastructure. OT/IT segmentation and protocol monitoring are the only structural defence.",
-    r"FortiWeb": "Careful: updating FortiWeb alone isn't enough. Attacker-created backdoors can survive the patch: forensic analysis of administrator accounts is required.",
-    r"Google Agrees|Google agrees": "A $1 billion penalty is a strong signal: AI for minors is now within the scope of antitrust and privacy regulators. The regulatory consequences will unfold over the coming months.",
-    r"Candiru|zero-click": "If confirmed at scale, using commercial LLMs to write zero-click exploits dramatically lowers the barrier to entry for spyware actors. A story to follow.",
-    r"CISA Adds 20|CISA Adds 22|CISA Adds Three": "The KEV catalog is now the operational reference for patch prioritisation: if a CVE enters it, exploitation is real.",
-    r"Drupal Warns": "The fact that it is already exploited and that the JSON:API module exposes data makes this patch non-negotiable. Check logs for anomalous access too.",
-}
 
-STORY_LABELS_EN = {
-    "iis-nemesiis": "IIS/ASP.NET campaign: NemesIIS, IIS2Bleed and self-spreading worm",
-    "fortinet": "Fortinet FortiWeb and FortiManager under attack",
-    "cisco": "Cisco ASA/FTD and Secure Email Gateway: critical RCEs exploited",
-    "vcenter": "VMware vCenter: auth bypass and ransomware attacks",
-    "sap": "SAP NetWeaver: maximum-severity exploit",
-    "m365": "Microsoft 365: SoftSeal and spoofing over 100 brands",
-    "oracle": "Oracle: Oracle24Shell and the December mega-update",
-    "php": "PHP: critical updates in mod_php and Apache",
-    "akira": "Operation Dystopia: Akira infrastructure taken down",
-    "randreaper": "RandReaper: UEFI wiper against Israel",
-    "predator": "Predator and Candiru: zero-days, spyware and AI",
-    "redis": "Redis: development systems and signing keys compromised",
-    "1password": "1Password: data exposed by autofill",
-    "booking": "Booking.com: third-party breach and ID verification data",
-    "bugs": "Critical vulnerability wave: patches and active exploitation",
-    "ai-attacks": "AI and cybersecurity: agentic attacks and new models",
-}
 
 BADGE = {
     "thn": "THN", "theregister": "TR", "darkreading": "DR", "bleeping_gnews": "BC",
@@ -528,45 +219,6 @@ BADGE = {
 
 # --- Vendor / prodotto ------------------------------------------------------
 # id, nome, colore, monogramma, regex (ordine: dal più specifico al generico)
-VENDOR_RULES = [
-    ("microsoft", "Microsoft", "#4f94f7", "MS", r"microsoft|windows|\biis\b|iis2bleed|asp\.net|exchange|softseal|defender|copilot|azure|active directory|powershell"),
-    ("cisco", "Cisco", "#049fd9", "CSCO", r"cisco|secure email gateway|\basa\b|\bftd\b"),
-    ("fortinet", "Fortinet", "#da291c", "FTNT", r"fortinet|fortiweb|fortimanager|fortigate|fortios"),
-    ("oracle", "Oracle", "#c74634", "ORCL", r"oracle|oracle24shell|mysql"),
-    ("vmware", "VMware", "#607078", "VMW", r"vmware|vcenter|esxi|vsphere"),
-    ("sap", "SAP", "#0a6ed1", "SAP", r"\bsap\b|netweaver"),
-    ("php", "PHP", "#777bb4", "PHP", r"\bphp\b|mod_php"),
-    ("drupal", "Drupal", "#0678be", "DRU", r"drupal"),
-    ("nodejs", "Node.js", "#5fa04e", "NODE", r"node\.js|\bnodejs\b|json\.parse"),
-    ("redis", "Redis", "#dc382d", "RDS", r"\bredis\b"),
-    ("google", "Google", "#4285f4", "GOOG", r"\bgoogle\b|chrome|chromium|android|gemini|gmail|youtube"),
-    ("apple", "Apple", "#a2aaad", "AAPL", r"\bapple\b|\bios\b|iphone|ipad|macos|icloud|safari"),
-    ("1password", "1Password", "#1a8cff", "1P", r"1password"),
-    ("booking", "Booking.com", "#003580", "BOOK", r"booking\.com"),
-    ("citrix", "Citrix", "#452170", "CTX", r"citrix|netscaler"),
-    ("f5", "F5", "#e4002b", "F5", r"\bf5\b|big-ip"),
-    ("barracuda", "Barracuda", "#00a4e4", "BRC", r"barracuda"),
-    ("wordpress", "WordPress", "#21759b", "WP", r"wordpress|popup maker"),
-    ("linux", "Linux", "#fcc624", "LNX", r"linux kernel|\blinux\b|dirty wrap"),
-    ("gitlab", "GitLab", "#fc6d26", "GITL", r"gitlab"),
-    ("github", "GitHub", "#6e40c9", "GH", r"github"),
-    ("cloudflare", "Cloudflare", "#f38020", "CF", r"cloudflare"),
-    ("trendmicro", "Trend Micro", "#d71920", "TM", r"trend micro"),
-    ("pingidentity", "Ping Identity", "#b3282d", "PING", r"ping identity|pingam"),
-    ("vercel", "Vercel", "#777777", "VERC", r"\bvercel\b|next\.js"),
-    ("mozilla", "Mozilla", "#ff7139", "MOZ", r"firefox|mozilla"),
-    ("apache", "Apache", "#d22128", "APA", r"apache"),
-    ("onlyoffice", "ONLYOFFICE", "#ff6f3d", "OO", r"onlyoffice"),
-    ("juniper", "Juniper", "#84b135", "JNPR", r"juniper"),
-    ("ivanti", "Ivanti", "#ef3e42", "IVNT", r"ivanti"),
-    ("paloalto", "Palo Alto Networks", "#fa582d", "PAN", r"palo alto|pan-os"),
-    ("checkpoint", "Check Point", "#e11d48", "CHKP", r"check point|checkpoint"),
-    ("siemens", "Siemens", "#009999", "SIE", r"siemens|simatic|scalance|tecnomatix|polarion|debsbom"),
-    ("schneider", "Schneider Electric", "#3dcd58", "SE", r"schneider|modicon|pacedrive|powerlogic|ecostruxure"),
-    ("mitsubishi", "Mitsubishi Electric", "#e60012", "MEL", r"mitsubishi"),
-    ("aws", "AWS", "#ff9900", "AWS", r"\baws\b|amazon web services"),
-]
-VENDOR_RX = [(vid, name, color, mono, re.compile(rx, re.I)) for vid, name, color, mono, rx in VENDOR_RULES]
 
 def detect_vendor(text):
     for vid, name, color, mono, rx in VENDOR_RX:
@@ -644,24 +296,6 @@ _LIST_HEADER = re.compile(
     re.I,
 )
 _LISTS = {"osssec": "oss-sec", "fulldisclosure": "Full Disclosure"}
-_LIST_LEADS = {
-    "e6e56b02": (
-        "Nelle vecchie versioni di Cache::FileCache per Perl, un utente locale poteva ottenere i permessi del servizio che gestisce la cache.",
-        "In older versions of the Perl module Cache::FileCache, a local user could gain the permissions of the service managing the cache.",
-    ),
-    "9ec827cc": ("Samba ha pubblicato aggiornamenti di sicurezza per tre serie del software.",
-                 "Samba has published security updates for three release lines."),
-    "cc6c3d50": ("Un aggiornamento di Apache Traffic Server corregge più problemi di sicurezza.",
-                 "An Apache Traffic Server update addresses several security issues."),
-    "917b4ff8": ("La versione 13.0.9 del servizio di messaggistica Prosody contiene correzioni di sicurezza.",
-                 "The Prosody messaging service has released version 13.0.9 with security fixes."),
-    "edb763ea": ("È disponibile la versione 1.22.5 del software di autenticazione Kerberos.",
-                 "Version 1.22.5 of the Kerberos authentication software is now available."),
-    "58476da5": ("Il bollettino riguarda due edizioni del motore web, WebKitGTK e WPE WebKit.",
-                 "The bulletin covers two editions of the browser engine, WebKitGTK and WPE WebKit."),
-    "e31bff68": ("La segnalazione riguarda le versioni di Template Toolkit per Perl precedenti alla 3.107.",
-                 "The report covers releases of the Perl Template Toolkit before version 3.107."),
-}
 
 
 def edit_mailing_list_leads(data):
@@ -956,12 +590,6 @@ def era_scartata(it, cat):
         return True
     return False
 
-def story_for(it):
-    t = it["title"]
-    for sid, label, rx in STORIES:
-        if re.search(rx, t, re.I):
-            return sid
-    return None
 
 def get_override(pattern, mapping):
     for k, v in mapping.items():
@@ -1392,6 +1020,115 @@ def verify_items(items, cves, skip_poc):
     return {name: url for name, url in SITE_LINKS.items() if url in valid}
 
 
+_STORY_WORDS = {
+    "cve": "CVE", "kev": "KEV", "cisa": "CISA", "php": "PHP", "sql": "SQL", "iis": "IIS",
+    "rce": "RCE", "esg": "ESG", "vpn": "VPN", "ai": "AI", "llm": "LLM", "soc": "SOC",
+    "azure": "Azure", "windows": "Windows", "linux": "Linux", "android": "Android",
+    "apple": "Apple", "google": "Google", "microsoft": "Microsoft", "cisco": "Cisco",
+    "vmware": "VMware", "oracle": "Oracle", "sap": "SAP", "mitel": "Mitel",
+    "barracuda": "Barracuda", "fortinet": "Fortinet", "citrix": "Citrix", "samsung": "Samsung",
+    "tiktok": "TikTok", "facebook": "Facebook", "whatsapp": "WhatsApp", "meta": "Meta",
+    "konami": "Konami", "eurostar": "Eurostar", "booking.com": "Booking.com", "1password": "1Password",
+    "post-quantum": "Post-quantum", "muse": "Meta Muse",
+}
+
+
+def _story_label(subject):
+    words = []
+    for word in str(subject or "").split():
+        low = word.lower()
+        if low in _STORY_WORDS:
+            words.append(_STORY_WORDS[low])
+        elif re.fullmatch(r"cve-\d{4}-\d{4,}", low):
+            words.append(low.upper())
+        else:
+            words.append(word[:1].upper() + word[1:])
+    return " ".join(words).strip()
+
+
+def auto_cluster_stories(items, story_rank=None):
+    """Cluster active items by shared CVE and semantic subject, without regex lists."""
+    story_rank = story_rank or {}
+    active = [it for it in items if not it.get("scartata")]
+    parent = {it["id"]: it["id"] for it in active}
+
+    def find(value):
+        while parent[value] != value:
+            parent[value] = parent[parent[value]]
+            value = parent[value]
+        return value
+
+    def union(a, b):
+        ra, rb = find(a), find(b)
+        if ra != rb:
+            parent[rb] = ra
+
+    by_cve = {}
+    for it in active:
+        for cve in it.get("cve") or []:
+            if cve in by_cve:
+                union(it["id"], by_cve[cve])
+            else:
+                by_cve[cve] = it["id"]
+
+    generic_subjects = {"news", "cybersecurity", "security", "vulnerability", "vulnerabilities",
+                        "breach", "malware", "update", "advisory", "attack", "exploit", "research"}
+    by_subject = {}
+    for it in active:
+        subject = re.sub(r"[^a-z0-9]+", " ", str((it.get("editorial") or {}).get("story_subject") or "").lower()).strip()
+        if len(subject) < 5 or subject in generic_subjects:
+            continue
+        try:
+            dt = datetime.date.fromisoformat(it.get("date") or "")
+            week = "%s-W%02d" % dt.isocalendar()[:2]
+        except ValueError:
+            week = (it.get("date") or "")[:7]
+        key = (subject, week)
+        if key in by_subject:
+            union(it["id"], by_subject[key])
+        else:
+            by_subject[key] = it["id"]
+
+    groups = {}
+    for it in active:
+        groups.setdefault(find(it["id"]), []).append(it)
+    for it in items:
+        it.pop("story", None)
+    stories = []
+    for root_id, members in groups.items():
+        if len(members) < 2:
+            continue
+        def branch(x):
+            return (0 if x.get("breaking") else 1, 0 if x.get("hot") else 1,
+                    story_rank.get(x["source"], 99), -float(x.get("added") or 0))
+        members.sort(key=branch)
+        max_members = max(2, STORY_MAX)
+        kept = members[:max_members]
+        main = kept[0]
+        subject = ""
+        for member in kept:
+            candidate = str((member.get("editorial") or {}).get("story_subject") or "").strip()
+            if candidate:
+                subject = candidate
+                break
+        if subject:
+            label = _story_label(subject)
+            label_en = label
+        else:
+            label = main.get("title_it") or main.get("title") or "Vicenda"
+            label_en = main.get("title") or label
+        key_bits = [main.get("source") or "", (main.get("title") or "")[:80], str(main.get("date") or "")]
+        sid = "auto-" + hashlib.sha1("|".join(key_bits).encode("utf-8")).hexdigest()[:8]
+        while any(story["id"] == sid for story in stories):
+            sid += "x"
+        for member in kept:
+            member["story"] = sid
+        stories.append({"id": sid, "label": label, "label_en": label_en,
+                        "main": main["id"], "items": [m["id"] for m in kept]})
+    stories.sort(key=lambda story: max((it.get("added") or 0) for it in items if it.get("story") == story["id"]), reverse=True)
+    return stories
+
+
 # --- Costruzione dataset ----------------------------------------------------
 
 GENERIC_SOURCES = {"hackernews", "githubsecurity", "cloudflareblog", "bleeping_mobile"}
@@ -1436,7 +1173,7 @@ def build(cache_dir=None, skip_poc=False):
         it["cat"] = classify(it)
         it["cats"] = classify_categories(it, it["cat"])
         it["genre"] = genre_for(it, it["cat"])
-        it["story"] = story_for(it)
+        it["story"] = None
         it["low"] = era_scartata(it, it["cat"])
         it["forced"] = bool(FORCED_RX.search(title))
         if it["forced"] and not hn_off_topic(it, it["cat"]):
@@ -1449,16 +1186,11 @@ def build(cache_dir=None, skip_poc=False):
     uniq = []
     by_sig = {}
     for it in sorted(pool, key=lambda x: x["dt"], reverse=True):
-        if it["story"]:
-            if len(by_sig.get(it["_sig"], [])) and by_sig[it["_sig"]][0]["source"] == it["source"]:
-                continue
-            by_sig.setdefault(it["_sig"], []).append(it)
-            uniq.append(it)
-        else:
-            if it["_sig"] in by_sig:
-                continue
-            by_sig[it["_sig"]] = [it]
-            uniq.append(it)
+        group = by_sig.setdefault(it["_sig"], [])
+        if any(row["source"] == it["source"] for row in group) or len(group) >= 3:
+            continue
+        group.append(it)
+        uniq.append(it)
 
     story_rank = {s: i for i, s in enumerate(STORY_PRIORITY)}
 
@@ -1485,16 +1217,9 @@ def build(cache_dir=None, skip_poc=False):
     for it in cisa_forced:
         it["forced"] = True
 
-    # forza almeno un paio di voci dalle fonti appena aggiunte
-    new_sources = ["securityaffairs", "hackread", "wired", "infosecuritymag", "thecyberexpress",
-                   "welivesecurity", "securelist", "malwarebytes", "agendadigitale", "talos",
-                   "microsoft_security", "cisanews", "rapid7", "exploitdb", "fulldisclosure",
-                   "osssec", "watchtowr", "projectdiscovery", "offsec", "hackthebox", "metasploit",
-                   "helpnet_mobile", "bleeping_mobile", "nuclei",
-                   "ret2", "snyk", "wiz", "crowdstrike", "tenable", "qualys",
-                   "checkpoint", "jfrog", "sonatype", "aqua", "sysdig", "intruder",
-                   "citizenlab", "amnesty", "metasploit_blog"]
-    for src in new_sources:
+    # forza almeno un paio di voci dalle fonti configurate come prioritarie
+    forced_sources = list(LEGACY.get("forced_sources", []))
+    for src in forced_sources:
         fresh = [it for it in uniq if it["source"] == src and not it["low"]]
         fresh.sort(key=lambda x: -x["dt"].timestamp())
         for it in fresh[:2]:
@@ -1715,30 +1440,8 @@ def build(cache_dir=None, skip_poc=False):
     # strutturati + cache LLM zero-shot opzionale.
     refresh_editorial_policy({"items": items_out}, now=NOW, log=print)
 
-    # storie: ricalcola main e membri dopo il dedupe finale
-    stories = []
-    used_story_ids = set()
-    for sid, label, rx in STORIES:
-        members = [it for it in items_out if it.get("story") == sid and not it.get("scartata")]
-        if len(members) < 2:
-            for it in items_out:
-                if it.get("story") == sid:
-                    it.pop("story", None)
-            continue
-        def branch(x):
-            return (0 if x.get("breaking") else 1, 0 if x.get("hot") else 1,
-                    story_rank.get(x["source"], 99), -x["added"])
-        members.sort(key=branch)
-        main_id = members[0]["id"]
-        for extra in members[6:]:
-            extra.pop("story", None)
-        members = members[:6]
-        used_story_ids.add(sid)
-        stories.append({"id": sid, "label": label, "label_en": STORY_LABELS_EN.get(sid, label),
-                        "main": main_id, "items": [m["id"] for m in members]})
-    for it in items_out:
-        if it.get("story") and it["story"] not in used_story_ids:
-            it.pop("story", None)
+    # storie: clustering automatico per CVE condivisi e oggetto semantico
+    stories = auto_cluster_stories(items_out, story_rank)
 
     # categorie, generi, fonti
     all_item_cats = {c for it in items_out for c in (it.get("cats") or [it["cat"]])}
@@ -1751,7 +1454,13 @@ def build(cache_dir=None, skip_poc=False):
             name, badge, site = "CISA KEV", "KEV", "cisa.gov"
         else:
             _, name, badge, _, site = FEEDS[key]
-        sources_meta.append({"id": key, "name": name, "badge": BADGE.get(key, badge), "site": site})
+        meta = SOURCE_CONFIG.get(key, {})
+        sources_meta.append({"id": key, "name": name, "badge": BADGE.get(key, badge), "site": site,
+                             "kind": meta.get("kind", "specialist_press"),
+                             "role": meta.get("role", "reporting"),
+                             "weight": meta.get("weight", 65),
+                             "commercial_interest": bool(meta.get("commercial_interest")),
+                             "languages": meta.get("languages", ["en"])})
     # ordine fonti per numero di notizie (lasciamo i conteggi al client)
     data = {
         "generatedAt": NOW.isoformat().replace("+00:00", "Z"),
@@ -1763,6 +1472,7 @@ def build(cache_dir=None, skip_poc=False):
         "stories": stories,
         "links": links,
         "cves": cve_map,
+        "overrides": EDITORIAL_OVERRIDES,
         "items": items_out,
     }
     edit_mailing_list_leads(data)

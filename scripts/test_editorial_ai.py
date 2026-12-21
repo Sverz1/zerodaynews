@@ -70,6 +70,8 @@ class EditorialPolicyTests(unittest.TestCase):
         self.assertTrue(critical["breaking"])
         self.assertTrue(critical["hot"])
         self.assertGreater(critical["editorial"]["score"], 80)
+        self.assertTrue(any(e["kind"] == "cve" for e in critical["editorial"]["evidence"]))
+        self.assertTrue(critical["editorial"]["decision"]["breaking"])
         self.assertTrue(noise["scartata"])
         self.assertFalse(noise.get("breaking", False))
         self.assertFalse(rescued["scartata"])

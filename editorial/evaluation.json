@@ -1,0 +1,21 @@
+{
+  "gold_items": 26,
+  "evaluated": 26,
+  "missing": [],
+  "use_accuracy": 0.9615,
+  "use_macro_f1": 0.958,
+  "per_use_f1": {
+    "actionable": 1.0,
+    "context": 1.0,
+    "noise": 0.909,
+    "promotional": 0.923
+  },
+  "low_signal_accuracy": 1.0,
+  "confusion": {
+    "noise->noise": 5,
+    "promotional->noise": 1,
+    "promotional->promotional": 6,
+    "context->context": 6,
+    "actionable->actionable": 8
+  }
+}

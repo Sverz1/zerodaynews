@@ -6,6 +6,7 @@
   const geo = false;
   const base = '';
   const brand = '0DayNews';
+  const OVERRIDES = (window.OBS_DATA && window.OBS_DATA.overrides) || {};
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   const PAGE = 24;
   const store = {
@@ -117,21 +118,7 @@
   const enTitle = it => (it.title_en && it.title_en!==it.title ? it.title_en : reviewed.items[it.id]?.title) || it.title;
   const enLead = it => (it.why_en && it.why_en!==it.why ? it.why_en : reviewed.items[it.id]?.why) || it.why_en || it.why || '';
   const title = it => geo ? lead(it).title : (Object.hasOwn(editorialBriefs,it.id) ? text(...editorialBriefs[it.id].title) : text(it.title_it || it.title,enTitle(it)));
-  const editorialBriefs = Object.freeze({
-    '42053cb7': {
-      title: ['Malware: aggiornamenti compromessi e una backdoor IIS', 'Malware roundup: compromised updates and an IIS backdoor'],
-      lead: ['Security Affairs segnala installer Mailbird e release Zotero compromessi. Su IIS, la patch da sola può non rimuovere EtherSnake.',
-        'Security Affairs flags compromised Mailbird installers and Zotero releases. On IIS, patching alone may not remove EtherSnake.'],
-      points: [
-        ['Aggiornamenti da verificare', 'Updates to verify',
-          'La rassegna segnala malware negli installer e negli aggiornamenti di Mailbird per Windows e identifica le versioni 0.18.1 e 0.18.2 di zotero-mcp-server. Incrocia inventario e log d’installazione: la provenienza ufficiale non basta per escludere l’esposizione.',
-          'The roundup reports malware in Mailbird’s Windows installers and updates and identifies zotero-mcp-server versions 0.18.1 and 0.18.2. Cross-check inventory and installation logs: an official distribution channel does not rule out exposure.'],
-        ['IIS: la patch non chiude l’indagine', 'IIS: patching does not end the investigation',
-          'Secondo la rassegna, la backdoor EtherSnake può sopravvivere alla correzione di IIS. Oltre allo stato delle patch, verifica la telemetria precedente all’aggiornamento e confronta file e configurazioni IIS con una baseline nota.',
-          'The roundup reports that the EtherSnake backdoor can survive IIS patching. Check pre-patch telemetry and compare IIS files and configuration with a known-good baseline.']
-      ]
-    }
-  });
+  const editorialBriefs = Object.freeze(OVERRIDES.editorialBriefs || {});
   const why = it => geo ? lead(it).summary : (Object.hasOwn(editorialBriefs,it.id) ? text(...editorialBriefs[it.id].lead) : text(it.why || '',enLead(it)));
   const note = it => lang==='en' && it.note_en || it.note;
   const wanted = k => params.get(k);
@@ -1574,6 +1561,22 @@
       ${action('purple','reproduce-preview-emblem','reproduce-preview-emblem',text('Reproduce & Fix','Reproduce & Fix')+' · '+text('Genera un prompt dinamico per riprodurre, correggere e verificare','Generate a dynamic reproduce, fix and verify prompt'))}
     </span>`;
   }
+  function editorialBasis(it) {
+    const ed=it.editorial;
+    if(!ed) return '';
+    const s=ed.signals||{};
+    const parts=[];
+    if(ed.score!=null) parts.push(text('Punteggio '+Math.round(ed.score)+'/100','Score '+Math.round(ed.score)+'/100'));
+    if(s.kev) parts.push('CISA KEV');
+    if(s.exploited && !s.kev) parts.push(text('sfruttamento segnalato','reported exploitation'));
+    if(s.critical) parts.push(text('gravità critica','critical severity'));
+    if(s.poc_count) parts.push(text(s.poc_count+' PoC pubbliche',s.poc_count+' public PoC'));
+    if(s.has_patch) parts.push(text('patch ufficiale','official patch'));
+    if(s.has_advisory) parts.push(text('advisory ufficiale','official advisory'));
+    if(ed.low_signal && ed.reason) parts.push(ed.reason);
+    if(!parts.length) return '';
+    return `<small class="editorial-basis">${esc(text('Perché è qui: ','Why it is here: ')+parts.join(' · '))}</small>`;
+  }
   function details(it) {
     const showPrompts=it.cve?.length||it.poc?.available;
     const status=geo||originalArticle(it)?'':editorialLink(it).status;
@@ -1592,6 +1595,7 @@
     if(!geo && !context && !why(it) && !relatedItems(it).length)
       context=text('La fonte ha fornito solo il titolo.','Only the headline is available from the source.');
     return `<div class="inside">${context?`<p class="story-context">${esc(context)}</p>`:''}${geo?coverage(it):relatedNews(it)+technical(it,showPrompts)}
+      ${geo?'':editorialBasis(it)}
       ${status?`<small class="article-original-status" data-editorial-status="${status}">${statusLabel}</small>`:''}</div>`;
   }
   function dayDivider(date) {
@@ -1834,7 +1838,7 @@
     else if (byId.get(wanted('item'))?.id===id) params.delete('item');
     sync('replaceState');
   }
-  const SOURCE_ICONS = new Set(['amnesty','checkpoint','citizenlab','crowdstrike','intruder','jfrog','qualys','snyk','sonatype','sysdig','tenable','wiz',"agendadigitale", "bleeping_gnews", "certagid", "cisa", "cisanews", "cloudflareblog", "cyberscoop", "cybersecurity360", "darkreading", "exploitdb", "fulldisclosure", "githubsecurity", "hackernews", "hackread", "hackthebox", "helpnet", "infosecuritymag", "kev", "krebsonsecurity", "malwarebytes", "metasploit", "microsoft_security", "offsec", "osssec", "portswiggerresearch", "projectdiscovery", "projectzero", "rapid7", "record", "sansisc", "securelist", "securityaffairs", "securityweek_gnews", "sentinellabs", "talos", "thecyberexpress", "theregister", "thn", "trailofbits", "unit42", "watchtowr", "welivesecurity", "wired"]);
+  const SOURCE_ICONS = new Set(OVERRIDES.sourceIcons || []);
   function defensiveCves(it) {
     return unique((it.cve||[]).filter(code=>typeof code==='string' && /^CVE-\d{4}-\d{4,}$/i.test(code)).map(code=>code.toUpperCase()));
   }
