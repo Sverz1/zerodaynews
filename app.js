@@ -979,13 +979,14 @@
       ${storyActions(it,target)}</div>
       ${reading?`<div class="story-clock">${clock}</div>`:''}
       <div class="copy">
-        <div class="headline"><h2 class="ttl" dir="auto">${companyLabel(it)}${geo && target?external(target,esc(title(it)),'original',title(it)!==it.title?tip(it.title):''):
+        <div class="headline"><h2 class="ttl" dir="auto">${companyLabel(it)}${target?external(target,esc(title(it)),geo?'original':'original title-detail',
+          geo?(title(it)!==it.title?tip(it.title):''):tip(text('Apri l’originale','Open original'))):
           button('expand',esc(title(it)),'class="title-detail" '+controls+' '+tip(expandHint(expanded)))}</h2>
           ${geo?`<span class="category">${icon(it.cat)}${esc(t(it.cat))}</span>`:
             button('facet',icon(it.cat)+esc(t(it.cat)),
               `class="category category-toggle" data-key="cat" data-value="${esc(it.cat)}" ${on(selected('cat').includes(it.cat))}
               aria-label="${esc(text('Filtra per: ','Filter by: ')+it.values.cat.map(c=>t(c)).join(', '))}"`)}</div>
-        ${sentence?`<p class="why" dir="auto">${esc(sentence)}</p>`:''}
+        ${sentence?`<p class="why" dir="auto">${!geo&&target?external(target,esc(sentence),'original'):esc(sentence)}</p>`:''}
         ${reading?`<div class="story-disclosure">${disclosure}</div>`:''}
         ${geo||featured?'':urgent(it,true)}
         ${hasGroup?button('expand',group.main===it.id?mainLabel():text('Vai alla vicenda','View story'),

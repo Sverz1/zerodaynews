@@ -83,7 +83,7 @@ small { color:var(--meta); font-size:.8125rem; display:block }
 #reader-width { display:none }
 @media (min-width:1680px) {
   :root:not(.large-type) #reader-width { display:inline-flex; inline-size:44px; block-size:44px }
-  #reader-width .ic { width:21px; height:21px }
+  #reader-width .ic { width:26px; height:26px; stroke-width:1.2 }
   #reader-width[aria-pressed=true] .ic:first-child, #reader-width[aria-pressed=false] .ic:last-child { display:none }
   #reader-width[aria-pressed=true] { color:var(--low) }
   /* Equal space on either side keeps the text centered, independently of
