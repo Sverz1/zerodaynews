@@ -1,13 +1,13 @@
 # 0dayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-21T10:31:10.532162Z
-- Notizie: 1322 · selezionate: 1296 · scartate: 26
+- Snapshot: 2026-12-21T10:40:45.428923Z
+- Notizie: 1323 · selezionate: 1297 · scartate: 26
 - Notizie con PoC: 73 · link PoC archiviati: 3452
 - PoC locali: 765
 
 ## Giorni
 
-- [2026-12-21](2026-12-21.md) — 32 notizie
+- [2026-12-21](2026-12-21.md) — 33 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
 - [2026-12-18](2026-12-18.md) — 121 notizie
@@ -68,7 +68,7 @@
 - **ai** — 297 notizie
 - **altro** — 23 notizie
 - **analisi** — 2 notizie
-- **breach** — 252 notizie
+- **breach** — 253 notizie
 - **cloud** — 138 notizie
 - **crypto** — 69 notizie
 - **difesa** — 246 notizie
@@ -107,7 +107,7 @@
 - **hackernews** — 18 notizie
 - **hackread** — 12 notizie
 - **hackthebox** — 10 notizie
-- **helpnet** — 19 notizie
+- **helpnet** — 20 notizie
 - **helpnet_mobile** — 5 notizie
 - **infosecuritymag** — 244 notizie
 - **intruder** — 5 notizie
@@ -360,6 +360,7 @@
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | agendadigitale | Multe del digitale, come funzionano gli incassi e la riassegnazione |
 | [2026-12-21](2026-12-21.md) | Selezionata | policy | agendadigitale | Minori online, l’EU KIDS Act cambia le regole del design: cosa prevede |
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | thecyberexpress | Microsoft’s Satya Nadella Asks If AI Is Breaking More Than It Builds |
+| [2026-12-21](2026-12-21.md) | Selezionata | breach | helpnet | Konami data breach may have exposed up to 2.24 million accounts dating back to 2003 |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | securityweek_gnews | Konami Data Breach May Affect 2.2 Million Records |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | infosecuritymag | Japanese Gaming Giant Konami Reveals Theft of Over Eight Million Records |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | infosecuritymag | ICO Warns of Record Year for Cyber-Related Data Breaches |
