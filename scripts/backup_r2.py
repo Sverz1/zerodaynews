@@ -5,6 +5,7 @@ import hashlib
 import json
 import os
 import sys
+import time
 import urllib.request
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
@@ -28,9 +29,20 @@ def main():
         target = dest / key
         target.parent.mkdir(parents=True, exist_ok=True)
         url = client.public_url(key)
-        req = urllib.request.Request(url, headers={"User-Agent": "0dayNews backup"})
-        with urllib.request.urlopen(req, timeout=60) as resp:
-            data = resp.read()
+        data = None
+        last_error = None
+        for attempt in range(4):
+            try:
+                req = urllib.request.Request(url, headers={"User-Agent": "0dayNews backup"})
+                with urllib.request.urlopen(req, timeout=60) as resp:
+                    data = resp.read()
+                break
+            except Exception as exc:
+                last_error = exc
+                time.sleep(1.5 * (attempt + 1))
+        if data is None:
+            print(f"  ! backup {key}: {str(last_error)[:120]}", file=sys.stderr)
+            return key, 0, "fail"
         if target.exists() and hashlib.sha256(target.read_bytes()).hexdigest() == hashlib.sha256(data).hexdigest():
             return key, len(data), "skip"
         target.write_bytes(data)
@@ -41,7 +53,9 @@ def main():
         for key, size, status in ex.map(one, keys):
             counts[status] += 1
             total += size
-            manifest[key] = {"size": size, "sha256": hashlib.sha256((dest / key).read_bytes()).hexdigest()}
+            target = dest / key
+            if target.exists():
+                manifest[key] = {"size": target.stat().st_size, "sha256": hashlib.sha256(target.read_bytes()).hexdigest()}
     dest.mkdir(parents=True, exist_ok=True)
     (dest / "manifest.json").write_text(json.dumps({"objects": manifest, "count": len(manifest)}, ensure_ascii=False, indent=2) + "\n")
     print(f"Backup R2 in {dest}: {len(keys)} oggetti, {total/1024/1024:.1f} MB, {counts}")
