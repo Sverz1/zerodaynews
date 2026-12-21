@@ -1,13 +1,13 @@
 # 0dayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-21T09:50:45.393958Z
-- Notizie: 1312 · selezionate: 1286 · scartate: 26
+- Snapshot: 2026-12-21T10:01:32.360618Z
+- Notizie: 1315 · selezionate: 1289 · scartate: 26
 - Notizie con PoC: 73 · link PoC archiviati: 3452
 - PoC locali: 765
 
 ## Giorni
 
-- [2026-12-21](2026-12-21.md) — 22 notizie
+- [2026-12-21](2026-12-21.md) — 25 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
 - [2026-12-18](2026-12-18.md) — 121 notizie
@@ -65,21 +65,21 @@
 
 ## Categorie
 
-- **ai** — 296 notizie
+- **ai** — 297 notizie
 - **altro** — 22 notizie
 - **analisi** — 2 notizie
 - **breach** — 250 notizie
 - **cloud** — 138 notizie
 - **crypto** — 69 notizie
-- **difesa** — 240 notizie
+- **difesa** — 242 notizie
 - **identita** — 89 notizie
 - **malware** — 448 notizie
-- **mobile** — 49 notizie
+- **mobile** — 50 notizie
 - **network** — 127 notizie
 - **ot** — 46 notizie
 - **policy** — 97 notizie
-- **redteam** — 382 notizie
-- **ricerca** — 185 notizie
+- **redteam** — 383 notizie
+- **ricerca** — 186 notizie
 - **supply** — 41 notizie
 - **threatintel** — 5 notizie
 - **vulnerabilita** — 604 notizie
@@ -99,12 +99,12 @@
 - **cloudflareblog** — 10 notizie
 - **crowdstrike** — 10 notizie
 - **cyberscoop** — 8 notizie
-- **cybersecurity360** — 9 notizie
+- **cybersecurity360** — 11 notizie
 - **darkreading** — 48 notizie
 - **exploitdb** — 12 notizie
 - **fulldisclosure** — 15 notizie
 - **githubsecurity** — 3 notizie
-- **hackernews** — 16 notizie
+- **hackernews** — 17 notizie
 - **hackread** — 12 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 19 notizie
@@ -346,13 +346,16 @@
 
 | Data | Stato | Categoria | Fonte | Titolo |
 | --- | --- | --- | --- | --- |
+| [2026-12-21](2026-12-21.md) | Selezionata | mobile | cybersecurity360 | iPhone a rischio su siti Lavazza e altri violati: la minaccia |
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | helpnet | Your compromised AI agent may look like a productive one |
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | helpnet | Your browser tabs can spy on each other through the GPU |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | helpnet | Why fake a customer when you can hijack a real one? |
 | [2026-12-21](2026-12-21.md) | Selezionata | vulnerabilita | infosecuritymag | VulnCheck Flags Sharp Rise in Exploited Bugs, Exceeding CISA Figures |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | helpnet | Signs of sensitive data keep turning up in workplace AI prompts |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | helpnet | RedAmon: Open-source AI penetration testing |
+| [2026-12-21](2026-12-21.md) | Selezionata | difesa | cybersecurity360 | Penetration testing con AI: automatizzare le operazioni, non il giudizio strategico |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | helpnet | Native Instruments discloses customer data breach caused by an unrevoked credential |
+| [2026-12-21](2026-12-21.md) | Selezionata | difesa | hackernews | Multiple Bangladeshi banks suspend digital services to address cyberattack risks |
 | [2026-12-21](2026-12-21.md) | Selezionata | policy | agendadigitale | Minori online, l’EU KIDS Act cambia le regole del design: cosa prevede |
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | thecyberexpress | Microsoft’s Satya Nadella Asks If AI Is Breaking More Than It Builds |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | securityweek_gnews | Konami Data Breach May Affect 2.2 Million Records |
