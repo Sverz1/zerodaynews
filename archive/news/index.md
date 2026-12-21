@@ -1,13 +1,13 @@
 # 0dayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-21T10:10:50.290348Z
-- Notizie: 1319 · selezionate: 1293 · scartate: 26
+- Snapshot: 2026-12-21T10:20:43.924371Z
+- Notizie: 1320 · selezionate: 1294 · scartate: 26
 - Notizie con PoC: 73 · link PoC archiviati: 3452
 - PoC locali: 765
 
 ## Giorni
 
-- [2026-12-21](2026-12-21.md) — 29 notizie
+- [2026-12-21](2026-12-21.md) — 30 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
 - [2026-12-18](2026-12-18.md) — 121 notizie
@@ -68,7 +68,7 @@
 - **ai** — 297 notizie
 - **altro** — 22 notizie
 - **analisi** — 2 notizie
-- **breach** — 251 notizie
+- **breach** — 252 notizie
 - **cloud** — 138 notizie
 - **crypto** — 69 notizie
 - **difesa** — 245 notizie
@@ -129,7 +129,7 @@
 - **sansisc** — 6 notizie
 - **securelist** — 11 notizie
 - **securityaffairs** — 20 notizie
-- **securityweek_gnews** — 110 notizie
+- **securityweek_gnews** — 111 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 20 notizie
 - **sonatype** — 10 notizie
@@ -362,6 +362,7 @@
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | securityweek_gnews | Konami Data Breach May Affect 2.2 Million Records |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | infosecuritymag | Japanese Gaming Giant Konami Reveals Theft of Over Eight Million Records |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | infosecuritymag | ICO Warns of Record Year for Cyber-Related Data Breaches |
+| [2026-12-21](2026-12-21.md) | Selezionata | breach | securityweek_gnews | Guitar Center Data Breach Hits Nearly 4.4 Million People |
 | [2026-12-21](2026-12-21.md) | Selezionata | cloud | helpnet | GitHub AI Scan now flags weak cryptography by default |
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | securityaffairs | Fake Christmas invitations used to install remote control software ScreenConnect |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | thn | FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist |
