@@ -1,0 +1,8 @@
+{
+  "name": "zerodaynews-editorial-service",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.13" },
+  "scripts": { "test": "node test.mjs" },
+  "dependencies": { "sax": "1.6.2" }
+}
