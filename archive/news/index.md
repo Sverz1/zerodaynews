@@ -1,13 +1,13 @@
 # 0dayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-21T09:20:42.954622Z
-- Notizie: 1310 · selezionate: 1284 · scartate: 26
+- Snapshot: 2026-12-21T09:31:30.071203Z
+- Notizie: 1312 · selezionate: 1286 · scartate: 26
 - Notizie con PoC: 73 · link PoC archiviati: 3452
 - PoC locali: 765
 
 ## Giorni
 
-- [2026-12-21](2026-12-21.md) — 20 notizie
+- [2026-12-21](2026-12-21.md) — 22 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
 - [2026-12-18](2026-12-18.md) — 121 notizie
@@ -74,20 +74,20 @@
 - **difesa** — 240 notizie
 - **identita** — 89 notizie
 - **malware** — 448 notizie
-- **mobile** — 48 notizie
+- **mobile** — 49 notizie
 - **network** — 127 notizie
 - **ot** — 46 notizie
-- **policy** — 96 notizie
-- **redteam** — 381 notizie
-- **ricerca** — 184 notizie
+- **policy** — 97 notizie
+- **redteam** — 382 notizie
+- **ricerca** — 185 notizie
 - **supply** — 41 notizie
 - **threatintel** — 5 notizie
-- **vulnerabilita** — 603 notizie
+- **vulnerabilita** — 604 notizie
 - **webapp** — 188 notizie
 
 ## Fonti
 
-- **agendadigitale** — 12 notizie
+- **agendadigitale** — 13 notizie
 - **amnesty** — 3 notizie
 - **bleeping_gnews** — 123 notizie
 - **bleeping_mobile** — 5 notizie
@@ -128,7 +128,7 @@
 - **record** — 7 notizie
 - **sansisc** — 6 notizie
 - **securelist** — 10 notizie
-- **securityaffairs** — 19 notizie
+- **securityaffairs** — 20 notizie
 - **securityweek_gnews** — 110 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 20 notizie
@@ -353,12 +353,14 @@
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | helpnet | Signs of sensitive data keep turning up in workplace AI prompts |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | helpnet | RedAmon: Open-source AI penetration testing |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | helpnet | Native Instruments discloses customer data breach caused by an unrevoked credential |
+| [2026-12-21](2026-12-21.md) | Selezionata | policy | agendadigitale | Minori online, l’EU KIDS Act cambia le regole del design: cosa prevede |
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | thecyberexpress | Microsoft’s Satya Nadella Asks If AI Is Breaking More Than It Builds |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | securityweek_gnews | Konami Data Breach May Affect 2.2 Million Records |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | infosecuritymag | ICO Warns of Record Year for Cyber-Related Data Breaches |
 | [2026-12-21](2026-12-21.md) | Selezionata | cloud | helpnet | GitHub AI Scan now flags weak cryptography by default |
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | securityaffairs | Fake Christmas invitations used to install remote control software ScreenConnect |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | thn | FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist |
+| [2026-12-21](2026-12-21.md) | Selezionata | mobile | securityaffairs | DarkSword iPhone Exploit Kit Hid on Lavazza’s Websites. Volvo May Be Next |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | agendadigitale | Cybersecurity, quando il legittimo interesse giustifica i controlli sui dati |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | cybersecurity360 | Crittografia post quantica, perché le banche non possono più aspettare |
 | [2026-12-21](2026-12-21.md) | Selezionata | identita | bleeping_gnews | Critical Keycloak flaw reportedly exploited to hijack accounts |
