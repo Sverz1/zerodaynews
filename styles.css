@@ -607,7 +607,7 @@ option { background:var(--bg) }
   position:relative; display:inline-flex; align-items:center; box-sizing:border-box;
   color:var(--mz-ink); background:var(--mz-key);
   border:0; border-radius:0; padding:0 7px; height:32px; max-width:100%;
-  box-shadow:inset 0 0 0 2px var(--mz-key),inset 0 0 0 3px #000,
+  box-shadow:inset 0 0 0 2px var(--mz-key),
     inset 0 4px #fff3bb,inset 0 -5px var(--mz-edge),2px 2px 0 var(--mz-shadow);
   font:600 .75rem/1.3 ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace;
   text-decoration:none !important;
@@ -620,12 +620,21 @@ option { background:var(--bg) }
   background-size:3px 1px,1px 1px;
   background-repeat:no-repeat;
   box-shadow:
-    inset 0 0 0 2px var(--mz-key),inset 0 0 0 3px #000,
+    inset 0 0 0 2px var(--mz-key),
     inset 4px 4px #fff3bb,inset -4px -5px var(--mz-edge),
     1px 1px #eba343,2px 2px #cf7936,3px 3px #a95b37,
     4px 4px var(--mz-shadow);
 }
 :root[data-theme=light] .mz-link { --mz-shadow:var(--mz-ink) }
+
+/* One-pixel steps in the ink line. The four corners stay square on the outside.
+   Nine-slicing keeps the individual pixels intact while the key unfolds. */
+.mz-link .mz-rim {
+  position:absolute; inset:2px; pointer-events:none; box-sizing:border-box;
+  border:8px solid transparent;
+  border-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='28' viewBox='0 0 28 28' shape-rendering='crispEdges'%3E%3Cpath fill-rule='evenodd' d='M4 0H22V1H26V3H28V23H27V26H24V28H5V27H2V25H0V6H1V2H4ZM5 2V3H3V7H2V23H3V25H6V26H23V24H25V22H26V5H24V3H21V2Z'/%3E%3C/svg%3E") 8 stretch;
+}
+
 
 .mz-link:is(:hover,:focus-visible,:active) { --mz-key:#ffe58f; color:var(--mz-ink) }
 .mz-slot:has(:focus-visible) .mz-link { outline:2px solid var(--low,#30bfa1);outline-offset:3px }
@@ -2186,6 +2195,15 @@ textarea { min-height:28dvh }
   @keyframes note-open { from { opacity:.2; clip-path:inset(0 0 42% 0) } to {opacity:1;clip-path:inset(0)} }
 }
 
+.it .defensive-prompt:is([data-prompt-tone=fix],[data-prompt-tone=defense]) :is(.prompt-editor,.prompt-preview) {
+  text-overflow:clip; -webkit-line-clamp:unset; -webkit-text-security:none;
+}
+#list .it .via-news {
+  grid-column:2; justify-self:start; display:inline-block; max-width:100%; padding:3px 0; color:var(--meta);
+  font-size:.78rem; line-height:1.5; text-decoration:underline; text-underline-offset:3px;
+}
+#list .it .via-news:is(:hover,:focus-visible) { color:var(--ink) }
+
 /* Square publication artwork has the same optical anchor as the discussion key. */
 #list .it .credit .source {
   flex:0 0 44px; inline-size:44px; block-size:44px; padding:6px; justify-content:center;
@@ -2206,7 +2224,7 @@ textarea { min-height:28dvh }
 }
 #list .it .byline > .credit { gap:8px; justify-content:flex-end; width:auto }
 #list .credit .mz-slot { align-self:center }
-#list .credit .mz-link:active { box-shadow:inset 0 0 0 2px var(--mz-key),inset 0 0 0 3px #000,inset 4px 4px #cb8136,inset -4px -4px #fff3bb,1px 1px #cf7936,2px 2px var(--mz-shadow) }
+#list .credit .mz-link:active { box-shadow:inset 0 0 0 2px var(--mz-key),inset 4px 4px #cb8136,inset -4px -4px #fff3bb,1px 1px #cf7936,2px 2px var(--mz-shadow) }
 @media (min-width:1200px) {
   #list .it .byline:has(> .codes.cve-summary),#list .it .byline:has(> .codes:not(.cve-summary) > .risk) {
     grid-template-columns:minmax(0,1fr) 200px;

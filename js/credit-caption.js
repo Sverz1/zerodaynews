@@ -8,7 +8,11 @@
       if(!name)continue;
       source.dataset.tip=name;
       if(source.matches('a')){
-        source.setAttribute('aria-label',name+' · '+(document.documentElement.lang==='it'?'Apri articolo':'Open article'));
+        const it=document.documentElement.lang==='it';
+        const via=source.hostname==='news.google.com';
+        const action=via?(it?'Apri tramite Google News':'Open via Google News'):(it?'Apri articolo':'Open article');
+        if(via)source.dataset.tip=name+' · '+action;
+        source.setAttribute('aria-label',name+' · '+action);
       }else{
         source.dataset.tip=name+' · '+(document.documentElement.lang==='it'?'Originale non disponibile':'Original unavailable');
         source.setAttribute('role','img');

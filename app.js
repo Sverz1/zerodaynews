@@ -793,9 +793,135 @@
       "url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/"
     }
   });
+  // Verified publisher, title, RSS GUID and timestamp within one day.
+  // Only the unchanged, per-article aggregator link is eligible.
+  const googleNewsArticles=Object.freeze({
+    "b2f409de": {
+      "source": "bleeping_gnews",
+      "added": 1797521391,
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOM2NlNUY5eF9OSVpyVlBCdm9PNUJ6Qkd5bS13LVRuYmkxODRlbl9rdm5IMTNtbTdTaTlHZzZuM09YQ0JCNExERmpKZUdwb1IzLWhON3d2M2xHVzJpek9ERHZ2akNVUlA1LXNCZnI4TFUyX2dsVG1FYkM3Uk1DMU9BX2d4bUNXdG9xNzY1T1NWWlNhYzA4UHFrbGxRSGU0Nm9lY01rMTFNM2tMeXEzVDdLN25qVjNsUQ?oc=5"
+    },
+    "18c451df": {
+      "source": "bleeping_gnews",
+      "added": 1797513888,
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRFgzU0tsS1NxdUtjRFpXeXczUllpd1k5NFZVX3R2djc1UzM1eVZNTnNxay1QSko4LXBNd1FpeWcwQlNZdE96MUlrS09PRVc5QkE5Y2I3S1hxZVhxMGdwQUc4RVVHY2dTTU5hUHFqd052NEFBU1djVUxtM0FRNXNvS2pYUWdsbVd3MnNDUndwaXRMT2trdDExbm9mV0dlejdKYjNRS9IBqgFBVV95cUxQT1o2Y1N0eGZYdWdTc3RrSG9wcDNLRUwyQVREUV9McC1Ic0RKVlpOZkx2N2hiUFpyV3VTREpZRUxOazFlMXEzVHhjRXM4eGEyN2pwOHJjZ2luYld2UEVRQmMxUFd1UUZ3X2ZwdW5sdTJjNzhTVkpxU2ZzMDE5dDVwelF2THlnR0dVd0ZXLUQ5eS0wQjhaMkhPaHFQRGxZTnhiRkNPaGdxTzNRQQ?oc=5"
+    },
+    "317917b9": {
+      "source": "bleeping_gnews",
+      "added": 1797510102,
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbHRkeXFtQnprb21PUy1zU2d4ZTA1MF8yX0R0ZHhHYUVGemY0LWZTaG5MY282ekpEdHc4V0xZeXluU1RKOU5KRFBhRGpFbnZzQVR0UkZhUHZNeGc0S1NPU1Q2eldZTFhRLW9MUVlrQ0lfakxGYUNZUWNvRXBUN05KTFdTYUhjVzBfd3V0eVROWWxSZXVhNXVuenNKTVZiZTBNdlBiZVJEUkM0YWdsNjNQYUNB0gG3AUFVX3lxTE9ST0VTQUFneDNUVWlSRjdsYXVGdnh3ZEVzTkFNdHNmdUZEVmVhMVlERTVHNFlCYWh4cUFOV0kxYmNyNzk1djEzVkF1R2pjQmpOUjMxMXdwaEthTUZXZzFPN19lM2lKV2xFSWJ5ZzNpekFvY21hTHc1VVFxR1FpSzJWWHBPWERvNXpBVmxfS1VQLVJFblVvTzFtN3EwakZ3RmFidS02S2JzZW44R21pMGEzYXNOQ0Vycw?oc=5"
+    },
+    "4718c5df": {
+      "source": "bleeping_gnews",
+      "added": 1797453963,
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPV1dhbjM5WTJwMXUzY2FhT1V3SDNWZUhWQ2tpaVd6SVVtRU5MOXNxQkhzTmt0UGJ1WTFEQlVBVzJlNVFJTDZ3ckNjdUs2Y3EzTmVlbWdrSFcxOUVaYzVuZWhOc0ZhV2t4ckhGaUt1U2tZU1dOb0NoMHVYQ2pQc3lRRWo1eFpFalFmaU4zMFVMTDVJTmtnZ19CRW9iemRiaHlJM3FvNVZKSm1YRzV4bzFyQjV4M2R5bXVz0gG-AUFVX3lxTFBpT3ctXzlMbVR2RUpaTzN5ZThHWWNtSXBEME9YOG9QWXd6QnY4SWVvVWF3bVUyb1Jta3lINk5SblVPVzlJaFprNGxSbzdwWnRMSmxVcUZEZW5oSk1Mb2QwNF9zSUhBeWdYb0VQRTd4b2h6b1ZVUDV0cVJZYWd1dmxpb2xzeF9LWnhkcnF2OWUxSVdPNlFIbXpEc2xpRW1nNkNDNUVRRW1tZmhMNElLV2MzQnZteXJDSm9OVE1mWmc?oc=5"
+    },
+    "fb9ae0b9": {
+      "source": "bleeping_gnews",
+      "added": 1797439567,
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTEV4SWlWakdXVFV6QnZIRE1xekdCeV81MWpUMk1jZGREbkY2dnBXZEdtdndzeW9zaW1US1ZmQ1JFTWQxblZuMzFfZkM4NTBOaHlXeC1XUThtdlFTQ3J5NmpqeVJaeU1LWkliU1lPemY5MHh1eXJtSmJmT3U0eU5JWWRmeDQybFI2QlppZE5EaWQzYnpEdVRQQnRnVUlRSTNZUEhxeW9XTkFfeWh2TFNpRlNxeWI3UjRsZ3Zj?oc=5"
+    },
+    "a4865ec2": {
+      "source": "bleeping_gnews",
+      "added": 1797418444,
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZTc2dk8zT240R2p4MmhkeGxEU0NEa01VdkR4TGNqbFNadnRlUDh3MTUzRlpQdEpFT051QWxXbkNtcWl5dExLRHN0TnJjdlRFdS1vajFnTGNZVks0YXNLemkweXZzcy1PREF3N2NLR3FLSm44UjhfSkYyOEpBQlEwODJfOWRPSkhqbXhZWW9JTDBzbFN0WWx5cExQVjJySHhvVC1UcXBqMk80blh0OFBmVW1R0gG3AUFVX3lxTE5tM2owM01MdUo5VlhNbVZxZHp4LUk3b0NnbjJwbEFWZ1F0T0hsay1rek9yNkxyRksxcUhvdE9ick9EczQzdEVTVlR0NlZrb1ZXTVZWbFdTTUs1YVgyYkVZRHRaRC1kODRXM3QyUDF5WnZyR3diUExCMEx5LXZ4eDk1LWtOV3lrZkZfNndyeVRuMjN6d19Eal9ndUZEckJyZTV1RW9BSUx2Yklxd2x6N0NXRmRITXduTQ?oc=5"
+    },
+    "e5f5ef66": {
+      "source": "bleeping_gnews",
+      "added": 1797328467,
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaW5raE9ycXoybUVmdFdkTG91V1diVG1EM2FXS1hmSlRyNmVwV1lFTm90WEtrcDVlaDROY3NuWTlxaVlTM3l1QmJ3NnhpVHJ1M1g0WV9rMFlLcEFUX3VNMy14ejA2Vzh4S2NBSVlMd2ZPVFFKZWVJZDdKZWtpVEZpQ09WNUxnVEJCZ2l3T2pGZ2lNVFNLRE1QTkZNQWdTRl80cE1fdm1uWGx2LVNrbnFwZVc5dTc4eXRl?oc=5"
+    },
+    "46c67bf4": {
+      "source": "bleeping_gnews",
+      "added": 1797248783,
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbjhUZkxHNm5vd0JNYzZUWXlmeGRFenoxRFNvakJnN2JUQVByanU0cVFvZUxZSUxQMTVrRXhJc3VfMEZwakJvMXdjYVlmSGVvOXV3T01JVE04dUhLdjBnU3hPaWVkRmxFdXNNaGh6X19CRjY5WVlvdmxvRXRsdUYzWXhqTnNZOXI1SkNueTZFT3loQnBxUkxkMHZLN0FzN1RKaW9KZWVPWGZ3R1cwNmfSAbMBQVVfeXFMTnlfUTdZTUhfaVFGYW0xYWNDeU1iQ1hzV25GaS14ZFJLbEp3OUYzbGlUbDgxNTRfS1pYUWNvRy16ZUYtN3puTTh4Y1U2WFdBZXVqWlpndTM1U25kZnV1NXU1ZTVzcDJTbG5saXNKdFZkc1J4c3Q0bXAzOEZMTENid0lNdW5udEVfNnNUNE5UU0NUN2R0RXVQVndqbVRZOF9IdjE5Q1FQV05LdFRtMXcxdXZJWnc?oc=5"
+    },
+    "8f17dd90": {
+      "source": "bleeping_gnews",
+      "added": 1797237869,
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNHBRamxIZmYtMjZGU0xmT1dSZWx0RF96bHc2WG5LRmlnRHIxUDlEOVN3cXpFbHRDV0VFaGdFeUVSVElYdTZxQlMxSDBSaGhvcUNoOEdOTFo0bjR3eGFKeFYzS252S0psdko5cXlWWnYtNmdOblhDS2xydFI5UVNjZXlVbnhtTUJudkhwSEZrQ2RWZEQ1Y2RoeU1adTU3cXdYaFVZeE9mWmxaQlNoYjJr0gG0AUFVX3lxTE1VVVFjVlhJRnQ4RXc1MDNpZldPR2cyNDZyWmg5aklINElNd0lkeHd3T1FxNW94R0NBZTl1ejNpaHVhOE94LXhxUXRqZk0tMl9OdGR3QjhwcXRoV25ZTzdmWGphVm15Q1BRT1U3NTBiV2laTXh0RHM0Q3Bha0kwV0lrVFNOT1JaQ0M4OTVKeldnOTBkQ2swTUQ4bEcybUJQSGRxYmZ3M1pUY0lEaTVqNC1yeHpiZg?oc=5"
+    },
+    "d0ee54b3": {
+      "source": "bleeping_gnews",
+      "added": 1796976000,
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbmxacXhza2Y0V1BJY250aEp6dC0wejJSWnZBaEYyRmtMc3I5NnhmSzdLNDFhQ2YyX0hvc1h1UlNpUktPMnZtMjJBV1ZSRnl0c3g2M0lILURDdU9PRmRSM21YSFFmM3NjaW8zd2ozOS02WkdZUy1TWGdlY28yaU5QYWs3ZmZnREFNYXZqdHM2ZUpwMHRBQ19oSnYwaFNiaUJKalF3SWllWE15UlEteDQ2d9IBtgFBVV95cUxNVEtzNG5pR1BaOS1NX0gwY2ljaDRJRGl4eTdRbmJFZDlqd1N0WDE1eVB3SXNGRzJHT1ZYSGRDM2pHR0ZBd3NtUW83MG9tY2U4S3BEUFBTZm9JZkpYeW4tLUlOMG9aT05ubW0tb2UzV1ZXVHcxeEVDeW5TTG9pNEdpaHB1MGZFNXZUMENZMlhmRjRtYmNIRUF4VGFQbmxiTmdxUFNiV01wdms3LUU4bmxGbTV4M2dydw?oc=5"
+    },
+    "1dde2457": {
+      "source": "bleeping_gnews",
+      "added": 1796716800,
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSTNMblQ2R05KNk5MTnVQcWNCOEFidnFWaTkwZzQ4cWd2OXVuc25CVUlHaGZxTlNXc2pJZVYyTFVlRE1CVW1zVFBrbEF3M01mUnJCQUJkWlhKbmhFVFZVTkpIcEEtaC13NTdpZXg5VVoxRUJ2bmtVdmhJSUZlUmZBNGxYNmh0ckFXSmVVanVITm5XRXFXb2RwWmZvdFF5QlBtb1JtcFV0NkNfWkV2SG5kaHlEYXBOamtt?oc=5"
+    },
+    "d3c78734": {
+      "source": "bleeping_gnews",
+      "added": 1796630400,
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdmc3akp6bGdfUVdtMjZwbVNUYUlQSXRzVmdjWU42XzNJclpuYmNDRXhXTHhYcTktOHZMU1BfRnhyNVVhcnhSVFpWYWlHQUctb2tXRGRMRUpybWFTQS1zNnNBbXZTY2c3WFR5SzRvNVJxM1JFeFNTcENKN3kwa2o1TWF5QU02V2h2QUcyNmkwaU5MS3llY0cyMEpSdkpUTzh3Q09HYnhJb3dnaGJZ?oc=5"
+    },
+    "f0484871": {
+      "source": "bleeping_gnews",
+      "added": 1796284800,
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQX19UV05jTzhqM0o2T09FZzM3RDdTZGkwRGhhUnh0aXpJNlBVSXV3LUZ0N0tSZVNCQkJoenloeTNSRjkxX2ZOMlBsS1Awa1Vwak14SGFISDVMd3dvckp1Ym5mY2htYS1hVjduQmFGYlFCbjVsY3JmeVZnU1RJWEswSzFuSlh6eHJjZXdhUzJFazNXX09iM1dFckdhd20wOXNQdks4UjcybHhPcmpQMjhVN9IBtgFBVV95cUxQY0t4TTFEWVhEVmZTNU92Q21vZG1TVlRzUnZyYllUTHR6V09rUGlLaXhuMkY1R2xkZ2prcUxZYVp2cWcyaThiWTBheW1UZUlFTW92WGkzM2l6T3RCajJMU3pyek1PcTVaQXhPU3VRVktFLUdRWll0c2tRbjI0WDVmRW9VdnNJcjd3SFFpTlVEOC1aZ2I1VFJCTFIyc3d3aE5vVnNfUWVvVXhmaUpTVHM0dlBmZGRxZw?oc=5"
+    },
+    "02f23547": {
+      "source": "bleeping_gnews",
+      "added": 1794470400,
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdWZ0MFhYUmdlQ0U5c0J6OW5xQmVyMGtWUVNZOVEtdjRWSmhHVmQtbW1kbV9DQ2dpZUpLVkVvdHRRR0xkRXg2UTJzQWhld3ZkakxXOHBnYkpiSERNM1dqdGhwNUZ3X0xVbWtBZ1VQT2hzczBPa3JDbzFZSHF4N2VpMDlKTFNvTHZCZkllLXJtOE50M1N1M2RESy1mSjRZRmp6SDM3dHNkVU9TNnQ2TmdsekoyMkdrZVY0ZXU2WDg4LURIcjR0OS1vVnBSOW5PeGVMSU9j0gHYAUFVX3lxTE45b1BRXzFPRE5jb2MzT01TLUZqUkpvd2RFYTVmaDh3OWMyWGh1SGlPQlJQcXI1RmZFT1hJYWxJU1JjMllVOWUwb190NW90bUhHNld0Tl9tTnFGZjl5a2VCRklDOFpXYlAtajB5RkNvNmVRMTF6elNQTk9SWHgtbE4tTUtaSVZUYlMtY3hjdHBLSHNfOVhvbDNIeWh2Ym8zSXVpUThpRWJxTTVraXl6QkNDZ25PWUh4dEVZeXp2TmI5dDVXZEl1TWdFYmdIMVQyelFrTHNUdkZwaQ?oc=5"
+    },
+    "2bfbfc47": {
+      "source": "securityweek_gnews",
+      "added": 1797426023,
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaTRwdjU5S0NZdXV0T2RoclA4SW11RXlwNk0wZXBSUHlVamhad0xxTFFhejl3NEVKWlRWMDd2UWxJeHdpMDBVck9wNTRrZWhmYmxsSGhjZnpBdVBuamotLW9tQnhLM1F4Zmd4NTNTMl9VYmFDV2xxdkZycG5KZzNSdV9ySlJzWmlWU2VzQVB4Z2d4eG_SAZgBQVVfeXFMTXF1Qzc4MEJlNVpNVEZ3Y3RHZ0ZBaG51RGFBNDBZUFF5cnhPX0VkX2xXS3V4aGZKM0dSaUF4RjhtNnMyaGZuN1p2czNDN0JSQUUyQ3VqazhHTWRQWTU2TWRydXlnTG5Pb3ZycHZHcE1QdDF3SHZEYy1hdWs3T2tZVzZEMEF3b01SSDM0b2VpaXpKc3hwZ1FDQXU?oc=5"
+    },
+    "8a71aeb3": {
+      "source": "securityweek_gnews",
+      "added": 1797355593,
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeW5lS0hhWVhXbWpkSnQ4Q1ZtWWtfOHIzWDlvamVITk5ydEx2NFdQdzh2YU1Fa0lMckg5X01IR3ZzcUQxZE1RVU1nNGNsLThTYUtBV3hFdVpMQmNEbWljQzVXY0Z1b0llSmhSeWRSTjVGNnpOZUIzcE1uUHQyanQ0YTBkeXFXV3YxWUo1WDZET0daOFhjb0FpOTVoV2zSAaIBQVVfeXFMUE5rd29NU3lDcElDSy1FOXBMajFVNzU3RlU3WkNHajBEQXVNcENWWVFtN2tnYTY0YU8xU0pRUjlPRzRDdm5RbmlBX0U1QlBPdzlaQUJIZzIyNjRmdGh0NVppOVNmMW1PT0wydWpmQ2FYcHVrWE5iRkFNRFRmZ3pUakFFRDFRdTR5aGFOT09Bd2pjbGpldmpDRkUzUWZuLTB1b3Nn?oc=5"
+    },
+    "bd9bfd2c": {
+      "source": "securityweek_gnews",
+      "added": 1797258020,
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVFlIdFoydXVHRmxMUm5DaGl4YjZQaVgwb0N5b1NJLS1tNWhsSFhSN2hEZmtEMldUWmxOM1pwcXo0dnBDa28zR29qa3dmbjJkdnlMS3JZMjgtZnZlUk5DYVd5VV9YX2QzbWRlbVBDWlVRWW5VYklwc1ktTGxQTlppR1lyeDRpRFRPQ1NSVFhfLXhSZjNPT0xXQzRkM0F4Z1FSbmd30gGoAUFVX3lxTE0ySFgyTXlIU3l3Ml8tcmZyNU5hUTBYX01RbFVYWUdTSEVHYVRzQXM5NnJvNWFrQTFIUVA2SklyeVBQQkF1SDFKV1lYTE1kYTZuY2F6ZjFKRWZTODNvQl9mZ0JoS0pkazhoUGlBaml6TTMzdGp6b0RMUkZzR01JVVJzMC1KZ2x0aEJHMkJKT3BWbms3WUZuVjJsM282eVpQckFNYmxaNjIzdg?oc=5"
+    },
+    "34c065d2": {
+      "source": "securityweek_gnews",
+      "added": 1796803200,
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNkFybVdwR3ZlLURiYWU3bzdaeEVaZjVFSGVUeXhmaGRKTlhEZTVNX002cjB2VWhkZFAzTjN3X1hMdDREOTJpc1p0SzEzOGdWX1AyV1Q2TmFGNWxkb0JNd3hzcjQ3THNkdUstZ2lTWlVjYlh2WGxIVTVVY01LQlY1T1FFeU1OSC1tM1dWSlFqSFRsNUJmR1F5WXNqYmJtbk1JNUFuWtIBqgFBVV95cUxNaU5fQXo5UnptbDNqbDM1aVFESG9sRl85SWN2UlF6ZGdOUl9aYVp5X3pTd3FETGlicFJsdTVndVVvY0x5SzZWeTZZd3l0al9YQzhzT0U4bUhDMVZxY0swdFM2ellJNnAtc2ZNd2FjSHNQUFhNclJ4T1oxcm9XMW44cHo0SDdoOEVVUVd4WHFvR2QtYzRhbXEyNDJvekVjZzM2dEphcjZmdGtDQQ?oc=5"
+    },
+    "0f02e7d8": {
+      "source": "securityweek_gnews",
+      "added": 1796630400,
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZHJkS2k4YmlQZDhZUDRfZnItYjJxNk1nNEduTEtxTnB4ekJaTER5Z2dhVmdQVGtTb09Ja0ZfZVZ2dGVKTXpZREV1cVUtY2JOZHpnaGp4NFVlZHJIaVFJa3RHOWlTX2JkdHRPdnFJV2Z3NWh3VTZXSnhDbGxqaHJ4QmRfSHE5cU02MHhuRkVHOGNBYmotTUMzd0xkb1NLLWw4SkJJeDIxSzZ2Y0HSAbABQVVfeXFMTVpMNDhKV1hCOWNLdnZyQ3EzVU16UG9HRi1VSGVSblotY3llY3ptOEN5NWJIcy0wQjBuU0hIMS1OU0hXSllQR2JBXzZXVXpBWHpFdnhNbXRjRVlyQ2p6b0MxcTcwdGUtaTNMaXRwRlNSQ09ZMk1rNjhIZzhrZHRfZ0VxR3FRdmhScmdobUtOdnJVSVJ3anROMF9JTnpxOHE1ajBFZDVGQlN2YlozOUZXOVY?oc=5"
+    },
+    "12c969cc": {
+      "source": "securityweek_gnews",
+      "added": 1796457600,
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZkt6UDBFS1dXcEhLY0hkVUwzVERkU0gtR3IwaDE4TzFOR0V1UnM1RVZ1MFZJNC1EQ1g1aWt0MUxTeWc1RzduVi15MENqbXJZcllib1F4YTZxRmNBVlFOd29YX3c5S0QyRXpuOVdZajNUY0gtTzBQZmRGWWJ0a3pabmxwTVdPMWNtVXZGRkRvU1F1cGxMS2tPVzBGR09XVThEV2FuX01FMnlUdw?oc=5"
+    },
+    "16813668": {
+      "source": "securityweek_gnews",
+      "added": 1796371200,
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOFVnX1ZOeHZlSTVYRDNkZFFmNS12U1U4N1E4ZC1NT0wtYUhDMXU3aVl1TGZFaWh1NWdiQzVtdlZCMmxxNnk5SEFJQUs0eTkyQi1LUHZhRVZYYVplZkp1d3RKSHQ3N1lpMU94MWhaeHBjUnhFeUpJY0NPNjhGTXFtRVNCQTNsd01oY1kyRHI0aWHSAZYBQVVfeXFMTWdKeVdBTEVmQVMya1JHUkhFNk44Qm12TExQa1o3bmRISnlEckpSVERtbXRRWldrY2VlYVhGRHl5MXVlTGUzNktST1diM3A3UU5zU3RVNGM4NmJTbmhoVHRINkNqYjlGQ0dUeEpSODBUT3JtanNUWVEwemJRdllTM3FRU3ZlY0ZvNGp4YkFxM2VJUUVhejJB?oc=5"
+    },
+    "c35d4258": {
+      "source": "securityweek_gnews",
+      "added": 1796284800,
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOLWhlS25QZDJlTUJ5ZWVra1NxNDJnbWgxaVlEcmp5MENMNEpqelRNdGFabDY1SXJxY1g2NmwwYU1Od0JlTnBCb1ZSaU92WE04UFczZl9YNkE2LXRKNFFNU21FenhQVENzUDVNZnF4UFp1aDJGZWNvSzRqWXBWLVZpcFNXWTRPX0h2OTY4MnBTendGUXhFWTk2VmhzQnlKM0NTRDE1TmNuM3XSAa4BQVVfeXFMTmhJZ216OG1iMVdkZ1d2YlBiWDRQOFlzcE5tOTlwX2pjclVwektSbGxwQUVTQXJaOW5BektFSVVMTlQ1bTc3SEVIdzJTblEyRE4yNlNMWnB1RlRWQk1uSWtYSndEZHc1TnRPdnZYWkppcUQ1amZmLXp1Y29HeFBpay1xTEFPY3RCdVpDbnVZM2U1N3k0M21CTVhpeHJXOEtUcnNuWHBZSExCT0NtbEJn?oc=5"
+    },
+    "c0e777c5": {
+      "source": "securityweek_gnews",
+      "added": 1796198400,
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbmZtdS1QSk1iRmNfVm4xQUZSalRjbDFHN1BfcGtkMVFNVEpCQm9uYWFNRVphUTk5T3E2elNNcGFTQ2cxZjBZeUMxX3Q3NDN1NUs5al85UnBiRWcybzhOTHprYi1pSHlkZDZiTGVZejhLZEd2UkdYZnJBMkhFMjFYUHR4YlhHbF9rQnVBLVBMeThhWEJ1clIzaWdB0gGfAUFVX3lxTFAxZi1zZU40YXVnOEdhajJOX3dwbTROMTVNU1N1QWgzYmxNZjh5SGNxSndyMFZKTS1RTjVQMkpYR1RWR1phdkRWbndwTjJLT3hoVkZNZ2IxbjZVMTM3QmphZUZKbnljaG03aWFzTXJid2N2eVZ0R0pvM1JxdFJQWHRjOWxlR1pnSV9Xd1hhLXlKWkd6SkRiOXhRcXh0Q0Nzdw?oc=5"
+    }
+  });
+  function googleNewsMatch(it) {
+    if(!Object.hasOwn(googleNewsArticles,it.id))return false;
+    const r=googleNewsArticles[it.id];
+    return r.source===it.source && r.added===it.added && r.url===it.url;
+  }
+  function googleNewsLabel(){return text('Apri tramite Google News','Open via Google News')}
   function originalArticle(it,a) {
     const checked=editorialLink(it,a);
     if(!geo && !checked.url && !Object.hasOwn(editorialLinkReviews,it.id)){
+      if(googleNewsMatch(it))return it.url;
       const match=verifiedPressDestinations[it.id];
       if(match && match.source===it.source && match.added===it.added &&
           (it.source!=='hackernews'||match.url===it.url))return match.url;
@@ -830,7 +956,7 @@
   function mz(it) {
     const name=text('Discussione MZ','Discuss on MZ');
     return `<span class="mz-slot">${external(DATA.links.comment,
-      `<span class="mac"><img src="assets/macchinazero.svg" width="18" height="18" alt=""></span><span class="letters" aria-hidden="true">${esc(name)}</span>`,
+      `<span class="mz-rim" aria-hidden="true"></span><span class="mac"><img src="assets/macchinazero.svg" width="18" height="18" alt=""></span><span class="letters" aria-hidden="true">${esc(name)}</span>`,
       'mz-link',`data-mz="${it.id}" ${label(name+' · '+text('Copia titolo e link','Copy title and link'))}`)}</span>`;
   }
   function codeRow(code,extra=false,omitRepeatedId=false,compactScore=false,referenceStory=null) {
@@ -1033,6 +1159,7 @@
     const a=geo?lead(it):null;
     const id=it.id;
     const target=originalArticle(it,a);
+    const indirect=!geo && target && target===it.url && googleNewsMatch(it);
     const expanded=wanted('item') && keyOf(it).includes(wanted('item'));
     const controls=`aria-expanded="${!!expanded}" aria-controls="d-${id}"`;
     const stamp=it.added;
@@ -1060,12 +1187,13 @@
       ${reading?`<div class="story-clock">${clock}</div>`:''}
       <div class="copy">
         <div class="headline"><h2 class="ttl" dir="auto">${companyLabel(it)}${target?external(target,esc(title(it)),geo?'original':'original title-detail',
-          geo?(title(it)!==it.title?tip(it.title):''):tip(text('Apri l’originale','Open original'))):
+          geo?(title(it)!==it.title?tip(it.title):''):tip(indirect?googleNewsLabel():text('Apri l’originale','Open original'))):
           !geo && !sentence && !it.editorialCopy && !hasGroup ? esc(title(it)):
           button('expand',esc(title(it)),'class="title-detail" '+controls+' '+tip(geo?expandHint(expanded):summaryHint(expanded)))}</h2>
           ${geo?`<span class="category">${icon(it.cat)}${esc(t(it.cat))}</span>`:
             topicStrip(it)}</div>
-        ${sentence?`<p class="why" dir="auto">${!geo&&target?external(target,esc(sentence),'original'):esc(sentence)}</p>`:''}
+        ${sentence?`<p class="why" dir="auto">${!geo&&target?external(target,esc(sentence),'original',indirect?tip(googleNewsLabel()):''):esc(sentence)}</p>`:''}
+        ${indirect?external(target,esc(googleNewsLabel()),'via-news'):''}
         ${reading?`<div class="story-disclosure">${disclosure}</div>`:''}
         ${geo||featured?'':urgent(it,true)}
         ${hasGroup && group.main!==it.id?button('expand',text('Vai alla vicenda','View story'),
@@ -1670,6 +1798,7 @@
     const name=promptLabel(mode,featured);
     const titleId=panel.id+'-title';
     const editorId=panel.id+'-text';
+    const readableNote=mode==='fix'||mode==='defense';
     panel.innerHTML=`
       <div class="prompt-head">
         <h3 id="${titleId}">${name}</h3>
@@ -1682,7 +1811,8 @@
       ${featured && featuredDefensiveModes.includes(mode)?`<div class="prompt-buttons prompt-modes" role="group" aria-label="${text('Flusso difensivo','Defensive workflow')}">
         ${featuredDefensiveModes.map(key=>button(key,esc(promptLabel(key)),`aria-pressed="${key===mode}"`)).join('')}
       </div>`:''}
-      <ul class="prompt-preview" aria-label="${text('Anteprima del testo','Text preview')}"></ul>
+      ${readableNote?'<div class="prompt-preview" role="group"></div>':
+        `<ul class="prompt-preview" aria-label="${text('Anteprima del testo','Text preview')}"></ul>`}
       <textarea class="prompt-editor" id="${editorId}" aria-label="${name} · ${text('testo del prompt','prompt text')}" rows="6" spellcheck="false" hidden></textarea>
       <small class="prompt-status" role="status" aria-live="polite" aria-atomic="true"></small>`;
     panel.dataset.promptTone=mode;
@@ -1692,12 +1822,14 @@
     const copyLabel=copyButton.firstElementChild, copiedLabel=copyButton.lastElementChild;
     const preview=$('.prompt-preview',panel), field=$('.prompt-editor',panel), status=$('.prompt-status',panel);
     const pick=$('.prompt-cve select',panel);
-    const readableNote=mode==='fix'||mode==='defense';
-    if(readableNote)bindDefensiveEditor(field,edit);
+    if(readableNote){
+      preview.setAttribute('aria-label',text('Anteprima del testo','Text preview'));
+      bindDefensiveEditor(field,edit);
+    }
     let statusTimer,copyVersion=0;
     entry.abort=null;
     const baseStatus=()=>{
-      if (entry.loading) return text('Caricamento prompt…','Loading prompt…');
+      if (entry.loading) return readableNote?text('Caricamento','Loading'):text('Caricamento prompt…','Loading prompt…');
       if (entry.error) return entry.error;
       if (entry.generated) return text('Prompt pronto','Prompt ready')+(entry.model?' · '+entry.model:'');
       return '';
@@ -1715,9 +1847,9 @@
         field.hidden=false; preview.hidden=true;
         if (field.value!==entry.draft) field.value=entry.draft;
         if(readableNote)sizeDefensiveEditor(field);
-      } else if(readableNote && draft) {
-        field.hidden=true; preview.hidden=false;
-        preview.setAttribute('role','presentation');
+      } else if(readableNote) {
+        field.hidden=true;
+        preview.hidden=!draft;
         preview.textContent=entry.draft;
       } else {
         field.hidden=true; preview.hidden=false;
