@@ -1,13 +1,13 @@
 # 0dayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-21T14:10:46.612981Z
-- Notizie: 1348 · selezionate: 1321 · scartate: 27
+- Snapshot: 2026-12-21T14:20:42.725782Z
+- Notizie: 1349 · selezionate: 1322 · scartate: 27
 - Notizie con PoC: 74 · link PoC archiviati: 3522
 - PoC locali: 835
 
 ## Giorni
 
-- [2026-12-21](2026-12-21.md) — 57 notizie
+- [2026-12-21](2026-12-21.md) — 58 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
 - [2026-12-18](2026-12-18.md) — 121 notizie
@@ -65,7 +65,7 @@
 
 ## Categorie
 
-- **ai** — 308 notizie
+- **ai** — 309 notizie
 - **altro** — 25 notizie
 - **analisi** — 2 notizie
 - **breach** — 260 notizie
@@ -82,14 +82,14 @@
 - **ricerca** — 191 notizie
 - **supply** — 42 notizie
 - **threatintel** — 5 notizie
-- **vulnerabilita** — 608 notizie
+- **vulnerabilita** — 609 notizie
 - **webapp** — 190 notizie
 
 ## Fonti
 
 - **agendadigitale** — 17 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 125 notizie
+- **bleeping_gnews** — 126 notizie
 - **bleeping_mobile** — 5 notizie
 - **certagid** — 10 notizie
 - **checkpoint** — 15 notizie
@@ -366,6 +366,7 @@
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | agendadigitale | Perché l’Aeronautica lancia l’allarme sugli attacchi con agenti AI |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | cybersecurity360 | Penetration testing con AI: automatizzare le operazioni, non il giudizio strategico |
 | [2026-12-21](2026-12-21.md) | Selezionata | ricerca | securityweek_gnews | OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities |
+| [2026-12-21](2026-12-21.md) | Selezionata | vulnerabilita | bleeping_gnews | Normally $540, lifetime access to GPT, Claude, and more is $65 today |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | bleeping_gnews | Nestlé data breach exposed information of 1 million accounts |
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | thn | Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | helpnet | Native Instruments discloses customer data breach caused by an unrevoked credential |
