@@ -28,7 +28,9 @@ document.body.insertAdjacentHTML('afterbegin', `<svg width="0" height="0" aria-h
   <symbol id="i-terminal-outline" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m7 9 3 3-3 3m6 0h4"/></symbol>
   <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7.5 3V7M16.5 3V7M3 10H21"/></symbol>
   <symbol id="i-archive-outline" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="5" rx="1"/><path d="M5 9v9a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V9m-9 4h4"/></symbol>
-  <symbol id="i-breaking-outline" viewBox="0 0 24 24"><circle cx="12" cy="12" r="2"/><path d="M7.8 7.8a6 6 0 0 0 0 8.4m8.4-8.4a6 6 0 0 1 0 8.4M5 5a10 10 0 0 0 0 14M19 5a10 10 0 0 1 0 14"/></symbol>
+  <symbol id="i-breaking-outline" viewBox="0 0 24 24"><path d="M3 9h5l9-5v15l-9-5H3zM8 9v5m-3 0 1.5 6H10l-1.6-5.7M20 9a4 4 0 0 1 0 5"/></symbol>
+  <symbol id="i-discard-outline" viewBox="0 0 24 24"><path d="M3 6h18M9 6V3h6v3M5 6l1 13a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2l1-13M10 10v7m4-7v7"/></symbol>
+  <symbol id="i-advisory-outline" viewBox="0 0 24 24"><path d="M12 2.5 20.5 6v5c0 5.1-3.8 8.5-8.5 10.5C7.3 19.5 3.5 16.1 3.5 11V6zM12 8v4.5m0 3v.2"/></symbol>
   <symbol id="i-calendar-outline" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18m-14 4h2m4 0h2m-8 3h2"/></symbol>
   <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"/></symbol>
   <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5"/><path d="M12 2V4M12 20V22M2 12H4M20 12H22M4.93 4.93l1.42 1.42M17.65 17.65l1.42 1.42M4.93 19.07l1.42-1.42M17.65 6.35l1.42-1.42"/></symbol>
@@ -49,7 +51,7 @@ document.body.insertAdjacentHTML('afterbegin', `<svg width="0" height="0" aria-h
   <symbol id="i-crypto" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></symbol>
   <symbol id="i-policy" viewBox="0 0 24 24"><path d="M12 3v18M7 21h10"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1z"/><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1z"/></symbol>
   <symbol id="i-filter-bolt" viewBox="0 0 24 24"><path d="M14 2 4 14h7l-1 8 10-12h-7z"/></symbol>
-  <symbol id="i-filter-code" viewBox="0 0 24 24"><path d="m7 6.5-5 5.5 5 5.5M14.4 4 9.6 20M17 6.5l5 5.5-5 5.5"/></symbol>
+  <symbol id="i-filter-code" viewBox="0 0 24 24"><path d="m7.4 7.3-5.2 4.7 5.2 4.7M14.2 3.5l-4.4 17m6.8-13.2 5.2 4.7-5.2 4.7"/></symbol>
   <symbol id="i-feed" viewBox="0 0 24 24"><path d="M1 5h4m2 0h16M1 12h4m2 0h16M1 19h4m2 0h16"/></symbol>
   <symbol id="i-funnel" viewBox="0 0 24 24"><path d="M3 5h18l-7 8v5l-4 2v-7L3 5Z"/></symbol>
   <symbol id="i-broom" viewBox="0 0 24 24"><path d="m14 10 5-7m-9 6 6 4-2.5 5.5C11 21 6 21 3 20c1.6-2.5 1.6-4.5 2.8-6.7L10 9Zm-.5 6-2 4m5-2-1.6 3"/></symbol>

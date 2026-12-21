@@ -57,7 +57,7 @@
     periodo:['Periodo','Period'],
     hot:['Segnalibri','Must-read'],scartate:['Scartate','Discarded'],exploit:['Exploit'],
     poc:['PoC','PoC'], defense:['Prompt difesa','Defense prompt'], red:['Prompt red','Red prompt'],
-    read:['Lette','Read'],unread:['Non lette','Unread'],breaking:['Breaking'],cve:['CVE'],
+    read:['Lette','Read'],unread:['Non lette','Unread'],breaking:['Breaking'],advisory:['Advisory'],cve:['CVE'],
     settings:['Impostazioni','Settings'],how:['Come funziona','How it works'],
     close:['Chiudi','Close'],reset:['Azzera','Clear'],calendar:['Cronologia','Timeline'],source:['Fonte','Source'],
     latest:['Più recenti','Latest'],featured:['In evidenza','Featured'],
@@ -166,10 +166,32 @@
     return r.json();
   };
 
+  // Keep the existing deep links. Reading views never become remembered filters.
+  const readingView=()=>enabled('unread')?'unread':enabled('read')?'read':null;
+  function normalizeView() {
+    // Older links used an order value to select a subset of the feed.
+    if (!geo && wanted('order')==='advisories') {
+      params.set('advisory','1');
+      params.delete('order');
+    }
+    const active=readingView();
+    if(active) {
+      params.delete('pref');
+      params.delete('hot');
+    } else if(enabled('pref')) params.delete('hot');
+    for(const key of ['read','unread'])if(key!==active)params.delete(key);
+  }
+  function storedFilters(name) {
+    const stored=new URLSearchParams(store.get(name)||'');
+    // Older versions saved the reading state alongside the facets.
+    stored.delete('read');
+    stored.delete('unread');
+    return stored;
+  }
   function restore(first=false) {
     params = new URLSearchParams(location.search);
     const explicitOrder=params.get('order');
-    if (first && !params.size && setting('ricorda')) params = new URLSearchParams(store.get('filtri')||'');
+    if (first && !params.size && setting('ricorda')) params = storedFilters('filtri');
     for (const obsolete of ['demo','prova','loghi','v']) params.delete(obsolete);
     // Keep the historical key in stored filters and accept either spelling in links.
     if(params.has('period')) {
@@ -178,14 +200,13 @@
     }
     if (wanted('tipo')==='-') params.delete('tipo');
     if (wanted('fonte')==='-') params.delete('fonte');
-    if (enabled('unread')) params.delete('read');
-    if (enabled('pref')) params.delete('hot');
+    normalizeView();
     lang = ['it','en'].includes(wanted('lang')) ? wanted('lang') : store.get('lang')==='it'?'it':'en';
     if (geo && !['world','it'].includes(wanted('edition'))) params.set('edition',store.get('edition')==='it'?'it':'world');
     if (geo) {
       if (params.get('order')!=='latest') params.delete('order');
     } else {
-      if (['featured','latest','advisories'].includes(explicitOrder)) params.set('order',explicitOrder);
+      if (['featured','latest'].includes(explicitOrder)) params.set('order',explicitOrder);
       else params.delete('order');
     }
     if (!['regions','abroad'].includes(section())) params.delete('section');
@@ -194,7 +215,7 @@
   }
   function filterString() {
     const copy = new URLSearchParams(params);
-    for (const k of ['q','pref','lang','item','mine']) copy.delete(k);
+    for (const k of ['q','pref','lang','item','mine','read','unread']) copy.delete(k);
     if(!geo)copy.delete('order');
     return copy.toString();
   }
@@ -202,7 +223,7 @@
     params.set('lang',lang);
     store.set('lang',lang);
     if (geo) store.set('edition',wanted('edition'));
-    if (mode==='pushState' && !enabled('pref') && setting('ricorda')) store.set('filtri',filterString());
+    if (mode==='pushState' && !enabled('pref') && !readingView() && setting('ricorda')) store.set('filtri',filterString());
     const urlParams=new URLSearchParams(params);
     if(lang==='en' && urlParams.has('periodo')) {
       urlParams.set('period',urlParams.get('periodo'));
@@ -217,8 +238,7 @@
     for (const [k,v] of Object.entries(values)) {
       if (!v) params.delete(k); else params.set(k,v);
     }
-    if (enabled('unread')) params.delete('read');
-    if (enabled('pref')) params.delete('hot');
+    normalizeView();
     sync(mode);
     const keys=Object.keys(values);
     render(!geo && keys.length>0 && keys.every(k=>k==='q' || k==='cat'));
@@ -286,15 +306,17 @@
       candidates.find(a=>a.language===lang) || candidates[0] || it.articles[0];
   }
   let lastQuery, terms;
-  function matchesReading(it) {
-    return !(enabled('read') && !read.has(it.id) || enabled('unread') && read.has(it.id));
+  function countReading(counts,it) {
+    // Same scope as a clean feed, across all pages. Discarded stories remain opt-in.
+    if(!it.scartata) counts[read.has(it.id)?'read':'unread']++;
   }
   function matchesBase(it,except) {
     if (enabled('pref') && !saved(it)) return false;
-    if (except!=='reading' && !matchesReading(it)) return false;
+    if (enabled('read') && !read.has(it.id) || enabled('unread') && read.has(it.id)) return false;
     if (!geo) {
       if (enabled('scartate') ? !it.scartata : !enabled('pref') && it.scartata) return false;
       if (enabled('cve') && !(Array.isArray(it.cve) && it.cve.some(id=>typeof id==='string' && id.trim()))) return false;
+      if (enabled('advisory') && !it.officialAdvisory) return false;
       if (enabled('hot') && !mustRead(it) || enabled('breaking') && !it.breaking ||
           enabled('exploit') && it.review?.observed!==true || enabled('poc') && it.poc?.available!==true) return false;
     } else {
@@ -342,22 +364,31 @@
     const counts=Object.fromEntries(groups.map(k=>[k,new Map()]));
     const active=groups.filter(k=>params.has(k)).map(k=>[k,selected(k)]);
     const matching=[], reading={read:0,unread:0};
+    // Count each bulletin once per facet value, even across multiple sources.
+    const onlyAdvisories=enabled('advisory');
     items: for(const it of DATA.items) {
-      if(!matchesBase(it,'reading'))continue;
+      countReading(reading,it);
+      if(!matchesBase(it))continue;
       let excluded;
       for(const [k,values] of active) {
         if(values.some(v=>facetValues(it,k).includes(v)))continue;
         if(excluded)continue items;
         excluded=k;
       }
-      if(!excluded)reading[read.has(it.id)?'read':'unread']++;
-      if(!matchesReading(it))continue;
       if(!excluded)matching.push(it);
       for(const k of groups) {
         if(excluded && excluded!==k)continue;
         const map=counts[k];
-        for(const v of facetValues(it,k))map.set(v,(map.get(v)||0)+1);
+        for(const v of facetValues(it,k)) {
+          if(onlyAdvisories) {
+            if(!map.has(v))map.set(v,new Set());
+            map.get(v).add(it.officialAdvisory.key);
+          } else map.set(v,(map.get(v)||0)+1);
+        }
       }
+    }
+    if(onlyAdvisories) {
+      for(const map of Object.values(counts))for(const [v,docs] of map)map.set(v,docs.size);
     }
     return {matching,counts,reading};
   }
@@ -374,9 +405,10 @@
         if (!docs.has(key) || (direct && !docs.get(key).officialAdvisory.direct)) docs.set(key,it);
       }
       const advisories=[...docs.values()].sort((a,b)=>b.added-a.added);
-      pinnedAdvisories=latest?new Set():new Set(advisories);
+      const only=enabled('advisory');
+      pinnedAdvisories=latest && !only?new Set():new Set(advisories);
+      if (only) return advisories;
       if (latest) return byTime;
-      if (wanted('order')==='advisories') return advisories;
       return [...advisories,...byTime.filter(it=>!pinnedAdvisories.has(it))];
     }
     if (latest) return items.slice().sort((a,b)=>b.added-a.added);
@@ -403,13 +435,11 @@
   }
   const orderModes=[
     ['featured','archive-outline','Advisory in cima','Advisory first'],
-    ['advisories','funnel','Solo advisory','Advisories only']
+    ['latest','cal','Cronologico','Chronological']
   ];
   function orderControls() {
     return `<div class="order-modes" role="group" aria-label="${esc(text('Vista feed','Feed view'))}">
       ${orderModes.map(([id,glyph,it,en])=>`<button type="button" class="order-mode" data-order-mode="${id}" aria-pressed="false">${icon(glyph)}<span>${esc(text(it,en))}</span></button>`).join('')}
-      ${button('toggle',icon('breaking-outline')+'<span>Breaking</span>',
-        'class="order-mode" data-key="breaking" '+on(enabled('breaking'))+' '+tip(text('Filtra le notizie Breaking','Filter breaking stories')))}
     </div>`;
   }
   // Restore before the first row is painted. The media query decides whether
@@ -527,7 +557,8 @@
     if (geo) $('#order').onchange=e=>change({order:e.target.value==='latest'?'latest':''});
     else for (const button of $$('[data-order-mode]')) button.onclick=()=>{
       const order=button.dataset.orderMode;
-      change({order:wanted('order')===order?null:order});
+      if (order==='latest' && !wanted('order')) return;
+      change({order:order==='featured' && wanted('order')!=='featured' ? 'featured' : null});
     };
     updateTheme();
     freshness();
@@ -617,24 +648,26 @@
       ${search}${tools}${content}
       ${k==='periodo'?periodCalendar():''}</details>`;
   }
-  const filterGlyphs={poc:'filter-bolt',exploit:'filter-code',read:'check',unread:'mail',hot:'save',breaking:'breaking-outline',scartate:'archive-outline',cve:'cve-mark',
+  const filterGlyphs={poc:'filter-bolt',exploit:'filter-code',read:'check',unread:'mail',hot:'save',breaking:'breaking-outline',scartate:'discard-outline',advisory:'advisory-outline',cve:'cve-mark',
     fonte:'cerca',periodo:'calendar-outline',tipo:'story'};
+  function readingButton(k) {
+    const glyph=k==='read'?'read-filled':'unread-filled';
+    return button('view',icon(glyph)+'<span>'+t(k)+'</span>',`data-key="${k}" ${on(enabled(k))}`);
+  }
   function flag(k) {
-    if (k==='read' || k==='unread') {
-      const glyph=k==='read'?'read-filled':'unread-filled';
-      return button('toggle',icon(glyph)+'<span>'+t(k)+'</span>',`data-key="${k}" ${on(enabled(k))}`);
-    }
     const hint=k==='poc'?text('Segnalazione di PoC pubblica','Public PoC reported'):
       k==='exploit'?text('Sfruttamento documentato in attacchi reali','Documented exploitation in real-world attacks'):
       k==='cve'?text('Notizie con almeno una CVE','Stories with at least one CVE'):
+      k==='breaking'?text('Filtra le notizie Breaking','Filter breaking stories'):
+      k==='advisory'?text('Solo advisory','Advisories only'):
       k==='scartate'?text('Mostra solo le notizie scartate','Show only discarded stories'):t(k);
     const glyph=filterGlyphs[k];
     return button('toggle',glyph?icon(glyph)+(k==='cve'?'':'<span>'+t(k)+'</span>'):t(k),
       `data-key="${k}" ${glyph?'class="filter-with-glyph" ':''}${on(enabled(k))} ${k==='poc'||k==='exploit'||k==='cve'?label(t(k)+' · '+hint,hint):tip(hint)}`);
   }
-  const viewKey=()=>enabled('pref')?'preferiti':enabled('hot')?'hot':'selezione';
+  const viewKey=()=>readingView() || (enabled('pref')?'preferiti':enabled('hot')?'hot':'selezione');
   const viewName=k=>k==='hot'?text('Segnalibri','Bookmarks'):k==='preferiti'?text('Preferiti','Favorites'):t(k);
-  const activeFilterKeys=()=>['exploit','scartate','poc','cve','breaking','read','unread',...groups].filter(k=>params.has(k));
+  const activeFilterKeys=()=>['exploit','scartate','poc','cve','breaking','advisory',...groups].filter(k=>params.has(k));
   const canClearFilters=()=>activeFilterKeys().length>0 || !!wanted('q')?.trim();
   function setDisclosureName(button,open) {
     const group=button.dataset.do==='all'?text('Categorie','Categories'):text('Fonti','Sources');
@@ -713,7 +746,7 @@
       <div class="view-caption">
         <span class="view-name" aria-live="polite">${viewName(view)}${view==='hot'&&!geo?'<span class="must-count"></span>':''}</span>
       </div>
-      <div class="mode-state" role="group" aria-label="${text('Filtri di lettura','Reading filters')}">${flag('read')+flag('unread')}</div>
+      <div class="mode-state" role="group" aria-label="${text('Viste di lettura','Reading views')}">${readingButton('read')+readingButton('unread')}</div>
       ${geo?'':button('readView','','id="mark-view" aria-live="polite"')}
       </div>
       <section class="quick"><div class="cap filter-heading">
@@ -721,7 +754,7 @@
           <span id="active-filter-count" aria-hidden="true" hidden></span></span>
         <span class="sr" id="active-filter-status" role="status" aria-atomic="true"></span>
         ${button('clearAll',icon('broom')+`<span>${text('Azzera filtri','Clear filters')}</span>`,'class="sidebar-clear" '+(canClearFilters()?'':'hidden'))}
-      </div><div class="quick-options">${flag('poc')+flag('exploit')+flag('scartate')+flag('cve')}</div></section>
+      </div><div class="quick-options">${flag('poc')+flag('exploit')+flag('scartate')+flag('cve')+flag('breaking')+flag('advisory')}</div></section>
       ${groups.map(k=>facet(k,snapshot)).join('')}
       </div><div class="bottom">${button('settings',t('settings'))}
       ${button('how','?',label(t('how')))}${button('apply',text('Applica','Apply'),'class="apply"')}</div>`;
@@ -1665,10 +1698,9 @@
     const order=wanted('order')||(geo?'featured':'latest');
     if (geo) $('#order').value=order;
     else for (const button of $$('[data-order-mode]')) button.setAttribute('aria-pressed',String(button.dataset.orderMode===order));
-    if(!geo) $('.order-modes [data-key=breaking]').setAttribute('aria-pressed',String(enabled('breaking')));
     const matching=snapshot?.matching || DATA.items.filter(it=>matches(it));
     const direct=byId.get(wanted('item'));
-    const includeDirect=direct && !enabled('cve') && !enabled('breaking') && !enabled('exploit') && !enabled('poc') && !matching.includes(direct) && !enabled('hot') && !enabled('pref') && !enabled('read') && !enabled('unread') && !enabled('scartate');
+    const includeDirect=direct && !enabled('advisory') && !enabled('cve') && !enabled('breaking') && !enabled('exploit') && !enabled('poc') && !matching.includes(direct) && !enabled('hot') && !enabled('pref') && !enabled('read') && !enabled('unread') && !enabled('scartate');
     if (!geo && includeDirect) matching.push(direct);
     visible=ranked(matching);
     const mustCount=$('#aside .must-count');
@@ -1687,6 +1719,9 @@
       enabled('poc')?text('Nessuna segnalazione di PoC pubblica per questi filtri.','No public PoC reports match these filters.'):
       inItaly() && section()==='regions'?
       text('Nessun aggiornamento regionale verificato.','No verified regional updates.'):
+      readingView() && !canClearFilters()?
+      (enabled('read')?text('Non hai ancora letto nessuna notizia.','You haven’t read any stories yet.'):
+        text('Non ci sono notizie da leggere.','No unread stories.')):
       text('Nessuna notizia con questi filtri.','No stories match these filters.')}</p>`;
     if (enabled('pref') && historySaves.size) limit=Math.max(limit,visible.length);
     append(0);
@@ -1767,7 +1802,7 @@
     if(empty)empty.hidden=false;
   }
   function addSavedHistory() {
-    if(!enabled('pref')||wanted('order')==='advisories'||activeFilterKeys().some(k=>k!=='periodo'))return;
+    if(!enabled('pref')||activeFilterKeys().some(k=>k!=='periodo'))return;
     const list=$('#list'),q=(wanted('q')||'').trim().toLowerCase();
     let previous=visible.at(-1)?.date;
     for(const {date,item} of [...historySaves.values()].sort((a,b)=>b.date.localeCompare(a.date))){
@@ -2392,11 +2427,8 @@
     }
   }
   function updateReadingCounts(tallies) {
-    // Use all matching stories, including later pages and the opposite reading state.
     const counts=tallies || {read:0,unread:0};
-    if(!tallies)for(const it of DATA.items){
-      if(matches(it,'reading'))counts[read.has(it.id)?'read':'unread']++;
-    }
+    if(!tallies)for(const it of DATA.items)countReading(counts,it);
     for(const btn of $$('#aside .mode-state button')){
       const key=btn.dataset.key,count=counts[key];
       btn.dataset.count=String(count);
@@ -2433,7 +2465,7 @@
     batchRead?.delete(it.id);
     const changed=read.has(it.id)!==on;
     if (on) read.add(it.id); else read.delete(it.id);
-    if(changed)updateReadingCounts();
+    if(changed && !readingView())updateReadingCounts();
     store.set('lette',JSON.stringify([...read]));
     updateMarkView();
     const row=document.getElementById('n-'+it.id);
@@ -2444,6 +2476,7 @@
       btn.dataset.tip=readHint(on);
       btn.setAttribute('aria-label',readHint(on));
     }
+    return changed;
   }
   function favorite(it,btn) {
     if (saved(it)) keyOf(it).forEach(id=>prefs.delete(id)); else prefs.add(it.id);
@@ -2619,13 +2652,27 @@
       if (store.get('miei')===null) return settings();
       const q=wanted('q');
       closePanel();
-      params=new URLSearchParams(store.get('miei'));
+      const tab=readingView();
+      params=storedFilters('miei');
+      if(tab)params.set(tab,'1');
       change({mine:'1',q});
       const selection=$('.mode-views [data-key="selezione"]');
       (selection.getClientRects().length?selection:$('#filt')).focus({preventScroll:true});
       return;
     }
-    if (!['selezione','preferiti','hot'].includes(key) || key===viewKey()) return;
+    const tab=readingView();
+    if (!['selezione','preferiti','hot','read','unread'].includes(key))return;
+    if (key===tab) key='selezione';
+    if (key===viewKey())return;
+    // A user-initiated switch starts clean. Back/Forward and reload instead
+    // restore the explicit tab and its own temporary filters from the URL.
+    if(tab || key==='read' || key==='unread') {
+      params=new URLSearchParams();
+      for(const field of $$('#aside [data-search]'))field.value='';
+      const calendar=$('#period-calendar');
+      if(calendar)calendar.inert=true;
+      if(key==='read' || key==='unread')params.set(key,'1');
+    }
     change({pref:key==='preferiti'?'1':null,hot:key==='hot'?'1':null,mine:wanted('mine')});
   }
   function toggleFacet(k,v) {
@@ -2705,10 +2752,7 @@
       const next=same||choice||$('#q');
       next?.focus({preventScroll:true});
     },
-    toggle({key}) {
-      const reading=key==='read'||key==='unread';
-      change({[key]:enabled(key)?null:'1',...(reading?{[key==='read'?'unread':'read']:null}:{})});
-    },
+    toggle:({key})=>change({[key]:enabled(key)?null:'1'}),
     clear:({key})=>{
       if (key!=='fonte') return change({[key]:null});
       const input=$('[data-search="fonte"]');
@@ -2755,7 +2799,7 @@
       showFacetTail(other,showAll,true);
       setDisclosureName(btn,showAll);
     },
-    sort() { sourceSort=sourceSort==='count'?'name':'count'; sidebar(); },
+    sort() { sourceSort=sourceSort==='count'?'name':'count'; sidebar(geo?null:newsView()); },
     catTools({btn}) {
       $('#catTools').hidden=!$('#catTools').hidden;
       btn.setAttribute('aria-expanded',!$('#catTools').hidden);
@@ -2792,7 +2836,7 @@
     },
     read({it}) {
       mark(it,!read.has(it.id));
-      const key=enabled('read')?'read':enabled('unread')?'unread':null;
+      const key=readingView();
       if (key) {
         render();
         const filter=$(`.mode-state [data-key="${key}"]`);
@@ -2871,7 +2915,10 @@
     if (link && el) {
       const it=byId.get(el.dataset.k);
       if (link.matches('.mz-link')) copy(it.title+'\n'+it.url);
-      mark(it);
+      // Let the browser follow the link before removing the newly read row.
+      if (mark(it) && readingView()==='unread') requestAnimationFrame(()=>{
+        if(readingView()==='unread')render();
+      });
       return;
     }
     if (btn) {
@@ -2940,7 +2987,7 @@
     if (!k) return;
     if (k==='tema') return theme();
     store.set(k,checked?'1':'0');
-    if (k==='ricorda') store.set('filtri',checked?filterString():null);
+    if (k==='ricorda' && (!checked || !readingView())) store.set('filtri',checked?filterString():null);
     if (k==='novita') { since=0;store.set('ultimaVisita',checked?Date.now()/1000:null); }
     render();
   });

@@ -84,6 +84,9 @@ a:hover { text-decoration:underline }
   border-color:var(--meta);
 }
 .ic { flex:none; width:1.16em; height:1.16em; vertical-align:middle; fill:none; stroke:currentColor; stroke-width:1.7; stroke-linecap:round; stroke-linejoin:round }
+/* Enlarge only the artwork. Keep label metrics, alignment and hit boxes. */
+svg.ic { scale:1.07; transform-origin:center }
+#aside .quick-options [data-key=cve] > svg.ic { scale:1.04; transform-origin:left center }
 svg,img,use { pointer-events:none }
 .sr { position:absolute; width:1px; height:1px; clip-path:inset(50%); overflow:hidden; white-space:nowrap }
 small { color:var(--meta); font-size:.8125rem; display:block }
@@ -270,7 +273,7 @@ summary { display:flex; align-items:center; gap:8px; list-style:none; color:var(
 #aside .period-calendar button[aria-pressed="true"] { color:var(--ink); background:var(--active); font-weight:600 }
 #aside .source-facet { margin-block-end:4px }
 #aside .source-facet-row { display:flex; align-items:center; min-block-size:44px }
-#aside .source-facet-row .source-search { flex:1; display:flex; align-items:center; gap:5px; min-inline-size:0; color:var(--meta); cursor:text }
+#aside .source-facet-row .source-search { flex:1; display:flex; align-items:center; gap:var(--side-gap); min-inline-size:0; color:var(--meta); cursor:text }
 #aside .source-facet-row > button { flex:none; white-space:nowrap }
 #aside .source-facet-row [data-do="sourceChoices"] { min-inline-size:24px }
 #aside .source-facet-row [data-do="sort"] { min-inline-size:32px }
@@ -299,7 +302,10 @@ summary { display:flex; align-items:center; gap:8px; list-style:none; color:var(
 #aside .scroll button.facet-more[aria-expanded=true] > span::after {
   content:""; position:absolute; inset-inline:3px; bottom:-3px; height:2px; border-radius:2px; background:var(--low);
 }
-#category-choices .choice { column-gap:6px }
+#aside .choice { column-gap:var(--side-gap) }
+/* Keep the numeric edge fixed when the trailing check appears. */
+#aside .choice > .num:last-child { margin-inline-end:calc(14px + var(--side-gap)) }
+#aside .choice > .ic:last-child { width:14px; height:14px }
 #category-choices .choice-status { display:inline-flex; flex:0 0 14px; align-items:center }
 #aside #category-choices .choice-status .ic { width:14px; height:14px; margin:0 }
 
@@ -822,7 +828,7 @@ textarea { min-height:28dvh }
   .tools { font-size:.77rem; gap:1px }
   #theme .ic { width:22px; height:22px }
   .search input { font-size:.9rem }
-  .search .ic { width:18px }
+  .search .ic { width:18px; translate:0 .5px }
   .bar,.order { font-size:.86rem }
   .it { display:block }
   .layout .it:first-child,.it { padding:20px 0 }
@@ -1485,14 +1491,12 @@ textarea { min-height:28dvh }
 .order-mode { display:inline-flex; align-items:center; gap:5px; min-block-size:44px;
   padding:0 6px; border:0; border-radius:0; background:none; color:var(--meta);
   font-size:.8rem; font-weight:550; white-space:nowrap; }
-.order-mode > .ic { inline-size:14px; block-size:14px }
+.order-mode > .ic { inline-size:14px; block-size:14px; translate:0 -.5px }
 @media (max-width:409px) {
   .order-modes { width:100%; justify-content:space-between; gap:0 }
   .order-mode { gap:3px; padding-inline:2px; white-space:normal; font-size:.75rem; line-height:1.2; text-align:start }
   .order-mode[aria-pressed=true]::after { margin-inline-start:-4px }
-  .order-mode > span { max-inline-size:6.25em }
 }
-@media (max-width:365px) { .order-mode > span { max-inline-size:5.5em } }
 .order-mode { position:relative }
 .order-mode:enabled:is(:hover,:active,:focus-visible) { color:var(--meta); background:none }
 .order-mode:is(:hover,:focus-visible) > .ic { color:var(--ink) }
@@ -1571,6 +1575,8 @@ textarea { min-height:28dvh }
 
 /* Reading views and the update control */
 #aside {
+  /* The label column starts after the same slot for pictograms and publisher marks. */
+  --side-slot:18px; --side-gap:5px;
   --side-copy:.875rem; --side-note:.75rem; --side-heading:.875rem; --side-glyph:15px;
   font:400 .9375rem/1.5 var(--reader-side-stack,-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif);
 }
@@ -1586,6 +1592,10 @@ textarea { min-height:28dvh }
   width:var(--side-glyph); height:var(--side-glyph); flex:none;
 }
 #aside .choice > .ic:first-child { margin-right:0 }
+#aside .choice > .ic:first-child, #aside .facet-glyph > .ic,
+#aside #sidebar-filter-title > .ic, #aside .source-search > .ic {
+  width:var(--side-slot);
+}
 #aside .mode-views {
   display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:2px; padding:3px;
   border:1px solid var(--border); border-radius:12px;
@@ -1629,7 +1639,10 @@ textarea { min-height:28dvh }
 @media (pointer:coarse) {
   #aside :is(.choice,summary,[data-do="all"],.bottom button,.source-facet-row button) { min-block-size:44px; min-inline-size:44px }
 }
-#aside .mode-state button { min-block-size:44px; column-gap:5px }
+#aside .mode-state button { min-block-size:44px; column-gap:var(--side-gap) }
+/* Centre the drawings on the small label cap height, independently of selection. */
+#aside .mode-state button > .ic { translate:0 -1px }
+#aside .filter-heading .ic, #aside .source-search > .ic { translate:0 -.5px }
 /* Put the actual snapshot time on its own row aligned with the search field. */
 :root { --header-size:calc(max(82px,var(--top)) + var(--filter-slot)); scrollbar-gutter:stable }
 #reader { overflow-anchor:none }
@@ -1641,6 +1654,13 @@ textarea { min-height:28dvh }
 
 @media (min-width:921px) {
   :root:not(.large-type) .top > :is(.word,.tools) { align-self:center; margin-bottom:var(--filter-slot) }
+  :root:not(.large-type) .word h1 { justify-content:center }
+  :root:not(.large-type) .word .brand { flex-shrink:0 }
+  /* Mirror the sidebar's thin scrollbar gutter, including zero on overlay systems.
+     The logo follows the centre of the three buttons as the grid widens. */
+  :root:not(.large-type) .word h1::after {
+    content:""; flex:none; overflow:hidden; scrollbar-width:thin; scrollbar-gutter:stable;
+  }
 }
 @media (pointer:coarse) { :root { --filter-slot:44px } }
 .find-controls { align-items:flex-start }
@@ -2058,10 +2078,10 @@ textarea { min-height:28dvh }
 
 /* Shared publication marks in the byline and the sources list. */
 #aside #source-choices .choice[data-key=fonte] {
-  display:flex; flex-wrap:nowrap; align-items:center; gap:7px; text-align:start;
+  display:flex; flex-wrap:nowrap; align-items:center; gap:var(--side-gap); text-align:start;
 }
 #aside #source-choices .choice > :is(.pubmark,.mono) {
-  display:inline-grid; place-items:center; width:18px; height:18px; flex:0 0 18px;
+  display:inline-grid; place-items:center; width:var(--side-slot); height:18px; flex:0 0 var(--side-slot);
   border-radius:4px; box-shadow:0 0 0 1px color-mix(in srgb,var(--ink) 24%,transparent);
   font-size:.625rem; line-height:1;
 }
@@ -2185,10 +2205,8 @@ textarea { min-height:28dvh }
 h1 .brand { display:inline-flex; align-items:center; min-block-size:44px }
 h1 .brand:hover { text-decoration:none; color:var(--ink) }
 /* Keep filter accents local to the reader controls. */
-#aside,#filt,.order-mode[data-key=breaking] { --filter-accent:#ffb782 }
-[data-theme=light] :is(#aside,#filt,.order-mode[data-key=breaking]) { --filter-accent:#5652b5 }
-.order-mode[data-key=breaking][aria-pressed=true] > .ic { color:var(--filter-accent) }
-.order-mode[data-key=breaking][aria-pressed=true]::after { background:var(--filter-accent) }
+#aside,#filt { --filter-accent:#ffb782 }
+[data-theme=light] :is(#aside,#filt) { --filter-accent:#5652b5 }
 #filt { position:relative }
 #filt.filtered { color:var(--filter-accent); background:transparent; border-color:transparent }
 #active-filter-count,#filt.filtered::after {
@@ -2200,19 +2218,18 @@ h1 .brand:hover { text-decoration:none; color:var(--ink) }
   font:650 .6875rem/1 Inter,sans-serif; pointer-events:none;
 }
 #sidebar-filter-title:has(#active-filter-count:not([hidden])) { color:var(--filter-accent) }
-#aside #sidebar-filter-title { gap:5px }
+#aside #sidebar-filter-title { gap:var(--side-gap) }
 #aside .quick .sidebar-clear { padding-inline:2px; color:var(--body); text-decoration-color:currentColor }
-@container quick-filters (max-width:13rem) {
+@container quick-filters (max-width:11.5rem) {
   #aside .quick .sidebar-clear .ic { display:none }
 }
 #aside .quick .quick-options > button.filter-with-glyph {
-  --icon-slot:16px;
-  position:relative; justify-content:flex-start; align-items:center; padding-inline:0; gap:5px;
+  position:relative; justify-content:flex-start; align-items:center; padding-inline:0; gap:var(--side-gap);
   color:var(--body); border:0; background:transparent; box-shadow:none;
   font-weight:400; line-height:1.25rem; text-decoration:none; white-space:nowrap; transition:none;
 }
 #aside .quick .quick-options > button.filter-with-glyph > .ic {
-  width:var(--icon-slot); height:var(--icon-slot); stroke-width:1.9;
+  width:var(--side-slot); height:16px; stroke-width:1.9;
 }
 #aside .quick .quick-options > button.filter-with-glyph[data-key=cve] > .ic {
   width:44px; fill:currentColor; stroke:none;
@@ -2225,7 +2242,7 @@ h1 .brand:hover { text-decoration:none; color:var(--ink) }
 }
 /* The C of the wordmark occupies the same leading slot as the other icons. */
 #aside .quick-options > button[aria-pressed=true]::after {
-  content:""; position:absolute; inset-inline-start:calc(var(--icon-slot) / 2 - 6px); top:calc(50% + 11px);
+  content:""; position:absolute; inset-inline-start:calc(var(--side-slot) / 2 - 6px); top:calc(50% + 11px);
   width:12px; height:2px; border-radius:1px; background:currentColor;
 }
 #aside .quick + .cats { margin-block-start:12px }
@@ -2238,9 +2255,10 @@ h1 .brand:hover { text-decoration:none; color:var(--ink) }
 #aside .cats .choice-status { color:var(--filter-accent); stroke-width:2 }
 #aside .quick-options > button:focus-visible,#aside .choice:focus-visible,
 #aside [data-group=periodo] summary:focus-visible { outline:2px solid var(--low); outline-offset:-2px }
-#aside details[data-group=periodo] > summary { --genre-clear-space:4rem; gap:6px }
-#aside .period-calendar-toggle { font-size:.8125rem; gap:5px }
-#aside .period-calendar-toggle > .ic { flex:none; width:15px }
+#aside .genre-facet > details > summary { gap:var(--side-gap) }
+#aside details[data-group=periodo] > summary { --genre-clear-space:4rem }
+#aside .period-calendar-toggle { font-size:.8125rem; gap:var(--side-gap); padding-inline-start:0 }
+#aside .period-calendar-toggle > .ic:first-child { flex:none; width:var(--side-slot); height:15px; transform:none }
 #aside .period-calendar abbr { text-decoration:none }
 #aside .date-modes { display:grid; grid-template-columns:1fr 1fr; gap:4px; margin-block:3px 6px }
 #aside .date-modes button {
