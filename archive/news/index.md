@@ -1,13 +1,13 @@
 # 0dayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-21T14:40:43.439172Z
-- Notizie: 1350 · selezionate: 1323 · scartate: 27
+- Snapshot: 2026-12-21T14:50:43.506885Z
+- Notizie: 1352 · selezionate: 1325 · scartate: 27
 - Notizie con PoC: 74 · link PoC archiviati: 3522
 - PoC locali: 835
 
 ## Giorni
 
-- [2026-12-21](2026-12-21.md) — 59 notizie
+- [2026-12-21](2026-12-21.md) — 61 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
 - [2026-12-18](2026-12-18.md) — 121 notizie
@@ -65,15 +65,15 @@
 
 ## Categorie
 
-- **ai** — 310 notizie
-- **altro** — 25 notizie
+- **ai** — 311 notizie
+- **altro** — 26 notizie
 - **analisi** — 2 notizie
 - **breach** — 260 notizie
 - **cloud** — 140 notizie
 - **crypto** — 74 notizie
 - **difesa** — 252 notizie
 - **identita** — 90 notizie
-- **malware** — 458 notizie
+- **malware** — 459 notizie
 - **mobile** — 51 notizie
 - **network** — 129 notizie
 - **ot** — 46 notizie
@@ -104,8 +104,8 @@
 - **exploitdb** — 12 notizie
 - **fulldisclosure** — 15 notizie
 - **githubsecurity** — 3 notizie
-- **hackernews** — 18 notizie
-- **hackread** — 13 notizie
+- **hackernews** — 19 notizie
+- **hackread** — 14 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 22 notizie
 - **helpnet_mobile** — 5 notizie
@@ -360,11 +360,13 @@
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | cybersecurity360 | Sistemi IoT e OT: infrastrutture critiche europee sempre più esposte a cyber attacchi |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | helpnet | Signs of sensitive data keep turning up in workplace AI prompts |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | darkreading | Rik Turner on AI's double-edged impact on cybersecurity and 2027 risks |
+| [2026-12-21](2026-12-21.md) | Selezionata | malware | hackread | Reflectiz Finds Payment Card Skimmer Hidden in ArrowPOS Code, Exposing 290 Restaurant Ordering Pages |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | helpnet | RedAmon: Open-source AI penetration testing |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | record | Rail operator Eurostar discloses data breach involving third-party software provider |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | malwarebytes | Quest Diagnostics reveals scale of breach as 2.45 million patients are notified |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | agendadigitale | Perché l’Aeronautica lancia l’allarme sugli attacchi con agenti AI |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | cybersecurity360 | Penetration testing con AI: automatizzare le operazioni, non il giudizio strategico |
+| [2026-12-21](2026-12-21.md) | Selezionata | altro | hackernews | OpenAI Voyager announced |
 | [2026-12-21](2026-12-21.md) | Selezionata | ricerca | securityweek_gnews | OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities |
 | [2026-12-21](2026-12-21.md) | Selezionata | vulnerabilita | bleeping_gnews | Normally $540, lifetime access to GPT, Claude, and more is $65 today |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | bleeping_gnews | Nestlé data breach exposed information of 1 million accounts |
