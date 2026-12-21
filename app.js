@@ -676,7 +676,7 @@
     if (!repos.length) return '';
     return `<div class="poc-section">
       <div class="poc-head"><b>${text('PoC pubbliche','Public PoCs')}</b><span>${repositories(repos.length)}</span></div>
-      <ul class="poc-repos">${repos.map(r=>`<li>${external(r.url,esc(r.repo||r.name||r.url),'poc-link',tip(text('Apri repository','Open repository')))}<small>${esc(r.cve||'')}</small><small>${r.stars!=null?'★ '+Number(r.stars):''}</small></li>`).join('')}</ul>
+      <ul class="poc-repos">${repos.map(r=>`<li>${external(r.url,esc(r.repo||r.name||r.url)+' '+icon('link'),'poc-link',label(text('Apri repository PoC pubblico','Open public PoC repository'),text('Apri repository PoC pubblico','Open public PoC repository')))}<small>${esc(r.cve||'')}</small><small>${r.stars!=null?'★ '+Number(r.stars):''}</small></li>`).join('')}</ul>
     </div>`;
   }
   function cveSummary(it) {
@@ -814,6 +814,7 @@
         <h3 id="official-${esc(it.id)}">${text('Fonti ufficiali','Official sources')}</h3>
         <ul>${[...links.values()].map(link=>`<li>${link}</li>`).join('')}</ul>
       </section>`:''}
+      ${pocSection(it)}
       ${it.review.observed||it.poc&&!it.poc.available?`<div class="resources">
         ${it.review.observed?text('Sfruttamento osservato','Exploitation observed'):''}
         ${it.poc&&!it.poc.available?`<span class="no-poc">${text('Nessuna PoC pubblica trovata','No public PoC found')}</span>`:''}
