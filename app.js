@@ -1026,13 +1026,18 @@
     const localOnly=poc?.remote_alive===false || (!remote && !!local);
     return {local,remote,localOnly,href:localOnly?local:(remote||local)};
   }
+  function tablePocs(it) {
+    const repos=publicPocs(it);
+    if (!repos.length && it.poc?.available === true) repos.push(it.poc);
+    return repos;
+  }
   function staticPocIndicator(it) {
     const p=it.poc;
     if (p?.available!==true) return '';
-    const repos=publicPocs(it);
+    const repos=tablePocs(it);
     const first=repos[0]||p;
     const target=pocTarget(first);
-    const n=Number(p.count)||repos.length||1;
+    const n=repos.length||1;
     const localDate=first.captured_at?first.captured_at:'';
     const hint=target.localOnly
       ? text('PoC locale, preso il ','Local PoC, captured on ')+(localDate||text('data sconosciuta','unknown date'))
@@ -1046,8 +1051,7 @@
       : external(target.href,inner,'reported-poc',label(hint,hint));
   }
   function pocTable(it) {
-    const repos=publicPocs(it);
-    if (!repos.length && it.poc?.available === true) repos.push(it.poc);
+    const repos=tablePocs(it);
     if (!repos.length) return '';
     const rows=repos.map(r=>{
       const target=pocTarget(r);
@@ -1117,8 +1121,10 @@
   function reportNotice(it,codeLabel) {
     if(it.poc?.available!==true)return '';
     const hint=text('Riferimenti nella tabella','Table references');
-    const caption=codeLabel||'PoC';
-    return button('readingRefs',codeLabel||icon('filter-bolt')+'PoC',
+    const rows=tablePocs(it).length;
+    const count=rows>0?' ×'+rows:'';
+    const caption=codeLabel||'PoC'+count;
+    return button('readingRefs',codeLabel||icon('filter-bolt')+'PoC'+count,
       `class="${codeLabel?'cve-code ref-trigger':'reported-poc'}" aria-expanded="false" aria-controls="reading-refs-${esc(it.id)}" ${label(caption+' · '+hint,hint)}`);
   }
   function cveSummary(it) {

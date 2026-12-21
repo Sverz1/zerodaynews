@@ -110,6 +110,7 @@ async function check(browser,width,lang){
       assert.ok(await loc(drawer).evaluate(n=>n.getBoundingClientRect().bottom<=n.parentElement.querySelector('.reveal').getBoundingClientRect().top+1));
     }
   }
+  assert.equal((await loc(badge).innerText()).trim(),'PoC ×2');
   await tap(detail);await checkState(false,true);
   await tap(badge);await checkState(true,true);
   await tap(detail);await checkState(true,false);
