@@ -1,13 +1,13 @@
 # 0dayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-21T14:01:19.771085Z
-- Notizie: 1347 · selezionate: 1320 · scartate: 27
+- Snapshot: 2026-12-21T14:10:46.612981Z
+- Notizie: 1348 · selezionate: 1321 · scartate: 27
 - Notizie con PoC: 74 · link PoC archiviati: 3522
 - PoC locali: 835
 
 ## Giorni
 
-- [2026-12-21](2026-12-21.md) — 56 notizie
+- [2026-12-21](2026-12-21.md) — 57 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
 - [2026-12-18](2026-12-18.md) — 121 notizie
@@ -69,13 +69,13 @@
 - **altro** — 25 notizie
 - **analisi** — 2 notizie
 - **breach** — 260 notizie
-- **cloud** — 139 notizie
+- **cloud** — 140 notizie
 - **crypto** — 74 notizie
 - **difesa** — 252 notizie
 - **identita** — 90 notizie
-- **malware** — 456 notizie
+- **malware** — 457 notizie
 - **mobile** — 51 notizie
-- **network** — 128 notizie
+- **network** — 129 notizie
 - **ot** — 46 notizie
 - **policy** — 104 notizie
 - **redteam** — 386 notizie
@@ -96,7 +96,7 @@
 - **cisa** — 30 notizie
 - **cisanews** — 6 notizie
 - **citizenlab** — 10 notizie
-- **cloudflareblog** — 10 notizie
+- **cloudflareblog** — 11 notizie
 - **crowdstrike** — 10 notizie
 - **cyberscoop** — 8 notizie
 - **cybersecurity360** — 13 notizie
@@ -380,6 +380,7 @@
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | infosecuritymag | Japanese Gaming Giant Konami Reveals Theft of Over Eight Million Records |
 | [2026-12-21](2026-12-21.md) | Selezionata | cloud | securityaffairs | IoT and OT Systems: Europe’s Critical Infrastructure Faces Growing Cyber Threats |
 | [2026-12-21](2026-12-21.md) | Selezionata | mobile | thn | Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps |
+| [2026-12-21](2026-12-21.md) | Selezionata | malware | cloudflareblog | Introducing global rate limiting |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | infosecuritymag | ICO Warns of Record Year for Cyber-Related Data Breaches |
 | [2026-12-21](2026-12-21.md) | Selezionata | ricerca | sansisc | How One Script Turned Thousands of Honeypot Events Into Attack Observations [Guest Diary], (Mon, Dec 21st) |
 | [2026-12-21](2026-12-21.md) | Selezionata | altro | darkreading | Hollie Hennessy: OT has no air gap. Here's what leaders must fix |
