@@ -12,7 +12,11 @@ async function check(browser,width,lang){
   const items=Array.from({length:80},(_,i)=>({id:'s'+String(i).padStart(7,'0'),cat:'ricerca',
     source:'journal',genre:'media',title:(i%2?'Orchid ':'Tulip ')+i,added:1797814800-i*600,
     why:'Notizia di esempio',why_en:'Sample story',refs:[],fixes:[],breaking:i%5===0,cve:i%2?[]:['SAMPLE']}));
-  items[0].poc={available:true,count:8};
+  items[0].poc={available:true,count:2,repo:'acme/demo-poc',url:'https://github.com/acme/demo-poc',local:'archive/pocs/acme/demo-poc.zip',captured_at:'2026-12-21'};
+  items[0].pocs=[
+    {url:'https://github.com/acme/demo-poc',repo:'acme/demo-poc',stars:12,cve:'CVE-2026-12345',remote_alive:true,local:'archive/pocs/acme/demo-poc.zip',captured_at:'2026-12-21'},
+    {url:'https://github.com/acme/local-only-poc',repo:'acme/local-only-poc',stars:3,cve:'CVE-2026-12345',remote_alive:false,local:'archive/pocs/acme/local-only-poc.md',captured_at:'2026-12-21'}
+  ];
   items[0].why='Notizia di esempio. Report AI per una web app. Coppia unica.';
   items[1].why='Notizia di esempio. Accesso ai musei. Coppia unica.';
   items[2].why_en='Sample story. Red Team training and network security.';
@@ -94,11 +98,14 @@ async function check(browser,width,lang){
     assert.equal(await loc('#list .ref-trigger').getAttribute('aria-expanded'),String(showRefs));
     assert.equal(await loc(detail).getAttribute('aria-expanded'),String(showDetails));
     assert.equal(await loc(drawer).evaluate(n=>n.inert),!showRefs);
-    assert.equal(await p.locator(drawer+' a').count(),0);
     if(showRefs){
-      assert.equal(await loc(drawer).locator('table').count(),0);
-      assert.equal(await loc(drawer).locator('.ref-empty').count(),1);
-      assert.equal(await loc(drawer).textContent(),lang==='it'?'Nessun riferimento verificato in questa tabella.':'No verified references in this table.');
+      assert.equal(await loc(drawer).locator('table.ref-table').count(),1);
+      assert.equal(await loc(drawer).locator('tbody tr').count(),2);
+      assert.equal(await loc(drawer).locator('.ref-empty').count(),0);
+      assert.equal(await loc(drawer).locator('a').count(),3);
+      assert.equal(await loc(drawer).locator('a[href="https://github.com/acme/demo-poc"]').count(),1);
+      assert.equal(await loc(drawer).locator('a[href="archive/pocs/acme/local-only-poc.md"]').count(),1);
+      assert.match(await loc(drawer).textContent(),/2026-12-21/);
       assert.equal(await loc(drawer).evaluate(n=>n.scrollWidth<=n.clientWidth+1),true);
       assert.ok(await loc(drawer).evaluate(n=>n.getBoundingClientRect().bottom<=n.parentElement.querySelector('.reveal').getBoundingClientRect().top+1));
     }

@@ -852,29 +852,37 @@
       ? localExternal(target.href,inner,'reported-poc',label(hint,hint))
       : external(target.href,inner,'reported-poc',label(hint,hint));
   }
-  function pocSection(it) {
+  function pocTable(it) {
     const repos=publicPocs(it);
+    if (!repos.length && it.poc?.available === true) repos.push(it.poc);
     if (!repos.length) return '';
-    return `<div class="poc-section">
-      <div class="poc-head"><b>${text('PoC pubbliche','Public PoCs')}</b><span>${repositories(repos.length)}</span></div>
-      <ul class="poc-repos">${repos.map(r=>{
-        const target=pocTarget(r);
-        const repoName=r.repo||r.name||r.url||r.local||'PoC';
-        const linkHtml=esc(repoName)+' '+icon('link');
-        const title=target.localOnly
-          ? text('PoC locale, preso il ','Local PoC, captured on ')+(r.captured_at||text('data sconosciuta','unknown date'))
-          : text('Apri repository PoC pubblico','Open public PoC repository');
-        const primary=target.localOnly
-          ? localExternal(target.href,linkHtml,'poc-link',label(title,title))
-          : external(target.href,linkHtml,'poc-link',label(title,title));
-        const localNote=target.local && !target.localOnly
-          ? `<small class="poc-local">${localExternal(target.local,esc(text('Copia locale','Local copy')+(r.captured_at?' · '+text('preso il ','captured ')+r.captured_at:'')), 'poc-local-link', label(text('Copia locale della PoC','Local PoC copy'),text('Copia locale della PoC','Local PoC copy')))}</small>`
-          : target.localOnly && r.captured_at
-            ? `<small class="poc-local">${text('Locale · preso il ','Local · captured on ')}${esc(r.captured_at)}</small>`
-            : '';
-        return `<li>${primary}<small>${esc(r.cve||'')}</small><small>${r.stars!=null?'★ '+Number(r.stars):''}</small>${localNote}</li>`;
-      }).join('')}</ul>
-    </div>`;
+    const rows=repos.map(r=>{
+      const target=pocTarget(r);
+      const repoName=r.repo||r.name||r.url||r.local||'PoC';
+      const linkHtml=esc(repoName)+' '+icon('link');
+      const title=target.localOnly
+        ? text('PoC locale, preso il ','Local PoC, captured on ')+(r.captured_at||text('data sconosciuta','unknown date'))
+        : text('Apri repository PoC pubblico','Open public PoC repository');
+      const primary=target.localOnly
+        ? localExternal(target.href,linkHtml,'poc-link',label(title,title))
+        : external(target.href,linkHtml,'poc-link',label(title,title));
+      const stars=r.stars!=null?`<small class="ref-stars">★ ${Number(r.stars)}</small>`:'';
+      const local=target.localOnly
+        ? `<span class="ref-local">${esc(text('Locale · presa il ','Local · captured on ')+(r.captured_at||text('data sconosciuta','unknown date')))}</span>`
+        : target.local
+          ? localExternal(target.local,esc(text('Copia locale','Local copy')+(r.captured_at?' · '+r.captured_at:'')),'poc-local-link',
+              label(text('Copia locale della PoC','Local PoC copy'),text('Copia locale della PoC','Local PoC copy')))
+          : `<span class="ref-missing">${esc(text('Non archiviata','Not archived'))}</span>`;
+      return `<tr><td><span class="cve-code">${esc(r.cve||'')}</span></td>
+        <td><div class="ref-repo">${primary}${stars}</div></td>
+        <td>${local}</td></tr>`;
+    }).join('');
+    const caption=text('PoC pubbliche','Public PoCs')+' · '+repositories(repos.length);
+    return `<table class="ref-table">
+      <caption>${esc(caption)}</caption>
+      <thead><tr><th scope="col">CVE</th><th scope="col">${esc(text('Repository','Repository'))}</th><th scope="col">${esc(text('Copia locale','Local copy'))}</th></tr></thead>
+      <tbody>${rows}</tbody>
+    </table>`;
   }
   const companyMarks=Object.freeze({
   "github": "sources/githubsecurity.png",
@@ -2280,11 +2288,17 @@
       const box=document.getElementById(btn.getAttribute('aria-controls'));
       const open=box.inert;
       if(open && !box.firstElementChild.childElementCount) {
-        const msg=document.createElement('p');
-        msg.className='ref-empty';
-        msg.setAttribute('role','status');
-        msg.textContent=text('Nessun riferimento verificato in questa tabella.','No verified references in this table.');
-        box.firstElementChild.append(msg);
+        const row=btn.closest('.it');
+        const item=row ? byId.get(row.dataset.k) : null;
+        const markup=item ? pocTable(item) : '';
+        if(markup) box.firstElementChild.innerHTML=markup;
+        else {
+          const msg=document.createElement('p');
+          msg.className='ref-empty';
+          msg.setAttribute('role','status');
+          msg.textContent=text('Nessuna PoC verificata in questa tabella.','No verified PoC in this table.');
+          box.firstElementChild.append(msg);
+        }
       }
       box.inert=!open;
       for(const control of $$('[data-do=readingRefs]',btn.closest('.it'))){
