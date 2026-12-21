@@ -827,7 +827,7 @@ textarea { min-height:28dvh }
   .it .when > button.toggle[data-do="expand"],
   .it .codes :is(button.cve-code[data-do="cve"],a.cve-code[data-official-nvd]),
   .it .inside .remedy > a.official,
-  #aside .quick button[data-do="toggle"]:is([data-key="scartate"],[data-key="breaking"])
+  #aside .quick button[data-do="toggle"]:is([data-key="poc"],[data-key="exploit"],[data-key="scartate"],[data-key="breaking"])
 ) {
   min-block-size:44px;
   min-inline-size:min(44px,100%);
@@ -856,7 +856,7 @@ textarea { min-height:28dvh }
   .it .when > button.toggle[data-do="expand"],
   .it .codes :is(button.cve-code[data-do="cve"],a.cve-code[data-official-nvd]),
   .it .inside .remedy > a.official,
-  #aside .quick button[data-do="toggle"]:is([data-key="scartate"],[data-key="breaking"])
+  #aside .quick button[data-do="toggle"]:is([data-key="poc"],[data-key="exploit"],[data-key="scartate"],[data-key="breaking"])
 ):hover {
   border-color:transparent;
   background:transparent;
@@ -870,22 +870,19 @@ textarea { min-height:28dvh }
   .it .when > button.toggle[data-do="expand"],
   .it .codes :is(button.cve-code[data-do="cve"],a.cve-code[data-official-nvd]),
   .it .inside .remedy > a.official,
-  #aside .quick button[data-do="toggle"]:is([data-key="scartate"],[data-key="breaking"])
+  #aside .quick button[data-do="toggle"]:is([data-key="poc"],[data-key="exploit"],[data-key="scartate"],[data-key="breaking"])
 ):focus-visible {
   outline:2px solid var(--low);
   outline-offset:2px;
 }
 :is(
   .it .actions > button[data-do="fav"],
-  #aside .quick button[data-do="toggle"]:is([data-key="scartate"],[data-key="breaking"])
+  #aside .quick button[data-do="toggle"]:is([data-key="poc"],[data-key="exploit"],[data-key="scartate"],[data-key="breaking"])
 )[aria-pressed="true"] {
   border-color:transparent;
   background:transparent;
   color:var(--ink);
   text-decoration-line:underline;
-}
-#aside .quick .quick-options > button[data-key="breaking"][aria-pressed="true"] {
-  color:var(--ink); background:var(--hover); text-decoration:none;
 }
 #reader .it .byline .codes :is(button.cve-code[data-do="cve"],a.cve-code[data-official-nvd]) { padding-inline:6px }
 @media (max-width:360px) {
