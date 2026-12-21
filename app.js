@@ -500,7 +500,7 @@
       <div class="tools">
         ${button('compactTimeline','CVE','id="compact-timeline" aria-haspopup="dialog" '+label(text('Cronologia CVE','CVE timeline')))}
         ${button('lang',text('EN','IT'),'id="langbtn" '+label(text('English','Italiano')))}
-        ${button('readerWidth','<svg class="ic monitor" aria-hidden="true" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="13" rx="1.7"/><path d="M12 17v3M8 20h8"/></svg>','id="reader-width" '+on(wide)+' '+label(widthLabel(wide),widthLabel(wide)))}
+        ${button('readerWidth','<svg class="ic monitor" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2.2"/><path d="M12 17v3.25M8.25 20.25h7.5"/></svg>','id="reader-width" '+on(wide)+' '+label(widthLabel(wide),widthLabel(wide)))}
         ${button('theme',icon('sun')+icon('moon'),'id="theme" '+label(theme))}
       </div>
     </header>
@@ -663,7 +663,7 @@
   function breakingHelp() {
     // Editorial policy thresholds are not part of the reader payload.
     // Keep this explanation in sync with selection.breaking in config/editorial_policy.json.
-    const limit=8, hours=96, score=80;
+    const limit=10, hours=96, score=80;
     return `<dialog id="breaking-help" aria-labelledby="breaking-heading" aria-describedby="breaking-copy">
       <div class="panel-body"><div class="panel-title">
         <h2 id="breaking-heading">${breakingHelpTitle()}</h2>

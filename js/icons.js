@@ -32,8 +32,8 @@ document.body.insertAdjacentHTML('afterbegin', `<svg width="0" height="0" aria-h
   <symbol id="i-discard-outline" viewBox="0 0 24 24"><path d="M3 6h18M9 6V3h6v3M5 6l1 13a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2l1-13M10 10v7m4-7v7"/></symbol>
   <symbol id="i-advisory-outline" viewBox="0 0 24 24"><path d="M12 2.5 20.5 6v5c0 5.1-3.8 8.5-8.5 10.5C7.3 19.5 3.5 16.1 3.5 11V6zM12 8v4.5m0 3v.2"/></symbol>
   <symbol id="i-calendar-outline" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18m-14 4h2m4 0h2m-8 3h2"/></symbol>
-  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"/></symbol>
-  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5"/><path d="M12 2V4M12 20V22M2 12H4M20 12H22M4.93 4.93l1.42 1.42M17.65 17.65l1.42 1.42M4.93 19.07l1.42-1.42M17.65 6.35l1.42-1.42"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 13.9A9.2 9.2 0 1 1 10.1 3a7.9 7.9 0 0 0 10.9 10.9Z"/><path fill="currentColor" stroke="none" d="M17.4 2.2c.55 2.95 1.1 3.5 4 4-2.9.55-3.45 1.1-4 4-.5-2.9-1.05-3.45-4-4 2.95-.5 3.5-1.05 4-4Z"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.65"/><path d="M12 1.7v2.55M12 19.75v2.55M1.7 12h2.55M19.75 12h2.55M4.72 4.72l1.8 1.8m10.96 10.96 1.8 1.8m0-14.56-1.8 1.8M6.52 17.48l-1.8 1.8"/></symbol>
   <symbol id="i-ricerca" viewBox="0 0 24 24"><path d="M10 2v7.53a2 2 0 0 1-.21.9L4.72 20.55A1 1 0 0 0 5.62 22h12.76a1 1 0 0 0 .9-1.45l-5.07-10.12a2 2 0 0 1-.21-.9V2"/><path d="M8.5 2h7"/><path d="M7 16h10"/></symbol>
   <symbol id="i-difesa" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="m9 12 2 2 4-4"/></symbol>
   <symbol id="i-story-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></symbol>

@@ -35,7 +35,7 @@
     "breaking": {
       "max_age_hours": 96,
       "min_score": 80,
-      "max_active": 8,
+      "max_active": 10,
       "require_any": [
         "kev",
         "exploited",
