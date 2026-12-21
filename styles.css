@@ -2213,6 +2213,10 @@ h1 .brand:hover { text-decoration:none; color:var(--ink) }
 #aside .quick .quick-options > button.filter-with-glyph > .ic {
   width:16px; height:16px; stroke-width:1.9;
 }
+#aside .quick .quick-options > button.filter-with-glyph[data-key=cve] > .ic {
+  width:44px; height:14px; fill:currentColor; stroke:none;
+}
+#aside .quick-options > button[data-key=cve][aria-pressed=true]::after { inset-inline-start:16px }
 #aside .quick .quick-options > button.filter-with-glyph:is(:hover,:focus-visible) {
   color:var(--ink); text-decoration:none;
 }
@@ -2226,6 +2230,7 @@ h1 .brand:hover { text-decoration:none; color:var(--ink) }
 #aside .quick + .cats { margin-block-start:12px }
 #aside .choice { transition:none }
 #aside .choice[aria-pressed=true] { color:var(--filter-accent); background:transparent }
+:root[data-theme=light] #aside .cats .choice[aria-pressed=true] { --filter-accent:#5652b5 }
 #aside .cats .choice[aria-pressed=true] {
   color:var(--ink); background:color-mix(in srgb,var(--filter-accent) 9%,transparent);
 }
