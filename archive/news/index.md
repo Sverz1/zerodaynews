@@ -1,13 +1,13 @@
 # 0dayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-21T15:21:04.884920Z
-- Notizie: 1362 · selezionate: 1335 · scartate: 27
+- Snapshot: 2026-12-21T15:31:04.813257Z
+- Notizie: 1364 · selezionate: 1337 · scartate: 27
 - Notizie con PoC: 74 · link PoC archiviati: 3522
 - PoC locali: 835
 
 ## Giorni
 
-- [2026-12-21](2026-12-21.md) — 70 notizie
+- [2026-12-21](2026-12-21.md) — 72 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
 - [2026-12-18](2026-12-18.md) — 121 notizie
@@ -65,22 +65,22 @@
 
 ## Categorie
 
-- **ai** — 313 notizie
-- **altro** — 26 notizie
+- **ai** — 314 notizie
+- **altro** — 27 notizie
 - **analisi** — 2 notizie
 - **breach** — 261 notizie
 - **cloud** — 141 notizie
 - **crypto** — 74 notizie
-- **difesa** — 255 notizie
+- **difesa** — 256 notizie
 - **identita** — 90 notizie
 - **malware** — 460 notizie
 - **mobile** — 51 notizie
 - **network** — 129 notizie
 - **ot** — 46 notizie
-- **policy** — 104 notizie
+- **policy** — 105 notizie
 - **redteam** — 387 notizie
 - **ricerca** — 192 notizie
-- **supply** — 42 notizie
+- **supply** — 43 notizie
 - **threatintel** — 5 notizie
 - **vulnerabilita** — 613 notizie
 - **webapp** — 192 notizie
@@ -99,8 +99,8 @@
 - **cloudflareblog** — 11 notizie
 - **crowdstrike** — 10 notizie
 - **cyberscoop** — 8 notizie
-- **cybersecurity360** — 14 notizie
-- **darkreading** — 52 notizie
+- **cybersecurity360** — 15 notizie
+- **darkreading** — 53 notizie
 - **exploitdb** — 12 notizie
 - **fulldisclosure** — 15 notizie
 - **githubsecurity** — 3 notizie
@@ -380,6 +380,7 @@
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | thecyberexpress | Microsoft’s Satya Nadella Asks If AI Is Breaking More Than It Builds |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | infosecuritymag | Microsoft Moves Post-Quantum Target to 2027, Citing AI Risks |
 | [2026-12-21](2026-12-21.md) | Selezionata | vulnerabilita | securityweek_gnews | Max-Severity Vulnerabilities Patched in Apache Traffic Server |
+| [2026-12-21](2026-12-21.md) | Selezionata | difesa | cybersecurity360 | Manovra 2027, incentivi alla cybersecurity ma tagli ai fondi strategici |
 | [2026-12-21](2026-12-21.md) | Selezionata | policy | agendadigitale | L’AI decifra i ricordi: il nuovo problema privacy |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | helpnet | Konami data breach may have exposed up to 2.24 million accounts dating back to 2003 |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | securityweek_gnews | Konami Data Breach May Affect 2.2 Million Records |
@@ -390,6 +391,7 @@
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | cloudflareblog | Introducing global rate limiting |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | sysdig | Introducing Sysdig’s CLI Scanner MCP Mode |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | infosecuritymag | ICO Warns of Record Year for Cyber-Related Data Breaches |
+| [2026-12-21](2026-12-21.md) | Selezionata | altro | darkreading | How SelectQuote Turned Compliance Into Better Access Control |
 | [2026-12-21](2026-12-21.md) | Selezionata | ricerca | sansisc | How One Script Turned Thousands of Honeypot Events Into Attack Observations [Guest Diary], (Mon, Dec 21st) |
 | [2026-12-21](2026-12-21.md) | Selezionata | altro | darkreading | Hollie Hennessy: OT has no air gap. Here's what leaders must fix |
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | record | Hackers target Libyan state-owned telecom provider, disrupting government services |
