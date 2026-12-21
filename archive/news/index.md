@@ -1,13 +1,13 @@
 # 0dayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-21T14:50:43.506885Z
-- Notizie: 1352 · selezionate: 1325 · scartate: 27
+- Snapshot: 2026-12-21T15:10:46.850384Z
+- Notizie: 1359 · selezionate: 1332 · scartate: 27
 - Notizie con PoC: 74 · link PoC archiviati: 3522
 - PoC locali: 835
 
 ## Giorni
 
-- [2026-12-21](2026-12-21.md) — 61 notizie
+- [2026-12-21](2026-12-21.md) — 67 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
 - [2026-12-18](2026-12-18.md) — 121 notizie
@@ -17,7 +17,7 @@
 - [2026-12-14](2026-12-14.md) — 59 notizie
 - [2026-12-13](2026-12-13.md) — 1 notizie
 - [2026-12-12](2026-12-12.md) — 5 notizie
-- [2026-12-11](2026-12-11.md) — 46 notizie
+- [2026-12-11](2026-12-11.md) — 47 notizie
 - [2026-12-10](2026-12-10.md) — 52 notizie
 - [2026-12-09](2026-12-09.md) — 50 notizie
 - [2026-12-08](2026-12-08.md) — 43 notizie
@@ -65,31 +65,31 @@
 
 ## Categorie
 
-- **ai** — 311 notizie
+- **ai** — 313 notizie
 - **altro** — 26 notizie
 - **analisi** — 2 notizie
 - **breach** — 260 notizie
-- **cloud** — 140 notizie
+- **cloud** — 141 notizie
 - **crypto** — 74 notizie
-- **difesa** — 252 notizie
+- **difesa** — 255 notizie
 - **identita** — 90 notizie
-- **malware** — 459 notizie
+- **malware** — 460 notizie
 - **mobile** — 51 notizie
 - **network** — 129 notizie
 - **ot** — 46 notizie
 - **policy** — 104 notizie
 - **redteam** — 387 notizie
-- **ricerca** — 191 notizie
+- **ricerca** — 192 notizie
 - **supply** — 42 notizie
 - **threatintel** — 5 notizie
-- **vulnerabilita** — 610 notizie
-- **webapp** — 190 notizie
+- **vulnerabilita** — 611 notizie
+- **webapp** — 191 notizie
 
 ## Fonti
 
 - **agendadigitale** — 17 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 126 notizie
+- **bleeping_gnews** — 127 notizie
 - **bleeping_mobile** — 5 notizie
 - **certagid** — 10 notizie
 - **checkpoint** — 15 notizie
@@ -99,17 +99,17 @@
 - **cloudflareblog** — 11 notizie
 - **crowdstrike** — 10 notizie
 - **cyberscoop** — 8 notizie
-- **cybersecurity360** — 13 notizie
+- **cybersecurity360** — 14 notizie
 - **darkreading** — 52 notizie
 - **exploitdb** — 12 notizie
 - **fulldisclosure** — 15 notizie
 - **githubsecurity** — 3 notizie
 - **hackernews** — 19 notizie
-- **hackread** — 14 notizie
+- **hackread** — 15 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 22 notizie
 - **helpnet_mobile** — 5 notizie
-- **infosecuritymag** — 245 notizie
+- **infosecuritymag** — 246 notizie
 - **intruder** — 5 notizie
 - **jfrog** — 10 notizie
 - **kev** — 75 notizie
@@ -125,7 +125,7 @@
 - **projectzero** — 5 notizie
 - **qualys** — 10 notizie
 - **rapid7** — 19 notizie
-- **record** — 8 notizie
+- **record** — 9 notizie
 - **sansisc** — 7 notizie
 - **securelist** — 11 notizie
 - **securityaffairs** — 21 notizie
@@ -133,7 +133,7 @@
 - **sentinellabs** — 3 notizie
 - **snyk** — 20 notizie
 - **sonatype** — 10 notizie
-- **sysdig** — 27 notizie
+- **sysdig** — 29 notizie
 - **talos** — 15 notizie
 - **tenable** — 10 notizie
 - **thecyberexpress** — 11 notizie
@@ -353,6 +353,7 @@
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | helpnet | Your compromised AI agent may look like a productive one |
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | helpnet | Your browser tabs can spy on each other through the GPU |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | thn | Your Post-Quantum Migration Needs Five Deadlines |
+| [2026-12-21](2026-12-21.md) | Selezionata | ricerca | sysdig | Your AI agents are grading their own homework |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | helpnet | Why fake a customer when you can hijack a real one? |
 | [2026-12-21](2026-12-21.md) | Selezionata | vulnerabilita | infosecuritymag | VulnCheck Flags Sharp Rise in Exploited Bugs, Exceeding CISA Figures |
 | [2026-12-21](2026-12-21.md) | Selezionata | altro | hackernews | Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll) |
@@ -381,15 +382,20 @@
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | helpnet | Konami data breach may have exposed up to 2.24 million accounts dating back to 2003 |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | securityweek_gnews | Konami Data Breach May Affect 2.2 Million Records |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | infosecuritymag | Japanese Gaming Giant Konami Reveals Theft of Over Eight Million Records |
+| [2026-12-21](2026-12-21.md) | Selezionata | difesa | hackread | Ivan Montik on how to identify and develop future business leaders |
 | [2026-12-21](2026-12-21.md) | Selezionata | cloud | securityaffairs | IoT and OT Systems: Europe’s Critical Infrastructure Faces Growing Cyber Threats |
 | [2026-12-21](2026-12-21.md) | Selezionata | mobile | thn | Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps |
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | cloudflareblog | Introducing global rate limiting |
+| [2026-12-21](2026-12-21.md) | Selezionata | difesa | sysdig | Introducing Sysdig’s CLI Scanner MCP Mode |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | infosecuritymag | ICO Warns of Record Year for Cyber-Related Data Breaches |
 | [2026-12-21](2026-12-21.md) | Selezionata | ricerca | sansisc | How One Script Turned Thousands of Honeypot Events Into Attack Observations [Guest Diary], (Mon, Dec 21st) |
 | [2026-12-21](2026-12-21.md) | Selezionata | altro | darkreading | Hollie Hennessy: OT has no air gap. Here's what leaders must fix |
+| [2026-12-21](2026-12-21.md) | Selezionata | malware | record | Hackers target Libyan state-owned telecom provider, disrupting government services |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | securityweek_gnews | Guitar Center Data Breach Hits Nearly 4.4 Million People |
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | hackread | Google Search Now Requires Sign-In To View Page 4 On Desktop, Even In Incognito |
 | [2026-12-21](2026-12-21.md) | Selezionata | cloud | helpnet | GitHub AI Scan now flags weak cryptography by default |
+| [2026-12-21](2026-12-21.md) | Selezionata | difesa | cybersecurity360 | False app di Meta Muse nell’App Store: a rischio gli account Facebook |
+| [2026-12-21](2026-12-21.md) | Selezionata | vulnerabilita | infosecuritymag | Fake IT Support Call Precedes Mass SharePoint Download |
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | securityaffairs | Fake Christmas invitations used to install remote control software ScreenConnect |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | thn | FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist |
 | [2026-12-21](2026-12-21.md) | Selezionata | policy | bleeping_gnews | European railway operator Eurostar discloses data breach |
@@ -976,6 +982,7 @@
 | [2026-12-11](2026-12-11.md) | Selezionata | vulnerabilita | infosecuritymag | Microsoft Warns of Active Exploitation of a Second Critical ISS Flaw |
 | [2026-12-11](2026-12-11.md) | Selezionata | vulnerabilita | securityweek_gnews | Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw |
 | [2026-12-11](2026-12-11.md) | Selezionata | vulnerabilita | talos | Microsoft Releases Update to Address CVE-2026-105519 |
+| [2026-12-11](2026-12-11.md) | Selezionata | cloud | bleeping_gnews | Logitech Harmony cloud outage leaves TV remotes unusable for days |
 | [2026-12-11](2026-12-11.md) | Selezionata | cloud | wiz | Introducing Wiz Supply Chain Gateway |
 | [2026-12-11](2026-12-11.md) | Selezionata | malware | darkreading | International Police Take Down Chaos Ransomware, Arrest 4 |
 | [2026-12-11](2026-12-11.md) | Selezionata | difesa | securelist | How we use ML tools to detect lateral movement |
