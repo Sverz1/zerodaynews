@@ -623,23 +623,20 @@
       ${search}${tools}${content}
       ${k==='periodo'?periodCalendar():''}</details>`;
   }
-  const filterGlyphs={poc:'filter-bolt',exploit:'filter-code',read:'check',unread:'mail',hot:'save',breaking:'breaking-outline',scartate:'archive-outline',
+  const filterGlyphs={poc:'filter-bolt',exploit:'filter-code',read:'check',unread:'mail',hot:'save',breaking:'breaking-outline',scartate:'archive-outline',cve:'filter-tag',
     fonte:'cerca',periodo:'calendar-outline',tipo:'story'};
   function flag(k) {
     if (k==='read' || k==='unread') {
       const glyph=k==='read'?'read-filled':'unread-filled';
       return button('toggle',icon(glyph)+'<span>'+t(k)+'</span>',`data-key="${k}" ${on(enabled(k))}`);
     }
-    if(k==='cve'){
-      const hint=text('Notizie con almeno una CVE','Stories with at least one CVE');
-      return button('toggle',icon('cve-mark'),`class="cve-filter" data-key="cve" ${on(enabled(k))} ${label('CVE · '+hint,hint)}`);
-    }
     const hint=k==='poc'?text('Segnalazione di PoC pubblica','Public PoC reported'):
       k==='exploit'?text('Sfruttamento documentato in attacchi reali','Documented exploitation in real-world attacks'):
+      k==='cve'?text('Notizie con almeno una CVE','Stories with at least one CVE'):
       k==='scartate'?text('Mostra solo le notizie scartate','Show only discarded stories'):t(k);
     const glyph=filterGlyphs[k];
     return button('toggle',glyph?icon(glyph)+'<span>'+t(k)+'</span>':t(k),
-      `data-key="${k}" ${glyph?'class="filter-with-glyph" ':''}${on(enabled(k))} ${k==='poc'||k==='exploit'?label(t(k)+' · '+hint,hint):tip(hint)}`);
+      `data-key="${k}" ${glyph?'class="filter-with-glyph" ':''}${on(enabled(k))} ${k==='poc'||k==='exploit'||k==='cve'?label(t(k)+' · '+hint,hint):tip(hint)}`);
   }
   const viewKey=()=>enabled('pref')?'preferiti':enabled('hot')?'hot':'selezione';
   const viewName=k=>k==='hot'?text('Segnalibri','Bookmarks'):k==='preferiti'?text('Preferiti','Favorites'):t(k);

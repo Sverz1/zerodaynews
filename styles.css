@@ -189,16 +189,14 @@ kbd { font:inherit }
   text-align:center; text-underline-offset:.25em; text-decoration-thickness:1px; overflow-wrap:normal;
 }
 #aside .mode-state button:hover { color:var(--ink); background:transparent; text-decoration:underline }
-#aside .mode-state button[aria-pressed="true"] { color:var(--ink); text-decoration:underline }
+#aside .mode-state button[aria-pressed="true"] { color:var(--filter-accent); text-decoration:none }
 @media (prefers-reduced-motion: reduce) { #aside .mode-views button { transition:none } }
 #aside .mode-state button { gap:3px }
 #aside .mode-state button .ic,#aside .quick-options > button.filter-with-glyph .ic,
 #aside .facet-glyph .ic,#aside .source-search > .ic { flex:none; width:15px; height:15px; stroke-width:1.65; color:currentColor }
-#aside .quick-options > button.filter-with-glyph { gap:4px; color:var(--ink) }
 #aside .facet-glyph { display:inline-flex; color:var(--meta) }
 #aside summary .facet-glyph .ic { transform:none }
-#aside details[data-group="periodo"] > summary .facet-glyph .ic,
-#aside .quick-options > button:is([data-key="scartate"],[data-key="breaking"]) > .ic { stroke-width:1.5 }
+#aside details[data-group="periodo"] > summary .facet-glyph .ic { stroke-width:1.5 }
 
 #aside .source-facet-row .source-search input { flex:1; min-inline-size:0 }
 @container view-modes (max-width:12rem) { #aside .mode-state button .ic { width:13px; height:13px } }
@@ -207,23 +205,7 @@ kbd { font:inherit }
 .cap button,.bottom [data-do=how] { color:var(--body); width:32px; height:32px }
 .quick .cap { font-size:1rem; color:var(--ink) }
 #aside .quick { container:quick-filters / inline-size }
-#aside .quick .quick-options { display:grid; grid-template-columns:repeat(2,minmax(max-content,1fr)); gap:4px }
-/* Two rows throughout desktop resizing. The mobile sheet has no width toggle. */
-@media(max-width:920px) {
-  @container quick-filters (min-width:17rem) {
-    #aside .quick .quick-options { grid-template-columns:repeat(4,minmax(max-content,1fr)) }
-  }
-}
-#aside .quick-options .cve-filter {
-  position:relative; border-color:transparent; background:transparent; min-height:44px;
-}
-#aside .quick-options .cve-filter .ic { width:43px; height:14px; fill:var(--heart); stroke:none }
-#aside .quick-options .cve-filter[aria-pressed=true]::after {
-  content:""; position:absolute; bottom:7px; width:12px; height:2px; border-radius:2px; background:var(--heart);
-}
-#aside .quick-options .cve-filter:focus-visible { outline-offset:-2px }
-#aside .quick-options > button { white-space:nowrap; overflow-wrap:normal; padding-inline:5px }
-#aside .quick-options > button:is([data-key="scartate"],[data-key="breaking"]) { white-space:nowrap; overflow-wrap:normal; padding-inline:6px }
+#aside .quick .quick-options { display:grid; grid-template-columns:repeat(2,minmax(max-content,1fr)); gap:0 6px }
 #aside .quick-options > .mockup-control:disabled {
   min-height:44px; padding:6px; border:1px solid transparent; background:transparent; color:var(--meta);
   font-size:.875rem; font-weight:500; line-height:1.35; text-align:center; text-decoration:none; white-space:nowrap;
@@ -824,7 +806,6 @@ textarea { min-height:28dvh }
   .search { height:44px; padding:0 12px; gap:10px }
   kbd,#dock { display:none }
   #filt { display:inline-flex }
-  #filt.filtered { color:var(--medium) }
   .layout { display:block; padding-top:6px }
   .layout .it:first-child,.it { padding:24px 0 }
   .it { grid-template-columns:64px minmax(0,1fr) }
@@ -942,7 +923,7 @@ textarea { min-height:28dvh }
   .it .when > button.toggle[data-do="expand"],
   .it .codes :is(button.cve-code[data-do="cve"],a.cve-code[data-official-record]),
   .it .inside .remedy > a.official,
-  #aside .quick button[data-do="toggle"]:is([data-key="poc"],[data-key="exploit"],[data-key="scartate"],[data-key="breaking"])
+  #aside .quick .quick-options > button.filter-with-glyph
 ) {
   min-block-size:44px;
   min-inline-size:min(44px,100%);
@@ -971,7 +952,7 @@ textarea { min-height:28dvh }
   .it .when > button.toggle[data-do="expand"],
   .it .codes :is(button.cve-code[data-do="cve"],a.cve-code[data-official-record]),
   .it .inside .remedy > a.official,
-  #aside .quick button[data-do="toggle"]:is([data-key="poc"],[data-key="exploit"],[data-key="scartate"],[data-key="breaking"])
+  #aside .quick .quick-options > button.filter-with-glyph
 ):hover {
   border-color:transparent;
   background:transparent;
@@ -985,14 +966,14 @@ textarea { min-height:28dvh }
   .it .when > button.toggle[data-do="expand"],
   .it .codes :is(button.cve-code[data-do="cve"],a.cve-code[data-official-record]),
   .it .inside .remedy > a.official,
-  #aside .quick button[data-do="toggle"]:is([data-key="poc"],[data-key="exploit"],[data-key="scartate"],[data-key="breaking"])
+  #aside .quick .quick-options > button.filter-with-glyph
 ):focus-visible {
   outline:2px solid var(--low);
   outline-offset:2px;
 }
 :is(
   .it .actions > button[data-do="fav"],
-  #aside .quick button[data-do="toggle"]:is([data-key="poc"],[data-key="exploit"],[data-key="scartate"],[data-key="breaking"])
+  #aside .quick .quick-options > button.filter-with-glyph
 )[aria-pressed="true"] {
   border-color:transparent;
   background:transparent;
@@ -1645,7 +1626,6 @@ textarea { min-height:28dvh }
 #aside .mode-state { grid-template-columns:repeat(2,minmax(0,1fr)); border-top:1px solid var(--line) }
 #aside .mode-state button { flex-wrap:wrap; column-gap:3px; row-gap:1px; align-content:center; padding-inline:1px }
 #aside .quick-options > button { min-block-size:44px; min-inline-size:44px }
-#aside .quick .quick-options > button.filter-with-glyph { padding-inline:1px; gap:3px }
 @media (pointer:coarse) {
   #aside :is(.choice,summary,[data-do="all"],.bottom button,.source-facet-row button) { min-block-size:44px; min-inline-size:44px }
 }
@@ -1655,7 +1635,6 @@ textarea { min-height:28dvh }
 #reader { overflow-anchor:none }
 .layout { min-block-size:calc(100dvh - var(--header-size)) }
 #aside .quick .filter-heading { grid-template-columns:1fr auto }
-#aside .quick .quick-options > button { font-weight:400 }
 #aside .quick .sidebar-clear { justify-self:end }
 #aside .choice > .num { flex:none }
 #aside .cats .stable-category-tools > button { inline-size:auto; min-inline-size:44px }
@@ -1827,7 +1806,7 @@ textarea { min-height:28dvh }
 
 #aside .mode-state button { color:var(--body); text-decoration:none }
 #aside .mode-state button > .ic { color:var(--meta); fill:none }
-#aside .mode-state button[aria-pressed=true] span { text-decoration:underline; text-underline-offset:.25em }
+#aside .mode-state button[aria-pressed=true] span { text-decoration:underline 1px; text-underline-offset:.25em }
 #aside .mode-state button[data-count]:not([data-count="0"]) > .ic {
   fill:currentColor; color:var(--state-read); --read-cut:var(--bg);
 }
@@ -1848,13 +1827,6 @@ textarea { min-height:28dvh }
 :root[data-theme=light] :is(#aside,#reader) button:is(:disabled,[aria-disabled=true]) > .ic {
   color:#846f68;
 }
-/* Reading filters. The PoC state changes only the glyph. */
-#aside .quick .quick-options > button[data-key="poc"] {
-  color:var(--ink); font-weight:400; background:transparent; border-color:transparent;
-  text-decoration:none; box-shadow:none;
-}
-#aside .quick .quick-options > button[data-key="poc"][aria-pressed="true"] > .ic { color:var(--heart) }
-
 /* One type scale for the three section headings, their choices and their counts. */
 #aside .quick .filter-heading,
 #aside .cats > .stable-category-tools,
@@ -1926,7 +1898,7 @@ textarea { min-height:28dvh }
 }
 #list .topic-strip > button > .ic { width:19px; height:19px; stroke-width:1.7 }
 #list .topic-strip > button:is(:hover,:focus-visible) { color:var(--ink) }
-#list .topic-strip > button[aria-pressed=true], #aside .cats .choice[aria-pressed=true] > .ic:first-child {
+#list .topic-strip > button[aria-pressed=true] {
   color:var(--topic-accent); stroke-width:2;
 }
 #list .topic-strip > button[aria-pressed=true]::after {
@@ -1956,7 +1928,7 @@ textarea { min-height:28dvh }
   cursor:pointer; font:550 .8125rem/1.35 Inter,'Inter Extended',system-ui,sans-serif; color:var(--heart);
 }
 #reader .codes button.reported-poc:is(:hover,:focus-visible,[aria-expanded=true]) { text-decoration:underline; text-underline-offset:3px }
-#reader .reported-poc .ic,#aside .quick-options button[data-key=poc] > .ic {
+#reader .reported-poc .ic {
   width:16px; height:16px; overflow:visible; flex:none; transform:none; fill:currentColor; stroke:none;
 }
 #reader .it .actions .story-action.toggle {
@@ -2212,33 +2184,53 @@ textarea { min-height:28dvh }
 /* Feedback stays inside existing control slots, including the small-screen trigger. */
 h1 .brand { display:inline-flex; align-items:center; min-block-size:44px }
 h1 .brand:hover { text-decoration:none; color:var(--ink) }
+/* Keep filter accents local to the reader controls. */
+#aside,#filt,.order-mode[data-key=breaking] { --filter-accent:#ffb782 }
+[data-theme=light] :is(#aside,#filt,.order-mode[data-key=breaking]) { --filter-accent:#a34d1c }
+.order-mode[data-key=breaking][aria-pressed=true] > .ic { color:var(--filter-accent) }
+.order-mode[data-key=breaking][aria-pressed=true]::after { background:var(--filter-accent) }
 #filt { position:relative }
-#filt.filtered { color:var(--medium); background:color-mix(in srgb,var(--medium) 10%,var(--bg)) }
+#filt.filtered { color:var(--filter-accent); background:transparent; border-color:transparent }
 #active-filter-count,#filt.filtered::after {
-  flex:none; display:inline-grid; place-items:center;
-  min-inline-size:1.28rem; block-size:1.28rem; padding:0 4px; border-radius:1rem;
-  font:650 .75rem/1 Inter,sans-serif; font-variant-numeric:tabular-nums;
-  background:var(--medium); color:var(--bg);
+  flex:none; color:var(--filter-accent); font-variant-numeric:tabular-nums;
 }
+#active-filter-count::before { content:"·"; margin-inline-end:5px }
 #filt.filtered::after {
-  content:attr(data-count); position:absolute; inset-block-start:-2px; inset-inline-end:-2px;
-  min-inline-size:17px; block-size:17px; font-size:.6875rem; pointer-events:none;
+  content:attr(data-count); position:absolute; inset-block-start:0; inset-inline-end:0;
+  font:650 .6875rem/1 Inter,sans-serif; pointer-events:none;
 }
-#sidebar-filter-title:has(#active-filter-count:not([hidden])) { color:var(--medium) }
+#sidebar-filter-title:has(#active-filter-count:not([hidden])) { color:var(--filter-accent) }
 #aside #sidebar-filter-title { gap:5px }
-#aside .quick .sidebar-clear { padding-inline:2px; color:var(--medium); text-decoration-color:currentColor }
+#aside .quick .sidebar-clear { padding-inline:2px; color:var(--body); text-decoration-color:currentColor }
 @container quick-filters (max-width:13rem) {
   #aside .quick .sidebar-clear .ic { display:none }
 }
-#aside .quick .quick-options > button:enabled[aria-pressed=true],
-#aside .choice[aria-pressed=true] {
-  background:color-mix(in srgb,var(--medium) 11%,var(--bg));
-  color:var(--ink);
+#aside .quick .quick-options > button.filter-with-glyph {
+  position:relative; justify-content:flex-start; padding-inline:0; gap:5px;
+  color:var(--body); border:0; background:transparent; box-shadow:none;
+  font-weight:400; text-decoration:none; white-space:nowrap; transition:none;
 }
-#aside .quick .quick-options > button:enabled[aria-pressed=true]:not(.cve-filter) {
-  box-shadow:inset 0 -2px var(--medium);
+#aside .quick .quick-options > button.filter-with-glyph > .ic {
+  width:16px; height:16px; stroke-width:1.9;
 }
-#aside .cats .choice-status { color:var(--medium) }
+#aside .quick .quick-options > button.filter-with-glyph:is(:hover,:focus-visible) {
+  color:var(--ink); text-decoration:none;
+}
+#aside .quick .quick-options > button.filter-with-glyph[aria-pressed=true] {
+  color:var(--filter-accent); text-decoration:none;
+}
+#aside .quick-options > button[aria-pressed=true]::after {
+  content:""; position:absolute; inset-inline-start:2px; top:calc(50% + 11px);
+  width:12px; height:2px; border-radius:1px; background:currentColor;
+}
+#aside .quick + .cats { margin-block-start:12px }
+#aside .choice { transition:none }
+#aside .choice[aria-pressed=true] { color:var(--filter-accent); background:transparent }
+#aside .cats .choice[aria-pressed=true] {
+  color:var(--ink); background:color-mix(in srgb,var(--filter-accent) 9%,transparent);
+}
+#aside .cats .choice[aria-pressed=true] > .ic:first-child,
+#aside .cats .choice-status { color:var(--filter-accent); stroke-width:2 }
 #aside .quick-options > button:focus-visible,#aside .choice:focus-visible,
 #aside [data-group=periodo] summary:focus-visible { outline:2px solid var(--low); outline-offset:-2px }
 #aside details[data-group=periodo] > summary { --genre-clear-space:4rem; gap:6px }
@@ -2247,20 +2239,19 @@ h1 .brand:hover { text-decoration:none; color:var(--ink) }
 #aside .period-calendar abbr { text-decoration:none }
 #aside .date-modes { display:grid; grid-template-columns:1fr 1fr; gap:4px; margin-block:3px 6px }
 #aside .date-modes button {
-  min-height:36px; font-size:.8rem; color:var(--body); background:var(--field);
+  min-height:36px; font-size:.8rem; color:var(--body); background:transparent;
 }
-#aside .date-modes button[aria-pressed=true] {
-  color:var(--medium); background:color-mix(in srgb,var(--medium) 12%,var(--bg));
-  box-shadow:inset 0 -2px var(--medium); font-weight:600;
+#aside .period-calendar .date-modes button[aria-pressed=true] {
+  color:var(--filter-accent); background:transparent; text-decoration:underline 1px; text-underline-offset:.32em;
 }
 #aside .date-hint { color:var(--body); font-size:.75rem; text-align:center; line-height:1.5; min-height:1.5em }
 #aside .period-calendar td button { font-size:.8rem; padding:0; border-radius:5px }
 #aside .period-calendar td button[aria-pressed=true] {
-  color:var(--medium); background:color-mix(in srgb,var(--medium) 16%,var(--bg));
+  color:var(--filter-accent); background:transparent;
+  box-shadow:inset 0 -2px color-mix(in srgb,var(--filter-accent) 60%,transparent);
 }
-#aside .period-calendar td button.endpoint { background:var(--medium); color:var(--bg) }
-#aside .period-calendar td button.endpoint:focus-visible { outline-color:var(--bg); outline-offset:-4px }
-#aside .genre-facet > details[data-group=periodo]:has(.choice[aria-pressed=true]) > summary { color:var(--medium) }
+#aside .period-calendar td button.endpoint { box-shadow:inset 0 0 0 1px var(--filter-accent) }
+#aside .genre-facet > details:has(.choice[aria-pressed=true]) > summary { color:var(--filter-accent) }
 @media (pointer:coarse) {
   #aside .date-modes button,#aside .period-month button,#aside .period-calendar td button { min-height:44px }
 }
