@@ -1084,7 +1084,8 @@
           ? downloadExternal(target.local,esc(text('Scarica copia locale','Download local copy')+(captured?' · '+captured:'')),'poc-local-link',
               label(text('Scarica la copia locale della PoC: ','Download the local PoC copy: ')+captured,text('Scarica la copia locale della PoC: ','Download the local PoC copy: ')+captured))
           : `<span class="ref-missing">${esc(text('Non archiviata','Not archived'))}</span>`;
-      return `<tr><td><span class="cve-code">${esc(r.cve||'')}</span></td>
+      const codes=(Array.isArray(r.cves)&&r.cves.length?r.cves:[r.cve]).filter(Boolean);
+      return `<tr><td><span class="cve-code">${esc(unique(codes).join(', '))}</span></td>
         <td><div class="ref-repo">${primary}${stars}</div></td>
         <td>${local}</td></tr>`;
     }).join('');

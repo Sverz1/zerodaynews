@@ -97,6 +97,23 @@ class LinkTests(unittest.TestCase):
             build.verify_items(items, cves, True)
         self.assertEqual([f["product"] for f in items[0]["fixes"]], ["One", "Two"])
 
+    def test_multi_cve_poc_attribution(self):
+        codes = ["CVE-2000-0001", "CVE-2000-0002"]
+        items = [{"url": "https://example.org/news", "cve": codes, "refs": [], "fixes": [],
+                  "source": "helpnet"}]
+        cves = {code: {"url": build.NVD + code} for code in codes}
+        repos = {
+            codes[0]: [{"url": "https://github.com/acme/one", "name": "acme/one", "stars": 1}],
+            codes[1]: [{"url": "https://github.com/acme/two", "name": "acme/two", "stars": 5}],
+        }
+        with patch.object(build, "fetch_poc_map", return_value=repos), \
+             patch.object(build, "check_links", side_effect=lambda urls: urls), \
+             patch.object(build, "load_poc_archive", return_value={}):
+            build.verify_items(items, cves, False)
+        self.assertEqual([(p["repo"], p["cve"]) for p in items[0]["pocs"]],
+                         [("acme/two", codes[1]), ("acme/one", codes[0])])
+        self.assertEqual(items[0]["poc"]["count"], 2)
+
     def test_unavailable_link(self):
         cve = "CVE-2000-0001"
         url = "https://example.org/news"

@@ -1311,6 +1311,13 @@ def verify_items(items, cves, skip_poc):
         ids = it.get("cve", [])
         seen = {link_key(it["url"]), *(link_key(NVD + c) for c in ids)}
         candidates = {}
+        def add_candidate(cve, url, repo):
+            if url in candidates:
+                cves, old = candidates[url]
+                if cve not in cves:
+                    cves.append(cve)
+                return
+            candidates[url] = ([cve], repo)
         for cve in (ids if it.get("source") != "kev" else []):
             for repo in repos.get(cve, []):
                 if repo["url"] in valid and link_key(repo["url"]) not in seen:
@@ -1318,17 +1325,17 @@ def verify_items(items, cves, skip_poc):
                     local = entry.get("local")
                     if local and not os.path.exists(os.path.join(ROOT, local)):
                         local = ""
-                    candidates.setdefault(repo["url"], (cve, {
+                    add_candidate(cve, repo["url"], {
                         "url": repo["url"], "name": repo["name"], "stars": repo["stars"],
                         "remote_alive": True,
                         **({"local": local, "captured_at": entry.get("captured_at") or "",
                             "captured_time": entry.get("captured_time") or ""} if local else {})
-                    }))
+                    })
             if not skip_poc:
                 for archived in archived_by_cve.get(cve, []):
-                    if link_key(archived["url"]) in seen or archived["url"] in candidates:
+                    if link_key(archived["url"]) in seen:
                         continue
-                    candidates[archived["url"]] = (cve, {
+                    add_candidate(cve, archived["url"], {
                         "url": archived["url"], "name": archived["name"], "stars": archived["stars"],
                         "local": archived["local"], "captured_at": archived["captured_at"],
                         "captured_time": archived.get("captured_time") or "",
@@ -1337,18 +1344,20 @@ def verify_items(items, cves, skip_poc):
         if candidates:
             ordered = sorted(candidates.values(), key=lambda pair: (
                 0 if pair[1].get("remote_alive", True) else 1, -pair[1]["stars"], pair[1]["name"]))
-            cve, repo = ordered[0]
-            def poc_entry(c, r):
-                out = {"url": r["url"], "repo": r["name"], "stars": r["stars"], "cve": c,
+            first_cves, repo = ordered[0]
+            def poc_entry(cs, r):
+                out = {"url": r["url"], "repo": r["name"], "stars": r["stars"], "cve": cs[0],
                        "remote_alive": bool(r.get("remote_alive", True))}
+                if len(cs) > 1:
+                    out["cves"] = cs
                 if r.get("local"):
                     out["local"] = r["local"]
                     out["captured_at"] = r.get("captured_at") or ""
                     out["captured_time"] = r.get("captured_time") or ""
                 return out
-            it["pocs"] = [poc_entry(c, r) for c, r in ordered]
+            it["pocs"] = [poc_entry(cs, r) for cs, r in ordered]
             it["poc"] = {"available": True, "url": repo["url"], "repo": repo["name"],
-                         "stars": repo["stars"], "count": len(ordered), "cve": cve,
+                         "stars": repo["stars"], "count": len(ordered), "cve": first_cves[0],
                          "remote_alive": bool(repo.get("remote_alive", True))}
             if repo.get("local"):
                 it["poc"]["local"] = repo["local"]

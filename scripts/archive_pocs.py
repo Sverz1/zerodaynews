@@ -266,16 +266,17 @@ def render_markdown(data, index):
                     local = poc.get("local")
                     captured = poc.get("captured_time") or poc.get("captured_at")
                     local_only = poc.get("remote_alive") is False or not remote
+                    poc_codes = list(dict.fromkeys([*(poc.get("cves") or []), *( [poc.get("cve")] if poc.get("cve") else [] )]))
+                    code_note = f" — {', '.join('`'+c+'`' for c in poc_codes)}" if poc_codes else ""
                     if local_only and local:
                         url = local_md_path(local)
                         note = f"locale, preso il {captured}" if captured else "locale"
-                        lines.append(f"  - {md_link(name, url)} — {note}" + (f" — `{poc['cve']}`" if poc.get("cve") else ""))
+                        lines.append(f"  - {md_link(name, url)} — {note}{code_note}")
                     else:
                         line = f"  - {md_link(name, remote)}"
                         if local:
                             line += f" · {md_link('download copia locale' + (f' (presa il {captured})' if captured else ''), local_md_path(local))}"
-                        if poc.get("cve"):
-                            line += f" · `{poc['cve']}`"
+                        line += code_note
                         lines.append(line)
             lines.append("")
             item_rows.append((date, status, cat, src, title, it.get("id")))
@@ -327,8 +328,17 @@ def main():
                 continue
             referenced[remote] = True
             bucket = remote_to_cves.setdefault(remote, {})
-            if cves:
-                bucket.update({c: 1 for c in cves})
+            # Each PoC row carries its own CVE; never attach every CVE of a
+            # multi-CVE article to every repository in that article.
+            poc_cves = [c for c in (poc.get("cves") or []) if isinstance(c, str) and re.fullmatch(r"CVE-\d{4}-\d{4,}", c)]
+            poc_cve = poc.get("cve")
+            if isinstance(poc_cve, str) and re.fullmatch(r"CVE-\d{4}-\d{4,}", poc_cve):
+                if poc_cve not in poc_cves:
+                    poc_cves.insert(0, poc_cve)
+            for c in poc_cves:
+                bucket[c] = 1
+            if not poc_cves and len(cves) == 1:
+                bucket[cves[0]] = 1
             # Add previously captured archive data for URLs not yet in index.
             if remote not in index:
                 index[remote] = {"url": remote}
