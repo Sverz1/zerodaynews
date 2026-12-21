@@ -134,6 +134,18 @@ class R2Client:
             raise RuntimeError(f"R2 PUT {key} failed: HTTP {status} {body[:160]!r}")
         return hashlib.sha256(data).hexdigest()
 
+    def get_object(self, key):
+        status, body, headers = self._request("GET", key)
+        if status != 200:
+            raise RuntimeError(f"R2 GET {key} failed: HTTP {status}")
+        return body, headers
+
+    def delete_object(self, key):
+        status, body, _ = self._request("DELETE", key)
+        if status not in (200, 204, 404):
+            raise RuntimeError(f"R2 DELETE {key} failed: HTTP {status} {body[:160]!r}")
+        return status in (200, 204)
+
     def list_objects(self, prefix=""):
         token = None
         keys = []

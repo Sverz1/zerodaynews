@@ -14,6 +14,7 @@ import html
 import json
 import os
 import re
+import secrets
 import shutil
 import sys
 import tempfile
@@ -430,26 +431,43 @@ def main():
             path = ROOT / local
             data = path.read_bytes()
             digest = hashlib.sha256(data).hexdigest()
-            public = r2.public_url(local)
-            if entry.get("archive_sha256") == digest and entry.get("archive_url") == public:
+            uid = entry.get("archive_uid") or secrets.token_hex(16)
+            ext = ".md" if local.endswith(".md") else ".zip"
+            key = f"p/{uid}{ext}"
+            public = r2.public_url(key)
+            if (entry.get("archive_uid") == uid and entry.get("archive_key") == key and
+                    entry.get("archive_sha256") == digest):
+                if entry.get("archive_url") != public:
+                    entry["archive_url"] = public
+                    return "upload", url, entry
                 return "skip", url, entry
-            ctype = "application/zip" if local.endswith(".zip") else "text/markdown; charset=utf-8"
+            ctype = "application/zip" if ext == ".zip" else "text/markdown; charset=utf-8"
             saved = None
             last_error = None
             for attempt in range(3):
                 try:
-                    saved = r2.put_file(local, str(path), content_type=ctype)
+                    saved = r2.put_file(key, str(path), content_type=ctype)
                     break
                 except Exception as exc:
                     last_error = exc
                     time.sleep(1.5 * (attempt + 1))
             if saved is None:
-                print(f"  ! R2 upload {local}: {str(last_error)[:180]}", file=sys.stderr)
+                print(f"  ! R2 upload {key}: {str(last_error)[:180]}", file=sys.stderr)
                 return "fail", url, entry
+            old_key = entry.get("archive_key")
+            if not old_key and entry.get("archive_url") and r2.public_base and entry["archive_url"].startswith(r2.public_base + "/"):
+                old_key = entry["archive_url"][len(r2.public_base) + 1:]
+            entry["archive_uid"] = uid
+            entry["archive_key"] = key
             entry["archive_url"] = public
             entry["archive_sha256"] = saved
             entry["archive_size"] = len(data)
             entry["archive_uploaded_at"] = datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
+            if old_key and old_key != key:
+                try:
+                    r2.delete_object(old_key)
+                except Exception as exc:
+                    print(f"  ! R2 delete {old_key}: {str(exc)[:160]}", file=sys.stderr)
             return "upload", url, entry
 
         counts = {"upload": 0, "skip": 0, "fail": 0}
@@ -490,10 +508,14 @@ def main():
                 p.pop("captured_time", None)
             if entry.get("archive_url"):
                 p["archive_url"] = entry.get("archive_url")
+                p["archive_uid"] = entry.get("archive_uid", "")
+                p["archive_key"] = entry.get("archive_key", "")
                 p["archive_sha256"] = entry.get("archive_sha256", "")
                 p["archive_uploaded_at"] = entry.get("archive_uploaded_at", "")
             else:
                 p.pop("archive_url", None)
+                p.pop("archive_uid", None)
+                p.pop("archive_key", None)
                 p.pop("archive_sha256", None)
                 p.pop("archive_uploaded_at", None)
             pocs.append(p)
@@ -516,6 +538,8 @@ def main():
                 poc["captured_time"] = first.get("captured_time", "")
             if first.get("archive_url"):
                 poc["archive_url"] = first["archive_url"]
+                poc["archive_uid"] = first.get("archive_uid", "")
+                poc["archive_key"] = first.get("archive_key", "")
                 poc["archive_sha256"] = first.get("archive_sha256", "")
                 poc["archive_uploaded_at"] = first.get("archive_uploaded_at", "")
             item["poc"] = poc

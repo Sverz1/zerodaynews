@@ -1,0 +1,17 @@
+name = "0daynews-pocs"
+main = "poc-proxy.js"
+compatibility_date = "2026-12-21"
+workers_dev = true
+
+[[r2_buckets]]
+binding = "POCS"
+bucket_name = "0daynews-pocs"
+
+[vars]
+RATE_LIMIT_MAX = "30"
+RATE_LIMIT_WINDOW = "60"
+
+# Optional, per una rate limit più consistente tra colo:
+# [[kv_namespaces]]
+# binding = "RATE_LIMIT_KV"
+# id = "<KV_NAMESPACE_ID>"

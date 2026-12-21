@@ -22,20 +22,17 @@ def main():
     if not client.configured or not client.public_base:
         print("R2 not configured or R2_PUBLIC_BASE_URL missing", file=sys.stderr)
         return 1
-    keys = [k for k in client.list_objects("archive/pocs/") if not k.endswith("/")]
+    keys = [k for k in client.list_objects("p/") if not k.endswith("/")]
     dest = Path(args.dest)
     manifest = {}
     def one(key):
         target = dest / key
         target.parent.mkdir(parents=True, exist_ok=True)
-        url = client.public_url(key)
         data = None
         last_error = None
         for attempt in range(4):
             try:
-                req = urllib.request.Request(url, headers={"User-Agent": "0dayNews backup"})
-                with urllib.request.urlopen(req, timeout=60) as resp:
-                    data = resp.read()
+                data, _ = client.get_object(key)
                 break
             except Exception as exc:
                 last_error = exc

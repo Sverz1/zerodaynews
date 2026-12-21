@@ -922,6 +922,8 @@ def verify_items(items, cves, skip_poc):
                 "captured_at": entry.get("captured_at") or "",
                 "captured_time": entry.get("captured_time") or "",
                 "archive_url": entry.get("archive_url") or "",
+                "archive_uid": entry.get("archive_uid") or "",
+                "archive_key": entry.get("archive_key") or "",
                 "archive_sha256": entry.get("archive_sha256") or "",
             })
     urls = set(SITE_LINKS.values())
@@ -967,6 +969,8 @@ def verify_items(items, cves, skip_poc):
                         **({"local": local, "captured_at": entry.get("captured_at") or "",
                             "captured_time": entry.get("captured_time") or "",
                             "archive_url": entry.get("archive_url") or "",
+                            "archive_uid": entry.get("archive_uid") or "",
+                            "archive_key": entry.get("archive_key") or "",
                             "archive_sha256": entry.get("archive_sha256") or ""} if local else {})
                     })
             if not skip_poc:
@@ -978,6 +982,8 @@ def verify_items(items, cves, skip_poc):
                         "local": archived["local"], "captured_at": archived["captured_at"],
                         "captured_time": archived.get("captured_time") or "",
                         "archive_url": archived.get("archive_url") or "",
+                        "archive_uid": archived.get("archive_uid") or "",
+                        "archive_key": archived.get("archive_key") or "",
                         "archive_sha256": archived.get("archive_sha256") or "",
                         "remote_alive": archived["url"] in valid
                     })
@@ -996,6 +1002,8 @@ def verify_items(items, cves, skip_poc):
                     out["captured_time"] = r.get("captured_time") or ""
                 if r.get("archive_url"):
                     out["archive_url"] = r.get("archive_url")
+                    out["archive_uid"] = r.get("archive_uid") or ""
+                    out["archive_key"] = r.get("archive_key") or ""
                     out["archive_sha256"] = r.get("archive_sha256") or ""
                 return out
             it["pocs"] = [poc_entry(cs, r) for cs, r in ordered]
@@ -1008,6 +1016,8 @@ def verify_items(items, cves, skip_poc):
                 it["poc"]["captured_time"] = repo.get("captured_time") or ""
             if repo.get("archive_url"):
                 it["poc"]["archive_url"] = repo["archive_url"]
+                it["poc"]["archive_uid"] = repo.get("archive_uid") or ""
+                it["poc"]["archive_key"] = repo.get("archive_key") or ""
                 it["poc"]["archive_sha256"] = repo.get("archive_sha256") or ""
             for _, r in ordered:
                 seen.add(link_key(r["url"]))
