@@ -1,6 +1,6 @@
 // The scale owns one animation frame loop. Only the day buttons are transformed.
 const archiveFiles=['2026-12','2026-11','2026-10'];
-function createTimeline(nav, { geo, text, summary, category, shortDate, escape, score, jump, filter, loadArchive, showArchive }) {
+function createTimeline(nav, { geo, text, summary, category, shortDate, escape, score, jump, loadArchive, historyStory }) {
   const scale = nav.querySelector('.scale');
   const label = nav.querySelector('.peek');
   const detail = nav.querySelector('.day-lines');
@@ -47,7 +47,7 @@ function createTimeline(nav, { geo, text, summary, category, shortDate, escape, 
     older.setAttribute('aria-label',[olderLabel.textContent,olderRange.textContent].filter(Boolean).join(' · '));
   }
   function allDays() {
-    return new Map([...liveDays,...archiveRows].sort(([a],[b])=>b.localeCompare(a)));
+    return new Map([...archiveRows,...liveDays].sort(([a],[b])=>b.localeCompare(a)));
   }
   async function loadNextMonth() {
     if (loading || chunk>=archiveFiles.length) return false;
@@ -76,7 +76,7 @@ function createTimeline(nav, { geo, text, summary, category, shortDate, escape, 
     } finally { loading=false; updateNav(); }
   }
   async function fillViewport() {
-    if (geo || filling || loading || destroyed || !nav.clientHeight || !liveDays.size || offset ||
+    if (geo || filling || loading || destroyed || !nav.clientHeight || offset ||
         days.size>=viewportLimit() || chunk>=archiveFiles.length) return;
     filling=true;
     nav.setAttribute('data-filling','');
@@ -188,145 +188,92 @@ function createTimeline(nav, { geo, text, summary, category, shortDate, escape, 
   function preview(i) {
     if (active >= 0 || !ticks[i]) return;
     const day = days.get(dates[i]);
-    label.innerHTML = `<strong>${shortDate(dates[i])}</strong>${day.archived?'· '+text('Archivio','Archive')+' · ':''}${count(day)}`;
+    label.innerHTML = `<strong>${shortDate(dates[i])}</strong>${count(day)}`;
     previewIndex = i;
     label.hidden = false;
     anchorPreview();
   }
+  function codeButton(day,r,compact=false) {
+    const el=document.createElement('button');
+    el.className=(compact?'compact-code':'day-entry')+' sev-'+r.severity;
+    el.type='button';
+    el.innerHTML=`<span>${escape(r.code)}</span><b>${score(r.score)}</b>${compact?'':'<i></i>'}`;
+    const rating=r.score==null?'':' · CVSS '+score(r.score);
+    el.setAttribute('aria-label',r.code+rating+' · '+text('Vai alla notizia','Go to story'));
+    el.onclick=()=>day.archived ? historyStory(day,r) : jump(r.id,r.code);
+    return el;
+  }
   function open(i) {
     if (!ticks[i]) return;
-    const y = position(i);
-    const closing = active === i;
+    const closing=active===i;
     clear();
     if (closing) return;
-    const day = days.get(dates[i]);
-    const rows = day.rows.slice(0,3);
-    const rest = day.rows.length - rows.length;
-    const size = parseFloat(getComputedStyle(nav).fontSize);
-    const line = Math.max(34, size*2.35);
-    const extra = rest || !rows.length;
-    gap = line*(rows.length + (extra ? 1 : 0)) + 18;
-    const pinnedY=Math.max(inset,Math.min(height-inset,y));
-    up=pinnedY+gap>height-inset && pinnedY>height/2;
-    selectedY=up?Math.min(height-inset,Math.max(inset+gap,pinnedY)):
-      Math.max(inset,Math.min(height-inset-gap,pinnedY));
-    active = i;
-    ticks[i].el.setAttribute('aria-expanded','true');
-    const head = document.createElement('button');
-    head.className = 'pinned';
-    head.innerHTML = `<strong>${shortDate(day.date)}</strong>${count(day)}`;
-    head.style.top = px(selectedY);
+    const day=days.get(dates[i]);
+    const line=Math.max(36,parseFloat(getComputedStyle(nav).fontSize)*2.5);
+    const tall=Math.min(day.rows.length*line,Math.max(line,height-inset*2-48));
+    const top=Math.max(inset,Math.min(position(i),height-inset-32-tall));
+    active=i;
+    selectedY=top;
+    gap=tall+30;
+    up=false;
+    const trigger=ticks[i].el;
+    trigger.setAttribute('aria-expanded','true');
+    const head=document.createElement('button');
     head.type='button';
-    head.onclick = () => day.archived ? showArchive(day) : filter(day.date);
+    head.className='pinned';
+    head.innerHTML=`<strong>${shortDate(day.date)}</strong><span>${count(day)}</span><svg class="ic" aria-hidden="true"><use href="#i-chiudi"/></svg>`;
+    head.style.top=px(top);
+    head.setAttribute('aria-label',shortDate(day.date)+' · '+count(day)+' · '+text('Chiudi','Close'));
+    head.setAttribute('aria-expanded','true');
+    head.onclick=()=>{clear();trigger.focus({preventScroll:true})};
     detail.append(head);
-    const first = up ? selectedY-gap+line/2+6 : selectedY+line+4;
-    function makeRow(r) {
-      const el = document.createElement('button');
-      el.className = 'day-entry ' + (geo ? '' : 'sev-'+r.severity) + (day.archived?' archived':'');
-      el.style.height = px(line);
-      el.innerHTML = `<span>${escape(geo ? category(r.code) : r.code)}</span><b>${geo ? r.total : score(r.score)}</b><i></i>`;
-      el.type = 'button';
-      if (!geo) {
-        const rating = r.score == null ? '' : ' · CVSS '+score(r.score);
-        el.setAttribute('aria-label', r.code+rating+' · '+text('Vai alla notizia','Go to story'));
+    if(day.rows.length){
+      const list=document.createElement('div');
+      list.id='timeline-expanded-day';
+      list.className='day-expanded-rows';
+      list.style.top=px(top+20);
+      list.style.height=px(tall);
+      list.setAttribute('role','group');
+      list.setAttribute('aria-label',shortDate(day.date)+' · '+count(day));
+      head.setAttribute('aria-controls',list.id);
+      for(const row of day.rows) {
+        const el=codeButton(day,row);
+        el.style.minHeight=px(line);
+        list.append(el);
       }
-      el.onclick = () => day.archived ? showArchive(day,r.code) :
-        geo ? filter(day.date,r.code) : jump(r.id,r.code);
-      return el;
+      detail.append(list);
+      if(!reduce.matches)list.animate([{opacity:0,translate:'0 -4px'},{opacity:1,translate:'0 0'}],{duration:160,easing:'ease-out'});
     }
-    const original = rows.map((r, n) => {
-      const el = makeRow(r), end = first + line*n;
-      el.style.top = px(end);
-      detail.append(el);
-      if (!reduce.matches) el.animate([
-        {translate:`0 ${height-end+line}px`,opacity:0}, {opacity:1, offset:.35}, {translate:'0 0',opacity:1}
-      ], {duration:Math.min(920, 600 + (height-end)*.34),delay:n*88,fill:'backwards',easing:'cubic-bezier(.16,.76,.22,1)'});
-      return el;
-    });
-    if (extra) {
-      const el = document.createElement('button');
-      el.className = 'tl-more';
-      const closedTop = first + rows.length*line;
-      const closedText = rest ? `+${rest} ${text('altre','more')}  →` :
-        day.items.length ? summary(day.items.length)+' →' : text('Nessuna notizia', 'No stories');
-      el.style.top = px(closedTop);
-      el.textContent = closedText;
-      el.disabled = !day.items.length;
-      el.type = 'button';
-      detail.append(el);
-      if (!reduce.matches) el.animate([{opacity:0},{opacity:1}],{delay:500,duration:260,fill:'backwards'});
-      if (!rest) {
-        el.onclick = () => day.archived ? showArchive(day) : filter(day.date);
-      } else {
-        const closedLayout = {selectedY,gap,up};
-        const list = document.createElement('div');
-        list.id = 'timeline-expanded-day';
-        list.className = 'day-expanded-rows';
-        list.hidden = true;
-        list.setAttribute('role','group');
-        list.setAttribute('aria-label',shortDate(day.date)+' · '+count(day));
-        detail.insertBefore(list,el);
-        el.setAttribute('aria-expanded','false');
-        el.setAttribute('aria-controls',list.id);
-        const others=day.rows.slice(rows.length).map(makeRow);
-        const slide = (node,before) => {
-          if (reduce.matches) return;
-          const dy=before-node.getBoundingClientRect().top;
-          if (Math.abs(dy)>1) node.animate([{translate:`0 ${dy}px`},{translate:'0 0'}],
-            {duration:220,easing:'cubic-bezier(.2,.8,.25,1)'});
-        };
-        el.onclick = e => {
-          const opening=list.hidden;
-          const previous=el.getBoundingClientRect().top;
-          const previousHead=head.getBoundingClientRect().top;
-          detail.getAnimations({subtree:true}).forEach(a=>a.cancel());
-          if (opening) {
-            // Reserve real room in the rail, and scroll only the list on low screens.
-            const headSize=30, controlSize=30, pad=inset;
-            const tall=Math.min(line*day.rows.length,Math.max(line,height-headSize-controlSize-2*pad));
-            const anchor=closedLayout.up ? closedLayout.selectedY-tall-headSize+controlSize/2 :
-              closedLayout.selectedY-headSize/2;
-            const top=Math.max(pad,Math.min(height-headSize-tall-controlSize-pad,anchor));
-            selectedY=top+headSize/2;
-            gap=tall+controlSize+18;
-            up=false;
-            head.style.top=px(selectedY);
-            list.style.top=px(top+headSize);
-            list.style.height=px(tall);
-            for (const row of original) row.style.top='';
-            list.append(...original,...others);
-            list.hidden=false;
-            list.scrollTop=0;
-            el.style.top=px(top+headSize+tall+controlSize/2);
-            el.textContent=text('Mostra meno','Show fewer')+' ↑';
-            el.setAttribute('aria-expanded','true');
-            if (!reduce.matches) {
-              const crop=Math.max(0,100-rows.length*line*100/tall);
-              list.animate([{clipPath:`inset(0 0 ${crop}% 0)`},{clipPath:'inset(0)'}],
-                {duration:230,easing:'cubic-bezier(.2,.8,.25,1)'});
-              for (const [j,row] of others.entries()) row.animate([{opacity:0,translate:'0 -8px'},{opacity:1,translate:'0 0'}],
-                {duration:190,delay:Math.min(120,j*14),fill:'backwards',easing:'ease-out'});
-            }
-            if (e.detail===0) others[0]?.focus({preventScroll:false});
-          } else {
-            ({selectedY,gap,up}=closedLayout);
-            head.style.top=px(selectedY);
-            list.hidden=true;
-            original.forEach((row,n)=>{
-              row.style.top=px(first+line*n);
-              detail.insertBefore(row,list);
-            });
-            el.style.top=px(closedTop);
-            el.textContent=closedText;
-            el.setAttribute('aria-expanded','false');
-          }
-          slide(head,previousHead);
-          slide(el,previous);
-          schedule();
-        };
-      }
-    }
+    if(trigger.matches(':focus-visible'))head.focus({preventScroll:true});
     schedule();
+  }
+  async function compact(container) {
+    container.setAttribute('aria-busy','true');
+    while(!destroyed && container.isConnected && chunk<archiveFiles.length && !loading){
+      if(!await loadNextMonth())break;
+    }
+    if(!container.isConnected||destroyed)return;
+    container.replaceChildren();
+    for(const day of days.values()){
+      const group=document.createElement(day.rows.length?'details':'div');
+      group.dataset.date=day.date;
+      if(day.rows.length){
+        group.name='compact-cves';
+        group.innerHTML=`<summary>${shortDate(day.date)}<span>${count(day)}</span><svg class="ic" aria-hidden="true"><use href="#i-down"/></svg></summary>`;
+        for(const row of day.rows)group.append(codeButton(day,row,true));
+      }else{
+        group.className='no-codes';
+        group.innerHTML=`${shortDate(day.date)}<span>${count(day)}</span>`;
+      }
+      container.append(group);
+    }
+    if(chunk<archiveFiles.length) {
+      const retry=document.createElement('button');
+      retry.textContent=text('Altri giorni','More days');
+      retry.onclick=()=>compact(container);
+      container.append(retry);
+    }
+    container.removeAttribute('aria-busy');
   }
   function layout(start = offset) {
     const previous=new Map(ticks.map(t=>[t.el.dataset.date,t]));
@@ -355,7 +302,7 @@ function createTimeline(nav, { geo, text, summary, category, shortDate, escape, 
       el.dataset.date = date;
       if (sev) el.dataset.severity = sev;
       el.tabIndex = (focused && dates.includes(focused)?date===focused:i===0) ? 0 : -1;
-      el.setAttribute('aria-label', shortDate(date)+' · '+(day.archived?text('Archivio','Archive')+' · ':'')+count(day) + (sev && sev !== 'unknown' ? ' · ' + sev : ''));
+      el.setAttribute('aria-label', shortDate(date)+' · '+count(day) + (sev && sev !== 'unknown' ? ' · ' + sev : ''));
       el.setAttribute('aria-expanded','false');
       el.setAttribute('aria-controls','day-lines');
       if (!old) el.append(document.createElement('i'));
@@ -410,6 +357,7 @@ function createTimeline(nav, { geo, text, summary, category, shortDate, escape, 
     const direct=ticks.findIndex(t=>t.el===e.target.closest('.tick'));
     if (e.detail===0 && direct>=0) { open(direct); return; }
     if (active>=0 && occupied(y) && direct!==active) return;
+    if (active<0 && previewIndex>=0 && !label.hidden && e.pointerType==='mouse') { open(previewIndex); return; }
     open(nearest(y));
   });
   nav.addEventListener('keydown', e => {
@@ -443,7 +391,7 @@ function createTimeline(nav, { geo, text, summary, category, shortDate, escape, 
   const observer = new ResizeObserver(()=>{ layout(); void fillViewport(); });
   observer.observe(nav);
   return {
-    clear,
+    clear, compact,
     destroy() {
       destroyed=true;
       document.removeEventListener('click',dismissOutside,true);
@@ -483,4 +431,3 @@ function createTimeline(nav, { geo, text, summary, category, shortDate, escape, 
     }
   };
 }
-
