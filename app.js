@@ -744,9 +744,63 @@
   const editorialSites=new Set(['agendadigitale','bleeping_gnews','cyberscoop','cybersecurity360',
     'darkreading','hackread','helpnet','infosecuritymag','krebsonsecurity','malwarebytes','record','securityaffairs',
     'securityweek_gnews','thecyberexpress','theregister','thn','welivesecurity','wired']);
+  // Exact matches from the publishers' feeds and original HN text posts.
+  // Never reuse a reviewed URL after the source or publication time changes.
+  const verifiedPressDestinations=Object.freeze({
+    "466aa1aa": {
+      "source": "hackernews",
+      "added": 1797707901,
+      "url": "https://news.ycombinator.com/item?id=50968901"
+    },
+    "2b583857": {
+      "source": "hackernews",
+      "added": 1797704970,
+      "url": "https://news.ycombinator.com/item?id=50968353"
+    },
+    "53eb5107": {
+      "source": "hackernews",
+      "added": 1797667499,
+      "url": "https://news.ycombinator.com/item?id=50962809"
+    },
+    "e094dd5f": {
+      "source": "securityweek_gnews",
+      "added": 1797683067,
+      "url": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/"
+    },
+    "0a9d59f1": {
+      "source": "securityweek_gnews",
+      "added": 1797604577,
+      "url": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/"
+    },
+    "1d13de97": {
+      "source": "securityweek_gnews",
+      "added": 1797604269,
+      "url": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/"
+    },
+    "a9a14954": {
+      "source": "securityweek_gnews",
+      "added": 1797598437,
+      "url": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/"
+    },
+    "b39be126": {
+      "source": "securityweek_gnews",
+      "added": 1797596442,
+      "url": "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/"
+    },
+    "41055c0d": {
+      "source": "securityweek_gnews",
+      "added": 1797591855,
+      "url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/"
+    }
+  });
   function originalArticle(it,a) {
     const checked=editorialLink(it,a);
-    if(checked.url || geo || !editorialSites.has(it.source) || Object.hasOwn(editorialLinkReviews,it.id))return checked.url;
+    if(!geo && !checked.url && !Object.hasOwn(editorialLinkReviews,it.id)){
+      const match=verifiedPressDestinations[it.id];
+      if(match && match.source===it.source && match.added===it.added &&
+          (it.source!=='hackernews'||match.url===it.url))return match.url;
+    }
+    if(checked.url || geo || !(editorialSites.has(it.source)||it.source==='helpnet_mobile') || Object.hasOwn(editorialLinkReviews,it.id))return checked.url;
     const site=sources.get(it.source)?.site?.toLowerCase().replace(/^www\./,'');
     const raw=safeUrl(it.url);
     if(!site || !raw)return '';
@@ -1007,7 +1061,8 @@
       <div class="copy">
         <div class="headline"><h2 class="ttl" dir="auto">${companyLabel(it)}${target?external(target,esc(title(it)),geo?'original':'original title-detail',
           geo?(title(it)!==it.title?tip(it.title):''):tip(text('Apri l’originale','Open original'))):
-          button('expand',esc(title(it)),'class="title-detail" '+controls+' '+tip(expandHint(expanded)))}</h2>
+          !geo && !sentence && !it.editorialCopy && !hasGroup ? esc(title(it)):
+          button('expand',esc(title(it)),'class="title-detail" '+controls+' '+tip(geo?expandHint(expanded):summaryHint(expanded)))}</h2>
           ${geo?`<span class="category">${icon(it.cat)}${esc(t(it.cat))}</span>`:
             topicStrip(it)}</div>
         ${sentence?`<p class="why" dir="auto">${!geo&&target?external(target,esc(sentence),'original'):esc(sentence)}</p>`:''}
@@ -1153,6 +1208,10 @@
   }
   function readHint(isRead) {
     return isRead?text('Letta. Segna da leggere','Read. Mark unread'):text('Da leggere. Segna letta','Unread. Mark read');
+  }
+  function summaryHint(open) {
+    return open?text('Chiudi la sintesi','Close summary'):
+      text('Originale non disponibile · Leggi la sintesi','Original unavailable · Read summary');
   }
   function expandHint(open) {
     return open?text('Chiudi dettagli','Hide details'):text('Mostra dettagli','Show details');
@@ -1414,7 +1473,7 @@
     detail.inert=!open;
     for (const b of $$('[data-do=expand]',el)) {
       b.setAttribute('aria-expanded',open);
-      b.dataset.tip=expandHint(open);
+      b.dataset.tip=!geo&&b.matches('.title-detail')?summaryHint(open):expandHint(open);
     }
     el.classList.toggle('expanded',open);
     if (open) params.set('item',id);

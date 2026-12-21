@@ -612,6 +612,21 @@ option { background:var(--bg) }
   font:600 .75rem/1.3 ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace;
   text-decoration:none !important;
 }
+/* MZ · square keycap, stepped gold sidewall and hard ink shadow. */
+.mz-link {
+  --mz-shadow:#100d2b;
+  background-image:linear-gradient(#fff9d8 0 0),linear-gradient(#fff9d8 0 0);
+  background-position:4px 4px,4px 5px;
+  background-size:3px 1px,1px 1px;
+  background-repeat:no-repeat;
+  box-shadow:
+    inset 0 0 0 2px var(--mz-key),inset 0 0 0 3px #000,
+    inset 4px 4px #fff3bb,inset -4px -5px var(--mz-edge),
+    1px 1px #eba343,2px 2px #cf7936,3px 3px #a95b37,
+    4px 4px var(--mz-shadow);
+}
+:root[data-theme=light] .mz-link { --mz-shadow:var(--mz-ink) }
+
 .mz-link:is(:hover,:focus-visible,:active) { --mz-key:#ffe58f; color:var(--mz-ink) }
 .mz-slot:has(:focus-visible) .mz-link { outline:2px solid var(--low,#30bfa1);outline-offset:3px }
 .mz-link:active { --mz-key:#ffc058; --mz-edge:#dc9549 }
@@ -2169,4 +2184,41 @@ textarea { min-height:28dvh }
     animation:note-open .18s ease-out;
   }
   @keyframes note-open { from { opacity:.2; clip-path:inset(0 0 42% 0) } to {opacity:1;clip-path:inset(0)} }
+}
+
+/* Square publication artwork has the same optical anchor as the discussion key. */
+#list .it .credit .source {
+  flex:0 0 44px; inline-size:44px; block-size:44px; padding:6px; justify-content:center;
+  gap:0; align-self:center; position:relative; border-radius:5px;
+}
+#list .it .credit .source > span:last-child:not(.pubmark,.mono) {
+  position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap;
+}
+#list .it .credit .source :is(.pubmark,.mono),#list .it .credit .source > img {
+  flex:0 0 32px; width:32px; height:32px; border-radius:5px;
+  box-shadow:0 0 0 1px color-mix(in srgb,var(--ink) 20%,transparent);
+}
+#list .it .credit .source .pubmark:not([data-publisher=securityaffairs]) img {
+  width:min(100%,var(--optical,86%));height:min(100%,var(--optical,86%));object-fit:contain;filter:none;
+}
+#list .it .credit .source .pubmark[data-publisher=securityaffairs] img {
+  width:100%;height:100%;object-fit:cover;object-position:52% center;filter:none;
+}
+#list .it .byline > .credit { gap:8px; justify-content:flex-end; width:auto }
+#list .credit .mz-slot { align-self:center }
+#list .credit .mz-link:active { box-shadow:inset 0 0 0 2px var(--mz-key),inset 0 0 0 3px #000,inset 4px 4px #cb8136,inset -4px -4px #fff3bb,1px 1px #cf7936,2px 2px var(--mz-shadow) }
+@media (min-width:1200px) {
+  #list .it .byline:has(> .codes.cve-summary),#list .it .byline:has(> .codes:not(.cve-summary) > .risk) {
+    grid-template-columns:minmax(0,1fr) 200px;
+  }
+}
+#reader #list .story-tools .actions .must-action:is([aria-pressed],:hover,:active,:focus) {
+  background:transparent; border:0; box-shadow:none;
+}
+/* Unavailable publisher link. The mark is informational and keeps its name. */
+#list .it .credit span.source { cursor:default }
+#list .it .credit span.source::after {
+  content:""; position:absolute; inset-inline-end:2px; bottom:3px; width:12px; height:12px;
+  background:linear-gradient(var(--body),var(--body)) center/7px 1.5px no-repeat var(--field);
+  border-radius:50%; box-shadow:0 0 0 1px var(--line); pointer-events:none;
 }

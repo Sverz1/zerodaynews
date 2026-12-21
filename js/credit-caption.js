@@ -1,33 +1,25 @@
-// The complete publication name stays in the DOM. Only clipped names need a tooltip.
+// The credit is an icon in a story, with the publisher name in the shared tooltip.
 (() => {
-  const selector='#list .credit .source > span:last-child:not(.pubmark,.mono)';
-  const initial=new WeakMap(),seen=new WeakSet();
-  const fit=new ResizeObserver(entries=>{
-    for(const {target:name} of entries){
-      const source=name.parentElement;
-      if(!source || !name.isConnected){fit.unobserve(name);seen.delete(name);continue}
-      if(!initial.has(source))initial.set(source,source.getAttribute('data-tip'));
-      const original=initial.get(source);
-      if(name.scrollWidth>name.clientWidth+1){
-        source.dataset.tip=name.textContent.trim()+(original?' · '+original:'');
-        if(!source.matches('a,button,[tabindex]')){
-          source.tabIndex=0;
-          source.dataset.publisherFocus='';
-        }
+  function prepare(root){
+    if(root.nodeType!==1)return;
+    const selector='.credit .source';
+    for(const source of root.matches(selector)?[root]:root.querySelectorAll(selector)){
+      const name=source.querySelector('span:last-child:not(.pubmark,.mono)')?.textContent.trim();
+      if(!name)continue;
+      source.dataset.tip=name;
+      if(source.matches('a')){
+        source.setAttribute('aria-label',name+' · '+(document.documentElement.lang==='it'?'Apri articolo':'Open article'));
       }else{
-        if(original===null)delete source.dataset.tip;
-        else source.dataset.tip=original;
-        if(source.hasAttribute('data-publisher-focus')){
-          source.removeAttribute('tabindex');
-          delete source.dataset.publisherFocus;
-        }
+        source.dataset.tip=name+' · '+(document.documentElement.lang==='it'?'Originale non disponibile':'Original unavailable');
+        source.setAttribute('role','img');
+        source.setAttribute('aria-label',source.dataset.tip);
+        source.tabIndex=0;
       }
     }
-  });
+  }
   const reader=document.getElementById('reader');
-  const observe=()=>reader.querySelectorAll(selector).forEach(name=>{
-    if(!seen.has(name)){seen.add(name);fit.observe(name)}
-  });
-  observe();
-  new MutationObserver(observe).observe(reader,{subtree:true,childList:true});
+  prepare(reader);
+  new MutationObserver(changes=>{
+    for(const change of changes)for(const child of change.addedNodes)prepare(child);
+  }).observe(reader,{childList:true,subtree:true});
 })();
