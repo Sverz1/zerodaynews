@@ -1,13 +1,13 @@
 # 0dayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-21T11:40:45.121380Z
-- Notizie: 1329 · selezionate: 1302 · scartate: 27
+- Snapshot: 2026-12-21T11:50:45.172612Z
+- Notizie: 1330 · selezionate: 1303 · scartate: 27
 - Notizie con PoC: 73 · link PoC archiviati: 3452
 - PoC locali: 765
 
 ## Giorni
 
-- [2026-12-21](2026-12-21.md) — 39 notizie
+- [2026-12-21](2026-12-21.md) — 40 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
 - [2026-12-18](2026-12-18.md) — 121 notizie
@@ -73,7 +73,7 @@
 - **crypto** — 70 notizie
 - **difesa** — 250 notizie
 - **identita** — 90 notizie
-- **malware** — 450 notizie
+- **malware** — 451 notizie
 - **mobile** — 50 notizie
 - **network** — 127 notizie
 - **ot** — 46 notizie
@@ -83,7 +83,7 @@
 - **supply** — 41 notizie
 - **threatintel** — 5 notizie
 - **vulnerabilita** — 605 notizie
-- **webapp** — 188 notizie
+- **webapp** — 189 notizie
 
 ## Fonti
 
@@ -105,7 +105,7 @@
 - **fulldisclosure** — 15 notizie
 - **githubsecurity** — 3 notizie
 - **hackernews** — 18 notizie
-- **hackread** — 12 notizie
+- **hackread** — 13 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 20 notizie
 - **helpnet_mobile** — 5 notizie
@@ -370,6 +370,7 @@
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | infosecuritymag | ICO Warns of Record Year for Cyber-Related Data Breaches |
 | [2026-12-21](2026-12-21.md) | Selezionata | altro | darkreading | Hollie Hennessy: OT has no air gap. Here's what leaders must fix |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | securityweek_gnews | Guitar Center Data Breach Hits Nearly 4.4 Million People |
+| [2026-12-21](2026-12-21.md) | Selezionata | malware | hackread | Google Search Now Requires Sign-In To View Page 4 On Desktop, Even In Incognito |
 | [2026-12-21](2026-12-21.md) | Selezionata | cloud | helpnet | GitHub AI Scan now flags weak cryptography by default |
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | securityaffairs | Fake Christmas invitations used to install remote control software ScreenConnect |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | thn | FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist |
