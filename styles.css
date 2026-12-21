@@ -118,9 +118,9 @@ small { color:var(--meta); font-size:.8125rem; display:block }
 .top { position:sticky; top:0; z-index:6; min-height:var(--header-size); align-items:center; background:var(--bg) }
 .word { position:relative }
 h1 { font-size:1.68rem; font-weight:550; letter-spacing:-.05em; display:flex }
-.brand { letter-spacing:inherit; white-space:nowrap }
-.brand>span>span { color:var(--meta) }
-.brand .ic { width:20px; color:var(--body); transition:transform .2s }
+.brand { inline-size:min(100%,198px) }
+.brand img { display:block; inline-size:100%; block-size:auto }
+:root[data-theme=light] .brand-dark, :root:not([data-theme=light]) .brand-light { display:none }
 .brand:hover { background:none }
 [aria-expanded=true]>.ic, details[open]>summary>.ic { transform:rotate(180deg) }
 .find,.search,.tools,.bar,.headline,.category,.when,.byline,.credit,.source,.codes,.risk,.remedy,.resources,.panel-title,.cap,.bottom,.editions button,.choice,.review a {
@@ -801,6 +801,7 @@ textarea { min-height:28dvh }
   :root { --edge:clamp(16px,4.4vw,36px); --top:118px }
   #reader { max-width:830px }
   .top { display:flex; flex-wrap:wrap; justify-content:space-between; align-content:center; gap:8px 0; padding-block:8px }
+  .top .word { flex:1 1 0; max-width:198px; margin-inline-end:12px }
   .tools { margin:0; gap:6px; font-size:.86rem }
   .find { width:100%; order:3 }
   .search { height:44px; padding:0 12px; gap:10px }
@@ -818,7 +819,6 @@ textarea { min-height:28dvh }
 }
 @media (max-width:650px) {
   h1 { font-size:1.32rem }
-  .brand { gap:3px }
   .tools { font-size:.77rem; gap:1px }
   #theme .ic { width:22px; height:22px }
   .search input { font-size:.9rem }

@@ -463,7 +463,10 @@
     $('#reader').innerHTML=`
     <header class="top columns">
       <div class="word">
-        <h1><a class="brand" href="?lang=${lang}" aria-label="0DayNews · ${text('Torna alla pagina iniziale','Back to home')}"><span>0Day<span>News</span></span></a></h1>
+        <h1><a class="brand" href="?lang=${lang}" aria-label="0dayNews · ${text('Torna alla pagina iniziale','Back to home')}">
+          <img class="brand-dark" src="assets/logo-dark.svg?v=brand-53" width="198" height="38" alt="0dayNews">
+          <img class="brand-light" src="assets/logo-light.svg?v=brand-53" width="198" height="38" alt="0dayNews">
+        </a></h1>
       </div>
       <div class="find">
         <div class="find-controls">

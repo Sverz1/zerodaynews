@@ -1,7 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#121212"/>
-  <path d="M32 9l17 6.5V30c0 10.7-7.4 17.5-17 20-9.6-2.5-17-9.3-17-20V15.5z" fill="none" stroke="#d6d6d6" stroke-width="2.6" stroke-linejoin="round"/>
-  <circle cx="32" cy="29" r="9.5" fill="none" stroke="#6fb0ec" stroke-width="2.2" opacity=".85"/>
-  <path d="M32 29l9.5-7" stroke="#6fb0ec" stroke-width="2.2" stroke-linecap="round"/>
-  <circle cx="32" cy="29" r="2.8" fill="#ff7a45"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <style>
+    @media (prefers-color-scheme: dark) {
+      path[stroke] { stroke: #f3f3f4 }
+      path[fill-rule] { fill: #ff923d }
+    }
+  </style>
+  <path d="M10 3H4Q2.5 3 2.5 5V27Q2.5 29 4 29H10" stroke="#2b1d1b" stroke-width="4" fill="none" stroke-linecap="butt" stroke-linejoin="round"></path><g transform="translate(32 0) scale(-1 1)"><path d="M10 3H4Q2.5 3 2.5 5V27Q2.5 29 4 29H10" stroke="#2b1d1b" stroke-width="4" fill="none" stroke-linecap="butt" stroke-linejoin="round"></path></g><path fill="#5652b5" fill-rule="evenodd" d="M14 6H21L25 10V18L18 26H11L7 22V14ZM15.5 11L12 18V21H16L20 14V11Z"></path>
 </svg>
