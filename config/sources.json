@@ -1,0 +1,1013 @@
+{
+  "version": 1,
+  "sources": {
+    "thn": {
+      "kind": "specialist_press",
+      "role": "reporting",
+      "weight": 78,
+      "commercial_interest": false,
+      "languages": [
+        "en"
+      ],
+      "requires_corroboration": true,
+      "id": "thn",
+      "name": "The Hacker News",
+      "site": "thehackernews.com",
+      "feed": "https://feeds.feedburner.com/TheHackersNews",
+      "genre": "media",
+      "enabled": true
+    },
+    "theregister": {
+      "kind": "independent_press",
+      "role": "reporting",
+      "weight": 82,
+      "commercial_interest": false,
+      "languages": [
+        "en"
+      ],
+      "requires_corroboration": true,
+      "id": "theregister",
+      "name": "The Register",
+      "site": "theregister.com",
+      "feed": "https://www.theregister.com/security/headlines.atom",
+      "genre": "media",
+      "enabled": true
+    },
+    "darkreading": {
+      "kind": "specialist_press",
+      "role": "reporting",
+      "weight": 78,
+      "commercial_interest": false,
+      "languages": [
+        "en"
+      ],
+      "requires_corroboration": true,
+      "id": "darkreading",
+      "name": "Dark Reading",
+      "site": "darkreading.com",
+      "feed": "https://www.darkreading.com/rss.xml",
+      "genre": "media",
+      "enabled": true
+    },
+    "bleeping_gnews": {
+      "kind": "aggregator",
+      "role": "discovery",
+      "weight": 48,
+      "commercial_interest": false,
+      "languages": [
+        "en"
+      ],
+      "requires_corroboration": true,
+      "id": "bleeping_gnews",
+      "name": "BleepingComputer",
+      "site": "bleepingcomputer.com",
+      "feed": "https://news.google.com/rss/search?q=site:bleepingcomputer.com&hl=en-US&gl=US&ceid=US:en",
+      "genre": "media",
+      "enabled": true
+    },
+    "securityweek_gnews": {
+      "kind": "aggregator",
+      "role": "discovery",
+      "weight": 48,
+      "commercial_interest": false,
+      "languages": [
+        "en"
+      ],
+      "requires_corroboration": true,
+      "id": "securityweek_gnews",
+      "name": "SecurityWeek",
+      "site": "securityweek.com",
+      "feed": "https://news.google.com/rss/search?q=site:securityweek.com&hl=en-US&gl=US&ceid=US:en",
+      "genre": "media",
+      "enabled": true
+    },
+    "helpnet": {
+      "kind": "specialist_press",
+      "role": "reporting",
+      "weight": 78,
+      "commercial_interest": false,
+      "languages": [
+        "en"
+      ],
+      "requires_corroboration": true,
+      "id": "helpnet",
+      "name": "Help Net Security",
+      "site": "helpnetsecurity.com",
+      "feed": "https://www.helpnetsecurity.com/feed/",
+      "genre": "media",
+      "enabled": true
+    },
+    "cyberscoop": {
+      "kind": "independent_press",
+      "role": "reporting",
+      "weight": 82,
+      "commercial_interest": false,
+      "languages": [
+        "en"
+      ],
+      "requires_corroboration": true,
+      "id": "cyberscoop",
+      "name": "CyberScoop",
+      "site": "cyberscoop.com",
+      "feed": "https://cyberscoop.com/feed/",
+      "genre": "media",
+      "enabled": true
+    },
+    "record": {
+      "kind": "independent_press",
+      "role": "reporting",
+      "weight": 82,
+      "commercial_interest": false,
+      "languages": [
+        "en"
+      ],
+      "requires_corroboration": true,
+      "id": "record",
+      "name": "The Record",
+      "site": "therecord.media",
+      "feed": "https://therecord.media/feed",
+      "genre": "media",
+      "enabled": true
+    },
+    "krebsonsecurity": {
+      "kind": "specialist_press",
+      "role": "reporting",
+      "weight": 78,
+      "commercial_interest": false,
+      "languages": [
+        "en"
+      ],
+      "requires_corroboration": true,
+      "id": "krebsonsecurity",
+      "name": "KrebsOnSecurity",
+      "site": "krebsonsecurity.com",
+      "feed": "https://krebsonsecurity.com/feed/",
+      "genre": "analisi",
+      "enabled": true
+    },
+    "cybersecurity360": {
+      "kind": "specialist_press",
+      "role": "reporting",
+      "weight": 78,
+      "commercial_interest": false,
+      "languages": [
+        "it"
+      ],
+      "requires_corroboration": true,
+      "id": "cybersecurity360",
+      "name": "Cybersecurity360",
+      "site": "cybersecurity360.it",
+      "feed": "https://www.cybersecurity360.it/feed/",
+      "genre": "analisi",
+      "enabled": true
+    },
+    "certagid": {
+      "kind": "authority",
+      "role": "primary_evidence",
+      "weight": 100,
+      "commercial_interest": false,
+      "languages": [
+        "it"
+      ],
+      "requires_corroboration": false,
+      "id": "certagid",
+      "name": "CERT-AGID",
+      "site": "cert-agid.gov.it",
+      "feed": "https://cert-agid.gov.it/feed/",
+      "genre": "advisory",
+      "enabled": true
+    },
+    "cisa": {
+      "kind": "authority",
+      "role": "primary_evidence",
+      "weight": 100,
+      "commercial_interest": false,
+      "languages": [
+        "en"
+      ],
+      "requires_corroboration": false,
+      "id": "cisa",
+      "name": "CISA",
+      "site": "cisa.gov",
+      "feed": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
+      "genre": "advisory",
+      "enabled": true
+    },
+    "portswiggerresearch": {
+      "kind": "research",
+      "role": "research",
+      "weight": 84,
+      "commercial_interest": false,
+      "languages": [
+        "en"
+      ],
+      "requires_corroboration": false,
+      "id": "portswiggerresearch",
+      "name": "PortSwigger Research",
+      "site": "portswigger.net",
+      "feed": "https://portswigger.net/research/rss",
+      "genre": "ricerca",
+      "enabled": true
+    },
+    "exploitdb": {
+      "kind": "reference_archive",
+      "role": "reference",
+      "weight": 68,
+      "commercial_interest": false,
+      "languages": [
+        "en"
+      ],
+      "requires_corroboration": true,
+      "id": "exploitdb",
+      "name": "Exploit-DB",
+      "site": "exploit-db.com",
+      "feed": "https://www.exploit-db.com/rss.xml",
+      "genre": "strumenti",
+      "enabled": true
+    },
+    "fulldisclosure": {
+      "kind": "community",
+      "role": "community",
+      "weight": 62,
+      "commercial_interest": false,
+      "languages": [
+        "en"
+      ],
+      "requires_corroboration": true,
+      "id": "fulldisclosure",
+      "name": "Full Disclosure",
+      "site": "seclists.org",
+      "feed": "https://seclists.org/rss/fulldisclosure.rss",
+      "genre": "ricerca",
+      "enabled": true
+    },
+    "osssec": {
+      "kind": "community",
+      "role": "community",
+      "weight": 62,
+      "commercial_interest": false,
+      "languages": [
+        "en"
+      ],
+      "requires_corroboration": true,
+      "id": "osssec",
+      "name": "oss-sec",
+      "site": "seclists.org",
+      "feed": "https://seclists.org/rss/oss-sec.rss",
+      "genre": "ricerca",
+      "enabled": true
+    },
+    "watchtowr": {
+      "kind": "commercial_research",
+      "role": "research",
+      "weight": 72,
+      "commercial_interest": true,
+      "languages": [
+        "en"
+      ],
+      "requires_corroboration": true,
+      "id": "watchtowr",
+      "name": "watchTowr Labs",
+      "site": "labs.watchtowr.com",
+      "feed": "https://labs.watchtowr.com/rss/",
+      "genre": "ricerca",
+      "enabled": true
+    },
+    "projectdiscovery": {
+      "kind": "commercial_research",
+      "role": "research",
+      "weight": 72,
+      "commercial_interest": true,
+      "languages": [
+        "en"
+      ],
+      "requires_corroboration": true,
+      "id": "projectdiscovery",
+      "name": "ProjectDiscovery",
+      "site": "projectdiscovery.io",
+      "feed": "https://blog.projectdiscovery.io/rss/",
+      "genre": "strumenti",
+      "enabled": true
+    },
+    "offsec": {
+      "kind": "research",
+      "role": "research",
+      "weight": 84,
+      "commercial_interest": false,
+      "languages": [
+        "en"
+      ],
+      "requires_corroboration": false,
+      "id": "offsec",
+      "name": "OffSec",
+      "site": "offsec.com",
+      "feed": "https://www.offsec.com/feed/",
+      "genre": "ricerca",
+      "enabled": true
+    },
+    "hackthebox": {
+      "kind": "commercial_research",
+      "role": "research",
+      "weight": 72,
+      "commercial_interest": true,
+      "languages": [
+        "en"
+      ],
+      "requires_corroboration": true,
+      "id": "hackthebox",
+      "name": "Hack The Box",
+      "site": "hackthebox.com",
+      "feed": "https://www.hackthebox.com/blog/rss.xml",
+      "genre": "ricerca",
+      "enabled": true
+    },
+    "metasploit": {
+      "kind": "commercial_research",
+      "role": "research",
+      "weight": 72,
+      "commercial_interest": true,
+      "languages": [
+        "en"
+      ],
+      "requires_corroboration": true,
+      "id": "metasploit",
+      "name": "Metasploit",
+      "site": "github.com",
+      "feed": "https://github.com/rapid7/metasploit-framework/releases.atom",
+      "genre": "strumenti",
+      "enabled": true
+    },
+    "projectzero": {
+      "kind": "research",
+      "role": "research",
+      "weight": 84,
+      "commercial_interest": false,
+      "languages": [
+        "en"
+      ],
+      "requires_corroboration": false,
+      "id": "projectzero",
+      "name": "Google Project Zero",
+      "site": "projectzero.google",
+      "feed": "https://googleprojectzero.blogspot.com/feeds/posts/default",
+      "genre": "ricerca",
+      "enabled": true
+    },
+    "trailofbits": {
+      "kind": "research",
+      "role": "research",
+      "weight": 84,
+      "commercial_interest": false,
+      "languages": [
+        "en"
+      ],
+      "requires_corroboration": false,
+      "id": "trailofbits",
+      "name": "Trail of Bits",
+      "site": "blog.trailofbits.com",
+      "feed": "https://blog.trailofbits.com/feed/",
+      "genre": "ricerca",
+      "enabled": true
+    },
+    "unit42": {
+      "kind": "commercial_research",
+      "role": "research",
+      "weight": 72,
+      "commercial_interest": true,
+      "languages": [
+        "en"
+      ],
+      "requires_corroboration": true,
+      "id": "unit42",
+      "name": "Unit 42",
+      "site": "unit42.paloaltonetworks.com",
+      "feed": "https://unit42.paloaltonetworks.com/feed/",
+      "genre": "threatintel",
+      "enabled": true
+    },
+    "sentinellabs": {
+      "kind": "commercial_research",
+      "role": "research",
+      "weight": 72,
+      "commercial_interest": true,
+      "languages": [
+        "en"
+      ],
+      "requires_corroboration": true,
+      "id": "sentinellabs",
+      "name": "SentinelLabs",
+      "site": "sentinelone.com",
+      "feed": "https://www.sentinelone.com/labs/feed/",
+      "genre": "threatintel",
+      "enabled": true
+    },
+    "thedfirreport": {
+      "kind": "specialist_press",
+      "role": "reporting",
+      "weight": 78,
+      "commercial_interest": false,
+      "languages": [
+        "en"
+      ],
+      "requires_corroboration": true,
+      "id": "thedfirreport",
+      "name": "The DFIR Report",
+      "site": "thedfirreport.com",
+      "feed": "https://thedfirreport.com/feed/",
+      "genre": "threatintel",
+      "enabled": true
+    },
+    "sansisc": {
+      "kind": "research",
+      "role": "research",
+      "weight": 84,
+      "commercial_interest": false,
+      "languages": [
+        "en"
+      ],
+      "requires_corroboration": false,
+      "id": "sansisc",
+      "name": "SANS ISC",
+      "site": "isc.sans.edu",
+      "feed": "https://isc.sans.edu/rssfeed_full.xml",
+      "genre": "analisi",
+      "enabled": true
+    },
+    "githubsecurity": {
+      "kind": "official_vendor",
+      "role": "official_vendor",
+      "weight": 90,
+      "commercial_interest": false,
+      "languages": [
+        "en"
+      ],
+      "requires_corroboration": false,
+      "id": "githubsecurity",
+      "name": "GitHub Security",
+      "site": "github.blog",
+      "feed": "https://github.blog/tag/security/feed/",
+      "genre": "strumenti",
+      "enabled": true
+    },
+    "cloudflareblog": {
+      "kind": "official_vendor",
+      "role": "official_vendor",
+      "weight": 90,
+      "commercial_interest": false,
+      "languages": [
+        "en"
+      ],
+      "requires_corroboration": false,
+      "id": "cloudflareblog",
+      "name": "Cloudflare Blog",
+      "site": "blog.cloudflare.com",
+      "feed": "https://blog.cloudflare.com/rss/",
+      "genre": "analisi",
+      "enabled": true
+    },
+    "hackernews": {
+      "kind": "aggregator",
+      "role": "discovery",
+      "weight": 48,
+      "commercial_interest": false,
+      "languages": [
+        "en"
+      ],
+      "requires_corroboration": true,
+      "id": "hackernews",
+      "name": "Hacker News",
+      "site": "news.ycombinator.com",
+      "feed": "https://hnrss.org/frontpage?points=100",
+      "genre": "media",
+      "enabled": true
+    },
+    "securityaffairs": {
+      "kind": "independent_press",
+      "role": "reporting",
+      "weight": 82,
+      "commercial_interest": false,
+      "languages": [
+        "en"
+      ],
+      "requires_corroboration": true,
+      "id": "securityaffairs",
+      "name": "Security Affairs",
+      "site": "securityaffairs.com",
+      "feed": "https://securityaffairs.com/feed",
+      "genre": "media",
+      "enabled": true
+    },
+    "hackread": {
+      "kind": "independent_press",
+      "role": "reporting",
+      "weight": 82,
+      "commercial_interest": false,
+      "languages": [
+        "en"
+      ],
+      "requires_corroboration": true,
+      "id": "hackread",
+      "name": "Hackread",
+      "site": "hackread.com",
+      "feed": "https://hackread.com/feed/",
+      "genre": "media",
+      "enabled": true
+    },
+    "wired": {
+      "kind": "independent_press",
+      "role": "reporting",
+      "weight": 82,
+      "commercial_interest": false,
+      "languages": [
+        "en"
+      ],
+      "requires_corroboration": true,
+      "id": "wired",
+      "name": "Wired Security",
+      "site": "wired.com",
+      "feed": "https://www.wired.com/feed/category/security/latest/rss",
+      "genre": "media",
+      "enabled": true
+    },
+    "infosecuritymag": {
+      "kind": "independent_press",
+      "role": "reporting",
+      "weight": 82,
+      "commercial_interest": false,
+      "languages": [
+        "en"
+      ],
+      "requires_corroboration": true,
+      "id": "infosecuritymag",
+      "name": "Infosecurity Magazine",
+      "site": "infosecurity-magazine.com",
+      "feed": "https://www.infosecurity-magazine.com/rss/news/",
+      "genre": "media",
+      "enabled": true
+    },
+    "thecyberexpress": {
+      "kind": "independent_press",
+      "role": "reporting",
+      "weight": 82,
+      "commercial_interest": false,
+      "languages": [
+        "en"
+      ],
+      "requires_corroboration": true,
+      "id": "thecyberexpress",
+      "name": "The Cyber Express",
+      "site": "thecyberexpress.com",
+      "feed": "https://thecyberexpress.com/feed/",
+      "genre": "media",
+      "enabled": true
+    },
+    "welivesecurity": {
+      "kind": "specialist_press",
+      "role": "reporting",
+      "weight": 78,
+      "commercial_interest": false,
+      "languages": [
+        "en"
+      ],
+      "requires_corroboration": true,
+      "id": "welivesecurity",
+      "name": "ESET WeLiveSecurity",
+      "site": "welivesecurity.com",
+      "feed": "https://www.welivesecurity.com/en/rss/feed/",
+      "genre": "analisi",
+      "enabled": true
+    },
+    "securelist": {
+      "kind": "commercial_research",
+      "role": "research",
+      "weight": 72,
+      "commercial_interest": true,
+      "languages": [
+        "en"
+      ],
+      "requires_corroboration": true,
+      "id": "securelist",
+      "name": "Securelist",
+      "site": "securelist.com",
+      "feed": "https://securelist.com/feed/",
+      "genre": "threatintel",
+      "enabled": true
+    },
+    "malwarebytes": {
+      "kind": "specialist_press",
+      "role": "reporting",
+      "weight": 78,
+      "commercial_interest": false,
+      "languages": [
+        "en"
+      ],
+      "requires_corroboration": true,
+      "id": "malwarebytes",
+      "name": "Malwarebytes Labs",
+      "site": "malwarebytes.com",
+      "feed": "https://www.malwarebytes.com/blog/feed/index.xml",
+      "genre": "analisi",
+      "enabled": true
+    },
+    "agendadigitale": {
+      "kind": "specialist_press",
+      "role": "reporting",
+      "weight": 78,
+      "commercial_interest": false,
+      "languages": [
+        "it"
+      ],
+      "requires_corroboration": true,
+      "id": "agendadigitale",
+      "name": "Agenda Digitale Sicurezza",
+      "site": "agendadigitale.eu",
+      "feed": "https://www.agendadigitale.eu/sicurezza/feed/",
+      "genre": "analisi",
+      "enabled": true
+    },
+    "talos": {
+      "kind": "commercial_research",
+      "role": "research",
+      "weight": 72,
+      "commercial_interest": true,
+      "languages": [
+        "en"
+      ],
+      "requires_corroboration": true,
+      "id": "talos",
+      "name": "Cisco Talos",
+      "site": "blog.talosintelligence.com",
+      "feed": "https://blog.talosintelligence.com/rss/",
+      "genre": "threatintel",
+      "enabled": true
+    },
+    "google_online_security": {
+      "kind": "official_vendor",
+      "role": "official_vendor",
+      "weight": 90,
+      "commercial_interest": false,
+      "languages": [
+        "en"
+      ],
+      "requires_corroboration": false,
+      "id": "google_online_security",
+      "name": "Google Online Security",
+      "site": "security.googleblog.com",
+      "feed": "https://security.googleblog.com/feeds/posts/default",
+      "genre": "ricerca",
+      "enabled": true
+    },
+    "microsoft_security": {
+      "kind": "official_vendor",
+      "role": "official_vendor",
+      "weight": 90,
+      "commercial_interest": false,
+      "languages": [
+        "en"
+      ],
+      "requires_corroboration": false,
+      "id": "microsoft_security",
+      "name": "Microsoft Security",
+      "site": "microsoft.com",
+      "feed": "https://www.microsoft.com/en-us/security/blog/feed/",
+      "genre": "ricerca",
+      "enabled": true
+    },
+    "cisanews": {
+      "kind": "authority",
+      "role": "primary_evidence",
+      "weight": 100,
+      "commercial_interest": false,
+      "languages": [
+        "en"
+      ],
+      "requires_corroboration": false,
+      "id": "cisanews",
+      "name": "CISA News",
+      "site": "cisa.gov",
+      "feed": "https://www.cisa.gov/news.xml",
+      "genre": "advisory",
+      "enabled": true
+    },
+    "rapid7": {
+      "kind": "commercial_research",
+      "role": "research",
+      "weight": 72,
+      "commercial_interest": true,
+      "languages": [
+        "en"
+      ],
+      "requires_corroboration": true,
+      "id": "rapid7",
+      "name": "Rapid7",
+      "site": "rapid7.com",
+      "feed": "https://www.rapid7.com/blog/rss/",
+      "genre": "analisi",
+      "enabled": true
+    },
+    "helpnet_mobile": {
+      "kind": "specialist_press",
+      "role": "reporting",
+      "weight": 78,
+      "commercial_interest": false,
+      "languages": [
+        "en"
+      ],
+      "requires_corroboration": true,
+      "id": "helpnet_mobile",
+      "name": "Help Net Security Mobile",
+      "site": "helpnetsecurity.com",
+      "feed": "https://www.helpnetsecurity.com/tag/mobile-security/feed/",
+      "genre": "media",
+      "enabled": true
+    },
+    "bleeping_mobile": {
+      "kind": "specialist_press",
+      "role": "reporting",
+      "weight": 78,
+      "commercial_interest": false,
+      "languages": [
+        "en"
+      ],
+      "requires_corroboration": true,
+      "id": "bleeping_mobile",
+      "name": "BleepingComputer Mobile",
+      "site": "bleepingcomputer.com",
+      "feed": "https://news.google.com/rss/search?q=site:bleepingcomputer.com+(android+OR+ios+OR+iphone+OR+mobile+security)&hl=en-US&gl=US&ceid=US:en",
+      "genre": "media",
+      "enabled": true
+    },
+    "nuclei": {
+      "kind": "commercial_research",
+      "role": "research",
+      "weight": 72,
+      "commercial_interest": true,
+      "languages": [
+        "en"
+      ],
+      "requires_corroboration": true,
+      "id": "nuclei",
+      "name": "ProjectDiscovery Nuclei",
+      "site": "github.com",
+      "feed": "https://github.com/projectdiscovery/nuclei/releases.atom",
+      "genre": "strumenti",
+      "enabled": true
+    },
+    "ret2": {
+      "kind": "research",
+      "role": "research",
+      "weight": 84,
+      "commercial_interest": false,
+      "languages": [
+        "en"
+      ],
+      "requires_corroboration": false,
+      "id": "ret2",
+      "name": "ret2 Systems",
+      "site": "ret2.io",
+      "feed": "https://blog.ret2.io/feed.xml",
+      "genre": "ricerca",
+      "enabled": true
+    },
+    "snyk": {
+      "kind": "commercial_research",
+      "role": "research",
+      "weight": 72,
+      "commercial_interest": true,
+      "languages": [
+        "en"
+      ],
+      "requires_corroboration": true,
+      "id": "snyk",
+      "name": "Snyk",
+      "site": "snyk.io",
+      "feed": "https://snyk.io/blog/feed/",
+      "genre": "ricerca",
+      "enabled": true
+    },
+    "wiz": {
+      "kind": "commercial_research",
+      "role": "research",
+      "weight": 72,
+      "commercial_interest": true,
+      "languages": [
+        "en"
+      ],
+      "requires_corroboration": true,
+      "id": "wiz",
+      "name": "Wiz",
+      "site": "wiz.io",
+      "feed": "https://www.wiz.io/feed/rss.xml",
+      "genre": "ricerca",
+      "enabled": true
+    },
+    "crowdstrike": {
+      "kind": "commercial_research",
+      "role": "research",
+      "weight": 72,
+      "commercial_interest": true,
+      "languages": [
+        "en"
+      ],
+      "requires_corroboration": true,
+      "id": "crowdstrike",
+      "name": "CrowdStrike",
+      "site": "crowdstrike.com",
+      "feed": "https://www.crowdstrike.com/en-us/blog/feed/",
+      "genre": "threatintel",
+      "enabled": true
+    },
+    "tenable": {
+      "kind": "commercial_research",
+      "role": "research",
+      "weight": 72,
+      "commercial_interest": true,
+      "languages": [
+        "en"
+      ],
+      "requires_corroboration": true,
+      "id": "tenable",
+      "name": "Tenable",
+      "site": "tenable.com",
+      "feed": "https://www.tenable.com/blog/feed",
+      "genre": "ricerca",
+      "enabled": true
+    },
+    "qualys": {
+      "kind": "commercial_research",
+      "role": "research",
+      "weight": 72,
+      "commercial_interest": true,
+      "languages": [
+        "en"
+      ],
+      "requires_corroboration": true,
+      "id": "qualys",
+      "name": "Qualys",
+      "site": "qualys.com",
+      "feed": "https://blog.qualys.com/feed",
+      "genre": "ricerca",
+      "enabled": true
+    },
+    "checkpoint": {
+      "kind": "commercial_research",
+      "role": "research",
+      "weight": 72,
+      "commercial_interest": true,
+      "languages": [
+        "en"
+      ],
+      "requires_corroboration": true,
+      "id": "checkpoint",
+      "name": "Check Point Research",
+      "site": "research.checkpoint.com",
+      "feed": "https://research.checkpoint.com/feed/",
+      "genre": "threatintel",
+      "enabled": true
+    },
+    "jfrog": {
+      "kind": "commercial_research",
+      "role": "research",
+      "weight": 72,
+      "commercial_interest": true,
+      "languages": [
+        "en"
+      ],
+      "requires_corroboration": true,
+      "id": "jfrog",
+      "name": "JFrog",
+      "site": "jfrog.com",
+      "feed": "https://jfrog.com/blog/feed/",
+      "genre": "analisi",
+      "enabled": true
+    },
+    "sonatype": {
+      "kind": "commercial_research",
+      "role": "research",
+      "weight": 72,
+      "commercial_interest": true,
+      "languages": [
+        "en"
+      ],
+      "requires_corroboration": true,
+      "id": "sonatype",
+      "name": "Sonatype",
+      "site": "sonatype.com",
+      "feed": "https://blog.sonatype.com/rss.xml",
+      "genre": "ricerca",
+      "enabled": true
+    },
+    "aqua": {
+      "kind": "commercial_research",
+      "role": "research",
+      "weight": 72,
+      "commercial_interest": true,
+      "languages": [
+        "en"
+      ],
+      "requires_corroboration": true,
+      "id": "aqua",
+      "name": "Aqua Security",
+      "site": "aquasec.com",
+      "feed": "https://blog.aquasec.com/rss.xml",
+      "genre": "ricerca",
+      "enabled": true
+    },
+    "sysdig": {
+      "kind": "commercial_research",
+      "role": "research",
+      "weight": 72,
+      "commercial_interest": true,
+      "languages": [
+        "en"
+      ],
+      "requires_corroboration": true,
+      "id": "sysdig",
+      "name": "Sysdig",
+      "site": "sysdig.com",
+      "feed": "https://sysdig.com/blog/feed/",
+      "genre": "threatintel",
+      "enabled": true
+    },
+    "intruder": {
+      "kind": "commercial_research",
+      "role": "research",
+      "weight": 72,
+      "commercial_interest": true,
+      "languages": [
+        "en"
+      ],
+      "requires_corroboration": true,
+      "id": "intruder",
+      "name": "Intruder",
+      "site": "intruder.io",
+      "feed": "https://www.intruder.io/research/rss.xml",
+      "genre": "ricerca",
+      "enabled": true
+    },
+    "citizenlab": {
+      "kind": "research",
+      "role": "research",
+      "weight": 84,
+      "commercial_interest": false,
+      "languages": [
+        "en"
+      ],
+      "requires_corroboration": false,
+      "id": "citizenlab",
+      "name": "Citizen Lab",
+      "site": "citizenlab.ca",
+      "feed": "https://citizenlab.ca/feed/",
+      "genre": "ricerca",
+      "enabled": true
+    },
+    "amnesty": {
+      "kind": "research",
+      "role": "research",
+      "weight": 84,
+      "commercial_interest": false,
+      "languages": [
+        "en"
+      ],
+      "requires_corroboration": false,
+      "id": "amnesty",
+      "name": "Amnesty Security Lab",
+      "site": "securitylab.amnesty.org",
+      "feed": "https://securitylab.amnesty.org/feed/",
+      "genre": "ricerca",
+      "enabled": true
+    },
+    "metasploit_blog": {
+      "kind": "commercial_research",
+      "role": "research",
+      "weight": 72,
+      "commercial_interest": true,
+      "languages": [
+        "en"
+      ],
+      "requires_corroboration": true,
+      "id": "metasploit_blog",
+      "name": "Metasploit Blog",
+      "site": "rapid7.com",
+      "feed": "https://www.rapid7.com/blog/tag/metasploit/rss/",
+      "genre": "strumenti",
+      "enabled": true
+    },
+    "kev": {
+      "id": "kev",
+      "name": "CISA KEV",
+      "site": "cisa.gov",
+      "feed": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+      "genre": "advisory",
+      "enabled": true,
+      "kind": "authority",
+      "role": "primary_evidence",
+      "weight": 100,
+      "commercial_interest": false,
+      "languages": [
+        "en"
+      ],
+      "requires_corroboration": false
+    }
+  }
+}

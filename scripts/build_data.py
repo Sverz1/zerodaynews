@@ -13,6 +13,12 @@ import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+try:
+    from editorial_ai import refresh_and_apply as refresh_editorial_policy
+except ImportError:
+    if os.path.dirname(os.path.abspath(__file__)) not in sys.path:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from editorial_ai import refresh_and_apply as refresh_editorial_policy
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36"
 NOW = datetime.datetime.now(datetime.timezone.utc)
 MESI_BREVE = ["gen", "feb", "mar", "apr", "mag", "giu", "lug", "ago", "set", "ott", "nov", "dic"]
@@ -1399,11 +1405,6 @@ def build(cache_dir=None, skip_poc=False):
     for name, data in raw.items():
         all_items.extend(parse_feed(name, data))
 
-    hot_rx = re.compile("|".join(HOT_PATTERNS), re.I)
-    breaking_pat = re.compile(
-        r"Critical Node\.js 26 JSON\.parse|Hackers Breach U\.S\. Justice Department Emergency Alert",
-        re.I)
-
     pool = []
     seen_keys = set()
     seen_hn = set()
@@ -1440,8 +1441,8 @@ def build(cache_dir=None, skip_poc=False):
         it["forced"] = bool(FORCED_RX.search(title))
         if it["forced"] and not hn_off_topic(it, it["cat"]):
             it["low"] = False
-        it["hot"] = bool(hot_rx.search(title))
-        it["breaking"] = bool(breaking_pat.search(title))
+        it["hot"] = False
+        it["breaking"] = False
         pool.append(it)
 
     # dedupe per titolo quasi identico tra fonti diverse (stessa storia: tieni fino a 3 fonti)
@@ -1590,7 +1591,7 @@ def build(cache_dir=None, skip_poc=False):
                 continue
             seen_norm.add(n)
         uid = hashlib.sha1((it["source"] + "|" + title).encode("utf-8")).hexdigest()[:8]
-        hot = bool(hot_rx.search(title)) and not it.get("scartata")
+        hot = False
         if it["source"] == "kev":
             hot = False
         why = it.get("why_override") or get_override(title + " " + it.get("desc", ""), CURATED)
@@ -1710,6 +1711,10 @@ def build(cache_dir=None, skip_poc=False):
             it["cats"] = [it["cat"]] + sorted((c for c in cats if c != it["cat"]),
                 key=lambda c: {x[0]: i for i, x in enumerate(CATS)}.get(c, 99))
 
+    # Policy editoriale: punteggio, selezione, HOT e Breaking da segnali
+    # strutturati + cache LLM zero-shot opzionale.
+    refresh_editorial_policy({"items": items_out}, now=NOW, log=print)
+
     # storie: ricalcola main e membri dopo il dedupe finale
     stories = []
     used_story_ids = set()
@@ -1734,12 +1739,6 @@ def build(cache_dir=None, skip_poc=False):
     for it in items_out:
         if it.get("story") and it["story"] not in used_story_ids:
             it.pop("story", None)
-
-    # Breaking: i due casi più urgenti del giorno (se presenti)
-    if not any(it.get("breaking") for it in items_out):
-        for it in items_out:
-            if breaking_pat.search(it["title"]) and not it.get("scartata"):
-                it["breaking"] = True
 
     # categorie, generi, fonti
     all_item_cats = {c for it in items_out for c in (it.get("cats") or [it["cat"]])}
