@@ -1,13 +1,13 @@
 # 0dayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-21T03:20:44.458545Z
-- Notizie: 1098 · selezionate: 1074 · scartate: 24
+- Snapshot: 2026-12-21T03:40:40.291094Z
+- Notizie: 1099 · selezionate: 1075 · scartate: 24
 - Notizie con PoC: 51 · link PoC archiviati: 2249
 - PoC locali: 680
 
 ## Giorni
 
-- [2026-12-21](2026-12-21.md) — 1 notizie
+- [2026-12-21](2026-12-21.md) — 2 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
 - [2026-12-18](2026-12-18.md) — 113 notizie
@@ -64,11 +64,11 @@
 
 ## Categorie
 
-- **ai** — 217 notizie
+- **ai** — 218 notizie
 - **altro** — 22 notizie
 - **breach** — 218 notizie
-- **cloud** — 92 notizie
-- **crypto** — 57 notizie
+- **cloud** — 93 notizie
+- **crypto** — 58 notizie
 - **difesa** — 161 notizie
 - **identita** — 72 notizie
 - **malware** — 397 notizie
@@ -100,7 +100,7 @@
 - **hackernews** — 16 notizie
 - **hackread** — 12 notizie
 - **hackthebox** — 10 notizie
-- **helpnet** — 12 notizie
+- **helpnet** — 13 notizie
 - **helpnet_mobile** — 5 notizie
 - **infosecuritymag** — 241 notizie
 - **kev** — 75 notizie
@@ -316,6 +316,7 @@
 
 | Data | Stato | Categoria | Fonte | Titolo |
 | --- | --- | --- | --- | --- |
+| [2026-12-21](2026-12-21.md) | Selezionata | cloud | helpnet | GitHub AI Scan now flags weak cryptography by default |
 | [2026-12-21](2026-12-21.md) | Selezionata | policy | hackernews | Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography |
 | [2026-12-20](2026-12-20.md) | Selezionata | breach | helpnet | Week in review: Deloitte breach exposes staff data, NemesIIS attacks escalate to ransomware |
 | [2026-12-20](2026-12-20.md) | Selezionata | policy | record | Senate approves FISA renewal, sending it to Trump |
