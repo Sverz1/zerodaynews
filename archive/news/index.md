@@ -1,13 +1,13 @@
 # 0dayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-21T06:31:05.703590Z
-- Notizie: 1296 · selezionate: 1270 · scartate: 26
+- Snapshot: 2026-12-21T06:40:46.128474Z
+- Notizie: 1297 · selezionate: 1271 · scartate: 26
 - Notizie con PoC: 73 · link PoC archiviati: 3416
 - PoC locali: 761
 
 ## Giorni
 
-- [2026-12-21](2026-12-21.md) — 6 notizie
+- [2026-12-21](2026-12-21.md) — 7 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
 - [2026-12-18](2026-12-18.md) — 121 notizie
@@ -65,24 +65,24 @@
 
 ## Categorie
 
-- **ai** — 291 notizie
+- **ai** — 292 notizie
 - **altro** — 22 notizie
 - **analisi** — 2 notizie
 - **breach** — 244 notizie
-- **cloud** — 137 notizie
+- **cloud** — 138 notizie
 - **crypto** — 68 notizie
-- **difesa** — 234 notizie
+- **difesa** — 235 notizie
 - **identita** — 87 notizie
 - **malware** — 443 notizie
 - **mobile** — 48 notizie
 - **network** — 127 notizie
 - **ot** — 46 notizie
 - **policy** — 92 notizie
-- **redteam** — 378 notizie
+- **redteam** — 379 notizie
 - **ricerca** — 184 notizie
 - **supply** — 41 notizie
 - **threatintel** — 5 notizie
-- **vulnerabilita** — 600 notizie
+- **vulnerabilita** — 601 notizie
 - **webapp** — 188 notizie
 
 ## Fonti
@@ -107,7 +107,7 @@
 - **hackernews** — 16 notizie
 - **hackread** — 12 notizie
 - **hackthebox** — 10 notizie
-- **helpnet** — 16 notizie
+- **helpnet** — 17 notizie
 - **helpnet_mobile** — 5 notizie
 - **infosecuritymag** — 241 notizie
 - **intruder** — 5 notizie
@@ -349,6 +349,7 @@
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | helpnet | Your browser tabs can spy on each other through the GPU |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | helpnet | Why fake a customer when you can hijack a real one? |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | helpnet | Signs of sensitive data keep turning up in workplace AI prompts |
+| [2026-12-21](2026-12-21.md) | Selezionata | difesa | helpnet | RedAmon: Open-source AI penetration testing |
 | [2026-12-21](2026-12-21.md) | Selezionata | cloud | helpnet | GitHub AI Scan now flags weak cryptography by default |
 | [2026-12-21](2026-12-21.md) | Selezionata | identita | bleeping_gnews | Critical Keycloak flaw reportedly exploited to hijack accounts |
 | [2026-12-21](2026-12-21.md) | Selezionata | policy | hackernews | Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography |
