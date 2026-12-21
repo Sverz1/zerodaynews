@@ -27,6 +27,7 @@
     store.set('reader-v2',1);
   }
   const prefs = store.list('pref'), read = store.list('lette');
+  let batchRead, batchTimer;
   const visits = (+store.get('visite') || 0)+1;
   store.set('visite', visits);
   let since = store.get('novita')==='1' ? +store.get('ultimaVisita') : 0;
@@ -52,7 +53,7 @@
     periodo:['Periodo','Period'],
     hot:['Da non perdere','Must-read'],scartate:['Scartate','Discarded'],exploit:['Exploit'],
     poc:['PoC','PoC'], defense:['Prompt difesa','Defense prompt'], red:['Prompt red','Red prompt'],
-    read:['Lette','Read'],unread:['Non lette','Unread'],breaking:['Breaking'],
+    read:['Lette','Read'],unread:['Non lette','Unread'],breaking:['Breaking'],cve:['CVE'],
     settings:['Impostazioni','Settings'],how:['Come funziona','How it works'],
     close:['Chiudi','Close'],reset:['Azzera','Clear'],calendar:['Cronologia','Timeline'],source:['Fonte','Source'],
     latest:['Più recenti','Latest'],featured:['In evidenza','Featured'],
@@ -237,6 +238,7 @@
     if (enabled('read') && !read.has(it.id) || enabled('unread') && read.has(it.id)) return false;
     if (!geo) {
       if (enabled('scartate') ? !it.scartata : !enabled('pref') && it.scartata) return false;
+      if (enabled('cve') && !(Array.isArray(it.cve) && it.cve.some(id=>typeof id==='string' && id.trim()))) return false;
       if (enabled('hot') && !it.hot || enabled('breaking') && !it.breaking ||
           enabled('exploit') && it.review?.observed!==true || enabled('poc') && it.poc?.available!==true) return false;
     } else {
@@ -296,9 +298,15 @@
   function orderControls() {
     return `<div class="order-modes" role="group" aria-label="${esc(text('Vista feed','Feed view'))}">
       ${orderModes.map(([id,glyph,it,en])=>`<button type="button" class="order-mode" data-order-mode="${id}" aria-pressed="false">${icon(glyph)}<span>${esc(text(it,en))}</span></button>`).join('')}
+      ${button('toggle',icon('breaking-outline')+'<span>Breaking</span>',
+        'class="order-mode" data-key="breaking" '+on(enabled('breaking'))+' '+tip(text('Filtra le notizie Breaking','Filter breaking stories')))}
     </div>`;
   }
+  function widthLabel(expanded) {
+    return expanded?text('Ripristina larghezza normale','Restore normal width'):text('Allarga il lettore','Widen reader');
+  }
   function shell() {
+    const wide=$('#reader').classList.contains('wide');
     document.documentElement.lang=lang;
     $('meta[name=description]').content=brand+' · '+text('Osservatorio indipendente sulla sicurezza informatica','Independent cybersecurity news');
     const search=text('Cerca notizie, CVE o fonti','Search news, CVEs or sources');
@@ -311,7 +319,9 @@
       <div class="find">
         <div class="find-controls">
           <div class="search-stack"><label class="search">${icon('cerca')}<input type="search" autocomplete="off" id="q" placeholder="${search}" aria-label="${search}" aria-keyshortcuts="/" value="${esc(wanted('q'))}"><kbd>/</kbd></label>
-            ${button('refreshNews','','id="live"')}<span id="refresh-status" role="status"></span>
+            <div class="edition-stamp"><time id="edition-clock"><span></span><span class="time-value"></span></time>
+              ${button('refreshNews','','id="live"')}<span id="refresh-status" class="sr" role="status" aria-atomic="true"></span>
+            </div>
           </div>
           ${button('filters',icon('filtri'),'id="filt" '+label(t('filters')))}
         </div>
@@ -320,6 +330,7 @@
       <div class="tools">
         ${button('compactTimeline','CVE','id="compact-timeline" aria-haspopup="dialog" '+label(text('Cronologia CVE','CVE timeline')))}
         ${button('lang',text('EN','IT'),'id="langbtn" '+label(text('English','Italiano')))}
+        ${button('readerWidth',icon('widen')+icon('narrow'),'id="reader-width" '+on(wide)+' '+label(widthLabel(wide),widthLabel(wide)))}
         ${button('theme',icon('sun')+icon('moon'),'id="theme" '+label(theme))}
       </div>
     </header>
@@ -451,6 +462,14 @@
   const filterGlyphs={poc:'filter-bolt',exploit:'filter-code',read:'check',unread:'mail',hot:'save',breaking:'breaking-outline',scartate:'archive-outline',
     fonte:'cerca',periodo:'calendar-outline',tipo:'story'};
   function flag(k) {
+    if (k==='read' || k==='unread') {
+      const glyph=k==='read'?'read-filled':'unread-filled';
+      return button('toggle',icon(glyph)+'<span>'+t(k)+'</span>',`data-key="${k}" ${on(enabled(k))}`);
+    }
+    if(k==='cve'){
+      const hint=text('Notizie con almeno una CVE','Stories with at least one CVE');
+      return button('toggle',icon('cve-mark'),`class="cve-filter" data-key="cve" ${on(enabled(k))} ${label('CVE · '+hint,hint)}`);
+    }
     const hint=k==='poc'?text('Segnalazione di PoC pubblica','Public PoC reported'):
       k==='exploit'?text('Sfruttamento documentato in attacchi reali','Documented exploitation in real-world attacks'):
       k==='scartate'?text('Mostra solo le notizie scartate','Show only discarded stories'):t(k);
@@ -460,7 +479,7 @@
   }
   const viewKey=()=>enabled('pref')?'preferiti':enabled('hot')?'hot':'selezione';
   const viewName=k=>k==='hot'?text('Da non perdere','Must read'):k==='preferiti'?text('Preferiti','Favorites'):t(k);
-  const activeFilterKeys=()=>['exploit','scartate','poc','breaking','read','unread',...groups].filter(k=>params.has(k));
+  const activeFilterKeys=()=>['exploit','scartate','poc','cve','breaking','read','unread',...groups].filter(k=>params.has(k));
   const canClearFilters=()=>activeFilterKeys().length>0 || !!wanted('q')?.trim();
   function setDisclosureName(button,open) {
     const group=button.dataset.do==='all'?text('Categorie','Categories'):text('Fonti','Sources');
@@ -502,11 +521,12 @@
         <span class="view-name" aria-live="polite">${viewName(view)}</span>
       </div>
       <div class="mode-state" role="group" aria-label="${text('Filtri di lettura','Reading filters')}">${flag('read')+flag('unread')}</div>
+      ${geo?'':button('readView','','id="mark-view" aria-live="polite"')}
       </div>
       <section class="quick"><div class="cap filter-heading">
         <span id="sidebar-filter-title">${icon('funnel')}<span>${t('filters')}</span></span>
         ${button('clearAll',icon('broom')+`<span>${text('Azzera filtri','Clear filters')}</span>`,'class="sidebar-clear" '+(canClearFilters()?'':'hidden'))}
-      </div><div class="quick-options">${flag('poc')+flag('exploit')+flag('scartate')+flag('breaking')}</div></section>
+      </div><div class="quick-options">${flag('poc')+flag('exploit')+flag('scartate')+flag('cve')}</div></section>
       ${groups.map(facet).join('')}
       </div><div class="bottom">${button('settings',t('settings'))}
       ${button('how','?',label(t('how')))}${button('apply',text('Applica','Apply'),'class="apply"')}</div>`;
@@ -579,7 +599,14 @@
       more.setAttribute('aria-label',more.getAttribute('aria-label')+' · '+selectedNames);
     }
   }
+  // A single manually checked author page, not a general trust rule for aggregators.
+  function vijehArticle(it) {
+    return !geo && it.id==='4923cbb0' && it.source==='hackernews' && it.added===1797808717 &&
+      it.title==='Hacks went exponential in 2026 - CVEs hit a 32x pace' &&
+      it.url==='https://www.petervijeh.com/projects/hacks-and-outages';
+  }
   function baselineOriginalArticle(it,a) {
+    if (vijehArticle(it)) return it.url;
     // The verified editorial article is separate from the vendor reference in it.url.
     if (!geo && it.id==='6ecc243f' && it.source==='thn' && it.cve?.includes('CVE-2026-131524'))
       return 'https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html';
@@ -661,13 +688,10 @@
     const filename=geo?DATA.outlets[a.feed]?.icon:SOURCE_ICONS.has(it.source)?it.source+({"hackthebox": ".webp", "exploitdb": ".ico", "offsec": ".ico"}[it.source]||'.png'):'';
     const mark=filename?`<span class="pubmark" data-publisher="${esc(it.source)}"><img width="22" height="22" src="assets/sources/${esc(filename)}" alt=""></span>`:
       `<span class="mono" aria-hidden="true">${esc(name.slice(0,2).toUpperCase())}</span>`;
-    const title=mark+'<span>'+esc(name)+'</span>';
+    const credit=vijehArticle(it)?'Peter Vijeh · via '+name:name;
+    const title=mark+'<span>'+esc(credit)+'</span>';
     const url=originalArticle(it,a);
     if (url) return external(url,title,'source',tip(text('Apri l’articolo originale','Open the original article')));
-    if (!geo && it.source==='thn') {
-      const site=text('Sito della testata','Publisher website');
-      return external('https://thehackernews.com/',title,'source',label(name+' · '+site,site));
-    }
     return `<span class="source">${title}</span>`;
   }
   function mz(it) {
@@ -679,18 +703,38 @@
   function codeRow(code,extra=false,omitRepeatedId=false,compactScore=false) {
     const {url,severity='unknown',score:n,product}=DATA.cves[code]||{};
     const name=esc(code);
+    const unrated=severity==='unknown' && n==null;
+    const rating=unrated?text('Gravità non disponibile','Severity unavailable'):t(severity);
     const canonical=/^CVE-\d{4}-\d{4,}$/i.test(code)?'https://nvd.nist.gov/vuln/detail/'+code.toUpperCase():'';
-    const verified=canonical && safeUrl(url).toUpperCase()===canonical.toUpperCase();
+    // Dated editorial check for one published record. A missing score says
+    // nothing about whether NVD has indexed a record.
+    // Initial editorial observation predates listing metadata in older editions.
+    // Once the feed carries a result, that dated result always wins.
+    const listing=code==='CVE-2026-151779'?(DATA.cves[code]?.listing ??
+      {published:true,nvd:false,checkedAt:'2026-12-21T02:20:34Z'}):null;
+    const checked=listing?.published===true && typeof listing.nvd==='boolean' && Number.isFinite(Date.parse(listing.checkedAt));
+    const upcoming=checked && !listing.nvd;
+    const registryOnly=code==='CVE-2026-151779' && (!checked || upcoming);
+    const recordURL=registryOnly?'https://www.cve.org/CVERecord?id=CVE-2026-151779':canonical;
+    const registry=registryOnly?'CVE.org':'NIST / NVD';
+    const verified=checked || registryOnly || (canonical && safeUrl(url).toUpperCase()===canonical.toUpperCase());
+    const notice=upcoming?text(
+      'Etichetta di 0dayNews. Pubblicato su CVE.org, assente da NVD alla verifica del ',
+      '0dayNews label. Published on CVE.org, absent from NVD when checked on ')+full(Date.parse(listing.checkedAt)/1000):'';
+    const flag=upcoming && !extra?`<span class="upcoming" tabindex="0" role="note" ${label('Upcoming · '+notice,notice)}>Upcoming</span>`:'';
     if (omitRepeatedId) return `<span class="risk sev-${severity}">
-      ${product?`<span>${esc(product)}</span>`:''}<span>${t(severity)}</span>${n==null?'':`<span>CVSS ${score(n)}</span>`}
-      ${verified?external(canonical,text('Scheda NIST / NVD','NIST / NVD record')+' '+icon('link'),'cve-detail-reference'):''}
+      ${product?`<span>${esc(product)}</span>`:''}<span>${rating}</span>${n==null?'':`<span>CVSS ${score(n)}</span>`}
+      ${verified?external(recordURL,text('Scheda '+registry,registry+' record')+' '+icon('link'),'cve-detail-reference'):''}
       </span>`;
-    const officialLabel=label(code+' · NIST / NVD',text('Apri su NIST / NVD','Open on NIST / NVD'));
-    const link=extra ? external(verified?canonical:'',name,'cve-code',officialLabel) :
-      verified ? external(canonical,name,'cve-code',`data-official-nvd ${officialLabel}`) :
+    const officialLabel=label(code+' · '+registry,text('Apri su ','Open on ')+registry);
+    const link=extra ? external(verified?recordURL:'',name,'cve-code',officialLabel) :
+      verified ? external(recordURL,name,'cve-code',`data-official-record ${officialLabel}`) :
       button('cve',name,`class="cve-code" data-key="${name}" aria-haspopup="dialog" ${tip(text('Mostra dettagli CVE','Show CVE details'))}`);
+    const points=n==null?'':`<span class="score"><span class="${compactScore?'sr':'score-label'}">CVSS </span>${score(n)}</span>`;
+    const unknownListing=registryOnly && !checked && !extra?
+      `<span class="no-rating">${text('Stato NVD non verificabile','NVD status unavailable')}</span>`:'';
     return `<span class="risk sev-${severity}">${link===name?'<span class="cve-code">'+name+'</span>':link}
-      <span class="${extra?'':'sr'}">${t(severity)}</span>${n==null?'':`<span>${compactScore?'<span class="sr">CVSS </span>':'CVSS '}${score(n)}</span>`}
+      ${flag}${unknownListing}<span class="${unrated && !flag?'no-rating':extra?'':'sr'}">${rating}</span>${points}
       ${extra?esc(product):''}</span>`;
   }
   function urgent(it,horizontal) {
@@ -856,8 +900,8 @@
       ${storyActions(it,target)}</div>
       ${reading?`<div class="story-clock">${clock}</div>`:''}
       <div class="copy">
-        <div class="headline"><h2 class="ttl" dir="auto">${companyLabel(it)}${target?external(target,esc(title(it)),'original',title(it)!==it.title?tip(it.title):''):
-          button('expand',esc(title(it)),'class="title-detail" '+controls)}</h2>
+        <div class="headline"><h2 class="ttl" dir="auto">${companyLabel(it)}${geo && target?external(target,esc(title(it)),'original',title(it)!==it.title?tip(it.title):''):
+          button('expand',esc(title(it)),'class="title-detail" '+controls+' '+tip(expandHint(expanded)))}</h2>
           ${geo?`<span class="category">${icon(it.cat)}${esc(t(it.cat))}</span>`:
             button('facet',icon(it.cat)+esc(t(it.cat)),
               `class="category category-toggle" data-key="cat" data-value="${esc(it.cat)}" ${on(selected('cat').includes(it.cat))}
@@ -1011,7 +1055,8 @@
     }
     if(original)return destination(original,text('Articolo originale','Original article'));
     const raw=safeUrl(it.url);
-    if(raw && !Object.hasOwn(editorialLinkReviews,it.id)) {
+    const mailingListNotice=it.id==='e6e56b02' && it.source==='osssec';
+    if(raw && !mailingListNotice && !Object.hasOwn(editorialLinkReviews,it.id)) {
       const official=defensiveVendorLink(raw);
       if(official)return destination(official,text('Rif. ufficiale','Official reference'));
       const exactNvd=(it.cve||[]).some(code=>/^CVE-\d{4}-\d{4,}$/.test(code) &&
@@ -1024,7 +1069,7 @@
         return destination(raw,text('Link della testata','Publisher link'));
     }
     const unavailable=text('Nessun link verificato','No verified link');
-    return `<span class="story-source story-action no-source" role="link" aria-disabled="true" tabindex="0" ${label(unavailable,unavailable)}>
+    return `<span class="story-source story-action no-source" role="note" tabindex="0" ${label(unavailable,unavailable)}>
       <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4l16 16M10 7l2-2a5 5 0 0 1 7 7l-1 1M14 17l-2 2a5 5 0 0 1-7-7l1-1"/></svg>
       <span class="action-label">${unavailable}</span></span>`;
   }
@@ -1061,7 +1106,14 @@
     const statusLabel=status==='moved'?text('Articolo originale spostato','Original article moved'):
       status==='removed'?text('Articolo originale rimosso dalla testata','Original article removed by the publisher'):
       text('Link all’articolo originale non verificato','Original article link not verified');
-    return `<div class="inside">${geo?coverage(it):relatedNews(it)+technical(it,showPrompts)}
+    let context='';
+    if (vijehArticle(it)) context=text(
+      'Peter Vijeh confronta la crescita delle segnalazioni di vulnerabilità con i costi delle interruzioni dei servizi. Hacker News riprende l’analisi dell’autore.',
+      'Peter Vijeh compares the rise in published vulnerability records with the cost of service outages. Hacker News shared his analysis.');
+    if (!geo && it.id==='e6e56b02' && it.source==='osssec' && it.added===1797806472) context=text(
+      'La segnalazione su oss-sec riguarda le versioni di Cache::FileCache precedenti alla 2.00. Il problema è la differenza tra i permessi di un utente locale e quelli, potenzialmente più ampi, del servizio.',
+      'The oss-sec report covers Cache::FileCache versions before 2.00. It describes a permissions issue where the service could have broader access than a local user.');
+    return `<div class="inside">${context?`<p class="story-context">${esc(context)}</p>`:''}${geo?coverage(it):relatedNews(it)+technical(it,showPrompts)}
       ${status?`<small class="article-original-status" data-editorial-status="${status}">${statusLabel}</small>`:''}</div>`;
   }
   function dayDivider(date) {
@@ -1120,11 +1172,13 @@
     const order=wanted('order')||(geo?'featured':'latest');
     if (geo) $('#order').value=order;
     else for (const button of $$('[data-order-mode]')) button.setAttribute('aria-pressed',String(button.dataset.orderMode===order));
+    if(!geo) $('.order-modes [data-key=breaking]').setAttribute('aria-pressed',String(enabled('breaking')));
     const matching=DATA.items.filter(it=>matches(it));
     const direct=byId.get(wanted('item'));
-    const includeDirect=direct && !enabled('exploit') && !enabled('poc') && !matching.includes(direct) && !enabled('hot') && !enabled('pref') && !enabled('read') && !enabled('unread') && !enabled('scartate');
+    const includeDirect=direct && !enabled('cve') && !enabled('breaking') && !enabled('exploit') && !enabled('poc') && !matching.includes(direct) && !enabled('hot') && !enabled('pref') && !enabled('read') && !enabled('unread') && !enabled('scartate');
     if (!geo && includeDirect) matching.push(direct);
     visible=ranked(matching);
+    updateMarkView();
     if (geo && includeDirect) visible.unshift(direct);
     limit=Math.max(limit,visible.indexOf(direct)+1);
     const active=activeFilterKeys();
@@ -1738,7 +1792,7 @@
       ${store.get('miei')!=null?button('view',t('miei')+' →','data-key="miei"'):''}
       ${button('saveFilters',text('Salva i filtri attuali','Save current filters'))}
       ${store.get('miei')!=null?button('deleteFilters',text('Elimina i filtri salvati','Delete saved filters')):''}
-      ${button('seen',text('Segna tutte come lette','Mark all as read'))}
+      ${geo?button('seen',text('Segna tutte come lette','Mark all as read')):''}
       ${button('reset',text('Azzera preferiti, letti e filtri','Reset favourites, read state and filters'))}
       ${button('how',t('how')+' →')}
       <small>${text('Le preferenze restano in questo browser.','Preferences stay in this browser.')}</small></div>`);
@@ -1798,9 +1852,37 @@
       $('textarea').select();
     }
   }
+  function updateMarkView() {
+    const control=$('#mark-view');
+    if(!control)return;
+    const count=batchRead?.size || 0;
+    const caption=count?text('Annulla','Undo')+' · '+count:text('Segna tutte come lette','Mark all as read');
+    if(control.textContent!==caption)control.textContent=caption;
+    control.setAttribute('aria-disabled',String(!count && !visible.some(it=>!read.has(it.id))));
+    control.dataset.tip=count?text('Annulla l’ultima lettura collettiva','Undo marking these stories read'):
+      text('Solo le notizie di questa vista, incluse le altre pagine','Only this view, including unloaded stories');
+  }
+  function markCurrentView() {
+    clearTimeout(batchTimer);
+    if(batchRead?.size) {
+      for(const id of batchRead)read.delete(id);
+      batchRead=null;
+    } else {
+      const ids=visible.filter(it=>!read.has(it.id)).map(it=>it.id);
+      if(!ids.length)return;
+      batchRead=new Set(ids);
+      for(const id of batchRead)read.add(id);
+      batchTimer=setTimeout(()=>{batchRead=null;updateMarkView()},10000);
+    }
+    store.set('lette',JSON.stringify([...read]));
+    render();
+  }
   function mark(it,on=true) {
+    // A later explicit action on an individual story takes precedence over Undo.
+    batchRead?.delete(it.id);
     if (on) read.add(it.id); else read.delete(it.id);
     store.set('lette',JSON.stringify([...read]));
+    updateMarkView();
     const row=document.getElementById('n-'+it.id);
     row?.classList.toggle('read',on);
     const btn=row && $('[data-do=read]',row);
@@ -1849,41 +1931,107 @@
     const clock=stamp.toLocaleTimeString(locale(),{hour:'2-digit',minute:'2-digit'});
     const prefix=text('Aggiornato alle ','Updated at '),caption=prefix+clock;
     const hint=text('Aggiorna notizie','Refresh news');
-    if (!live.firstElementChild) live.innerHTML=`<time datetime="${stamp.toISOString()}"><span></span><span class="time-value"></span></time>
-      <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 5v6h-6M4 19v-6h6M5 8a8 8 0 0 1 15 3M19 16a8 8 0 0 1-15-3"/></svg>`;
-    const time=live.firstElementChild;
+    if (!live.firstElementChild) live.innerHTML=`<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 5v6h-6M4 19v-6h6M5 8a8 8 0 0 1 15 3M19 16a8 8 0 0 1-15-3"/></svg>`;
+    const time=$('#edition-clock');
     if(time.dateTime!==stamp.toISOString())time.dateTime=stamp.toISOString();
     if(time.firstElementChild.textContent!==prefix)time.firstElementChild.textContent=prefix;
     if(time.lastElementChild.textContent!==clock)time.lastElementChild.textContent=clock;
     live.dataset.tip=hint;
     live.setAttribute('aria-label',caption+' · '+hint);
     live.setAttribute('aria-busy',String(checking));
-    live.setAttribute('aria-disabled',String(checking));
+    live.setAttribute('aria-disabled',String(checking || Date.now()<nextManual));
   }
-  async function refreshNews() {
+  const manualDelay=5000, autoDelay=10*60*1000;
+  let nextManual=0, lastCheck=Date.now(), noticeTimer, resultTimer;
+  const cooldownKey='reader.nextRefresh';
+  try {
+    const until=Number(sessionStorage.getItem(cooldownKey));
+    if(until>Date.now() && until<=Date.now()+manualDelay) {
+      nextManual=until;
+      setTimeout(freshness,until-Date.now()+10);
+    }
+  } catch { /* The in-memory cooldown also works without storage. */ }
+  function refreshNotice(message,persist=false) {
+    clearTimeout(noticeTimer);
+    const status=$('#refresh-status');
+    if(!status)return;
+    status.textContent=message;
+    if(!persist)noticeTimer=setTimeout(()=>{status.textContent=''},3600);
+  }
+  function parseEdition(raw) {
+    // Parse the static assignment as JSON. Never evaluate downloaded JavaScript.
+    const head=/^(?:\s*\/\/[^\n]*\n)*\s*window\.OBS_DATA\s*=\s*/.exec(raw);
+    if(!head)throw Error('format');
+    const body=raw.slice(head[0].length).trimEnd();
+    const snapshot=JSON.parse(body.endsWith(';')?body.slice(0,-1):body);
+    if(!Array.isArray(snapshot?.items)||!snapshot.items.length||
+       !Array.isArray(snapshot.sources)||!Array.isArray(snapshot.categories)||
+       !Number.isFinite(Date.parse(snapshot.generatedAt)))throw Error('format');
+    return snapshot;
+  }
+  async function refreshNews(manual=false) {
     if(checking)return;
+    const now=Date.now();
+    if(manual && now<nextManual){
+      refreshNotice(text('Attendi ','Wait ')+Math.ceil((nextManual-now)/1000)+' s');
+      return;
+    }
+    if(!manual && (document.hidden || now-lastCheck<autoDelay || geo))return;
+    if(manual){
+      nextManual=now+manualDelay;
+      try { sessionStorage.setItem(cooldownKey,String(nextManual)); } catch {}
+
+      setTimeout(freshness,manualDelay+5);
+    }
     checking=true;
+    clearTimeout(resultTimer);
+    delete $('#live').dataset.result;
+    let outcome='error';
+    lastCheck=now;
+    if(manual)refreshNotice(text('Controllo in corso…','Checking for updates…'),true);
     freshness();
+    const controller=new AbortController();
+    const stop=setTimeout(()=>controller.abort(),15000);
+    let issue=text('Connessione non disponibile','Connection unavailable');
     try {
-      const response=await fetch('data.js',{cache:'no-store'});
-      if(!response.ok)throw Error('Refresh failed');
+      const response=await fetch('data.js?refresh='+now,{cache:'no-store',signal:controller.signal});
+      if(!response.ok){
+        issue=text('Edizione non disponibile','Edition unavailable')+' (HTTP '+response.status+')';
+        throw Error('http');
+      }
       const raw=await response.text();
-      const match=raw.match(/(?:^|\n)\s*window\.OBS_DATA\s*=\s*([\s\S]+?)\s*;?\s*$/);
-      const snapshot=JSON.parse(match?.[1]);
-      if(!Array.isArray(snapshot?.items)||!snapshot.items.length||
-         !Number.isFinite(Date.parse(snapshot.generatedAt)))throw Error('Invalid snapshot');
-      if(Date.parse(snapshot.generatedAt)<Date.parse(DATA.generatedAt))return;
-      if(editionContent(snapshot)!==lastEdition)accept(snapshot);
+      issue=text('Formato dell’edizione non valido','Invalid edition format');
+      const snapshot=parseEdition(raw);
+      const delta=Date.parse(snapshot.generatedAt)-Date.parse(DATA.generatedAt);
+      if(delta<0){
+        outcome='success';
+        if(manual)refreshNotice(text('In attesa dell’edizione più recente','Waiting for the latest edition'));
+        return;
+      }
+      const changed=editionContent(snapshot)!==lastEdition;
+      issue=text('Errore di visualizzazione','Unable to display this edition');
+      if(changed)accept(snapshot);
       else {
         DATA.generatedAt=snapshot.generatedAt;
         DATA.generatedLabel=snapshot.generatedLabel;
       }
+      outcome='success';
+      if(manual || changed)refreshNotice(changed || delta>0?text('Edizione aggiornata','Edition updated'):
+        text('Già aggiornato','Already up to date'));
     } catch {
-      const status=$('#refresh-status');
-      status.textContent=text('Aggiornamento non disponibile. Riprova.','Unable to refresh. Try again.');
-      setTimeout(()=>{if(status.isConnected)status.textContent=''},4000);
-    } finally { checking=false;freshness(); }
+      if(manual)refreshNotice(controller.signal.aborted?text('Tempo di attesa scaduto','Request timed out'):issue);
+    } finally {
+      clearTimeout(stop);
+      checking=false;
+      freshness();
+      const live=$('#live');
+      live.dataset.result=outcome;
+      resultTimer=setTimeout(()=>{delete live.dataset.result},2400);
+    }
   }
+  const checkPublished=()=>refreshNews(false);
+  setInterval(checkPublished,60000);
+  document.addEventListener('visibilitychange',checkPublished);
   function accept(snapshot) {
     const opened=$$('.expanded').map(el=>el.dataset.k);
     const anchor=$$('.it').find(el=>el.getBoundingClientRect().bottom>100);
@@ -1932,7 +2080,7 @@
     btn.textContent=(open?'−':'+')+count;
   }
   const actions={
-    theme, settings, how:about, refreshNews,close:closePanel,apply:closePanel,
+    theme, settings, how:about, refreshNews:()=>refreshNews(true),close:closePanel,apply:closePanel,
     compactTimeline() {
       panel(text('Cronologia CVE','CVE timeline'),'<div class="compact-days"></div>');
       timeline.compact($('.compact-days'));
@@ -1952,6 +2100,12 @@
       if (mobile) $('#filt').focus({preventScroll:true});
     },
     lang:()=>language(text('en','it')),
+    readerWidth({btn}) {
+      const wide=$('#reader').classList.toggle('wide');
+      btn.setAttribute('aria-pressed',String(wide));
+      btn.setAttribute('aria-label',widthLabel(wide));
+      btn.dataset.tip=widthLabel(wide);
+    },
     more() { removeHistoryResult(); const start=limit;limit+=PAGE;append(start); },
     view:({key})=>view(key),
     facet({key,value,btn,el}) {
@@ -2055,6 +2209,7 @@
     egg:({btn})=>egg(btn),
     saveFilters() { store.set('miei',filterString());closePanel();toast(text('Filtri salvati','Filters saved')); },
     deleteFilters() { store.set('miei',null);closePanel();change({mine:null}); },
+    readView:markCurrentView,
     seen() {
       DATA.items.forEach(it=>read.add(it.id));
       since=0;
@@ -2064,6 +2219,7 @@
     },
     reset() {
       if (!confirm(text('Azzera preferiti, letti e filtri di questa edizione?','Reset favourites, read state and filters for this edition?'))) return;
+      clearTimeout(batchTimer);batchRead=null;
       prefs.clear();read.clear();since=0;
       historySaves.clear();store.set('past-saves',null);
       for (const k of ['miei','filtri','pref','lette','ultimaVisita']) store.set(k,null);
@@ -2081,9 +2237,10 @@
       const it=byId.get(el.dataset.k);
       if (link.matches('.mz-link')) copy(it.title+'\n'+it.url);
       mark(it);
+      return;
     }
     if (btn) {
-      if(btn.classList.contains('title-detail') && !getSelection().isCollapsed)return;
+      if(e.detail && btn.classList.contains('title-detail') && !getSelection().isCollapsed)return;
       const {do:cmd,key,value}=btn.dataset;
       actions[cmd]({btn,key,value,el,it:byId.get(el?.dataset.k||key)});
     } else if (el && !e.target.closest('button,a,summary,.inside,.story-head,.story-prompt,.reported-poc') && getSelection().isCollapsed) actions.expand({el});

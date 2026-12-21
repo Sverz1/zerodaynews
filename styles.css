@@ -80,6 +80,22 @@ svg,img,use { pointer-events:none }
 .sr { position:absolute; width:1px; height:1px; clip-path:inset(50%); overflow:hidden; white-space:nowrap }
 small { color:var(--meta); font-size:.8125rem; display:block }
 #reader { margin:auto; width:min(1590px,100%); padding-inline:var(--edge) }
+#reader-width { display:none }
+@media (min-width:1680px) {
+  :root:not(.large-type) #reader-width { display:inline-flex; inline-size:44px; block-size:44px }
+  #reader-width .ic { width:21px; height:21px }
+  #reader-width[aria-pressed=true] .ic:first-child, #reader-width[aria-pressed=false] .ic:last-child { display:none }
+  #reader-width[aria-pressed=true] { color:var(--low) }
+  /* Equal space on either side keeps the text centered, independently of
+     timeline and filter widths. Only an explicit user choice widens the grid. */
+  :root:not(.large-type) #reader.wide {
+    --edge:40px; --left:clamp(258px,10vw,300px); --right:clamp(304px,12vw,356px);
+    --space:clamp(142px,6.6vw,205px); --air:calc(var(--left) + var(--space) - var(--right));
+    --reading:clamp(744px,30vw,784px);
+    width:min(100%,calc(2 * (var(--edge) + var(--left) + var(--space)) + var(--reading)));
+  }
+  #reader.wide #list > :is(.it,.day-divider) { max-inline-size:var(--reading,704px) }
+}
 .columns { display:grid; grid-template-columns:var(--left) var(--space) minmax(0,1fr) var(--air) var(--right) }
 .columns>* { min-width:0 }
 .top { position:sticky; top:0; z-index:6; min-height:var(--header-size); align-items:center; background:var(--bg) }
@@ -122,7 +138,11 @@ kbd { font:inherit }
 #theme .ic { width:26px; height:26px; stroke-width:1.2 }
 [data-theme=light] #theme .ic:first-child,:root:not([data-theme=light]) #theme .ic:last-child,#filt,.small-cal,#dock .apply { display:none }
 .layout { align-items:start; padding-top:12px }
-#feed { grid-column:3 }
+#feed { grid-column:3; isolation:isolate }
+/* Extend the sticky header's hit shield over the inset used by saved stories. */
+:root:not(.large-type) .top::before {
+  content:""; position:absolute; inset:0 calc(-1 * var(--edge)); z-index:-1; background:var(--bg);
+}
 #dock,#timeline { position:sticky; top:calc(var(--header-size) + 12px); height:calc(100dvh - var(--header-size) - 60px) }
 #aside { display:flex; flex-direction:column; color:var(--body); height:100%; font-size:.9375rem; margin-inline:-12px }
 .scroll,.content { overflow:auto; overscroll-behavior:contain; scrollbar-width:thin; scrollbar-color:var(--border) transparent; min-height:0 }
@@ -178,6 +198,14 @@ kbd { font:inherit }
 @container quick-filters (min-width:17rem) {
   #aside .quick .quick-options { grid-template-columns:repeat(4,minmax(max-content,1fr)) }
 }
+#aside .quick-options .cve-filter {
+  position:relative; border-color:transparent; background:transparent; min-height:44px;
+}
+#aside .quick-options .cve-filter .ic { width:43px; height:14px; fill:var(--heart); stroke:none }
+#aside .quick-options .cve-filter[aria-pressed=true]::after {
+  content:""; position:absolute; bottom:7px; width:12px; height:2px; border-radius:2px; background:var(--heart);
+}
+#aside .quick-options .cve-filter:focus-visible { outline-offset:-2px }
 #aside .quick-options > button { white-space:nowrap; overflow-wrap:normal; padding-inline:5px }
 #aside .quick-options > button:is([data-key="scartate"],[data-key="breaking"]) { white-space:nowrap; overflow-wrap:normal; padding-inline:6px }
 #aside .quick-options > .mockup-control:disabled {
@@ -285,6 +313,10 @@ summary { display:flex; align-items:center; gap:8px; list-style:none; color:var(
 #aside .scroll button.facet-more:focus-visible { color:var(--ink); background:var(--hover) }
 @media (hover:hover) { #aside .scroll button.facet-more:hover { color:var(--ink); background:var(--hover) } }
 #aside .scroll button.facet-more:focus-visible, .story-source:focus-visible { outline:2px solid var(--low); outline-offset:-2px }
+#reader .it .story-tools .actions .no-source > .ic {
+  outline:1px dashed color-mix(in srgb,currentColor 58%,transparent);
+  outline-offset:3px; border-radius:4px;
+}
 #reader .it .story-tools .actions .no-source { color:var(--meta); cursor:default; white-space:normal }
 summary::-webkit-details-marker { display:none }
 summary .ic { transform:rotate(-90deg); transition:transform .18s }
@@ -347,7 +379,7 @@ option { background:var(--bg) }
 .byline:has(>.cve-summary) { display:grid; grid-template-columns:minmax(0,1fr) max-content; column-gap:12px; row-gap:0 }
 .codes.cve-summary { display:contents }
 .cve-head { grid-area:1/1; display:flex; flex-wrap:wrap; align-items:baseline; gap:0 6px; min-inline-size:0 }
-.cve-primary { display:inline-flex; align-items:baseline; gap:2px; min-inline-size:0; max-inline-size:100% }
+.cve-primary { display:inline-flex; align-items:center; gap:2px; min-inline-size:0; max-inline-size:100% }
 .cve-summary .risk { position:relative; flex:0 1 auto; min-inline-size:0; max-inline-size:100%; flex-wrap:nowrap; white-space:nowrap }
 .cve-summary .risk .cve-code { display:inline-flex; align-items:center; justify-content:center; min-inline-size:0 }
 .cve-summary .cve-more { flex:none; display:inline-flex; align-items:center; justify-content:center;
@@ -383,6 +415,21 @@ option { background:var(--bg) }
 .sev-medium { --sev:var(--medium) }
 .sev-low { --sev:var(--low) }
 .sev-unknown { --sev:var(--meta) }
+.codes .sev-unknown { --sev:#e2cd93 }
+[data-theme=light] .codes .sev-unknown { --sev:#765718 }
+.codes .risk.sev-unknown {
+  flex-wrap:wrap; white-space:normal; row-gap:2px; min-inline-size:0;
+}
+.codes .risk .cve-code { flex:none; white-space:nowrap }
+.codes .no-rating,.codes .upcoming { color:var(--sev); font:500 .75rem/1.35 Inter,system-ui,sans-serif }
+.codes .upcoming {
+  border:1px solid color-mix(in srgb,currentColor 45%,transparent); border-radius:5px;
+  padding:2px 6px; cursor:help; color:#e2cd93;
+}
+[data-theme=light] .codes .upcoming { color:#765718 }
+@media (max-width:650px) {
+  .codes .risk .cve-code { font-size:.875rem }
+}
 .cve-code { color:var(--sev); font:500 1rem/1.4 var(--mono); word-break:keep-all }
 .compare { font-size:.96rem; min-height:30px }
 .compare .ic { width:17px }
@@ -483,6 +530,28 @@ option { background:var(--bg) }
     #reader .it .story-tools .actions .story-action { --story-action-compact:1; inline-size:44px; padding-inline:0 }
     .actions .story-action .action-label { position:absolute; width:1px; height:1px; clip-path:inset(50%); overflow:hidden; white-space:nowrap }
   }
+}
+/* The last three actions always occupy the same slots. Extra actions
+   use a preceding row when labels are visible on touch or narrow devices. */
+@media (hover:none), (any-pointer:coarse), (max-width:980px) {
+  #list .it .story-head .story-tools { flex:1 0 100%; max-inline-size:100% }
+  #list .it .story-tools .actions {
+    display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:0 3px;
+    max-inline-size:28rem; margin-inline-start:auto; justify-items:center;
+  }
+  #reader #list .it .story-tools .actions .story-action {
+    display:flex; flex-direction:column; gap:4px; padding:6px 1px 3px; justify-content:flex-start;
+    width:100%; height:100%; white-space:normal; text-align:center;
+  }
+  #reader #list .it .story-tools .actions .story-action .action-label {
+    position:static; width:auto; height:auto; clip-path:none; overflow:visible;
+    width:100%; font-size:.75rem; line-height:1.2; white-space:normal; overflow-wrap:anywhere; text-wrap:balance;
+  }
+  #reader #list .it .story-tools .actions [data-do=share] { grid-column:1 }
+  #reader #list .it .story-tools .actions :is([data-do=share],[data-do=read],.story-source) {
+    min-block-size:calc(32px + 1.8rem);
+  }
+  #reader #list .it .story-tools .actions .no-source { align-self:stretch }
 }
 /* Keep the featured advisory's response tasks readable, even when details are closed. */
 #reader .it .story-tools .featured-prompt-actions .featured-prompt-action {
@@ -818,7 +887,7 @@ textarea { min-height:28dvh }
 @media (prefers-reduced-motion: reduce) {
   .it,#aside { --quiet-control-motion:0s }
 }
-.it .codes :is(button.cve-code[data-do="cve"],a.cve-code[data-official-nvd]) {
+.it .codes :is(button.cve-code[data-do="cve"],a.cve-code[data-official-record]) {
   --quiet-control-color:var(--sev,var(--meta));
   --quiet-control-size:.925rem;
 }
@@ -827,7 +896,7 @@ textarea { min-height:28dvh }
   .it .actions > button[data-do="read"] + a.ext,
   .it .actions > button:is([data-do="fix"],[data-do="defense"]),
   .it .when > button.toggle[data-do="expand"],
-  .it .codes :is(button.cve-code[data-do="cve"],a.cve-code[data-official-nvd]),
+  .it .codes :is(button.cve-code[data-do="cve"],a.cve-code[data-official-record]),
   .it .inside .remedy > a.official,
   #aside .quick button[data-do="toggle"]:is([data-key="poc"],[data-key="exploit"],[data-key="scartate"],[data-key="breaking"])
 ) {
@@ -856,7 +925,7 @@ textarea { min-height:28dvh }
   .it .actions > button[data-do="read"] + a.ext,
   .it .actions > button:is([data-do="fix"],[data-do="defense"]),
   .it .when > button.toggle[data-do="expand"],
-  .it .codes :is(button.cve-code[data-do="cve"],a.cve-code[data-official-nvd]),
+  .it .codes :is(button.cve-code[data-do="cve"],a.cve-code[data-official-record]),
   .it .inside .remedy > a.official,
   #aside .quick button[data-do="toggle"]:is([data-key="poc"],[data-key="exploit"],[data-key="scartate"],[data-key="breaking"])
 ):hover {
@@ -870,7 +939,7 @@ textarea { min-height:28dvh }
   .it .actions > button[data-do="read"] + a.ext,
   .it .actions > button:is([data-do="fix"],[data-do="defense"]),
   .it .when > button.toggle[data-do="expand"],
-  .it .codes :is(button.cve-code[data-do="cve"],a.cve-code[data-official-nvd]),
+  .it .codes :is(button.cve-code[data-do="cve"],a.cve-code[data-official-record]),
   .it .inside .remedy > a.official,
   #aside .quick button[data-do="toggle"]:is([data-key="poc"],[data-key="exploit"],[data-key="scartate"],[data-key="breaking"])
 ):focus-visible {
@@ -886,9 +955,9 @@ textarea { min-height:28dvh }
   color:var(--ink);
   text-decoration-line:underline;
 }
-#reader .it .byline .codes :is(button.cve-code[data-do="cve"],a.cve-code[data-official-nvd]) { padding-inline:6px }
+#reader .it .byline .codes :is(button.cve-code[data-do="cve"],a.cve-code[data-official-record]) { padding-inline:6px }
 @media (max-width:360px) {
-  #reader .it .byline .codes :is(button.cve-code[data-do="cve"],a.cve-code[data-official-nvd]) { padding-inline:4px }
+  #reader .it .byline .codes :is(button.cve-code[data-do="cve"],a.cve-code[data-official-record]) { padding-inline:4px }
 }
 .it .when > button.toggle[data-do="expand"] {
   display:inline-grid; place-items:center start; min-inline-size:44px; min-block-size:44px;
@@ -1289,7 +1358,7 @@ textarea { min-height:28dvh }
   inset-block-start:auto;
 }
 /* Align the NVD disclosure text with the publisher mark and discussion icon. */
-#list .it .byline .codes :is(.risk > a.cve-code[data-official-nvd], .risk > button.cve-code[data-do="cve"]) {
+#list .it .byline .codes :is(.risk > a.cve-code[data-official-record], .risk > button.cve-code[data-do="cve"]) {
   display:inline-flex; align-items:center; justify-content:center;
 }
 #list .it .byline .codes .risk { align-items:center }
@@ -1387,6 +1456,13 @@ textarea { min-height:28dvh }
   padding:0 6px; border:0; border-radius:0; background:none; color:var(--meta);
   font-size:.8rem; font-weight:550; white-space:nowrap; }
 .order-mode > .ic { inline-size:14px; block-size:14px }
+@media (max-width:409px) {
+  .order-modes { width:100%; justify-content:space-between; gap:0 }
+  .order-mode { gap:3px; padding-inline:2px; white-space:normal; font-size:.75rem; line-height:1.2; text-align:start }
+  .order-mode[aria-pressed=true]::after { margin-inline-start:-4px }
+  .order-mode > span { max-inline-size:6.25em }
+}
+@media (max-width:365px) { .order-mode > span { max-inline-size:5.5em } }
 .order-mode { position:relative }
 .order-mode:enabled:is(:hover,:active,:focus-visible) { color:var(--meta); background:none }
 .order-mode:is(:hover,:focus-visible) > .ic { color:var(--ink) }
@@ -1538,11 +1614,22 @@ textarea { min-height:28dvh }
 .search-stack { display:grid; flex:1; min-inline-size:0; grid-template-columns:minmax(0,1fr) }
 .search-stack > .search { width:100% }
 .find-controls > button { min-width:44px; min-height:44px }
-#live {
-  justify-self:center; font-size:.78rem; min-height:32px; font-variant-numeric:tabular-nums;
-  color:var(--meta); white-space:nowrap; border:0; background:transparent; padding:0 6px;
+.edition-stamp {
+  display:flex; align-items:center; justify-self:center; font-size:.78rem;
+  color:var(--meta); white-space:nowrap; font-variant-numeric:tabular-nums;
 }
-#live:is(:hover,:focus-visible) { color:var(--ink); text-decoration:underline; text-underline-offset:3px; background:transparent }
+#reader .edition-stamp #live {
+  color:var(--meta); border:0; background:transparent; min-width:32px;
+  min-height:32px; padding:0; margin:0; text-decoration:none;
+}
+#reader .edition-stamp #live:is(:hover,:focus-visible):not([aria-disabled=true]) { color:var(--ink) }
+#reader .edition-stamp #live[aria-busy=true] { color:var(--low) }
+#reader .edition-stamp #live[data-result=success] { color:var(--state-read) }
+#reader .edition-stamp #live[data-result=error] { color:var(--heart) }
+#reader .edition-stamp #live[aria-disabled=true] { cursor:default }
+@media (pointer:coarse),(max-width:920px) {
+  #reader .edition-stamp #live { min-height:44px; min-width:44px }
+}
 /* Reserve the strip at all times. Only its contents animate. */
 #active-filters[aria-hidden="true"] { visibility:hidden }
 @media (prefers-reduced-motion:no-preference) {
@@ -1556,9 +1643,7 @@ textarea { min-height:28dvh }
 }
 @media (max-width:920px) {
   :root { --header-size:calc(154px + var(--filter-slot)) }
-  #live { min-height:44px }
 }
-@media (pointer:coarse) { #live { min-height:44px } }
 @media (forced-colors:active) {
   #aside .mode-views button[aria-pressed=true] { outline:2px solid Highlight; outline-offset:-4px }
 }
@@ -1604,6 +1689,11 @@ textarea { min-height:28dvh }
   position:absolute; inset-block:6px; inset-inline-end:-44px; inline-size:44px;
   min-block-size:44px; padding:0 6px 0 0; z-index:1; color:var(--heart);
   background:none; border-radius:4px; outline-offset:-2px; gap:0;
+}
+/* The first three tracks hold actions, heading and summary. The expanded
+   story and its independent related-story buttons start below that area. */
+#list > .it:has(> .story-clock):not(.history-story) > .edge-like {
+  grid-row:1 / 4; inset-block:0;
 }
 .edge-like::after {
   content:""; position:absolute; inset-inline-end:4px; inset-block:6px;
@@ -1685,12 +1775,25 @@ textarea { min-height:28dvh }
 
 #live .ic { width:14px; height:14px; stroke-width:1.75 }
 #live:focus-visible { outline:2px solid var(--low); outline-offset:-2px }
-#refresh-status { text-align:center; font-size:.78rem; color:var(--meta) }
-#refresh-status:empty { display:none }
 @keyframes news-refresh { to { transform:rotate(360deg) } }
 @media (prefers-reduced-motion:no-preference) {
   #live[aria-busy=true] .ic { animation:news-refresh .7s linear infinite }
 }
+
+#aside .mode-state button { color:var(--body); text-decoration:none }
+#aside .mode-state button > .ic { color:var(--meta); fill:none }
+#aside .mode-state button[aria-pressed=true] > .ic {
+  fill:currentColor; color:var(--state-read); --read-cut:var(--bg);
+}
+#aside .mode-state [data-key=unread][aria-pressed=true] > .ic { color:var(--state-new) }
+#aside #mark-view {
+  width:100%; min-height:36px; border:0; background:none; padding:0 2px;
+  font:500 .78rem/1.3 var(--side-font,system-ui,sans-serif); color:var(--body);
+}
+#aside #mark-view[aria-disabled=true] { color:var(--meta); cursor:default }
+#aside #mark-view:not([aria-disabled=true]):is(:hover,:focus-visible) { color:var(--ink); text-decoration:underline }
+#aside #mark-view:focus-visible { outline-offset:-2px }
+@media (pointer:coarse) { #aside #mark-view { min-height:44px } }
 
 /* Reading filters. The PoC state changes only the glyph. */
 #aside .quick .quick-options > button[data-key="poc"] {
@@ -1730,7 +1833,8 @@ textarea { min-height:28dvh }
 .pubmark[data-publisher="watchtowr"]{--optical:89%}
 .pubmark[data-publisher="offsec"]{--pad:#101a2d}
 .ttl .title-detail{display:inline;padding:0;min-height:0;border:0;background:transparent;color:inherit;letter-spacing:inherit;text-align:start;font:inherit;user-select:text;cursor:pointer}
-.ttl .title-detail:is(:hover,:focus-visible),.related-title:hover{text-decoration:underline;text-underline-offset:.2em;background:none}
+.ttl .title-detail:is(:hover,:focus-visible){color:var(--low);background:none}
+.related-title:hover{text-decoration:underline;text-underline-offset:.2em;background:none}
 #list .it>.copy>.group-link{grid-column:2;min-width:0}
 .group-link,.main-label,.company{display:inline-flex;align-items:center;gap:5px;font:500 .79rem/1.35 Inter,system-ui,sans-serif}
 .group-link{justify-self:start;color:var(--low);background:none;min-height:32px;padding:0}
@@ -1740,7 +1844,10 @@ textarea { min-height:28dvh }
 .related ul{list-style:none;padding:0;margin:0 0 12px}.related li{display:grid;grid-template-columns:48px minmax(0,1fr) 44px;gap:8px;align-items:start;border-bottom:1px solid var(--line);font-size:.875rem;line-height:1.42;padding:8px 0}
 .related li time,.related li small{font-size:.76rem;color:var(--meta)}.related-save{color:var(--heart);min-height:44px;width:44px}
 .related-save[aria-pressed=true] .ic{fill:currentColor}
+.ttl:has(> .company) { display:flex; align-items:flex-start }
+.ttl:has(> .company) > .title-detail { min-inline-size:0; overflow-wrap:anywhere; }
 .ttl .company {
+  flex:none; margin-block-start:3px;
   vertical-align:middle; inline-size:20px; block-size:20px; margin-inline-end:7px; font-size:0;
 }
 .company img{width:20px;height:20px;flex:none;object-fit:contain;background:#fff;border-radius:4px}
@@ -1754,7 +1861,7 @@ textarea { min-height:28dvh }
 #active-filters [data-key=poc] .ic {
   width:16px; height:16px; overflow:visible; flex:none; transform:none; fill:currentColor; stroke:none;
 }
-#live .time-value{font-family:var(--mono);font-variant-numeric:tabular-nums;white-space:pre}
+#edition-clock .time-value{font-family:var(--mono);font-variant-numeric:tabular-nums;white-space:pre}
 
 
 /* Real public PoC links, local archive copies and capture dates. */

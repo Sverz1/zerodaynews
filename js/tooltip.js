@@ -18,6 +18,8 @@
     if (!owner || tip.hidden) return;
     const anchor = owner.matches('.urgency') ? owner.firstElementChild : owner;
     const box = anchor.getBoundingClientRect();
+    const anchored=tip.classList.contains('story-action-peek') && owner.matches('[data-do=share],[data-do=read]');
+    tip.style.width=anchored?'8.25rem':'';
     const { width, height } = tip.getBoundingClientRect();
     const edge = 8, gap = 9;
     const right = document.documentElement.clientWidth - edge;
@@ -30,7 +32,7 @@
     const actionGroup=owner.closest('.actions');
     const group = actionGroup?.getBoundingClientRect() || box;
     if (tip.classList.contains('story-action-peek')) {
-      const minLeft=Math.max(edge,group.left), maxRight=Math.min(right,group.right);
+      const minLeft=Math.max(edge,anchored?owner.closest(".story-head").getBoundingClientRect().left:group.left), maxRight=Math.min(right,group.right);
       const captionHeight=tip.offsetHeight;
       let top=group.top-captionHeight-1;
       const laneTop=owner.closest('.story-tools').getBoundingClientRect().top;
@@ -41,7 +43,7 @@
         const reserved=heading?.children.length ? [...heading.children].reduce((end,el)=>el.classList.contains('featured-advisory-rail')?end:Math.max(end,el.getBoundingClientRect().right),head.getBoundingClientRect().left) : head.getBoundingClientRect().left;
         const first=actionGroup?.firstElementChild?.getBoundingClientRect() || box;
         const gapLeft=Math.max(edge,reserved+8), gapRight=Math.min(right,first.left-8);
-        if (gapRight-gapLeft>=width && width>=44 && first.top>=edge && first.bottom<=bottom) {
+        if (!anchored && gapRight-gapLeft>=width && width>=44 && first.top>=edge && first.bottom<=bottom) {
           tip.style.top=Math.round(first.top+(first.height-captionHeight)/2)+'px';
           tip.style.left=Math.round(gapRight-width)+'px';
           tip.style.setProperty('--peek-anchor','50%');
