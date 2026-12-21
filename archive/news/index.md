@@ -1,9 +1,9 @@
 # 0DayNews · Archivio notizie indicizzato
 
 - Snapshot: 2026-12-21T17:20:53.643436Z
-- Notizie: 1421 · selezionate: 1354 · scartate: 67
-- Notizie con PoC: 74 · link PoC archiviati: 3522
-- PoC locali: 835
+- Notizie: 1421 · selezionate: 1353 · scartate: 68
+- Notizie con PoC: 112 · link PoC archiviati: 3850
+- PoC locali: 988
 
 ## Giorni
 
@@ -78,7 +78,7 @@
 - **network** — 130 notizie
 - **ot** — 46 notizie
 - **policy** — 108 notizie
-- **redteam** — 395 notizie
+- **redteam** — 429 notizie
 - **ricerca** — 199 notizie
 - **supply** — 45 notizie
 - **threatintel** — 5 notizie
@@ -977,7 +977,7 @@
 | [2026-12-14](2026-12-14.md) | Scartata | altro | theregister | Australian supermarket Woolworths using ‘manual procedures’ to get food into stores after cyberattacks |
 | [2026-12-14](2026-12-14.md) | Selezionata | malware | bleeping_gnews | Akira ransomware disrupted in global takedown of 300 servers, domains |
 | [2026-12-14](2026-12-14.md) | Selezionata | malware | microsoft_security | Agentic offensive framework used in software supply chain attack affecting hundreds |
-| [2026-12-14](2026-12-14.md) | Selezionata | malware | malwarebytes | A week in security (December 7 - December 13) |
+| [2026-12-14](2026-12-14.md) | Scartata | malware | malwarebytes | A week in security (December 7 - December 13) |
 | [2026-12-14](2026-12-14.md) | Selezionata | policy | wired | A Child Safety Bill Would Make Using Encryption a Liability for Companies |
 | [2026-12-14](2026-12-14.md) | Selezionata | malware | checkpoint | 14th December - Threat Intelligence Report |
 | [2026-12-14](2026-12-14.md) | Selezionata | malware | theregister | 'Without them, Predator was useless': Researchers finger US vendor as spyware strain's 0-day source |

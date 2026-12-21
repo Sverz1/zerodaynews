@@ -905,7 +905,7 @@ def load_poc_archive():
 
 def verify_items(items, cves, skip_poc):
     # Le schede KEV sono avvisi per remediation, non input alla ricerca PoC.
-    news_cves = {cve for it in items if it.get("source") != "kev" for cve in it.get("cve", [])}
+    news_cves = {cve for it in items for cve in it.get("cve", [])}
     repos = {} if skip_poc or not news_cves else fetch_poc_map(sorted(news_cves))
     archive = load_poc_archive()
     archived_by_cve = {}
@@ -952,7 +952,7 @@ def verify_items(items, cves, skip_poc):
                     cves.append(cve)
                 return
             candidates[url] = ([cve], repo)
-        for cve in (ids if it.get("source") != "kev" else []):
+        for cve in ids:
             for repo in repos.get(cve, []):
                 if repo["url"] in valid and link_key(repo["url"]) not in seen:
                     entry = archive.get(repo["url"]) or {}
@@ -999,7 +999,7 @@ def verify_items(items, cves, skip_poc):
                 it["poc"]["captured_time"] = repo.get("captured_time") or ""
             for _, r in ordered:
                 seen.add(link_key(r["url"]))
-        elif ids and not skip_poc and it.get("source") != "kev":
+        elif ids and not skip_poc:
             it["poc"] = {"available": False}
             it["pocs"] = []
         # Un link per CVE e tipo, dando precedenza ai riferimenti CNA rispetto alle refs generiche.
