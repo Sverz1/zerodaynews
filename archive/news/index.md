@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-21T16:31:18.700266Z
-- Notizie: 1416 · selezionate: 1388 · scartate: 28
+- Snapshot: 2026-12-21T16:40:49.342956Z
+- Notizie: 1417 · selezionate: 1389 · scartate: 28
 - Notizie con PoC: 74 · link PoC archiviati: 3522
 - PoC locali: 835
 
 ## Giorni
 
-- [2026-12-21](2026-12-21.md) — 81 notizie
+- [2026-12-21](2026-12-21.md) — 82 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
 - [2026-12-18](2026-12-18.md) — 123 notizie
@@ -72,7 +72,7 @@
 - **cloud** — 144 notizie
 - **crypto** — 75 notizie
 - **difesa** — 274 notizie
-- **identita** — 95 notizie
+- **identita** — 96 notizie
 - **malware** — 492 notizie
 - **mobile** — 55 notizie
 - **network** — 130 notizie
@@ -114,7 +114,7 @@
 - **jfrog** — 10 notizie
 - **kev** — 75 notizie
 - **krebsonsecurity** — 10 notizie
-- **malwarebytes** — 22 notizie
+- **malwarebytes** — 23 notizie
 - **metasploit** — 8 notizie
 - **metasploit_blog** — 3 notizie
 - **microsoft_security** — 12 notizie
@@ -404,6 +404,7 @@
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | hackread | Google Search Now Requires Sign-In To View Page 4 On Desktop, Even In Incognito |
 | [2026-12-21](2026-12-21.md) | Selezionata | cloud | helpnet | GitHub AI Scan now flags weak cryptography by default |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | cybersecurity360 | False app di Meta Muse nell’App Store: a rischio gli account Facebook |
+| [2026-12-21](2026-12-21.md) | Selezionata | identita | malwarebytes | Fake Muse apps stole Facebook accounts, even with 2FA switched on |
 | [2026-12-21](2026-12-21.md) | Selezionata | vulnerabilita | infosecuritymag | Fake IT Support Call Precedes Mass SharePoint Download |
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | securityaffairs | Fake Christmas invitations used to install remote control software ScreenConnect |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | thn | FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist |
