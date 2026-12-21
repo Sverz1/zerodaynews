@@ -621,18 +621,38 @@ option { background:var(--bg) }
 }
 :root[data-theme=light] .mz-link { --mz-shadow:var(--mz-ink); --mz-depth:4px }
 
-/* Square four-pixel frame. Side blocks stay on the grid as the caption unfolds. */
+/* Square ink frame. Two offset rows of gold pixels repeat at 1:1 as MZ opens. */
 .mz-link .mz-rim {
   position:absolute; inset:2px; pointer-events:none; box-sizing:border-box;
   border:4px solid #000; border-radius:0;
-  --ink-block:linear-gradient(#000 0 0);
+}
+.mz-link .mz-rim::before,.mz-link .mz-rim::after {
+  --mz-stud:linear-gradient(#ffdf79 0 0);
+  --mz-lit:repeating-linear-gradient(var(--mz-axis),transparent 0 1px,#fff0a0 1px 3px,transparent 3px 6px);
+  --mz-shade:repeating-linear-gradient(var(--mz-axis),transparent 0 3px,#ed963b 3px 5px,transparent 5px 6px);
+}
+.mz-link .mz-rim::before {
+  content:""; position:absolute; inset:-3px;
+  --mz-axis:to right;
+  --mz-run:calc(100% - 6px);
   background:
-    var(--ink-block) left 2px top / 6px 1px,
-    var(--ink-block) right 1px top / 4px 1px,
-    var(--ink-block) right top 3px / 1px 7px,
-    var(--ink-block) left 1px bottom / 2px 1px,
-    var(--ink-block) right 1px bottom / 3px 1px,
-    var(--ink-block) left bottom 2px / 1px 6px;
+    var(--mz-stud) left top / 2px 2px, var(--mz-stud) right top / 2px 2px,
+    var(--mz-stud) left bottom / 2px 2px, var(--mz-stud) right bottom / 2px 2px,
+    var(--mz-lit) center top / var(--mz-run) 1px,
+    var(--mz-shade) center top 1px / var(--mz-run) 1px,
+    var(--mz-lit) center bottom 1px / var(--mz-run) 1px,
+    var(--mz-shade) center bottom / var(--mz-run) 1px;
+  background-repeat:no-repeat;
+}
+@supports (width:round(down,10px,6px)) {
+  .mz-link .mz-rim::before { --mz-run:round(down,calc(100% - 6px),6px) }
+}
+.mz-link .mz-rim::after {
+  content:""; position:absolute; inset:0 -3px;
+  --mz-axis:to bottom;
+  background:
+    var(--mz-lit) left center / 1px 18px, var(--mz-shade) left 1px center / 1px 18px,
+    var(--mz-lit) right 1px center / 1px 18px, var(--mz-shade) right center / 1px 18px;
   background-repeat:no-repeat;
 }
 
