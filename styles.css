@@ -601,44 +601,38 @@ option { background:var(--bg) }
 .hot-action { display:none }
 /* Keep the right-hand slot fixed; the logo travels with the leading edge. */
 .mz-slot { display:flex; justify-content:flex-end; width:9.2rem; max-width:100% }
-/* Macchina Zero. Square gold key, ink shadow, retracting pixel boots. */
+/* Macchina Zero. Original 9-row bitmap capitals, one grid unit per CSS pixel at 12px. */
+@font-face {
+  font-family:"MZ Raster"; font-style:normal; font-weight:400; font-display:swap;
+  src:url("data:font/woff2;base64,d09GMgABAAAAAAOoAAoAAAAACnAAAANdAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAABmAAaAqMFIhXATYCJANMCygABCAFgiAHgVgb3AdIrgZstwuDWBRCxGK0SlmggGu5cW8+//nD3zn3vvnHWkItgTUWBp5wlnBCBRJ3uKZXcN1YTe1l4UrkxpwfYG6Muj5xcyLxOecTHj5v728tSeSfTyzOOx9ZnYcZdB5hYhXAf+P4ApfLWtxd///XWh17u4tYiOJ1Q0Esxj/j9+95qGnDW8UTVTsp0gqlJlTUOUUjdlp2kb/d+43Q8hVaY5wrkzqrwMqeg/ob8Oj0Ar6jZ+2BHgAgAAWUpNAjLW0eudufkQL0oVmL1u06+IMeNGnBqm37f/5fv4Qcw4VAvahOog8Bb2SpRgv/5XuRF1iWSgqcSBiOJxSMGX1jGtuy+TySWK5JOXKO3jILD7pWH9V7easxwUe08lCf+ZS4TM9r0SX71jT2BYves2y+WCQ0yq6L5XQBSxwLdpHumcQzvznxCk6XFUuatDweMK9x9G5+ppcf28vzTq/+hR+RFivqxHn9rDQ7GUuWAWtWH7e0oU2atLFgR7n5WH2KpFhlzd+vabHM14/vyt/FUW1Js0wQNP/e1JGEpCQFEo6ZnUfGgve8agpsGXLEJNStgCFLRkilRQFqweFamNceaRpL3eq8SSMFo2Xg4BQxzYZoBBqfNvvp2pAK5kEnkREsxyzMjn0xAnBJJyFo1jW2PT7EpVezMtb9BRc4QA6mvvd0m2X6t/HOlCX8zOlMEGkSy9PfIyHLv0tEyd1yxpjZmDrCIV46K4XZbr9Nu7rIAlAcjZm731p4sCusWnvamUTz7rNs2RuLFt4bUAITQ7GaHI07I0KKNCBIH/agUho1PBxxLfmoL4ih3ec6AbhzPFqAQSmJWuxve+8mfK9n/08Hp/6Cmk+An7WzHDg74Z97l5KU/sbYCvvRF4T3wmIENOUCeZw2z/k0PrNP2Pmq6WQRymy6+7w7Uz7qMUkRvNnCi9kqKXfS6GCjqPmAE0ykcErZWVBitsiYy1YVaycNYUn0hpPztx1EW+fvH5dv/8sTQUaxsVj9SW6plioRzv5LsOpAZMu5dx8uvdly6dqnh72jKVocL6ra84jA/LeePYnaSir63cdrJL1/ughYqDS0dPQMjEwwyRTTzDDLHIc5wlH/eXlbqTSqTqpRnRrUpA51aYZmjbmkZp0a1KSuMZlUq9K0rAAA") format("woff2");
+}
 .mz-link {
-  --mz-key:#ffdc76; --mz-ink:#1f1b48; --mz-shadow:#0e0c29; --mz-edge:#ffc058;
+  --mz-key:#ffdc76; --mz-ink:#1f1b48; --mz-edge:#ffc058; --mz-shadow:#8179b5; --mz-depth:5px;
   position:relative; display:inline-flex; align-items:center; box-sizing:border-box;
   color:var(--mz-ink); background:var(--mz-key);
   border:0; border-radius:0; padding:0 7px; height:32px; max-width:100%;
-  box-shadow:inset 0 0 0 2px var(--mz-key),
-    inset 0 4px #fff3bb,inset 0 -5px var(--mz-edge),2px 2px 0 var(--mz-shadow);
-  font:600 .75rem/1.3 ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace;
-  text-decoration:none !important;
-}
-/* MZ · square keycap, stepped gold sidewall and hard ink shadow. */
-.mz-link {
-  --mz-shadow:#8179b5; --mz-depth:5px;
-  background-image:linear-gradient(#fff9d8 0 0),linear-gradient(#fff9d8 0 0);
-  background-position:4px 4px,4px 5px;
-  background-size:3px 1px,1px 1px;
-  background-repeat:no-repeat;
   box-shadow:
     inset 0 0 0 2px var(--mz-key),
     inset 4px 4px #fff3bb,inset -4px -5px var(--mz-edge),
     1px 1px #eba343,2px 2px #cf7936,3px 3px #a95b37,
     var(--mz-depth) var(--mz-depth) var(--mz-shadow);
+  font:400 12px/14px "MZ Raster",ui-monospace,monospace;
+  text-transform:uppercase; font-synthesis:none; letter-spacing:0; text-decoration:none !important;
 }
 :root[data-theme=light] .mz-link { --mz-shadow:var(--mz-ink); --mz-depth:4px }
 
-/* Square corners with one-pixel ink blocks along the inside edges only. */
+/* Square four-pixel frame. Side blocks stay on the grid as the caption unfolds. */
 .mz-link .mz-rim {
   position:absolute; inset:2px; pointer-events:none; box-sizing:border-box;
-  border:3px solid #000; border-radius:0;
+  border:4px solid #000; border-radius:0;
   --ink-block:linear-gradient(#000 0 0);
   background:
-    var(--ink-block) left 3px top / 6px 1px,
-    var(--ink-block) right 1px top / 5px 1px,
-    var(--ink-block) right top 6px / 1px 9px,
-    var(--ink-block) left 1px bottom / 3px 1px,
-    var(--ink-block) right 1px bottom / 4px 1px,
-    var(--ink-block) left bottom 3px / 1px 7px;
+    var(--ink-block) left 2px top / 6px 1px,
+    var(--ink-block) right 1px top / 4px 1px,
+    var(--ink-block) right top 3px / 1px 7px,
+    var(--ink-block) left 1px bottom / 2px 1px,
+    var(--ink-block) right 1px bottom / 3px 1px,
+    var(--ink-block) left bottom 2px / 1px 6px;
   background-repeat:no-repeat;
 }
 
@@ -646,18 +640,18 @@ option { background:var(--bg) }
 .mz-slot:has(:focus-visible) .mz-link { outline:2px solid var(--low,#30bfa1);outline-offset:3px }
 .mz-link:active { --mz-key:#ffc058; --mz-edge:#dc9549 }
 .mz-link .mac { display:grid; place-items:center; flex:none; position:relative; width:18px; height:22px; pointer-events:none }
-.mz-link .mac img { display:block; width:18px; height:18px; image-rendering:pixelated; z-index:1; transform-origin:50% 100% }
+.mz-link .mac img { display:block; width:16px; height:16px; image-rendering:pixelated; z-index:1; transform-origin:50% 100% }
 .mz-link .mac::before,.mz-link .mac::after {
-  content:""; position:absolute; bottom:0; width:6px; height:6px; background:var(--mz-ink); opacity:0;
+  content:""; position:absolute; bottom:1px; width:6px; height:6px; background:var(--mz-ink); opacity:0;
   clip-path:polygon(50% 0,100% 0,100% 100%,0 100%,0 60%,50% 60%);
   transform-origin:75% 0;
 }
 .mz-link .mac::before { left:3px }
 .mz-link .mac::after { left:12px }
-.mz-link .letters { display:block; width:0; min-width:0; overflow:hidden; opacity:0; white-space:nowrap; text-indent:.5rem }
+.mz-link .letters { display:block; width:0; min-width:0; overflow:hidden; opacity:0; white-space:nowrap; text-indent:8px }
 .mz-link:lang(en) .letters { position:relative; color:transparent }
-.mz-link:lang(en) .letters::after { position:absolute; inset:0; text-indent:.5rem; color:var(--mz-ink); content:"MZ discussion" }
-.mz-link:is(:hover,:focus-visible) .letters { width:calc(14ch + .5rem); opacity:1 }
+.mz-link:lang(en) .letters::after { position:absolute; inset:0; text-indent:8px; color:var(--mz-ink); content:"MZ discussion" }
+.mz-link:is(:hover,:focus-visible) .letters { width:109px; opacity:1 }
 @media (hover:hover) and (pointer:fine) and (min-width:651px) and (prefers-reduced-motion:no-preference) {
   :root:not(.large-type) .mz-link .letters { transition:width .18s ease-out,opacity .08s linear }
   :root:not(.large-type) .mz-link:is(:hover,:focus-visible) .letters {
@@ -677,8 +671,8 @@ option { background:var(--bg) }
     animation:mz-dust .27s steps(7,end) .41s 3,mz-bonk .19s steps(3,end) 1.21s;
   }
   :root:not(.large-type) .mz-link:is(:hover,:focus-visible)::after {
-    content:"Ouch, my bits!"; position:absolute; left:33px; white-space:nowrap;
-    background:var(--mz-ink); color:#ffdc76; padding:2px 5px; font-size:.685rem;
+    content:"Ouch, my bits!"; position:absolute; left:31px; white-space:nowrap;
+    background:var(--mz-ink); color:#ffdc76; padding:2px 4px 2px 6px; font:inherit;
     pointer-events:none; opacity:0; animation:mz-yelp 1.16s steps(6,end) 1.24s both;
     clip-path:polygon(0 6px,3px 6px,3px 2px,5px 2px,5px 0,calc(100% - 2px) 0,calc(100% - 2px) 2px,100% 2px,100% calc(100% - 2px),calc(100% - 2px) calc(100% - 2px),calc(100% - 2px) 100%,5px 100%,5px calc(100% - 2px),3px calc(100% - 2px),3px 10px,0 10px);
   }
@@ -965,8 +959,8 @@ textarea { min-height:28dvh }
 .large-type .credit { margin:0; justify-content:flex-start }
 .large-type .credit .source { margin-left:0; max-width:100% }
 .large-type .mz-slot { justify-content:flex-start }
-.large-type .mz-link { height:auto; font-size:.6rem }
-.large-type .mz-link .letters { width:calc(14ch + .5rem); opacity:1 }
+.large-type .mz-link { min-height:32px }
+.large-type .mz-link .letters { width:109px; opacity:1 }
 .large-type .choice,.large-type .bottom,.large-type .settings label { flex-wrap:wrap }
 .large-type .bottom { gap:8px }
 .large-type .scroll { padding-inline:12px }
