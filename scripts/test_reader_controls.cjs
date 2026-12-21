@@ -106,7 +106,7 @@ async function check(browser,width,lang){
       assert.equal(await loc(drawer).locator('a[href="archive/pocs/acme/local-only-poc.md"]').count(),2);
       assert.match(await loc(drawer).textContent(),/2026/);
       assert.match(await loc(drawer).textContent(),/\d{2}:\d{2}/);
-      assert.equal(await loc(drawer).locator('a[download]').count(),4);
+      assert.equal(await loc(drawer).locator('a[download]').count(),0);
       assert.equal(await loc(drawer).evaluate(n=>n.scrollWidth<=n.clientWidth+1),true);
       assert.ok(await loc(drawer).evaluate(n=>n.getBoundingClientRect().bottom<=n.parentElement.querySelector('.reveal').getBoundingClientRect().top+1));
     }

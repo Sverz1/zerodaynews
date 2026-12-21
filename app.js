@@ -92,13 +92,11 @@
   const captureLabel = value => {
     const raw=String(value||'').trim();
     if (!raw) return text('data sconosciuta','unknown date');
+    const match=raw.match(/^(\d{4}-\d{2}-\d{2})(?:[T ](\d{2}:\d{2}))?/);
+    if (match) return match[1]+(match[2]?'T'+match[2]:'');
     const ts=Date.parse(raw);
     if (!Number.isFinite(ts)) return raw;
-    const withTime=/T\d{2}:\d{2}/.test(raw);
-    const label=formatted(ts/1000, withTime
-      ? {year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}
-      : {year:'numeric',month:'2-digit',day:'2-digit'});
-    return label.replace(/,\s*/, ' ');
+    return new Date(ts).toISOString().slice(0,16);
   };
   const time = n => formatted(n,{hour:'2-digit',minute:'2-digit'});
   const full = n => formatted(n,{dateStyle:'medium',timeStyle:'short'})+' · Europe/Rome';
@@ -157,11 +155,11 @@
   };
   const downloadExternal = (path, html, cls='', attr='') => {
     const safe=safeArchive(path);
-    return safe ? `<a class="ext ${cls}" href="${esc(safe)}" download rel="noopener noreferrer" ${attr}>${html}</a>` : html;
+    return safe ? `<a class="ext ${cls}" href="${esc(safe)}" rel="noopener noreferrer" ${attr}>${html}</a>` : html;
   };
   const archiveDownload = (url, html, cls='', attr='') => {
     const safe=safeUrl(url);
-    return safe ? `<a class="ext ${cls}" href="${esc(safe)}" download rel="noopener noreferrer" ${attr}>${html}</a>` : html;
+    return safe ? `<a class="ext ${cls}" href="${esc(safe)}" rel="noopener noreferrer" ${attr}>${html}</a>` : html;
   };
   const tip = s => `data-tip="${esc(s)}"`;
   const label = (s,hint='') => `aria-label="${esc(s)}" ${tip(hint)}`;
@@ -1308,8 +1306,11 @@
         : external(target.href,linkHtml,'poc-link',label(title,title));
       const stars=r.stars!=null?`<small class="ref-stars">★ ${Number(r.stars)}</small>`:'';
       const copyUrl=target.archive||target.local;
-      const downloadText=esc('Download'+(captured?' · '+captured:''));
-      const downloadLabel=label('Download'+(captured?' · '+captured:''));
+      const downloadText=esc(captured||text('data sconosciuta','unknown date'));
+      const sourceLabel=target.archive
+        ? text('Download dal bucket','Download from bucket')
+        : text('Download dalla copia locale','Download from local copy');
+      const downloadLabel=label(sourceLabel+(captured?' · '+captured:''),sourceLabel+(captured?' · '+captured:''));
       const local=copyUrl
         ? (target.archive
             ? archiveDownload(target.archive,downloadText,'poc-local-link',downloadLabel)
@@ -1323,7 +1324,7 @@
     const caption=text('PoC pubbliche','Public PoCs')+' · '+repositories(repos.length);
     return `<table class="ref-table">
       <caption>${esc(caption)}</caption>
-      <thead><tr><th scope="col">CVE</th><th scope="col">${esc(text('Repository','Repository'))}</th><th scope="col">Download</th></tr></thead>
+      <thead><tr><th scope="col">CVE</th><th scope="col">${esc(text('Repository','Repository'))}</th><th scope="col" aria-label="${esc(text('Download dal bucket','Download from bucket'))}">Bucket</th></tr></thead>
       <tbody>${rows}</tbody>
     </table>`;
   }
