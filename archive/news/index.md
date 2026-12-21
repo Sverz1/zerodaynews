@@ -1,13 +1,13 @@
 # 0dayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-21T14:20:42.725782Z
-- Notizie: 1349 · selezionate: 1322 · scartate: 27
+- Snapshot: 2026-12-21T14:40:43.439172Z
+- Notizie: 1350 · selezionate: 1323 · scartate: 27
 - Notizie con PoC: 74 · link PoC archiviati: 3522
 - PoC locali: 835
 
 ## Giorni
 
-- [2026-12-21](2026-12-21.md) — 58 notizie
+- [2026-12-21](2026-12-21.md) — 59 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
 - [2026-12-18](2026-12-18.md) — 121 notizie
@@ -65,7 +65,7 @@
 
 ## Categorie
 
-- **ai** — 309 notizie
+- **ai** — 310 notizie
 - **altro** — 25 notizie
 - **analisi** — 2 notizie
 - **breach** — 260 notizie
@@ -73,16 +73,16 @@
 - **crypto** — 74 notizie
 - **difesa** — 252 notizie
 - **identita** — 90 notizie
-- **malware** — 457 notizie
+- **malware** — 458 notizie
 - **mobile** — 51 notizie
 - **network** — 129 notizie
 - **ot** — 46 notizie
 - **policy** — 104 notizie
-- **redteam** — 386 notizie
+- **redteam** — 387 notizie
 - **ricerca** — 191 notizie
 - **supply** — 42 notizie
 - **threatintel** — 5 notizie
-- **vulnerabilita** — 609 notizie
+- **vulnerabilita** — 610 notizie
 - **webapp** — 190 notizie
 
 ## Fonti
@@ -107,7 +107,7 @@
 - **hackernews** — 18 notizie
 - **hackread** — 13 notizie
 - **hackthebox** — 10 notizie
-- **helpnet** — 21 notizie
+- **helpnet** — 22 notizie
 - **helpnet_mobile** — 5 notizie
 - **infosecuritymag** — 245 notizie
 - **intruder** — 5 notizie
@@ -400,6 +400,7 @@
 | [2026-12-21](2026-12-21.md) | Selezionata | policy | wired | Credit Card Skimmer Attacks on Ecommerce Are Back in a Big Way |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | agendadigitale | Conservazione dei documenti HR: il nodo dei dati particolari |
 | [2026-12-21](2026-12-21.md) | Selezionata | policy | securityweek_gnews | Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations |
+| [2026-12-21](2026-12-21.md) | Selezionata | malware | helpnet | China-linked attackers used AI agents to target nearly 300 organizations |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | securityweek_gnews | British Tax Agency Data Breach Impacts 8.5 Million |
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | thn | Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests |
 | [2026-12-21](2026-12-21.md) | Selezionata | policy | hackernews | Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography |
