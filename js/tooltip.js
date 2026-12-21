@@ -5,6 +5,27 @@
   tip.role = 'tooltip';
   tip.hidden = true;
   let owner, timer;
+  // Brand images may be rendered after the first page or after a filter.
+  // Move their native title to the same accessible, single caption.
+  function brandTips(root) {
+    if(root.nodeType!==1)return;
+    const marks=root.matches('.company[title]')?[root]:root.querySelectorAll('.company[title]');
+    for (const mark of marks) {
+      mark.dataset.tip=mark.title;
+      mark.setAttribute('role','img');
+      mark.setAttribute('aria-label',mark.title);
+      mark.tabIndex=0;
+      mark.removeAttribute('title');
+    }
+  }
+  const reader=document.getElementById('reader');
+  if(reader) {
+    brandTips(reader);
+    new MutationObserver(changes=>{
+      for(const change of changes)for(const child of change.addedNodes)brandTips(child);
+    }).observe(reader,{childList:true,subtree:true});
+  }
+
 
   function hide() {
     clearTimeout(timer);
@@ -19,43 +40,26 @@
     if (!owner.isConnected) return hide();
     const anchor = owner.matches('.urgency') ? owner.firstElementChild : owner;
     const box = anchor.getBoundingClientRect();
-    const anchored=tip.classList.contains('story-action-peek');
-    const { width, height } = tip.getBoundingClientRect();
-    const edge = 8, gap = 2;
-    const right = document.documentElement.clientWidth - edge;
-    const viewport = document.documentElement.clientHeight;
-    if (!box.width || box.bottom <= 0 || box.top >= viewport) return hide();
-    const toast = document.querySelector('#toast:not(:empty):not(.above)');
-    const bottom = (toast?.getBoundingClientRect().top || viewport) - edge;
-    // Keep adjacent rows of actions readable. Fall back to the trigger itself
-    // when the group extends past both edges of a short viewport.
-    const actionGroup=owner.closest('.actions,.topic-strip');
-    const group = actionGroup?.getBoundingClientRect() || box;
-    if (anchored) {
-      // These captions follow their own button, independent of optional siblings.
-      const header=document.querySelector('.top');
-      const ceiling=header && getComputedStyle(header).position==='sticky' ? header.getBoundingClientRect().bottom : edge;
-      const center=box.left+box.width/2;
-      if(box.top<ceiling || box.bottom>bottom)return hide();
-      const left=Math.max(edge,Math.min(right-tip.offsetWidth,center-tip.offsetWidth/2));
-      const top=box.top-tip.offsetHeight-2;
-      const y=top<ceiling ? box.bottom+2 : top;
-      if(y+tip.offsetHeight>bottom)return hide();
-      tip.style.left=left+'px';
-      tip.style.top=y+'px';
-      tip.style.setProperty('--peek-anchor',center-left+'px');
-      return;
-    }
-    const above = group.top - height - gap;
-    const below = group.bottom + gap;
-    const fitsBelow = below + height <= bottom;
-    let top = fitsBelow && tip.classList.contains('topic-peek') ? below : above;
-    if (fitsBelow && (above < edge || box.top - group.top > group.bottom - box.bottom)) top = below;
-    if (top < edge) top = box.top - height - gap;
-    if (top < edge) top = box.bottom + gap;
-    if (top + height > bottom) return hide();
-    tip.style.left = Math.round(Math.max(edge, Math.min(right - width, box.left + (box.width - width)/2))) + 'px';
-    tip.style.top = Math.round(top) + 'px';
+    const width=tip.offsetWidth, height=tip.offsetHeight;
+    const edge=8, gap=2;
+    const right=document.documentElement.clientWidth-edge;
+    const header=owner.closest('.top, dialog, #aside')?null:document.querySelector('.top');
+    const ceiling=header && getComputedStyle(header).position==='sticky'
+      ? header.getBoundingClientRect().bottom+edge : edge;
+    const toast=document.querySelector('#toast:not(:empty):not(.above)');
+    const bottom=(toast?.getBoundingClientRect().top || document.documentElement.clientHeight)-edge;
+    if(!box.width || box.right<edge || box.left>right || box.bottom<=ceiling || box.top>=bottom)return hide();
+    // Anchor to the trigger itself. When space runs out, flip the caption
+    // and its connector together, without moving or resizing the button.
+    const center=box.left+box.width/2;
+    const left=Math.max(edge,Math.min(right-width,center-width/2));
+    const above=box.top-height-gap, below=above<ceiling;
+    const top=below ? box.bottom+gap : above;
+    if(top+height>bottom || top<ceiling)return hide();
+    tip.classList.toggle('peek-below',below);
+    tip.style.left=left+'px';
+    tip.style.top=top+'px';
+    tip.style.setProperty('--peek-anchor',Math.max(4,Math.min(width-4,center-left))+'px');
   }
 
   function show(el, keyboard) {
@@ -63,16 +67,13 @@
     if (el===owner && !tip.hidden) return;
     hide();
     owner = el;
-    tip.classList.toggle('topic-peek',el.classList.contains('category-toggle'));
     function reveal() {
       if (el!==owner || !el.isConnected || (!keyboard && !el.matches(':hover'))) return hide();
       const label = el.getAttribute('aria-label');
       const actionLabel = el.querySelector('.action-label');
       const compact = actionLabel && getComputedStyle(el).getPropertyValue('--story-action-compact').trim()==='1';
       if (!compact && actionLabel && !el.classList.contains('story-source'))return hide();
-      tip.classList.toggle('story-action-peek',Boolean(compact));
-      tip.classList.toggle('keyboard-peek',Boolean(compact && keyboard));
-      tip.style.maxWidth='';
+      tip.classList.toggle('keyboard-peek',keyboard===true);
       if (compact) {
         el.classList.add('action-peek-owner');
         tip.textContent=actionLabel.textContent;
@@ -81,32 +82,43 @@
         tip.textContent=el.dataset.tip||label;
         tip.removeAttribute('aria-hidden');
       }
+      if(!tip.textContent.trim())return hide();
       // A modal makes everything outside it inert, including a body-level tooltip.
       (el.closest('dialog') || document.body).append(tip);
-      if (!compact && tip.textContent !== label) el.setAttribute('aria-describedby', tip.id);
+      if (!compact && tip.textContent !== label && !el.hasAttribute('aria-describedby')) el.setAttribute('aria-describedby',tip.id);
       tip.hidden = false;
       position();
     }
     if (keyboard) reveal();
-    else timer = setTimeout(reveal, el.matches('.story-action,.category-toggle') ? 100 : 300);
+    else timer = setTimeout(reveal,100);
   }
 
-  // A tap changes the filter immediately. Show its name on the new trigger
-  // after the list redraw, without reserving any space in the row.
+  // The actual command always receives the first tap. Avoid a second caption
+  // on actions whose text is already visible or which open a menu or dialog.
   let touched;
   document.addEventListener('pointerdown', e => {
-    touched=e.pointerType==='touch'||e.pointerType==='pen'?e.target.closest('.category-toggle'):null;
+    touched=null;
+    if(e.pointerType!=='touch' && e.pointerType!=='pen')return;
+    const el=e.target.closest('[data-tip]');
+    if(!el || el.closest('a,[aria-haspopup],[aria-expanded]') || el.querySelector('.action-label'))return;
+    if(el.matches('.category-toggle,.company') ||
+       (el.matches('button') && !el.textContent.trim() && el.querySelector('svg')))touched=el;
   },true);
+  document.addEventListener('pointercancel',()=>{touched=null},true);
   document.addEventListener('click', e => {
     const old=touched;
     touched=null;
     if(!old || !old.contains(e.target))return;
     const id=old.closest('.it')?.id, value=old.dataset.value;
     requestAnimationFrame(()=>{
-      const row=document.getElementById(id);
-      const next=row && Array.from(row.querySelectorAll('.category-toggle')).find(n=>n.dataset.value===value);
-      if(next) {
-        show(next,true);
+      if(document.querySelector('dialog[open]') && !old.closest('dialog[open]'))return;
+      let next=old;
+      if(old.classList.contains('category-toggle')){
+        const row=document.getElementById(id);
+        next=row && Array.from(row.querySelectorAll('.category-toggle')).find(n=>n.dataset.value===value);
+      }
+      if(next?.isConnected && !next.closest('[hidden],[inert]')) {
+        show(next,'touch');
         timer=setTimeout(hide,1600);
       }
     });

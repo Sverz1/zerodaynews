@@ -522,8 +522,9 @@ option { background:var(--bg) }
   width:16px; height:16px; stroke-width:1.8; stroke-linejoin:round;
   transform:none; fill:none; transition:color .15s ease;
 }
-.story-previews .red-preview-emblem .ic { color:var(--heart); }
-.story-previews .reproduce-preview-emblem .ic { color:var(--critical); }
+.story-previews .red-preview-emblem { --story-icon-accent:var(--heart) }
+.story-previews .reproduce-preview-emblem { --story-icon-accent:var(--critical) }
+.story-previews .preview-emblem > .ic { color:inherit }
 
 
 @media (hover:hover) and (pointer:fine) and (not (any-pointer:coarse)) {
@@ -738,26 +739,23 @@ textarea { min-height:28dvh }
 #toast.above:not(:empty) { bottom:auto; top:16px }
 #tooltip {
   position:fixed; z-index:20; pointer-events:none; width:max-content; max-width:min(21rem,100% - 16px);
-  padding:3px 6px; border:1px solid var(--edge-hover); border-radius:4px;
-  background:var(--field); color:var(--ink); box-shadow:0 3px 12px #0002;
-  font:500 .75rem/1.3 Inter,system-ui,sans-serif; text-align:left; overflow-wrap:anywhere;
-}
-#tooltip.story-action-peek:not([hidden]) {
   box-sizing:border-box; min-block-size:21px; padding:3px 6px;
-  background:var(--field); border:0; border-radius:4px 4px 2px 2px;
+  background:var(--field); color:var(--ink); border:0; border-radius:4px 4px 2px 2px;
   box-shadow:inset 0 0 0 1px var(--border); text-align:center;
-  font-size:.75rem; font-weight:500; line-height:1.3; white-space:normal;
+  font:500 .75rem/1.3 Inter,system-ui,sans-serif; white-space:normal; overflow-wrap:anywhere;
   transform-origin:var(--peek-anchor,50%) bottom;
 }
-#tooltip.story-action-peek::after {
+#tooltip.peek-below { transform-origin:var(--peek-anchor,50%) top; border-radius:2px 2px 4px 4px }
+#tooltip::after {
   content:""; position:absolute; inset-block-end:0; left:var(--peek-anchor,50%);
   inline-size:8px; block-size:1px; background:var(--meta); transform:translateX(-50%);
 }
-#tooltip.story-action-peek.keyboard-peek::after { background:var(--low) }
+#tooltip.peek-below::after { inset-block-end:auto; inset-block-start:0 }
+#tooltip.keyboard-peek::after { background:var(--low) }
 #reader .it .story-tools .actions .story-action.action-peek-owner { background:var(--field); color:var(--ink) }
 
 @media (prefers-reduced-motion:no-preference) {
-  #tooltip.story-action-peek { animation:action-reveal-caption .15s ease-out both }
+  #tooltip:not([hidden]) { animation:action-reveal-caption .15s ease-out both }
   @keyframes action-reveal-caption { from { opacity:.4; transform:scale(.62,.85) } to { opacity:1; transform:none } }
 }
 
@@ -1496,10 +1494,12 @@ textarea { min-height:28dvh }
 }
 .story-tools .story-previews .preview-emblem:is(:hover,:focus-visible) { color:var(--ink); }
 .story-tools .story-previews .preview-emblem:focus-visible { outline:2px solid var(--low); outline-offset:-2px; }
-.story-tools .story-previews .preview-emblem:is(:hover,:focus-visible,:active,[aria-expanded=true]) > .ic {
-  color:var(--ink); transform:none; fill:none;
+.story-tools .story-previews .preview-emblem:is(:active,[aria-expanded=true]) > .ic {
+  color:var(--story-icon-accent); transform:none; fill:currentColor;
 }
-.story-tools .story-previews .preview-emblem[aria-expanded="true"] { color:var(--ink); }
+@media (prefers-reduced-motion:reduce) {
+  .story-previews .preview-emblem > .ic { transition:none }
+}
 
 
 @media (max-width:560px) {
@@ -1907,11 +1907,6 @@ textarea { min-height:28dvh }
   content:""; position:absolute; bottom:4px; height:2px; width:10px; background:currentColor; border-radius:2px;
 }
 #list .topic-strip > .category-toggle:focus-visible { outline-offset:-2px }
-#tooltip.topic-peek { white-space:normal; overflow-wrap:anywhere; font-size:.8rem }
-@media (prefers-reduced-motion:no-preference) {
-  #tooltip.topic-peek:not([hidden]) { animation:topic-label .16s ease-out both }
-  @keyframes topic-label { from {opacity:0;transform:translateY(3px)} to {opacity:1;transform:none} }
-}
 @media (pointer:coarse),(max-width:980px) {
   #list .topic-strip > .category-toggle { width:44px; height:44px }
 }
