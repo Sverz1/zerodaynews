@@ -51,17 +51,20 @@ async function check(browser,width,lang){
     ])),[[seen,!!seen],[newItems,!!newItems]]);
   };
   await amounts(0,80);
-  const badge='#list .reported-poc',detail='#list .title-detail',drawer='#list .sample-drawer';
-  async function checkState(showExamples,showDetails){
+  const badge='#list .reported-poc',detail='#list .title-detail',drawer='#list .ref-drawer';
+  async function checkState(showRefs,showDetails){
     await p.waitForTimeout(350);
-    assert.equal(await loc(badge).getAttribute('aria-expanded'),String(showExamples));
-    assert.equal(await loc('#list .sample-trigger').getAttribute('aria-expanded'),String(showExamples));
+    assert.equal(await p.locator('#list .it').first().locator('.toggle').count(),1);
+    assert.doesNotMatch(await p.locator('#list').innerText(),/Read here|Leggi qui|example\.invalid|CVE-DEMO/);
+    assert.equal(await loc(badge).getAttribute('aria-expanded'),String(showRefs));
+    assert.equal(await loc('#list .ref-trigger').getAttribute('aria-expanded'),String(showRefs));
     assert.equal(await loc(detail).getAttribute('aria-expanded'),String(showDetails));
-    assert.equal(await loc(drawer).evaluate(n=>n.inert),!showExamples);
+    assert.equal(await loc(drawer).evaluate(n=>n.inert),!showRefs);
     assert.equal(await p.locator(drawer+' a').count(),0);
-    if(showExamples){
-      assert.equal(await loc(drawer).locator('tbody tr').count(),8);
-      assert.equal(await loc(drawer).locator('th').count(),3);
+    if(showRefs){
+      assert.equal(await loc(drawer).locator('table').count(),0);
+      assert.equal(await loc(drawer).locator('.ref-empty').count(),1);
+      assert.equal(await loc(drawer).textContent(),lang==='it'?'Nessun riferimento verificato in questa tabella.':'No verified references in this table.');
       assert.equal(await loc(drawer).evaluate(n=>n.scrollWidth<=n.clientWidth+1),true);
       assert.ok(await loc(drawer).evaluate(n=>n.getBoundingClientRect().bottom<=n.parentElement.querySelector('.reveal').getBoundingClientRect().top+1));
     }
@@ -70,7 +73,7 @@ async function check(browser,width,lang){
   await tap(badge);await checkState(true,true);
   await tap(detail);await checkState(true,false);
   await tap(badge);await checkState(false,false);
-  await tap('#list .sample-trigger');await checkState(true,false);
+  await tap('#list .ref-trigger');await checkState(true,false);
   await tap('#list .toggle');await checkState(true,true);
   await tap(badge);await checkState(false,true);
   await tap(detail);

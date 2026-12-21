@@ -760,8 +760,8 @@
       `<span class="mac"><img src="assets/macchinazero.svg" width="18" height="18" alt=""></span><span class="letters" aria-hidden="true">${esc(name)}</span>`,
       'mz-link',`data-mz="${it.id}" ${label(name+' · '+text('Copia titolo e link','Copy title and link'))}`)}</span>`;
   }
-  function codeRow(code,extra=false,omitRepeatedId=false,compactScore=false,exampleStory=null) {
-    const indicator=exampleStory?reportNotice(exampleStory):'';
+  function codeRow(code,extra=false,omitRepeatedId=false,compactScore=false,referenceStory=null) {
+    const indicator=referenceStory?reportNotice(referenceStory):'';
     const {url,severity='unknown',score:n,product}=DATA.cves[code]||{};
     const name=esc(code);
     const unrated=severity==='unknown' && n==null;
@@ -788,7 +788,7 @@
       ${verified?external(recordURL,text('Scheda '+registry,registry+' record')+' '+icon('link'),'cve-detail-reference'):''}
       </span>`;
     const officialLabel=label(code+' · '+registry,text('Apri su ','Open on ')+registry);
-    const link=indicator ? reportNotice(exampleStory,name) :
+    const link=indicator ? reportNotice(referenceStory,name) :
       extra ? external(verified?recordURL:'',name,'cve-code',officialLabel) :
       verified ? external(recordURL,name,'cve-code',`data-official-record ${officialLabel}`) :
       button('cve',name,`class="cve-code" data-key="${name}" aria-haspopup="dialog" ${tip(text('Mostra dettagli CVE','Show CVE details'))}`);
@@ -907,31 +907,17 @@
   document.addEventListener('error',event=>{
     if(event.target.matches?.('.company > img'))event.target.parentElement.remove();
   },true);
-  // The illustration uses only the display count. No resource data or anchors.
-  function sampleReferences(count) {
-    const names=['Alba','Marea','Luce','Tiglio','Vela','Brina','Faro','Luna','Brezza'];
-    const rows=Array.from({length:count},(_,i)=>{
-      const name=names[i%names.length]+(i<names.length?'':' '+(i+1));
-      const slug=name.toLowerCase().replace(' ','-');
-      return `<tr><td>CVE-DEMO-${String(i+1).padStart(2,'0')}</td><td>${name}</td><td>https://<wbr>example.invalid/<wbr>diario/<wbr>${slug}</td></tr>`;
-    });
-    return `<table><caption>${text('Esempi simulati','Simulated examples')}</caption>
-      <thead><tr><th scope="col">CVE</th><th scope="col">${text('Progetto','Project')}</th><th scope="col">URL</th></tr></thead>
-      <tbody>${rows.join('')}</tbody></table>`;
-  }
   function reportNotice(it,codeLabel) {
     if(it.poc?.available!==true)return '';
-    const n=Number.isSafeInteger(it.poc.count) && it.poc.count>0 && it.poc.count<=1000?it.poc.count:1;
-    const hint=text('Mostra o nascondi esempi simulati','Show or hide simulated examples');
-    if(codeLabel)return button('examples',codeLabel,
-      `class="cve-code sample-trigger" data-size="${n}" aria-expanded="false" aria-controls="examples-${esc(it.id)}" ${label(codeLabel+' · '+hint,hint)}`);
-    return button('examples',icon('filter-bolt')+'PoC ×'+n,
-      `class="reported-poc" data-size="${n}" aria-expanded="false" aria-controls="examples-${esc(it.id)}" ${label('PoC ×'+n+' · '+hint,hint)}`);
+    const hint=text('Riferimenti nella tabella','Table references');
+    const caption=codeLabel||'PoC';
+    return button('readingRefs',codeLabel||icon('filter-bolt')+'PoC',
+      `class="${codeLabel?'cve-code ref-trigger':'reported-poc'}" aria-expanded="false" aria-controls="reading-refs-${esc(it.id)}" ${label(caption+' · '+hint,hint)}`);
   }
   function cveSummary(it) {
     const ids=unique(it.cve||[]);
-    const examples=it.poc?.available===true?it:null;
-    if (ids.length<2) return `<div class="codes">${ids.length?codeRow(ids[0],false,false,false,examples):reportNotice(it)}</div>`;
+    const referenceStory=it.poc?.available===true?it:null;
+    if (ids.length<2) return `<div class="codes">${ids.length?codeRow(ids[0],false,false,false,referenceStory):reportNotice(it)}</div>`;
     const levels={critical:4,high:3,medium:2,low:1};
     const metrics=code=>{
       const record=DATA.cves[code];
@@ -948,7 +934,7 @@
     const id=`cve-extra-${esc(it.id)}`;
     const more=label(text('Mostra altre CVE','Show more CVEs')+' · '+rest.length);
     return `<div class="codes cve-summary">
-      <div class="cve-head"><div class="cve-primary">${codeRow(primary,false,false,false,examples)}${button('cveOverflow','+'+rest.length,
+      <div class="cve-head"><div class="cve-primary">${codeRow(primary,false,false,false,referenceStory)}${button('cveOverflow','+'+rest.length,
         `class="cve-more" aria-controls="${id}" aria-expanded="false" `+more)}</div></div>
       <div class="cve-drawer" id="${id}" inert><div class="cve-extra">${rest.map(c=>codeRow(c,false,false,true)).join('')}</div></div>
     </div>`;
@@ -980,7 +966,7 @@
       <div class="story-head">${reading?`<div class="ordinary-head-meta">${advisoryLink}${marked?'<small class="tag">'+marked+'</small>':''}</div>`:`<div class="when"><time datetime="${new Date(stamp*1000).toISOString()}" ${tip(full(stamp))}>${time(stamp)}${date}</time>
       ${ordinary?'':disclosure}
       ${marked?'<small class="tag">'+marked+'</small>':''}</div>`}
-      ${storyActions(it,target)}</div>
+      ${storyActions(it,target,controls)}</div>
       ${reading?`<div class="story-clock">${clock}</div>`:''}
       <div class="copy">
         <div class="headline"><h2 class="ttl" dir="auto">${companyLabel(it)}${target?external(target,esc(title(it)),geo?'original':'original title-detail',
@@ -991,16 +977,16 @@
               `class="category category-toggle" data-key="cat" data-value="${esc(it.cat)}" ${on(selected('cat').includes(it.cat))}
               aria-label="${esc(text('Filtra per: ','Filter by: ')+it.values.cat.map(c=>t(c)).join(', '))}"`)}</div>
         ${sentence?`<p class="why" dir="auto">${!geo&&target?external(target,esc(sentence),'original'):esc(sentence)}</p>`:''}
-        ${reading?`<div class="story-disclosure">${disclosure}</div>`:''}
+        ${reading&&target?`<div class="story-disclosure">${disclosure}</div>`:''}
         ${geo||featured?'':urgent(it,true)}
-        ${hasGroup?button('expand',group.main===it.id?mainLabel():text('Vai alla vicenda','View story'),
+        ${hasGroup && group.main!==it.id?button('expand',text('Vai alla vicenda','View story'),
           `class="group-link" ${controls}`):''}
         <div class="byline">
           ${geo?button('expand',compare(it)+icon('down'),'class="compare" '+controls):
             cveSummary(it)}
           <div class="credit">${geo?'':mz(it)}${paper(it,a)}</div>
         </div>
-        ${!geo&&it.poc?.available===true?`<div id="examples-${esc(id)}" class="sample-drawer" inert><div></div></div>`:''}
+        ${!geo&&it.poc?.available===true?`<div id="reading-refs-${esc(id)}" class="ref-drawer" inert><div></div></div>`:''}
         ${storyPromptPanel(it)}
         <div id="d-${id}" class="reveal" ${expanded?'':'inert'}><div>${expanded?details(it):''}</div></div>
       </div></article>`;
@@ -1130,7 +1116,7 @@
       tip(text(...def.hint)));
   }
   // The publisher credit does not make a linked bulletin the original article.
-  function sourceAction(it,original) {
+  function sourceAction(it,original,controls) {
     function destination(url,name) {
       const host=new URL(url).hostname.replace(/^www\./,'');
       const hint=name+' · '+host;
@@ -1138,12 +1124,12 @@
     }
     if(original)return destination(original,it.source==='osssec'?
       text('Messaggio originale','Original message'):text('Articolo originale','Original article'));
-    const action=text('Leggi qui','Read here');
-    const hint=text('Notizia interna · nessun originale verificato','Read in the feed · no verified original');
-    return button('expand',storyActionLabel('feed',action),
-      `class="story-source story-action local-story" aria-controls="d-${esc(it.id)}" aria-expanded="${wanted('item')===it.id}" ${label(action+' · '+title(it),hint)}`);
+    if(geo)return '';
+    const hint=text('Dettagli','Details');
+    return button('expand',storyActionLabel('down',hint),
+      `class="story-source story-action toggle" ${controls} ${label(hint+' · '+title(it),hint)}`);
   }
-  function storyActions(it,original) {
+  function storyActions(it,original,controls) {
     const featured=!geo && it===leadAdvisory;
     const showPrompts=it.cve?.length||it.poc?.available;
     const isRead=read.has(it.id);
@@ -1154,7 +1140,7 @@
         ${showPrompts?promptAction(it,'defense'):''}
         ${button('share',`<span class="share-mark">${icon('share-nodes')}${icon('share-nodes')}</span><span class="action-label">${esc(t('share'))}</span>`,'class="story-action" '+tip(text('Copia link alla notizia','Copy story link')))}
         ${button('read',readLabel(isRead),'class="story-action" '+label(readHint(isRead),readHint(isRead)))}
-        ${sourceAction(it,original)}
+        ${sourceAction(it,original,controls)}
       </div>
       </div>`;
   }
@@ -1400,7 +1386,7 @@
     detail.inert=!open;
     for (const b of $$('[data-do=expand]',el)) {
       b.setAttribute('aria-expanded',open);
-      if (!b.matches('.toggle,.local-story')) b.dataset.tip=expandHint(open);
+      b.dataset.tip=expandHint(open);
     }
     el.classList.toggle('expanded',open);
     if (open) params.set('item',id);
@@ -1847,7 +1833,7 @@
     const others=relatedItems(it);
     if(!others.length)return '';
     const group=stories.get(it.story);
-    return `<section class="related"><h3>${esc(text(group.label,group.label_en)||t('story'))}</h3>
+    return `<section class="related"><h3>${it.id===group.main?mainLabel():''}${esc(text(group.label,group.label_en)||t('story'))}</h3>
       <ul>${others.map(row=>{
         const url=originalArticle(row),name=esc(title(row));
         return `<li><time datetime="${row.date}">${esc(day(row.date,true))}</time>
@@ -2298,14 +2284,18 @@
     egg:({btn})=>egg(btn),
     saveFilters() { store.set('miei',filterString());closePanel();toast(text('Filtri salvati','Filters saved')); },
     deleteFilters() { store.set('miei',null);closePanel();change({mine:null}); },
-    examples({btn}) {
+    readingRefs({btn}) {
       const box=document.getElementById(btn.getAttribute('aria-controls'));
       const open=box.inert;
       if(open && !box.firstElementChild.childElementCount) {
-        box.firstElementChild.innerHTML=sampleReferences(Number(btn.dataset.size));
+        const msg=document.createElement('p');
+        msg.className='ref-empty';
+        msg.setAttribute('role','status');
+        msg.textContent=text('Nessun riferimento verificato in questa tabella.','No verified references in this table.');
+        box.firstElementChild.append(msg);
       }
       box.inert=!open;
-      for(const control of $$('[data-do=examples]',btn.closest('.it'))){
+      for(const control of $$('[data-do=readingRefs]',btn.closest('.it'))){
         if(control.getAttribute('aria-controls')===box.id)control.setAttribute('aria-expanded',String(open));
       }
     },
@@ -2333,10 +2323,10 @@
     if(el?.classList.contains('history-story'))return;
     const btn=e.target.closest('[data-do]');
     const link=e.target.closest('a');
-    if (btn?.dataset.do==='examples') {
+    if (btn?.dataset.do==='readingRefs') {
       e.preventDefault();
       e.stopPropagation();
-      return actions.examples({btn});
+      return actions.readingRefs({btn});
     }
     if (link && el) {
       const it=byId.get(el.dataset.k);
@@ -2348,7 +2338,7 @@
       if(e.detail && btn.classList.contains('title-detail') && !getSelection().isCollapsed)return;
       const {do:cmd,key,value}=btn.dataset;
       actions[cmd]({btn,key,value,el,it:byId.get(el?.dataset.k||key)});
-    } else if (el && !e.target.closest('button,a,summary,.inside,.story-head,.story-prompt,.reported-poc,.sample-drawer') && getSelection().isCollapsed) actions.expand({el});
+    } else if (el && !e.target.closest('button,a,summary,.inside,.story-head,.story-prompt,.reported-poc,.ref-drawer') && getSelection().isCollapsed) actions.expand({el});
   });
   document.addEventListener('pointerdown',e=>{
     const source=e.target.closest('.source-search');
