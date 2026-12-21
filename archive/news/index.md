@@ -1,13 +1,13 @@
 # 0dayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-21T05:50:44.000043Z
-- Notizie: 1294 · selezionate: 1268 · scartate: 26
+- Snapshot: 2026-12-21T06:10:44.624712Z
+- Notizie: 1296 · selezionate: 1270 · scartate: 26
 - Notizie con PoC: 73 · link PoC archiviati: 3416
 - PoC locali: 761
 
 ## Giorni
 
-- [2026-12-21](2026-12-21.md) — 5 notizie
+- [2026-12-21](2026-12-21.md) — 6 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
 - [2026-12-18](2026-12-18.md) — 121 notizie
@@ -31,7 +31,7 @@
 - [2026-11-30](2026-11-30.md) — 27 notizie
 - [2026-11-29](2026-11-29.md) — 1 notizie
 - [2026-11-27](2026-11-27.md) — 9 notizie
-- [2026-11-26](2026-11-26.md) — 10 notizie
+- [2026-11-26](2026-11-26.md) — 11 notizie
 - [2026-11-25](2026-11-25.md) — 27 notizie
 - [2026-11-24](2026-11-24.md) — 21 notizie
 - [2026-11-23](2026-11-23.md) — 16 notizie
@@ -68,22 +68,22 @@
 - **ai** — 291 notizie
 - **altro** — 22 notizie
 - **analisi** — 2 notizie
-- **breach** — 243 notizie
+- **breach** — 244 notizie
 - **cloud** — 137 notizie
 - **crypto** — 68 notizie
 - **difesa** — 234 notizie
-- **identita** — 86 notizie
-- **malware** — 442 notizie
+- **identita** — 87 notizie
+- **malware** — 443 notizie
 - **mobile** — 48 notizie
 - **network** — 127 notizie
 - **ot** — 46 notizie
-- **policy** — 91 notizie
+- **policy** — 92 notizie
 - **redteam** — 378 notizie
-- **ricerca** — 183 notizie
+- **ricerca** — 184 notizie
 - **supply** — 41 notizie
 - **threatintel** — 5 notizie
-- **vulnerabilita** — 599 notizie
-- **webapp** — 187 notizie
+- **vulnerabilita** — 600 notizie
+- **webapp** — 188 notizie
 
 ## Fonti
 
@@ -107,7 +107,7 @@
 - **hackernews** — 16 notizie
 - **hackread** — 12 notizie
 - **hackthebox** — 10 notizie
-- **helpnet** — 15 notizie
+- **helpnet** — 16 notizie
 - **helpnet_mobile** — 5 notizie
 - **infosecuritymag** — 241 notizie
 - **intruder** — 5 notizie
@@ -129,7 +129,7 @@
 - **sansisc** — 6 notizie
 - **securelist** — 10 notizie
 - **securityaffairs** — 18 notizie
-- **securityweek_gnews** — 107 notizie
+- **securityweek_gnews** — 108 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 20 notizie
 - **sonatype** — 10 notizie
@@ -346,6 +346,7 @@
 
 | Data | Stato | Categoria | Fonte | Titolo |
 | --- | --- | --- | --- | --- |
+| [2026-12-21](2026-12-21.md) | Selezionata | malware | helpnet | Your browser tabs can spy on each other through the GPU |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | helpnet | Why fake a customer when you can hijack a real one? |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | helpnet | Signs of sensitive data keep turning up in workplace AI prompts |
 | [2026-12-21](2026-12-21.md) | Selezionata | cloud | helpnet | GitHub AI Scan now flags weak cryptography by default |
@@ -1302,6 +1303,7 @@
 | [2026-11-26](2026-11-26.md) | Selezionata | ricerca | wiz | A Feast for AI: What Wiz Agents are Thankful For |
 | [2026-11-26](2026-11-26.md) | Selezionata | ricerca | metasploit | 6.5.13 |
 | [2026-11-26](2026-11-26.md) | Selezionata | breach | infosecuritymag | 1Password Hit by Backend Breach via Hijacked Employee GitHub Account |
+| [2026-11-26](2026-11-26.md) | Selezionata | breach | securityweek_gnews | 1Password Breach Exposes Customer Data, Internal Source Code |
 | [2026-11-25](2026-11-25.md) | Selezionata | difesa | sonatype | Your Repository's Risk Doesn't Stop at Intake |
 | [2026-11-25](2026-11-25.md) | Selezionata | breach | infosecuritymag | US Treasury Investigates Cyber Incident Amid Reported Federal Agency Breaches |
 | [2026-11-25](2026-11-25.md) | Selezionata | vulnerabilita | infosecuritymag | US Anti-Scam Surge Hits 800 Defendants and 29 Scam Compounds |
