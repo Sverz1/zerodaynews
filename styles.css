@@ -609,51 +609,26 @@ option { background:var(--bg) }
 .mz-link {
   --mz-key:#ffdc76; --mz-ink:#1f1b48; --mz-edge:#ffc058; --mz-shadow:#8179b5; --mz-depth:5px;
   position:relative; display:inline-flex; align-items:center; box-sizing:border-box;
-  color:var(--mz-ink); background:var(--mz-key);
+  color:var(--mz-ink); background:transparent; isolation:isolate;
   border:0; border-radius:0; padding:0 7px; height:32px; max-width:100%;
-  box-shadow:
-    inset 0 0 0 2px var(--mz-key),
-    inset 4px 4px #fff3bb,inset -4px -5px var(--mz-edge),
-    1px 1px #eba343,2px 2px #cf7936,3px 3px #a95b37,
-    var(--mz-depth) var(--mz-depth) var(--mz-shadow);
   font:400 12px/14px "MZ Raster",ui-monospace,monospace;
   text-transform:uppercase; font-synthesis:none; letter-spacing:0; text-decoration:none !important;
 }
 :root[data-theme=light] .mz-link { --mz-shadow:var(--mz-ink); --mz-depth:4px }
 
-/* Square ink frame. Two offset rows of gold pixels repeat at 1:1 as MZ opens. */
+/* Six-pixel corners stay square. The 20px edge tiles repeat without stretching.
+   The layered shadows follow the stepped alpha contour, including at mid-run. */
 .mz-link .mz-rim {
-  position:absolute; inset:2px; pointer-events:none; box-sizing:border-box;
-  border:4px solid #000; border-radius:0;
+  position:absolute; inset:0; pointer-events:none; box-sizing:border-box; z-index:-1;
+  background:var(--mz-key) padding-box;
+  border:6px solid transparent; border-radius:0;
+  border-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2232%22 height=%2232%22 viewBox=%220 0 32 32%22 shape-rendering=%22crispEdges%22%3E%3Cg transform=%22rotate(0 16 16)%22%3E%3Cpath fill=%22%23ffdc76%22 d=%22M6 0h2v6h-2ZM8 1h2v5h-2ZM10 2h4v4h-4ZM14 0h4v6h-4ZM18 2h4v4h-4ZM22 1h2v5h-2ZM24 0h2v6h-2Z%22/%3E%3Cpath fill=%22%23fff4ba%22 d=%22M6 0h2v1h-2ZM8 1h2v1h-2ZM10 2h4v1h-4ZM14 0h4v1h-4ZM18 2h4v1h-4ZM22 1h2v1h-2ZM24 0h2v1h-2Z%22/%3E%3Cpath fill=%22black%22 d=%22M6 2h2v3h-2ZM8 3h2v3h-2ZM10 4h4v2h-4ZM14 2h4v3h-4ZM18 4h4v2h-4ZM22 3h2v3h-2ZM24 2h2v3h-2Z%22/%3E%3C/g%3E%3Cg transform=%22rotate(90 16 16)%22%3E%3Cpath fill=%22%23ffbf57%22 d=%22M6 0h2v6h-2ZM8 1h2v5h-2ZM10 2h4v4h-4ZM14 0h4v6h-4ZM18 2h4v4h-4ZM22 1h2v5h-2ZM24 0h2v6h-2Z%22/%3E%3Cpath fill=%22%23ec923c%22 d=%22M6 0h2v1h-2ZM8 1h2v1h-2ZM10 2h4v1h-4ZM14 0h4v1h-4ZM18 2h4v1h-4ZM22 1h2v1h-2ZM24 0h2v1h-2Z%22/%3E%3Cpath fill=%22black%22 d=%22M6 2h2v3h-2ZM8 3h2v3h-2ZM10 4h4v2h-4ZM14 2h4v3h-4ZM18 4h4v2h-4ZM22 3h2v3h-2ZM24 2h2v3h-2Z%22/%3E%3C/g%3E%3Cg transform=%22rotate(180 16 16)%22%3E%3Cpath fill=%22%23ffbf57%22 d=%22M6 0h2v6h-2ZM8 1h2v5h-2ZM10 2h4v4h-4ZM14 0h4v6h-4ZM18 2h4v4h-4ZM22 1h2v5h-2ZM24 0h2v6h-2Z%22/%3E%3Cpath fill=%22%23ec923c%22 d=%22M6 0h2v1h-2ZM8 1h2v1h-2ZM10 2h4v1h-4ZM14 0h4v1h-4ZM18 2h4v1h-4ZM22 1h2v1h-2ZM24 0h2v1h-2Z%22/%3E%3Cpath fill=%22black%22 d=%22M6 2h2v3h-2ZM8 3h2v3h-2ZM10 4h4v2h-4ZM14 2h4v3h-4ZM18 4h4v2h-4ZM22 3h2v3h-2ZM24 2h2v3h-2Z%22/%3E%3C/g%3E%3Cg transform=%22rotate(270 16 16)%22%3E%3Cpath fill=%22%23ffdc76%22 d=%22M6 0h2v6h-2ZM8 1h2v5h-2ZM10 2h4v4h-4ZM14 0h4v6h-4ZM18 2h4v4h-4ZM22 1h2v5h-2ZM24 0h2v6h-2Z%22/%3E%3Cpath fill=%22%23fff4ba%22 d=%22M6 0h2v1h-2ZM8 1h2v1h-2ZM10 2h4v1h-4ZM14 0h4v1h-4ZM18 2h4v1h-4ZM22 1h2v1h-2ZM24 0h2v1h-2Z%22/%3E%3Cpath fill=%22black%22 d=%22M6 2h2v3h-2ZM8 3h2v3h-2ZM10 4h4v2h-4ZM14 2h4v3h-4ZM18 4h4v2h-4ZM22 3h2v3h-2ZM24 2h2v3h-2Z%22/%3E%3C/g%3E%3Cg transform=%22rotate(0 16 16)%22%3E%3Cpath fill=%22%23ffda67%22 d=%22M0 0h6v6H0z%22/%3E%3Cpath fill=%22%23fff5bb%22 d=%22M0 0h6v1H1v5H0Z%22/%3E%3Cpath fill=%22black%22 d=%22M2 2h4v3H5v1H2Z%22/%3E%3C/g%3E%3Cg transform=%22rotate(90 16 16)%22%3E%3Cpath fill=%22%23ffda67%22 d=%22M0 0h6v6H0z%22/%3E%3Cpath fill=%22%23fff5bb%22 d=%22M0 0h6v1H1v5H0Z%22/%3E%3Cpath fill=%22black%22 d=%22M2 2h4v3H5v1H2Z%22/%3E%3C/g%3E%3Cg transform=%22rotate(180 16 16)%22%3E%3Cpath fill=%22%23ffda67%22 d=%22M0 0h6v6H0z%22/%3E%3Cpath fill=%22%23fff5bb%22 d=%22M0 0h6v1H1v5H0Z%22/%3E%3Cpath fill=%22black%22 d=%22M2 2h4v3H5v1H2Z%22/%3E%3C/g%3E%3Cg transform=%22rotate(270 16 16)%22%3E%3Cpath fill=%22%23ffda67%22 d=%22M0 0h6v6H0z%22/%3E%3Cpath fill=%22%23fff5bb%22 d=%22M0 0h6v1H1v5H0Z%22/%3E%3Cpath fill=%22black%22 d=%22M2 2h4v3H5v1H2Z%22/%3E%3C/g%3E%3C/svg%3E") 6 repeat;
+  filter:drop-shadow(1px 1px 0 #eba343) drop-shadow(1px 1px 0 #cf7936)
+         drop-shadow(1px 1px 0 #a95b37)
+         drop-shadow(calc(var(--mz-depth) - 3px) calc(var(--mz-depth) - 3px) 0 var(--mz-shadow));
 }
-.mz-link .mz-rim::before,.mz-link .mz-rim::after {
-  --mz-stud:linear-gradient(#ffdf79 0 0);
-  --mz-lit:repeating-linear-gradient(var(--mz-axis),transparent 0 1px,#fff0a0 1px 3px,transparent 3px 6px);
-  --mz-shade:repeating-linear-gradient(var(--mz-axis),transparent 0 3px,#ed963b 3px 5px,transparent 5px 6px);
-}
-.mz-link .mz-rim::before {
-  content:""; position:absolute; inset:-3px;
-  --mz-axis:to right;
-  --mz-run:calc(100% - 6px);
-  background:
-    var(--mz-stud) left top / 2px 2px, var(--mz-stud) right top / 2px 2px,
-    var(--mz-stud) left bottom / 2px 2px, var(--mz-stud) right bottom / 2px 2px,
-    var(--mz-lit) center top / var(--mz-run) 1px,
-    var(--mz-shade) center top 1px / var(--mz-run) 1px,
-    var(--mz-lit) center bottom 1px / var(--mz-run) 1px,
-    var(--mz-shade) center bottom / var(--mz-run) 1px;
-  background-repeat:no-repeat;
-}
-@supports (width:round(down,10px,6px)) {
-  .mz-link .mz-rim::before { --mz-run:round(down,calc(100% - 6px),6px) }
-}
-.mz-link .mz-rim::after {
-  content:""; position:absolute; inset:0 -3px;
-  --mz-axis:to bottom;
-  background:
-    var(--mz-lit) left center / 1px 18px, var(--mz-shade) left 1px center / 1px 18px,
-    var(--mz-lit) right 1px center / 1px 18px, var(--mz-shade) right center / 1px 18px;
-  background-repeat:no-repeat;
+.mz-link:active .mz-rim {
+  filter:drop-shadow(1px 1px 0 #cf7936) drop-shadow(1px 1px 0 var(--mz-shadow));
 }
 
 .mz-link:is(:hover,:focus-visible,:active) { --mz-key:#ffe58f; color:var(--mz-ink) }
@@ -2228,7 +2203,6 @@ textarea { min-height:28dvh }
 }
 #list .it .byline > .credit { gap:8px; justify-content:flex-end; width:auto }
 #list .credit .mz-slot { align-self:center }
-#list .credit .mz-link:active { box-shadow:inset 0 0 0 2px var(--mz-key),inset 4px 4px #cb8136,inset -4px -4px #fff3bb,1px 1px #cf7936,2px 2px var(--mz-shadow) }
 @media (min-width:1200px) {
   #list .it .byline:has(> .codes.cve-summary),#list .it .byline:has(> .codes:not(.cve-summary) > .risk) {
     grid-template-columns:minmax(0,1fr) 200px;
