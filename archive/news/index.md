@@ -1,13 +1,13 @@
-# 0dayNews · Archivio notizie indicizzato
+# 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-21T16:20:51.018204Z
-- Notizie: 1415 · selezionate: 1387 · scartate: 28
+- Snapshot: 2026-12-21T16:31:18.700266Z
+- Notizie: 1416 · selezionate: 1388 · scartate: 28
 - Notizie con PoC: 74 · link PoC archiviati: 3522
 - PoC locali: 835
 
 ## Giorni
 
-- [2026-12-21](2026-12-21.md) — 80 notizie
+- [2026-12-21](2026-12-21.md) — 81 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
 - [2026-12-18](2026-12-18.md) — 123 notizie
@@ -73,13 +73,13 @@
 - **crypto** — 75 notizie
 - **difesa** — 274 notizie
 - **identita** — 95 notizie
-- **malware** — 491 notizie
+- **malware** — 492 notizie
 - **mobile** — 55 notizie
 - **network** — 130 notizie
 - **ot** — 46 notizie
-- **policy** — 107 notizie
+- **policy** — 108 notizie
 - **redteam** — 393 notizie
-- **ricerca** — 197 notizie
+- **ricerca** — 198 notizie
 - **supply** — 45 notizie
 - **threatintel** — 5 notizie
 - **vulnerabilita** — 620 notizie
@@ -144,7 +144,7 @@
 - **unit42** — 15 notizie
 - **watchtowr** — 1 notizie
 - **welivesecurity** — 57 notizie
-- **wired** — 22 notizie
+- **wired** — 23 notizie
 - **wiz** — 57 notizie
 
 ## CVE
@@ -425,6 +425,7 @@
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | hackread | Apple Approved Fake Meta Muse Apps That Could Steal Facebook Sessions |
 | [2026-12-21](2026-12-21.md) | Selezionata | policy | hackernews | Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography |
 | [2026-12-21](2026-12-21.md) | Selezionata | altro | darkreading | America's Cybersecurity Wake-Up Call |
+| [2026-12-21](2026-12-21.md) | Selezionata | ricerca | wired | Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | agendadigitale | AI Act e deepfake non consensuali, perché il divieto europeo non basta |
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | malwarebytes | A week in security (December 14 - December 20) |
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | securelist | A structured approach to SIEM operations: from onboarding log sources to detecting incidents |
