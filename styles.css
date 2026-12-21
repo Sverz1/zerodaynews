@@ -104,10 +104,10 @@ h1 { font-size:1.68rem; font-weight:550; letter-spacing:-.05em; display:flex }
 #active-filters > button:focus-visible { outline-offset:-2px }
 #active-filters > button.active-filter-with-icon { color:var(--ink); font-weight:570; border-block-end-color:var(--line) }
 #active-filters > button.active-filter-with-icon:is(:hover,:focus-visible) { border-block-end-color:var(--meta) }
-#active-filters > button[data-key="cat"].active-filter-with-icon { max-inline-size:none }
+#active-filters > button > .ic { flex:none }
 #active-filters > button > .active-filter-values { display:flex; align-items:center; gap:5px }
 .active-filter-val { display:inline-flex; align-items:center; gap:4px }
-.active-filter-divider { color:var(--meta) }
+.active-filter-val,.active-filter-val > span { min-inline-size:0; overflow:hidden; text-overflow:ellipsis }
 .active-filter-val .ic { flex:none; width:15px; height:15px; stroke-width:1.45 }
 .search { background:var(--field); border-radius:13px; border:1px solid var(--border); flex:1; height:3rem; padding:0 18px; gap:16px; min-width:0; color:var(--body) }
 .search:focus-within { border-color:var(--low); box-shadow:0 0 0 1px var(--low) }
@@ -260,6 +260,12 @@ summary { display:flex; align-items:center; gap:8px; list-style:none; color:var(
 #aside .source-facet-row [data-do="sourceChoices"][aria-expanded="true"] .ic { transform:none }
 #aside .scroll { overflow-anchor:none; scrollbar-gutter:stable }
 #aside #source-other[data-moving] { overflow-y:clip }
+#aside .facet-disclosure {
+  position:sticky; inset-block-start:0; z-index:1; margin-inline:-10px;
+  background:var(--bg);
+}
+#aside .facet-disclosure:has(> button[hidden]) { display:none }
+#aside .facet-tail .choice { scroll-margin-block-start:44px }
 #aside .scroll button.facet-more {
   display:flex; align-items:center; justify-content:center;
   inline-size:44px; block-size:44px; margin:0 auto; padding:0;
@@ -460,10 +466,13 @@ option { background:var(--bg) }
 .story-previews .preview-emblem {
   display:inline-grid; place-items:center; inline-size:30px; block-size:44px; cursor:default;
 }
-.story-previews .preview-emblem .ic { width:16px; height:16px; stroke-width:1.45; }
+.story-previews .preview-emblem > .ic {
+  width:16px; height:16px; stroke-width:1.65; stroke-linejoin:round;
+  transform:none; fill:none; transition:color .15s ease;
+}
 .story-previews .red-preview-emblem .ic { color:var(--heart); }
 .story-previews .reproduce-preview-emblem .ic { color:var(--critical); }
-.story-previews .red-preview-emblem:active .ic { fill:color-mix(in srgb,var(--heart) 52%,transparent); }
+
 
 @media (hover:hover) and (pointer:fine) and (not (any-pointer:coarse)) {
   @container (min-width:28rem) {
@@ -1248,6 +1257,9 @@ textarea { min-height:28dvh }
 @media (max-width:650px) {
   #list > :is(.ordinary-story,.featured-reading) { grid-template-columns:48px minmax(0,1fr) }
   #list > :is(.ordinary-story,.featured-reading) > .story-head > .ordinary-head-meta { max-inline-size:53% }
+  /* The following metadata may start in the clock column on phones.
+     Reserve the full bottom edge of the 44px target even without a summary. */
+  #list > :is(.ordinary-story,.featured-reading) > .copy > .story-disclosure { min-block-size:36px }
   #list > :is(.ordinary-story,.featured-reading) .headline { display:block }
   #list > :is(.ordinary-story,.featured-reading) .headline > .category {
     position:absolute;
@@ -1394,7 +1406,9 @@ textarea { min-height:28dvh }
 }
 .story-tools .story-previews .preview-emblem:is(:hover,:focus-visible) { color:var(--ink); }
 .story-tools .story-previews .preview-emblem:focus-visible { outline:2px solid var(--low); outline-offset:-2px; }
-.story-tools .story-previews .preview-emblem[aria-expanded="true"] > .ic { fill:currentColor; }
+.story-tools .story-previews .preview-emblem:is(:hover,:focus-visible,:active,[aria-expanded=true]) > .ic {
+  color:var(--ink); transform:none; fill:none;
+}
 .story-tools .story-previews .preview-emblem[aria-expanded="true"] { color:var(--ink); }
 
 
@@ -1726,10 +1740,9 @@ textarea { min-height:28dvh }
 .related li time,.related li small{font-size:.76rem;color:var(--meta)}.related-save{color:var(--heart);min-height:44px;width:44px}
 .related-save[aria-pressed=true] .ic{fill:currentColor}
 .ttl .company {
-  vertical-align:middle; font-size:.785rem; font-weight:550; letter-spacing:normal; color:var(--meta);
-  line-height:1.35; max-inline-size:100%; overflow-wrap:anywhere; margin-inline-end:.65em;
+  vertical-align:middle; inline-size:20px; block-size:20px; margin-inline-end:7px; font-size:0;
 }
-.company img{width:16px;height:16px;flex:none;object-fit:contain;background:#fff;border-radius:4px}
+.company img{width:20px;height:20px;flex:none;object-fit:contain;background:#fff;border-radius:4px}
 #reader .it .byline .codes,#reader .it .cve-head{flex-wrap:wrap;align-items:center}
 #reader .codes button.reported-poc {
   align-items:center; min-height:36px; gap:4px; padding:0 4px; background:none; border:0;

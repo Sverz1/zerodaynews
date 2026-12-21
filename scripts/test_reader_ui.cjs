@@ -5,9 +5,9 @@ const origin=process.env.READER_BASE||'http://127.0.0.1:4188';
 assert.equal(new URL(origin).hostname,'127.0.0.1');
 const cats=['vulnerabilita','malware','breach','ricerca','difesa','cloud','identita','policy','ot','altro'];
 const data={newest:1797814800,generatedAt:'2026-12-21T01:00:00Z',categories:cats.map(id=>({id})),
- sources:Array.from({length:11},(_,i)=>({id:'journal'+i,name:'Journal '+i})),links:{},stories:[],cves:{},
- items:Array.from({length:150},(_,i)=>({id:'a'+String(i).padStart(7,'0'),cat:cats[i%10],genre:'media',
- source:'journal'+(i%11),title:'Paper moon '+i,added:1797814800-i*600,why:'Edizione di dicembre',
+ sources:Array.from({length:24},(_,i)=>({id:'journal'+i,name:'Journal '+i})),links:{},stories:[],cves:{},
+ items:Array.from({length:346},(_,i)=>({id:'a'+String(i).padStart(7,'0'),cat:cats[i%10],genre:'media',
+ source:'journal'+(i<150?i%10:10+Math.floor((i-150)/14)),title:'Paper moon '+i,added:1797814800-i*600,why:'Edizione di dicembre',
  why_en:'December edition',hot:i%3===0,scartata:false,refs:[],fixes:[],cve:[],poc:{available:i%2===0},known:i%3===0}))};
 async function test(browser,width,lang){
  const touch=width<600, errors=[];
@@ -53,6 +53,38 @@ async function test(browser,width,lang){
  assert.equal(await page.locator('#demo-trigger,#sample-list').count(),0);
  assert.equal((await loc(po).textContent()).trim(),'PoC');
  assert.ok(!new URL(page.url()).searchParams.has('demo'));
+ // Ten sources have exactly 15 stories each, the other fourteen have 14.
+ await page.evaluate(()=>scrollTo(0,680));
+ if(touch)await click('#filt');
+ if(await loc('#source-choices').isHidden())await click('[data-do=sourceChoices]');
+ for(const [selector,rows,small,large] of [[all,'.cats',6,10],['[data-do=moreSources]','#source-choices',10,24]]){
+  const button=loc(selector);
+  await button.evaluate(n=>{
+   const sc=n.closest('.scroll');
+   sc.scrollTop+=n.getBoundingClientRect().top-sc.getBoundingClientRect().top-sc.clientHeight*.55;
+  });
+  const point=()=>button.evaluate(n=>{
+   const sc=n.closest('.scroll'),box=n.getBoundingClientRect();
+   return [sc.scrollTop,box.y,scrollY,document.elementFromPoint(box.x+22,box.y+22)?.closest('button')===n];
+  });
+  const start=await point();
+  assert.ok(start[0]>0 && start[3],JSON.stringify({width,selector,start}));
+  const visible=()=>page.locator(rows+' .choice:visible').count();
+  assert.equal(await visible(),small);
+  for(const size of [large,small]){
+   await click(selector);
+   for(const ms of [75,230]){await page.waitForTimeout(ms);assert.deepEqual(await point(),start)}
+   assert.equal(await visible(),size);
+  }
+ }
+ const search=loc('[data-search=fonte]');
+ await search.fill('Journal 23');
+ assert.equal(await page.locator('#source-choices .choice:visible').count(),1);
+ await click('#source-other [data-value=journal23]');
+ await search.fill('');
+ assert.match(await loc('[data-do=moreSources]').getAttribute('aria-label'),/Journal 23/);
+ await click('.sidebar-clear');
+ if(touch)await click('#aside [data-do=apply]');
  for(const top of [670,100000]){
   await page.evaluate(y=>scrollTo(0,y),top);
   if(touch)await click('#filt');

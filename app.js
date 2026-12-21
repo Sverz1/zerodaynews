@@ -374,6 +374,7 @@
     if (k==='periodo') return unique(['7g',...DATA.items.map(it=>it.date.slice(0,7)),...selected(k)]);
     return unique(DATA.items.flatMap(it=>it.values[k]));
   }
+  const compactCategoryCount=6, compactSourceMinimum=15;
   let showAll=false;
   function facet(k) {
     const values=options(k);
@@ -400,21 +401,28 @@
     const tools=`<div class="group-tools">${inlineClear?'':clear}
       ${cat?button('none',text('Nessuna','None'),`data-key="${k}"`):''}</div>`;
     const search=searchable?`<input type="search" data-search="${k}" placeholder="${t(k)}" aria-label="${text('Cerca','Find')} · ${t(k)}">`:'';
-    const renderRows=list=>list.map((v,i)=>{
+    const renderRows=list=>list.map(v=>{
       const name=filterLabel(k,v);
       const active=chosen.includes(v);
-      const hide=cat && i>=6 && !showAll;
       const code=['country','publisher'].includes(k)?' '+v:'';
       const count=counts.get(v)||0;
       return button('facet',`${cat?icon(v):''}<span>${esc(name)}${code?` <small>${code}</small>`:''}</span>
         <span class="num">${count}</span>${cat?`<span class="choice-status" aria-hidden="true">${active?icon('check'):''}</span>`:active?icon('check'):''}`,
-        `class="choice" data-key="${k}" data-value="${esc(v)}" ${on(active)} ${hide?'hidden':''}`);
+        `class="choice" data-key="${k}" data-value="${esc(v)}" ${on(active)}`);
     }).join('');
+    // Keep the disclosure at the boundary. Appending rows above it moves the
+    // target out from under the pointer and out of a scrolled drawer.
+    const extra=(list,action,id,open)=>list.length?`<div class="facet-tail">
+      <div class="facet-disclosure">${moreChoices(action,open)}</div>
+      <div id="${id}" ${open?'':'hidden inert'}>${renderRows(list)}</div></div>`:'';
     let content;
     if (k==='fonte') {
-      const primary=v=>(totals.get(v)||0)>=5;
-      const others=rows.filter(v=>!primary(v));
-      content=renderRows(rows.filter(primary))+(others.length?`<div id="source-other" hidden inert>${renderRows(others)}</div>`+moreChoices('moreSources'):'');
+      const primary=v=>(totals.get(v)||0)>=compactSourceMinimum;
+      content=renderRows(rows.filter(primary))+
+        extra(rows.filter(v=>!primary(v)),'moreSources','source-other',false);
+    } else if (cat) {
+      content=renderRows(rows.slice(0,compactCategoryCount))+
+        extra(rows.slice(compactCategoryCount),'all','category-other',showAll);
     } else content=renderRows(rows);
     if (k==='fonte') return `<section class="source-facet"><div class="source-facet-row">
       <label class="source-search">${icon('cerca')}<input type="search" data-search="fonte" placeholder="${text('Cerca…','Search…')}" aria-label="${text('Cerca fonti','Search sources')}" aria-controls="source-choices" autocomplete="off"></label>
@@ -425,8 +433,7 @@
     if (cat) return `<section class="cats">${geo?`<div class="cap">${t(k)}
       ${button('catTools',icon('filtri'),label(t('filters'))+` aria-expanded="${!!chosen.length}"`)}</div>
       <div id="catTools" ${chosen.length?'':'hidden'}>${tools}</div>`:
-      `<div class="cap stable-category-tools"><span>${t(k)}</span>${chosen.length?clear:''}</div>`}<div id="category-choices">${content}</div>
-      ${rows.length>6?moreChoices('all',showAll):''}</section>`;
+      `<div class="cap stable-category-tools"><span>${t(k)}</span>${chosen.length?clear:''}</div>`}<div id="category-choices">${content}</div></section>`;
     if (inlineClear) return `<div class="genre-facet"><details data-group="${k}"><summary><span class="facet-glyph">${icon(filterGlyphs[k])}</span>${t(k)} ${chosen.length?'· '+chosen.length:''} ${icon('down')}</summary>
       ${content}${k==='periodo'?periodCalendar():''}</details>${chosen.length?clear:''}</div>`;
     return `<details data-group="${k}"><summary>${t(k)} ${chosen.length?'· '+chosen.length:''} ${icon('down')}</summary>
@@ -459,7 +466,7 @@
     el.type='button';
     el.className='facet-more';
     el.dataset.do=action;
-    el.setAttribute('aria-controls',action==='moreSources'?'source-other':'category-choices');
+    el.setAttribute('aria-controls',action==='moreSources'?'source-other':'category-other');
     setDisclosureName(el,open);
     el.innerHTML='<span aria-hidden="true">…</span>';
     return el.outerHTML;
@@ -525,22 +532,14 @@
     choices.hidden=!open;
     $('[data-do="sourceChoices"]').setAttribute('aria-expanded',open);
   }
-  function showSourceTail(other, more, visible, animate) {
+  function showSourceTail(other, visible, animate) {
     const from=other.getBoundingClientRect().height;
     // Search, redraws and interrupted toggles must supersede any old animation.
     other.getAnimations().forEach(a=>{ a.onfinish=null; a.cancel(); });
     other.inert=!visible;
-    const scroller=more.closest('.scroll');
-    const keepFocusVisible=()=>{
-      if (visible || document.activeElement!==more || !scroller) return;
-      const limit=scroller.getBoundingClientRect(), box=more.getBoundingClientRect();
-      if (box.top<limit.top) scroller.scrollTop+=box.top-limit.top-4;
-      else if (box.bottom>limit.bottom) scroller.scrollTop+=box.bottom-limit.bottom+4;
-    };
     const finish=()=>{
       other.hidden=!visible;
       delete other.dataset.moving;
-      if (animate) keepFocusVisible();
     };
     if (!animate || reduced.matches || !other.animate) { finish(); return; }
     other.dataset.moving='';
@@ -563,8 +562,14 @@
     const expanded=other.dataset.expanded==='true';
     const more=$('[data-do="moreSources"]',container);
     more.hidden=!!term;
-    showSourceTail(other,more,!!term || expanded,animate);
+    showSourceTail(other,!!term || expanded,animate);
     setDisclosureName(more,expanded);
+    const folded=$$('.choice[aria-pressed=true]',other).map(row=>filterLabel('fonte',row.dataset.value));
+    if(!expanded && folded.length) {
+      const selectedNames=text('Fonti selezionate','Selected sources')+' · '+folded.join(', ');
+      more.dataset.tip+=' · '+selectedNames;
+      more.setAttribute('aria-label',more.getAttribute('aria-label')+' · '+selectedNames);
+    }
   }
   function baselineOriginalArticle(it,a) {
     // The verified editorial article is separate from the vendor reference in it.url.
@@ -740,8 +745,13 @@
     const v=it.vendor;
     if(!it.cve?.length || !v?.name || v.name===sources.get(it.source)?.name)return '';
     const file=Object.hasOwn(companyMarks,v.id)?companyMarks[v.id]:'';
-    return `<span class="company">${file?`<img width="16" height="16" alt="" src="assets/${esc(file)}">`:''}<span class="sr">${text('Produttore','Vendor')} </span>${esc(v.name)}</span>`;
+    if(!file)return '';
+    const name=esc(v.name);
+    return `<span class="company" title="${name}"><img width="20" height="20" alt="${name}" src="assets/${esc(file)}"></span>`;
   }
+  document.addEventListener('error',event=>{
+    if(event.target.matches?.('.company > img'))event.target.parentElement.remove();
+  },true);
   function cveSummary(it) {
     const ids=unique(it.cve||[]);
     const poc=staticPocIndicator(it);
@@ -1029,13 +1039,13 @@
     const markup=active.map(k=>{
       const ids=k==='cat'?selected(k):[];
       const value=groups.includes(k)?selected(k).map(v=>v==='-'?'∅':filterLabel(k,v)).join(', '):t(k);
-      const catIcon=id=>/^[a-z][a-z0-9-]*$/.test(id) && options('cat').includes(id);
-      const glyph=k==='cat'?ids.some(catIcon):filterGlyphs[k];
-      const shown=k==='cat'&&glyph?ids.map(id=>`<span class="active-filter-val">${catIcon(id)?icon(id):''}<span>${esc(id==='-'?'∅':filterLabel(k,id))}</span></span>`)
-        .join('<span class="active-filter-divider" aria-hidden="true">·</span>'):
-        `<span class="active-filter-val">${glyph?icon(glyph):''}<span>${esc(value)}</span></span>`;
-      return button('clear',glyph?`<span class="active-filter-values">${shown}</span>`+icon('chiudi'):`<span>${esc(value)}</span>`+icon('chiudi'),
-        `data-key="${k}" ${glyph?'class="active-filter-with-icon" ':''}aria-label="${esc(text('Rimuovi filtro: ','Remove filter: ')+value)}"`);
+      const many=ids.length>1;
+      const single=ids.length===1 && options('cat').includes(ids[0])?ids[0]:null;
+      const glyph=k==='cat'?(many?'filtri':single):filterGlyphs[k];
+      const summary=many?ids.length+text(' categorie',' categories'):value;
+      const shown=`<span class="active-filter-val">${glyph?icon(glyph):''}<span>${esc(summary)}</span></span>`;
+      return button('clear',`<span class="active-filter-values">${shown}</span>`+icon('chiudi'),
+        `data-key="${k}" ${glyph?'class="active-filter-with-icon" ':''}${label(text('Rimuovi filtro: ','Remove filter: ')+value,many?value:'')}`);
     }).join('');
     if (strip.renderedFilters===markup) return;
     strip.renderedFilters=markup;
@@ -1963,9 +1973,9 @@
     },
     all({btn}) {
       showAll=!showAll;
-      for (const row of $$('#category-choices .choice').slice(6)) row.hidden=!showAll;
+      const other=$('#category-other');
+      other.hidden=other.inert=!showAll;
       setDisclosureName(btn,showAll);
-      if(btn.matches(':focus-visible'))btn.scrollIntoView({block:'nearest'});
     },
     sort() { sourceSort=sourceSort==='count'?'name':'count'; sidebar(); },
     catTools({btn}) {
@@ -2088,7 +2098,7 @@
     e.preventDefault();
     e.stopImmediatePropagation();
     setSourcesOpen(e.key!=='Escape');
-    if (e.key==='ArrowDown') $('#source-choices .choice:not([hidden]), #source-choices summary')?.focus();
+    if (e.key==='ArrowDown') $$('#source-choices .choice').find(row=>!row.hidden && !row.closest('[inert]'))?.focus();
   });
   document.addEventListener('change',e=>{
     const {id,dataset,checked,value}=e.target;

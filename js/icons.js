@@ -20,9 +20,9 @@ document.body.insertAdjacentHTML('afterbegin', `<svg width="0" height="0" aria-h
   <symbol id="i-ricerca" viewBox="0 0 24 24"><path d="M10 2v7.53a2 2 0 0 1-.21.9L4.72 20.55A1 1 0 0 0 5.62 22h12.76a1 1 0 0 0 .9-1.45l-5.07-10.12a2 2 0 0 1-.21-.9V2"/><path d="M8.5 2h7"/><path d="M7 16h10"/></symbol>
   <symbol id="i-difesa" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="m9 12 2 2 4-4"/></symbol>
   <symbol id="i-story-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></symbol>
-  <symbol id="i-reproduce-preview-emblem" viewBox="0 0 24 24"><path d="M11 19c-4-1.6-7-4.1-7-8V6l6-3 5 2m-5 14 2 1m1-8 7-7 2-1-1 3-7 7m-2-3 4 4m-2-2-3 3"/></symbol>
+  <symbol id="i-reproduce-preview-emblem" viewBox="0 0 24 24"><path d="M15 5 10 3 3 6v5c0 4 3 7 7 9l3-2m-1-6 6-7 3-1-1 4-6 6m-4-4 6 6m-3-3-4 4"/></symbol>
   <symbol id="i-poc-preview-emblem" viewBox="0 0 15 18"><path d="M9.6.7 2.3 10h4l-1.6 7.3 8-10h-4L9.6.7Z"/></symbol>
-  <symbol id="i-red-preview-emblem" viewBox="0 0 24 24"><path d="m7.5 13.5 9.5-9.5 4-1-1 4-9.5 9.5Z"/><path fill="none" d="m9.5 14.5 8-8M5.5 12.5l6 6m-4-3-4 4 1 1 4-4"/></symbol>
+  <symbol id="i-red-preview-emblem" viewBox="0 0 24 24"><path d="M8 13 17 4l4-1-1 4-9 9M5 11l8 8m-4-4-5 5m-1-1 2 2"/></symbol>
   <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M17.5 19a4.5 4.5 0 0 0 .5-8.97A7 7 0 0 0 5.06 9.6 5.5 5.5 0 0 0 6.5 19z"/></symbol>
   <symbol id="i-identita" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="m11 12 8-8M16 7l3 3M18 5l2 2"/></symbol>
   <symbol id="i-policy" viewBox="0 0 24 24"><path d="M12 3v18M7 21h10"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1z"/><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1z"/></symbol>
