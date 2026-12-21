@@ -1,0 +1,53 @@
+name: Generate OpenRouter prompts
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 */2 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: generate-prompts
+  cancel-in-progress: false
+
+jobs:
+  prompts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Generate missing prompts with OpenRouter
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTERAPI }}
+          OPENROUTER_MODEL: deepseek/deepseek-v4.1-flash-1214
+          PROMPT_CONCURRENCY: "12"
+        run: node scripts/generate_prompts.mjs
+
+      - name: Commit prompt cache
+        shell: bash
+        run: |
+          if [ -z "$(git status --porcelain prompts)" ]; then
+            echo "No prompt changes"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add prompts
+          git commit -m "Generate OpenRouter prompt cache"
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin main
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            sleep 5
+          done
+          echo "Unable to push prompt cache" >&2
+          exit 1

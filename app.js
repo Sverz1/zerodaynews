@@ -1193,12 +1193,27 @@
   };
   const featuredDefensiveModes=['defense','identifyBreach','recovery'];
   const promptDrafts=new WeakMap();
+  const promptCacheFiles=new Map();
   function promptLabel(mode,featured) {
     return text(...defensiveModes[mode].label);
   }
+  async function cachedPrompt(mode,it,code) {
+    if (!window.OBS_PROMPT_ITEMS?.[it.id]) return null;
+    if (!promptCacheFiles.has(it.id)) {
+      promptCacheFiles.set(it.id,getJSON('prompts/'+it.id+'.json').catch(()=>null));
+    }
+    const cache=await promptCacheFiles.get(it.id);
+    const entry=cache?.[`${code||'-'}:${lang}:${mode}`];
+    if (!entry?.prompt) return null;
+    return {prompt:window.ZeroPromptAI.cleanOutput(entry.prompt),model:entry.model||'openrouter',via:'cache'};
+  }
 
-  async function callPromptModel(mode,it,code,signal) {
+  async function callPromptModel(mode,it,code,signal,force=false) {
     if (!window.ZeroPromptAI) throw new Error('Modulo AI non caricato');
+    if (!force) {
+      const cached=await cachedPrompt(mode,it,code);
+      if (cached) return cached;
+    }
     const messages=window.ZeroPromptAI.buildMessages({kind:mode,lang,item:it,code:code||'',data:DATA});
     const basePayload={messages,temperature:0.2,max_tokens:4000};
     let proxyError='';
@@ -1364,7 +1379,7 @@
       current.abort=controller; current.loading=true; current.error=''; current.editing=false;
       entry=current; clearCopy(); refresh();
       try {
-        const result=await callPromptModel(mode,it,target,controller.signal);
+        const result=await callPromptModel(mode,it,target,controller.signal,force);
         if (panel.hidden || panel.dataset.promptTone!==mode || state.code!==target) return;
         current.draft=result.prompt; current.model=result.model||''; current.via=result.via||'';
         current.generated=true; current.loading=false; current.abort=null;
