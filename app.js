@@ -78,7 +78,14 @@
   const locale = () => lang==='en'?'en-GB':'it-IT';
   const dateFmt = new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Rome'});
   const dateOf = n => dateFmt.format(new Date(n*1000));
-  const formatted = (n,opts) => new Date(n*1000).toLocaleString(locale(),{timeZone:'Europe/Rome',...opts});
+  // The reader uses a small fixed set of date formats in each language.
+  const formats=new Map();
+  function formatted(n,opts) {
+    const key=locale()+JSON.stringify(opts);
+    if(!formats.has(key))formats.set(key,new Intl.DateTimeFormat(locale(),{timeZone:'Europe/Rome',...opts}));
+    const date=new Date(n*1000);
+    return Number.isFinite(date.getTime())?formats.get(key).format(date):date.toString();
+  }
   const captureValue = item => item?.captured_time || item?.captured_at || '';
   const captureLabel = value => {
     const raw=String(value||'').trim();
@@ -212,7 +219,7 @@
     if (enabled('unread')) params.delete('read');
     if (enabled('pref')) params.delete('hot');
     sync(mode);
-    render();
+    render(!geo && Object.keys(values).length===1 && Object.hasOwn(values,'q'));
   }
   let lastEdition;
   function editionContent({generatedAt,generatedLabel,...content}) {
@@ -276,9 +283,13 @@
     return (inItaly() && section()==='abroad' && candidates.find(a=>a.publisher_country!=='IT' && a.event_countries.includes('IT'))) ||
       candidates.find(a=>a.language===lang) || candidates[0] || it.articles[0];
   }
-  function matches(it,except) {
+  let lastQuery, terms;
+  function matchesReading(it) {
+    return !(enabled('read') && !read.has(it.id) || enabled('unread') && read.has(it.id));
+  }
+  function matchesBase(it,except) {
     if (enabled('pref') && !saved(it)) return false;
-    if (except!=='reading' && (enabled('read') && !read.has(it.id) || enabled('unread') && read.has(it.id))) return false;
+    if (except!=='reading' && !matchesReading(it)) return false;
     if (!geo) {
       if (enabled('scartate') ? !it.scartata : !enabled('pref') && it.scartata) return false;
       if (enabled('cve') && !(Array.isArray(it.cve) && it.cve.some(id=>typeof id==='string' && id.trim()))) return false;
@@ -290,9 +301,42 @@
           section()==='national' && except!=='region' && it.regions.length && it.articles.every(a=>a.type==='local'||DATA.outlets[a.feed]?.regional))) return false;
       if (!it.articles.some(a=>matchArticle(a,except))) return false;
     }
-    if (wanted('q') && !norm(wanted('q')).trim().split(/\s+/).every(v=>it.query.includes(v))) return false;
+    const query=wanted('q');
+    if(query!==lastQuery) {
+      lastQuery=query;
+      terms=query?norm(query).trim().split(/\s+/):[];
+    }
+    return !query || terms.every(v=>it.query.includes(v));
+  }
+  function matches(it,except) {
+    if(!matchesBase(it,except))return false;
     return groups.every(k=>k===except || !params.has(k) || geo && k in articleFields ||
       selected(k).some(v=>it.values[k].includes(v)));
+  }
+  // A facet counts matches with only its own restriction lifted. An item
+  // failing two groups cannot contribute to any of the displayed totals.
+  function newsView() {
+    const counts=Object.fromEntries(groups.map(k=>[k,new Map()]));
+    const active=groups.filter(k=>params.has(k)).map(k=>[k,selected(k)]);
+    const matching=[], reading={read:0,unread:0};
+    items: for(const it of DATA.items) {
+      if(!matchesBase(it,'reading'))continue;
+      let excluded;
+      for(const [k,values] of active) {
+        if(values.some(v=>it.values[k].includes(v)))continue;
+        if(excluded)continue items;
+        excluded=k;
+      }
+      if(!excluded)reading[read.has(it.id)?'read':'unread']++;
+      if(!matchesReading(it))continue;
+      if(!excluded)matching.push(it);
+      for(const k of groups) {
+        if(excluded && excluded!==k)continue;
+        const map=counts[k];
+        for(const v of it.values[k])map.set(v,(map.get(v)||0)+1);
+      }
+    }
+    return {matching,counts,reading};
   }
   function ranked(items) {
     const latest=(wanted('order')||(geo?'featured':'latest'))==='latest';
@@ -431,6 +475,8 @@
       </nav>
     </div>
     <dialog id="panel" aria-labelledby="heading"></dialog><div id="toast" role="status"></div>`;
+    rowObserver.disconnect();
+    rowObserver.observe($('#list'),{subtree:true,childList:true,attributeFilter:['class','aria-expanded','aria-pressed','inert','hidden']});
     $('#reader').setAttribute('aria-busy','false');
     timeline?.destroy();
     timeline=createTimeline($('#timeline'), {geo,text,summary,category:t,shortDate:d=>day(d,true),escape:esc,score,
@@ -464,11 +510,11 @@
   }
   const compactCategoryCount=10, compactSourceMinimum=15;
   let showAll=false;
-  function facet(k) {
+  function facet(k,view) {
     const values=options(k);
     const chosen=selected(k);
-    const counts=new Map();
-    for (const it of DATA.items.filter(it=>matches(it,k))) {
+    const counts=view?.counts[k] || new Map();
+    if(!view)for (const it of DATA.items.filter(it=>matches(it,k))) {
       const vals=geo && k in articleFields ? unique(it.articles.filter(a=>matchArticle(a,k)).map(a=>a[articleFields[k]])):it.values[k];
       for (const v of vals) counts.set(v,(counts.get(v)||0)+1);
     }
@@ -565,7 +611,19 @@
     el.innerHTML='<span aria-hidden="true">…</span>';
     return el.outerHTML;
   }
-  function sidebar() {
+  // Typing changes the counts, but not the order, labels or selected choices.
+  function refreshCounts(counts) {
+    const aside=$('#aside');
+    for(const choice of $$('[data-do="facet"]',aside)) {
+      const num=$('.num',choice);
+      const next=String(counts[choice.dataset.key].get(choice.dataset.value)||0);
+      if(num.textContent!==next)num.textContent=next;
+    }
+    $('.sidebar-clear',aside).hidden=!canClearFilters();
+    const search=$('[data-search="fonte"]',aside);
+    if(search?.value)filterChoices(search);
+  }
+  function sidebar(snapshot) {
     const a=$('#aside'), sc=$('.scroll',a);
     const y=sc?.scrollTop||0;
     const opened=$$('details[open]',a).map(d=>d.dataset.group);
@@ -594,7 +652,7 @@
         <span id="sidebar-filter-title">${icon('funnel')}<span>${t('filters')}</span></span>
         ${button('clearAll',icon('broom')+`<span>${text('Azzera filtri','Clear filters')}</span>`,'class="sidebar-clear" '+(canClearFilters()?'':'hidden'))}
       </div><div class="quick-options">${flag('poc')+flag('exploit')+flag('scartate')+flag('cve')}</div></section>
-      ${groups.map(facet).join('')}
+      ${groups.map(k=>facet(k,snapshot)).join('')}
       </div><div class="bottom">${button('settings',t('settings'))}
       ${button('how','?',label(t('how')))}${button('apply',text('Applica','Apply'),'class="apply"')}</div>`;
     if (openMonth) {
@@ -611,7 +669,7 @@
       filterChoices(input);
     }
     setSourcesOpen(sourceOpen);
-    $('.scroll',a).scrollTop=y;
+    if(y)$('.scroll',a).scrollTop=y;
     if (current.dataset.search==='fonte' || focus?.[0]==='clear' && focus[1]==='fonte')
       $('[data-search="fonte"]',a)?.focus({preventScroll:true});
     if (summaryGroup) $('[data-group="'+summaryGroup+'"] summary',a)?.focus({preventScroll:true});
@@ -631,6 +689,11 @@
   // sidebar, so a close can return there even after a filter redraw.
   const facetOrigins=new Map();
   function showFacetTail(other, visible, animate) {
+    if(!animate && !other.hasAttribute('data-moving')) {
+      other.inert=!visible;
+      other.hidden=!visible;
+      return;
+    }
     const sc=other.closest('.scroll'), btn=other.nextElementSibling.querySelector('button');
     const from=other.getBoundingClientRect().height, start=sc.scrollTop;
     const pos=btn.getBoundingClientRect().top-sc.getBoundingClientRect().top;
@@ -1452,38 +1515,85 @@
   function dayDivider(date) {
     return `<h2 class="day-divider" data-date="${esc(date)}"><time datetime="${esc(date)}">${esc(day(date))}</time></h2>`;
   }
+  // Keep only unchanged nodes in the current page. Discard a row's comparison
+  // key as soon as its controls, expansion state or contents have changed.
+  const renderedRows=new WeakMap();
+  function invalidateRows(records) {
+    for(const {target} of records) {
+      const row=target.closest?.('#list > .it');
+      if(row)renderedRows.delete(row);
+    }
+  }
+  const rowObserver=new MutationObserver(invalidateRows);
+  function paintRows(list,parts,more) {
+    invalidateRows(rowObserver.takeRecords());
+    const previous=new Map();
+    if(!more)for(const el of list.children) {
+      const html=renderedRows.get(el);
+      if(html)previous.set(html,el);
+    }
+    const rows=parts.map(html=>{
+      const row=previous.get(html);
+      previous.delete(html);
+      return row;
+    });
+    const retained=new Set(rows.filter(Boolean));
+    if(!more) {
+      if(!retained.size)list.replaceChildren();
+      else for(const el of [...list.children])if(!retained.has(el))el.remove();
+    }
+    // Parse consecutive new cards in a single batch. A day separator can
+    // occur more than once, so reuse each existing element at most once.
+    let cursor=more?null:list.firstElementChild;
+    for(let i=0;i<parts.length;) {
+      if(rows[i]) {
+        const el=rows[i++];
+        if(cursor!==el)list.insertBefore(el,cursor);
+        cursor=el.nextElementSibling;
+      } else {
+        const start=i;
+        while(i<parts.length && !rows[i])i++;
+        const previousNode=cursor?cursor.previousElementSibling:list.lastElementChild;
+        const html=parts.slice(start,i).join('');
+        if(cursor)cursor.insertAdjacentHTML('beforebegin',html);
+        else list.insertAdjacentHTML('beforeend',html);
+        let el=previousNode?previousNode.nextElementSibling:list.firstElementChild;
+        for(let j=start;j<i && el;j++,el=el.nextElementSibling)renderedRows.set(el,parts[j]);
+      }
+    }
+  }
   function append(start) {
-    let html='';
+    const parts=[];
     for (let i=start;i<Math.min(limit,visible.length);i++) {
       const it=visible[i], previous=visible[i-1];
-      if (!previous || it.date!==previous.date) {
-        html+=dayDivider(it.date);
-      }
-      html+=article(it);
+      if (!previous || it.date!==previous.date)parts.push(dayDivider(it.date));
+      parts.push(article(it));
     }
-    $('#list').insertAdjacentHTML('beforeend',html);
+    if(parts.length)paintRows($('#list'),parts,start>0);
     $('#more').hidden=limit>=visible.length;
     $('#more').textContent=text('Altre notizie','More stories')+' · '+Math.max(0,visible.length-limit);
   }
-  function render() {
+  function render(searchOnly=false) {
     // All read controls share this path, including Clear, saved items and refresh.
     // The browser may clamp scrollTop while replacing the rows. Restore only a
     // valid position in the finished document, with no trailing blank spacer.
     const viewport=document.scrollingElement, before=viewport.scrollTop;
-    sidebar();
+    const snapshot=geo?null:newsView();
+    if(searchOnly && snapshot && $('#period-calendar')?.inert!==false)refreshCounts(snapshot.counts);
+    else sidebar(snapshot);
     if ($('#q').value!==(wanted('q')||'')) $('#q').value=wanted('q')||'';
     const order=wanted('order')||(geo?'featured':'latest');
     if (geo) $('#order').value=order;
     else for (const button of $$('[data-order-mode]')) button.setAttribute('aria-pressed',String(button.dataset.orderMode===order));
     if(!geo) $('.order-modes [data-key=breaking]').setAttribute('aria-pressed',String(enabled('breaking')));
-    const matching=DATA.items.filter(it=>matches(it));
+    const matching=snapshot?.matching || DATA.items.filter(it=>matches(it));
     const direct=byId.get(wanted('item'));
     const includeDirect=direct && !enabled('cve') && !enabled('breaking') && !enabled('exploit') && !enabled('poc') && !matching.includes(direct) && !enabled('hot') && !enabled('pref') && !enabled('read') && !enabled('unread') && !enabled('scartate');
     if (!geo && includeDirect) matching.push(direct);
     visible=ranked(matching);
     const mustCount=$('#aside .must-count');
     if(mustCount)mustCount.textContent=' · '+visible.length;
-    updateReadingCounts();
+    updateReadingCounts(snapshot?.reading);
     updateMarkView();
     if (geo && includeDirect) visible.unshift(direct);
     limit=Math.max(limit,visible.indexOf(direct)+1);
@@ -1492,7 +1602,7 @@
     const status=viewKey()!=='selezione'?viewName(viewKey()):inItaly()?t(section()):'';
     const regionInfo=inItaly() && section()==='regions' && !wanted('region') ? text('Le regioni con 0 notizie non hanno aggiornamenti verificati.','Regions with 0 stories have no verified updates.') : '';
     $('#count').innerHTML=`${status?status+' · ':''}${!geo||active.length||status||wanted('q')?`<span>${summary(visible.length)}</span>`:''} ${regionInfo?'<small>'+regionInfo+'</small>':''}`;
-    $('#list').innerHTML=visible.length?'':`<p class="empty" role="status">${enabled('exploit')?
+    if(!visible.length)$('#list').innerHTML=`<p class="empty" role="status">${enabled('exploit')?
       text('Nessuna notizia con sfruttamento documentato per questi filtri.','No stories with documented exploitation match these filters.'):
       enabled('poc')?text('Nessuna segnalazione di PoC pubblica per questi filtri.','No public PoC reports match these filters.'):
       inItaly() && section()==='regions'?
@@ -2171,10 +2281,10 @@
       $('textarea').select();
     }
   }
-  function updateReadingCounts() {
+  function updateReadingCounts(tallies) {
     // Use all matching stories, including later pages and the opposite reading state.
-    const counts={read:0,unread:0};
-    for(const it of DATA.items){
+    const counts=tallies || {read:0,unread:0};
+    if(!tallies)for(const it of DATA.items){
       if(matches(it,'reading'))counts[read.has(it.id)?'read':'unread']++;
     }
     for(const btn of $$('#aside .mode-state button')){
@@ -2735,8 +2845,12 @@
     }
   }
   try {
+    // Chromium on Linux otherwise probes several absent Mac/Windows families
+    // synchronously before reaching the same Arial/sans-serif fallback.
+    if(navigator.userAgentData?.platform==='Linux')
+      document.documentElement.style.setProperty('--reader-side-stack','Arial,sans-serif');
     DATA=window.OBS_DATA;
-    // The faces are already embedded in the stylesheet. Avoid a frame in fallback type.
+    // The primary faces are embedded in the stylesheet. Avoid a frame in fallback type.
     if(document.fonts)await Promise.allSettled(['400 16px Inter','500 14px "IBM Plex Mono"','600 14px "IBM Plex Mono"']
       .map(face=>document.fonts.load(face)));
     start(true);
