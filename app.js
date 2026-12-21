@@ -36,7 +36,7 @@
   const names = {
     vulnerabilita:['Vulnerabilità','Vulnerabilities'], malware:['Malware'], breach:['Data breach'],
     ricerca:['Ricerca','Research'], difesa:['Difesa','Defense'], cloud:['Cloud & Infra'],
-    identita:['Identità e accessi','Identity & Access'], policy:['Policy e privacy','Policy & Privacy'],
+    identita:['Identità e accessi','Identity & Access'], mobile:['Mobile','Mobile'], policy:['Policy e privacy','Policy & Privacy'],
     ot:['OT & ICS'], altro:['Altro','Other'], media:['Media'], advisory:['Advisory'],
     threatintel:['Threat Intel'], strumenti:['Strumenti','Tools'], analisi:['Analisi','Analysis'],
     politica:['Politica','Politics'], economia:['Economia','Business'], cronaca:['Cronaca','Society'],
@@ -124,6 +124,14 @@
   }
   const external = (url, html, cls='',attr='') => safeUrl(url) ?
     `<a class="ext ${cls}" href="${esc(safeUrl(url))}" ${setting('schede') || cls==='mz-link' ? 'target="_blank"':''} rel="noopener noreferrer" ${attr}>${html}</a>` : html;
+  function safeArchive(path) {
+    if (typeof path !== 'string' || !/^archive\/pocs\/[A-Za-z0-9._\/-]+\.(?:zip|tar\.gz|md)$/.test(path) || path.includes('..')) return '';
+    return path;
+  }
+  const localExternal = (path, html, cls='', attr='') => {
+    const safe=safeArchive(path);
+    return safe ? `<a class="ext ${cls}" href="${esc(safe)}" target="_blank" rel="noopener noreferrer" ${attr}>${html}</a>` : html;
+  };
   const tip = s => `data-tip="${esc(s)}"`;
   const label = (s,hint='') => `aria-label="${esc(s)}" ${tip(hint)}`;
   const on = flag => `aria-pressed="${!!flag}"`;
@@ -696,24 +704,65 @@
     const n=unique(it.articles.map(a=>a.publisher)).length;
     return n===1?text('Una fonte','One source'):text(`Confronta ${n} fonti`,`Compare ${n} sources`);
   }
-  // The illustration uses only the display count. No story identifiers or links.
-  function sampleReferences(count) {
-    const names=['Alba','Marea','Luce','Tiglio','Vela','Brina','Faro','Luna','Brezza'];
-    const rows=Array.from({length:count},(_,i)=>{
-      const name=names[i%names.length]+(i<names.length?'':' '+(i+1));
-      const slug=name.toLowerCase().replace(' ','-');
-      return `<tr><td>CVE-DEMO-${String(i+1).padStart(2,'0')}</td><td>${name}</td><td>https://<wbr>example.invalid/<wbr>diario/<wbr>${slug}</td></tr>`;
+  const repositories = n => `${n} ${text('repository',n===1?'repository':'repositories')}`;
+  function publicPocs(it) {
+    const seen=new Set();
+    return (Array.isArray(it.pocs)?it.pocs:[]).filter(r=>{
+      if (!r) return false;
+      const key=safeUrl(r.url)||safeUrl(r.remote_url)||safeArchive(r.local);
+      if (!key || seen.has(key)) return false;
+      seen.add(key);
+      return true;
     });
-    return `<table><caption>${text('Esempi simulati','Simulated examples')}</caption>
-      <thead><tr><th scope="col">CVE</th><th scope="col">${text('Progetto','Project')}</th><th scope="col">URL</th></tr></thead>
-      <tbody>${rows.join('')}</tbody></table>`;
+  }
+  function pocTarget(poc) {
+    const local=safeArchive(poc?.local);
+    const remote=safeUrl(poc?.url)||safeUrl(poc?.remote_url);
+    const localOnly=poc?.remote_alive===false || (!remote && !!local);
+    return {local,remote,localOnly,href:localOnly?local:(remote||local)};
   }
   function staticPocIndicator(it) {
-    if(it.poc?.available!==true)return '';
-    const n=Number.isSafeInteger(it.poc.count) && it.poc.count>0?it.poc.count:1;
-    const hint=text('Mostra o nascondi esempi simulati','Show or hide simulated examples');
-    return button('examples',icon('filter-bolt')+'PoC ×'+n,
-      `class="reported-poc" data-size="${n}" aria-expanded="false" aria-controls="examples-${esc(it.id)}" ${label('PoC ×'+n+' · '+hint,hint)}`);
+    const p=it.poc;
+    if (p?.available!==true) return '';
+    const repos=publicPocs(it);
+    const first=repos[0]||p;
+    const target=pocTarget(first);
+    const n=Number(p.count)||repos.length||1;
+    const localDate=first.captured_at?first.captured_at:'';
+    const hint=target.localOnly
+      ? text('PoC locale, preso il ','Local PoC, captured on ')+(localDate||text('data sconosciuta','unknown date'))
+      : text('Apri PoC pubblica','Open public PoC')+' · '+repositories(n);
+    const inner=icon('poc-preview-emblem')+(target.localOnly
+      ? `PoC · ${text('locale','local')}${localDate?' '+esc(localDate):''}`
+      : `PoC${n>1?' ×'+n:''}`);
+    if (!target.href) return `<span class="reported-poc" aria-label="${esc(hint)}">${inner}</span>`;
+    return target.localOnly
+      ? localExternal(target.href,inner,'reported-poc',label(hint,hint))
+      : external(target.href,inner,'reported-poc',label(hint,hint));
+  }
+  function pocSection(it) {
+    const repos=publicPocs(it);
+    if (!repos.length) return '';
+    return `<div class="poc-section">
+      <div class="poc-head"><b>${text('PoC pubbliche','Public PoCs')}</b><span>${repositories(repos.length)}</span></div>
+      <ul class="poc-repos">${repos.map(r=>{
+        const target=pocTarget(r);
+        const repoName=r.repo||r.name||r.url||r.local||'PoC';
+        const linkHtml=esc(repoName)+' '+icon('link');
+        const title=target.localOnly
+          ? text('PoC locale, preso il ','Local PoC, captured on ')+(r.captured_at||text('data sconosciuta','unknown date'))
+          : text('Apri repository PoC pubblico','Open public PoC repository');
+        const primary=target.localOnly
+          ? localExternal(target.href,linkHtml,'poc-link',label(title,title))
+          : external(target.href,linkHtml,'poc-link',label(title,title));
+        const localNote=target.local && !target.localOnly
+          ? `<small class="poc-local">${localExternal(target.local,esc(text('Copia locale','Local copy')+(r.captured_at?' · '+text('preso il ','captured ')+r.captured_at:'')), 'poc-local-link', label(text('Copia locale della PoC','Local PoC copy'),text('Copia locale della PoC','Local PoC copy')))}</small>`
+          : target.localOnly && r.captured_at
+            ? `<small class="poc-local">${text('Locale · preso il ','Local · captured on ')}${esc(r.captured_at)}</small>`
+            : '';
+        return `<li>${primary}<small>${esc(r.cve||'')}</small><small>${r.stars!=null?'★ '+Number(r.stars):''}</small>${localNote}</li>`;
+      }).join('')}</ul>
+    </div>`;
   }
   const companyMarks=Object.freeze({
   "github": "sources/githubsecurity.png",
@@ -823,7 +872,6 @@
             cveSummary(it)}
           <div class="credit">${geo?'':mz(it)}${paper(it,a)}</div>
         </div>
-        ${!geo&&it.poc?.available===true?`<div id="examples-${id}" class="sample-drawer" inert><div></div></div>`:''}
         ${storyPromptPanel(it)}
         <div id="d-${id}" class="reveal" ${expanded?'':'inert'}><div>${expanded?details(it):''}</div></div>
       </div></article>`;
@@ -889,6 +937,7 @@
     const fallback=!facts.length && !detail && !links.size && !showNote;
     return `${facts.length?`<dl class="breaking-facts">${facts.join('')}</dl>`:''}
       ${detail}
+      ${pocSection(it)}
       ${fallback?`<small>${text('Nessun dettaglio aggiuntivo verificato','No verified additional details')}</small>`:''}
       ${links.size?`<section class="breaking-sources" aria-labelledby="official-${esc(it.id)}">
         <h3 id="official-${esc(it.id)}">${text('Fonti ufficiali','Official sources')}</h3>
@@ -922,6 +971,7 @@
         : why(it)?`<p class="full-summary">${esc(why(it))}</p>`:''}
       <small>${esc([full(it.added),t(it.genre),it.hot?t('hot'):'',!u?context:''].filter(Boolean).join(' · '))}</small>
       ${cveDetails(it)}
+      ${pocSection(it)}
       <div class="resources">
         ${observed?text('Sfruttamento osservato','Exploitation observed'):''}
         ${!p?.available&&p?`<span class="no-poc">${text('Nessuna PoC pubblica trovata','No public PoC found')}</span>`:''}
@@ -1902,15 +1952,6 @@
       if (mobile) $('#filt').focus({preventScroll:true});
     },
     lang:()=>language(text('en','it')),
-    examples({btn}) {
-      const box=document.getElementById(btn.getAttribute('aria-controls'));
-      const open=box.inert;
-      if(open && !box.firstElementChild.childElementCount) {
-        box.firstElementChild.innerHTML=sampleReferences(Number(btn.dataset.size));
-      }
-      box.inert=!open;
-      btn.setAttribute('aria-expanded',open);
-    },
     more() { removeHistoryResult(); const start=limit;limit+=PAGE;append(start); },
     view:({key})=>view(key),
     facet({key,value,btn,el}) {
@@ -2045,7 +2086,7 @@
       if(btn.classList.contains('title-detail') && !getSelection().isCollapsed)return;
       const {do:cmd,key,value}=btn.dataset;
       actions[cmd]({btn,key,value,el,it:byId.get(el?.dataset.k||key)});
-    } else if (el && !e.target.closest('button,a,summary,.inside,.story-head,.story-prompt,.reported-poc,.sample-drawer') && getSelection().isCollapsed) actions.expand({el});
+    } else if (el && !e.target.closest('button,a,summary,.inside,.story-head,.story-prompt,.reported-poc') && getSelection().isCollapsed) actions.expand({el});
   });
   document.addEventListener('pointerdown',e=>{
     const source=e.target.closest('.source-search');

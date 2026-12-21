@@ -1,0 +1,439 @@
+#!/usr/bin/env python3
+"""Scarica e conserva le PoC pubbliche e genera l'archivio Markdown indicizzato.
+
+- salva uno snapshot ZIP di ogni repository PoC pubblico in archive/pocs/
+- se il repository remoto viene rimosso, mantiene la copia locale e lo segnala
+- aggiorna data.js con i riferimenti locali e la data di cattura
+- genera archive/news/index.md e i file giornalieri Markdown
+"""
+from __future__ import annotations
+import concurrent.futures
+import datetime
+import html
+import json
+import os
+import re
+import shutil
+import sys
+import tempfile
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA = ROOT / "data.js"
+ARCHIVE_DIR = ROOT / "archive"
+POC_DIR = ARCHIVE_DIR / "pocs"
+INDEX_FILE = POC_DIR / "index.json"
+NEWS_DIR = ARCHIVE_DIR / "news"
+TODAY = datetime.datetime.now(datetime.timezone.utc).date().isoformat()
+UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36"
+MAX_ZIP_BYTES = 512 * 1024
+
+
+def read_data():
+    raw = DATA.read_text(encoding="utf-8")
+    marker = "window.OBS_DATA = "
+    i = raw.index(marker)
+    prefix = raw[: i + len(marker)]
+    return prefix, json.loads(raw[i + len(marker) :].rstrip().rstrip(";"))
+
+
+def write_data(prefix, data):
+    tmp = DATA.with_name(DATA.name + f".{os.getpid()}.tmp")
+    tmp.write_text(prefix + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + ";\n", encoding="utf-8")
+    os.replace(tmp, DATA)
+
+
+def load_index():
+    try:
+        return json.loads(INDEX_FILE.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+
+
+def save_index(index):
+    POC_DIR.mkdir(parents=True, exist_ok=True)
+    tmp = INDEX_FILE.with_name(INDEX_FILE.name + f".{os.getpid()}.tmp")
+    tmp.write_text(json.dumps(index, ensure_ascii=False, indent=2, sort_keys=True) + "\n", encoding="utf-8")
+    os.replace(tmp, INDEX_FILE)
+
+
+def github_parts(url):
+    if not isinstance(url, str):
+        return None
+    try:
+        u = urllib.parse.urlsplit(url)
+        if u.scheme != "https" or u.hostname != "github.com" or u.username or u.password:
+            return None
+        parts = [p for p in u.path.split("/") if p]
+        if len(parts) != 2:
+            return None
+        owner, repo = parts
+        repo = repo[:-4] if repo.endswith(".git") else repo
+        if not re.fullmatch(r"[A-Za-z0-9_.-]+", owner) or not re.fullmatch(r"[A-Za-z0-9_.-]+", repo):
+            return None
+        return owner, repo
+    except Exception:
+        return None
+
+
+def local_rel(owner, repo):
+    safe_owner = re.sub(r"[^A-Za-z0-9._-]+", "-", owner)[:100]
+    safe_repo = re.sub(r"[^A-Za-z0-9._-]+", "-", repo)[:120]
+    return f"archive/pocs/{safe_owner}/{safe_repo}.zip"
+
+
+def remote_alive(url):
+    """HEAD/GET sulla pagina GitHub: 404/410 = rimosso; errori di rete = non dichiarare morto."""
+    try:
+        req = urllib.request.Request(url, method="HEAD", headers={"User-Agent": UA})
+        with urllib.request.urlopen(req, timeout=10) as response:
+            return 200 <= response.status < 400 or response.status in (401, 403, 405, 429)
+    except urllib.error.HTTPError as error:
+        if error.code in (404, 410, 451):
+            return False
+        if error.code in (401, 403, 405, 429):
+            return True
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": UA})
+            with urllib.request.urlopen(req, timeout=10) as response:
+                return 200 <= response.status < 400
+        except urllib.error.HTTPError as error2:
+            return error2.code not in (404, 410, 451)
+        except Exception:
+            return True
+    except Exception:
+        return True
+
+
+def download_zip(url, destination):
+    owner, repo = github_parts(url)
+    if not (owner and repo):
+        return False, "URL GitHub non valido"
+    destination = ROOT / destination
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    zip_url = f"https://github.com/{owner}/{repo}/archive/HEAD.zip"
+    tmp = destination.with_name(destination.name + f".{os.getpid()}.part")
+    try:
+        req = urllib.request.Request(zip_url, headers={"User-Agent": UA})
+        with urllib.request.urlopen(req, timeout=30) as response:
+            total = 0
+            with open(tmp, "wb") as out:
+                while True:
+                    chunk = response.read(65536)
+                    if not chunk:
+                        break
+                    total += len(chunk)
+                    if total > MAX_ZIP_BYTES:
+                        raise ValueError("snapshot zip oltre il limite locale")
+                    out.write(chunk)
+        if tmp.stat().st_size < 20:
+            raise ValueError("snapshot vuoto")
+        os.replace(tmp, destination)
+        return True, ""
+    except Exception as error:
+        try:
+            tmp.unlink(missing_ok=True)
+        except OSError:
+            pass
+        return False, str(error)[:160]
+
+
+def download_readme(url, owner, repo, destination):
+    """Per repository grandi conserva almeno README e metadati locali."""
+    destination = ROOT / destination
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    candidates = [
+        f"https://raw.githubusercontent.com/{owner}/{repo}/HEAD/README.md",
+        f"https://raw.githubusercontent.com/{owner}/{repo}/HEAD/readme.md",
+        f"https://raw.githubusercontent.com/{owner}/{repo}/HEAD/README.rst",
+    ]
+    body = ""
+    for raw_url in candidates:
+        try:
+            req = urllib.request.Request(raw_url, headers={"User-Agent": UA})
+            with urllib.request.urlopen(req, timeout=15) as response:
+                text = response.read(2048 * 1024).decode("utf-8", "replace")
+            if text.strip():
+                body = text.strip()
+                break
+        except Exception:
+            continue
+    header = [f"# Snapshot locale PoC · {owner}/{repo}", "", f"- URL originale: {url}", f"- Preso il: {TODAY}", "- Tipo: README / metadati (repository oltre il limite ZIP locale)", ""]
+    if body:
+        header += ["## README", "", body, ""]
+    else:
+        header += ["README non disponibile al momento della cattura; resta il riferimento al repository originale.", ""]
+    destination.write_text("\n".join(header), encoding="utf-8")
+    return True
+
+
+def local_md_rel(owner, repo):
+    return local_rel(owner, repo)[:-4] + ".md" 
+
+
+def md_escape(value):
+    return str(value or "").replace("\n", " ").replace("|", "\\|").strip()
+
+
+def md_link(text, url):
+    if not url:
+        return md_escape(text)
+    return f"[{md_escape(text)}]({url})"
+
+
+def local_md_path(local):
+    if not local:
+        return ""
+    return "../" + local.removeprefix("archive/")
+
+
+def render_markdown(data, index):
+    NEWS_DIR.mkdir(parents=True, exist_ok=True)
+    by_date = {}
+    for item in data.get("items", []):
+        by_date.setdefault(item.get("date") or "sconosciuta", []).append(item)
+    # Remove stale daily files no longer represented in the snapshot.
+    for old in NEWS_DIR.glob("????-??-??.md"):
+        if old.stem not in by_date:
+            old.unlink()
+    days = sorted(by_date, reverse=True)
+    categories = Counter = {}
+    sources = {}
+    cve_items = {}
+    item_rows = []
+    for date in days:
+        rows = sorted(by_date[date], key=lambda it: (-(it.get("added") or 0), it.get("title", "")))
+        lines = [f"# 0dayNews · {date}", "", f"Notizie archiviate: {len(rows)}", ""]
+        for it in rows:
+            title = it.get("title") or "Senza titolo"
+            status = "Scartata" if it.get("scartata") else "Selezionata"
+            cat = it.get("cat") or "altro"
+            src = it.get("source") or "sconosciuta"
+            categories.setdefault(cat, []).append((date, title, it.get("id")))
+            sources.setdefault(src, []).append((date, title, it.get("id")))
+            for code in it.get("cve") or []:
+                cve_items.setdefault(code, []).append((date, title, it.get("id")))
+            lines.append(f"## {md_escape(title)}")
+            lines.append("")
+            lines.append(f"- **Data:** {date} · `{it.get('id','')}`")
+            lines.append(f"- **Stato:** {status}")
+            lines.append(f"- **Fonte:** {md_escape(src)} · **Categoria:** {md_escape(cat)}")
+            if it.get("url"):
+                lines.append(f"- **Articolo:** {md_link('Apri fonte', it['url'])}")
+            if it.get("cve"):
+                lines.append("- **CVE:** " + ", ".join(f"`{c}`" for c in it["cve"]))
+            if it.get("severity"):
+                cvss = f" · CVSS {it['cvss']}" if it.get("cvss") is not None else ""
+                lines.append(f"- **Severità:** {it['severity']}{cvss}")
+            summary = it.get("why_en") or it.get("why")
+            if summary:
+                lines.append(f"- **Sintesi:** {md_escape(summary)}")
+            for fix in it.get("fixes") or []:
+                if fix.get("url"):
+                    lines.append(f"- **{md_escape(fix.get('kind') or 'fix')}:** {md_link(fix.get('label') or fix['url'], fix['url'])}")
+            for ref in it.get("refs") or []:
+                if ref.get("url"):
+                    lines.append(f"- **Riferimento:** {md_link(ref.get('label') or ref['url'], ref['url'])}")
+            pocs = it.get("pocs") or []
+            if pocs:
+                lines.append("- **PoC pubbliche:**")
+                for poc in pocs:
+                    name = poc.get("repo") or poc.get("name") or poc.get("url") or "PoC"
+                    remote = poc.get("url") or poc.get("remote_url")
+                    local = poc.get("local")
+                    captured = poc.get("captured_at")
+                    local_only = poc.get("remote_alive") is False or not remote
+                    if local_only and local:
+                        url = local_md_path(local)
+                        note = f"locale, preso il {captured}" if captured else "locale"
+                        lines.append(f"  - {md_link(name, url)} — {note}" + (f" — `{poc['cve']}`" if poc.get("cve") else ""))
+                    else:
+                        line = f"  - {md_link(name, remote)}"
+                        if local:
+                            line += f" · {md_link('copia locale' + (f' (presa il {captured})' if captured else ''), local_md_path(local))}"
+                        if poc.get("cve"):
+                            line += f" · `{poc['cve']}`"
+                        lines.append(line)
+            lines.append("")
+            item_rows.append((date, status, cat, src, title, it.get("id")))
+        (NEWS_DIR / f"{date}.md").write_text("\n".join(lines).rstrip() + "\n", encoding="utf-8")
+
+    total = len(data.get("items", []))
+    selected = sum(1 for it in data.get("items", []) if not it.get("scartata"))
+    discarded = total - selected
+    poc_items = sum(1 for it in data.get("items", []) if it.get("pocs"))
+    poc_links = sum(len(it.get("pocs") or []) for it in data.get("items", []))
+    indexed = [
+        "# 0dayNews · Archivio notizie indicizzato", "",
+        f"- Snapshot: {data.get('generatedAt', '')}",
+        f"- Notizie: {total} · selezionate: {selected} · scartate: {discarded}",
+        f"- Notizie con PoC: {poc_items} · link PoC archiviati: {poc_links}",
+        f"- PoC locali: {sum(1 for v in index.values() if v.get('local') and (ROOT / v['local']).exists())}",
+        "",
+        "## Giorni", "",
+    ]
+    for date in days:
+        indexed.append(f"- [{date}]({date}.md) — {len(by_date[date])} notizie")
+    indexed += ["", "## Categorie", ""]
+    for cat in sorted(categories):
+        indexed.append(f"- **{cat}** — {len(categories[cat])} notizie")
+    indexed += ["", "## Fonti", ""]
+    for src in sorted(sources):
+        indexed.append(f"- **{md_escape(src)}** — {len(sources[src])} notizie")
+    indexed += ["", "## CVE", ""]
+    for code in sorted(cve_items):
+        indexed.append(f"- **{code}** — {len(cve_items[code])} notizie")
+    indexed += ["", "## Indice notizie", "", "| Data | Stato | Categoria | Fonte | Titolo |", "| --- | --- | --- | --- | --- |"]
+    for date, status, cat, src, title, id_ in sorted(item_rows, key=lambda r: (r[0], r[4]), reverse=True):
+        indexed.append(f"| [{date}]({date}.md) | {status} | {md_escape(cat)} | {md_escape(src)} | {md_escape(title)} |")
+    (NEWS_DIR / "index.md").write_text("\n".join(indexed) + "\n", encoding="utf-8")
+
+
+def main():
+    prefix, data = read_data()
+    index = load_index()
+    # Collect every remote URL referenced by the snapshot.
+    items = data.get("items", [])
+    remote_to_cves = {}
+    referenced = {}
+    for item in items:
+        cves = [c for c in (item.get("cve") or []) if isinstance(c, str)]
+        for poc in item.get("pocs") or []:
+            remote = poc.get("remote_url") or poc.get("url")
+            if not github_parts(remote):
+                continue
+            referenced[remote] = True
+            bucket = remote_to_cves.setdefault(remote, {})
+            if cves:
+                bucket.update({c: 1 for c in cves})
+            # Add previously captured archive data for URLs not yet in index.
+            if remote not in index:
+                index[remote] = {"url": remote}
+    # Preserve CVEs previously attached to archive entries.
+    for remote, cves in remote_to_cves.items():
+        entry = index.setdefault(remote, {"url": remote})
+        existing = set(entry.get("cves") or [])
+        existing.update(cves)
+        entry["cves"] = sorted(existing)
+        owner_repo = github_parts(remote)
+        if owner_repo:
+            entry["repo"] = "/".join(owner_repo)
+            default_local = local_rel(*owner_repo)
+            if entry.get("local") and not (ROOT / entry["local"]).exists():
+                entry.pop("local", None)
+            if not entry.get("local"):
+                entry["local"] = default_local
+    # Check and archive referenced URLs. Existing files are reused; new or missing ones are fetched.
+    urls = sorted(referenced)
+    def work(url):
+        entry = index[url]
+        owner_repo = github_parts(url)
+        if not owner_repo:
+            return url, entry, False
+        owner, repo = owner_repo
+        zip_local = local_rel(owner, repo)
+        md_local = local_md_rel(owner, repo)
+        zip_path = ROOT / zip_local
+        md_path = ROOT / md_local
+        # Existing oversized ZIPs are replaced by a lightweight README snapshot.
+        if zip_path.exists() and zip_path.stat().st_size > MAX_ZIP_BYTES:
+            zip_path.unlink(missing_ok=True)
+        existing = zip_path if zip_path.exists() else (md_path if md_path.exists() else None)
+        alive = remote_alive(url)
+        note = ""
+        if alive and existing is None:
+            ok, err = download_zip(url, zip_local)
+            if ok:
+                existing = zip_path
+                entry["local"] = zip_local
+                entry["snapshot_kind"] = "zip"
+                entry["captured_at"] = TODAY
+                note = "downloaded"
+            else:
+                download_readme(url, owner, repo, md_local)
+                existing = md_path
+                entry["local"] = md_local
+                entry["snapshot_kind"] = "readme"
+                entry["captured_at"] = TODAY
+                note = f"readme fallback ({err})"
+        if existing is not None:
+            entry["local"] = zip_local if existing == zip_path else md_local
+            entry["snapshot_kind"] = "zip" if existing == zip_path else "readme"
+            if not entry.get("captured_at"):
+                entry["captured_at"] = datetime.datetime.fromtimestamp(existing.stat().st_mtime, datetime.timezone.utc).date().isoformat()
+            entry["size"] = existing.stat().st_size
+        else:
+            entry.pop("local", None)
+            entry.pop("snapshot_kind", None)
+        entry["remote_alive"] = alive
+        entry["last_checked"] = TODAY
+        return url, entry, note
+    start = time.time()
+    with concurrent.futures.ThreadPoolExecutor(max_workers=12) as executor:
+        for i, (url, entry, note) in enumerate(executor.map(work, urls), 1):
+            index[url] = entry
+            if note:
+                print(f"[{i}/{len(urls)}] {url} {note}", file=sys.stderr)
+            if i % 100 == 0:
+                print(f"Archivio PoC: {i}/{len(urls)} ({time.time()-start:.1f}s)", file=sys.stderr)
+    save_index(index)
+    # Apply archive metadata to data.js.
+    for item in items:
+        pocs = []
+        for poc in item.get("pocs") or []:
+            remote = poc.get("remote_url") or poc.get("url")
+            entry = index.get(remote) if remote else None
+            if not entry:
+                if github_parts(remote) or not poc.get("local"):
+                    continue
+                entry = {}
+            local = entry.get("local") if entry.get("local") and (ROOT / entry["local"]).exists() else ""
+            alive = entry.get("remote_alive", True)
+            if not alive and not local:
+                continue
+            p = dict(poc)
+            if remote:
+                p["url"] = remote
+                p["remote_url"] = remote
+            p["remote_alive"] = bool(alive)
+            if local:
+                p["local"] = local
+                p["captured_at"] = entry.get("captured_at") or ""
+            else:
+                p.pop("local", None)
+                p.pop("captured_at", None)
+            pocs.append(p)
+        item["pocs"] = pocs
+        if pocs:
+            first = pocs[0]
+            poc = dict(item.get("poc") or {})
+            poc.update({
+                "available": True,
+                "url": first.get("url") or first.get("remote_url") or "",
+                "repo": first.get("repo") or first.get("name") or "",
+                "stars": first.get("stars", 0),
+                "count": len(pocs),
+                "cve": first.get("cve") or (item.get("cve") or [None])[0],
+                "remote_alive": first.get("remote_alive", True),
+            })
+            if first.get("local"):
+                poc["local"] = first["local"]
+                poc["captured_at"] = first.get("captured_at", "")
+            item["poc"] = poc
+        elif item.get("poc", {}).get("available"):
+            item["poc"] = {"available": False}
+    write_data(prefix, data)
+    render_markdown(data, index)
+    local_count = sum(1 for v in index.values() if v.get("local") and (ROOT / v["local"]).exists())
+    dead_local = sum(1 for v in index.values() if v.get("remote_alive") is False and v.get("local") and (ROOT / v["local"]).exists())
+    recorded = sum(len(item.get("pocs") or []) for item in items)
+    print(f"PoC archiviate localmente: {local_count} repository · link registrati: {recorded} · fallback locale per link rimossi: {dead_local}")
+    print(f"Markdown: {len([d for d in set(item.get('date') for item in items) if d])} giorni in archive/news/ · indice archive/news/index.md")
+
+
+if __name__ == "__main__":
+    main()

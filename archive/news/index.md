@@ -1,0 +1,1408 @@
+# 0dayNews · Archivio notizie indicizzato
+
+- Snapshot: 2026-12-21T02:11:23.242196Z
+- Notizie: 1097 · selezionate: 1073 · scartate: 24
+- Notizie con PoC: 49 · link PoC archiviati: 2165
+- PoC locali: 642
+
+## Giorni
+
+- [2026-12-20](2026-12-20.md) — 17 notizie
+- [2026-12-19](2026-12-19.md) — 25 notizie
+- [2026-12-18](2026-12-18.md) — 113 notizie
+- [2026-12-17](2026-12-17.md) — 124 notizie
+- [2026-12-16](2026-12-16.md) — 95 notizie
+- [2026-12-15](2026-12-15.md) — 74 notizie
+- [2026-12-14](2026-12-14.md) — 50 notizie
+- [2026-12-13](2026-12-13.md) — 1 notizie
+- [2026-12-12](2026-12-12.md) — 5 notizie
+- [2026-12-11](2026-12-11.md) — 41 notizie
+- [2026-12-10](2026-12-10.md) — 45 notizie
+- [2026-12-09](2026-12-09.md) — 40 notizie
+- [2026-12-08](2026-12-08.md) — 35 notizie
+- [2026-12-07](2026-12-07.md) — 28 notizie
+- [2026-12-06](2026-12-06.md) — 4 notizie
+- [2026-12-05](2026-12-05.md) — 5 notizie
+- [2026-12-04](2026-12-04.md) — 22 notizie
+- [2026-12-03](2026-12-03.md) — 33 notizie
+- [2026-12-02](2026-12-02.md) — 30 notizie
+- [2026-12-01](2026-12-01.md) — 22 notizie
+- [2026-11-30](2026-11-30.md) — 20 notizie
+- [2026-11-29](2026-11-29.md) — 1 notizie
+- [2026-11-27](2026-11-27.md) — 9 notizie
+- [2026-11-26](2026-11-26.md) — 8 notizie
+- [2026-11-25](2026-11-25.md) — 21 notizie
+- [2026-11-24](2026-11-24.md) — 12 notizie
+- [2026-11-23](2026-11-23.md) — 12 notizie
+- [2026-11-21](2026-11-21.md) — 1 notizie
+- [2026-11-20](2026-11-20.md) — 9 notizie
+- [2026-11-19](2026-11-19.md) — 10 notizie
+- [2026-11-18](2026-11-18.md) — 13 notizie
+- [2026-11-17](2026-11-17.md) — 7 notizie
+- [2026-11-16](2026-11-16.md) — 8 notizie
+- [2026-11-13](2026-11-13.md) — 7 notizie
+- [2026-11-12](2026-11-12.md) — 8 notizie
+- [2026-11-11](2026-11-11.md) — 8 notizie
+- [2026-11-10](2026-11-10.md) — 11 notizie
+- [2026-11-09](2026-11-09.md) — 7 notizie
+- [2026-11-06](2026-11-06.md) — 5 notizie
+- [2026-11-05](2026-11-05.md) — 10 notizie
+- [2026-11-04](2026-11-04.md) — 9 notizie
+- [2026-11-03](2026-11-03.md) — 10 notizie
+- [2026-11-02](2026-11-02.md) — 7 notizie
+- [2026-10-30](2026-10-30.md) — 4 notizie
+- [2026-10-29](2026-10-29.md) — 7 notizie
+- [2026-10-28](2026-10-28.md) — 6 notizie
+- [2026-10-27](2026-10-27.md) — 10 notizie
+- [2026-10-26](2026-10-26.md) — 8 notizie
+- [2026-10-23](2026-10-23.md) — 3 notizie
+- [2026-10-22](2026-10-22.md) — 8 notizie
+- [2026-10-21](2026-10-21.md) — 18 notizie
+- [2026-10-20](2026-10-20.md) — 5 notizie
+- [2026-10-19](2026-10-19.md) — 6 notizie
+
+## Categorie
+
+- **altro** — 22 notizie
+- **breach** — 127 notizie
+- **cloud** — 33 notizie
+- **difesa** — 93 notizie
+- **identita** — 18 notizie
+- **malware** — 264 notizie
+- **mobile** — 29 notizie
+- **ot** — 42 notizie
+- **policy** — 50 notizie
+- **ricerca** — 51 notizie
+- **vulnerabilita** — 368 notizie
+
+## Fonti
+
+- **agendadigitale** — 10 notizie
+- **bleeping_gnews** — 122 notizie
+- **bleeping_mobile** — 4 notizie
+- **certagid** — 10 notizie
+- **cisa** — 30 notizie
+- **cisanews** — 6 notizie
+- **cloudflareblog** — 10 notizie
+- **cyberscoop** — 8 notizie
+- **cybersecurity360** — 8 notizie
+- **darkreading** — 48 notizie
+- **exploitdb** — 12 notizie
+- **fulldisclosure** — 15 notizie
+- **githubsecurity** — 3 notizie
+- **hackernews** — 15 notizie
+- **hackread** — 12 notizie
+- **hackthebox** — 10 notizie
+- **helpnet** — 12 notizie
+- **helpnet_mobile** — 5 notizie
+- **infosecuritymag** — 241 notizie
+- **kev** — 75 notizie
+- **krebsonsecurity** — 10 notizie
+- **malwarebytes** — 20 notizie
+- **metasploit** — 8 notizie
+- **microsoft_security** — 12 notizie
+- **offsec** — 16 notizie
+- **osssec** — 16 notizie
+- **portswiggerresearch** — 10 notizie
+- **projectdiscovery** — 1 notizie
+- **projectzero** — 5 notizie
+- **rapid7** — 19 notizie
+- **record** — 7 notizie
+- **sansisc** — 6 notizie
+- **securelist** — 10 notizie
+- **securityaffairs** — 18 notizie
+- **securityweek_gnews** — 106 notizie
+- **sentinellabs** — 3 notizie
+- **talos** — 15 notizie
+- **thecyberexpress** — 10 notizie
+- **theregister** — 43 notizie
+- **thn** — 47 notizie
+- **trailofbits** — 7 notizie
+- **unit42** — 15 notizie
+- **watchtowr** — 1 notizie
+- **welivesecurity** — 15 notizie
+- **wired** — 21 notizie
+
+## CVE
+
+- **CVE-2007-4559** — 1 notizie
+- **CVE-2017-10271** — 1 notizie
+- **CVE-2022-0342** — 3 notizie
+- **CVE-2022-26771** — 3 notizie
+- **CVE-2022-32793** — 3 notizie
+- **CVE-2023-25914** — 1 notizie
+- **CVE-2023-25915** — 1 notizie
+- **CVE-2023-45648** — 2 notizie
+- **CVE-2024-25608** — 1 notizie
+- **CVE-2024-3157** — 1 notizie
+- **CVE-2024-37152** — 1 notizie
+- **CVE-2024-38474** — 1 notizie
+- **CVE-2025-29927** — 1 notizie
+- **CVE-2025-4123** — 1 notizie
+- **CVE-2025-41450** — 1 notizie
+- **CVE-2025-42884** — 1 notizie
+- **CVE-2025-4388** — 1 notizie
+- **CVE-2025-4576** — 1 notizie
+- **CVE-2025-46337** — 1 notizie
+- **CVE-2025-54249** — 1 notizie
+- **CVE-2026-0342** — 1 notizie
+- **CVE-2026-101194** — 1 notizie
+- **CVE-2026-101197** — 1 notizie
+- **CVE-2026-101198** — 1 notizie
+- **CVE-2026-101199** — 1 notizie
+- **CVE-2026-103406** — 1 notizie
+- **CVE-2026-103861** — 1 notizie
+- **CVE-2026-105519** — 4 notizie
+- **CVE-2026-109618** — 1 notizie
+- **CVE-2026-109619** — 1 notizie
+- **CVE-2026-111182** — 1 notizie
+- **CVE-2026-111186** — 1 notizie
+- **CVE-2026-111189** — 1 notizie
+- **CVE-2026-111497** — 2 notizie
+- **CVE-2026-111560** — 1 notizie
+- **CVE-2026-111799** — 1 notizie
+- **CVE-2026-114938** — 1 notizie
+- **CVE-2026-115560** — 1 notizie
+- **CVE-2026-116606** — 1 notizie
+- **CVE-2026-120017** — 3 notizie
+- **CVE-2026-120505** — 1 notizie
+- **CVE-2026-120705** — 2 notizie
+- **CVE-2026-121004** — 1 notizie
+- **CVE-2026-121005** — 1 notizie
+- **CVE-2026-121879** — 1 notizie
+- **CVE-2026-123633** — 1 notizie
+- **CVE-2026-123793** — 1 notizie
+- **CVE-2026-123890** — 1 notizie
+- **CVE-2026-123903** — 4 notizie
+- **CVE-2026-125131** — 1 notizie
+- **CVE-2026-125160** — 1 notizie
+- **CVE-2026-125958** — 1 notizie
+- **CVE-2026-127148** — 1 notizie
+- **CVE-2026-127506** — 1 notizie
+- **CVE-2026-127507** — 1 notizie
+- **CVE-2026-128787** — 1 notizie
+- **CVE-2026-129243** — 2 notizie
+- **CVE-2026-129244** — 2 notizie
+- **CVE-2026-129245** — 2 notizie
+- **CVE-2026-129271** — 1 notizie
+- **CVE-2026-129448** — 1 notizie
+- **CVE-2026-131524** — 5 notizie
+- **CVE-2026-131525** — 1 notizie
+- **CVE-2026-131526** — 1 notizie
+- **CVE-2026-131527** — 1 notizie
+- **CVE-2026-131530** — 1 notizie
+- **CVE-2026-131914** — 1 notizie
+- **CVE-2026-132165** — 1 notizie
+- **CVE-2026-132224** — 1 notizie
+- **CVE-2026-132613** — 1 notizie
+- **CVE-2026-133146** — 4 notizie
+- **CVE-2026-133275** — 1 notizie
+- **CVE-2026-133303** — 1 notizie
+- **CVE-2026-133311** — 1 notizie
+- **CVE-2026-133323** — 1 notizie
+- **CVE-2026-133324** — 1 notizie
+- **CVE-2026-133469** — 1 notizie
+- **CVE-2026-133968** — 1 notizie
+- **CVE-2026-134590** — 1 notizie
+- **CVE-2026-134624** — 1 notizie
+- **CVE-2026-134905** — 1 notizie
+- **CVE-2026-134906** — 1 notizie
+- **CVE-2026-134911** — 1 notizie
+- **CVE-2026-135312** — 1 notizie
+- **CVE-2026-136161** — 1 notizie
+- **CVE-2026-136162** — 1 notizie
+- **CVE-2026-136716** — 1 notizie
+- **CVE-2026-136858** — 1 notizie
+- **CVE-2026-137843** — 1 notizie
+- **CVE-2026-137897** — 1 notizie
+- **CVE-2026-138442** — 1 notizie
+- **CVE-2026-139934** — 2 notizie
+- **CVE-2026-140097** — 2 notizie
+- **CVE-2026-140125** — 1 notizie
+- **CVE-2026-140328** — 1 notizie
+- **CVE-2026-141110** — 1 notizie
+- **CVE-2026-142119** — 2 notizie
+- **CVE-2026-142383** — 3 notizie
+- **CVE-2026-142748** — 11 notizie
+- **CVE-2026-144285** — 1 notizie
+- **CVE-2026-144435** — 1 notizie
+- **CVE-2026-145693** — 2 notizie
+- **CVE-2026-145705** — 3 notizie
+- **CVE-2026-145717** — 1 notizie
+- **CVE-2026-145930** — 1 notizie
+- **CVE-2026-146410** — 1 notizie
+- **CVE-2026-146700** — 1 notizie
+- **CVE-2026-146833** — 1 notizie
+- **CVE-2026-146857** — 3 notizie
+- **CVE-2026-146859** — 3 notizie
+- **CVE-2026-146868** — 3 notizie
+- **CVE-2026-146879** — 2 notizie
+- **CVE-2026-146888** — 2 notizie
+- **CVE-2026-147536** — 1 notizie
+- **CVE-2026-147577** — 1 notizie
+- **CVE-2026-147700** — 1 notizie
+- **CVE-2026-147761** — 1 notizie
+- **CVE-2026-148715** — 1 notizie
+- **CVE-2026-149556** — 1 notizie
+- **CVE-2026-149932** — 1 notizie
+- **CVE-2026-149933** — 1 notizie
+- **CVE-2026-149934** — 1 notizie
+- **CVE-2026-149935** — 1 notizie
+- **CVE-2026-151084** — 1 notizie
+- **CVE-2026-151754** — 4 notizie
+- **CVE-2026-151779** — 1 notizie
+- **CVE-2026-152070** — 1 notizie
+- **CVE-2026-152079** — 1 notizie
+- **CVE-2026-152654** — 1 notizie
+- **CVE-2026-154269** — 2 notizie
+- **CVE-2026-154491** — 1 notizie
+- **CVE-2026-155034** — 1 notizie
+- **CVE-2026-155035** — 1 notizie
+- **CVE-2026-155036** — 1 notizie
+- **CVE-2026-155111** — 1 notizie
+- **CVE-2026-155112** — 1 notizie
+- **CVE-2026-155117** — 1 notizie
+- **CVE-2026-155310** — 1 notizie
+- **CVE-2026-155311** — 1 notizie
+- **CVE-2026-155334** — 1 notizie
+- **CVE-2026-15911** — 1 notizie
+- **CVE-2026-20961** — 1 notizie
+- **CVE-2026-23871** — 1 notizie
+- **CVE-2026-33859** — 1 notizie
+- **CVE-2026-33860** — 1 notizie
+- **CVE-2026-33861** — 1 notizie
+- **CVE-2026-41225** — 1 notizie
+- **CVE-2026-44031** — 1 notizie
+- **CVE-2026-50054** — 1 notizie
+- **CVE-2026-50056** — 1 notizie
+- **CVE-2026-50057** — 1 notizie
+- **CVE-2026-52910** — 1 notizie
+- **CVE-2026-58072** — 1 notizie
+- **CVE-2026-58073** — 1 notizie
+- **CVE-2026-61500** — 1 notizie
+- **CVE-2026-64978** — 1 notizie
+- **CVE-2026-64979** — 1 notizie
+- **CVE-2026-65320** — 1 notizie
+- **CVE-2026-65321** — 1 notizie
+- **CVE-2026-76466** — 2 notizie
+- **CVE-2026-81572** — 1 notizie
+- **CVE-2026-81573** — 1 notizie
+- **CVE-2026-81574** — 1 notizie
+- **CVE-2026-81575** — 1 notizie
+- **CVE-2026-82384** — 1 notizie
+- **CVE-2026-86206** — 1 notizie
+- **CVE-2026-86207** — 1 notizie
+- **CVE-2026-86934** — 1 notizie
+- **CVE-2026-87887** — 1 notizie
+- **CVE-2026-92292** — 1 notizie
+- **CVE-2026-93627** — 1 notizie
+- **CVE-2026-93628** — 1 notizie
+- **CVE-2026-93632** — 1 notizie
+- **CVE-2026-93640** — 1 notizie
+- **CVE-2026-93643** — 1 notizie
+- **CVE-2026-93644** — 1 notizie
+- **CVE-2026-93645** — 1 notizie
+- **CVE-2026-93646** — 1 notizie
+- **CVE-2026-98432** — 2 notizie
+
+## Indice notizie
+
+| Data | Stato | Categoria | Fonte | Titolo |
+| --- | --- | --- | --- | --- |
+| [2026-12-20](2026-12-20.md) | Selezionata | breach | helpnet | Week in review: Deloitte breach exposes staff data, NemesIIS attacks escalate to ransomware |
+| [2026-12-20](2026-12-20.md) | Selezionata | policy | record | Senate approves FISA renewal, sending it to Trump |
+| [2026-12-20](2026-12-20.md) | Selezionata | policy | cyberscoop | Senate GOP signals Davies’ nomination for national cyber director is dead |
+| [2026-12-20](2026-12-20.md) | Selezionata | malware | securityaffairs | Security Affairs newsletter Round 609 by Pierluigi Paganini - INTERNATIONAL EDITION |
+| [2026-12-20](2026-12-20.md) | Selezionata | vulnerabilita | osssec | Samba 4.25.4, 4.24.11 and 4.23.15 Security Releases |
+| [2026-12-20](2026-12-20.md) | Selezionata | malware | securityaffairs | SECURITY AFFAIRS MALWARE NEWSLETTER ROUND 127 |
+| [2026-12-20](2026-12-20.md) | Selezionata | malware | securityaffairs | SECURITY AFFAIRS AI-CYBERSECURITY NEWSLETTER ROUND 13 |
+| [2026-12-20](2026-12-20.md) | Selezionata | vulnerabilita | securityweek_gnews | Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm |
+| [2026-12-20](2026-12-20.md) | Selezionata | difesa | hackernews | Luxir: Open-source, Full-text, vector and faceted search with analytics engine |
+| [2026-12-20](2026-12-20.md) | Selezionata | altro | hackernews | Hacks went exponential in 2026 - CVEs hit a 32x pace |
+| [2026-12-20](2026-12-20.md) | Selezionata | ot | bleeping_gnews | Hacker sentenced for Russian-backed attacks on U.S. energy sector |
+| [2026-12-20](2026-12-20.md) | Selezionata | policy | record | Cyber czar nominee in jeopardy as lawmakers adjourn for the year |
+| [2026-12-20](2026-12-20.md) | Selezionata | altro | hackernews | Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash - 812 token/s |
+| [2026-12-20](2026-12-20.md) | Selezionata | vulnerabilita | osssec | CVE-2026-151779: Cache::FileCache versions before 2.00 for Perl allow local users to run shell commands as the cache's user via file names planted in the cache directory |
+| [2026-12-20](2026-12-20.md) | Selezionata | mobile | securityaffairs | Bot Farm Used US Residential IPs to Run 330,000 Fake iPhone Giveaway Scams |
+| [2026-12-20](2026-12-20.md) | Selezionata | vulnerabilita | osssec | Apache Traffic Server: Multiple vulnerabilities fixed in 9.2.17 and 10.2.2 |
+| [2026-12-20](2026-12-20.md) | Selezionata | difesa | helpnet | Anthropic releases Rattle, a Rust-like language, for when AI writes most code |
+| [2026-12-19](2026-12-19.md) | Selezionata | altro | hackernews | Wix refunded my com domain transfer, locked my account, and now claims ownership |
+| [2026-12-19](2026-12-19.md) | Selezionata | vulnerabilita | securityaffairs | U.S. CISA adds Acronis and Mitel flaws to its Known Exploited Vulnerabilities catalog |
+| [2026-12-19](2026-12-19.md) | Scartata | altro | hackernews | Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code |
+| [2026-12-19](2026-12-19.md) | Scartata | altro | hackernews | Tell HN: LinkedIn is resorting to fraud to sell premium |
+| [2026-12-19](2026-12-19.md) | Selezionata | policy | securityaffairs | Russian hacker sentenced to 100 months for attacks on US and European energy infrastructure |
+| [2026-12-19](2026-12-19.md) | Selezionata | ot | securityweek_gnews | Russian Jailed in US for Role in ICS Hacking Spree |
+| [2026-12-19](2026-12-19.md) | Selezionata | vulnerabilita | osssec | Re: [Golang] crypto/tls: ECH HRR acceptance state not rolled back on final ServerHello rejection (RFC 9849 §6.1.5 MUST terminate) |
+| [2026-12-19](2026-12-19.md) | Selezionata | malware | hackernews | New antibiotic found in Canadian soil targets bacteria that causes tuberculosis |
+| [2026-12-19](2026-12-19.md) | Selezionata | malware | theregister | Never-before-seen cyberweapon used in US water system attacks |
+| [2026-12-19](2026-12-19.md) | Selezionata | breach | bleeping_gnews | Konami breach impacts up to 2.24 million accounts dating back to 2003 |
+| [2026-12-19](2026-12-19.md) | Selezionata | malware | thn | Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers |
+| [2026-12-19](2026-12-19.md) | Selezionata | vulnerabilita | thn | Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP |
+| [2026-12-19](2026-12-19.md) | Selezionata | vulnerabilita | osssec | Fwd: krb5-1.22.5 is released |
+| [2026-12-19](2026-12-19.md) | Selezionata | vulnerabilita | osssec | Fwd: [ANN] Prosody 13.0.9 security release |
+| [2026-12-19](2026-12-19.md) | Selezionata | vulnerabilita | securityweek_gnews | Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks |
+| [2026-12-19](2026-12-19.md) | Selezionata | identita | thn | Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA |
+| [2026-12-19](2026-12-19.md) | Selezionata | malware | bleeping_gnews | Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware |
+| [2026-12-19](2026-12-19.md) | Selezionata | cloud | hackernews | Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook |
+| [2026-12-19](2026-12-19.md) | Selezionata | breach | wired | Celebrities Aren’t the Worst Part of the Border Control Data Exposures |
+| [2026-12-19](2026-12-19.md) | Selezionata | vulnerabilita | osssec | CVE-2026-92292: Net::SSLeay::Handle versions before 2.00 for Perl allow CRLF injection into the proxy CONNECT request via the host name in make_socket |
+| [2026-12-19](2026-12-19.md) | Selezionata | vulnerabilita | osssec | CVE-2026-140125: Apache Pinot: Row-level security bypass in single-stage GAPFILL on offline and real-time physical tables |
+| [2026-12-19](2026-12-19.md) | Selezionata | malware | hackread | Best VPN Free Trials for Students: Try Before You Spend Your Budget |
+| [2026-12-19](2026-12-19.md) | Selezionata | altro | hackernews | Anthropic is becoming one of the greatest threats to scientific freedom |
+| [2026-12-19](2026-12-19.md) | Selezionata | difesa | securityaffairs | ARTEX, CyberStrikeAI and More: Tracking the Rise of Offensive AI Frameworks |
+| [2026-12-19](2026-12-19.md) | Selezionata | breach | hackernews | 1Password to stop using Linux devices after fake job interview led to breach |
+| [2026-12-18](2026-12-18.md) | Selezionata | difesa | hackread | “No Algorithm is Permanent”: Coinspaid Dev’s Engineering Approach to Post-Quantum Security |
+| [2026-12-18](2026-12-18.md) | Selezionata | vulnerabilita | osssec | [vim-security] security advisories for Vim |
+| [2026-12-18](2026-12-18.md) | Selezionata | vulnerabilita | osssec | [Golang] crypto/tls: ECH HRR acceptance state not rolled back on final ServerHello rejection (RFC 9849 §6.1.5 MUST terminate) |
+| [2026-12-18](2026-12-18.md) | Selezionata | vulnerabilita | osssec | WebKitGTK and WPE WebKit Security Advisory WSA-2026-0008 |
+| [2026-12-18](2026-12-18.md) | Selezionata | difesa | helpnet | Upwind positions itself for the next phase of AI security as the market consolidates |
+| [2026-12-18](2026-12-18.md) | Selezionata | difesa | agendadigitale | Truffa del falso dirigente, cosa verificare prima di un bonifico urgente |
+| [2026-12-18](2026-12-18.md) | Selezionata | difesa | darkreading | Time to Ownership Is Your Largest Hidden Delay in Reducing Risk |
+| [2026-12-18](2026-12-18.md) | Selezionata | vulnerabilita | theregister | Three critical VMware vulns allow attackers to execute code on the host |
+| [2026-12-18](2026-12-18.md) | Selezionata | altro | theregister | Three UK councils suffer disruption amid suspected NemesIIS fallout |
+| [2026-12-18](2026-12-18.md) | Selezionata | altro | hackernews | The Hacker News community in your city |
+| [2026-12-18](2026-12-18.md) | Selezionata | malware | thecyberexpress | The Cyber Express Weekly Cyber Roundup: Akira Ransomware Takedown, Maryland BEACON Outage, and More |
+| [2026-12-18](2026-12-18.md) | Selezionata | malware | unit42 | The Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement |
+| [2026-12-18](2026-12-18.md) | Selezionata | difesa | osssec | Template-Toolkit versions before 3.107 for Perl (12 CVEs) |
+| [2026-12-18](2026-12-18.md) | Selezionata | malware | thn | Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors |
+| [2026-12-18](2026-12-18.md) | Selezionata | vulnerabilita | bleeping_gnews | SonicWall warns of critical SMA1000 flaw targeted in attacks |
+| [2026-12-18](2026-12-18.md) | Selezionata | malware | thn | SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability |
+| [2026-12-18](2026-12-18.md) | Selezionata | vulnerabilita | securityweek_gnews | SonicWall Fixes SMA 1000 Flaw After Suspected Attacks |
+| [2026-12-18](2026-12-18.md) | Selezionata | malware | certagid | Sintesi riepilogativa delle campagne malevole nella settimana del 12 - 18 Dicembre |
+| [2026-12-18](2026-12-18.md) | Selezionata | identita | bleeping_gnews | Side-channel attack could leak 1Password vault data to any site |
+| [2026-12-18](2026-12-18.md) | Selezionata | cloud | theregister | Secure hybrid clouds and AI workloads with next-gen software firewalls |
+| [2026-12-18](2026-12-18.md) | Selezionata | vulnerabilita | securityweek_gnews | Second Anthropic-Found Drupal Flaw Comes Under Attack |
+| [2026-12-18](2026-12-18.md) | Selezionata | ot | helpnet | Russian cybercriminal who funded SCADA attacks on oil and gas sites gets 100 months behind bars |
+| [2026-12-18](2026-12-18.md) | Selezionata | breach | hackernews | Redis confirms GitHub breach: Hijacked accounts hit signing key |
+| [2026-12-18](2026-12-18.md) | Selezionata | difesa | helpnet | Red Hat offers free readiness review to kick-start post-quantum migration |
+| [2026-12-18](2026-12-18.md) | Selezionata | breach | bleeping_gnews | Quest Diagnostics breach exposes health data of 2.45 million patients |
+| [2026-12-18](2026-12-18.md) | Selezionata | vulnerabilita | sansisc | Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th) |
+| [2026-12-18](2026-12-18.md) | Selezionata | breach | record | Polish energy giants report cyberattacks, warn of service disruptions, possible data theft |
+| [2026-12-18](2026-12-18.md) | Selezionata | malware | bleeping_gnews | Polish energy giants hit by cyberattacks disrupting gas station sales |
+| [2026-12-18](2026-12-18.md) | Selezionata | malware | helpnet | Persona introduces spoken authorization to defend against phishing and injection attacks |
+| [2026-12-18](2026-12-18.md) | Selezionata | vulnerabilita | securityweek_gnews | Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks |
+| [2026-12-18](2026-12-18.md) | Selezionata | vulnerabilita | securityaffairs | PHP Fixes 15 Security Flaws, Including Bugs Dating Back More Than 20 Years |
+| [2026-12-18](2026-12-18.md) | Selezionata | vulnerabilita | offsec | OffSec Offers Free Monthly Labs as Exploit Timelines Shrink Heading Into 2027 |
+| [2026-12-18](2026-12-18.md) | Selezionata | malware | infosecuritymag | North Korean Hackers Set Up Fake Company to Target Crypto Firms: FBI |
+| [2026-12-18](2026-12-18.md) | Selezionata | malware | thn | New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks |
+| [2026-12-18](2026-12-18.md) | Selezionata | vulnerabilita | bleeping_gnews | New Barracuda ESG vulnerability exploited in zero-day attacks |
+| [2026-12-18](2026-12-18.md) | Selezionata | policy | helpnet | NIST wants forensic labs’ deepfake findings to stand up in court |
+| [2026-12-18](2026-12-18.md) | Selezionata | difesa | cybersecurity360 | NIS2, il timoniere e il generale: che cosa significa governare la sicurezza |
+| [2026-12-18](2026-12-18.md) | Selezionata | difesa | agendadigitale | Multa TikTok, perché un avviso sullo schermo può servire a poco |
+| [2026-12-18](2026-12-18.md) | Selezionata | breach | record | More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads |
+| [2026-12-18](2026-12-18.md) | Selezionata | difesa | cyberscoop | Microsoft joins tech industry push for faster post-quantum encryption adoption |
+| [2026-12-18](2026-12-18.md) | Selezionata | cloud | securityweek_gnews | Microsoft Security Scan Triggered Major Azure Outage |
+| [2026-12-18](2026-12-18.md) | Selezionata | difesa | rapid7 | Metasploit Wrapup: NemesIIS, PHP2Shell, and a plugin to use NVIDIA’s garak scanner straight from Metasploit |
+| [2026-12-18](2026-12-18.md) | Selezionata | vulnerabilita | osssec | MediaTek mt_wifi AP driver: WPA2/WPA3 authentication bypasses in GL.iNet's fixed firmware and in MediaTek's own source |
+| [2026-12-18](2026-12-18.md) | Selezionata | vulnerabilita | darkreading | Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack |
+| [2026-12-18](2026-12-18.md) | Selezionata | ricerca | microsoft_security | MDASH helps teams strengthen cryptography in source code |
+| [2026-12-18](2026-12-18.md) | Selezionata | policy | record | Italy passes social media bill for young teens, joining wave of countries banning access |
+| [2026-12-18](2026-12-18.md) | Selezionata | difesa | securityweek_gnews | In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft |
+| [2026-12-18](2026-12-18.md) | Selezionata | difesa | agendadigitale | I semi digitali per un’Italia migliore nel 2027 |
+| [2026-12-18](2026-12-18.md) | Selezionata | difesa | thn | How to Prove Your AI Guardrails Stop Real Attacks |
+| [2026-12-18](2026-12-18.md) | Selezionata | difesa | darkreading | How CISOs Are Compressing Post-Quantum Migration Plans |
+| [2026-12-18](2026-12-18.md) | Selezionata | vulnerabilita | theregister | How AI Enables Proactive Prevention: Introducing 'Frontier Virtual Patching' |
+| [2026-12-18](2026-12-18.md) | Selezionata | malware | hackread | Hackers Pose as IT Support on Microsoft Teams to Steal SharePoint Files |
+| [2026-12-18](2026-12-18.md) | Selezionata | malware | darkreading | Hackers Hit 2 Polish Energy Companies, Cause Disruption |
+| [2026-12-18](2026-12-18.md) | Selezionata | malware | thn | Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks |
+| [2026-12-18](2026-12-18.md) | Selezionata | malware | thn | Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs |
+| [2026-12-18](2026-12-18.md) | Selezionata | policy | securityaffairs | Google Faces Record $1 Billion Penalty Over Gemini and Children’s Privacy |
+| [2026-12-18](2026-12-18.md) | Selezionata | cloud | helpnet | GitLab 19.7 adds safeguards for agent-driven software development |
+| [2026-12-18](2026-12-18.md) | Selezionata | vulnerabilita | bleeping_gnews | FreshBooks takes accounting platform offline after security threat |
+| [2026-12-18](2026-12-18.md) | Selezionata | altro | theregister | Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop |
+| [2026-12-18](2026-12-18.md) | Selezionata | malware | helpnet | Fiorano AI Shield detects malicious requests before they reach critical business systems |
+| [2026-12-18](2026-12-18.md) | Selezionata | breach | securityweek_gnews | Fake Job Interview Led to 1Password Data Breach |
+| [2026-12-18](2026-12-18.md) | Selezionata | malware | record | FBI warns of fake ‘CITA Lab’ company operating as North Korean front for blockchain attacks |
+| [2026-12-18](2026-12-18.md) | Selezionata | malware | infosecuritymag | Employee Readiness for AI Cyber Threats Falls Short |
+| [2026-12-18](2026-12-18.md) | Selezionata | breach | bleeping_gnews | Deloitte data breach exposed info of nearly 390,000 employees |
+| [2026-12-18](2026-12-18.md) | Selezionata | vulnerabilita | cybersecurity360 | Da N-Day a N-hour, le zero-day alla velocità dell’AI: come cambia la difesa delle infrastrutture critiche |
+| [2026-12-18](2026-12-18.md) | Selezionata | malware | hackread | DOJ Confirms Cyberattack on Legacy System; Researchers Link It to NemesIIS |
+| [2026-12-18](2026-12-18.md) | Scartata | difesa | cybersecurity360 | Cyber Resilience Act: gli orientamenti UE e la sicurezza verificabile dei prodotti |
+| [2026-12-18](2026-12-18.md) | Selezionata | difesa | cybersecurity360 | Ctrl + Alt + Entra |
+| [2026-12-18](2026-12-18.md) | Selezionata | vulnerabilita | thn | Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts |
+| [2026-12-18](2026-12-18.md) | Selezionata | vulnerabilita | thn | Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution |
+| [2026-12-18](2026-12-18.md) | Selezionata | identita | securityweek_gnews | Critical Ping Identity Vulnerability Exploited in Attacks |
+| [2026-12-18](2026-12-18.md) | Selezionata | vulnerabilita | thn | Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft |
+| [2026-12-18](2026-12-18.md) | Selezionata | vulnerabilita | infosecuritymag | Critical Cisco Vulnerability Under Active Exploitation |
+| [2026-12-18](2026-12-18.md) | Selezionata | ricerca | agendadigitale | Controlli di filiera, come documentare gli effetti degli audit |
+| [2026-12-18](2026-12-18.md) | Selezionata | cloud | projectzero | Concurrency in the Linux IP stack using RSS and IP fragmentation |
+| [2026-12-18](2026-12-18.md) | Selezionata | mobile | securityaffairs | Commercial spyware vendor Candiru Used Zero-Click Exploit to Target WeChat Android Users |
+| [2026-12-18](2026-12-18.md) | Selezionata | malware | helpnet | Cloaked phishing kit built for live vishing calls targets customers of some 40 banks |
+| [2026-12-18](2026-12-18.md) | Selezionata | vulnerabilita | thecyberexpress | Cisco Warns of Actively Exploited CVSS 10.0 Flaw in Secure Firewall |
+| [2026-12-18](2026-12-18.md) | Selezionata | breach | securityaffairs | Christmas Smart Lights Could Have Exposed 14.7 Million Govee Users to Hackers |
+| [2026-12-18](2026-12-18.md) | Selezionata | difesa | agendadigitale | Chi usa la tua connessione di casa? Il caso dei proxy della Casa Bianca |
+| [2026-12-18](2026-12-18.md) | Selezionata | difesa | bleeping_gnews | Chatbots Are Your Frontline and Your Biggest Risk |
+| [2026-12-18](2026-12-18.md) | Selezionata | vulnerabilita | osssec | CVE-2026-148715: Apache Camel Karavan: Karavan: deactivating or deleting a user does not revoke the user's access |
+| [2026-12-18](2026-12-18.md) | Selezionata | vulnerabilita | osssec | CVE-2026-111799: Apache Druid: Remote code execution by users with read access via MSQ query context |
+| [2026-12-18](2026-12-18.md) | Selezionata | vulnerabilita | kev | CISA KEV: Mitel MiCollab and MiVoice - CVE-2026-146868 |
+| [2026-12-18](2026-12-18.md) | Selezionata | vulnerabilita | kev | CISA KEV: Mitel MiCollab - CVE-2026-155117 |
+| [2026-12-18](2026-12-18.md) | Selezionata | vulnerabilita | kev | CISA KEV: Mitel MiCollab - CVE-2026-155112 |
+| [2026-12-18](2026-12-18.md) | Selezionata | vulnerabilita | kev | CISA KEV: Mitel MiCollab - CVE-2026-155111 |
+| [2026-12-18](2026-12-18.md) | Selezionata | vulnerabilita | kev | CISA KEV: Mitel MiCollab - CVE-2026-146888 |
+| [2026-12-18](2026-12-18.md) | Selezionata | vulnerabilita | kev | CISA KEV: Mitel MiCollab - CVE-2026-146879 |
+| [2026-12-18](2026-12-18.md) | Selezionata | vulnerabilita | kev | CISA KEV: Mitel MiCollab - CVE-2026-146859 |
+| [2026-12-18](2026-12-18.md) | Selezionata | vulnerabilita | kev | CISA KEV: Mitel MiCollab - CVE-2026-146857 |
+| [2026-12-18](2026-12-18.md) | Selezionata | vulnerabilita | kev | CISA KEV: Acronis Acronis Backup - CVE-2026-152079 |
+| [2026-12-18](2026-12-18.md) | Selezionata | vulnerabilita | kev | CISA KEV: Acronis Acronis Backup - CVE-2026-152070 |
+| [2026-12-18](2026-12-18.md) | Selezionata | vulnerabilita | thn | CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal |
+| [2026-12-18](2026-12-18.md) | Selezionata | vulnerabilita | cisa | CISA Adds 10 Known Exploited Vulnerabilities to Catalog |
+| [2026-12-18](2026-12-18.md) | Selezionata | altro | hackernews | British tax agency was hacked and never told 8.5M people their data was stolen |
+| [2026-12-18](2026-12-18.md) | Selezionata | vulnerabilita | record | British tax agency was hacked and never told 8.5 million people their data was stolen |
+| [2026-12-18](2026-12-18.md) | Selezionata | difesa | cybersecurity360 | Booking.com, incidente di sicurezza: a rischio dati identità e come proteggersi |
+| [2026-12-18](2026-12-18.md) | Selezionata | breach | helpnet | Booking.com discloses second breach this year, customers’ ID verification data exposed |
+| [2026-12-18](2026-12-18.md) | Selezionata | breach | malwarebytes | Booking.com data breach puts customers’ passports and IDs at risk |
+| [2026-12-18](2026-12-18.md) | Selezionata | breach | theregister | Blue Badge holders' personal details exposed in parking supplier breach |
+| [2026-12-18](2026-12-18.md) | Selezionata | vulnerabilita | securityweek_gnews | Barracuda Warns of Third Exploited ESG Vulnerability Since November |
+| [2026-12-18](2026-12-18.md) | Selezionata | vulnerabilita | helpnet | Attackers exploit Barracuda ESG flaw to gain root access, delete log entries (CVE-2026-151754) |
+| [2026-12-18](2026-12-18.md) | Selezionata | difesa | cybersecurity360 | Assunzioni nella sicurezza informatica: come valutare i CISO |
+| [2026-12-18](2026-12-18.md) | Selezionata | vulnerabilita | thn | Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0 |
+| [2026-12-18](2026-12-18.md) | Selezionata | malware | darkreading | Amid Increasing Attacks, Small Businesses Need More Government Support |
+| [2026-12-18](2026-12-18.md) | Selezionata | ricerca | microsoft_security | Accelerating the transition to stronger cryptography |
+| [2026-12-18](2026-12-18.md) | Selezionata | breach | malwarebytes | A not-so-secret key exposed every Govee smart device on the planet |
+| [2026-12-18](2026-12-18.md) | Selezionata | malware | securelist | A new Rekoobe variant seen in the wild |
+| [2026-12-18](2026-12-18.md) | Selezionata | breach | theregister | 1Password to ditch corporate Linux devices after bogus job interview led to breach |
+| [2026-12-18](2026-12-18.md) | Selezionata | breach | bleeping_gnews | 1Password links November security breach to fake job interview |
+| [2026-12-18](2026-12-18.md) | Selezionata | breach | hackread | 1Password Says Fake Job Interview Led to November Data Breach |
+| [2026-12-18](2026-12-18.md) | Selezionata | breach | thn | 1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft |
+| [2026-12-17](2026-12-17.md) | Selezionata | vulnerabilita | fulldisclosure | unixODBC 2.3.15pre Stack-Based Buffer Overflow in unixODBC ODBCINSTUI Environment Variable Processing |
+| [2026-12-17](2026-12-17.md) | Selezionata | vulnerabilita | fulldisclosure | unixODBC 2.3.15pre Stack-Based Buffer Overflow in unixODBC FILEDSN Processing |
+| [2026-12-17](2026-12-17.md) | Selezionata | vulnerabilita | fulldisclosure | unixODBC 2.3.15pre Stack-Based Buffer Overflow in unixODBC Diagnostic String Formatting |
+| [2026-12-17](2026-12-17.md) | Selezionata | vulnerabilita | fulldisclosure | unixODBC 2.3.15pre Stack-Based Buffer Overflow in unixODBC Configuration File Path Processing |
+| [2026-12-17](2026-12-17.md) | Selezionata | vulnerabilita | fulldisclosure | unixODBC 2.3.15pre Improper Memory Copy Length Validation in unixODBC Connection Pooling |
+| [2026-12-17](2026-12-17.md) | Selezionata | vulnerabilita | fulldisclosure | unixODBC 2.3.15pre Heap-Based Buffer Overflow in NNTP XHDR Response Processing |
+| [2026-12-17](2026-12-17.md) | Selezionata | malware | malwarebytes | Your private conversation could end up on someone else’s Apple Watch |
+| [2026-12-17](2026-12-17.md) | Selezionata | malware | rapid7 | Your 2027 Security Priorities: A Plan for the First 90 Days |
+| [2026-12-17](2026-12-17.md) | Selezionata | mobile | malwarebytes | WhatsApp scammers exploit stolen Hostelworld booking details |
+| [2026-12-17](2026-12-17.md) | Selezionata | vulnerabilita | portswiggerresearch | What damage can you do with response header injection? |
+| [2026-12-17](2026-12-17.md) | Scartata | cloud | darkreading | What We Missed: Chinese Code Found in Air Force's Platform One |
+| [2026-12-17](2026-12-17.md) | Selezionata | malware | malwarebytes | Warning: Scammers plan a wave of fake bank calls this Christmas |
+| [2026-12-17](2026-12-17.md) | Selezionata | vulnerabilita | cybersecurity360 | Vulnerabilità IIS2Bleed sotto attacco: a rischio le chiavi dei server Windows |
+| [2026-12-17](2026-12-17.md) | Selezionata | malware | malwarebytes | US states sue AI giants to force stronger safety measures |
+| [2026-12-17](2026-12-17.md) | Selezionata | malware | bleeping_gnews | US Justice Department confirms cyberattack amid AI hacking wave |
+| [2026-12-17](2026-12-17.md) | Selezionata | malware | theregister | US Justice Department caught up in AI-powered NemesIIS hacking spree |
+| [2026-12-17](2026-12-17.md) | Selezionata | vulnerabilita | securityweek_gnews | US Justice Department Reportedly Hacked via NemesIIS Vulnerability |
+| [2026-12-17](2026-12-17.md) | Selezionata | altro | darkreading | UAE, Saudi Institutions Targeted by Hackers for Hire |
+| [2026-12-17](2026-12-17.md) | Selezionata | vulnerabilita | securityaffairs | U.S. CISA adds a record-breaking 22 vulnerabilities to its Known Exploited Vulnerabilities catalog |
+| [2026-12-17](2026-12-17.md) | Selezionata | identita | securityaffairs | U.S. CISA adds Barracuda, Drupal and Ping Identity PingAM flaws to its Known Exploited Vulnerabilities catalog |
+| [2026-12-17](2026-12-17.md) | Selezionata | ot | cisa | Tycon Systems TPDIN-SC48-20 |
+| [2026-12-17](2026-12-17.md) | Selezionata | breach | hackread | Trend Micro Resets Partner Portal Passwords After NemesIIS Breach |
+| [2026-12-17](2026-12-17.md) | Selezionata | ot | cisa | Tozed Kangwei ZLT X300 5G CPE Router |
+| [2026-12-17](2026-12-17.md) | Selezionata | vulnerabilita | thn | To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17 |
+| [2026-12-17](2026-12-17.md) | Selezionata | policy | bleeping_gnews | TikTok fined $2 bilion in Europe over addictive design |
+| [2026-12-17](2026-12-17.md) | Selezionata | ot | securelist | Threat landscape for industrial automation systems. Q3 2026 |
+| [2026-12-17](2026-12-17.md) | Selezionata | ot | cisa | Tenda Technology Co. HG15 |
+| [2026-12-17](2026-12-17.md) | Selezionata | ricerca | fulldisclosure | TTPnt / Windows Adversary Behavior, Detection & Evasion Framework |
+| [2026-12-17](2026-12-17.md) | Selezionata | malware | thn | Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing |
+| [2026-12-17](2026-12-17.md) | Selezionata | malware | theregister | Spyware maker vibe coded a zero-click exploit in WeChat |
+| [2026-12-17](2026-12-17.md) | Selezionata | malware | cyberscoop | Russian man gets 100 months in prison for role in oil and gas hacking conspiracy |
+| [2026-12-17](2026-12-17.md) | Selezionata | breach | bleeping_gnews | Redis suffers security breach exposing customer database backups |
+| [2026-12-17](2026-12-17.md) | Selezionata | cloud | theregister | Redis recovering after attackers creamed creds, boosted backups |
+| [2026-12-17](2026-12-17.md) | Selezionata | malware | infosecuritymag | Redis Swaps Signing Key After Attack on Its Build Systems |
+| [2026-12-17](2026-12-17.md) | Selezionata | breach | securityweek_gnews | Redis Development Systems Hacked, Customer Data Exposed |
+| [2026-12-17](2026-12-17.md) | Selezionata | vulnerabilita | osssec | Re: Node.js 26 is vulnerable to RCE |
+| [2026-12-17](2026-12-17.md) | Selezionata | breach | fulldisclosure | Public GCS Bucket Exposes 87, 874 Files at joinmostest.com (Wedding Planning Startup) |
+| [2026-12-17](2026-12-17.md) | Selezionata | vulnerabilita | fulldisclosure | ProcessWire CMS 3.0.259 Server-Side Request Forgery via Image Variation Import |
+| [2026-12-17](2026-12-17.md) | Selezionata | vulnerabilita | fulldisclosure | ProcessWire CMS 3.0.259 Arbitrary Local File Read via Page Export/Import |
+| [2026-12-17](2026-12-17.md) | Selezionata | difesa | sansisc | Probing for AI Tooling: MCP Scans and AI-Named SSH Logins [Guest Diary], (Thu, Dec 17th) |
+| [2026-12-17](2026-12-17.md) | Selezionata | malware | talos | Pour one out for our incident response friends |
+| [2026-12-17](2026-12-17.md) | Selezionata | ot | securityaffairs | Poland’s Energy Sector Faces Another Cyberattack, One Year After DynoWiper |
+| [2026-12-17](2026-12-17.md) | Selezionata | difesa | agendadigitale | Perché la sanzione TikTok da 1,9 mld mette in crisi lo scroll infinito |
+| [2026-12-17](2026-12-17.md) | Selezionata | vulnerabilita | agendadigitale | Patch management negli studi, perché aggiornare i sistemi è leva di compliance |
+| [2026-12-17](2026-12-17.md) | Selezionata | difesa | agendadigitale | Pagamenti, cambiano le regole in UE: cosa prevedono PSR e PSD3 |
+| [2026-12-17](2026-12-17.md) | Selezionata | vulnerabilita | bleeping_gnews | PHP fixes two critical RCE flaws in Apache mod_php |
+| [2026-12-17](2026-12-17.md) | Selezionata | vulnerabilita | securityweek_gnews | PHP Security Updates Resolve Critical Code Execution Vulnerabilities |
+| [2026-12-17](2026-12-17.md) | Selezionata | vulnerabilita | infosecuritymag | PHP Releases Patches Fixing New Series of Critical Vulnerabilities |
+| [2026-12-17](2026-12-17.md) | Selezionata | vulnerabilita | thn | PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module |
+| [2026-12-17](2026-12-17.md) | Selezionata | ot | cisa | Oxford Instruments Imaris Viewer |
+| [2026-12-17](2026-12-17.md) | Selezionata | vulnerabilita | rapid7 | Outpacing a Zero-Day Outbreak: How Continuous Red Teaming Contained the NemesIIS Threat |
+| [2026-12-17](2026-12-17.md) | Selezionata | cloud | theregister | Oracle squashes critical database bug that's been lurking since 2002 |
+| [2026-12-17](2026-12-17.md) | Selezionata | mobile | theregister | OpenAI's GPT-6.3 Astra guesses iPhone PINs from videos of thumb movements |
+| [2026-12-17](2026-12-17.md) | Selezionata | vulnerabilita | hackread | OffSec Offers Free Monthly Labs as Exploit Timelines Shrink Heading Into 2027 |
+| [2026-12-17](2026-12-17.md) | Selezionata | ot | cisa | OFFIS DCMTK |
+| [2026-12-17](2026-12-17.md) | Selezionata | mobile | bleeping_gnews | New GhostBroker Android malware uses 133 exploits to root devices |
+| [2026-12-17](2026-12-17.md) | Selezionata | ot | cisa | Netis Systems MW5360 |
+| [2026-12-17](2026-12-17.md) | Selezionata | vulnerabilita | offsec | NemesIIS: A Crafted Request Can Execute Code on IIS |
+| [2026-12-17](2026-12-17.md) | Selezionata | malware | bleeping_gnews | NemesIIS exploitation: From reconnaissance to ransomware |
+| [2026-12-17](2026-12-17.md) | Selezionata | malware | infosecuritymag | N0n Group Makes Up Quarter of Ransomware Attacks in November |
+| [2026-12-17](2026-12-17.md) | Selezionata | breach | theregister | MySQL database dump left online for anyone to download |
+| [2026-12-17](2026-12-17.md) | Selezionata | vulnerabilita | fulldisclosure | MySQL Connector/ODBC 26.10.0 - Stack-Based Buffer Overflow in SQL LIMIT Clause Parsing |
+| [2026-12-17](2026-12-17.md) | Selezionata | vulnerabilita | fulldisclosure | MySQL Connector/ODBC 26.10.0 - Off-by-One Stack-Based Buffer Overflow in Variable-Length Bookmark Processing |
+| [2026-12-17](2026-12-17.md) | Selezionata | vulnerabilita | bleeping_gnews | Microsoft: Windows IIS2Bleed flaw now exploited in attacks |
+| [2026-12-17](2026-12-17.md) | Scartata | vulnerabilita | bleeping_gnews | Microsoft: Users may need to reinstall Windows to fix update failures |
+| [2026-12-17](2026-12-17.md) | Selezionata | vulnerabilita | securityweek_gnews | Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability |
+| [2026-12-17](2026-12-17.md) | Selezionata | breach | hackread | MetLife Confirms Data Breach at US Group Benefits Portals |
+| [2026-12-17](2026-12-17.md) | Selezionata | ot | cisa | Lantronix Inc. EDS5000 |
+| [2026-12-17](2026-12-17.md) | Selezionata | ot | cisa | LPD-MAX LPD-503 |
+| [2026-12-17](2026-12-17.md) | Selezionata | altro | darkreading | LG 조사로 인해 한국의 산업 사이버 방어 체계가 면밀히 검토되고 있다 |
+| [2026-12-17](2026-12-17.md) | Selezionata | breach | theregister | Kids' card details caught up in HyperJar payment processor breach |
+| [2026-12-17](2026-12-17.md) | Selezionata | identita | hackernews | Keycloak authentication bypass/account takeover vulnerability |
+| [2026-12-17](2026-12-17.md) | Selezionata | malware | cyberscoop | Iranian espionage campaign targeting academics, former officials tracks alongside war |
+| [2026-12-17](2026-12-17.md) | Selezionata | difesa | malwarebytes | Inside the AI deepfake tool that turns your photos into nudes |
+| [2026-12-17](2026-12-17.md) | Selezionata | ot | cisa | Inductive Automation Ignition |
+| [2026-12-17](2026-12-17.md) | Selezionata | malware | theregister | Inception joins the ARTEX hacking party |
+| [2026-12-17](2026-12-17.md) | Scartata | altro | theregister | Imagine a social network without the surveillance |
+| [2026-12-17](2026-12-17.md) | Selezionata | breach | offsec | IIS2Bleed: When an HTTP.sys Memory Leak Exposes IIS Secrets |
+| [2026-12-17](2026-12-17.md) | Selezionata | breach | infosecuritymag | ICO Fines NHS Dumfries & Galloway After 4.7TB Data Theft |
+| [2026-12-17](2026-12-17.md) | Selezionata | vulnerabilita | microsoft_security | How Project Hyenas found a missing reference in ksmbd |
+| [2026-12-17](2026-12-17.md) | Selezionata | malware | malwarebytes | Holiday shopping? Don’t let scammers spoil the fun |
+| [2026-12-17](2026-12-17.md) | Selezionata | cloud | theregister | Happy New Year! Exchange Online to start blocking SMTP Basic Auth in January |
+| [2026-12-17](2026-12-17.md) | Selezionata | malware | bleeping_gnews | Hackers now exploit max-severity SAP NetWeaver flaw in attacks |
+| [2026-12-17](2026-12-17.md) | Selezionata | breach | theregister | Hackers net Liverpool FC fans' personal data in Yotpo break-in |
+| [2026-12-17](2026-12-17.md) | Selezionata | malware | thn | Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching |
+| [2026-12-17](2026-12-17.md) | Selezionata | malware | thn | Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs |
+| [2026-12-17](2026-12-17.md) | Selezionata | breach | thn | Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools |
+| [2026-12-17](2026-12-17.md) | Selezionata | malware | thn | Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers |
+| [2026-12-17](2026-12-17.md) | Selezionata | difesa | infosecuritymag | Google Unveils Gemini Titanium AI Model for Advanced Cybersecurity Operations |
+| [2026-12-17](2026-12-17.md) | Selezionata | policy | thn | Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations |
+| [2026-12-17](2026-12-17.md) | Selezionata | mobile | cybersecurity360 | GhostBroker e DarkSwordBroker: la truffa crypto prende di mira gli smartphone |
+| [2026-12-17](2026-12-17.md) | Selezionata | policy | thecyberexpress | France Adopts Resilience Bill, Expanding Cybersecurity Rules to 15,000 Organizations |
+| [2026-12-17](2026-12-17.md) | Selezionata | vulnerabilita | rapid7 | Four Roads to Root: Local Privilege Escalation in Zimbra (Part 4) |
+| [2026-12-17](2026-12-17.md) | Selezionata | malware | hackread | Fake Holiday Party Invites Are Tricking Windows Users Into Installing ScreenConnect |
+| [2026-12-17](2026-12-17.md) | Selezionata | policy | bleeping_gnews | FTC seeks $1 billion Google settlement over children’s Gemini privacy |
+| [2026-12-17](2026-12-17.md) | Selezionata | policy | securityaffairs | EU Fines TikTok a Record €1.91 Billion Over Addictive Design |
+| [2026-12-17](2026-12-17.md) | Selezionata | vulnerabilita | thn | Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data |
+| [2026-12-17](2026-12-17.md) | Selezionata | vulnerabilita | infosecuritymag | DarkApex Kit Lets AI Draft Fraud Emails From Hijacked Inboxes |
+| [2026-12-17](2026-12-17.md) | Selezionata | ot | cisa | DPS Telecom NetGuardian832-G5 |
+| [2026-12-17](2026-12-17.md) | Selezionata | difesa | agendadigitale | Cybersicurezza delle imprese, quando un attacco minaccia l’intero Paese |
+| [2026-12-17](2026-12-17.md) | Selezionata | vulnerabilita | thn | Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution |
+| [2026-12-17](2026-12-17.md) | Selezionata | ot | cisa | Crebri Technologies ERP |
+| [2026-12-17](2026-12-17.md) | Selezionata | vulnerabilita | securityweek_gnews | Code Execution Flaw in Cisco Firewalls Exploited in Attacks |
+| [2026-12-17](2026-12-17.md) | Selezionata | vulnerabilita | theregister | Cisco inferno: 10.0-rated firewall flaw already under attack |
+| [2026-12-17](2026-12-17.md) | Selezionata | mobile | thn | Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests |
+| [2026-12-17](2026-12-17.md) | Selezionata | difesa | agendadigitale | CISO, la sottile linea tra sicurezza informatica e rischio d’impresa |
+| [2026-12-17](2026-12-17.md) | Selezionata | vulnerabilita | kev | CISA KEV: Ping Identity PingAM - CVE-2026-133146 |
+| [2026-12-17](2026-12-17.md) | Selezionata | vulnerabilita | kev | CISA KEV: Drupal Core - CVE-2026-154269 |
+| [2026-12-17](2026-12-17.md) | Selezionata | vulnerabilita | kev | CISA KEV: Barracuda Networks Email Security Gateway (ESG) - CVE-2026-151754 |
+| [2026-12-17](2026-12-17.md) | Selezionata | vulnerabilita | cisa | CISA Adds Three Known Exploited Vulnerabilities to Catalog |
+| [2026-12-17](2026-12-17.md) | Selezionata | difesa | offsec | Building Blue Team Skills for Real Investigations |
+| [2026-12-17](2026-12-17.md) | Selezionata | breach | bleeping_gnews | Booking.com warns of third-party breach exposing ID verification data |
+| [2026-12-17](2026-12-17.md) | Selezionata | breach | hackread | Booking.com Warns Passport and ID Data Is at Risk After Vendor Breach |
+| [2026-12-17](2026-12-17.md) | Selezionata | malware | wired | An American Accused of Hacking Motorola Vanished in a Plane. We Found It, and Him |
+| [2026-12-17](2026-12-17.md) | Selezionata | breach | darkreading | Abbott Suffers 14M+ Data Breach & Class 1 Device Recall |
+| [2026-12-17](2026-12-17.md) | Selezionata | breach | securityweek_gnews | Abbott Data Breach Reportedly Impacts 14.5 Million People |
+| [2026-12-17](2026-12-17.md) | Selezionata | difesa | infosecuritymag | ARTEX-Like Frameworks Account for Third of Critical Incidents |
+| [2026-12-17](2026-12-17.md) | Selezionata | vulnerabilita | hackread | AI’s Overlooked Security Threat: Exploitable Software in Devices We Depend On |
+| [2026-12-17](2026-12-17.md) | Selezionata | ricerca | thn | AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical |
+| [2026-12-17](2026-12-17.md) | Selezionata | cloud | thn | AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment |
+| [2026-12-17](2026-12-17.md) | Selezionata | malware | wired | A Zero-Click Spyware Attack Could Use Friend Requests to Hack Your WeChat |
+| [2026-12-17](2026-12-17.md) | Selezionata | mobile | bleeping_mobile | A $430 VPN 3-Yr subscription is only $59 with this promo code |
+| [2026-12-17](2026-12-17.md) | Selezionata | malware | hackread | 5 Cyber Range Platforms to Consider in 2026 |
+| [2026-12-17](2026-12-17.md) | Selezionata | breach | hackernews | 1Password autofill leaked name, email and partial card numbers |
+| [2026-12-16](2026-12-16.md) | Selezionata | identita | cloudflareblog | You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers |
+| [2026-12-16](2026-12-16.md) | Selezionata | ricerca | sansisc | Who Can Pull the Plug on December 24?, (Wed, Dec 16th) |
+| [2026-12-16](2026-12-16.md) | Selezionata | mobile | malwarebytes | Unpatched iPhone flaw “Hotd0g” lets apps spy on other apps |
+| [2026-12-16](2026-12-16.md) | Selezionata | vulnerabilita | infosecuritymag | UK Retailers Hit by Wave of Cyber Incidents Ahead of Christmas |
+| [2026-12-16](2026-12-16.md) | Selezionata | malware | thn | Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key |
+| [2026-12-16](2026-12-16.md) | Selezionata | vulnerabilita | securityweek_gnews | Trend Micro Hacked via NemesIIS Vulnerability |
+| [2026-12-16](2026-12-16.md) | Selezionata | breach | infosecuritymag | Trend Micro Confirms Hack Via NemesIIS Exploit, Customer Data Leaked |
+| [2026-12-16](2026-12-16.md) | Selezionata | vulnerabilita | bleeping_gnews | The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure |
+| [2026-12-16](2026-12-16.md) | Selezionata | identita | unit42 | The Future of OAuth Threats |
+| [2026-12-16](2026-12-16.md) | Selezionata | ricerca | sansisc | Thank You, Johannes: Twenty-Five Years of ISC Diaries, (Wed, Dec 16th) |
+| [2026-12-16](2026-12-16.md) | Selezionata | malware | rapid7 | Test AI Systems from msfconsole: Metasploit Meets NVIDIA garak |
+| [2026-12-16](2026-12-16.md) | Selezionata | malware | theregister | Security vendor Trend Micro’s Japanese operation succumbs to NemesIIS attack |
+| [2026-12-16](2026-12-16.md) | Selezionata | vulnerabilita | bleeping_gnews | Resy dining reservation service taken offline after security incident |
+| [2026-12-16](2026-12-16.md) | Selezionata | vulnerabilita | securityweek_gnews | Recently Patched FortiWeb Vulnerability Comes Under Attack |
+| [2026-12-16](2026-12-16.md) | Selezionata | malware | bleeping_gnews | RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives |
+| [2026-12-16](2026-12-16.md) | Selezionata | malware | darkreading | RandReaper UEFI Wiper Targets Israeli Security Ecosystem |
+| [2026-12-16](2026-12-16.md) | Selezionata | policy | darkreading | Privacy Is Hard. NIST Updates Framework to Make It Easier |
+| [2026-12-16](2026-12-16.md) | Selezionata | malware | securelist | Pickle attacks: how threat actors use AI models and PyInstaller for stealthy code execution |
+| [2026-12-16](2026-12-16.md) | Selezionata | vulnerabilita | infosecuritymag | Oracle Patches Database Bug That Went Unnoticed Since 2002 |
+| [2026-12-16](2026-12-16.md) | Selezionata | vulnerabilita | securityweek_gnews | Oracle Patches 797 Vulnerabilities With December 2026 CSPU |
+| [2026-12-16](2026-12-16.md) | Selezionata | vulnerabilita | thecyberexpress | Oracle Fixes 24-Year-Old Oracle24Shell Flaw |
+| [2026-12-16](2026-12-16.md) | Selezionata | vulnerabilita | theregister | OpenAI floats a technique that makes exploits become more effective as they run |
+| [2026-12-16](2026-12-16.md) | Selezionata | vulnerabilita | infosecuritymag | Nine in 10 Companies Report a Printer Compromise |
+| [2026-12-16](2026-12-16.md) | Selezionata | difesa | thn | New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data |
+| [2026-12-16](2026-12-16.md) | Selezionata | malware | thn | New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection |
+| [2026-12-16](2026-12-16.md) | Selezionata | vulnerabilita | thn | New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions |
+| [2026-12-16](2026-12-16.md) | Scartata | vulnerabilita | bleeping_gnews | Microsoft fixes Windows Hello issues caused by December updates |
+| [2026-12-16](2026-12-16.md) | Selezionata | vulnerabilita | securityweek_gnews | Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks |
+| [2026-12-16](2026-12-16.md) | Selezionata | breach | bleeping_gnews | Luxury watchmaker OMEGA discloses data breach impacting customers |
+| [2026-12-16](2026-12-16.md) | Selezionata | policy | darkreading | LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny |
+| [2026-12-16](2026-12-16.md) | Selezionata | breach | bleeping_gnews | Insurance giant MetLife discloses breach of groups benefits portals |
+| [2026-12-16](2026-12-16.md) | Selezionata | breach | bleeping_gnews | Hostelworld data breach exposes guest bookings, contact details |
+| [2026-12-16](2026-12-16.md) | Selezionata | malware | bleeping_gnews | Hackers exploit critical FortiWeb flaw to create rogue admin accounts |
+| [2026-12-16](2026-12-16.md) | Selezionata | malware | thn | Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts |
+| [2026-12-16](2026-12-16.md) | Selezionata | breach | thn | Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens |
+| [2026-12-16](2026-12-16.md) | Selezionata | policy | securityweek_gnews | Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems |
+| [2026-12-16](2026-12-16.md) | Selezionata | difesa | cyberscoop | Google debuts Titanium, a restricted-access AI model for cyber defense |
+| [2026-12-16](2026-12-16.md) | Selezionata | vulnerabilita | thn | GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images |
+| [2026-12-16](2026-12-16.md) | Selezionata | malware | securityaffairs | Germany warns Android users of Keenadu malware infections through device pop-ups |
+| [2026-12-16](2026-12-16.md) | Scartata | mobile | thn | Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself |
+| [2026-12-16](2026-12-16.md) | Selezionata | malware | offsec | From One Request to 140 Victims: Unravelling a Proxmox Cryptojacking Worm in a Weekend |
+| [2026-12-16](2026-12-16.md) | Selezionata | policy | cyberscoop | Four states sued AI companies, citing ‘reckless’ agentic hacking spree |
+| [2026-12-16](2026-12-16.md) | Selezionata | malware | certagid | False convocazioni giudiziarie a nome della Polizia Postale e di Europol |
+| [2026-12-16](2026-12-16.md) | Selezionata | malware | cyberscoop | ESET identifies new wiper malware targeting Israeli critical infrastructure |
+| [2026-12-16](2026-12-16.md) | Selezionata | breach | theregister | Cybercrooks go shopping for customer data at The Range, Homebase, and Wilko |
+| [2026-12-16](2026-12-16.md) | Selezionata | malware | securityweek_gnews | Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents |
+| [2026-12-16](2026-12-16.md) | Selezionata | vulnerabilita | infosecuritymag | Crypto Attacks Triple to Hit $9bn in Losses |
+| [2026-12-16](2026-12-16.md) | Selezionata | vulnerabilita | securityweek_gnews | Critical VMware vCenter Flaw Exploited in AI-Assisted Attack |
+| [2026-12-16](2026-12-16.md) | Selezionata | vulnerabilita | theregister | Critical Fortinet authentication bypass flaw under attack |
+| [2026-12-16](2026-12-16.md) | Selezionata | malware | cyberscoop | Com-linked extortion group shows signs of using ARTEX |
+| [2026-12-16](2026-12-16.md) | Selezionata | vulnerabilita | bleeping_gnews | Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks |
+| [2026-12-16](2026-12-16.md) | Selezionata | vulnerabilita | thn | Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls |
+| [2026-12-16](2026-12-16.md) | Selezionata | vulnerabilita | malwarebytes | Chrome update fixes 236 security flaws, 22 of them critical |
+| [2026-12-16](2026-12-16.md) | Selezionata | malware | thecyberexpress | Canada’s Cyber Agency Warns of More Digital Outages, Urges Families to Print Bank Details |
+| [2026-12-16](2026-12-16.md) | Selezionata | vulnerabilita | rapid7 | CVE-2026-131524, Critical RCE Vulnerability in Cisco ASA and FTD |
+| [2026-12-16](2026-12-16.md) | Selezionata | malware | bleeping_gnews | CISA: Ransomware gangs now exploiting VMware auth bypass flaw |
+| [2026-12-16](2026-12-16.md) | Selezionata | vulnerabilita | bleeping_gnews | CISA warns of critical VMware vCenter Server flaw exploited in attacks |
+| [2026-12-16](2026-12-16.md) | Selezionata | vulnerabilita | securityweek_gnews | CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day |
+| [2026-12-16](2026-12-16.md) | Selezionata | vulnerabilita | kev | CISA KEV: Zyxel Multiple Firewalls - CVE-2022-0342 |
+| [2026-12-16](2026-12-16.md) | Selezionata | vulnerabilita | kev | CISA KEV: Vercel Next.js - CVE-2025-29927 |
+| [2026-12-16](2026-12-16.md) | Selezionata | vulnerabilita | kev | CISA KEV: Veeam Service Provider Console - CVE-2026-58073 |
+| [2026-12-16](2026-12-16.md) | Selezionata | vulnerabilita | kev | CISA KEV: Veeam Service Provider Console - CVE-2026-58072 |
+| [2026-12-16](2026-12-16.md) | Selezionata | vulnerabilita | kev | CISA KEV: SAP NetWeaver AS ABAP and ABAP Platform - CVE-2026-120017 |
+| [2026-12-16](2026-12-16.md) | Selezionata | vulnerabilita | kev | CISA KEV: Microsoft Windows - CVE-2026-145705 |
+| [2026-12-16](2026-12-16.md) | Selezionata | vulnerabilita | kev | CISA KEV: Liferay Portal and DXP - CVE-2025-4576 |
+| [2026-12-16](2026-12-16.md) | Selezionata | vulnerabilita | kev | CISA KEV: Liferay Portal and DXP - CVE-2025-4388 |
+| [2026-12-16](2026-12-16.md) | Selezionata | vulnerabilita | kev | CISA KEV: Liferay Portal and DXP - CVE-2024-25608 |
+| [2026-12-16](2026-12-16.md) | Selezionata | vulnerabilita | kev | CISA KEV: Grafana Grafana - CVE-2025-4123 |
+| [2026-12-16](2026-12-16.md) | Selezionata | vulnerabilita | kev | CISA KEV: Google Chromium - CVE-2024-3157 |
+| [2026-12-16](2026-12-16.md) | Selezionata | vulnerabilita | kev | CISA KEV: Fortinet FortiWeb - CVE-2026-142383 |
+| [2026-12-16](2026-12-16.md) | Selezionata | vulnerabilita | kev | CISA KEV: F5 BIG-IP - CVE-2026-41225 |
+| [2026-12-16](2026-12-16.md) | Selezionata | vulnerabilita | kev | CISA KEV: Claris FileMaker Server - CVE-2026-86934 |
+| [2026-12-16](2026-12-16.md) | Selezionata | vulnerabilita | kev | CISA KEV: Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software - CVE-2026-131524 |
+| [2026-12-16](2026-12-16.md) | Selezionata | vulnerabilita | kev | CISA KEV: Argo Project Argo CD - CVE-2024-37152 |
+| [2026-12-16](2026-12-16.md) | Selezionata | vulnerabilita | kev | CISA KEV: Apple Multiple Products - CVE-2022-32793 |
+| [2026-12-16](2026-12-16.md) | Selezionata | vulnerabilita | kev | CISA KEV: Apple Multiple Products - CVE-2022-26771 |
+| [2026-12-16](2026-12-16.md) | Selezionata | vulnerabilita | kev | CISA KEV: Apache Tomcat - CVE-2023-45648 |
+| [2026-12-16](2026-12-16.md) | Selezionata | vulnerabilita | kev | CISA KEV: Apache HTTP Server - CVE-2024-38474 |
+| [2026-12-16](2026-12-16.md) | Selezionata | vulnerabilita | kev | CISA KEV: Adobe Experience Manager - CVE-2025-54249 |
+| [2026-12-16](2026-12-16.md) | Selezionata | vulnerabilita | kev | CISA KEV: ADOdb ADOdb - CVE-2025-46337 |
+| [2026-12-16](2026-12-16.md) | Selezionata | vulnerabilita | thn | CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks |
+| [2026-12-16](2026-12-16.md) | Selezionata | vulnerabilita | cisa | CISA Adds 22 Known Exploited Vulnerabilities to Catalog |
+| [2026-12-16](2026-12-16.md) | Selezionata | ricerca | talos | Bridging PR and cyber research with Blake Thompson Heuer |
+| [2026-12-16](2026-12-16.md) | Selezionata | breach | thecyberexpress | Bought a Trezor Wallet in 2021? Your Address May Have Just Leaked |
+| [2026-12-16](2026-12-16.md) | Selezionata | vulnerabilita | securityaffairs | Attackers exploit max-severity SAP NetWeaver flaw to forge administrator logins |
+| [2026-12-16](2026-12-16.md) | Selezionata | cloud | infosecuritymag | Attacker Rigged Bex Log Redactor to Leak Cloud Secrets |
+| [2026-12-16](2026-12-16.md) | Selezionata | malware | bleeping_gnews | Allstate blames service disruptions on AI-driven cyberattacks |
+| [2026-12-16](2026-12-16.md) | Selezionata | vulnerabilita | theregister | Airbus's all-hands bug alarms go off 65 times as AI flaw finding goes into overdrive |
+| [2026-12-16](2026-12-16.md) | Selezionata | breach | securityaffairs | AI-powered attack reportedly breached US Justice Department exploiting NemesIIS flaw |
+| [2026-12-16](2026-12-16.md) | Selezionata | malware | krebsonsecurity | AI Attack Tools are Making Margin Calls on Tech Debt |
+| [2026-12-16](2026-12-16.md) | Selezionata | ricerca | metasploit | 6.5.15 |
+| [2026-12-16](2026-12-16.md) | Selezionata | vulnerabilita | bleeping_gnews | 24-year-old Oracle24Shell database flaw lets remote hackers run commands |
+| [2026-12-16](2026-12-16.md) | Selezionata | vulnerabilita | thn | 24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login |
+| [2026-12-16](2026-12-16.md) | Selezionata | malware | darkreading | 'Operation Fake Badge' Targets Israelis for Remote System Takeover |
+| [2026-12-16](2026-12-16.md) | Scartata | vulnerabilita | securityweek_gnews | $1 Billion Funding Round Lifts Cyera Valuation to $20 Billion |
+| [2026-12-15](2026-12-15.md) | Selezionata | vulnerabilita | fulldisclosure | unixODBC 2.3.15pre Heap-Based Buffer Overread in unixODBC Cursor Library |
+| [2026-12-15](2026-12-15.md) | Selezionata | malware | bleeping_gnews | Woolworths reports $180 million sales loss after cyberattacks |
+| [2026-12-15](2026-12-15.md) | Selezionata | malware | malwarebytes | Why you shouldn’t leave kids alone with AI chatbots |
+| [2026-12-15](2026-12-15.md) | Selezionata | vulnerabilita | securityweek_gnews | Vulnerability Exploited in Chrome Among 347 Fixed by Apple |
+| [2026-12-15](2026-12-15.md) | Selezionata | mobile | malwarebytes | Update your iPhone to fix flaw that could expose passwords as you type |
+| [2026-12-15](2026-12-15.md) | Selezionata | breach | thecyberexpress | Unpatched Fastcore Python Flaw Exposes Systems to Arbitrary File Writes, PoC Public |
+| [2026-12-15](2026-12-15.md) | Selezionata | malware | securityweek_gnews | US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days |
+| [2026-12-15](2026-12-15.md) | Selezionata | breach | bleeping_gnews | Trend Micro discloses data breach after NemesIIS attacks |
+| [2026-12-15](2026-12-15.md) | Selezionata | malware | securelist | Tracking Silver Fox in Belarus: from messenger phishing to ValleyRAT |
+| [2026-12-15](2026-12-15.md) | Selezionata | ricerca | infosecuritymag | Top Cryptographers Call for Loosening of AI Research Restrictions |
+| [2026-12-15](2026-12-15.md) | Selezionata | vulnerabilita | thn | Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack |
+| [2026-12-15](2026-12-15.md) | Selezionata | malware | securityweek_gnews | Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations |
+| [2026-12-15](2026-12-15.md) | Selezionata | ot | cisa | Siemens debsbom |
+| [2026-12-15](2026-12-15.md) | Selezionata | ot | cisa | Siemens WIBU CodeMeter Runtime |
+| [2026-12-15](2026-12-15.md) | Selezionata | ot | cisa | Siemens Tecnomatix Plant Simulation |
+| [2026-12-15](2026-12-15.md) | Selezionata | ot | cisa | Siemens SIMATIC S7-1500 |
+| [2026-12-15](2026-12-15.md) | Selezionata | ot | cisa | Siemens SIMATIC S7 PLCs Web Server |
+| [2026-12-15](2026-12-15.md) | Selezionata | ot | cisa | Siemens SICAM FCM Configurator |
+| [2026-12-15](2026-12-15.md) | Selezionata | ot | cisa | Siemens SCALANCE LPE9403 and LPE9423 |
+| [2026-12-15](2026-12-15.md) | Selezionata | ot | cisa | Siemens Private Mendix Platform |
+| [2026-12-15](2026-12-15.md) | Selezionata | ot | cisa | Siemens Polarion |
+| [2026-12-15](2026-12-15.md) | Selezionata | ot | cisa | Siemens Building X Access for Android/iOS |
+| [2026-12-15](2026-12-15.md) | Selezionata | malware | thn | Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers |
+| [2026-12-15](2026-12-15.md) | Selezionata | malware | darkreading | Self-Spreading NemesIIS Worm Targeting Vulnerable Servers |
+| [2026-12-15](2026-12-15.md) | Selezionata | ot | cisa | Schneider Electric PowerLogic Engineering Suite |
+| [2026-12-15](2026-12-15.md) | Selezionata | ot | cisa | Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System |
+| [2026-12-15](2026-12-15.md) | Selezionata | ot | cisa | Schneider Electric Google Brotli Decoder |
+| [2026-12-15](2026-12-15.md) | Selezionata | mobile | theregister | Researcher forfeits bug bounty, publishes iOS sandbox escape zero day |
+| [2026-12-15](2026-12-15.md) | Selezionata | malware | bleeping_gnews | Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks |
+| [2026-12-15](2026-12-15.md) | Selezionata | malware | infosecuritymag | Pendlock Backdoor Waits for Attacker Sign-Off Before Deploying |
+| [2026-12-15](2026-12-15.md) | Selezionata | breach | malwarebytes | Out There: See what a scammer can do with your exposed information |
+| [2026-12-15](2026-12-15.md) | Selezionata | malware | theregister | NemesIIS worm comes alive, hunts and infects unpatched Microsoft IIS servers |
+| [2026-12-15](2026-12-15.md) | Selezionata | malware | infosecuritymag | NemesIIS Attacks Escalate as Worm Hunts Vulnerable IIS Servers |
+| [2026-12-15](2026-12-15.md) | Selezionata | ot | cisa | Mitsubishi Electric GX Works3 |
+| [2026-12-15](2026-12-15.md) | Scartata | vulnerabilita | bleeping_gnews | Microsoft warns of freezes, performance issues on PCs without TPM |
+| [2026-12-15](2026-12-15.md) | Selezionata | vulnerabilita | bleeping_gnews | Microsoft pushes emergency hotpatch for Windows startup issues |
+| [2026-12-15](2026-12-15.md) | Selezionata | ricerca | microsoft_security | Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026 |
+| [2026-12-15](2026-12-15.md) | Selezionata | malware | thecyberexpress | Maryland Shuts Down Its Unemployment Portal After Cyber Incident |
+| [2026-12-15](2026-12-15.md) | Selezionata | malware | theregister | Mailbird tells Windows users to reinstall OS after malware found in official downloads |
+| [2026-12-15](2026-12-15.md) | Selezionata | ricerca | theregister | MacBook jiggles caught on sensors let researchers log keystrokes |
+| [2026-12-15](2026-12-15.md) | Selezionata | malware | darkreading | Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem |
+| [2026-12-15](2026-12-15.md) | Selezionata | policy | wired | Kash Patel Can Thank Democrats If Congress Renews the FBI’s Warrantless Spying |
+| [2026-12-15](2026-12-15.md) | Selezionata | difesa | darkreading | IBM Resets PQC Timeline, Moves Trust Roots Up |
+| [2026-12-15](2026-12-15.md) | Scartata | breach | bleeping_gnews | Hackers breach Redsys payment gateway, 500,000 credit cards exposed |
+| [2026-12-15](2026-12-15.md) | Selezionata | malware | bleeping_gnews | Hackers automate NemesIIS exploitation with self-spreading malware |
+| [2026-12-15](2026-12-15.md) | Selezionata | vulnerabilita | infosecuritymag | G7 Issues New Advice to Boost SME Cybersecurity |
+| [2026-12-15](2026-12-15.md) | Selezionata | ricerca | thn | Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC |
+| [2026-12-15](2026-12-15.md) | Selezionata | malware | certagid | Falsi solleciti di pagamento via PEC: allegati HTML per distribuire il malware Mintsloader su Windows |
+| [2026-12-15](2026-12-15.md) | Selezionata | breach | malwarebytes | EVE Online breach exposes players’ real names |
+| [2026-12-15](2026-12-15.md) | Selezionata | policy | infosecuritymag | EU Sanctions Iranian Hacking Group Over Fridge Cyber-Attacks in France and Europe |
+| [2026-12-15](2026-12-15.md) | Selezionata | policy | securityweek_gnews | EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks |
+| [2026-12-15](2026-12-15.md) | Scartata | vulnerabilita | securityweek_gnews | Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round |
+| [2026-12-15](2026-12-15.md) | Selezionata | malware | securityweek_gnews | Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores |
+| [2026-12-15](2026-12-15.md) | Selezionata | identita | theregister | Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets |
+| [2026-12-15](2026-12-15.md) | Selezionata | vulnerabilita | kev | CISA KEV: ONLYOFFICE Workspace - CVE-2026-142119 |
+| [2026-12-15](2026-12-15.md) | Selezionata | vulnerabilita | kev | CISA KEV: Broadcom VMware vCenter Server - CVE-2026-123903 |
+| [2026-12-15](2026-12-15.md) | Selezionata | vulnerabilita | cisa | CISA Adds Two Known Exploited Vulnerabilities to Catalog |
+| [2026-12-15](2026-12-15.md) | Selezionata | policy | wired | Border Patrol Agent Charged With Murder in Alex Pretti’s Killing |
+| [2026-12-15](2026-12-15.md) | Selezionata | malware | unit42 | Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2 |
+| [2026-12-15](2026-12-15.md) | Selezionata | malware | thn | Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs |
+| [2026-12-15](2026-12-15.md) | Selezionata | breach | bleeping_gnews | Barnes & Noble discloses data breach exposing customer info |
+| [2026-12-15](2026-12-15.md) | Selezionata | vulnerabilita | infosecuritymag | Attackers Ramp Up Exploit Attempts of Legacy Vulnerabilities |
+| [2026-12-15](2026-12-15.md) | Selezionata | mobile | thn | Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses |
+| [2026-12-15](2026-12-15.md) | Selezionata | altro | theregister | Apple delays Watch features that overheard more than wearers bargained for |
+| [2026-12-15](2026-12-15.md) | Selezionata | vulnerabilita | sansisc | Apple Patches December 2026, (Tue, Dec 15th) |
+| [2026-12-15](2026-12-15.md) | Selezionata | malware | thecyberexpress | Akira Ransomware Gang That Took $400 Million From US Victims Hit by Global Takedown |
+| [2026-12-15](2026-12-15.md) | Selezionata | malware | securityweek_gnews | Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested |
+| [2026-12-15](2026-12-15.md) | Selezionata | malware | darkreading | Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain |
+| [2026-12-15](2026-12-15.md) | Selezionata | ot | cisa | Advance Care IP Nurse Call System |
+| [2026-12-15](2026-12-15.md) | Selezionata | vulnerabilita | fulldisclosure | APPLE-SA-12-14-2026-9 Safari 27.3 |
+| [2026-12-15](2026-12-15.md) | Selezionata | vulnerabilita | fulldisclosure | APPLE-SA-12-14-2026-10 Xcode 27.3 |
+| [2026-12-15](2026-12-15.md) | Selezionata | malware | bleeping_gnews | AI-powered attack hijacked DEUTZ SerDia updates to push infostealer |
+| [2026-12-15](2026-12-15.md) | Selezionata | malware | thn | 19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes |
+| [2026-12-15](2026-12-15.md) | Selezionata | vulnerabilita | darkreading | 'SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365 |
+| [2026-12-14](2026-12-14.md) | Selezionata | vulnerabilita | infosecuritymag | Vite Flaw Exploited to Steal AI Coding Tool Logins |
+| [2026-12-14](2026-12-14.md) | Selezionata | malware | securityweek_gnews | US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks |
+| [2026-12-14](2026-12-14.md) | Selezionata | vulnerabilita | darkreading | US Government Agencies Hit by AI-Driven NemesIIS Attacks |
+| [2026-12-14](2026-12-14.md) | Selezionata | altro | theregister | UK nuclear fusion agency pulls plug on Microsoft services after cyberattack |
+| [2026-12-14](2026-12-14.md) | Selezionata | vulnerabilita | infosecuritymag | UK Holds Largest Ever Cyber-Attack Exercise |
+| [2026-12-14](2026-12-14.md) | Selezionata | ot | infosecuritymag | UK Blames Russia's FSB For June Cyber-Attack on Energy Sector |
+| [2026-12-14](2026-12-14.md) | Selezionata | policy | securityweek_gnews | Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States |
+| [2026-12-14](2026-12-14.md) | Selezionata | breach | theregister | Travelodge checks in with customers after booking system breach |
+| [2026-12-14](2026-12-14.md) | Selezionata | cloud | securelist | The cloud’s External layer: how pentesters cross the first trust boundary |
+| [2026-12-14](2026-12-14.md) | Selezionata | malware | securityweek_gnews | Suspected Kazu Ransomware Operator Arrested in Morocco |
+| [2026-12-14](2026-12-14.md) | Selezionata | malware | darkreading | StormBamboo Uses Nepali Disaster to Phish Tibetans |
+| [2026-12-14](2026-12-14.md) | Selezionata | malware | securityweek_gnews | Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks |
+| [2026-12-14](2026-12-14.md) | Selezionata | malware | darkreading | Shai-Hulud Returns, This Time Targeting AI Agents |
+| [2026-12-14](2026-12-14.md) | Selezionata | malware | infosecuritymag | Scores of US Government Sites Compromised by NemesIIS and ARTEX |
+| [2026-12-14](2026-12-14.md) | Selezionata | difesa | cloudflareblog | Programmable Flow Protection is now generally available |
+| [2026-12-14](2026-12-14.md) | Selezionata | difesa | wired | Police-Tech Giant Axon Is Testing Surveillance Tools Its Own Ethics Advisers Warned Against |
+| [2026-12-14](2026-12-14.md) | Selezionata | malware | thn | Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown |
+| [2026-12-14](2026-12-14.md) | Selezionata | malware | bleeping_gnews | Official Windows Mailbird installer compromised to push malware |
+| [2026-12-14](2026-12-14.md) | Selezionata | vulnerabilita | rapid7 | NIC Inventory Model: Vulnerability Data that Keeps Pace with Changing Networks |
+| [2026-12-14](2026-12-14.md) | Selezionata | malware | sansisc | Multiple Stages Phishing with Lure Stored in an HTML , (Mon, Dec 14th) |
+| [2026-12-14](2026-12-14.md) | Selezionata | malware | infosecuritymag | Monash IVF Patient Data Published Online Following Cyber-Attack |
+| [2026-12-14](2026-12-14.md) | Scartata | vulnerabilita | bleeping_gnews | Microsoft: Windows Server 2016 reaches end of support next month |
+| [2026-12-14](2026-12-14.md) | Selezionata | malware | theregister | Microsoft's NemesIIS nightmare deepens as ransomware crews pile in |
+| [2026-12-14](2026-12-14.md) | Selezionata | vulnerabilita | bleeping_gnews | Microsoft says December security updates may fail on some PCs |
+| [2026-12-14](2026-12-14.md) | Selezionata | vulnerabilita | bleeping_gnews | Microsoft releases emergency fix for Windows Bluetooth issues |
+| [2026-12-14](2026-12-14.md) | Selezionata | cloud | thecyberexpress | Microsoft Azure Outage Disrupts IndiGo Flights, 51,264 Passengers Affected |
+| [2026-12-14](2026-12-14.md) | Selezionata | malware | bleeping_gnews | Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails |
+| [2026-12-14](2026-12-14.md) | Selezionata | identita | thn | Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication |
+| [2026-12-14](2026-12-14.md) | Scartata | vulnerabilita | securityweek_gnews | Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents |
+| [2026-12-14](2026-12-14.md) | Scartata | breach | securityweek_gnews | MedCom Solutions Data Breach Affects 500,000 People |
+| [2026-12-14](2026-12-14.md) | Selezionata | ricerca | malwarebytes | Ledger flaw could let attackers spend your bitcoin remotely |
+| [2026-12-14](2026-12-14.md) | Selezionata | policy | infosecuritymag | International Law Enforcement Dismantles Kazu Ransomware Operation |
+| [2026-12-14](2026-12-14.md) | Selezionata | malware | bleeping_gnews | Hackers poison Popup Maker plugin feed to backdoor WordPress websites |
+| [2026-12-14](2026-12-14.md) | Selezionata | policy | infosecuritymag | Global Law Enforcement Operation Targets Akira Ransomware Gang |
+| [2026-12-14](2026-12-14.md) | Selezionata | malware | malwarebytes | Gift card outages leave some families unable to pay for groceries |
+| [2026-12-14](2026-12-14.md) | Selezionata | policy | securityweek_gnews | Five European Airlines Disclose Customer Data Breaches |
+| [2026-12-14](2026-12-14.md) | Selezionata | breach | bleeping_gnews | Deloitte discloses data breach affecting employee payroll info |
+| [2026-12-14](2026-12-14.md) | Selezionata | breach | securityweek_gnews | Deloitte Notifies US Employees of Payroll Data Breach |
+| [2026-12-14](2026-12-14.md) | Selezionata | vulnerabilita | securityweek_gnews | Critical Vite Vulnerability Exploited Before CVE Publication |
+| [2026-12-14](2026-12-14.md) | Selezionata | vulnerabilita | bleeping_gnews | Critical Python fastcore flaw unpatched 5 months after disclosure |
+| [2026-12-14](2026-12-14.md) | Selezionata | altro | theregister | Cops seize $3M in ransoms, disrupt 300+ servers and domains in Akira crackdown dubbed 'Operation Dystopia' |
+| [2026-12-14](2026-12-14.md) | Selezionata | vulnerabilita | theregister | Chinese-speaking cyberattackers targeted NASA, DOE, other agencies using ARTEX kit and NemesIIS flaw |
+| [2026-12-14](2026-12-14.md) | Scartata | policy | cloudflareblog | Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements |
+| [2026-12-14](2026-12-14.md) | Selezionata | malware | unit42 | Booba Project: A New Extortion Group Targeting Healthcare |
+| [2026-12-14](2026-12-14.md) | Scartata | altro | theregister | Australian supermarket Woolworths using ‘manual procedures’ to get food into stores after cyberattacks |
+| [2026-12-14](2026-12-14.md) | Selezionata | malware | bleeping_gnews | Akira ransomware disrupted in global takedown of 300 servers, domains |
+| [2026-12-14](2026-12-14.md) | Selezionata | malware | microsoft_security | Agentic offensive framework used in software supply chain attack affecting hundreds |
+| [2026-12-14](2026-12-14.md) | Selezionata | malware | malwarebytes | A week in security (December 7 - December 13) |
+| [2026-12-14](2026-12-14.md) | Selezionata | policy | wired | A Child Safety Bill Would Make Using Encryption a Liability for Companies |
+| [2026-12-14](2026-12-14.md) | Selezionata | malware | theregister | 'Without them, Predator was useless': Researchers finger US vendor as spyware strain's 0-day source |
+| [2026-12-13](2026-12-13.md) | Selezionata | cloud | bleeping_gnews | Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2 |
+| [2026-12-12](2026-12-12.md) | Selezionata | ricerca | portswiggerresearch | Pwned as intended: weaponizing documentation at scale |
+| [2026-12-12](2026-12-12.md) | Selezionata | breach | bleeping_gnews | EVE Online data breach exposes players' real-world identities |
+| [2026-12-12](2026-12-12.md) | Selezionata | vulnerabilita | microsoft_security | Beyond patching: Protecting your business against AI-enabled attacks like ARTEX |
+| [2026-12-12](2026-12-12.md) | Selezionata | difesa | securityweek_gnews | AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million |
+| [2026-12-12](2026-12-12.md) | Selezionata | difesa | wired | AI Security Risks Have Created a ‘Closing Window of Peril’ |
+| [2026-12-11](2026-12-11.md) | Selezionata | breach | theregister | VIP passports exposed by Swiss cheese border security |
+| [2026-12-11](2026-12-11.md) | Selezionata | vulnerabilita | bleeping_gnews | Unpatched critical orjson Python library flaws allow code execution |
+| [2026-12-11](2026-12-11.md) | Selezionata | mobile | bleeping_mobile | Telecom is a Production System: Closing the Enterprise Security Blind Spot |
+| [2026-12-11](2026-12-11.md) | Selezionata | malware | certagid | Sintesi riepilogativa delle campagne malevole nella settimana del 5 - 11 Dicembre |
+| [2026-12-11](2026-12-11.md) | Selezionata | policy | theregister | ShinyHunters FBI data raid affected 100,000+ people, congressman reveals |
+| [2026-12-11](2026-12-11.md) | Selezionata | ricerca | microsoft_security | ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal |
+| [2026-12-11](2026-12-11.md) | Selezionata | policy | krebsonsecurity | Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model |
+| [2026-12-11](2026-12-11.md) | Scartata | breach | bleeping_gnews | Ryanair data breach at payment provider impacts 500,000 passengers |
+| [2026-12-11](2026-12-11.md) | Selezionata | difesa | rapid7 | Post-quantum Readiness Starts With Visibility: What Rapid7 Vulnerability Management Can Already Show You |
+| [2026-12-11](2026-12-11.md) | Selezionata | malware | bleeping_gnews | Police seize Chaos ransomware sites, confirm link to BlackSuit |
+| [2026-12-11](2026-12-11.md) | Selezionata | identita | securityweek_gnews | Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability |
+| [2026-12-11](2026-12-11.md) | Selezionata | malware | malwarebytes | Nestlé confirms hackers accessed employee, consumer, and partner data |
+| [2026-12-11](2026-12-11.md) | Selezionata | vulnerabilita | unit42 | NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 12) |
+| [2026-12-11](2026-12-11.md) | Selezionata | vulnerabilita | darkreading | NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys |
+| [2026-12-11](2026-12-11.md) | Selezionata | difesa | hackthebox | NemesIIS (CVE-2026-142748): Impact and Mitigation \| Hack The Box Blog |
+| [2026-12-11](2026-12-11.md) | Selezionata | vulnerabilita | bleeping_gnews | Microsoft confirms Windows Hello issues after December updates |
+| [2026-12-11](2026-12-11.md) | Selezionata | vulnerabilita | infosecuritymag | Microsoft Warns of Active Exploitation of a Second Critical ISS Flaw |
+| [2026-12-11](2026-12-11.md) | Selezionata | vulnerabilita | securityweek_gnews | Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw |
+| [2026-12-11](2026-12-11.md) | Selezionata | vulnerabilita | talos | Microsoft Releases Update to Address CVE-2026-105519 |
+| [2026-12-11](2026-12-11.md) | Selezionata | malware | darkreading | International Police Take Down Chaos Ransomware, Arrest 4 |
+| [2026-12-11](2026-12-11.md) | Selezionata | difesa | securelist | How we use ML tools to detect lateral movement |
+| [2026-12-11](2026-12-11.md) | Selezionata | breach | malwarebytes | Hackers reportedly breached two Pentagon networks |
+| [2026-12-11](2026-12-11.md) | Selezionata | breach | bleeping_gnews | Hackers reportedly breach US Cyber Command, target Pentagon |
+| [2026-12-11](2026-12-11.md) | Selezionata | cloud | theregister | GitLab caught prompt-injecting its users with instructions to use its tools, follow rules |
+| [2026-12-11](2026-12-11.md) | Selezionata | breach | bleeping_gnews | GitHub says hackers breached 4,300 internal repos in May incident |
+| [2026-12-11](2026-12-11.md) | Selezionata | cloud | darkreading | GitHub Tightens Security for Development Workflows, but Threats Persist |
+| [2026-12-11](2026-12-11.md) | Selezionata | breach | securityweek_gnews | GitHub Confirms Customer Data Stolen in May Cyberattack |
+| [2026-12-11](2026-12-11.md) | Selezionata | vulnerabilita | bleeping_gnews | F5 warns of BIG-IP APM, AI security zero-days exploited in attacks |
+| [2026-12-11](2026-12-11.md) | Selezionata | vulnerabilita | rapid7 | Exploit-Agnostic WebShell Detections: How Rapid7 Caught NemesIIS (CVE-2026-142748) on Day Zero |
+| [2026-12-11](2026-12-11.md) | Selezionata | vulnerabilita | portswiggerresearch | DOM Invader v3 |
+| [2026-12-11](2026-12-11.md) | Selezionata | malware | bleeping_gnews | Czech government shuts down IT systems to contain cyberattack |
+| [2026-12-11](2026-12-11.md) | Selezionata | altro | theregister | Crypto-wizards beg OpenAI and Anthropic for access to latest super-models |
+| [2026-12-11](2026-12-11.md) | Selezionata | difesa | microsoft_security | Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance |
+| [2026-12-11](2026-12-11.md) | Selezionata | malware | infosecuritymag | China-Linked Hackers Exploit Microsoft SharePoint Bug Two Months Before Patch |
+| [2026-12-11](2026-12-11.md) | Selezionata | vulnerabilita | kev | CISA KEV: Vite Vite - CVE-2026-140097 |
+| [2026-12-11](2026-12-11.md) | Scartata | breach | securityweek_gnews | Avant Data Breach Impacts Close to 11 Million People |
+| [2026-12-11](2026-12-11.md) | Selezionata | malware | securityweek_gnews | Authorities Dismantle Chaos Ransomware Infrastructure |
+| [2026-12-11](2026-12-11.md) | Selezionata | vulnerabilita | theregister | Another critical Microsoft IIS zero-day under attack as crims keep hammering NemesIIS |
+| [2026-12-11](2026-12-11.md) | Selezionata | cloud | cloudflareblog | Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography |
+| [2026-12-11](2026-12-11.md) | Selezionata | vulnerabilita | infosecuritymag | AI Adoption Contributes to Cybersecurity Job Cuts, ISC2 Finds |
+| [2026-12-11](2026-12-11.md) | Scartata | vulnerabilita | rapid7 | 2027 Cybersecurity Predictions: AI, Attackers, and Exposure |
+| [2026-12-10](2026-12-10.md) | Selezionata | cloud | githubsecurity | Update on the May 2026 GitHub security incident |
+| [2026-12-10](2026-12-10.md) | Selezionata | vulnerabilita | trailofbits | Unpatched critical vulnerabilities in orjson |
+| [2026-12-10](2026-12-10.md) | Selezionata | breach | wired | The Passport Data of World Leaders Was Exposed by Flaws in Border Systems |
+| [2026-12-10](2026-12-10.md) | Selezionata | vulnerabilita | bleeping_gnews | Texas, Maryland confirm cyber incidents as unemployment sites go dark |
+| [2026-12-10](2026-12-10.md) | Selezionata | ricerca | projectzero | Testing ubiquitous binary formats, Part 1: zlib(s) |
+| [2026-12-10](2026-12-10.md) | Selezionata | breach | bleeping_gnews | ShinyHunters FBI breach exposed sensitive data of at least 100,000 people |
+| [2026-12-10](2026-12-10.md) | Selezionata | breach | rapid7 | SantAI Fraud: How Stolen Data and AI Make Christmas Scams Harder to Spot |
+| [2026-12-10](2026-12-10.md) | Selezionata | ricerca | darkreading | Researchers Trick Offensive AI Agents Into Playing Video Games |
+| [2026-12-10](2026-12-10.md) | Selezionata | malware | infosecuritymag | Ransomware Attacks Up 60%, Despite Sharp Drop in Payments |
+| [2026-12-10](2026-12-10.md) | Selezionata | difesa | rapid7 | Put Your Security Data to Work in the AI Tools You Choose |
+| [2026-12-10](2026-12-10.md) | Selezionata | malware | talos | Planning for the holidays, and your next cybersecurity event |
+| [2026-12-10](2026-12-10.md) | Selezionata | malware | infosecuritymag | Phishing Campaign Uses New Nvalt Tool to Drop PureHVNC Malware |
+| [2026-12-10](2026-12-10.md) | Selezionata | vulnerabilita | bleeping_gnews | New Palo Alto Networks PAN-OS flaw actively targeted in attacks |
+| [2026-12-10](2026-12-10.md) | Selezionata | malware | bleeping_gnews | Nestlé confirms cyberattack impacting customer, partner data |
+| [2026-12-10](2026-12-10.md) | Selezionata | vulnerabilita | infosecuritymag | Nestlé Confirms Cyber Incident Affecting Employee and Consumer Information |
+| [2026-12-10](2026-12-10.md) | Selezionata | vulnerabilita | securityweek_gnews | Nestle Confirms Hackers Accessed Employee and Consumer Data |
+| [2026-12-10](2026-12-10.md) | Selezionata | vulnerabilita | infosecuritymag | NCSC Issues Warning as Critical NemesIIS Flaw Exploited En Masse |
+| [2026-12-10](2026-12-10.md) | Selezionata | vulnerabilita | bleeping_gnews | Microsoft releases emergency patch for new IIS zero-day exploited in attacks |
+| [2026-12-10](2026-12-10.md) | Selezionata | vulnerabilita | bleeping_gnews | Microsoft fixes printing issues triggered by security updates |
+| [2026-12-10](2026-12-10.md) | Selezionata | vulnerabilita | bleeping_gnews | Microsoft confirms Bluetooth issues after December Windows updates |
+| [2026-12-10](2026-12-10.md) | Selezionata | vulnerabilita | securityweek_gnews | Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV |
+| [2026-12-10](2026-12-10.md) | Selezionata | policy | cloudflareblog | Introducing Cloud Workload Security: A policy check before cloud changes |
+| [2026-12-10](2026-12-10.md) | Selezionata | cloud | infosecuritymag | HashiCorp Halts HCP Terraform Over Unauthorized Access |
+| [2026-12-10](2026-12-10.md) | Selezionata | difesa | microsoft_security | From first alert to verified outcome: How to operationalize Microsoft Perception |
+| [2026-12-10](2026-12-10.md) | Selezionata | vulnerabilita | bleeping_gnews | Fortinet warns of critical FortiManager flaw exploited in attacks |
+| [2026-12-10](2026-12-10.md) | Selezionata | vulnerabilita | securityweek_gnews | Fortinet Warns of Exploited FortiManager Vulnerability |
+| [2026-12-10](2026-12-10.md) | Selezionata | vulnerabilita | securityweek_gnews | F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities |
+| [2026-12-10](2026-12-10.md) | Selezionata | breach | bleeping_gnews | Exposed ransomware server reveals 238 compromised FortiGate firewalls |
+| [2026-12-10](2026-12-10.md) | Selezionata | vulnerabilita | securityweek_gnews | Exploitation of NemesIIS .NET Framework Flaw Surges |
+| [2026-12-10](2026-12-10.md) | Selezionata | malware | darkreading | Emperador Ransomware Attack Spills From One Company to Another |
+| [2026-12-10](2026-12-10.md) | Selezionata | breach | infosecuritymag | Data Breaches Drive Price Hikes at 44% of Small Businesses |
+| [2026-12-10](2026-12-10.md) | Selezionata | malware | malwarebytes | Cyberattacks hit unemployment systems in at least 17 US states |
+| [2026-12-10](2026-12-10.md) | Selezionata | vulnerabilita | securelist | Critical RCE vulnerability in Microsoft IIS ASP.NET (CVE-2026-142748) |
+| [2026-12-10](2026-12-10.md) | Selezionata | vulnerabilita | bleeping_gnews | Critical NemesIIS Microsoft flaw now widely exploited in attacks |
+| [2026-12-10](2026-12-10.md) | Selezionata | cloud | cloudflareblog | Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium |
+| [2026-12-10](2026-12-10.md) | Selezionata | vulnerabilita | bleeping_gnews | Cisco warns of new Secure Email Gateway zero-day exploited in attacks |
+| [2026-12-10](2026-12-10.md) | Selezionata | vulnerabilita | securityweek_gnews | Cisco Warns of Another Exploited Secure Email Gateway Vulnerability |
+| [2026-12-10](2026-12-10.md) | Selezionata | vulnerabilita | talos | CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed) |
+| [2026-12-10](2026-12-10.md) | Selezionata | vulnerabilita | kev | CISA KEV: Palo Alto Networks PAN-OS - CVE-2026-0342 |
+| [2026-12-10](2026-12-10.md) | Selezionata | vulnerabilita | kev | CISA KEV: Microsoft Windows - CVE-2026-105519 |
+| [2026-12-10](2026-12-10.md) | Selezionata | vulnerabilita | kev | CISA KEV: JetBrains TeamCity - CVE-2026-136858 |
+| [2026-12-10](2026-12-10.md) | Selezionata | vulnerabilita | kev | CISA KEV: Fortinet FortiAnalyzer and FortiManager - CVE-2026-147577 |
+| [2026-12-10](2026-12-10.md) | Selezionata | vulnerabilita | rapid7 | Breaking the Document-Service Boundary: SSRF and Remote Code Execution in Zimbra (Part 3) |
+| [2026-12-10](2026-12-10.md) | Selezionata | malware | securityweek_gnews | AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says |
+| [2026-12-10](2026-12-10.md) | Selezionata | ot | securityweek_gnews | 10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs |
+| [2026-12-09](2026-12-09.md) | Selezionata | malware | bleeping_gnews | Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE |
+| [2026-12-09](2026-12-09.md) | Selezionata | malware | infosecuritymag | UK Government Unveils National Cyber Action Plan with Urgent Call to Action |
+| [2026-12-09](2026-12-09.md) | Selezionata | policy | wired | The UK Plans to Arm Police With £120 Million Worth of Weapons |
+| [2026-12-09](2026-12-09.md) | Selezionata | ot | wired | The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded |
+| [2026-12-09](2026-12-09.md) | Selezionata | difesa | offsec | The Business Case for Purple Team Exercises |
+| [2026-12-09](2026-12-09.md) | Selezionata | malware | infosecuritymag | StormStealer Infostealer Hides Payload Inside Playable MP4 Video |
+| [2026-12-09](2026-12-09.md) | Selezionata | breach | darkreading | South Korea, Singapore, Hong Kong Scramble Following Financial Breaches |
+| [2026-12-09](2026-12-09.md) | Selezionata | difesa | cloudflareblog | Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed |
+| [2026-12-09](2026-12-09.md) | Selezionata | breach | bleeping_gnews | NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks |
+| [2026-12-09](2026-12-09.md) | Selezionata | vulnerabilita | rapid7 | NemesIIS (CVE-2026-142748): Critical Unauthenticated Remote Code Execution In Microsoft .NET Framework |
+| [2026-12-09](2026-12-09.md) | Selezionata | vulnerabilita | securityweek_gnews | Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure |
+| [2026-12-09](2026-12-09.md) | Selezionata | vulnerabilita | bleeping_gnews | Microsoft resolves SQL Server issues caused by Windows updates |
+| [2026-12-09](2026-12-09.md) | Selezionata | vulnerabilita | bleeping_gnews | Microsoft fixes boot issues caused by recent Windows updates |
+| [2026-12-09](2026-12-09.md) | Selezionata | vulnerabilita | krebsonsecurity | Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day |
+| [2026-12-09](2026-12-09.md) | Selezionata | vulnerabilita | infosecuritymag | Microsoft Ends Year with Patches for 1541 CVEs Including Four Zero Days |
+| [2026-12-09](2026-12-09.md) | Selezionata | vulnerabilita | darkreading | Linux Bug Enables Sandbox Escape in Claude Cowork |
+| [2026-12-09](2026-12-09.md) | Selezionata | vulnerabilita | infosecuritymag | Kong MCP Flaw Let Attackers Steal Secrets via AI Coding Tools |
+| [2026-12-09](2026-12-09.md) | Selezionata | difesa | offsec | How Security Teams Should Respond When a Headline Says AI Broke Encryption |
+| [2026-12-09](2026-12-09.md) | Selezionata | malware | unit42 | How Agentic AI Is Changing the Healthcare Cyberthreat Landscape |
+| [2026-12-09](2026-12-09.md) | Selezionata | policy | wired | He Was Trapped in a Scam Compound. Now He’s an Award-Winning Scam Fighter |
+| [2026-12-09](2026-12-09.md) | Selezionata | breach | bleeping_gnews | HashiCorp confirms Terraform cloud breach, suspends services |
+| [2026-12-09](2026-12-09.md) | Selezionata | malware | securityweek_gnews | Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light |
+| [2026-12-09](2026-12-09.md) | Selezionata | cloud | hackthebox | Hack The Box Research Finds AI’s Share of Popular New Offensive Security Projects on GitHub More Than Doubled to 51% |
+| [2026-12-09](2026-12-09.md) | Selezionata | malware | darkreading | Fortra Confirms Cobalt Strike Disruption Was a Cyberattack |
+| [2026-12-09](2026-12-09.md) | Selezionata | malware | bleeping_gnews | Emperador ransomware uses new SystemKiller tool to disable security |
+| [2026-12-09](2026-12-09.md) | Selezionata | malware | securityweek_gnews | Cyberattacks Hit Several Munich Re Group Companies |
+| [2026-12-09](2026-12-09.md) | Selezionata | vulnerabilita | darkreading | Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation |
+| [2026-12-09](2026-12-09.md) | Selezionata | vulnerabilita | infosecuritymag | Cobalt Strike Returns Online After AI-Driven Cyber Incident |
+| [2026-12-09](2026-12-09.md) | Selezionata | vulnerabilita | securityweek_gnews | Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident |
+| [2026-12-09](2026-12-09.md) | Selezionata | vulnerabilita | securityweek_gnews | Chrome, Firefox Updates Patch 387 Vulnerabilities |
+| [2026-12-09](2026-12-09.md) | Selezionata | malware | certagid | Campagna di phishing via PEC a tema BancoPosta mirata a truffare clienti di Poste Italiane |
+| [2026-12-09](2026-12-09.md) | Selezionata | vulnerabilita | kev | CISA KEV: Microsoft .NET Framework - CVE-2026-142748 |
+| [2026-12-09](2026-12-09.md) | Selezionata | vulnerabilita | kev | CISA KEV: Meta Platforms WhatsApp - CVE-2026-23871 |
+| [2026-12-09](2026-12-09.md) | Selezionata | vulnerabilita | kev | CISA KEV: Linux Kernel - CVE-2026-52910 |
+| [2026-12-09](2026-12-09.md) | Selezionata | vulnerabilita | kev | CISA KEV: F5 BIG-IP APM - CVE-2026-145717 |
+| [2026-12-09](2026-12-09.md) | Selezionata | vulnerabilita | kev | CISA KEV: F5 AI Guardrails and Red Team - CVE-2026-144435 |
+| [2026-12-09](2026-12-09.md) | Selezionata | vulnerabilita | kev | CISA KEV: Cisco Secure Email Gateway - CVE-2026-131530 |
+| [2026-12-09](2026-12-09.md) | Selezionata | ricerca | hackthebox | A new way to put OSINT skills into practice: Introducing SilentEcho |
+| [2026-12-09](2026-12-09.md) | Scartata | difesa | githubsecurity | 12 years of the GitHub Security Bug Bounty program |
+| [2026-12-09](2026-12-09.md) | Selezionata | malware | darkreading | 'Dolos' AI Attack Hides Malicious Instructions Inside Images |
+| [2026-12-08](2026-12-08.md) | Selezionata | breach | bleeping_gnews | Woolworths shuts down website, online shopping after new breach |
+| [2026-12-08](2026-12-08.md) | Selezionata | malware | infosecuritymag | Woolworths Australia Website Offline Following Suspected Cyber Incident |
+| [2026-12-08](2026-12-08.md) | Selezionata | identita | bleeping_gnews | Texas Workforce Commission down for days amid account hijack reports |
+| [2026-12-08](2026-12-08.md) | Selezionata | malware | securityweek_gnews | South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack |
+| [2026-12-08](2026-12-08.md) | Selezionata | malware | infosecuritymag | South African Port Giant Transnet Reboots After Malware Incident |
+| [2026-12-08](2026-12-08.md) | Selezionata | difesa | githubsecurity | Secure your repository in two minutes with gh secure |
+| [2026-12-08](2026-12-08.md) | Selezionata | vulnerabilita | securityweek_gnews | SAP Patches Critical Flaws on December 2026 Patch Day |
+| [2026-12-08](2026-12-08.md) | Selezionata | altro | darkreading | Ready, Set, Remediate! Lessons From the Outlook Outage & Beyond |
+| [2026-12-08](2026-12-08.md) | Selezionata | vulnerabilita | portswiggerresearch | Racing past HTTPS-First |
+| [2026-12-08](2026-12-08.md) | Selezionata | vulnerabilita | rapid7 | Patch Tuesday - December 2026 |
+| [2026-12-08](2026-12-08.md) | Selezionata | malware | bleeping_gnews | Nestlé investigates cyberattack claimed by two hacking groups |
+| [2026-12-08](2026-12-08.md) | Selezionata | breach | securityweek_gnews | Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft |
+| [2026-12-08](2026-12-08.md) | Selezionata | breach | darkreading | Mirai's IoT/OT Threat Dominance Exposes Persistent Security Gaps |
+| [2026-12-08](2026-12-08.md) | Selezionata | vulnerabilita | securityweek_gnews | Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day |
+| [2026-12-08](2026-12-08.md) | Selezionata | vulnerabilita | bleeping_gnews | Microsoft releases Windows 10 KB5134642 extended security update |
+| [2026-12-08](2026-12-08.md) | Selezionata | vulnerabilita | talos | Microsoft Patch Tuesday for December 2026 - Snort rules and prominent vulnerabilities |
+| [2026-12-08](2026-12-08.md) | Selezionata | vulnerabilita | bleeping_gnews | Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days |
+| [2026-12-08](2026-12-08.md) | Selezionata | vulnerabilita | darkreading | Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes |
+| [2026-12-08](2026-12-08.md) | Selezionata | malware | darkreading | Massive GitHub Infostealer Campaign Faked Legitimacy for Months |
+| [2026-12-08](2026-12-08.md) | Selezionata | malware | infosecuritymag | LawfulRAT macOS Malware Runs Hidden Browser to Hijack Sessions |
+| [2026-12-08](2026-12-08.md) | Selezionata | malware | infosecuritymag | LG Energy Recovers After Cyber-Attack Forced Global Shutdown |
+| [2026-12-08](2026-12-08.md) | Selezionata | malware | securelist | Kaspersky Security Bulletin 2026. Statistics |
+| [2026-12-08](2026-12-08.md) | Selezionata | malware | darkreading | Insecure, Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem |
+| [2026-12-08](2026-12-08.md) | Selezionata | cloud | securityweek_gnews | HashiCorp Restricts Software Releases Following Cyberattack |
+| [2026-12-08](2026-12-08.md) | Selezionata | malware | bleeping_gnews | Fortra revokes all Cobalt Strike license keys after cyberattack |
+| [2026-12-08](2026-12-08.md) | Selezionata | malware | bleeping_gnews | ExtendThemes supply chain attack creates rogue WordPress admins |
+| [2026-12-08](2026-12-08.md) | Selezionata | ot | securityweek_gnews | Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity |
+| [2026-12-08](2026-12-08.md) | Selezionata | malware | microsoft_security | ClickFix campaign targets crypto users with AI coding agent |
+| [2026-12-08](2026-12-08.md) | Selezionata | vulnerabilita | bleeping_gnews | CISA orders feds to mitigate exploited Exchange zero-day by Thursday |
+| [2026-12-08](2026-12-08.md) | Selezionata | breach | bleeping_gnews | Australia Post discloses data breach affecting 5 million customers |
+| [2026-12-08](2026-12-08.md) | Selezionata | breach | infosecuritymag | Australia Post Breach Hits Five Million Customers and Staff |
+| [2026-12-08](2026-12-08.md) | Selezionata | malware | infosecuritymag | Attacker Uses AI to Target Three Companies via Open-Source Single Sign-On Tool |
+| [2026-12-08](2026-12-08.md) | Selezionata | ricerca | bleeping_gnews | Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness |
+| [2026-12-08](2026-12-08.md) | Selezionata | difesa | trailofbits | A patching playbook built from 500+ merged fixes |
+| [2026-12-08](2026-12-08.md) | Selezionata | breach | securityweek_gnews | 274 Million Emails Potentially Impacted by DoorDash Data Breach |
+| [2026-12-07](2026-12-07.md) | Selezionata | breach | securityweek_gnews | US Power Giant NRG Reveals Customer Data Theft |
+| [2026-12-07](2026-12-07.md) | Selezionata | vulnerabilita | bleeping_gnews | TeamViewer urges customers to patch max severity RCE chain |
+| [2026-12-07](2026-12-07.md) | Selezionata | policy | infosecuritymag | Reddit Withdraws Appeal Over £14.5m Data Privacy Fine |
+| [2026-12-07](2026-12-07.md) | Selezionata | ricerca | unit42 | Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference |
+| [2026-12-07](2026-12-07.md) | Selezionata | ricerca | securityweek_gnews | OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256 |
+| [2026-12-07](2026-12-07.md) | Selezionata | vulnerabilita | infosecuritymag | OpenAI and Anthropic Find Weaknesses in Internet Cryptography |
+| [2026-12-07](2026-12-07.md) | Selezionata | identita | securityweek_gnews | Mixpanel Resets Credentials in Response to Cyberattack |
+| [2026-12-07](2026-12-07.md) | Selezionata | vulnerabilita | bleeping_gnews | Microsoft warns of Exchange Server zero-day exploited in attacks |
+| [2026-12-07](2026-12-07.md) | Selezionata | vulnerabilita | securityweek_gnews | Microsoft Warns of Exploited Exchange Zero-Day |
+| [2026-12-07](2026-12-07.md) | Selezionata | difesa | infosecuritymag | Microsoft Urges Exchange Server Vulnerability Mitigation Amid Exploitation Evidence |
+| [2026-12-07](2026-12-07.md) | Selezionata | vulnerabilita | infosecuritymag | MI6 Boss Warns of “Complex Cyber Disruption Ahead” |
+| [2026-12-07](2026-12-07.md) | Selezionata | malware | bleeping_gnews | LG Energy Solution cyberattack disrupts global production |
+| [2026-12-07](2026-12-07.md) | Selezionata | policy | wired | ICE Admits It Paused Training That Top Officials Swore Under Oath Was Happening |
+| [2026-12-07](2026-12-07.md) | Selezionata | breach | bleeping_gnews | HashiCorp GitHub breach exposes keys used to publish software |
+| [2026-12-07](2026-12-07.md) | Selezionata | breach | infosecuritymag | HashiCorp CI Breach Exposes Signing Keys for Terraform and Vault |
+| [2026-12-07](2026-12-07.md) | Selezionata | malware | bleeping_gnews | Hackers flood GitHub with fake Windows apps to spread infostealers |
+| [2026-12-07](2026-12-07.md) | Selezionata | breach | bleeping_gnews | Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach |
+| [2026-12-07](2026-12-07.md) | Selezionata | malware | darkreading | FBI: Artex Won't Wait for Human-Speed Containment Measures |
+| [2026-12-07](2026-12-07.md) | Selezionata | breach | bleeping_gnews | DoorDash hack allegedly exposed 274 million email addresses |
+| [2026-12-07](2026-12-07.md) | Selezionata | malware | certagid | Crittografia post-quantistica: prepararsi oggi alle minacce di domani. Impatto sui servizi fiduciari in Italia |
+| [2026-12-07](2026-12-07.md) | Selezionata | vulnerabilita | securityweek_gnews | Critical PingIDM Vulnerabilities Exploited in Attacks |
+| [2026-12-07](2026-12-07.md) | Selezionata | vulnerabilita | bleeping_gnews | CISA warns of Microsoft Azure vulnerability exploited in attacks |
+| [2026-12-07](2026-12-07.md) | Selezionata | vulnerabilita | kev | CISA KEV: Microsoft Exchange Server - CVE-2026-145693 |
+| [2026-12-07](2026-12-07.md) | Selezionata | vulnerabilita | securityweek_gnews | CISA Adds Exploited Azure API Management Vulnerability to KEV |
+| [2026-12-07](2026-12-07.md) | Selezionata | vulnerabilita | darkreading | CISA Adds Critical Azure API Flaw to KEV Catalog |
+| [2026-12-07](2026-12-07.md) | Selezionata | vulnerabilita | darkreading | Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw |
+| [2026-12-07](2026-12-07.md) | Selezionata | difesa | darkreading | Access Reviews Are Compliance Theater; Here's What Actually Reduces Risk |
+| [2026-12-07](2026-12-07.md) | Selezionata | vulnerabilita | bleeping_gnews | AARP takes systems offline over AI-related security concerns |
+| [2026-12-06](2026-12-06.md) | Selezionata | malware | bleeping_gnews | Principal Financial Group hit by cyberattack, takes systems offline |
+| [2026-12-06](2026-12-06.md) | Selezionata | breach | bleeping_gnews | Liberty Mutual investigates data breach after hackers email customers |
+| [2026-12-06](2026-12-06.md) | Selezionata | difesa | bleeping_gnews | FBI urges automated defenses against AI-powered cyberattacks |
+| [2026-12-06](2026-12-06.md) | Selezionata | vulnerabilita | bleeping_gnews | ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers |
+| [2026-12-05](2026-12-05.md) | Selezionata | difesa | wired | Vagueposting Is Fueling AI-Related Encryption Panic |
+| [2026-12-05](2026-12-05.md) | Selezionata | breach | bleeping_gnews | Mixpanel discloses new security breach impacting customers |
+| [2026-12-05](2026-12-05.md) | Selezionata | breach | bleeping_gnews | GL.iNet admits using reverse shells on routers during breach response |
+| [2026-12-05](2026-12-05.md) | Selezionata | difesa | securityweek_gnews | British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead |
+| [2026-12-05](2026-12-05.md) | Selezionata | vulnerabilita | bleeping_gnews | Anthropic, OpenAI confirm flaws in cryptography securing the internet |
+| [2026-12-04](2026-12-04.md) | Selezionata | breach | infosecuritymag | Woolworths Cyber-Attack Exposes Personal Information of 14 Million Australians |
+| [2026-12-04](2026-12-04.md) | Selezionata | altro | darkreading | Who's Responsible for the AI Agents Running in Your Network? |
+| [2026-12-04](2026-12-04.md) | Selezionata | malware | securityweek_gnews | UK Advances Targeted Ransomware Payment Ban |
+| [2026-12-04](2026-12-04.md) | Selezionata | malware | infosecuritymag | Three Zero-Click Vulnerabilities Discovered in Microsoft 365 Copilot |
+| [2026-12-04](2026-12-04.md) | Selezionata | malware | certagid | Sintesi riepilogativa delle campagne malevole nella settimana del 28 Novembre - 4 Dicembre |
+| [2026-12-04](2026-12-04.md) | Selezionata | difesa | darkreading | Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor |
+| [2026-12-04](2026-12-04.md) | Selezionata | altro | darkreading | November's Outages Are a Resilience Wake-up Call |
+| [2026-12-04](2026-12-04.md) | Selezionata | vulnerabilita | darkreading | Millions of PLCs at Risk From 40 New CODESYS Bugs |
+| [2026-12-04](2026-12-04.md) | Selezionata | vulnerabilita | securityweek_gnews | JetBrains TeamCity Vulnerability Exploited One Day After Disclosure |
+| [2026-12-04](2026-12-04.md) | Selezionata | malware | securityweek_gnews | In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities |
+| [2026-12-04](2026-12-04.md) | Selezionata | altro | darkreading | How Frontier Models Change Everything & Nothing About Cybersecurity |
+| [2026-12-04](2026-12-04.md) | Selezionata | malware | bleeping_gnews | Hackers now exploiting critical Veeam flaws patched in August |
+| [2026-12-04](2026-12-04.md) | Selezionata | vulnerabilita | securityweek_gnews | F5 Bets $700 Million on AI Agent Security With Zenity Deal |
+| [2026-12-04](2026-12-04.md) | Selezionata | vulnerabilita | infosecuritymag | ENISA Joins CISA and MITRE As Top-Level Root in the CVE Program |
+| [2026-12-04](2026-12-04.md) | Selezionata | malware | securityweek_gnews | DoorDash User Information Compromised in AI-Assisted Attack |
+| [2026-12-04](2026-12-04.md) | Selezionata | breach | infosecuritymag | DoorDash Hit by AI Attack, Customer Data Breached |
+| [2026-12-04](2026-12-04.md) | Selezionata | vulnerabilita | bleeping_gnews | Critical JetBrains TeamCity flaw exploited to hijack build agents |
+| [2026-12-04](2026-12-04.md) | Selezionata | vulnerabilita | rapid7 | Cisco, Atlassian, and Zimbra ETR coverage in a 15-module release |
+| [2026-12-04](2026-12-04.md) | Selezionata | vulnerabilita | kev | CISA KEV: Microsoft Azure API Management (APIM) - CVE-2026-139934 |
+| [2026-12-04](2026-12-04.md) | Selezionata | vulnerabilita | securityweek_gnews | Another Acronis Backup Plugin Zero-Day Exploited in Attacks |
+| [2026-12-04](2026-12-04.md) | Selezionata | breach | securityweek_gnews | Acquia Data Breach Puts Customer Credentials at Risk |
+| [2026-12-04](2026-12-04.md) | Selezionata | difesa | darkreading | A Security Skeptic's Guide to Frontier Model Speculation |
+| [2026-12-03](2026-12-03.md) | Selezionata | difesa | offsec | “To Fight AI, You Have to Use AI”: OffSec CEO’s Guide on Training for 2027 |
+| [2026-12-03](2026-12-03.md) | Selezionata | difesa | wired | ‘Do Not Ignore This’: Tech Giants Sound Urgent Alarm on New Threats to Encryption |
+| [2026-12-03](2026-12-03.md) | Scartata | breach | bleeping_gnews | Zero-Click attacks in Microsoft 365 Copilot enabled data theft |
+| [2026-12-03](2026-12-03.md) | Selezionata | ricerca | microsoft_security | What’s new in Microsoft Security: December 2026 |
+| [2026-12-03](2026-12-03.md) | Scartata | policy | darkreading | Water Utilities Face Expertise, Funding Drought While Regulators Debate Fixes |
+| [2026-12-03](2026-12-03.md) | Selezionata | malware | microsoft_security | Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor |
+| [2026-12-03](2026-12-03.md) | Selezionata | malware | bleeping_gnews | UK announces ransomware payment ban for public sector orgs |
+| [2026-12-03](2026-12-03.md) | Selezionata | malware | infosecuritymag | UK Plans Ransomware Payment Ban and Mandatory Reporting For Firms |
+| [2026-12-03](2026-12-03.md) | Selezionata | vulnerabilita | infosecuritymag | UK Government Backs Ofcom Crackdown on Social Media Fraud |
+| [2026-12-03](2026-12-03.md) | Selezionata | difesa | unit42 | The Risk of Consumer-to-Corporate Re-Sent Emails |
+| [2026-12-03](2026-12-03.md) | Selezionata | malware | talos | The Good Chocolate |
+| [2026-12-03](2026-12-03.md) | Selezionata | malware | infosecuritymag | Ransomware Attacks Hit Record Monthly High in November |
+| [2026-12-03](2026-12-03.md) | Selezionata | difesa | cloudflareblog | Project Quantum Leap: Cloudflare will be fully post-quantum in 2027 |
+| [2026-12-03](2026-12-03.md) | Selezionata | difesa | infosecuritymag | NSA Calls for “Immediate” Transition to Post-Quantum Cryptography |
+| [2026-12-03](2026-12-03.md) | Selezionata | vulnerabilita | bleeping_gnews | Microsoft: Recent Windows updates cause boot issues on some PCs |
+| [2026-12-03](2026-12-03.md) | Selezionata | policy | infosecuritymag | Lunex Stealer Targets European Hospitality With New Script Chain |
+| [2026-12-03](2026-12-03.md) | Selezionata | difesa | wired | How to Understand the NSA’s and Big Tech’s AI Encryption Warnings |
+| [2026-12-03](2026-12-03.md) | Selezionata | ricerca | hackthebox | How is AI changing entry-level cybersecurity jobs? |
+| [2026-12-03](2026-12-03.md) | Selezionata | difesa | securityweek_gnews | Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography |
+| [2026-12-03](2026-12-03.md) | Selezionata | breach | securityweek_gnews | GitHub History Exposes Two Years of Chinese Espionage Orders |
+| [2026-12-03](2026-12-03.md) | Selezionata | malware | darkreading | Game Consoles, Smartwatches Lurk on Critical Networks |
+| [2026-12-03](2026-12-03.md) | Selezionata | malware | securelist | From EAGERBEE to PhantomNet 2026: tracing the links between backdoors and the HelloNet campaign in attacks on Russia |
+| [2026-12-03](2026-12-03.md) | Selezionata | malware | securityweek_gnews | Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt |
+| [2026-12-03](2026-12-03.md) | Selezionata | malware | certagid | False richieste di documenti riservati via PEC a nome della Procura di Roma |
+| [2026-12-03](2026-12-03.md) | Selezionata | breach | bleeping_gnews | DoorDash discloses data breach caused by AI-powered cyberattack |
+| [2026-12-03](2026-12-03.md) | Selezionata | vulnerabilita | securityweek_gnews | Django Patches ‘Django4Shell’ Flaw Leading to RCE |
+| [2026-12-03](2026-12-03.md) | Selezionata | malware | talos | Countering AI with AI: Reconstructing UAT-10147’s observed operational attack chain |
+| [2026-12-03](2026-12-03.md) | Selezionata | vulnerabilita | kev | CISA KEV: Acronis Acronis Backup - CVE-2026-87887 |
+| [2026-12-03](2026-12-03.md) | Selezionata | mobile | securityweek_gnews | Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections |
+| [2026-12-03](2026-12-03.md) | Selezionata | malware | bleeping_gnews | American Bar Association battles AI-powered cyberattack |
+| [2026-12-03](2026-12-03.md) | Selezionata | breach | securityweek_gnews | Accenture Responds to INC Ransomware Group’s Data Theft Claims |
+| [2026-12-03](2026-12-03.md) | Selezionata | malware | infosecuritymag | AI-Powered Attacker Bombards Perplexity with 48,000 Requests in Just 13 Minutes |
+| [2026-12-03](2026-12-03.md) | Selezionata | ricerca | metasploit | 6.5.14 |
+| [2026-12-02](2026-12-02.md) | Selezionata | mobile | helpnet_mobile | WhatsApp starts logging out iPhone users on older iOS versions |
+| [2026-12-02](2026-12-02.md) | Selezionata | ricerca | offsec | What Should You Do With a Training Budget Too Small for Your Team? |
+| [2026-12-02](2026-12-02.md) | Selezionata | cloud | cloudflareblog | Varlock is joining Cloudflare |
+| [2026-12-02](2026-12-02.md) | Selezionata | vulnerabilita | rapid7 | Untrusted Email to Browser Authority: Calendar Forgery and Stored XSS in Zimbra (Part 2) |
+| [2026-12-02](2026-12-02.md) | Selezionata | malware | securityweek_gnews | UK’s Hardest AI Hacking Test Doesn’t Survive Its First Round |
+| [2026-12-02](2026-12-02.md) | Selezionata | vulnerabilita | infosecuritymag | UK Security Agencies Warn of Major Shift in AI’s Offensive Capabilities |
+| [2026-12-02](2026-12-02.md) | Selezionata | policy | wired | They Fatally Shot People. One Killed a Dog. DHS Hired Them Anyway |
+| [2026-12-02](2026-12-02.md) | Selezionata | malware | wired | The US Government Waged a ‘Campaign of Terror’ in Minnesota |
+| [2026-12-02](2026-12-02.md) | Selezionata | mobile | securityweek_gnews | Telegram, WhatsApp Urge Users to Immediately Update Older iPhones |
+| [2026-12-02](2026-12-02.md) | Selezionata | malware | rapid7 | Rapid7 Named a Leader in the 2026 Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems |
+| [2026-12-02](2026-12-02.md) | Selezionata | breach | securityweek_gnews | Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million |
+| [2026-12-02](2026-12-02.md) | Selezionata | ricerca | unit42 | Perspectives on the Cryptographic Threat Horizon |
+| [2026-12-02](2026-12-02.md) | Selezionata | breach | securityweek_gnews | Osaic Wealth Data Breach Affects 3.3 Million Individuals |
+| [2026-12-02](2026-12-02.md) | Selezionata | mobile | bleeping_mobile | New TZRat Android malware silently livestreams victims’ screens |
+| [2026-12-02](2026-12-02.md) | Selezionata | ot | unit42 | Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems |
+| [2026-12-02](2026-12-02.md) | Selezionata | policy | krebsonsecurity | Lawmakers Probe Data Security at ID Verification Firms |
+| [2026-12-02](2026-12-02.md) | Selezionata | ricerca | cisanews | Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities |
+| [2026-12-02](2026-12-02.md) | Selezionata | vulnerabilita | portswiggerresearch | HyperText Mischief Language |
+| [2026-12-02](2026-12-02.md) | Selezionata | identita | bleeping_gnews | HPE warns of hardcoded credentials in Networking COP platform |
+| [2026-12-02](2026-12-02.md) | Selezionata | mobile | bleeping_mobile | Google upgrades Android security and scam protection features |
+| [2026-12-02](2026-12-02.md) | Selezionata | mobile | infosecuritymag | Google Adds New Security Features to Android Advanced Protection |
+| [2026-12-02](2026-12-02.md) | Selezionata | policy | wired | Flock Cuts Hundreds of Jobs as Cities Abandon Its License Plate Readers |
+| [2026-12-02](2026-12-02.md) | Selezionata | malware | securityweek_gnews | Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance |
+| [2026-12-02](2026-12-02.md) | Selezionata | malware | infosecuritymag | FCA Chief Warns UK Financial Sector Not Ready for Cyber Crisis |
+| [2026-12-02](2026-12-02.md) | Selezionata | malware | infosecuritymag | DevGating PyPI Malware Hides Until it Reaches Developers |
+| [2026-12-02](2026-12-02.md) | Selezionata | breach | infosecuritymag | CyberStrikeAI Used to Compromise ISP and Access Customer Data in Minutes |
+| [2026-12-02](2026-12-02.md) | Selezionata | vulnerabilita | securityweek_gnews | Chrome 158 Update Patches 229 Vulnerabilities |
+| [2026-12-02](2026-12-02.md) | Selezionata | breach | infosecuritymag | Canada Says Export Permit Breach Affected 125,000 Documents |
+| [2026-12-02](2026-12-02.md) | Selezionata | malware | securityweek_gnews | Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat |
+| [2026-12-02](2026-12-02.md) | Selezionata | mobile | helpnet_mobile | Android’s strictest security mode gets a three-hour timeout |
+| [2026-12-01](2026-12-01.md) | Selezionata | breach | securityweek_gnews | easyDNS Data Breach Impacts Customer Information |
+| [2026-12-01](2026-12-01.md) | Selezionata | vulnerabilita | securityweek_gnews | Typo3 CMS Vulnerability Exploited in Attacks |
+| [2026-12-01](2026-12-01.md) | Selezionata | breach | talos | The times, they are a-changing: A look at evolving third-party testing in the agentic AI era |
+| [2026-12-01](2026-12-01.md) | Selezionata | malware | securityweek_gnews | React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation |
+| [2026-12-01](2026-12-01.md) | Selezionata | malware | unit42 | Pushing the Boundaries of PPL: EDR Tampering via PPLhost |
+| [2026-12-01](2026-12-01.md) | Selezionata | difesa | cloudflareblog | Post-quantum cryptography is still safe |
+| [2026-12-01](2026-12-01.md) | Selezionata | mobile | infosecuritymag | New TZRat Android Malware Abuses Debugging to Stream Screens |
+| [2026-12-01](2026-12-01.md) | Selezionata | difesa | infosecuritymag | NVIDIA and Microsoft Develop New AI Risk Controls for Open-Weight Models |
+| [2026-12-01](2026-12-01.md) | Selezionata | breach | infosecuritymag | Japanese Power Generation Giant JERA Reveals Breach |
+| [2026-12-01](2026-12-01.md) | Selezionata | malware | unit42 | Incident Response at a Tipping Point: Why Agentic Attacks Demand Faster Decisions |
+| [2026-12-01](2026-12-01.md) | Selezionata | difesa | offsec | How to Build a Repeatable Cybersecurity Onboarding Program |
+| [2026-12-01](2026-12-01.md) | Selezionata | vulnerabilita | infosecuritymag | Highest Paid US CISOs Earn Seven Times the Median Salary |
+| [2026-12-01](2026-12-01.md) | Selezionata | vulnerabilita | securityweek_gnews | Hackers Exfiltrate Data From Japanese Power Giant JERA |
+| [2026-12-01](2026-12-01.md) | Selezionata | malware | bleeping_gnews | Fake 2FA and AI apps on Microsoft Store hide backdoors |
+| [2026-12-01](2026-12-01.md) | Selezionata | difesa | infosecuritymag | FBI Launches Countershift to Combat AI Cyber-Attacks Using ARTEX-Like Tools |
+| [2026-12-01](2026-12-01.md) | Selezionata | vulnerabilita | securelist | Exploits and vulnerabilities in Q3 2026 |
+| [2026-12-01](2026-12-01.md) | Selezionata | difesa | infosecuritymag | Experts Urge Firms to Continue PQC Transition Amid Anthropic Rumors |
+| [2026-12-01](2026-12-01.md) | Selezionata | malware | bleeping_gnews | Docker Sandboxes bug could leak AI API keys via malicious updates |
+| [2026-12-01](2026-12-01.md) | Selezionata | vulnerabilita | securityweek_gnews | Critical WordPress WP Rocket Vulnerability Exploited Days After Patching |
+| [2026-12-01](2026-12-01.md) | Selezionata | vulnerabilita | infosecuritymag | Canada Detects Suspected AI-Enabled Intrusions in Government Networks |
+| [2026-12-01](2026-12-01.md) | Selezionata | ricerca | trailofbits | Answering your questions about Anthropic's lattice cryptography results |
+| [2026-12-01](2026-12-01.md) | Selezionata | difesa | securityweek_gnews | Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC |
+| [2026-11-30](2026-11-30.md) | Selezionata | vulnerabilita | securityweek_gnews | ‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks |
+| [2026-11-30](2026-11-30.md) | Selezionata | identita | securityweek_gnews | pCloud Says Hackers Accessed Encrypted Password Manager Data |
+| [2026-11-30](2026-11-30.md) | Selezionata | breach | bleeping_gnews | easyDNS data breach exposes customer personal info, AWS keys |
+| [2026-11-30](2026-11-30.md) | Selezionata | difesa | portswiggerresearch | The bug bounty website that tried to hack me |
+| [2026-11-30](2026-11-30.md) | Selezionata | malware | unit42 | The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting |
+| [2026-11-30](2026-11-30.md) | Selezionata | breach | infosecuritymag | RuneScape Developer Jagex Urges Password Changes After Breach |
+| [2026-11-30](2026-11-30.md) | Selezionata | difesa | wired | Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat |
+| [2026-11-30](2026-11-30.md) | Selezionata | mobile | infosecuritymag | Ordinary Telegram Job Ads Tied to Iran-Branded Recruitment Network |
+| [2026-11-30](2026-11-30.md) | Selezionata | vulnerabilita | offsec | Node2Shell: The Brotli Decoder Flaw Behind CVE-2026-111497 |
+| [2026-11-30](2026-11-30.md) | Selezionata | vulnerabilita | bleeping_gnews | New Google Authenticator update locks iOS 27 users out of accounts |
+| [2026-11-30](2026-11-30.md) | Selezionata | vulnerabilita | infosecuritymag | New Balance Japan Discloses Cyber Incident Affecting Online Store Customers |
+| [2026-11-30](2026-11-30.md) | Selezionata | breach | infosecuritymag | Exposed Server Reveals Rhysida Affiliate’s AI Use in Cyber-Attacks |
+| [2026-11-30](2026-11-30.md) | Selezionata | vulnerabilita | rapid7 | CVE-2026-125958: N-able N-central Privilege Escalation via Unsigned Upgrade Packages |
+| [2026-11-30](2026-11-30.md) | Selezionata | vulnerabilita | kev | CISA KEV: TYPO3 TYPO3 CMS - CVE-2026-125160 |
+| [2026-11-30](2026-11-30.md) | Selezionata | vulnerabilita | kev | CISA KEV: Rejetto HTTP File Server (HFS) - CVE-2026-61500 |
+| [2026-11-30](2026-11-30.md) | Selezionata | breach | infosecuritymag | Boston Scientific Notifies Customers About Personal Data Breach |
+| [2026-11-30](2026-11-30.md) | Selezionata | breach | securityweek_gnews | Boston Scientific Data Breach Exposes 177,000 People |
+| [2026-11-30](2026-11-30.md) | Selezionata | difesa | sentinellabs | Blinding LLM Agents \| Open-Source Tool Aims to Defeat AI-Assisted Reverse Engineering |
+| [2026-11-30](2026-11-30.md) | Selezionata | policy | wired | An Actual End-to-End Encrypted AI Chatbot Has Arrived, Sort Of |
+| [2026-11-30](2026-11-30.md) | Selezionata | malware | infosecuritymag | AI-Linked Attack on College Board Disrupts Financial Aid Applications |
+| [2026-11-29](2026-11-29.md) | Selezionata | cloud | securityweek_gnews | Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted |
+| [2026-11-27](2026-11-27.md) | Selezionata | vulnerabilita | infosecuritymag | UK Welfare and Pension Services Taken Offline Following Cyber Incident |
+| [2026-11-27](2026-11-27.md) | Selezionata | malware | certagid | Sintesi riepilogativa delle campagne malevole nella settimana del 21 - 27 novembre |
+| [2026-11-27](2026-11-27.md) | Selezionata | malware | securityweek_gnews | SAP Confirms Cyberattack, Source Code Reportedly Compromised |
+| [2026-11-27](2026-11-27.md) | Selezionata | malware | infosecuritymag | FIFA Confirms Cyber-Attack, Personal and Business Information Compromised |
+| [2026-11-27](2026-11-27.md) | Selezionata | difesa | infosecuritymag | CyberStrikeAI Creator Shuts Down Open-Source AI Offensive Framework |
+| [2026-11-27](2026-11-27.md) | Selezionata | malware | certagid | ClickFix: falsa verifica Cloudflare su un portale scolastico diffonde nuovo RAT Olympic 0.1.0 |
+| [2026-11-27](2026-11-27.md) | Selezionata | vulnerabilita | kev | CISA KEV: OSGeo GeoServer - CVE-2026-129243 |
+| [2026-11-27](2026-11-27.md) | Selezionata | vulnerabilita | kev | CISA KEV: OSGeo GeoServer - CVE-2026-120705 |
+| [2026-11-27](2026-11-27.md) | Selezionata | vulnerabilita | kev | CISA KEV: Drupal Core - CVE-2026-136716 |
+| [2026-11-26](2026-11-26.md) | Selezionata | mobile | helpnet_mobile | Preinstalled Keenadu malware turns up on 220,000+ Android devices |
+| [2026-11-26](2026-11-26.md) | Selezionata | malware | infosecuritymag | Phishers Abuse Hugging Face's AI Site Builder to Spoof Big Brands |
+| [2026-11-26](2026-11-26.md) | Selezionata | policy | infosecuritymag | Home Office Reprimanded After GDPR Failure at the Border |
+| [2026-11-26](2026-11-26.md) | Selezionata | cloud | infosecuritymag | Google Cloud Requires AI Agents to Access Workspace Through Approved Methods |
+| [2026-11-26](2026-11-26.md) | Selezionata | difesa | infosecuritymag | Chinese, North Korean Hackers Adopt ARTEX AI Offensive Framework |
+| [2026-11-26](2026-11-26.md) | Selezionata | vulnerabilita | infosecuritymag | CISA Issues Alert After Danfoss Reveals Critical Flaw in Fridge Controllers |
+| [2026-11-26](2026-11-26.md) | Selezionata | ricerca | metasploit | 6.5.13 |
+| [2026-11-26](2026-11-26.md) | Selezionata | breach | infosecuritymag | 1Password Hit by Backend Breach via Hijacked Employee GitHub Account |
+| [2026-11-25](2026-11-25.md) | Selezionata | breach | infosecuritymag | US Treasury Investigates Cyber Incident Amid Reported Federal Agency Breaches |
+| [2026-11-25](2026-11-25.md) | Selezionata | vulnerabilita | infosecuritymag | US Anti-Scam Surge Hits 800 Defendants and 29 Scam Compounds |
+| [2026-11-25](2026-11-25.md) | Selezionata | vulnerabilita | infosecuritymag | UK Authorized Push Payment Losses Surge 22% as Fraudsters Steal £660m |
+| [2026-11-25](2026-11-25.md) | Selezionata | malware | talos | The Great Escape: Tradecraft insights from an agentic swarm |
+| [2026-11-25](2026-11-25.md) | Selezionata | difesa | unit42 | The AI Threat Horizon: Why Speed, Edge AI and Baselines Are Our Best Defense |
+| [2026-11-25](2026-11-25.md) | Selezionata | difesa | talos | Securing Grandma's groceries with Pierre Cadieux |
+| [2026-11-25](2026-11-25.md) | Selezionata | ricerca | offsec | Redesign Your Cyber Workforce Before AI Does It for You |
+| [2026-11-25](2026-11-25.md) | Selezionata | malware | infosecuritymag | Ransomware Attacks Surge 23% in October Following Record Quarter |
+| [2026-11-25](2026-11-25.md) | Selezionata | malware | infosecuritymag | Palo Alto Fixes Fragnesia Kernel Bug Chained With PHP2Shell in Firewall Attacks |
+| [2026-11-25](2026-11-25.md) | Selezionata | malware | talos | Oh, is it Thanksgiving? I hadn’t noticed! |
+| [2026-11-25](2026-11-25.md) | Selezionata | difesa | infosecuritymag | NCSC Shares Guidance to Tackle Agentic Threat From ARTEX-Like Tools |
+| [2026-11-25](2026-11-25.md) | Selezionata | vulnerabilita | kev | CISA KEV: Vates Xen Orchestra - CVE-2026-133469 |
+| [2026-11-25](2026-11-25.md) | Selezionata | vulnerabilita | kev | CISA KEV: Mitel MiCollab - CVE-2026-133324 |
+| [2026-11-25](2026-11-25.md) | Selezionata | vulnerabilita | kev | CISA KEV: Mitel MiCollab - CVE-2026-133323 |
+| [2026-11-25](2026-11-25.md) | Selezionata | vulnerabilita | kev | CISA KEV: Mitel MiCollab - CVE-2026-133311 |
+| [2026-11-25](2026-11-25.md) | Selezionata | vulnerabilita | kev | CISA KEV: Mitel MiCollab - CVE-2026-133303 |
+| [2026-11-25](2026-11-25.md) | Selezionata | vulnerabilita | kev | CISA KEV: Mitel MiCollab - CVE-2026-133275 |
+| [2026-11-25](2026-11-25.md) | Selezionata | vulnerabilita | kev | CISA KEV: Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router - CVE-2026-103406 |
+| [2026-11-25](2026-11-25.md) | Selezionata | vulnerabilita | kev | CISA KEV: Danfoss AK-SM 800A Series - CVE-2025-41450 |
+| [2026-11-25](2026-11-25.md) | Selezionata | vulnerabilita | kev | CISA KEV: Danfoss AK-SM 800A Series - CVE-2023-25915 |
+| [2026-11-25](2026-11-25.md) | Selezionata | vulnerabilita | kev | CISA KEV: Danfoss AK-SM 800A Series - CVE-2023-25914 |
+| [2026-11-24](2026-11-24.md) | Selezionata | ricerca | infosecuritymag | Researchers Find a New AI Attack Path: Agent Instructions |
+| [2026-11-24](2026-11-24.md) | Selezionata | vulnerabilita | infosecuritymag | OpenAI and Cisco Release Open-Source Tool to Shield Unpatched Linux Systems |
+| [2026-11-24](2026-11-24.md) | Selezionata | malware | infosecuritymag | New Inception Extortion Brand Tied to SSO Vishing Campaign |
+| [2026-11-24](2026-11-24.md) | Selezionata | vulnerabilita | unit42 | NGINX HTTP/2 Use-After-Free: CVE-2026-123633 |
+| [2026-11-24](2026-11-24.md) | Selezionata | breach | infosecuritymag | LaLiga Says Football Fans’ Personal Data Stolen |
+| [2026-11-24](2026-11-24.md) | Selezionata | ricerca | hackthebox | Hack The Box Wins Multiple 2026 Cybersecurity Industry Awards for Advancing Cybersecurity Workforce Readiness |
+| [2026-11-24](2026-11-24.md) | Selezionata | vulnerabilita | infosecuritymag | Chinese Open-Weight AI Models Top Closed Ones at Vulnerability Discovery in New Test |
+| [2026-11-24](2026-11-24.md) | Selezionata | vulnerabilita | kev | CISA KEV: Optimizely Web Experimentation - CVE-2026-132224 |
+| [2026-11-24](2026-11-24.md) | Selezionata | vulnerabilita | kev | CISA KEV: Idunno AntiCsrf - CVE-2026-131914 |
+| [2026-11-24](2026-11-24.md) | Selezionata | vulnerabilita | kev | CISA KEV: Drupal Core - CVE-2026-132165 |
+| [2026-11-24](2026-11-24.md) | Selezionata | vulnerabilita | offsec | An AI Agent Broke Into a Security Nonprofit. Here’s What Kept the Damage Contained. |
+| [2026-11-24](2026-11-24.md) | Selezionata | difesa | infosecuritymag | Address AI Agent Risks or Face Action, FCA Warns Financial Firms |
+| [2026-11-23](2026-11-23.md) | Selezionata | ricerca | projectzero | VirtualBox Process Hardening on Windows 2026 Edition: What’s a Single Bit Between Friends? |
+| [2026-11-23](2026-11-23.md) | Selezionata | policy | infosecuritymag | US Lawmakers Propose CISA Board to Review Major Cyber Incidents |
+| [2026-11-23](2026-11-23.md) | Selezionata | mobile | helpnet_mobile | Signal blocks AI assistants from peeking at your private messages |
+| [2026-11-23](2026-11-23.md) | Selezionata | mobile | infosecuritymag | Signal Moves to Block iOS and Android AI Agents From Reading Chats |
+| [2026-11-23](2026-11-23.md) | Selezionata | vulnerabilita | infosecuritymag | CrowdStrike to Acquire Zscaler in Record $44 Billion Deal |
+| [2026-11-23](2026-11-23.md) | Selezionata | vulnerabilita | infosecuritymag | Critical Cisco Expressway Flaw Exploited in Attacks |
+| [2026-11-23](2026-11-23.md) | Selezionata | breach | infosecuritymag | Cleverbridge Confirms Customers’ Payment Card Data Breached |
+| [2026-11-23](2026-11-23.md) | Selezionata | vulnerabilita | kev | CISA KEV: Project MONAI MONAI Label - CVE-2026-133968 |
+| [2026-11-23](2026-11-23.md) | Selezionata | vulnerabilita | kev | CISA KEV: N-able MailAssure - CVE-2026-134624 |
+| [2026-11-23](2026-11-23.md) | Selezionata | vulnerabilita | infosecuritymag | Bots Hide Behind AI Agent Names to Hunt for Secrets |
+| [2026-11-23](2026-11-23.md) | Selezionata | vulnerabilita | infosecuritymag | Badbox Returns to Spread Ad Fraud and Proxyjacking Payloads |
+| [2026-11-23](2026-11-23.md) | Selezionata | ricerca | metasploit | 6.5.12 |
+| [2026-11-21](2026-11-21.md) | Selezionata | malware | krebsonsecurity | CTO of ‘RansomwareHelp’ Indicted for Wire Fraud |
+| [2026-11-20](2026-11-20.md) | Selezionata | malware | infosecuritymag | Suspected North Korea-Aligned Group Hides C2 on Solana Blockchain |
+| [2026-11-20](2026-11-20.md) | Selezionata | malware | infosecuritymag | Ransomware Recovery Takes 20 Days for the Typical Victim, Report Finds |
+| [2026-11-20](2026-11-20.md) | Selezionata | malware | infosecuritymag | Mail Bombing Attacks Fuel IT Helpdesk Impersonation Scams |
+| [2026-11-20](2026-11-20.md) | Selezionata | breach | infosecuritymag | JPMorgan Confirms Customer Data Breach Following Third-Party Compromise |
+| [2026-11-20](2026-11-20.md) | Selezionata | vulnerabilita | kev | CISA KEV: SAP NetWeaver - CVE-2025-42884 |
+| [2026-11-20](2026-11-20.md) | Selezionata | vulnerabilita | kev | CISA KEV: Cisco Expressway Series - CVE-2026-76466 |
+| [2026-11-20](2026-11-20.md) | Selezionata | vulnerabilita | kev | CISA KEV: Broadcom VMware vCenter - CVE-2026-123890 |
+| [2026-11-20](2026-11-20.md) | Selezionata | vulnerabilita | kev | CISA KEV: Apache Roller - CVE-2026-129448 |
+| [2026-11-20](2026-11-20.md) | Selezionata | cloud | hackthebox | Beyond the competition: How Hack The Box and Google Cloud are building a stronger security community |
+| [2026-11-19](2026-11-19.md) | Selezionata | vulnerabilita | talos | The internet needs a nap (and you do, too) |
+| [2026-11-19](2026-11-19.md) | Selezionata | breach | infosecuritymag | TfL Warns 265,000 Photocard Customers May Have Had Personal Data Exposed |
+| [2026-11-19](2026-11-19.md) | Selezionata | breach | infosecuritymag | Rakuten Securities Breach Could Impact 15 Million Customers |
+| [2026-11-19](2026-11-19.md) | Selezionata | vulnerabilita | infosecuritymag | PHP Releases Patches to Fix 18 Vulnerabilities |
+| [2026-11-19](2026-11-19.md) | Selezionata | malware | welivesecurity | My IoT devices are no longer supported - is my smart home safe? |
+| [2026-11-19](2026-11-19.md) | Selezionata | ricerca | offsec | HackTrack With Mentors: Take On AI-300 |
+| [2026-11-19](2026-11-19.md) | Selezionata | policy | infosecuritymag | European Commission Confirms AI-Driven Cyber-Attack Took Systems Offline |
+| [2026-11-19](2026-11-19.md) | Selezionata | malware | infosecuritymag | CyberPower PowerPanel Exploited to Run Malicious Code on Domain Controller |
+| [2026-11-19](2026-11-19.md) | Selezionata | mobile | helpnet_mobile | Android developer verification will reach every install source, with a side door for power users |
+| [2026-11-19](2026-11-19.md) | Selezionata | identita | infosecuritymag | A Fifth of UK Employees Share Passwords with AI |
+| [2026-11-18](2026-11-18.md) | Selezionata | malware | welivesecurity | Who was that trying to phone me just now? How one-ring phone scams work |
+| [2026-11-18](2026-11-18.md) | Selezionata | difesa | infosecuritymag | Watchdog Warns UK Government Is Falling Short on Risk Management |
+| [2026-11-18](2026-11-18.md) | Selezionata | malware | talos | UAT-12643: Suspected North Korea-aligned actor blends blockchain resilience with targeted infostealing |
+| [2026-11-18](2026-11-18.md) | Selezionata | vulnerabilita | infosecuritymag | Three AI Models Agree on Just One of 121 Potential Code Flaws |
+| [2026-11-18](2026-11-18.md) | Selezionata | malware | talos | The challenge of defending against bulletproof dead drops on public blockchains |
+| [2026-11-18](2026-11-18.md) | Selezionata | malware | infosecuritymag | Suspected Chinese APT Rebuilds EggStreme Malware After Exposure |
+| [2026-11-18](2026-11-18.md) | Selezionata | breach | infosecuritymag | Russian Espionage Actor Star Blizzard Focuses on Cloud Identities for Mass Data Theft |
+| [2026-11-18](2026-11-18.md) | Selezionata | vulnerabilita | infosecuritymag | Most SecOps Leaders Are Changing the L1 Role as Agent Use Grows |
+| [2026-11-18](2026-11-18.md) | Selezionata | vulnerabilita | infosecuritymag | Java4Shell Vulnerability Allows Remote Attacks on Major Java Apps |
+| [2026-11-18](2026-11-18.md) | Selezionata | vulnerabilita | infosecuritymag | Five Critical Vulnerabilities Found in World's Most Widely Used Open-Source Web Server |
+| [2026-11-18](2026-11-18.md) | Selezionata | malware | krebsonsecurity | Attackers Used Optimizely to A/B Test Malware on Top Websites |
+| [2026-11-18](2026-11-18.md) | Selezionata | vulnerabilita | portswiggerresearch | Achieving the impossible: XSS in innerHTML without equals |
+| [2026-11-18](2026-11-18.md) | Selezionata | ricerca | metasploit | 6.5.11 |
+| [2026-11-17](2026-11-17.md) | Selezionata | ricerca | offsec | Use Upskill Program Results to Plan Next Year’s Training Investment |
+| [2026-11-17](2026-11-17.md) | Selezionata | breach | bleeping_gnews | Uber notifies drivers of data breach affecting nearly 150,000 people |
+| [2026-11-17](2026-11-17.md) | Selezionata | malware | infosecuritymag | Optimizely Flaw Exploited to Serve Malicious Code to Visitors of 178 Organizations |
+| [2026-11-17](2026-11-17.md) | Selezionata | malware | infosecuritymag | Microsoft Warns of Coordinated Phishing Campaign Leveraging M365 Service Outage |
+| [2026-11-17](2026-11-17.md) | Selezionata | malware | infosecuritymag | ICO Issues GTA 6 Scam Warning as Release Date Nears |
+| [2026-11-17](2026-11-17.md) | Selezionata | malware | infosecuritymag | Fully Autonomous Agentic Attacks Are Three Months Away, Google Warns |
+| [2026-11-17](2026-11-17.md) | Selezionata | vulnerabilita | infosecuritymag | Anthropic Cuts Disclosure Deadline to 30 Days For Serious Bugs |
+| [2026-11-16](2026-11-16.md) | Selezionata | malware | infosecuritymag | Typosquatters Target New Brand Domains Within 24 Hours of Registration |
+| [2026-11-16](2026-11-16.md) | Selezionata | breach | infosecuritymag | La Poste Subsidiary Maileva Breach Exposes 22 Million People |
+| [2026-11-16](2026-11-16.md) | Selezionata | malware | welivesecurity | Is it safe to upload my passport or ID online? |
+| [2026-11-16](2026-11-16.md) | Selezionata | vulnerabilita | infosecuritymag | Information Commissioner’s Office Receives 300+ Reports of Medical Snooping |
+| [2026-11-16](2026-11-16.md) | Selezionata | vulnerabilita | infosecuritymag | Google Project Zero to Cut Disclosure Deadline to 30 Days by 2028 |
+| [2026-11-16](2026-11-16.md) | Selezionata | difesa | infosecuritymag | FBI Highlights Growing Abuse of AI-Driven Pentesting Framework ARTEX |
+| [2026-11-16](2026-11-16.md) | Selezionata | ricerca | offsec | DORA, Two Years In: Why Operational Resilience Is a Skills Question |
+| [2026-11-16](2026-11-16.md) | Selezionata | vulnerabilita | infosecuritymag | AI Cuts Vulnerability Discovery from Nine Months to 90 Hours |
+| [2026-11-13](2026-11-13.md) | Selezionata | policy | projectzero | Policy and Disclosure: 2026 Edition |
+| [2026-11-13](2026-11-13.md) | Selezionata | malware | infosecuritymag | Phishing Rises Three Times Faster in Europe Than Globally, Proofpoint Finds |
+| [2026-11-13](2026-11-13.md) | Selezionata | difesa | infosecuritymag | Microsoft 365 Outage Set to Ramp up Security Risks to Organizations |
+| [2026-11-13](2026-11-13.md) | Selezionata | ricerca | infosecuritymag | Hackers' Overreliance on AI Can Result in Weaker Cyber-Attacks, Proofpoint Researcher Says |
+| [2026-11-13](2026-11-13.md) | Selezionata | malware | welivesecurity | GTA VI isn’t out yet - and the scams are already in full swing |
+| [2026-11-13](2026-11-13.md) | Selezionata | malware | infosecuritymag | AI Set to Revolutionize Ransomware Following “Stagnant” Few Years |
+| [2026-11-13](2026-11-13.md) | Selezionata | ricerca | metasploit | 6.5.10 |
+| [2026-11-12](2026-11-12.md) | Selezionata | malware | infosecuritymag | Weak Passwords Expose SQL Servers to Cryptominer and Gh0st RAT |
+| [2026-11-12](2026-11-12.md) | Selezionata | ricerca | hackthebox | Six forces reshaping cybersecurity and what your workforce must prove next |
+| [2026-11-12](2026-11-12.md) | Selezionata | difesa | infosecuritymag | Security Teams Must Shift from Patching to Mitigation in the AI Era |
+| [2026-11-12](2026-11-12.md) | Selezionata | vulnerabilita | infosecuritymag | NCSC Launches Cyber Adversary Testing to Boost Resilience |
+| [2026-11-12](2026-11-12.md) | Selezionata | vulnerabilita | bleeping_gnews | Microsoft confirms Windows security updates installation issues |
+| [2026-11-12](2026-11-12.md) | Selezionata | breach | infosecuritymag | Maersk Reveals Data Breach as Extortion Group Demands $5m |
+| [2026-11-12](2026-11-12.md) | Selezionata | vulnerabilita | infosecuritymag | Lego Takes BrickLink Marketplace Offline After Detecting Unusual Activity |
+| [2026-11-12](2026-11-12.md) | Selezionata | malware | infosecuritymag | Hacked Asian Telcos Used to Intercept Taiwanese Calls and Texts |
+| [2026-11-11](2026-11-11.md) | Selezionata | vulnerabilita | exploitdb | [remote] Ruflo MCP Bridge 3.16.2 - 'RufRoot' Unauthenticated Remote Code Execution (RCE) |
+| [2026-11-11](2026-11-11.md) | Selezionata | malware | krebsonsecurity | Who Runs the Ransomware Group Qilin? |
+| [2026-11-11](2026-11-11.md) | Selezionata | malware | infosecuritymag | Suspected Chinese Malware Supplier Tied to Three Hacking Campaigns |
+| [2026-11-11](2026-11-11.md) | Selezionata | ot | infosecuritymag | OT Incidents Hit a Third of Industrial Organizations, SANS Finds |
+| [2026-11-11](2026-11-11.md) | Selezionata | vulnerabilita | infosecuritymag | N-able Rushes Out N-central Fixes After 33 Zero-Days Go Public |
+| [2026-11-11](2026-11-11.md) | Selezionata | vulnerabilita | infosecuritymag | Microsoft Fixes 1235 Flaws in Another Record Patch Tuesday |
+| [2026-11-11](2026-11-11.md) | Selezionata | identita | portswiggerresearch | Blind trust: stealing credentials through CSP |
+| [2026-11-11](2026-11-11.md) | Selezionata | vulnerabilita | infosecuritymag | Anthropic's Glasswing Finds Many Vulnerabilities Yet Delivers Few Fixes, Researcher Says |
+| [2026-11-10](2026-11-10.md) | Selezionata | malware | infosecuritymag | Vanderbilt University Takes Systems Offline After Cyber Incident |
+| [2026-11-10](2026-11-10.md) | Selezionata | policy | infosecuritymag | Russia-Linked Turla Hijacks Exchange Servers to Spy on NATO and EU Emails |
+| [2026-11-10](2026-11-10.md) | Selezionata | vulnerabilita | projectdiscovery | Probably Not Exploitable |
+| [2026-11-10](2026-11-10.md) | Selezionata | vulnerabilita | krebsonsecurity | Microsoft Fixes Nearly 1,100 Security Vulnerabilities |
+| [2026-11-10](2026-11-10.md) | Selezionata | ricerca | hackthebox | Hack The Box and RemoteThreat Partner to Advance Realistic Evaluation for Human-AI Cyber Operations |
+| [2026-11-10](2026-11-10.md) | Selezionata | malware | infosecuritymag | France Blames Iran for Supermarket Fridge Hack, Requests International Arrest Warrants |
+| [2026-11-10](2026-11-10.md) | Selezionata | cloud | welivesecurity | Exchange for breakfast: Turla’s Cereal tricks are not for kids |
+| [2026-11-10](2026-11-10.md) | Selezionata | identita | infosecuritymag | Default Admin Password Let Researchers Unlock and Start Cars |
+| [2026-11-10](2026-11-10.md) | Selezionata | vulnerabilita | infosecuritymag | Cloud Vulnerabilities Surge Fourfold in Less Than a Year |
+| [2026-11-10](2026-11-10.md) | Selezionata | vulnerabilita | infosecuritymag | CISA Expands Incident Reporting Form While CIRCIA Mandate Waits |
+| [2026-11-10](2026-11-10.md) | Selezionata | breach | infosecuritymag | Binance Investigates ShinyHunters Breach Claims |
+| [2026-11-09](2026-11-09.md) | Selezionata | cloud | hackthebox | What building a realistic Azure attack environment teaches you about cloud security |
+| [2026-11-09](2026-11-09.md) | Selezionata | malware | infosecuritymag | New Supply Chain Attack Compromises Tens of Thousands of GitHub Repositories |
+| [2026-11-09](2026-11-09.md) | Selezionata | policy | infosecuritymag | Jailbroken AI Agent Ran Two-Week Attack on European Telecom |
+| [2026-11-09](2026-11-09.md) | Selezionata | breach | infosecuritymag | Email Addresses of 2.2 Million Sega Customers Leaked in Vendor Breach |
+| [2026-11-09](2026-11-09.md) | Selezionata | malware | infosecuritymag | Crédit Mutuel Arkéa Targeted in Reported $133m Heist |
+| [2026-11-09](2026-11-09.md) | Selezionata | policy | cisanews | CISA Announces Enhanced Reporting Form for Cyber Incidents |
+| [2026-11-09](2026-11-09.md) | Selezionata | malware | infosecuritymag | Anti-Money Laundering Watchdog FATF Targets Scam Compounds |
+| [2026-11-06](2026-11-06.md) | Selezionata | breach | infosecuritymag | Half of Security Leaders Report Sensitive Data Exposure Through AI Tools |
+| [2026-11-06](2026-11-06.md) | Selezionata | ot | infosecuritymag | CISA, FBI Urge Action to Protect Industrial Refrigeration Networks |
+| [2026-11-06](2026-11-06.md) | Selezionata | vulnerabilita | hackthebox | After Black October: The New Climate |
+| [2026-11-06](2026-11-06.md) | Selezionata | ricerca | trailofbits | After Binance, check what your signing systems can approve |
+| [2026-11-06](2026-11-06.md) | Selezionata | malware | infosecuritymag | ARTEX Offensive AI Tool Activity Far Exceeds Reported Campaigns, Censys Finds |
+| [2026-11-05](2026-11-05.md) | Selezionata | vulnerabilita | infosecuritymag | Zyxel Switch Patch Missed Flaw Behind Wave of Attacks |
+| [2026-11-05](2026-11-05.md) | Selezionata | policy | krebsonsecurity | Want to Rent an Internet Address at the White House? |
+| [2026-11-05](2026-11-05.md) | Selezionata | policy | infosecuritymag | Residential Proxy Traffic Traced to White House Network |
+| [2026-11-05](2026-11-05.md) | Selezionata | vulnerabilita | infosecuritymag | NATS Air Traffic Control Failure Cost UK Economy £33m |
+| [2026-11-05](2026-11-05.md) | Selezionata | malware | infosecuritymag | India Warns of New AI-Driven Cyber-Attacks Targeting Financial and Crypto Businesses |
+| [2026-11-05](2026-11-05.md) | Selezionata | mobile | infosecuritymag | GhostMap Bug Leaves Android Phones Stuck in Reboot Loop |
+| [2026-11-05](2026-11-05.md) | Selezionata | vulnerabilita | infosecuritymag | Chinese Nation-State Threat Activity Falls Sharply in Q2 and Q3 2026 |
+| [2026-11-05](2026-11-05.md) | Selezionata | ot | cisanews | CISA, FBI, HHS, USDA, and DOT Urge Critical Infrastructure To Strengthen Industrial Refrigeration and Cold Chain Monitoring Systems Cybersecurity |
+| [2026-11-05](2026-11-05.md) | Selezionata | vulnerabilita | watchtowr | Barracuda Networks is your new best friend (Barracuda Email Security Gateway Pre-Auth Remote Root RCE CVE-2026-116606 / CVE-2026-111560) |
+| [2026-11-05](2026-11-05.md) | Selezionata | ricerca | metasploit | 6.5.9 |
+| [2026-11-04](2026-11-04.md) | Selezionata | malware | sentinellabs | VerifiedIDA \| Making LLM-Driven Reverse Engineering Inspectable, Continuable and Reusable |
+| [2026-11-04](2026-11-04.md) | Selezionata | malware | welivesecurity | SlippyNunchucks hijacks Sogou Input Method’s brand promotion mechanism to distribute malware |
+| [2026-11-04](2026-11-04.md) | Selezionata | policy | infosecuritymag | Police Seize 100+ Servers After Four-Year Investment Fraud Probe |
+| [2026-11-04](2026-11-04.md) | Selezionata | vulnerabilita | portswiggerresearch | Making HTTP header injection critical with one prompt |
+| [2026-11-04](2026-11-04.md) | Selezionata | malware | infosecuritymag | France Blood Service Cyber-Attack Sends Blood Storage Temperatures to 110°C |
+| [2026-11-04](2026-11-04.md) | Selezionata | vulnerabilita | infosecuritymag | Fake Interview of Software Engineer Led to Binance Mega-Heist |
+| [2026-11-04](2026-11-04.md) | Selezionata | malware | infosecuritymag | China-Aligned Group Abuses Sogou Input Method to Deliver Malware |
+| [2026-11-04](2026-11-04.md) | Selezionata | mobile | infosecuritymag | APT29 Watering Holes Target Unpatched iPhones and Android Devices |
+| [2026-11-04](2026-11-04.md) | Selezionata | malware | infosecuritymag | 3AM Ransomware Used Human-AI Hybrid Tactics in UK School Estate Compromise |
+| [2026-11-03](2026-11-03.md) | Selezionata | ricerca | trailofbits | The cryptography behind electronic voting (and why paper ballots are still essential) |
+| [2026-11-03](2026-11-03.md) | Selezionata | malware | krebsonsecurity | Tech Firms Dismantle Botnet That Turned 1.3M TV Boxes Into Proxies |
+| [2026-11-03](2026-11-03.md) | Selezionata | malware | infosecuritymag | Russia-Aligned Gorbag Targets Ukraine for Intelligence |
+| [2026-11-03](2026-11-03.md) | Selezionata | malware | infosecuritymag | Police and Tech Firms Team Up to Dismantle XCPE Botnet |
+| [2026-11-03](2026-11-03.md) | Selezionata | malware | infosecuritymag | NCSC Chief Warns of Imminent AI Ransomware Threat to UK Critical Infrastructure |
+| [2026-11-03](2026-11-03.md) | Selezionata | vulnerabilita | infosecuritymag | LLMJacking is Costing Some Businesses Up to $1m, Warns Google |
+| [2026-11-03](2026-11-03.md) | Selezionata | malware | infosecuritymag | Hackers Exploit BTCPay Server Flaw to Steal Cryptocurrency |
+| [2026-11-03](2026-11-03.md) | Selezionata | malware | welivesecurity | Gorbag: Orcs at the border harvesting intelligence from Ukraine |
+| [2026-11-03](2026-11-03.md) | Selezionata | ot | sentinellabs | Defrost and Disrupt \| An Assessment of Europe’s Refrigeration Attacks |
+| [2026-11-03](2026-11-03.md) | Selezionata | ot | infosecuritymag | Cyber-Attack on Refrigeration Systems Hits Supermarkets Across Europe |
+| [2026-11-02](2026-11-02.md) | Selezionata | difesa | welivesecurity | When confusion reigns, trusted vendors must guide their SMB customers |
+| [2026-11-02](2026-11-02.md) | Selezionata | vulnerabilita | infosecuritymag | FBI Attributes Binance Heist to North Korea’s TraderTraitor |
+| [2026-11-02](2026-11-02.md) | Selezionata | malware | infosecuritymag | Chainalysis Warns Customers After “Offensive Agentic” Security Incident |
+| [2026-11-02](2026-11-02.md) | Selezionata | cloud | cisanews | CISA Kicks Off Critical Infrastructure Security and Resilience Month 2026 |
+| [2026-11-02](2026-11-02.md) | Selezionata | malware | infosecuritymag | Bitter Deploys PapRAT in Asian Cyber-Espionage Campaign |
+| [2026-11-02](2026-11-02.md) | Selezionata | ricerca | trailofbits | Backporting security fixes at scale with Codex |
+| [2026-11-02](2026-11-02.md) | Selezionata | vulnerabilita | infosecuritymag | Armadin Tests Find 88% of Severe Flaws Outside Vendor Advisories |
+| [2026-10-30](2026-10-30.md) | Selezionata | malware | welivesecurity | This month in security with Tony Anscombe - October 2026 edition |
+| [2026-10-30](2026-10-30.md) | Selezionata | malware | infosecuritymag | New Framework Puts Ransomware Resilience for AI Systems in Focus |
+| [2026-10-30](2026-10-30.md) | Selezionata | vulnerabilita | infosecuritymag | Chinese Actor Compromises US Government Network Via Chained PHP2Shell Exploit |
+| [2026-10-30](2026-10-30.md) | Selezionata | malware | infosecuritymag | Binance Hit by Record-Breaking $6.3bn Hack in Largest Cryptocurrency Heist in History |
+| [2026-10-29](2026-10-29.md) | Selezionata | malware | infosecuritymag | Online Scam Volumes Double to Overtake Phishing |
+| [2026-10-29](2026-10-29.md) | Selezionata | difesa | infosecuritymag | NIST Publishes Guidance to Meet Federal Post-Quantum Deadlines |
+| [2026-10-29](2026-10-29.md) | Selezionata | malware | infosecuritymag | NIK C2 Malware Can Use Victims’ OpenAI Keys for AI Queries |
+| [2026-10-29](2026-10-29.md) | Selezionata | malware | infosecuritymag | MR ROBOT Malware-as-a-Service Targets Indian Bank Customers |
+| [2026-10-29](2026-10-29.md) | Selezionata | breach | infosecuritymag | ICO Reprimands Staffordshire Police After Domestic Abuse Breach |
+| [2026-10-29](2026-10-29.md) | Scartata | vulnerabilita | infosecuritymag | CREST Urges Whole-Ecosystem Approach to Financial Cyber Resilience |
+| [2026-10-29](2026-10-29.md) | Selezionata | malware | welivesecurity | Amatera: How the prolific infostealer works and spreads |
+| [2026-10-28](2026-10-28.md) | Selezionata | vulnerabilita | welivesecurity | Lessons from cybersecurity Black Week |
+| [2026-10-28](2026-10-28.md) | Selezionata | malware | infosecuritymag | Japan’s GMO Internet Urges Customers to Disconnect PCs |
+| [2026-10-28](2026-10-28.md) | Selezionata | breach | infosecuritymag | Energy Giant Engie Notifies Customers of Supply Chain Breach |
+| [2026-10-28](2026-10-28.md) | Selezionata | malware | welivesecurity | ESET APT Activity Report Q2 2026, Q3 2026 |
+| [2026-10-28](2026-10-28.md) | Selezionata | malware | infosecuritymag | Attackers Hide Malware Behind Signed ChatGPT and Claude Binaries |
+| [2026-10-28](2026-10-28.md) | Selezionata | difesa | infosecuritymag | AI Is Turning CISOs Into Business-Risk Translators, Says Nvidia’s Head of Cyber |
+| [2026-10-27](2026-10-27.md) | Selezionata | vulnerabilita | infosecuritymag | Watchdog Urges Police and Fire Service to Improve Cybersecurity |
+| [2026-10-27](2026-10-27.md) | Selezionata | ricerca | portswiggerresearch | Scalable Vector Grief |
+| [2026-10-27](2026-10-27.md) | Selezionata | breach | infosecuritymag | OpenAI Compaction Flaw Exposed AI Reasoning to Researchers |
+| [2026-10-27](2026-10-27.md) | Selezionata | vulnerabilita | infosecuritymag | ISC2 Launches Cyber-AI Workforce Coalition to Address the Future of AI Security Jobs |
+| [2026-10-27](2026-10-27.md) | Selezionata | difesa | infosecuritymag | Hackers Infect 953 Online Stores With Scanner-Evading Code |
+| [2026-10-27](2026-10-27.md) | Selezionata | ricerca | projectzero | Fuzzers vs. AI: Comparing Fuzzilli and BigSleep on JavaScript Engines |
+| [2026-10-27](2026-10-27.md) | Selezionata | vulnerabilita | infosecuritymag | First ISC2 AI Security Certification Expected for Early 2027 |
+| [2026-10-27](2026-10-27.md) | Selezionata | malware | infosecuritymag | Cyber Incident Forces UNM Health to Cancel Surgeries, Divert Ambulances |
+| [2026-10-27](2026-10-27.md) | Selezionata | breach | infosecuritymag | Copenhagen University Breach Compromises Data on Half a Million People |
+| [2026-10-27](2026-10-27.md) | Selezionata | breach | infosecuritymag | Attackers Exploit Teams External Chat to Breach Organizations in Under 15 Minutes |
+| [2026-10-26](2026-10-26.md) | Selezionata | vulnerabilita | welivesecurity | PHP2Shell: What to know about two critical PHP flaws |
+| [2026-10-26](2026-10-26.md) | Selezionata | difesa | infosecuritymag | PHP Publishes Mitigation Advice for New RCE Flaw |
+| [2026-10-26](2026-10-26.md) | Selezionata | vulnerabilita | infosecuritymag | Microsoft Issues Emergency Patch Update for Critical .NET Buffer Overflow Flaw |
+| [2026-10-26](2026-10-26.md) | Selezionata | breach | infosecuritymag | Linux Flaws Exposed Before Fixes as Root Exploit Goes Public |
+| [2026-10-26](2026-10-26.md) | Selezionata | cloud | infosecuritymag | Gheist Attackers Stumble in Attempt to Abuse GitHub Tokens |
+| [2026-10-26](2026-10-26.md) | Selezionata | difesa | cisanews | CISA Unveils New Strategy to Strengthen National Cyber Defense and Critical Infrastructure Security |
+| [2026-10-26](2026-10-26.md) | Selezionata | difesa | infosecuritymag | CISA 2030 Sets Out ‘Aggressive, Anticipatory’ Cyber Defense Strategy for Critical Infrastructure |
+| [2026-10-26](2026-10-26.md) | Selezionata | vulnerabilita | infosecuritymag | Blue Initiative Offers Maritime Sector Dedicated Vulnerability Database |
+| [2026-10-23](2026-10-23.md) | Selezionata | malware | infosecuritymag | Widespread Token-Spraying Attacks Target Microsoft 365 Accounts For Email Compromise |
+| [2026-10-23](2026-10-23.md) | Selezionata | breach | infosecuritymag | Gaming Giant Capcom Confirms Data Breach Exposed Users’ Personal Information |
+| [2026-10-23](2026-10-23.md) | Selezionata | breach | infosecuritymag | Attacks on Tech Firms Behind Most Third-Party Data Breach Victims |
+| [2026-10-22](2026-10-22.md) | Selezionata | vulnerabilita | exploitdb | [remote] PHP > 5.4 - 'PHP2Shell' Remote Code Execution (RCE) |
+| [2026-10-22](2026-10-22.md) | Selezionata | vulnerabilita | infosecuritymag | PHP2Shell Exploitation Attempt Detected by Amazon Four Days Before Vulnerability Disclosure |
+| [2026-10-22](2026-10-22.md) | Selezionata | malware | welivesecurity | MythicRatatoskr: An Yggdrasil-enabled backdoor deployed in a UAC-0099-Sandworm collaboration |
+| [2026-10-22](2026-10-22.md) | Selezionata | malware | infosecuritymag | Microsoft: Chinese State Actor Used AI to Compromise ConnectWise Tenants |
+| [2026-10-22](2026-10-22.md) | Selezionata | malware | infosecuritymag | Iranian Hacking Group Found Hosting C2 Infrastructure in the US |
+| [2026-10-22](2026-10-22.md) | Selezionata | policy | infosecuritymag | EU Regulators to Investigate Booking.com Over Scam Risks |
+| [2026-10-22](2026-10-22.md) | Selezionata | cloud | infosecuritymag | Cloud Security Maturity Lags Despite Widespread Adoption, SANS Warns |
+| [2026-10-22](2026-10-22.md) | Selezionata | ricerca | metasploit | 6.5.8 |
+| [2026-10-21](2026-10-21.md) | Selezionata | vulnerabilita | exploitdb | [webapps] pizzafy-1.0 - SQL Injection (SQLi) |
+| [2026-10-21](2026-10-21.md) | Selezionata | vulnerabilita | exploitdb | [webapps] Open eClass 3.15 - Remote Code Execution (RCE) |
+| [2026-10-21](2026-10-21.md) | Selezionata | identita | exploitdb | [webapps] Keycloak 26.7.2 - Unauthenticated Account Takeover |
+| [2026-10-21](2026-10-21.md) | Selezionata | vulnerabilita | exploitdb | [webapps] Automotive Shop Management System 1.0 - SQL Injection (SQLi) |
+| [2026-10-21](2026-10-21.md) | Selezionata | vulnerabilita | exploitdb | [remote] Synametrics Syncrify 6.2 - Command Execution |
+| [2026-10-21](2026-10-21.md) | Selezionata | vulnerabilita | exploitdb | [remote] South River Technologies Titan MFT Server 26.0.0 - Code Execution |
+| [2026-10-21](2026-10-21.md) | Selezionata | vulnerabilita | exploitdb | [remote] ProSoft RLX-IFH24E 2.2.44 - Unsigned Firmware Upgrade Package Executed as Root |
+| [2026-10-21](2026-10-21.md) | Selezionata | vulnerabilita | exploitdb | [remote] Parasoft Continuous Testing Platform 10.7.5 - Unauthenticated Remote Code Execution (RCE) |
+| [2026-10-21](2026-10-21.md) | Selezionata | vulnerabilita | exploitdb | [remote] Exasol Database 7.1.30 - Default Credentials / Remote Code Execution (RCE) |
+| [2026-10-21](2026-10-21.md) | Selezionata | vulnerabilita | exploitdb | [remote] Edimax BR-6478AC firmware 2.20 - 'setWAN' Authenticated Command Injection |
+| [2026-10-21](2026-10-21.md) | Selezionata | ricerca | trailofbits | Your AI agent fixed the bug, but what else did it change? |
+| [2026-10-21](2026-10-21.md) | Selezionata | malware | infosecuritymag | Symantec Uncovers AI Agent Hijacking Models for Autonomous Cyber-Attacks |
+| [2026-10-21](2026-10-21.md) | Selezionata | cloud | infosecuritymag | SafePay Has Compromised 600 Critical Infrastructure Victims Worldwide, CISA Warns |
+| [2026-10-21](2026-10-21.md) | Selezionata | malware | infosecuritymag | Ransomware Attacks Rise as Rival Gangs Vie For Market Supremacy |
+| [2026-10-21](2026-10-21.md) | Selezionata | malware | infosecuritymag | New PhaaS Platform Uses AI to Craft Phishing Lures and Mask Malicious Activity |
+| [2026-10-21](2026-10-21.md) | Selezionata | breach | infosecuritymag | Critical PHP Vulnerabilities Leaked Ahead of Scheduled Security Patches |
+| [2026-10-21](2026-10-21.md) | Selezionata | malware | infosecuritymag | Children’s Data Stolen After Ransomware Attack Compromises ‘Password1’ Account |
+| [2026-10-21](2026-10-21.md) | Selezionata | malware | cisanews | CISA, FBI and Partners Warn Organizations of SafePay Ransomware Actors Targeting Multiple Critical Infrastructure Sectors |
+| [2026-10-20](2026-10-20.md) | Selezionata | ot | infosecuritymag | Siemens Customers Targeted by ClickFix Attackers Exploiting DLL Side-Loading Flaw |
+| [2026-10-20](2026-10-20.md) | Selezionata | vulnerabilita | infosecuritymag | Researchers Warn OpenCode Quietly Patched Critical RCE Flaw, Leaving Users At Risk |
+| [2026-10-20](2026-10-20.md) | Selezionata | difesa | welivesecurity | Is the ad a scam? How to tell before you click |
+| [2026-10-20](2026-10-20.md) | Selezionata | vulnerabilita | infosecuritymag | Head of AI Security Roles Surge in Large Organizations |
+| [2026-10-20](2026-10-20.md) | Selezionata | difesa | infosecuritymag | AI Agent Adoption Creates Risk as Oversight Struggles to Keep Pace, Splunk Finds |
+| [2026-10-19](2026-10-19.md) | Selezionata | vulnerabilita | infosecuritymag | US Cybersecurity Job Postings Fall 26%, Hitting Four Year Low |
+| [2026-10-19](2026-10-19.md) | Selezionata | breach | infosecuritymag | OpenCode Breach Could Affect OpenAI, Anthropic and Google |
+| [2026-10-19](2026-10-19.md) | Selezionata | malware | bleeping_gnews | Hackers hijack AOMEI update servers to secretly spread malware |
+| [2026-10-19](2026-10-19.md) | Selezionata | vulnerabilita | infosecuritymag | Exploited Vulnerabilities Typically Take Three Months to Patch, Moody’s Finds |
+| [2026-10-19](2026-10-19.md) | Selezionata | cloud | infosecuritymag | ConnectWise Shuts Off Cloud Services After ‘Unauthorized Access’ to Microsoft 365 Tenants |
+| [2026-10-19](2026-10-19.md) | Selezionata | breach | infosecuritymag | Conduent Agrees to Pay $80m to Settle Data Breach Class Action |

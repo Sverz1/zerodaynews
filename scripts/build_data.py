@@ -62,6 +62,9 @@ FEEDS = {
     "microsoft_security": ("https://www.microsoft.com/en-us/security/blog/feed/", "Microsoft Security", "MSRC", "ricerca", "microsoft.com"),
     "cisanews": ("https://www.cisa.gov/news.xml", "CISA News", "CISA", "advisory", "cisa.gov"),
     "rapid7": ("https://www.rapid7.com/blog/rss/", "Rapid7", "R7", "analisi", "rapid7.com"),
+    "helpnet_mobile": ("https://www.helpnetsecurity.com/tag/mobile-security/feed/", "Help Net Security Mobile", "HNM", "media", "helpnetsecurity.com"),
+    "bleeping_mobile": ("https://news.google.com/rss/search?q=site:bleepingcomputer.com+(android+OR+ios+OR+iphone+OR+mobile+security)&hl=en-US&gl=US&ceid=US:en", "BleepingComputer Mobile", "BCM", "media", "bleepingcomputer.com"),
+    "nuclei": ("https://github.com/projectdiscovery/nuclei/releases.atom", "ProjectDiscovery Nuclei", "NUC", "strumenti", "github.com"),
 }
 KEV_URL = "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
 KEV_MIRROR_URL = "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json"
@@ -102,6 +105,7 @@ CATS = [
     ("ricerca", "Ricerca", "i-ricerca"),
     ("difesa", "Difesa", "i-difesa"),
     ("cloud", "Cloud & Infra", "i-cloud"),
+    ("mobile", "Mobile", "i-mobile"),
     ("identita", "Identità & Accessi", "i-identita"),
     ("policy", "Policy & Privacy", "i-policy"),
     ("ot", "OT & ICS", "i-ot"),
@@ -487,6 +491,7 @@ BADGE = {
     "microsoft_security": "MSRC", "cisanews": "CISA", "rapid7": "R7",
     "exploitdb": "EDB", "fulldisclosure": "FD", "osssec": "OSS", "watchtowr": "WT",
     "projectdiscovery": "PD", "offsec": "OFF", "hackthebox": "HTB", "metasploit": "MSF",
+    "helpnet_mobile": "HNM", "bleeping_mobile": "BCM", "nuclei": "NUC",
 }
 
 
@@ -756,6 +761,10 @@ def classify(it):
            r"lantronix|dps telecom|crebri|tenda|tozed|tycon|offis|netis|imaris|lpd-max|"
            r"inductive automation|powerlogic|modicon|pacedrive|scalance|tecnomatix|polarion"):
         return "ot"
+    if has(r"android|\bios\b|iphone|ipad|ipados|smartphone|mobile (?:security|malware|app|device|banking|threat|attack)|"
+           r"whatsapp|telegram|\bsignal\b|\bapk\b|samsung|galaxy|pixel device|oneplus|xiaomi|harmonyos|"
+           r"mobile device|\bmdm\b|\bbyod\b|sim swap|smishing|mobile carrier|ios app|android app"):
+        return "mobile"
     if has(r"defen[cs]e|defenders only|blue team|purple team|investigation|titanium|zero-day hunting|\bpqc\b|post-quantum|"
            r"mitigation|playbook|bug bounty|security-audit|open-source security|hardening script|"
            r"secure your repository|gh secure|programmable flow protection|risk of consumer"):
@@ -833,6 +842,7 @@ def classify(it):
         "exploitdb": "vulnerabilita", "fulldisclosure": "vulnerabilita", "osssec": "vulnerabilita",
         "watchtowr": "vulnerabilita", "projectdiscovery": "ricerca", "offsec": "ricerca",
         "hackthebox": "ricerca", "metasploit": "ricerca",
+        "helpnet_mobile": "mobile", "bleeping_mobile": "mobile", "nuclei": "ricerca",
     }
     return fallback.get(it["source"], "altro")
 
@@ -1178,13 +1188,36 @@ def hn_off_topic(item, cat):
             and re.match(r"^Tell HN\s*:", item["title"], re.I)
             and not ANNOUNCEMENT_RX.search(item["title"]))
 
+def load_poc_archive():
+    try:
+        with open(os.path.join(ROOT, "archive/pocs/index.json"), encoding="utf-8") as f:
+            data = json.load(f)
+        return data if isinstance(data, dict) else {}
+    except (OSError, ValueError):
+        return {}
+
 def verify_items(items, cves, skip_poc):
     # Le schede KEV sono avvisi per remediation, non input alla ricerca PoC.
     news_cves = {cve for it in items if it.get("source") != "kev" for cve in it.get("cve", [])}
     repos = {} if skip_poc or not news_cves else fetch_poc_map(sorted(news_cves))
+    archive = load_poc_archive()
+    archived_by_cve = {}
+    for aurl, entry in archive.items():
+        if not isinstance(entry, dict): continue
+        local = entry.get("local")
+        if not local or not os.path.exists(os.path.join(ROOT, local)): continue
+        for cve in entry.get("cves") or []:
+            archived_by_cve.setdefault(cve, []).append({
+                "url": aurl,
+                "name": entry.get("repo") or aurl.rstrip("/").rsplit("/", 1)[-1],
+                "stars": int(entry.get("stars") or 0),
+                "local": local,
+                "captured_at": entry.get("captured_at") or "",
+            })
     urls = set(SITE_LINKS.values())
     urls.update(info["url"] for info in cves.values())
     urls.update(repo["url"] for group in repos.values() for repo in group)
+    urls.update(archive.keys())
     for it in items:
         urls.add(it["url"])
         urls.update(r["url"] for r in it["refs"] + it["fixes"])
@@ -1207,14 +1240,42 @@ def verify_items(items, cves, skip_poc):
         for cve in (ids if it.get("source") != "kev" else []):
             for repo in repos.get(cve, []):
                 if repo["url"] in valid and link_key(repo["url"]) not in seen:
-                    candidates.setdefault(repo["url"], (cve, repo))
+                    entry = archive.get(repo["url"]) or {}
+                    local = entry.get("local")
+                    if local and not os.path.exists(os.path.join(ROOT, local)):
+                        local = ""
+                    candidates.setdefault(repo["url"], (cve, {
+                        "url": repo["url"], "name": repo["name"], "stars": repo["stars"],
+                        "remote_alive": True,
+                        **({"local": local, "captured_at": entry.get("captured_at") or ""} if local else {})
+                    }))
+            if not skip_poc:
+                for archived in archived_by_cve.get(cve, []):
+                    if link_key(archived["url"]) in seen or archived["url"] in candidates:
+                        continue
+                    candidates[archived["url"]] = (cve, {
+                        "url": archived["url"], "name": archived["name"], "stars": archived["stars"],
+                        "local": archived["local"], "captured_at": archived["captured_at"],
+                        "remote_alive": archived["url"] in valid
+                    })
         if candidates:
-            ordered = sorted(candidates.values(), key=lambda pair: (-pair[1]["stars"], pair[1]["name"]))
+            ordered = sorted(candidates.values(), key=lambda pair: (
+                0 if pair[1].get("remote_alive", True) else 1, -pair[1]["stars"], pair[1]["name"]))
             cve, repo = ordered[0]
-            it["pocs"] = [{"url": r["url"], "repo": r["name"], "stars": r["stars"], "cve": c}
-                          for c, r in ordered]
+            def poc_entry(c, r):
+                out = {"url": r["url"], "repo": r["name"], "stars": r["stars"], "cve": c,
+                       "remote_alive": bool(r.get("remote_alive", True))}
+                if r.get("local"):
+                    out["local"] = r["local"]
+                    out["captured_at"] = r.get("captured_at") or ""
+                return out
+            it["pocs"] = [poc_entry(c, r) for c, r in ordered]
             it["poc"] = {"available": True, "url": repo["url"], "repo": repo["name"],
-                         "stars": repo["stars"], "count": len(ordered), "cve": cve}
+                         "stars": repo["stars"], "count": len(ordered), "cve": cve,
+                         "remote_alive": bool(repo.get("remote_alive", True))}
+            if repo.get("local"):
+                it["poc"]["local"] = repo["local"]
+                it["poc"]["captured_at"] = repo.get("captured_at") or ""
             for _, r in ordered:
                 seen.add(link_key(r["url"]))
         elif ids and not skip_poc and it.get("source") != "kev":
@@ -1240,7 +1301,7 @@ def verify_items(items, cves, skip_poc):
 
 # --- Costruzione dataset ----------------------------------------------------
 
-GENERIC_SOURCES = {"hackernews", "githubsecurity", "cloudflareblog"}
+GENERIC_SOURCES = {"hackernews", "githubsecurity", "cloudflareblog", "bleeping_mobile"}
 # Annunci e avvisi istituzionali non vanno mai persi o filtrati come rumore.
 ADVISORY_SOURCES = {"cisa", "certagid", "cisanews", "kev"}
 ANNOUNCEMENT_RX = re.compile(r"cve-\d{4}-\d{4,}|advisory|avviso|annuncio|announce|kev|hotfix|patch|security update|vulnerab", re.I)
@@ -1339,7 +1400,8 @@ def build(cache_dir=None, skip_poc=False):
     new_sources = ["securityaffairs", "hackread", "wired", "infosecuritymag", "thecyberexpress",
                    "welivesecurity", "securelist", "malwarebytes", "agendadigitale", "talos",
                    "microsoft_security", "cisanews", "rapid7", "exploitdb", "fulldisclosure",
-                   "osssec", "watchtowr", "projectdiscovery", "offsec", "hackthebox", "metasploit"]
+                   "osssec", "watchtowr", "projectdiscovery", "offsec", "hackthebox", "metasploit",
+                   "helpnet_mobile", "bleeping_mobile", "nuclei"]
     for src in new_sources:
         fresh = [it for it in uniq if it["source"] == src and not it["low"]]
         fresh.sort(key=lambda x: -x["dt"].timestamp())
