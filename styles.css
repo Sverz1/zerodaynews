@@ -1725,7 +1725,10 @@ textarea { min-height:28dvh }
 .related ul{list-style:none;padding:0;margin:0 0 12px}.related li{display:grid;grid-template-columns:48px minmax(0,1fr) 44px;gap:8px;align-items:start;border-bottom:1px solid var(--line);font-size:.875rem;line-height:1.42;padding:8px 0}
 .related li time,.related li small{font-size:.76rem;color:var(--meta)}.related-save{color:var(--heart);min-height:44px;width:44px}
 .related-save[aria-pressed=true] .ic{fill:currentColor}
-.company{color:var(--meta);font-size:.75rem;align-self:center;overflow-wrap:anywhere;min-height:24px}
+.ttl .company {
+  vertical-align:middle; font-size:.785rem; font-weight:550; letter-spacing:normal; color:var(--meta);
+  line-height:1.35; max-inline-size:100%; overflow-wrap:anywhere; margin-inline-end:.65em;
+}
 .company img{width:16px;height:16px;flex:none;object-fit:contain;background:#fff;border-radius:4px}
 #reader .it .byline .codes,#reader .it .cve-head{flex-wrap:wrap;align-items:center}
 #reader .codes button.reported-poc {

@@ -735,7 +735,7 @@
   function cveSummary(it) {
     const ids=unique(it.cve||[]);
     const poc=staticPocIndicator(it);
-    if (ids.length<2) return `<div class="codes">${ids.map(c=>codeRow(c)).join('')}${companyLabel(it)}${poc}</div>`;
+    if (ids.length<2) return `<div class="codes">${ids.map(c=>codeRow(c)).join('')}${poc}</div>`;
     const levels={critical:4,high:3,medium:2,low:1};
     const metrics=code=>{
       const record=DATA.cves[code];
@@ -753,7 +753,7 @@
     const more=label(text('Mostra altre CVE','Show more CVEs')+' · '+rest.length);
     return `<div class="codes cve-summary">
       <div class="cve-head"><div class="cve-primary">${codeRow(primary)}${button('cveOverflow','+'+rest.length,
-        `class="cve-more" aria-controls="${id}" aria-expanded="false" `+more)}</div>${companyLabel(it)}${poc}</div>
+        `class="cve-more" aria-controls="${id}" aria-expanded="false" `+more)}</div>${poc}</div>
       <div class="cve-drawer" id="${id}" inert><div class="cve-extra">${rest.map(c=>codeRow(c,false,false,true)).join('')}</div></div>
     </div>`;
   }
@@ -787,7 +787,7 @@
       ${storyActions(it,target)}</div>
       ${reading?`<div class="story-clock">${clock}</div>`:''}
       <div class="copy">
-        <div class="headline"><h2 class="ttl" dir="auto">${target?external(target,esc(title(it)),'original',title(it)!==it.title?tip(it.title):''):
+        <div class="headline"><h2 class="ttl" dir="auto">${companyLabel(it)}${target?external(target,esc(title(it)),'original',title(it)!==it.title?tip(it.title):''):
           button('expand',esc(title(it)),'class="title-detail" '+controls)}</h2>
           ${geo?`<span class="category">${icon(it.cat)}${esc(t(it.cat))}</span>`:
             button('facet',icon(it.cat)+esc(t(it.cat)),
