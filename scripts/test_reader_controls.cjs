@@ -14,8 +14,8 @@ async function check(browser,width,lang){
     why:'Notizia di esempio',why_en:'Sample story',refs:[],fixes:[],breaking:i%5===0,cve:i%2?[]:['SAMPLE']}));
   items[0].poc={available:true,count:2,repo:'acme/demo-poc',url:'https://github.com/acme/demo-poc',local:'archive/pocs/acme/demo-poc.zip',captured_at:'2026-12-21'};
   items[0].pocs=[
-    {url:'https://github.com/acme/demo-poc',repo:'acme/demo-poc',stars:12,cve:'CVE-2026-12345',remote_alive:true,local:'archive/pocs/acme/demo-poc.zip',captured_at:'2026-12-21'},
-    {url:'https://github.com/acme/local-only-poc',repo:'acme/local-only-poc',stars:3,cve:'CVE-2026-12345',remote_alive:false,local:'archive/pocs/acme/local-only-poc.md',captured_at:'2026-12-21'}
+    {url:'https://github.com/acme/demo-poc',repo:'acme/demo-poc',stars:12,cve:'CVE-2026-12345',remote_alive:true,local:'archive/pocs/acme/demo-poc.zip',captured_at:'2026-12-21',captured_time:'2026-12-21T04:55:00Z'},
+    {url:'https://github.com/acme/local-only-poc',repo:'acme/local-only-poc',stars:3,cve:'CVE-2026-12345',remote_alive:false,local:'archive/pocs/acme/local-only-poc.md',captured_at:'2026-12-21',captured_time:'2026-12-21T04:55:00Z'}
   ];
   items[0].why='Notizia di esempio. Report AI per una web app. Coppia unica.';
   items[1].why='Notizia di esempio. Accesso ai musei. Coppia unica.';
@@ -105,7 +105,9 @@ async function check(browser,width,lang){
       assert.equal(await loc(drawer).locator('a').count(),3);
       assert.equal(await loc(drawer).locator('a[href="https://github.com/acme/demo-poc"]').count(),1);
       assert.equal(await loc(drawer).locator('a[href="archive/pocs/acme/local-only-poc.md"]').count(),1);
-      assert.match(await loc(drawer).textContent(),/2026-12-21/);
+      assert.match(await loc(drawer).textContent(),/2026/);
+      assert.match(await loc(drawer).textContent(),/\d{2}:\d{2}/);
+      assert.equal(await loc(drawer).locator('a[download]').count(),2);
       assert.equal(await loc(drawer).evaluate(n=>n.scrollWidth<=n.clientWidth+1),true);
       assert.ok(await loc(drawer).evaluate(n=>n.getBoundingClientRect().bottom<=n.parentElement.querySelector('.reveal').getBoundingClientRect().top+1));
     }

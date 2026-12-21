@@ -28,7 +28,9 @@ ARCHIVE_DIR = ROOT / "archive"
 POC_DIR = ARCHIVE_DIR / "pocs"
 INDEX_FILE = POC_DIR / "index.json"
 NEWS_DIR = ARCHIVE_DIR / "news"
-TODAY = datetime.datetime.now(datetime.timezone.utc).date().isoformat()
+NOW_UTC = datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0)
+TODAY = NOW_UTC.date().isoformat()
+CAPTURE_TS = NOW_UTC.isoformat().replace("+00:00", "Z")
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36"
 MAX_ZIP_BYTES = 512 * 1024
 
@@ -172,7 +174,22 @@ def download_readme(url, owner, repo, destination):
 
 
 def local_md_rel(owner, repo):
-    return local_rel(owner, repo)[:-4] + ".md" 
+    return local_rel(owner, repo)[:-4] + ".md"
+
+
+def capture_timestamp(path, recorded=""):
+    """Restituisce un timestamp UTC con giorno e ora per la copia locale."""
+    recorded = (recorded or "").strip()
+    if len(recorded) > 10:
+        return recorded
+    try:
+        mtime = datetime.datetime.fromtimestamp(path.stat().st_mtime, datetime.timezone.utc)
+    except OSError:
+        return recorded or CAPTURE_TS
+    if len(recorded) == 10:
+        return f"{recorded}{mtime.strftime('T%H:%M:%SZ')}"
+    return mtime.replace(microsecond=0).isoformat().replace("+00:00", "Z")
+
 
 
 def md_escape(value):
@@ -247,7 +264,7 @@ def render_markdown(data, index):
                     name = poc.get("repo") or poc.get("name") or poc.get("url") or "PoC"
                     remote = poc.get("url") or poc.get("remote_url")
                     local = poc.get("local")
-                    captured = poc.get("captured_at")
+                    captured = poc.get("captured_time") or poc.get("captured_at")
                     local_only = poc.get("remote_alive") is False or not remote
                     if local_only and local:
                         url = local_md_path(local)
@@ -256,7 +273,7 @@ def render_markdown(data, index):
                     else:
                         line = f"  - {md_link(name, remote)}"
                         if local:
-                            line += f" · {md_link('copia locale' + (f' (presa il {captured})' if captured else ''), local_md_path(local))}"
+                            line += f" · {md_link('download copia locale' + (f' (presa il {captured})' if captured else ''), local_md_path(local))}"
                         if poc.get("cve"):
                             line += f" · `{poc['cve']}`"
                         lines.append(line)
@@ -354,6 +371,7 @@ def main():
                 entry["local"] = zip_local
                 entry["snapshot_kind"] = "zip"
                 entry["captured_at"] = TODAY
+                entry["captured_time"] = CAPTURE_TS
                 note = "downloaded"
             else:
                 download_readme(url, owner, repo, md_local)
@@ -361,12 +379,14 @@ def main():
                 entry["local"] = md_local
                 entry["snapshot_kind"] = "readme"
                 entry["captured_at"] = TODAY
+                entry["captured_time"] = CAPTURE_TS
                 note = f"readme fallback ({err})"
         if existing is not None:
             entry["local"] = zip_local if existing == zip_path else md_local
             entry["snapshot_kind"] = "zip" if existing == zip_path else "readme"
             if not entry.get("captured_at"):
                 entry["captured_at"] = datetime.datetime.fromtimestamp(existing.stat().st_mtime, datetime.timezone.utc).date().isoformat()
+            entry["captured_time"] = capture_timestamp(existing, entry.get("captured_time") or entry.get("captured_at"))
             entry["size"] = existing.stat().st_size
         else:
             entry.pop("local", None)
@@ -405,9 +425,11 @@ def main():
             if local:
                 p["local"] = local
                 p["captured_at"] = entry.get("captured_at") or ""
+                p["captured_time"] = entry.get("captured_time") or ""
             else:
                 p.pop("local", None)
                 p.pop("captured_at", None)
+                p.pop("captured_time", None)
             pocs.append(p)
         item["pocs"] = pocs
         if pocs:
@@ -425,6 +447,7 @@ def main():
             if first.get("local"):
                 poc["local"] = first["local"]
                 poc["captured_at"] = first.get("captured_at", "")
+                poc["captured_time"] = first.get("captured_time", "")
             item["poc"] = poc
         elif item.get("poc", {}).get("available"):
             item["poc"] = {"available": False}

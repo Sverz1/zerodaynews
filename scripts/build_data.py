@@ -1286,6 +1286,7 @@ def verify_items(items, cves, skip_poc):
                 "stars": int(entry.get("stars") or 0),
                 "local": local,
                 "captured_at": entry.get("captured_at") or "",
+                "captured_time": entry.get("captured_time") or "",
             })
     urls = set(SITE_LINKS.values())
     urls.update(info["url"] for info in cves.values())
@@ -1320,7 +1321,8 @@ def verify_items(items, cves, skip_poc):
                     candidates.setdefault(repo["url"], (cve, {
                         "url": repo["url"], "name": repo["name"], "stars": repo["stars"],
                         "remote_alive": True,
-                        **({"local": local, "captured_at": entry.get("captured_at") or ""} if local else {})
+                        **({"local": local, "captured_at": entry.get("captured_at") or "",
+                            "captured_time": entry.get("captured_time") or ""} if local else {})
                     }))
             if not skip_poc:
                 for archived in archived_by_cve.get(cve, []):
@@ -1329,6 +1331,7 @@ def verify_items(items, cves, skip_poc):
                     candidates[archived["url"]] = (cve, {
                         "url": archived["url"], "name": archived["name"], "stars": archived["stars"],
                         "local": archived["local"], "captured_at": archived["captured_at"],
+                        "captured_time": archived.get("captured_time") or "",
                         "remote_alive": archived["url"] in valid
                     })
         if candidates:
@@ -1341,6 +1344,7 @@ def verify_items(items, cves, skip_poc):
                 if r.get("local"):
                     out["local"] = r["local"]
                     out["captured_at"] = r.get("captured_at") or ""
+                    out["captured_time"] = r.get("captured_time") or ""
                 return out
             it["pocs"] = [poc_entry(c, r) for c, r in ordered]
             it["poc"] = {"available": True, "url": repo["url"], "repo": repo["name"],
@@ -1349,6 +1353,7 @@ def verify_items(items, cves, skip_poc):
             if repo.get("local"):
                 it["poc"]["local"] = repo["local"]
                 it["poc"]["captured_at"] = repo.get("captured_at") or ""
+                it["poc"]["captured_time"] = repo.get("captured_time") or ""
             for _, r in ordered:
                 seen.add(link_key(r["url"]))
         elif ids and not skip_poc and it.get("source") != "kev":

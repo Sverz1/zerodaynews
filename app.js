@@ -79,6 +79,15 @@
   const dateFmt = new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Rome'});
   const dateOf = n => dateFmt.format(new Date(n*1000));
   const formatted = (n,opts) => new Date(n*1000).toLocaleString(locale(),{timeZone:'Europe/Rome',...opts});
+  const captureValue = item => item?.captured_time || item?.captured_at || '';
+  const captureLabel = value => {
+    const raw=String(value||'').trim();
+    if (!raw) return text('data sconosciuta','unknown date');
+    const ts=Date.parse(raw);
+    if (!Number.isFinite(ts)) return raw;
+    const withTime=/T\d{2}:\d{2}/.test(raw);
+    return formatted(ts/1000, withTime?{day:'numeric',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit'}:{day:'numeric',month:'short',year:'numeric'});
+  };
   const time = n => formatted(n,{hour:'2-digit',minute:'2-digit'});
   const full = n => formatted(n,{dateStyle:'medium',timeStyle:'short'})+' · Europe/Rome';
   const day = (date,short=false) => {
@@ -143,6 +152,10 @@
   const localExternal = (path, html, cls='', attr='') => {
     const safe=safeArchive(path);
     return safe ? `<a class="ext ${cls}" href="${esc(safe)}" target="_blank" rel="noopener noreferrer" ${attr}>${html}</a>` : html;
+  };
+  const downloadExternal = (path, html, cls='', attr='') => {
+    const safe=safeArchive(path);
+    return safe ? `<a class="ext ${cls}" href="${esc(safe)}" download rel="noopener noreferrer" ${attr}>${html}</a>` : html;
   };
   const tip = s => `data-tip="${esc(s)}"`;
   const label = (s,hint='') => `aria-label="${esc(s)}" ${tip(hint)}`;
@@ -1038,12 +1051,12 @@
     const first=repos[0]||p;
     const target=pocTarget(first);
     const n=repos.length||1;
-    const localDate=first.captured_at?first.captured_at:'';
+    const localDate=captureLabel(captureValue(first));
     const hint=target.localOnly
-      ? text('PoC locale, preso il ','Local PoC, captured on ')+(localDate||text('data sconosciuta','unknown date'))
+      ? text('PoC locale, preso il ','Local PoC, captured on ')+localDate
       : text('Apri PoC pubblica','Open public PoC')+' · '+repositories(n);
     const inner=icon('poc-preview-emblem')+(target.localOnly
-      ? `PoC · ${text('locale','local')}${localDate?' '+esc(localDate):''}`
+      ? `PoC · ${text('locale','local')} ${esc(localDate)}`
       : `PoC${n>1?' ×'+n:''}`);
     if (!target.href) return `<span class="reported-poc" aria-label="${esc(hint)}">${inner}</span>`;
     return target.localOnly
@@ -1057,18 +1070,19 @@
       const target=pocTarget(r);
       const repoName=r.repo||r.name||r.url||r.local||'PoC';
       const linkHtml=esc(repoName)+' '+icon('link');
+      const captured=captureLabel(captureValue(r));
       const title=target.localOnly
-        ? text('PoC locale, preso il ','Local PoC, captured on ')+(r.captured_at||text('data sconosciuta','unknown date'))
+        ? text('PoC locale, preso il ','Local PoC, captured on ')+captured
         : text('Apri repository PoC pubblico','Open public PoC repository');
       const primary=target.localOnly
-        ? localExternal(target.href,linkHtml,'poc-link',label(title,title))
+        ? downloadExternal(target.href,linkHtml,'poc-link',label(title,title))
         : external(target.href,linkHtml,'poc-link',label(title,title));
       const stars=r.stars!=null?`<small class="ref-stars">★ ${Number(r.stars)}</small>`:'';
       const local=target.localOnly
-        ? `<span class="ref-local">${esc(text('Locale · presa il ','Local · captured on ')+(r.captured_at||text('data sconosciuta','unknown date')))}</span>`
+        ? `<span class="ref-local">${esc(text('Locale · presa il ','Local · captured on ')+captured)}</span>`
         : target.local
-          ? localExternal(target.local,esc(text('Copia locale','Local copy')+(r.captured_at?' · '+r.captured_at:'')),'poc-local-link',
-              label(text('Copia locale della PoC','Local PoC copy'),text('Copia locale della PoC','Local PoC copy')))
+          ? downloadExternal(target.local,esc(text('Scarica copia locale','Download local copy')+(captured?' · '+captured:'')),'poc-local-link',
+              label(text('Scarica la copia locale della PoC: ','Download the local PoC copy: ')+captured,text('Scarica la copia locale della PoC: ','Download the local PoC copy: ')+captured))
           : `<span class="ref-missing">${esc(text('Non archiviata','Not archived'))}</span>`;
       return `<tr><td><span class="cve-code">${esc(r.cve||'')}</span></td>
         <td><div class="ref-repo">${primary}${stars}</div></td>
