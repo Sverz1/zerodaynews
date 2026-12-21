@@ -159,6 +159,7 @@
     const copy = new URLSearchParams(params);
     for (const k of ['q','pref','lang','item','mine']) copy.delete(k);
     if(!geo)copy.delete('order');
+    copy.delete('demo');
     return copy.toString();
   }
   function sync(mode='pushState') {
@@ -454,6 +455,57 @@
     el.innerHTML='<span aria-hidden="true">…</span>';
     return el.outerHTML;
   }
+  // A local UI example. It has no connection to news items, filters or remote destinations.
+  function sampleList() {
+    const samples=[
+      [text('Lune di carta','Paper moons'), 'JavaScript', text('Un cielo di origami.','An origami sky.'),
+        text('Tre lune di carta illuminano un paesaggio immaginario.','Three paper moons light up an imaginary landscape.')],
+      [text('Giardino quieto','Quiet garden'), 'CSS', text('Un diario di fiori.','A flower journal.'),
+        text('Una pagina per ogni fiore del giardino, dal primo croco alle rose.','One page for each garden flower, from the first crocus to summer roses.')],
+      [text('Marea di vetro','Glass tide'), 'HTML', text('Cartoline dal mare.','Seaside postcards.'),
+        text('Una raccolta di cartoline dedicate ai colori delle onde.','A collection of postcards about the colours of the waves.')]
+    ];
+    return `<section id="sample-list" inert aria-labelledby="sample-note">
+      <div class="sample-wrap"><div class="sample-inner">
+      <div class="sample-top"><p id="sample-note">${text('Voci e fonti simulate','Simulated entries and sources')}</p>
+        ${button('demoList',icon('chiudi'),label(text('Chiudi la demo','Close demo')))}</div>
+      ${samples.map(([name,language,excerpt,note],i)=>`<div class="sample-entry">
+        ${button('demoPick',`<span>${name}</span>${icon('down')}`,`class="sample-title" aria-expanded="false" aria-controls="sample-info-${i}"`)}
+        <div class="sample-info" id="sample-info-${i}" hidden>
+          <div class="sample-origin"><span>GitHub · Demo</span><span>${language}</span></div>
+          <p><b>README</b> ${excerpt}</p>
+          ${button('demoDetail',text('Apri esempio','View sample'),`class="sample-link" aria-expanded="false" aria-controls="sample-note-${i}"`)}
+          <div class="sample-story" id="sample-note-${i}" hidden><p>${note}</p>
+            ${button('demoBack',text('Torna alla lista','Back to list'),'class="sample-link"')}</div>
+        </div></div>`).join('')}
+      </div></div></section>`;
+  }
+  function selectExample(target) {
+    for(const choice of $$('#sample-list .sample-title')) {
+      const current=choice===target;
+      choice.setAttribute('aria-expanded',String(current));
+      const info=choice.nextElementSibling;
+      info.hidden=!current;
+      $('.sample-link',info).setAttribute('aria-expanded','false');
+      $('.sample-story',info).hidden=true;
+    }
+  }
+  function revealExample(node) {
+    const scroller=node.closest('.scroll');
+    const box=node.getBoundingClientRect(),area=scroller.getBoundingClientRect();
+    if(box.bottom>area.bottom)scroller.scrollTop+=box.bottom-area.bottom+4;
+    else if(box.top<area.top)scroller.scrollTop-=area.top-box.top+4;
+  }
+  function showExamples(open) {
+    const trigger=$('#demo-trigger'),list=$('#sample-list');
+    trigger.setAttribute('aria-expanded',String(open));
+    list.inert=!open;
+    if(!open) {
+      selectExample(null);
+      trigger.focus({preventScroll:true});
+      if(wanted('demo')==='poc') { params.delete('demo');sync('replaceState'); }
+    }
+  }
   function sidebar() {
     const a=$('#aside'), sc=$('.scroll',a);
     const y=sc?.scrollTop||0;
@@ -480,10 +532,13 @@
       <section class="quick"><div class="cap filter-heading">
         <span id="sidebar-filter-title" tabindex="-1">${icon('funnel')}<span>${t('filters')}</span></span>
         ${button('clearAll',icon('broom')+`<span>${text('Azzera filtri','Clear filters')}</span>`,'class="sidebar-clear" '+(canClearFilters()?'':'hidden'))}
-      </div><div class="quick-options">${flag('poc')+flag('exploit')+flag('scartate')+flag('breaking')}</div></section>
+      </div><div class="quick-options">${button('demoList',icon('filter-bolt')+'<span>PoC</span><small>Demo</small>',
+        'id="demo-trigger" class="filter-with-glyph" aria-controls="sample-list" aria-expanded="false"')}
+        ${flag('exploit')+flag('scartate')+flag('breaking')}</div>${sampleList()}</section>
       ${groups.map(facet).join('')}
       </div><div class="bottom">${button('settings',t('settings'))}
       ${button('how','?',label(t('how')))}${button('apply',text('Applica','Apply'),'class="apply"')}</div>`;
+    if (wanted('demo')==='poc')showExamples(true);
     if (openMonth) {
       const calendar=$('#period-calendar',a);
       calendar.inert=false;
@@ -1789,6 +1844,29 @@
   }
   const actions={
     theme, settings, how:about, refreshNews,close:closePanel,apply:closePanel,
+    demoList({btn}) {
+      const opening=$('#sample-list').inert;
+      showExamples(opening);
+      if(opening && btn.matches(':focus-visible'))$('#sample-list .sample-title').focus({preventScroll:true});
+    },
+    demoPick({btn}) {
+      selectExample(btn.getAttribute('aria-expanded')==='true'?null:btn);
+      if(!btn.nextElementSibling.hidden)revealExample(btn.nextElementSibling);
+    },
+    demoDetail({btn}) {
+      const detail=btn.nextElementSibling;
+      detail.hidden=!detail.hidden;
+      btn.setAttribute('aria-expanded',String(!detail.hidden));
+      if(!detail.hidden) {
+        revealExample(detail);
+        $('button',detail).focus({preventScroll:true});
+      }
+    },
+    demoBack({btn}) {
+      const entry=btn.closest('.sample-entry');
+      selectExample(null);
+      $('.sample-title',entry).focus({preventScroll:true});
+    },
     compactTimeline() {
       panel(text('Cronologia CVE','CVE timeline'),'<div class="compact-days"></div>');
       timeline.compact($('.compact-days'));
@@ -1994,6 +2072,11 @@
     render();
   });
   document.addEventListener('keydown',e=>{
+    if(e.key==='Escape' && e.target.closest('#demo-trigger,#sample-list') && !$('#sample-list').inert) {
+      e.preventDefault();
+      showExamples(false);
+      return;
+    }
     if ($('#panel').open) return;
     if (e.key==='/' && !e.metaKey && !e.ctrlKey && !e.altKey && !e.target.closest('input,textarea,select')) {
       e.preventDefault();$('#q').focus();
@@ -2026,6 +2109,7 @@
   try {
     DATA=window.OBS_DATA;
     start(true);
+    if(wanted('demo')==='poc' && $('#filt').getClientRects().length)actions.filters();
   } catch (error) {
     $('#reader').textContent=brand+' · Dati non disponibili / Data unavailable';
     throw error;
