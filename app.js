@@ -212,7 +212,8 @@
     }
     if (!['regions','abroad'].includes(section())) params.delete('section');
     if (!inItaly()) params.delete('section');
-    limit = PAGE;
+    const restored=history.state?.readerLimit;
+    limit=Number.isSafeInteger(restored)?Math.max(PAGE,Math.min(restored,DATA.items.length+PAGE)):PAGE;
   }
   function filterString() {
     const copy = new URLSearchParams(params);
@@ -230,7 +231,8 @@
       urlParams.set(alias,urlParams.get(key));
       urlParams.delete(key);
     }
-    if (location.protocol!=='file:' && location.search!=='?'+urlParams) history[mode](null,'','?'+urlParams);
+    if (location.protocol!=='file:' && location.search!=='?'+urlParams)
+      history[mode]({...history.state,readerLimit:limit},'','?'+urlParams);
   }
   function change(values,mode) {
     // Keep already loaded pages for every in-place change.
@@ -638,7 +640,9 @@
       ${button('sourceChoices',icon('down'),label(t(k))+' aria-controls="source-choices" aria-expanded="false"')}
       ${button('sort',sourceSort==='count'?'A–Z':'#',label(sourceSort==='count'?text('Ordina per nome','Sort by name'):text('Ordina per numero di notizie','Sort by story count')))}
       ${button('clear',t('reset'),'data-key="fonte" '+(chosen.length?'':'hidden'))}
-      </div><div id="source-choices" hidden>${content}</div></section>`;
+      </div><div id="source-choices" hidden>${content}
+        <p class="source-empty" role="status" hidden>${text('Nessuna fonte trovata.','No sources found.')}</p>
+      </div></section>`;
     if (cat) return `<section class="cats">${geo?`<div class="cap">${t(k)}
       ${button('catTools',icon('filtri'),label(t('filters'))+` aria-expanded="${!!chosen.length}"`)}</div>
       <div id="catTools" ${chosen.length?'':'hidden'}>${tools}</div>`:
@@ -702,6 +706,16 @@
     button.setAttribute('aria-label',action+' · '+group);
     button.dataset.tip=action;
     button.setAttribute('aria-expanded',String(open));
+    if(button.dataset.do==='all' && button.isConnected) {
+      const folded=open?[]:$$('#category-other .choice[aria-pressed=true]').map(el=>filterLabel('cat',el.dataset.value));
+      const names=folded.join(', ');
+      $('.folded-selection',button).textContent=names;
+      if(names) {
+        const detail=text('Categorie selezionate','Selected categories')+' · '+names;
+        button.dataset.tip=action+' · '+detail;
+        button.setAttribute('aria-label',action+' · '+detail);
+      }
+    }
   }
   function moreChoices(action,open=false) {
     const el=document.createElement('button');
@@ -711,6 +725,7 @@
     el.setAttribute('aria-controls',action==='moreSources'?'source-other':'category-other');
     setDisclosureName(el,open);
     el.innerHTML='<span aria-hidden="true">…</span>';
+    if(action==='all')el.insertAdjacentHTML('beforeend','<small class="folded-selection" aria-hidden="true"></small>');
     return el.outerHTML;
   }
   // A text or category change keeps the same choices, order and scroll container.
@@ -864,6 +879,7 @@
     const container=source?$('#source-choices'):input.parentElement;
     for (const b of $$('.choice',container)) b.hidden=!norm(b.textContent).includes(term);
     if (!source) return;
+    $('.source-empty',container).hidden=!term || !!$('.choice:not([hidden])',container);
     $('.source-facet [data-do="clear"]').hidden=!(input.value || selected('fonte').length);
     const other=$('#source-other',container);
     if (!other) return;
@@ -1166,8 +1182,12 @@
   function mz(it) {
     const name=text('Discuti su MZ','Discuss on MZ');
     return `<span class="mz-slot">${external(DATA.links.comment,
-      `<span class="mz-rim" aria-hidden="true"></span><span class="mac"><img src="assets/macchinazero.svg?v=reader-47" width="18" height="18" alt=""></span><span class="letters" aria-hidden="true">${esc(name)}</span>`,
+      `<span class="mz-rim" aria-hidden="true"></span><span class="mz-sky" aria-hidden="true"></span><span class="mac"><img src="assets/macchinazero.svg?v=reader-47" width="18" height="18" alt=""></span><span class="letters" aria-hidden="true">${esc(name.slice(0,-2))}<b>MZ</b></span>`,
       'mz-link',`data-mz="${it.id}" ${label(name+' · '+text('Copia titolo e link','Copy title and link'))}`)}</span>`;
+  }
+  function confirmedListing(value) {
+    return value?.published===true && typeof value.nvd==='boolean' &&
+      typeof value.checkedAt==='string' && Number.isFinite(Date.parse(value.checkedAt));
   }
   function codeRow(code,extra=false,omitRepeatedId=false,compactScore=false,referenceStory=null) {
     const indicator=referenceStory?reportNotice(referenceStory):'';
@@ -1176,16 +1196,12 @@
     const unrated=severity==='unknown' && n==null;
     const rating=unrated?text('Gravità non disponibile','Severity unavailable'):t(severity);
     const canonical=/^CVE-\d{4}-\d{4,}$/i.test(code)?'https://nvd.nist.gov/vuln/detail/'+code.toUpperCase():'';
-    // Dated editorial check for one published record. A missing score says
-    // nothing about whether NVD has indexed a record.
-    // Initial editorial observation predates listing metadata in older editions.
-    // Once the feed carries a result, that dated result always wins.
-    const listing=code==='CVE-2026-151779'?(DATA.cves[code]?.listing ??
-      {published:true,nvd:false,checkedAt:'2026-12-21T02:20:34Z'}):null;
-    const checked=listing?.published===true && typeof listing.nvd==='boolean' && Number.isFinite(Date.parse(listing.checkedAt));
+    // The catalog can list a published record before any score is available.
+    const listing=DATA.cves[code]?.listing;
+    const checked=confirmedListing(listing);
     const upcoming=checked && !listing.nvd;
-    const registryOnly=code==='CVE-2026-151779' && (!checked || upcoming);
-    const recordURL=registryOnly?'https://www.cve.org/CVERecord?id=CVE-2026-151779':canonical;
+    const registryOnly=canonical && (upcoming || (!checked && listing?.published===true));
+    const recordURL=registryOnly?'https://www.cve.org/CVERecord?id='+code.toUpperCase():canonical;
     const registry=registryOnly?'CVE.org':'NIST / NVD';
     const verified=checked || registryOnly || (canonical && safeUrl(url).toUpperCase()===canonical.toUpperCase());
     const notice=upcoming?text(
@@ -1196,8 +1212,8 @@
       ${product?`<span>${esc(product)}</span>`:''}<span>${rating}</span>${n==null?'':`<span>CVSS ${score(n)}</span>`}
       ${verified?external(recordURL,text('Scheda '+registry,registry+' record')+' '+icon('link'),'cve-detail-reference'):''}
       </span>`;
-    const officialLabel=label(code+' · NIST / NVD',text('Apri su NIST / NVD','Open on NIST / NVD'));
-    const link=external(canonical,name,'cve-code',`data-official-record ${officialLabel}`);
+    const officialLabel=label(code+' · '+registry,text('Apri su ','Open on ')+registry);
+    const link=external(recordURL,name,'cve-code',`data-official-record ${officialLabel}`);
     const points=n==null?'':`<span class="score"><span class="${compactScore?'sr':'score-label'}">CVSS </span>${score(n)}</span>`;
     const unknownListing=registryOnly && !checked && !extra?
       `<span class="no-rating">${text('Stato NVD non verificabile','NVD status unavailable')}</span>`:'';
@@ -1702,6 +1718,9 @@
       parts.push(article(it));
     }
     if(parts.length)paintRows($('#list'),parts,start>0);
+    // Let Back/Forward rebuild enough rows before the browser restores the scroll position.
+    if(location.protocol!=='file:' && history.state?.readerLimit!==limit)
+      history.replaceState({...history.state,readerLimit:limit},'');
     $('#more').hidden=limit>=visible.length;
     $('#more').textContent=text('Altre notizie','More stories')+' · '+Math.max(0,visible.length-limit);
   }
@@ -1713,6 +1732,8 @@
     const snapshot=geo?null:newsView();
     if(keepChoices && snapshot)refreshChoices(snapshot.counts);
     else sidebar(snapshot);
+    const moreCategories=$('#category-choices [data-do=all]');
+    if(moreCategories)setDisclosureName(moreCategories,showAll);
     if ($('#q').value!==(wanted('q')||'')) $('#q').value=wanted('q')||'';
     const order=wanted('order')||(geo?'featured':'latest');
     if (geo) $('#order').value=order;
@@ -1731,9 +1752,14 @@
     const active=activeFilterKeys();
     filterFeedback(active);
     const status=viewKey()!=='selezione'?viewName(viewKey()):inItaly()?t(section()):'';
+    const search=$('#q');
+    search.placeholder=viewKey()==='selezione'?search.getAttribute('aria-label'):text('Cerca','Search')+' · '+status;
     const regionInfo=inItaly() && section()==='regions' && !wanted('region') ? text('Le regioni con 0 notizie non hanno aggiornamenti verificati.','Regions with 0 stories have no verified updates.') : '';
     $('#count').innerHTML=`${status?status+' · ':''}${!geo||active.length||status||wanted('q')?`<span>${summary(visible.length)}</span>`:''} ${regionInfo?'<small>'+regionInfo+'</small>':''}`;
-    if(!visible.length)$('#list').innerHTML=`<p class="empty" role="status">${enabled('exploit')?
+    if(!visible.length)$('#list').innerHTML=`<p class="empty" role="status">${enabled('pref') && !canClearFilters()?
+      text('Non hai ancora preferiti. Usa il cuore per aggiungere una notizia.','No favorites yet. Select the heart to add a story.'):
+      enabled('hot') && !canClearFilters()?text('Nessun segnalibro.','No bookmarks yet.'):
+      enabled('exploit')?
       text('Nessuna notizia con sfruttamento documentato per questi filtri.','No stories with documented exploitation match these filters.'):
       enabled('poc')?text('Nessuna segnalazione di PoC pubblica per questi filtri.','No public PoC reports match these filters.'):
       inItaly() && section()==='regions'?
@@ -1785,11 +1811,16 @@
   }
   // The static months have a date, title, source and scored codes, but no URL or time.
   const historySaves=new Map();
-  try {
-    for(const [id,entry] of JSON.parse(store.get('past-saves')||'[]')){
-      if(prefs.has(id)&&entry?.item?.i===id&&Array.isArray(entry.item.c)) historySaves.set(id,entry);
-    }
-  } catch {}
+  function restoreSaves() {
+    try {
+      const entries=JSON.parse(store.get('past-saves')||'[]');
+      historySaves.clear();
+      for(const [id,entry] of entries) {
+        if(prefs.has(id)&&entry?.item?.i===id&&Array.isArray(entry.item.c)) historySaves.set(id,entry);
+      }
+    } catch {}
+  }
+  restoreSaves();
   const historyTitle = item => text(item.l || item.t,
     item.title_en || byId.get(item.i)?.title_en || reviewed.items[item.i]?.title || item.t);
   function historyCard(date,item,code='') {
@@ -1808,6 +1839,7 @@
       ${code?`<button class="past-close" type="button" ${label(t('close'))}>${icon('chiudi')}</button>`:''}`;
     const like=$('.edge-like',row);
     like.onclick=()=>{
+      syncPersonal();
       if(saved(it))historySaves.delete(item.i);
       else historySaves.set(item.i,{date,item});
       store.set('past-saves',JSON.stringify([...historySaves]));
@@ -2464,7 +2496,48 @@
     control.dataset.tip=count?text('Annulla l’ultima lettura collettiva','Undo marking these stories read'):
       text('Solo le notizie di questa vista, incluse le altre pagine','Only this view, including unloaded stories');
   }
+  // Storage events can be delayed in background tabs. Merge against current
+  // browser state before writing too, without replacing an open article.
+  const personalLists={pref:prefs,lette:read,mustIncluded,mustExcluded};
+  const personalKeys=new Set([...Object.keys(personalLists),'past-saves'].map(k=>store.key(k)));
+  let personalFrame;
+  function syncPersonal() {
+    let changed=false;
+    for(const [key,list] of Object.entries(personalLists)) {
+      try {
+        const values=JSON.parse(localStorage.getItem(store.key(key))||'[]');
+        if(!Array.isArray(values))continue;
+        if(list.size===values.length && values.every(v=>list.has(v)))continue;
+        list.clear();
+        for(const v of values)list.add(v);
+        changed=true;
+        if(list===read)for(const id of batchRead||[])if(!read.has(id))batchRead.delete(id);
+      } catch { /* Storage unavailable. Keep this tab's in-memory state. */ }
+    }
+    if(!changed)return;
+    restoreSaves();
+    if(!personalFrame)personalFrame=requestAnimationFrame(()=>{
+      personalFrame=null;
+      if(viewKey()!=='selezione')return render();
+      updateReadingCounts();
+      updateMarkView();
+      for(const row of $$('#list > .it')) {
+        const it=byId.get(row.dataset.k);
+        if(!it)continue;
+        const isRead=read.has(it.id);
+        if(row.classList.contains('read')!==isRead)paintRead(it,isRead);
+        const bookmark=$('[data-do=mustRead]',row);
+        if(bookmark && bookmark.getAttribute('aria-pressed')!==String(mustRead(it)))paintBookmark(it,bookmark);
+      }
+      for(const button of $$('#list .edge-like,#list .related-save')) {
+        const id=button.dataset.key || button.closest('.it').dataset.k;
+        const it=byId.get(id)||{id};
+        if(button.getAttribute('aria-pressed')!==String(saved(it)))paintFavorite(it,button);
+      }
+    });
+  }
   function markCurrentView() {
+    syncPersonal();
     clearTimeout(batchTimer);
     if(batchRead?.size) {
       for(const id of batchRead)read.delete(id);
@@ -2480,6 +2553,7 @@
     render();
   }
   function mark(it,on=true) {
+    syncPersonal();
     // A later explicit action on an individual story takes precedence over Undo.
     batchRead?.delete(it.id);
     const changed=read.has(it.id)!==on;
@@ -2487,6 +2561,10 @@
     if(changed && !readingView())updateReadingCounts();
     store.set('lette',JSON.stringify([...read]));
     updateMarkView();
+    paintRead(it,on);
+    return changed;
+  }
+  function paintRead(it,on) {
     const row=document.getElementById('n-'+it.id);
     row?.classList.toggle('read',on);
     const btn=row && $('[data-do=read]',row);
@@ -2495,20 +2573,37 @@
       btn.dataset.tip=readHint(on);
       btn.setAttribute('aria-label',readHint(on));
     }
-    return changed;
+  }
+  function paintBookmark(it,btn) {
+    btn.setAttribute('aria-pressed',String(mustRead(it)));
+    btn.dataset.tip=mustHint(it);
+    btn.setAttribute('aria-label',mustHint(it));
+    const activeTip=$('#tooltip');
+    if(activeTip && !activeTip.hidden && btn.matches(':hover,:focus-visible'))activeTip.textContent=mustHint(it);
+  }
+  function paintFavorite(it,b) {
+    b.setAttribute('aria-pressed',saved(it));
+    b.dataset.tip=saveHint(it);
+    if (b.matches('.edge-like,.related-save')) b.setAttribute('aria-label',saveHint(it));
+    else b.innerHTML=saveLabel(it);
   }
   function favorite(it,btn) {
+    syncPersonal();
     if (saved(it)) keyOf(it).forEach(id=>prefs.delete(id)); else prefs.add(it.id);
     store.set('pref',JSON.stringify([...prefs]));
     for (const b of new Set([btn,$('#n-'+it.id+' .edge-like'),...$$('.related-save[data-key="'+it.id+'"]')].filter(Boolean))) {
-      b.setAttribute('aria-pressed',saved(it));
-      b.dataset.tip=saveHint(it);
-      if (b.matches('.edge-like,.related-save')) b.setAttribute('aria-label',saveHint(it));
-      else b.innerHTML=saveLabel(it);
+      paintFavorite(it,b);
     }
     if (enabled('pref') && !saved(it)) {
+      const keyboard=btn.matches(':focus-visible');
+      const pos=$$('#list .edge-like').indexOf(btn);
       if (byId.get(wanted('item'))===it) { params.delete('item');sync('replaceState'); }
       render();
+      if(keyboard) {
+        const next=$$('#list .edge-like');
+        const target=next[Math.min(pos,next.length-1)] || $('.mode-views [data-key=preferiti]');
+        (target.getClientRects().length?target:$('#filt')).focus({preventScroll:true});
+      }
     }
   }
   let hits=0, heartTimer;
@@ -2618,6 +2713,13 @@
       const previous=new Set(DATA.items.map(row=>row.id));
       const added=new Set(snapshot.items.filter(row=>row.id && !row.scartata &&
         !previous.has(row.id)).map(row=>row.id)).size;
+      // A partial refresh or an older check must not roll back a verified link.
+      for (const [id,previousRecord] of Object.entries(DATA.cves||{})) {
+        const last=previousRecord?.listing, next=snapshot.cves?.[id];
+        if (!confirmedListing(last) || !next || typeof next!=='object') continue;
+        if (!confirmedListing(next.listing) || Date.parse(next.listing.checkedAt)<Date.parse(last.checkedAt))
+          next.listing=last;
+      }
       const changed=editionContent(snapshot)!==lastEdition;
       issue=text('Errore di lettura','Display error');
       if(changed)accept(snapshot);
@@ -2826,6 +2928,7 @@
     expand:({el})=>expand(el,!el.classList.contains('expanded')),
     fav:({it,btn})=>favorite(it,btn),
     mustRead({it,btn}) {
+      syncPersonal();
       const wasOn=mustRead(it);
       const keyboard=btn.matches(':focus-visible');
       for(const id of keyOf(it)){
@@ -2843,13 +2946,7 @@
           const buttons=$$('[data-do=mustRead]');
           (buttons[Math.min(pos,buttons.length-1)]||$('.mode-views [data-key=hot]')).focus({preventScroll:true});
         }
-      }else{
-        btn.setAttribute('aria-pressed',String(mustRead(it)));
-        btn.dataset.tip=mustHint(it);
-        btn.setAttribute('aria-label',mustHint(it));
-        const activeTip=$('#tooltip');
-        if(activeTip && !activeTip.hidden && btn.matches(':hover,:focus-visible'))activeTip.textContent=mustHint(it);
-      }
+      } else paintBookmark(it,btn);
     },
     read({it}) {
       mark(it,!read.has(it.id));
@@ -2902,6 +2999,7 @@
     },
     readView:markCurrentView,
     seen() {
+      syncPersonal();
       DATA.items.forEach(it=>read.add(it.id));
       since=0;
       store.set('lette',JSON.stringify([...read]));
@@ -3057,6 +3155,9 @@
   },{passive:true});
   addEventListener('resize',()=>$$('.expanded').forEach(syncSummary));
   addEventListener('popstate',()=>start(false));
+  addEventListener('storage',e=>{ if(e.key===null || personalKeys.has(e.key))syncPersonal(); });
+  addEventListener('pageshow',syncPersonal);
+  document.addEventListener('visibilitychange',()=>{ if(!document.hidden)syncPersonal(); });
 
 })();
 

@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark light">
 <title>0DayNews</title>
-<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png?v=brand-53">
-<link rel="icon" type="image/svg+xml" sizes="any" href="assets/icon.svg?v=brand-53">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png?v=brand-53" data-holiday="assets/favicon-dec25.png">
+<link rel="icon" type="image/svg+xml" sizes="any" href="assets/icon.svg?v=brand-53" data-holiday="assets/icon-dec25.svg">
 <meta name="description" content="0DayNews · Independent cybersecurity news">
 <meta name="theme-color" content="#101010">
 <meta name="apple-mobile-web-app-title" content="0DayNews">
@@ -21,11 +21,50 @@
 
 
 
-<link rel="stylesheet" href="styles.css?v=reader-66">
+<link rel="stylesheet" href="styles.css?v=reader-67">
 <script>
 try {
   if (localStorage.getItem('astra.defensive-preview.tema') === 'chiaro') document.documentElement.dataset.theme = 'light';
 } catch {}
+// The seven original Roman skyline palettes follow the approximate solar
+// cycle of Rome. The Christmas exception uses the reader's local date.
+(() => {
+  const root = document.documentElement;
+  const icons = Array.from(document.querySelectorAll('link[rel="icon"][data-holiday]'),
+    el => ({el, regular:el.getAttribute('href')}));
+  let timer;
+  function skyBand(now) {
+    const day = (now - Date.UTC(now.getUTCFullYear(), 0, 1)) / 86400000;
+    const daylight = 360 + 91 * Math.cos(2 * Math.PI * (day - 172) / 365.25);
+    const minutes = now.getUTCHours() * 60 + now.getUTCMinutes();
+    const light = daylight - Math.abs(minutes - 670);
+    if (light < -70) return 0; // night
+    if (light < -24) return 6; // twilight
+    if (light < 30) return minutes < 670 ? 1 : 5;
+    if (minutes > 670 && light < 100) return 4; // copper
+    if (minutes < 670 && light < 165) return 2; // morning
+    return 3;
+  }
+  function updateSky() {
+    clearTimeout(timer);
+    const now = new Date();
+    const christmas = now.getMonth() === 11 && now.getDate() === 25;
+    const band = christmas ? 0 : skyBand(now);
+    const y = -32 * band + 'px';
+    if (root.style.getPropertyValue('--mz-y') !== y) {
+      root.style.setProperty('--mz-y',y);
+      root.style.setProperty('--mz-clouds',band===0 ? '.25' : band===6 ? '.4' : '.75');
+    }
+    if (root.hasAttribute('data-dec25') !== christmas) {
+      root.toggleAttribute('data-dec25', christmas);
+      for (const {el, regular} of icons) el.href = christmas ? el.dataset.holiday : regular;
+    }
+    timer = setTimeout(updateSky, 60000 - now.getTime() % 60000 + 20);
+  }
+  updateSky();
+  window.addEventListener('pageshow', updateSky);
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) updateSky(); });
+})();
 </script>
 </head>
 <body>
@@ -45,6 +84,6 @@ try {
 <script src="js/tooltip.js?v=reader-66"></script>
 <script src="prompts/index.js"></script>
 <script src="js/reader-english.js?v=reader-54"></script>
-<script src="app.js?v=reader-66"></script>
+<script src="app.js?v=reader-67"></script>
 </body>
 </html>
