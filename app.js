@@ -969,7 +969,7 @@
   function mz(it) {
     const name=text('Discuti su MZ','Discuss on MZ');
     return `<span class="mz-slot">${external(DATA.links.comment,
-      `<span class="mz-rim" aria-hidden="true"></span><span class="mac"><img src="assets/macchinazero.svg" width="18" height="18" alt=""></span><span class="letters" aria-hidden="true">${esc(name)}</span>`,
+      `<span class="mz-rim" aria-hidden="true"></span><span class="mac"><img src="assets/macchinazero.svg?v=reader-47" width="18" height="18" alt=""></span><span class="letters" aria-hidden="true">${esc(name)}</span>`,
       'mz-link',`data-mz="${it.id}" ${label(name+' · '+text('Copia titolo e link','Copy title and link'))}`)}</span>`;
   }
   function codeRow(code,extra=false,omitRepeatedId=false,compactScore=false,referenceStory=null) {

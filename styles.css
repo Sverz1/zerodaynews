@@ -604,32 +604,30 @@ option { background:var(--bg) }
 /* Macchina Zero. Original 9-row bitmap type, one grid unit per CSS pixel at 12px. */
 @font-face {
   font-family:"MZ Raster"; font-style:normal; font-weight:400; font-display:swap;
-  src:url("data:font/woff2;base64,d09GMgABAAAAAARgAAoAAAAADRAAAAQSAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAABmAAgRIKkBSLMAE2AiQDaAs2AAQgBYIgB4IeG8EJiC4HbGMeUocUogohdd3g1uns8ClDuevwn9VsPNQv3du/KU22Ov5kCqiq0cn4U45mURaP8+DBn1VrOb3LPw9hVo8+gJaYhU9Fsk/58zkls23vm061F550qidU54J+9y/pXMJ9D85DxyRO9g46AOCgvuqGSEV2uicJDOMUjkCOf/9rLm02l18i4YCNApTydi97Oy+ZXyR0JMWdK+vq2hrBvkLo+rPamwffKsoklLWxNTlWj/2NsvyEpym36kHcWWPt3ln+N1X01E0Ag/maDZ8CCmcmMvah6cr9W8/lkZx6SX1WbTtUQy7ceWnKXlKXFZv2HXsybj092bz0+/UevL9NjsoMv2ggiiyUsgyxzMBSHKyPuLJOLl/cUpR4oaExrlhefFdul9jAPLULSoX9ByRqvUbWYJpts5pBjFZlej+YRq0Yp5nx40jQIZR/HMmCgVFgv04sYoHEJC/HYxHh3OLrYEDW2Yu6G76Jxy4wybyhakhh+VDEuTjl46F4g8SNuORtP/ZzecZXttXLk/Yi3SXGGZJD01CqAV2PTcEyMi2YLvlGcQ2ODeMzpee3q7bHjdVdSeLzpfKohqde/JxjW3J2d2oyfq/43D00rd9sxxQ0qxhJuPW6C97dbrHYt5oxwX7+1Hib9sm4bLOaZAEexd2BSApWLNAfF87arTSJhRMV44l0s53bHFuy9VISERB/81KaZSzrZniXruHcAzpJEafZs15h7KrDs8MFGeq1AUpP6cRWd7wZoi97xlVHo1OdrsgYov5mcdASBVSKcUUCRw7Gc/fQENo1UaD9qW7V86hUo7BDwGwqUpJjYZoPqi483XM+LKYDVzVFTYQhQmDFBMe5jyCQ0qahePGT1UZjXvTigousU5ECqhbueNl/lMMZO1l1R8a3eVUns2cJGTS2OTS0rNmbqoeYEJEQpoc/JFBS0XLJZjn71kcBKK5fdmwWigxOPdV60yls5hYhRskhYoR7eWmTGBqtaNO4rUJE8Uw8GF6ujuqcRw+BksXmp0Zt9vWQ+ynAq9iDAmCYiHmx5lPnrwLdXv57F7pb76T6Rfxs0ZI2N/nYk0SW+VxqB7XvCnj96DJKEFVUvuXM1TbkHgZG4+P/kl+/Yes1OSr+XMD4UhIzm95+Hjbyiungkc0tLJ+bWN7ZVgza9VQ53uG0RKaj5bsLpDlXiOvMlUr0n1UMzbT6hJHn+rmmhutPzyeP/2UYLDszzTO5PzDacpMe3dOrYFONMqzuybMTj/acOPPi+uT6S85MzsgZN/7TZ/7mW0pOWjZ23+UWzV7fd4miQEJBw8DCwSMCRhQxxJFAnl59+g0YNGTYiFFje9m/mM96aVIoeXIYo54vnE4Gk5ASyCip6FDrbptNQSCjclayMG2PAAAAAA==") format("woff2");
+  src:url("data:font/woff2;base64,d09GMgABAAAAAARgAAoAAAAADSgAAAQSAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAABmAAgRIKkCyLMQE2AiQDaAs2AAQgBYIgB4IeG8IJUVQPTgm+PuDGEPkHVmIQRpemo8dE2SNm3WVEq6r3QzaqXt1TMHGIYOHvePjvPr1v3kx23NbjwXhAFqEQLtUSlwtewZ56/Q+NswMHKTk06uE0yCW+7zty2QaoCYPiVo1CTWJcann5yoFvJMdlfOP7uZxqobKpNy5tvzJuBEpjNrN4QknEA0EAybkjPX1+omM557a2lknYc0NjcvAlKuK6sRL/AXI1bTabz9Ka8F0xCMU7pAx7t2E2N0ttrpSi6HlH6U6+g27RWIxqHiU0pqbTdS1wjRU5g2DW+vHkN8ryjdAQXdMAF29sPjrkr2tgHkFozycxmscBCiABUxjk5cTzo5d0MMEvqqCi5dOfnomVQ4ejqIyyhne/U8XS7tnu3bNXfj2ZPNNm67URFWDFimPQ6abWcPY+8sq2uHxp5UMFD/pHgGIITuIEisKUBEZCCIZDMFDL+1tk56bqxNs8oq1p7W3IPsKHHOakkTF0q5tapgooiEJdWxtCfmS4oJ9shzceguJaRy4u/TfZ4FR6c8qrPAVROOrepvxAR5zSwFmmJe511VAB5+QRcpfQd1+W9kgtXxDsNnaIM5SeknRlc+nIPnN5uVVtxSn5SLb5ZYxCKCXl0eMp6wfnU9ht0/kc9rak7zP97aFT2DpuvqJW5SmFGTenossqSkr5VvbTFzXZok4t7CqncFM1lQKBH28qgth3MsUNC+aotd8aFBDuiNWEDSxo3fTInatdqcJFKFKoBN8io5McU/VIK6xsDYHi0HiDgbbKnDCkU2ouKkJw9G2ybyha22uj6i1TWN0Lk3IeM1rV6Uh0i5teCqBYIYucJAKnu4Pxe8p2LK7RQBQm9h03D+dxSeuVLkXpxnlYlqy0Djf3RTAXbmwFwzQLjCXJYOurzjJOlK9I864TZ1nPHE5CybLDHRCgJMjjFTMWbgKIYXORkc7ebcooCnxQkDn1wYUztudpiVKr43vBN5g69tgWQnRXtCdJvdlTU5ii7YruSNhdMFWVqogtTADzaGRtLTQkec7b7dxV7PruM8yKVtYbJoIxd+CkVykCCPonfz/9nNrxD1l94Pf+/8p7uv76jCYUbL9QS+rVgIfmjLD1Fev4xCflm57II2+REk8XhVPy3brkkVY+iZP+n8j8WpTyy7j31sjEv825IAGpsuBkZVLSJau2slFyPt8jRGCw9gYZxFGJaKQrMYtmkkCoG/vPMDrX25/v3+/2g+0/DUM5iPXE8EdGP06YbPUu0PDH503Hzt7A1puBkYN5ZXXpsZmYlC/B7b7+O5d8UuKSIbuaSyBbn7sGolBSUdPQ0tEzIByeQCSBEIygGE6QVDvPJAkWvMgZrdg1kGJ7QRULIiGjoOLCwIvF6XuUgYKKEexiQswYAAAAAA==") format("woff2");
 }
 .mz-link {
-  --mz-key:#ffdc76; --mz-ink:#1f1b48; --mz-edge:#ffc058; --mz-shadow:#8179b5; --mz-depth:5px;
+  --mz-key:#ffdc76; --mz-ink:#1f1b48; --mz-edge:#ffc058; --mz-shadow:#827ac2;
   position:relative; display:inline-flex; align-items:center; box-sizing:border-box;
   color:var(--mz-ink); background:transparent; isolation:isolate;
   border:0; border-radius:0; padding:0 7px; height:32px; max-width:100%;
   font:400 12px/14px "MZ Raster",ui-monospace,monospace;
   text-transform:none; font-synthesis:none; letter-spacing:0; text-decoration:none !important;
 }
-:root[data-theme=light] .mz-link { --mz-shadow:var(--mz-ink); --mz-depth:4px }
+:root[data-theme=light] .mz-link { --mz-shadow:var(--mz-ink) }
 
-/* Six-pixel corners stay square. The 20px edge tiles repeat without stretching.
-   The layered shadows follow the stepped alpha contour, including at mid-run. */
+/* Original 32 × 32 key sprite. Four fixed 6px corner caps surround
+   unscaled 20px edge tiles. Shadow follows the transparent pixel steps. */
 .mz-link .mz-rim {
   position:absolute; inset:0; pointer-events:none; box-sizing:border-box; z-index:-1;
-  background:var(--mz-key) padding-box;
+  background:var(--mz-key) padding-box; image-rendering:pixelated;
   border:6px solid transparent; border-radius:0;
-  border-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2232%22 height=%2232%22 viewBox=%220 0 32 32%22 shape-rendering=%22crispEdges%22%3E%3Cg transform=%22rotate(0 16 16)%22%3E%3Cpath fill=%22%23ffdc76%22 d=%22M6 0h2v6h-2ZM8 1h2v5h-2ZM10 2h4v4h-4ZM14 0h4v6h-4ZM18 2h4v4h-4ZM22 1h2v5h-2ZM24 0h2v6h-2Z%22/%3E%3Cpath fill=%22%23fff4ba%22 d=%22M6 0h2v1h-2ZM8 1h2v1h-2ZM10 2h4v1h-4ZM14 0h4v1h-4ZM18 2h4v1h-4ZM22 1h2v1h-2ZM24 0h2v1h-2Z%22/%3E%3Cpath fill=%22black%22 d=%22M6 2h2v3h-2ZM8 3h2v3h-2ZM10 4h4v2h-4ZM14 2h4v3h-4ZM18 4h4v2h-4ZM22 3h2v3h-2ZM24 2h2v3h-2Z%22/%3E%3C/g%3E%3Cg transform=%22rotate(90 16 16)%22%3E%3Cpath fill=%22%23ffbf57%22 d=%22M6 0h2v6h-2ZM8 1h2v5h-2ZM10 2h4v4h-4ZM14 0h4v6h-4ZM18 2h4v4h-4ZM22 1h2v5h-2ZM24 0h2v6h-2Z%22/%3E%3Cpath fill=%22%23ec923c%22 d=%22M6 0h2v1h-2ZM8 1h2v1h-2ZM10 2h4v1h-4ZM14 0h4v1h-4ZM18 2h4v1h-4ZM22 1h2v1h-2ZM24 0h2v1h-2Z%22/%3E%3Cpath fill=%22black%22 d=%22M6 2h2v3h-2ZM8 3h2v3h-2ZM10 4h4v2h-4ZM14 2h4v3h-4ZM18 4h4v2h-4ZM22 3h2v3h-2ZM24 2h2v3h-2Z%22/%3E%3C/g%3E%3Cg transform=%22rotate(180 16 16)%22%3E%3Cpath fill=%22%23ffbf57%22 d=%22M6 0h2v6h-2ZM8 1h2v5h-2ZM10 2h4v4h-4ZM14 0h4v6h-4ZM18 2h4v4h-4ZM22 1h2v5h-2ZM24 0h2v6h-2Z%22/%3E%3Cpath fill=%22%23ec923c%22 d=%22M6 0h2v1h-2ZM8 1h2v1h-2ZM10 2h4v1h-4ZM14 0h4v1h-4ZM18 2h4v1h-4ZM22 1h2v1h-2ZM24 0h2v1h-2Z%22/%3E%3Cpath fill=%22black%22 d=%22M6 2h2v3h-2ZM8 3h2v3h-2ZM10 4h4v2h-4ZM14 2h4v3h-4ZM18 4h4v2h-4ZM22 3h2v3h-2ZM24 2h2v3h-2Z%22/%3E%3C/g%3E%3Cg transform=%22rotate(270 16 16)%22%3E%3Cpath fill=%22%23ffdc76%22 d=%22M6 0h2v6h-2ZM8 1h2v5h-2ZM10 2h4v4h-4ZM14 0h4v6h-4ZM18 2h4v4h-4ZM22 1h2v5h-2ZM24 0h2v6h-2Z%22/%3E%3Cpath fill=%22%23fff4ba%22 d=%22M6 0h2v1h-2ZM8 1h2v1h-2ZM10 2h4v1h-4ZM14 0h4v1h-4ZM18 2h4v1h-4ZM22 1h2v1h-2ZM24 0h2v1h-2Z%22/%3E%3Cpath fill=%22black%22 d=%22M6 2h2v3h-2ZM8 3h2v3h-2ZM10 4h4v2h-4ZM14 2h4v3h-4ZM18 4h4v2h-4ZM22 3h2v3h-2ZM24 2h2v3h-2Z%22/%3E%3C/g%3E%3Cg transform=%22rotate(0 16 16)%22%3E%3Cpath fill=%22%23ffda67%22 d=%22M0 0h6v6H0z%22/%3E%3Cpath fill=%22%23fff5bb%22 d=%22M0 0h6v1H1v5H0Z%22/%3E%3Cpath fill=%22black%22 d=%22M2 2h4v3H5v1H2Z%22/%3E%3C/g%3E%3Cg transform=%22rotate(90 16 16)%22%3E%3Cpath fill=%22%23ffda67%22 d=%22M0 0h6v6H0z%22/%3E%3Cpath fill=%22%23fff5bb%22 d=%22M0 0h6v1H1v5H0Z%22/%3E%3Cpath fill=%22black%22 d=%22M2 2h4v3H5v1H2Z%22/%3E%3C/g%3E%3Cg transform=%22rotate(180 16 16)%22%3E%3Cpath fill=%22%23ffda67%22 d=%22M0 0h6v6H0z%22/%3E%3Cpath fill=%22%23fff5bb%22 d=%22M0 0h6v1H1v5H0Z%22/%3E%3Cpath fill=%22black%22 d=%22M2 2h4v3H5v1H2Z%22/%3E%3C/g%3E%3Cg transform=%22rotate(270 16 16)%22%3E%3Cpath fill=%22%23ffda67%22 d=%22M0 0h6v6H0z%22/%3E%3Cpath fill=%22%23fff5bb%22 d=%22M0 0h6v1H1v5H0Z%22/%3E%3Cpath fill=%22black%22 d=%22M2 2h4v3H5v1H2Z%22/%3E%3C/g%3E%3C/svg%3E") 6 repeat;
-  filter:drop-shadow(1px 1px 0 #eba343) drop-shadow(1px 1px 0 #cf7936)
-         drop-shadow(1px 1px 0 #a95b37)
-         drop-shadow(calc(var(--mz-depth) - 3px) calc(var(--mz-depth) - 3px) 0 var(--mz-shadow));
+  border-image:url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAIVBMVEUAAAAJCRkAAAD/+M3/3Hb/8pL/rjbzgSOiRCb/zUlhM03K/MxXAAAAAXRSTlMAQObYZgAAAKdJREFUeNrtk8sOwyAMBNF6tZj//+HKD6JUisqpPdWnYT2RDIGxojS6SHKzqrPMjGIqouWqWCQtBUpmEZoBwGZplcBIIUnoujgFXnkkJG9LyUfKHbOrGZD7GDTgmvxeKcS4J2EMAU8CMPeJfFs4DnnaZvafhTJ+IPz/RQnHS/vx2i+FsJLnnHPnF7OEFS8p51W9lmKJIXiQe56p96LY40sP6HbHb+z+AuInCC1LZU0xAAAAAElFTkSuQmCC") 6 repeat;
+  filter:drop-shadow(1px 1px 0 #c56825)
+         drop-shadow(1px 1px 0 #8e4333)
+         drop-shadow(2px 2px 0 var(--mz-shadow));
 }
-.mz-link:active .mz-rim {
-  filter:drop-shadow(1px 1px 0 #cf7936) drop-shadow(1px 1px 0 var(--mz-shadow));
-}
+.mz-link:active .mz-rim { filter:drop-shadow(1px 1px 0 var(--mz-shadow)) }
 
 .mz-link:is(:hover,:focus-visible,:active) { --mz-key:#ffe58f; color:var(--mz-ink) }
 .mz-slot:has(:focus-visible) .mz-link { outline:2px solid var(--low,#30bfa1);outline-offset:3px }
@@ -638,7 +636,7 @@ option { background:var(--bg) }
 .mz-link .mac img { display:block; width:16px; height:16px; image-rendering:pixelated; z-index:1; transform-origin:50% 100% }
 .mz-link .letters {
   display:block; width:0; min-width:0; overflow:hidden; opacity:0;
-  white-space:nowrap; text-align:center; text-indent:3px;
+  white-space:nowrap; text-align:center; text-indent:2px; text-shadow:0 1px #ffb339;
 }
 .mz-link:is(:hover,:focus-visible) .letters { width:109px; opacity:1 }
 @media (hover:hover) and (pointer:fine) and (min-width:651px) and (prefers-reduced-motion:no-preference) {
@@ -648,14 +646,14 @@ option { background:var(--bg) }
     --mz-runtime:3.52s;
   }
   :root:not(.large-type) .mz-link .letters {
-    transition:width .18s ease-out,opacity .08s linear;
+    transition:width .18s steps(109,end),opacity 0s;
   }
   :root:not(.large-type) .mz-link:is(:hover,:focus-visible) .letters {
-    transition:width .52s linear .10s,opacity .10s linear var(--mz-runtime);
+    transition:width .52s steps(109,end) .10s,opacity .08s step-end var(--mz-runtime);
   }
   :root:not(.large-type) .mz-link::after {
     content:""; position:absolute; inset:6px; pointer-events:none;
-    background:url("assets/mz-orchard.png") right -1760px no-repeat;
+    background:url("assets/mz-orchard.png?v=reader-47") right -1760px no-repeat;
     image-rendering:pixelated;
   }
   :root:not(.large-type) .mz-link:is(:hover,:focus-visible)::after {
@@ -909,7 +907,6 @@ textarea { min-height:28dvh }
 .large-type .credit .source { margin-left:0; max-width:100% }
 .large-type .mz-slot { justify-content:flex-start }
 .large-type .mz-link { min-height:32px }
-.large-type .mz-link .letters { width:109px; opacity:1 }
 .large-type .choice,.large-type .bottom,.large-type .settings label { flex-wrap:wrap }
 .large-type .bottom { gap:8px }
 .large-type .scroll { padding-inline:12px }
@@ -2154,6 +2151,37 @@ textarea { min-height:28dvh }
 }
 #list .it .credit .source .pubmark[data-publisher=securityaffairs] img {
   width:100%;height:100%;object-fit:cover;object-position:52% center;filter:none;
+}
+
+/* Dark surfaces need the actual silhouette, including the transparent gaps.
+   Leave opaque brand artwork and its intentional whites intact. */
+:root:not([data-theme=light]) .company img { filter:none }
+:root:not([data-theme=light]) .company[data-company=apple] img {
+  clip-path:circle(38%); filter:invert(1); mix-blend-mode:screen;
+}
+:root:not([data-theme=light]) .company[data-company=linux] img {
+  filter:contrast(.62) brightness(1.25);
+}
+:root:not([data-theme=light]) .company[data-company=cisco] img {
+  filter:invert(1) hue-rotate(180deg) brightness(1.7); mix-blend-mode:screen;
+}
+:root:not([data-theme=light]) .company:is([data-company=vercel],[data-company=citrix]) img {
+  mix-blend-mode:screen;
+}
+:root:not([data-theme=light]) #list .it .credit .source .pubmark,
+:root:not([data-theme=light]) #aside #source-choices .choice > .pubmark {
+  box-shadow:none;
+}
+:root:not([data-theme=light]) .pubmark:is(
+  [data-publisher=crowdstrike],[data-publisher=bleeping_gnews],[data-publisher=cisa],[data-publisher=cisanews],[data-publisher=kev],
+  [data-publisher=intruder],[data-publisher=malwarebytes],[data-publisher=microsoft_security],
+  [data-publisher=osssec],[data-publisher=qualys],[data-publisher=rapid7],[data-publisher=sonatype],
+  [data-publisher=talos],[data-publisher=tenable],[data-publisher=unit42],[data-publisher=wiz],
+  [data-publisher=githubsecurity],[data-publisher=krebsonsecurity],[data-publisher=watchtowr]
+) { --pad:transparent }
+:root:not([data-theme=light]) #reader :is(#list .it .credit .source,#source-choices)
+  .pubmark:is([data-publisher=githubsecurity],[data-publisher=krebsonsecurity],[data-publisher=watchtowr]) img {
+  filter:invert(1);
 }
 #list .it .byline > .credit { gap:8px; justify-content:flex-end; width:auto }
 #list .credit .mz-slot { align-self:center }
