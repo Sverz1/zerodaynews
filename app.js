@@ -1175,7 +1175,10 @@
     const advisoryLink=it.officialAdvisory?
       external(it.officialAdvisory.url,`<span class="featured-rail-text" aria-hidden="true">${text('Advisory','Advisory')}</span>`,
         'featured-advisory-rail',label(text('Bollettino ufficiale','Official advisory'))):'';
-    const disclosure=button('expand',icon('down'),controls+' class="toggle" aria-label="'+esc(text('Dettagli','Details')+' · '+title(it))+'"');
+    const storyToggle=reading && hasGroup && group.main!==it.id;
+    const disclosure=storyToggle
+      ? button('expand',storyGlyph(),controls+' class="toggle group-link" '+label(storyHint(expanded),storyHint(expanded)))
+      : button('expand',icon('down'),controls+' class="toggle" aria-label="'+esc(text('Dettagli','Details')+' · '+title(it))+'"');
     const clock=`<time datetime="${new Date(stamp*1000).toISOString()}" ${tip(full(stamp))}><span class="story-day">${esc(day(it.date,true))}</span> <span class="story-hour">${time(stamp)}</span></time>`;
     return `<article id="n-${id}" data-k="${id}" tabindex="-1" class="it ${ordinary?'ordinary-story ':featured?'featured-reading ':''}${expanded?'expanded':''} ${read.has(id)?'read':''}${advisoryLink?' has-advisory':''}">
       ${edgeLike(it)}
@@ -1196,8 +1199,6 @@
         ${indirect?external(target,esc(googleNewsLabel()),'via-news'):''}
         ${reading?`<div class="story-disclosure">${disclosure}</div>`:''}
         ${geo||featured?'':urgent(it,true)}
-        ${hasGroup && group.main!==it.id?button('expand',text('Vai alla vicenda','View story'),
-          `class="group-link" ${controls}`):''}
         <div class="byline">
           ${geo?button('expand',compare(it)+icon('down'),'class="compare" '+controls):
             cveSummary(it)}
@@ -1340,6 +1341,13 @@
   function summaryHint(open) {
     return open?text('Chiudi la sintesi','Close summary'):
       text('Originale non disponibile · Leggi la sintesi','Original unavailable · Read summary');
+  }
+  function storyHint(open) {
+    return open?text('Chiudi la vicenda','Collapse story'):text('Espandi la vicenda','Expand story');
+  }
+  function storyGlyph() {
+    return '<svg class="story-glyph" aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">'+
+      '<path d="M3 4h14M5 8h10"/><path class="story-chevron" d="m6 12 4 4 4-4"/></svg>';
   }
   function expandHint(open) {
     return open?text('Chiudi dettagli','Hide details'):text('Mostra dettagli','Show details');
@@ -1601,7 +1609,10 @@
     detail.inert=!open;
     for (const b of $$('[data-do=expand]',el)) {
       b.setAttribute('aria-expanded',open);
-      b.dataset.tip=!geo&&b.matches('.title-detail')?summaryHint(open):expandHint(open);
+      if (b.matches('.group-link')) {
+        b.dataset.tip=storyHint(open);
+        b.setAttribute('aria-label',b.dataset.tip);
+      } else b.dataset.tip=!geo&&b.matches('.title-detail')?summaryHint(open):expandHint(open);
     }
     el.classList.toggle('expanded',open);
     if (open) params.set('item',id);

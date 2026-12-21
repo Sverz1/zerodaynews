@@ -614,7 +614,7 @@ option { background:var(--bg) }
 }
 /* MZ · square keycap, stepped gold sidewall and hard ink shadow. */
 .mz-link {
-  --mz-shadow:#100d2b;
+  --mz-shadow:#8179b5; --mz-depth:5px;
   background-image:linear-gradient(#fff9d8 0 0),linear-gradient(#fff9d8 0 0);
   background-position:4px 4px,4px 5px;
   background-size:3px 1px,1px 1px;
@@ -623,14 +623,23 @@ option { background:var(--bg) }
     inset 0 0 0 2px var(--mz-key),
     inset 4px 4px #fff3bb,inset -4px -5px var(--mz-edge),
     1px 1px #eba343,2px 2px #cf7936,3px 3px #a95b37,
-    4px 4px var(--mz-shadow);
+    var(--mz-depth) var(--mz-depth) var(--mz-shadow);
 }
-:root[data-theme=light] .mz-link { --mz-shadow:var(--mz-ink) }
+:root[data-theme=light] .mz-link { --mz-shadow:var(--mz-ink); --mz-depth:4px }
 
-/* A fixed-width square ink line stays sharp while the key unfolds. */
+/* Square corners with one-pixel ink blocks along the inside edges only. */
 .mz-link .mz-rim {
   position:absolute; inset:2px; pointer-events:none; box-sizing:border-box;
   border:3px solid #000; border-radius:0;
+  --ink-block:linear-gradient(#000 0 0);
+  background:
+    var(--ink-block) left 3px top / 6px 1px,
+    var(--ink-block) right 1px top / 5px 1px,
+    var(--ink-block) right top 6px / 1px 9px,
+    var(--ink-block) left 1px bottom / 3px 1px,
+    var(--ink-block) right 1px bottom / 4px 1px,
+    var(--ink-block) left bottom 3px / 1px 7px;
+  background-repeat:no-repeat;
 }
 
 .mz-link:is(:hover,:focus-visible,:active) { --mz-key:#ffe58f; color:var(--mz-ink) }
@@ -1931,21 +1940,13 @@ textarea { min-height:28dvh }
 .ttl .title-detail{display:inline;padding:0;min-height:0;border:0;background:transparent;color:inherit;letter-spacing:inherit;text-align:start;font:inherit;user-select:text;cursor:pointer}
 .ttl .title-detail:is(:hover,:focus-visible){color:var(--low);background:none}
 .related-title:hover{text-decoration:underline;text-underline-offset:.2em;background:none}
-#list .it>.copy>.group-link{grid-column:2;min-width:0}
-.group-link,.main-label,.company{display:inline-flex;align-items:center;gap:5px;font:500 .79rem/1.35 Inter,system-ui,sans-serif}
-.group-link{justify-self:start;color:var(--low);background:none;min-height:32px;padding:0}
-.group-link:hover{text-decoration:underline;background:none}
+.main-label,.company{display:inline-flex;align-items:center;gap:5px;font:500 .79rem/1.35 Inter,system-ui,sans-serif}
 .main-label{color:var(--medium);margin-inline-end:7px}.main-label .ic{width:15px;height:15px;stroke-width:1.9;transform:rotate(22deg)}
 .related h3 { display:flex; flex-wrap:wrap; align-items:center; gap:5px 10px;
   font-size:.92rem; color:var(--ink); font-weight:570; line-height:1.45; margin:0 0 6px }
 .related h3 .main-label { margin:0 }
 .related .main-label { font-weight:550; white-space:nowrap; line-height:1.45; vertical-align:middle }
 .related .main-label .ic { width:16px; height:16px; stroke-width:1.8 }
-#list .it>.copy>.group-link { color:var(--low); min-height:44px; font-size:.8125rem }
-@media (max-width:650px) {
-  #list .it>.copy>.group-link { grid-column:1/-1 }
-}
-
 .related ul{list-style:none;padding:0;margin:0 0 12px}.related li{display:grid;grid-template-columns:48px minmax(0,1fr) 44px;gap:8px;align-items:start;border-bottom:1px solid var(--line);font-size:.875rem;line-height:1.42;padding:8px 0}
 .related li time,.related li small{font-size:.76rem;color:var(--meta)}.related-save{color:var(--heart);min-height:44px;width:44px}
 .related-save[aria-pressed=true] .ic{fill:currentColor}
@@ -2083,24 +2084,16 @@ textarea { min-height:28dvh }
   #list > .it.has-advisory .featured-advisory-rail { inset-inline-start:-16px }
   #list > .it.has-advisory .featured-rail-text { left:9px }
 }
-#reader #list .it > .copy > .group-link {
-  display:inline-grid; grid-template-columns:16px minmax(0,auto); column-gap:7px;
-  min-height:44px; max-width:100%; align-content:center; padding-inline:1px 5px;
-  text-align:start; text-decoration:none; font-weight:550; color:var(--low);
+/* The story and its summary share one 44px disclosure, in the existing clock column. */
+#list > .it > .copy > .story-disclosure > .toggle.group-link { inset-block-start:-4px }
+#list .group-link .story-glyph {
+  width:20px; height:20px; color:var(--low); pointer-events:none;
 }
-.group-link .story-open,.group-link .story-close {grid-area:1/2}
-.group-link[aria-expanded=true] .story-open,.group-link[aria-expanded=false] .story-close {display:none}
-#reader .group-link::before {
-  content:""; grid-area:1/1; place-self:center; width:7px; height:7px;
-  border:solid currentColor; border-width:0 1.7px 1.7px 0; transform:translateY(-2px) rotate(45deg);
-}
-#reader .group-link[aria-expanded=true]::before {transform:translateY(2px) rotate(225deg)}
-#reader #list .it > .copy > .group-link:is(:hover,:focus-visible) {color:var(--ink)}
-#reader .group-link:focus-visible {outline:2px solid var(--low);outline-offset:-1px}
+#list .group-link .story-chevron { transform-origin:10px 14px }
+#list .group-link[aria-expanded=true] .story-chevron { transform:rotate(180deg) }
+#list .group-link:is(:hover,:focus-visible) .story-glyph { color:var(--ink) }
 @media (prefers-reduced-motion:no-preference) {
-  #reader .group-link::before {transition:transform .18s ease-out}
-  #reader .group-link span {animation:caption-fade .15s ease-out}
-  @keyframes caption-fade {from {opacity:.45} to {opacity:1}}
+  #list .group-link .story-chevron { transition:transform .18s ease-out }
 }
 
 /* Keep the byline's score together, let the publisher yield space first. */
