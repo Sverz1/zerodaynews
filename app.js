@@ -745,8 +745,9 @@
   }
   function paper(it,a) {
     const name=geo?a.publisher:sources.get(it.source)?.name||it.source;
-    const filename=geo?DATA.outlets[a.feed]?.icon:SOURCE_ICONS.has(it.source)?it.source+({"hackthebox": ".webp", "exploitdb": ".ico", "offsec": ".ico"}[it.source]||'.png'):'';
-    const mark=filename?`<span class="pubmark" data-publisher="${esc(it.source)}"><img width="22" height="22" src="assets/sources/${esc(filename)}" alt=""></span>`:
+    const publisher=it.source==='helpnet_mobile'?'helpnet':it.source==='bleeping_mobile'?'bleeping_gnews':it.source;
+    const filename=geo?DATA.outlets[a.feed]?.icon:SOURCE_ICONS.has(publisher)?publisher+({"hackthebox": ".webp", "exploitdb": ".ico", "offsec": ".ico"}[publisher]||'.png'):'';
+    const mark=filename?`<span class="pubmark" data-publisher="${esc(publisher)}"><img width="22" height="22" src="assets/sources/${esc(filename)}" alt=""></span>`:
       `<span class="mono" aria-hidden="true">${esc(name.slice(0,2).toUpperCase())}</span>`;
     const credit=vijehArticle(it)?'Peter Vijeh · via '+name:name;
     const title=mark+'<span>'+esc(credit)+'</span>';
@@ -902,7 +903,7 @@
     const file=Object.hasOwn(companyMarks,v.id)?companyMarks[v.id]:'';
     if(!file)return '';
     const name=esc(v.name);
-    return `<span class="company" title="${name}"><img width="20" height="20" alt="${name}" src="assets/${esc(file)}"></span>`;
+    return `<span class="company" data-company="${esc(v.id)}" title="${name}"><img width="20" height="20" alt="${name}" src="assets/${esc(file)}"></span>`;
   }
   document.addEventListener('error',event=>{
     if(event.target.matches?.('.company > img'))event.target.parentElement.remove();
@@ -939,6 +940,15 @@
       <div class="cve-drawer" id="${id}" inert><div class="cve-extra">${rest.map(c=>codeRow(c,false,false,true)).join('')}</div></div>
     </div>`;
   }
+  function topicStrip(it) {
+    const active=selected('cat');
+    const buttons=it.values.cat.map(key=>{
+      const name=t(key);
+      return button('facet',icon(key),
+        `class="category-toggle" data-key="cat" data-value="${esc(key)}" ${on(active.includes(key))} ${label(text('Filtra per ','Filter by ')+name,name)}`);
+    }).join('');
+    return `<span class="topic-strip" role="group" aria-label="${esc(t('cat'))}">${buttons}</span>`;
+  }
   function article(it) {
     const a=geo?lead(it):null;
     const id=it.id;
@@ -973,9 +983,7 @@
           geo?(title(it)!==it.title?tip(it.title):''):tip(text('Apri l’originale','Open original'))):
           button('expand',esc(title(it)),'class="title-detail" '+controls+' '+tip(expandHint(expanded)))}</h2>
           ${geo?`<span class="category">${icon(it.cat)}${esc(t(it.cat))}</span>`:
-            button('facet',icon(it.cat)+esc(t(it.cat)),
-              `class="category category-toggle" data-key="cat" data-value="${esc(it.cat)}" ${on(selected('cat').includes(it.cat))}
-              aria-label="${esc(text('Filtra per: ','Filter by: ')+it.values.cat.map(c=>t(c)).join(', '))}"`)}</div>
+            topicStrip(it)}</div>
         ${sentence?`<p class="why" dir="auto">${!geo&&target?external(target,esc(sentence),'original'):esc(sentence)}</p>`:''}
         ${reading&&target?`<div class="story-disclosure">${disclosure}</div>`:''}
         ${geo||featured?'':urgent(it,true)}
@@ -2189,7 +2197,7 @@
       toggleFacet(key,value);
       if (!badge) return;
       const story=storyId?document.getElementById(storyId):null;
-      const same=story?.querySelector('.category-toggle');
+      const same=story && $$('.category-toggle',story).find(button=>button.dataset.value===value);
       const choice=$$('#aside .cats .choice').find(node=>node.dataset.value===value &&
         node.getClientRects().length);
       // The clicked story can disappear when its category is deselected.

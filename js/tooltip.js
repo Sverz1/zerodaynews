@@ -29,7 +29,7 @@
     const bottom = (toast?.getBoundingClientRect().top || viewport) - edge;
     // Keep adjacent rows of actions readable. Fall back to the trigger itself
     // when the group extends past both edges of a short viewport.
-    const actionGroup=owner.closest('.actions');
+    const actionGroup=owner.closest('.actions,.topic-strip');
     const group = actionGroup?.getBoundingClientRect() || box;
     if (anchored) {
       // These captions follow their own button, independent of optional siblings.
@@ -49,7 +49,7 @@
     const above = group.top - height - gap;
     const below = group.bottom + gap;
     const fitsBelow = below + height <= bottom;
-    let top = above;
+    let top = fitsBelow && tip.classList.contains('topic-peek') ? below : above;
     if (fitsBelow && (above < edge || box.top - group.top > group.bottom - box.bottom)) top = below;
     if (top < edge) top = box.top - height - gap;
     if (top < edge) top = box.bottom + gap;
@@ -63,6 +63,7 @@
     if (el===owner && !tip.hidden) return;
     hide();
     owner = el;
+    tip.classList.toggle('topic-peek',el.classList.contains('category-toggle'));
     function reveal() {
       if (el!==owner || !el.isConnected || (!keyboard && !el.matches(':hover'))) return hide();
       const label = el.getAttribute('aria-label');
@@ -87,9 +88,29 @@
       position();
     }
     if (keyboard) reveal();
-    else timer = setTimeout(reveal, el.matches('.story-action') ? 100 : 300);
+    else timer = setTimeout(reveal, el.matches('.story-action,.category-toggle') ? 100 : 300);
   }
 
+  // A tap changes the filter immediately. Show its name on the new trigger
+  // after the list redraw, without reserving any space in the row.
+  let touched;
+  document.addEventListener('pointerdown', e => {
+    touched=e.pointerType==='touch'||e.pointerType==='pen'?e.target.closest('.category-toggle'):null;
+  },true);
+  document.addEventListener('click', e => {
+    const old=touched;
+    touched=null;
+    if(!old || !old.contains(e.target))return;
+    const id=old.closest('.it')?.id, value=old.dataset.value;
+    requestAnimationFrame(()=>{
+      const row=document.getElementById(id);
+      const next=row && Array.from(row.querySelectorAll('.category-toggle')).find(n=>n.dataset.value===value);
+      if(next) {
+        show(next,true);
+        timer=setTimeout(hide,1600);
+      }
+    });
+  },true);
   document.addEventListener('pointerover', e => {
     if (e.pointerType === 'mouse' && !e.buttons) show(e.target.closest('[data-tip]'), false);
   });

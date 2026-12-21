@@ -51,9 +51,32 @@ async function check(browser,width,lang){
     ])),[[seen,!!seen],[newItems,!!newItems]]);
   };
   await amounts(0,80);
+  // The actual topic buttons, the sidebar and the filtered set stay in sync.
+  const first='#n-s0000000';
+  const topics=first+' .topic-strip';
+  assert.equal(await p.locator(topics+' button').count(),3);
+  assert.equal(await p.locator('#n-s0000004 .topic-strip button').count(),2);
+  const topic=key=>topics+' [data-value='+key+']';
+  await tap(topic('webapp'));
+  await tap(topic('ai'));
+  assert.equal(await p.locator('#list .it').count(),2);
+  assert.equal(await p.locator(topics+' [aria-pressed=true]').count(),2);
+  assert.equal(await p.locator('#aside .cats [aria-pressed=true]').count(),2);
+  await tap(topic('webapp'));
+  assert.equal(await p.locator('#list .it').count(),1);
+  await tap(topic('ai'));
+  await amounts(0,80);
+  const centered=()=>loc(first).evaluate(row=>{
+    const bar=getComputedStyle(row,'::after'),r=row.getBoundingClientRect();
+    const heart=row.querySelector('.edge-like svg').getBoundingClientRect();
+    const dx=r.right-parseFloat(bar.right)-parseFloat(bar.width)/2-heart.left-heart.width/2;
+    const dy=r.top+row.clientTop+parseFloat(bar.height)/2-heart.top-heart.height/2;
+    return Math.max(Math.abs(dx),Math.abs(dy))<.5;
+  });
   const badge='#list .reported-poc',detail='#list .title-detail',drawer='#list .ref-drawer';
   async function checkState(showRefs,showDetails){
     await p.waitForTimeout(350);
+    assert.ok(await centered());
     assert.equal(await p.locator('#list .it').first().locator('.toggle').count(),1);
     assert.doesNotMatch(await p.locator('#list').innerText(),/Read here|Leggi qui|example\.invalid|CVE-DEMO/);
     assert.equal(await loc(badge).getAttribute('aria-expanded'),String(showRefs));

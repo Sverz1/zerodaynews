@@ -1,5 +1,11 @@
 // Locally drawn sprite for 0dayNews.
 document.body.insertAdjacentHTML('afterbegin', `<svg width="0" height="0" aria-hidden="true" style="position:absolute">
+  <defs>
+    <!-- Derive the alpha silhouette of the local monochrome mark on white. -->
+    <filter id="mono-ink" color-interpolation-filters="sRGB">
+      <feColorMatrix type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  -.213 -.715 -.072 1 0"/>
+    </filter>
+  </defs>
   <symbol id="i-read-filled" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.25"/><path d="m7.5 12 3 3 6-6" fill="none" stroke="var(--read-cut,currentColor)" stroke-width="2"/></symbol>
   <symbol id="i-unread-filled" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3.3 6.5 8.7 6.7 8.7-6.7" fill="none" stroke="var(--read-cut,currentColor)" stroke-width="1.8"/></symbol>
   <symbol id="i-cve-mark" viewBox="0 0 128 38">

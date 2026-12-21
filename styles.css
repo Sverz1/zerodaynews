@@ -1705,26 +1705,30 @@ textarea { min-height:28dvh }
   #list > .day-divider::before, #list > .day-divider::after { border-top:2px solid CanvasText }
 }
 
-/* The marker stays in the margin. Its hit area is part of the article. */
+/* Both the line and the 44px button use the same article-relative centre.
+   Only the button intercepts input, including alongside an expanded story. */
+#list > .it { --rail-end:-40px }
 #list > .it > .edge-like {
-  position:absolute; inset-block:6px; inset-inline-end:-44px; inline-size:44px;
-  min-block-size:44px; padding:0 6px 0 0; z-index:1; color:var(--favorite);
-  background:none; border-radius:4px; outline-offset:-2px; gap:0;
+  position:absolute; inset-block-start:50%; inset-inline-end:calc(var(--rail-end) - 21px);
+  transform:translateY(-50%); inline-size:44px; block-size:44px; padding:0;
+  display:grid; place-items:center; z-index:1; color:var(--favorite);
+  background:none; border-radius:4px; outline-offset:-2px;
 }
-/* The first three tracks hold actions, heading and summary. The expanded
-   story and its independent related-story buttons start below that area. */
-#list > .it:has(> .story-clock):not(.history-story) > .edge-like {
-  grid-row:1 / 4; inset-block:0;
-}
-.edge-like > .ic { width:17px; height:17px; stroke-width:1.9 }
+.edge-like > .ic { width:18px; height:18px; stroke-width:1.9 }
 .edge-like[aria-pressed=true] > .ic { fill:currentColor }
 #list > .it:has(> .edge-like)::after {
-  inset-inline-end:-40px; background:color-mix(in srgb,var(--favorite) 84%,var(--bg));
+  inset-inline-end:var(--rail-end); background:color-mix(in srgb,var(--favorite) 84%,var(--bg));
+  mask-image:linear-gradient(to bottom,black calc(50% - 13px),transparent calc(50% - 12px),
+    transparent calc(50% + 12px),black calc(50% + 13px));
 }
 #list > .it:has(> .edge-like[aria-pressed=false])::after { opacity:0 }
 #list > .it:has(> .edge-like[aria-pressed=false]):is(:hover,:focus-within)::after { opacity:.58 }
 @media (max-width:1399px) {
-  #list > .it:has(> .edge-like)::after { inset-inline-end:-8px }
+  #list > .it { --rail-end:-8px }
+  #list > .it:is(.ordinary-story,.featured-reading) { padding-inline-end:32px }
+}
+@media (max-width:920px) {
+  #list > .it { --rail-end:6px }
 }
 @media (hover:none), (pointer:coarse) {
   #list > .it > .edge-like[aria-pressed=false] { color:var(--meta) }
@@ -1734,13 +1738,6 @@ textarea { min-height:28dvh }
   #list > .it:not(:hover,:focus-visible,:has(:focus-visible)) > .edge-like[aria-pressed=false] { opacity:0 }
 }
 @media (prefers-reduced-motion:no-preference) { .edge-like { transition:opacity .13s ease-out } }
-@media (max-width:1399px) {
-  #list > .it:is(.ordinary-story,.featured-reading) { padding-inline-end:32px }
-  #list > .it > .edge-like { inset-inline-end:-12px }
-}
-@media (max-width:650px) {
-  #list > .it:is(.ordinary-story,.featured-reading) .headline > .category { inset-inline-end:32px }
-}
 @media (forced-colors:active) {
   #list > .it.has-advisory::before, #list > .it:has(> .edge-like)::after { background:Highlight }
 }
@@ -1890,7 +1887,54 @@ textarea { min-height:28dvh }
   flex:none; margin-block-start:3px;
   vertical-align:middle; inline-size:20px; block-size:20px; margin-inline-end:7px; font-size:0;
 }
-.company img{width:20px;height:20px;flex:none;object-fit:contain;background:#fff;border-radius:4px}
+/* A soft alpha contour follows the mark rather than drawing a tile. */
+:root { --mark-edge:rgb(255 255 255 / .82); --topic-accent:#88dcff }
+:root[data-theme=light] { --mark-edge:rgb(33 22 21 / .74); --topic-accent:#005d91 }
+.company img { width:20px; height:20px; flex:none; object-fit:contain; background:transparent }
+.company img,.source .pubmark img {
+  filter:drop-shadow(0 0 .45px var(--mark-edge)) drop-shadow(0 0 .45px var(--mark-edge));
+}
+.company[data-company=apple] img {
+  transform:scale(1.5); pointer-events:none;
+  filter:url(#mono-ink) invert(var(--mark-invert,1)) drop-shadow(0 0 .4px var(--mark-edge));
+}
+:root[data-theme=light] { --mark-invert:0 }
+.topic-strip {
+  flex:0 0 auto; max-width:44%; display:flex; flex-wrap:wrap; justify-content:flex-end; align-items:center;
+  gap:0 2px; margin-block:-8px 0;
+}
+#list .topic-strip > .category-toggle {
+  position:relative; flex:none; width:36px; height:40px; padding:0; justify-content:center;
+  color:var(--meta); background:none; border:0; border-radius:4px;
+}
+#list .topic-strip > button > .ic { width:19px; height:19px; stroke-width:1.7 }
+#list .topic-strip > button:is(:hover,:focus-visible) { color:var(--ink) }
+#list .topic-strip > button[aria-pressed=true], #aside .cats .choice[aria-pressed=true] > .ic:first-child,
+#active-filters [data-key=cat] .active-filter-val > .ic {
+  color:var(--topic-accent); stroke-width:2;
+}
+#list .topic-strip > button[aria-pressed=true]::after {
+  content:""; position:absolute; bottom:4px; height:2px; width:10px; background:currentColor; border-radius:2px;
+}
+#list .topic-strip > .category-toggle:focus-visible { outline-offset:-2px }
+#tooltip.topic-peek { white-space:normal; overflow-wrap:anywhere; font-size:.8rem }
+@media (prefers-reduced-motion:no-preference) {
+  #tooltip.topic-peek:not([hidden]) { animation:topic-label .16s ease-out both }
+  @keyframes topic-label { from {opacity:0;transform:translateY(3px)} to {opacity:1;transform:none} }
+}
+@media (pointer:coarse),(max-width:980px) {
+  #list .topic-strip > .category-toggle { width:44px; height:44px }
+}
+@media (max-width:920px) {
+  #list > .it:is(.ordinary-story,.featured-reading) .headline:has(.topic-strip) {
+    display:flex; flex-direction:column; gap:0; align-items:stretch;
+  }
+  #list .topic-strip { max-width:100%; align-self:flex-end; margin:0 }
+  #list > .it:is(.ordinary-story,.featured-reading):has(.topic-strip) > .story-head > .ordinary-head-meta:empty {
+    min-block-size:0; padding:0;
+  }
+}
+
 #reader .it .byline .codes,#reader .it .cve-head{flex-wrap:wrap;align-items:center}
 #reader .it .byline .codes button.ref-trigger {
   min-block-size:44px; padding-inline:4px; color:var(--sev); background:transparent;
