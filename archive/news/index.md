@@ -1,13 +1,13 @@
 # 0dayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-21T12:01:19.070308Z
-- Notizie: 1330 · selezionate: 1303 · scartate: 27
+- Snapshot: 2026-12-21T12:29:20.215188Z
+- Notizie: 1338 · selezionate: 1311 · scartate: 27
 - Notizie con PoC: 73 · link PoC archiviati: 3452
 - PoC locali: 765
 
 ## Giorni
 
-- [2026-12-21](2026-12-21.md) — 40 notizie
+- [2026-12-21](2026-12-21.md) — 48 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
 - [2026-12-18](2026-12-18.md) — 121 notizie
@@ -65,29 +65,29 @@
 
 ## Categorie
 
-- **ai** — 301 notizie
+- **ai** — 305 notizie
 - **altro** — 24 notizie
 - **analisi** — 2 notizie
-- **breach** — 253 notizie
-- **cloud** — 138 notizie
-- **crypto** — 70 notizie
-- **difesa** — 250 notizie
+- **breach** — 256 notizie
+- **cloud** — 139 notizie
+- **crypto** — 72 notizie
+- **difesa** — 251 notizie
 - **identita** — 90 notizie
-- **malware** — 451 notizie
-- **mobile** — 50 notizie
+- **malware** — 453 notizie
+- **mobile** — 51 notizie
 - **network** — 127 notizie
 - **ot** — 46 notizie
-- **policy** — 101 notizie
+- **policy** — 102 notizie
 - **redteam** — 385 notizie
-- **ricerca** — 186 notizie
+- **ricerca** — 189 notizie
 - **supply** — 41 notizie
 - **threatintel** — 5 notizie
-- **vulnerabilita** — 605 notizie
-- **webapp** — 189 notizie
+- **vulnerabilita** — 606 notizie
+- **webapp** — 190 notizie
 
 ## Fonti
 
-- **agendadigitale** — 16 notizie
+- **agendadigitale** — 17 notizie
 - **amnesty** — 3 notizie
 - **bleeping_gnews** — 123 notizie
 - **bleeping_mobile** — 5 notizie
@@ -114,7 +114,7 @@
 - **jfrog** — 10 notizie
 - **kev** — 75 notizie
 - **krebsonsecurity** — 10 notizie
-- **malwarebytes** — 21 notizie
+- **malwarebytes** — 22 notizie
 - **metasploit** — 8 notizie
 - **metasploit_blog** — 3 notizie
 - **microsoft_security** — 12 notizie
@@ -126,10 +126,10 @@
 - **qualys** — 10 notizie
 - **rapid7** — 19 notizie
 - **record** — 7 notizie
-- **sansisc** — 6 notizie
+- **sansisc** — 7 notizie
 - **securelist** — 11 notizie
-- **securityaffairs** — 20 notizie
-- **securityweek_gnews** — 111 notizie
+- **securityaffairs** — 21 notizie
+- **securityweek_gnews** — 113 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 20 notizie
 - **sonatype** — 10 notizie
@@ -138,7 +138,7 @@
 - **tenable** — 10 notizie
 - **thecyberexpress** — 11 notizie
 - **theregister** — 43 notizie
-- **thn** — 48 notizie
+- **thn** — 50 notizie
 - **trailofbits** — 7 notizie
 - **unit42** — 15 notizie
 - **watchtowr** — 1 notizie
@@ -349,6 +349,7 @@
 | [2026-12-21](2026-12-21.md) | Selezionata | mobile | cybersecurity360 | iPhone a rischio su siti Lavazza e altri violati: la minaccia |
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | helpnet | Your compromised AI agent may look like a productive one |
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | helpnet | Your browser tabs can spy on each other through the GPU |
+| [2026-12-21](2026-12-21.md) | Selezionata | difesa | thn | Your Post-Quantum Migration Needs Five Deadlines |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | helpnet | Why fake a customer when you can hijack a real one? |
 | [2026-12-21](2026-12-21.md) | Selezionata | vulnerabilita | infosecuritymag | VulnCheck Flags Sharp Rise in Exploited Bugs, Exceeding CISA Figures |
 | [2026-12-21](2026-12-21.md) | Selezionata | altro | hackernews | Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll) |
@@ -357,17 +358,23 @@
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | helpnet | Signs of sensitive data keep turning up in workplace AI prompts |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | darkreading | Rik Turner on AI's double-edged impact on cybersecurity and 2027 risks |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | helpnet | RedAmon: Open-source AI penetration testing |
+| [2026-12-21](2026-12-21.md) | Selezionata | breach | malwarebytes | Quest Diagnostics reveals scale of breach as 2.45 million patients are notified |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | agendadigitale | Perché l’Aeronautica lancia l’allarme sugli attacchi con agenti AI |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | cybersecurity360 | Penetration testing con AI: automatizzare le operazioni, non il giudizio strategico |
+| [2026-12-21](2026-12-21.md) | Selezionata | ricerca | securityweek_gnews | OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | helpnet | Native Instruments discloses customer data breach caused by an unrevoked credential |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | hackernews | Multiple Bangladeshi banks suspend digital services to address cyberattack risks |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | agendadigitale | Multe del digitale, come funzionano gli incassi e la riassegnazione |
 | [2026-12-21](2026-12-21.md) | Selezionata | policy | agendadigitale | Minori online, l’EU KIDS Act cambia le regole del design: cosa prevede |
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | thecyberexpress | Microsoft’s Satya Nadella Asks If AI Is Breaking More Than It Builds |
+| [2026-12-21](2026-12-21.md) | Selezionata | policy | agendadigitale | L’AI decifra i ricordi: il nuovo problema privacy |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | helpnet | Konami data breach may have exposed up to 2.24 million accounts dating back to 2003 |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | securityweek_gnews | Konami Data Breach May Affect 2.2 Million Records |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | infosecuritymag | Japanese Gaming Giant Konami Reveals Theft of Over Eight Million Records |
+| [2026-12-21](2026-12-21.md) | Selezionata | cloud | securityaffairs | IoT and OT Systems: Europe’s Critical Infrastructure Faces Growing Cyber Threats |
+| [2026-12-21](2026-12-21.md) | Selezionata | mobile | thn | Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | infosecuritymag | ICO Warns of Record Year for Cyber-Related Data Breaches |
+| [2026-12-21](2026-12-21.md) | Selezionata | ricerca | sansisc | How One Script Turned Thousands of Honeypot Events Into Attack Observations [Guest Diary], (Mon, Dec 21st) |
 | [2026-12-21](2026-12-21.md) | Selezionata | altro | darkreading | Hollie Hennessy: OT has no air gap. Here's what leaders must fix |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | securityweek_gnews | Guitar Center Data Breach Hits Nearly 4.4 Million People |
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | hackread | Google Search Now Requires Sign-In To View Page 4 On Desktop, Even In Incognito |
@@ -382,6 +389,7 @@
 | [2026-12-21](2026-12-21.md) | Selezionata | policy | wired | Credit Card Skimmer Attacks on Ecommerce Are Back in a Big Way |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | agendadigitale | Conservazione dei documenti HR: il nodo dei dati particolari |
 | [2026-12-21](2026-12-21.md) | Selezionata | policy | securityweek_gnews | Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations |
+| [2026-12-21](2026-12-21.md) | Selezionata | breach | securityweek_gnews | British Tax Agency Data Breach Impacts 8.5 Million |
 | [2026-12-21](2026-12-21.md) | Selezionata | policy | hackernews | Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | agendadigitale | AI Act e deepfake non consensuali, perché il divieto europeo non basta |
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | malwarebytes | A week in security (December 14 - December 20) |
