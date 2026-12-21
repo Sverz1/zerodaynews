@@ -1,20 +1,20 @@
 # 0dayNews — guida di stile del lettore
 
-**Riferimento approvato dal proprietario — Sites, versione 52.** Questa guida descrive l’aspetto da conservare. Attendi il via esplicito del proprietario prima di modificare l’interfaccia. Il ramo locale e le versioni salvate successivamente possono differire dalla 52.
+**Riferimento approvato dal proprietario — lettore A con divisori verdi.** La versione 52 di Sites resta il riferimento per gli elementi grafici invariati. Attendi il via esplicito del proprietario prima di modificare l’interfaccia. Il ramo locale e le versioni salvate successivamente possono differire dal riferimento.
 
 Per un intervento autorizzato, confronta prima la vista interessata con queste regole. Lavora sul ramo di design e verifica in anteprima privata. Tieni separati grafica, comportamento e dati. Una richiesta grafica non autorizza merge, pubblicazioni o cambi a raccolta dati, segreti e integrazioni.
 
 ## Griglia e densità
 
-- Testata fissa durante lo scorrimento. Marchio a sinistra, ricerca allineata al feed, aggiornamento, lingua e tema a destra. Sotto la ricerca riserva 36 px ai filtri attivi per mantenere stabile il feed.
+- Testata fissa durante lo scorrimento. Marchio a sinistra, ricerca allineata al feed, lingua e tema a destra. Centra sotto la ricerca “Updated at …” o “Aggiornato alle …” con una piccola icona di aggiornamento. Usa l’ora locale della generazione effettiva dei dati. Il clic su testo o icona ricarica il feed senza aprire pannelli e mantiene filtri, preferiti, stato di lettura e impostazioni. Riserva 36 px ai filtri attivi solo quando presenti.
 - Da 1221 px, filtri a sinistra, lettura al centro e timeline a destra. Contenitore centrato fino a 1590 px. Riga di lettura fino a 704 px, con colonna dell’ora larga `clamp(52px, 4.12vw, 60px)` e testo nello spazio restante.
-- Fino a 1220 px, la timeline lascia posto al calendario. Fino a 920 px, ricerca su seconda riga e filtri in un pannello. Fino a 650 px, riserva 48 px all’ora, sposta la categoria in alto a destra e usa l’intera larghezza per metadati e dettagli.
+- Fino a 1220 px, il comando CVE in testata dà accesso alla cronologia. Fino a 920 px, ricerca su seconda riga e filtri in un pannello. Fino a 650 px, riserva 48 px all’ora, sposta la categoria in alto a destra e lascia spazio al preferito a destra anche quando i metadati passano su più righe.
 - Separa le notizie con un filetto da 1 px. Lascia 4 px sopra la barra, 3 px fra titolo e sintesi, 4 px prima dei metadati e 10 px in fondo, ridotti a 9 px su mobile. Riduci i vuoti prima di comprimere testo e aree cliccabili.
 
 ## Anatomia della notizia
 
-1. **Fascia superiore.** Riporta la data a sinistra una volta per gruppo, al cambio di giorno o nel passaggio dai bollettini al feed ordinario. Azioni a destra anche sulle righe senza data. Evita intestazioni vuote.
-2. **Lettura.** Titolo e sintesi hanno priorità. Allinea l’ora in basso a sinistra rispetto al titolo. Sotto l’ora, all’inizio della sintesi, centra la freccia da 13 px in un’area trasparente da 44 × 44 px. Tieni data e ora su righe distinte. Mostra la sintesi per intero. Il dettaglio aggiunge contesto senza ripeterla.
+1. **Giorno e azioni.** Centra la data estesa in verde fra due linee sottili simmetriche sfumate verso i bordi. Mostrala all’inizio e a ogni cambio di giorno, anche tra bollettini e notizie. Evita doppioni a parità di data, anche al cambio di pagina. Mantieni le azioni allineate a destra senza intestazioni vuote.
+2. **Lettura.** Ripeti a sinistra la data breve e sotto l’ora reale della notizia, sempre leggibili anche al passaggio. Allineale al titolo, in alto su mobile. Sotto l’ora, all’inizio della sintesi, centra la freccia da 13 px in un’area trasparente da 44 × 44 px. Mostra la sintesi per intero. Il dettaglio aggiunge contesto senza ripeterla.
 3. **Bollettino ufficiale.** Usa la griglia ordinaria anche per l’Advisory in evidenza. Un’unica barretta arancione da 2 px sulla sinistra collega al bollettino. La dicitura “Advisory” compare centrata al passaggio o al focus, verticale su desktop e orizzontale fino a 920 px. Evita banner aggiuntivi.
 4. **Metadati.** Allinea CVE, discussione e fonte. Mantieni fermi fonte e comandi durante l’espansione su desktop. Mostra la CVE di severità maggiore secondo i dati disponibili, poi `+N`. Espandi le altre in linea, a capo se necessario, senza popup, scorrimento laterale o spostamenti dei comandi. Su mobile la fonte può passare sotto. Conserva i riferimenti NIST/NVD. Non dedurre punteggi, esposizione o compromissione.
 
@@ -27,10 +27,11 @@ Usa lo stesso gruppo in tutte e tre le viste, per notizie ordinarie e bollettini
 | 1–2 | Red Prompt e Reproduce & Fix | Spada rossa e scudo con spada viola. Due segnaposto grafici inattivi, affiancati quando è presente una CVE o una PoC segnalata. |
 | 3 | La vicenda | Solo per notizie correlate. |
 | 4–5 | Correzione e Difesa | Chiave inglese per le CVE, con accento ambra al passaggio o al focus. Scudo blu per CVE o PoC segnalata, pieno solo a pannello aperto. |
-| 6–7 | Salva e Condividi | Cuore rosso pieno se salvato. L’icona di condivisione copia il link alla notizia. |
-| 8 | Stato di lettura | Spunta per “Segna letta”, busta per “Segna da leggere”. Aggiorna anche il nome accessibile. |
-| 9 | Fonte | Distingui articolo originale verificato, riferimento ufficiale e homepage della testata. In assenza di destinazione verificata lascia la voce inattiva. |
+| 6 | Condividi | Icona neutra. Al passaggio il blu scende dall’alto, all’uscita torna neutra. Mantieni la copia del link, il focus visibile e il colore senza animazione con movimento ridotto. |
+| 7 | Stato di lettura | Spunta verde per letta, busta gialla per da leggere. L’icona indica lo stato corrente. Testo e nome accessibile chiariscono l’azione inversa. |
+| 8 | Fonte | Indica destinazione e dominio al passaggio e al focus. Distingui articolo originale, riferimento ufficiale, scheda NVD, link della testata e sua homepage. Senza link verificabile mostra l’indicazione inattiva con icona distinta. |
 
+- **Preferito.** Un solo comando sul margine destro della notizia, separato dalla barra delle azioni. Su mouse appare al passaggio sulla riga o al focus. Su touch resta raggiungibile. Da salvato mostra sia il cuore rosso pieno sia la linea verticale rossa al suo fianco, visibili anche fuori hover e dopo la ricarica. Un secondo clic annulla il salvataggio senza spostare il testo.
 - **Segnaposto.** Usa due immagini semantiche con nome e dicitura “Solo anteprima”, ciascuna in 30 × 44 px, distanti 2 px. Escludile dalla tabulazione. Nessun link, gestore, chiamata o apertura del dettaglio al tocco.
 - **Desktop.** Icone SVG da 16 px con tratto 1,45. Comandi da almeno 44 × 44 px, distanti 4 px. Con puntatore preciso e barra larga almeno 28 rem, mostra le sole icone. Al passaggio o al focus, colloca l’etichetta nello spazio libero a sinistra o sopra la barra, senza coprire comandi o spostare il contenuto.
 - **Touch e spazi stretti.** Affianca testo e icona. Se la barra va a capo, allinea le righe a destra, conserva l’ordine e tieni uniti i due segnaposto.
@@ -38,7 +39,7 @@ Usa lo stesso gruppo in tutte e tre le viste, per notizie ordinarie e bollettini
 
 ## Tipografia e temi
 
-Inter 400 con interlinea 1,5. Titoli di peso 540, interlinea 1,35 e dimensione `clamp(1.125rem, 1.34vw, 1.25rem)`. Sintesi da 1 rem. Fino a 650 px usa rispettivamente 1,1 e 0,95 rem. Data da 0,9 rem, peso 550. Ora da 0,875 rem con cifre tabulari. IBM Plex Mono per le CVE.
+Inter 400 con interlinea 1,5. Titoli di peso 540, interlinea 1,35 e dimensione `clamp(1.125rem, 1.34vw, 1.25rem)`. Sintesi da 1 rem. Fino a 650 px usa rispettivamente 1,1 e 0,95 rem. Divisore da 1,04 rem, peso 600. Data breve da 0,75 rem e ora da 0,875 rem con cifre tabulari. IBM Plex Mono per le CVE. Barra laterale in carattere di sistema, voci da 14 px e conteggi da 12 px.
 
 | Ruolo | Scuro | Chiaro |
 | --- | --- | --- |
@@ -49,19 +50,19 @@ Inter 400 con interlinea 1,5. Titoli di peso 540, interlinea 1,35 e dimensione `
 
 ## Viste, filtri e cronologia approvati
 
-- **Advisory in cima** è la scelta iniziale in assenza di preferenze. Raggruppa i bollettini ufficiali senza duplicati, poi ordina il resto dal più recente. **Cronologico** ordina tutto per data e ora senza fissare notizie. **Solo advisory** mostra i bollettini. Rispetta la scelta esplicita nel link, poi quella ricordata. Icone da 14 px, altezza minima 44 px, linea blu da 2 px sotto l’intero comando attivo.
-- Separa Selezione e Preferiti dai filtri Lette, Non lette e Da non perdere. La categoria della notizia condivide filtro e stato con la barra laterale. **Azzera filtri** accanto a **Filtri** cancella ricerca e filtri conservando sezione e ordinamento. PoC ed Exploit restano disabilitati. Scartate mostra solo le notizie scartate.
-- La timeline usa l’altezza disponibile fino al fondo della finestra. **Più giorni** segue l’ultima tacca, avvicina le tacche e le assottiglia nella stessa barra. Usa solo giorni documentati. Mantieni l’archivio in sola lettura e lo scorrimento del feed libero fuori dalla timeline.
+- **Lingua.** Prima apertura in inglese anche con browser italiano. Rispetta il parametro esplicito di lingua e il cambio manuale italiano/inglese.
+- **Ordine.** In assenza di ordine esplicito, dal più recente senza pin anche con una vecchia preferenza Advisory. Mostra solo “Advisory in cima” e “Solo advisory”, inizialmente spenti e mutuamente esclusivi. Il primo raggruppa i bollettini ufficiali senza duplicati e ordina il resto per data, il secondo mostra solo i bollettini. Un secondo clic disattiva la scelta. Rispetta i link con ordine esplicito. Mantieni icone da 14 px e altezza minima di 44 px, testo neutro e stabile, accento celeste e tratto centrato da 10 × 2 px solo sotto l’icona attiva.
+- **Barra laterale.** Tre icone affiancate senza cornici per Selezione, Preferiti e Da non perdere. Indica la vista attiva con colore, piccolo tratto e nome sotto le icone. Niente selettore A/B. Sotto, Lette e Non lette si escludono a vicenda e sono deselezionabili. La categoria della notizia condivide filtro e stato con la barra laterale. Azzera filtri cancella ricerca e filtri conservando vista e ordinamento. Nella prova privata PoC ed Exploit restano segnaposto disabilitati. Scartate mostra solo le notizie scartate.
+- **Categorie e fonti.** Usa lo stesso comando centrato per espandere e richiudere le voci. Glifo “…” da 18 px e area da 44 × 44 px, stessi colori e spaziature. Aggiorna `aria-expanded` e l’etichetta localizzata con l’azione e il gruppo. Il caricamento di altre notizie resta indipendente.
+- **Cronologia CVE.** Usa l’altezza disponibile fino al fondo della finestra. Più giorni segue l’ultima tacca. Il conteggio apre e richiude i singoli codici nella barra laterale. Su mobile usa l’elenco compatto. Ogni codice porta direttamente alla notizia pertinente. Se occorre recuperare una scheda storica, mostra solo quella nel feed senza pannello Archivio o elenco dell’intera giornata. Mantieni lo storico in sola lettura, le date documentate e lo scorrimento libero del feed. Non inventare ore, punteggi o link mancanti.
 
 ## Verifica rapida dopo modifiche autorizzate
 
-- A 1440 e 1280 px controlla le tre viste, una notizia ordinaria, un Advisory e più CVE. Prova mouse e tastiera, etichette, dettaglio, cambio filtro e un giorno di archivio reale.
-- A 390 e 320 px prova il tocco, i ritorni a capo e la leggibilità di data e ora. Verifica entrambe le lingue e i due temi. Controlla che stati, testi e link corrispondano alle azioni e che i segnaposto restino inattivi.
+- A 1440 e 1280 px controlla i tre ordinamenti, una notizia ordinaria, un Advisory e più CVE. Prova mouse e tastiera, etichette delle fonti, salvataggio dopo la ricarica, dettaglio, cambio filtro e un giorno di archivio reale.
+- A 390 e 320 px prova il tocco, i ritorni a capo, il refresh, entrambi i comandi “…” e la leggibilità di data e ora. Verifica entrambe le lingue e i due temi. Controlla che stati, testi e link corrispondano alle azioni e che i segnaposto della prova privata restino inattivi.
 
 ## Proposte sospese — non implementare
 
-- Cronologico predefinito, poi Advisory prima e Solo advisory. Icone leggermente più grandi e selezione limitata alla sola icona.
-- Divisori giornalieri originali ispirati all’Osservatorio di Enkk.
 - Filtri più granulari con fonti raggruppate e conteggi. “Includi scartate” con barra grigia e “Solo scartate”.
 
 Le nuove regole di selezione e di classificazione Breaking non sono approvate. Conserva quelle esistenti.

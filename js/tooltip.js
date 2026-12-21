@@ -47,7 +47,9 @@
           tip.style.setProperty('--peek-anchor','50%');
           return;
         }
-        if (top<edge) top=group.bottom+1;
+        const header=document.querySelector('.top');
+        const headerEnd=header && getComputedStyle(header).position==='sticky' ? header.getBoundingClientRect().bottom : edge;
+        if(top<headerEnd)top=group.bottom+1;
         if (top<edge || top+captionHeight>bottom || maxRight-minLeft<44) return hide();
       } else if (top<Math.max(edge,laneTop) || maxRight-minLeft<44 || top+captionHeight>bottom) return hide();
       tip.style.maxWidth=Math.min(336,Math.floor(maxRight-minLeft))+'px';
@@ -72,11 +74,12 @@
   }
 
   function show(el, keyboard) {
-    if (!el || (el === owner && !tip.hidden)) return;
+    if (!el) { hide(); return; }
+    if (el===owner && !tip.hidden) return;
     hide();
     owner = el;
     function reveal() {
-      if (!el.isConnected) return hide();
+      if (el!==owner || !el.isConnected || (!keyboard && !el.matches(':hover'))) return hide();
       const label = el.getAttribute('aria-label');
       const actionLabel = el.querySelector('.action-label');
       const compact = actionLabel && getComputedStyle(el).getPropertyValue('--story-action-compact').trim()==='1';
@@ -85,7 +88,7 @@
       tip.style.maxWidth='';
       if (compact) {
         el.classList.add('action-peek-owner');
-        tip.textContent=actionLabel.textContent;
+        tip.textContent=el.classList.contains('story-source') ? el.dataset.tip : actionLabel.textContent;
         tip.setAttribute('aria-hidden','true');
       } else {
         tip.textContent=el.dataset.tip||label;
@@ -121,7 +124,10 @@
   }, true);
   document.addEventListener('pointerdown', hide, true);
   document.addEventListener('click', hide, true);
-  document.addEventListener('scroll', position, true);
+  document.addEventListener('scroll', () => {
+    if (owner && !owner.matches(':hover,:focus-visible')) hide();
+    else position();
+  }, true);
   document.addEventListener('input', hide);
   window.addEventListener('resize', position);
   window.addEventListener('popstate', hide);

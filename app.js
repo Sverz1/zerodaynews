@@ -403,7 +403,7 @@
     if (k==='fonte') {
       const primary=v=>(counts.get(v)||0)>=5 || chosen.includes(v);
       const others=rows.filter(v=>!primary(v));
-      content=renderRows(rows.filter(primary))+(others.length?`<div id="source-other" hidden inert>${renderRows(others)}</div>`+button('moreSources','…',label(text('Mostra tutte le fonti','Show all sources'))+' aria-controls="source-other" aria-expanded="false"'):'');
+      content=renderRows(rows.filter(primary))+(others.length?`<div id="source-other" hidden inert>${renderRows(others)}</div>`+moreChoices('moreSources'):'');
     } else content=renderRows(rows);
     if (k==='fonte') return `<section class="source-facet"><div class="source-facet-row">
       <label class="source-search">${icon('cerca')}<input type="search" data-search="fonte" placeholder="${text('Cerca…','Search…')}" aria-label="${text('Cerca fonti','Search sources')}" aria-controls="source-choices" autocomplete="off"></label>
@@ -415,7 +415,7 @@
       ${button('catTools',icon('filtri'),label(t('filters'))+` aria-expanded="${!!chosen.length}"`)}</div>
       <div id="catTools" ${chosen.length?'':'hidden'}>${tools}</div>`:
       `<div class="cap stable-category-tools"><span tabindex="-1">${t(k)}</span>${chosen.length?clear:''}</div>`}${content}
-      ${button('all','…',label(showAll?text('Mostra meno categorie','Show fewer categories'):text('Mostra tutte le categorie','Show all categories'))+` aria-expanded="${showAll}"`)}</section>`;
+      ${moreChoices('all',showAll)}</section>`;
     if (inlineClear) return `<div class="genre-facet"><details data-group="${k}"><summary><span class="facet-glyph">${icon(filterGlyphs[k])}</span>${t(k)} ${chosen.length?'· '+chosen.length:''} ${icon('down')}</summary>
       ${content}${k==='periodo'?periodCalendar():''}</details>${chosen.length?clear:''}</div>`;
     return `<details data-group="${k}"><summary>${t(k)} ${chosen.length?'· '+chosen.length:''} ${icon('down')}</summary>
@@ -436,6 +436,24 @@
   const viewName=k=>k==='hot'?text('Da non perdere','Must read'):k==='preferiti'?text('Preferiti','Favorites'):t(k);
   const activeFilterKeys=()=>['exploit','scartate','poc','breaking','read','unread',...groups].filter(k=>params.has(k));
   const canClearFilters=()=>activeFilterKeys().length>0 || !!wanted('q')?.trim();
+  function setDisclosureName(button,open) {
+    const categories=button.dataset.do==='all';
+    const name=categories
+      ? (open?text('Mostra meno categorie','Show fewer categories'):text('Mostra tutte le categorie','Show all categories'))
+      : (open?text('Mostra meno fonti','Show fewer sources'):text('Mostra tutte le fonti','Show all sources'));
+    button.setAttribute('aria-label',name);
+    button.setAttribute('aria-expanded',String(open));
+  }
+  function moreChoices(action,open=false) {
+    const el=document.createElement('button');
+    el.type='button';
+    el.className='facet-more';
+    el.dataset.do=action;
+    if(action==='moreSources')el.setAttribute('aria-controls','source-other');
+    setDisclosureName(el,open);
+    el.innerHTML='<span aria-hidden="true">…</span>';
+    return el.outerHTML;
+  }
   function sidebar() {
     const a=$('#aside'), sc=$('.scroll',a);
     const y=sc?.scrollTop||0;
@@ -535,8 +553,7 @@
     const more=$('[data-do="moreSources"]',container);
     more.hidden=!!term;
     showSourceTail(other,more,!!term || expanded,animate);
-    more.setAttribute('aria-expanded',expanded);
-    more.setAttribute('aria-label',expanded?text('Mostra meno fonti','Show fewer sources'):text('Mostra tutte le fonti','Show all sources'));
+    setDisclosureName(more,expanded);
   }
   function baselineOriginalArticle(it,a) {
     // The verified editorial article is separate from the vendor reference in it.url.
@@ -878,16 +895,37 @@
       `class="story-action${featured?' featured-prompt-action':''}" aria-expanded="false" aria-controls="prompt-${esc(it.id)}" `+
       tip(text(...def.hint)));
   }
+  // The publisher credit does not make a linked bulletin the original article.
+  function sourceAction(it,original) {
+    function destination(url,name) {
+      const host=new URL(url).hostname.replace(/^www\./,'');
+      const hint=name+' · '+host;
+      return external(url,storyActionLabel('link',name),'story-source story-action',label(hint,hint));
+    }
+    if(original)return destination(original,text('Articolo originale','Original article'));
+    const raw=safeUrl(it.url);
+    if(raw && !Object.hasOwn(editorialLinkReviews,it.id)) {
+      const official=defensiveVendorLink(raw);
+      if(official)return destination(official,text('Rif. ufficiale','Official reference'));
+      const exactNvd=(it.cve||[]).some(code=>/^CVE-\d{4}-\d{4,}$/.test(code) &&
+        raw==='https://nvd.nist.gov/vuln/detail/'+code && raw===safeUrl(DATA.cves?.[code]?.url));
+      if(exactNvd)return destination(raw,text('Scheda NVD','NVD record'));
+      const url=new URL(raw);
+      const site=sources.get(it.source)?.site?.toLowerCase().replace(/^www\./,'');
+      if(site && url.protocol==='https:' && !url.port && url.hostname.replace(/^www\./,'')===site &&
+         url.pathname.length>1 && !url.search && !url.hash)
+        return destination(raw,text('Link della testata','Publisher link'));
+    }
+    const unavailable=text('Nessun link verificato','No verified link');
+    return `<span class="story-source story-action no-source" role="link" aria-disabled="true" tabindex="0" ${label(unavailable,unavailable)}>
+      <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4l16 16M10 7l2-2a5 5 0 0 1 7 7l-1 1M14 17l-2 2a5 5 0 0 1-7-7l1-1"/></svg>
+      <span class="action-label">${unavailable}</span></span>`;
+  }
   function storyActions(it,original) {
     const featured=!geo && it===leadAdvisory;
     const st=stories.get(it.story);
     const showPrompts=it.cve?.length||it.poc?.available;
     const isRead=read.has(it.id);
-    const reference=geo||original?'':defensiveVendorLink(it.url);
-    const source=reference||original;
-    const sourceName=reference?text('Rif. ufficiale','Official reference'):t('source');
-    const sourceHint=reference?text('Apri il riferimento ufficiale','Open the official reference'):
-      text('Apri l’articolo originale','Open the original article');
     return `<div class="story-tools">
       <div class="actions" role="group" aria-label="${text('Azioni della notizia','Story actions')}">
         ${storyPreviews(it)}
@@ -896,8 +934,7 @@
         ${showPrompts?promptAction(it,'defense'):''}
         ${button('share',`<span class="share-mark">${icon('share-nodes')}${icon('share-nodes')}</span><span class="action-label">${esc(t('share'))}</span>`,'class="story-action" '+tip(text('Copia link alla notizia','Copy story link')))}
         ${button('read',readLabel(isRead),'class="story-action" '+label(readHint(isRead),readHint(isRead)))}
-        ${source?external(source,storyActionLabel('link',sourceName),'story-source story-action'+(reference?' story-reference':''),
-          label(sourceName+' · '+sourceHint,sourceHint)):`<span class="story-source story-action">${storyActionLabel('link',t('source'))}</span>`}
+        ${sourceAction(it,original)}
       </div>
       </div>`;
   }
