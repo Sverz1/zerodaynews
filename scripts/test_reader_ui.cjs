@@ -73,7 +73,14 @@ async function test(browser,width,lang){
   assert.equal(await visible(),small);
   for(const size of [large,small]){
    await click(selector);
-   for(const ms of [75,230]){await page.waitForTimeout(ms);assert.deepEqual(await point(),start)}
+   for(const ms of [85,240]){
+    await page.waitForTimeout(ms);
+    const current=await point();
+    assert.equal(current[2],start[2]);
+    assert.ok(current[3],JSON.stringify({width,selector,current,start}));
+   }
+   if(size===small)assert.deepEqual(await point(),start);
+   else assert.ok((await point())[1]>=start[1]);
    assert.equal(await visible(),size);
   }
  }
@@ -96,10 +103,10 @@ async function test(browser,width,lang){
   await stable('.sidebar-clear');await stable(favorite);
   assert.equal(await page.locator('#list .empty').count(),1);
   await stable(selection);
-  await click(all);
+  await click(all);await page.waitForTimeout(330);
   assert.equal(await page.locator('.cats .choice:visible').count(),11);
   for(const c of ['identita','mobile','altro','ot','altro','policy'])await stable(category(c));
-  await click(all);assert.equal(await page.locator('.cats .choice:visible').count(),6);
+  await click(all);await page.waitForTimeout(330);assert.equal(await page.locator('.cats .choice:visible').count(),6);
   await stable('.cats [data-do=clear]');
   if(touch)await click('#aside [data-do=apply]');
   await stable('[data-order-mode=featured]');await stable('[data-order-mode=featured]');

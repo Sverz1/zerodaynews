@@ -429,11 +429,9 @@
         <span class="num">${count}</span>${cat?`<span class="choice-status" aria-hidden="true">${active?icon('check'):''}</span>`:active?icon('check'):''}`,
         `class="choice" data-key="${k}" data-value="${esc(v)}" ${on(active)}`);
     }).join('');
-    // Keep the disclosure at the boundary. Appending rows above it moves the
-    // target out from under the pointer and out of a scrolled drawer.
     const extra=(list,action,id,open)=>list.length?`<div class="facet-tail">
-      <div class="facet-disclosure">${moreChoices(action,open)}</div>
-      <div id="${id}" ${open?'':'hidden inert'}>${renderRows(list)}</div></div>`:'';
+      <div id="${id}" ${open?'':'hidden inert'}>${renderRows(list)}</div>
+      <div class="facet-disclosure">${moreChoices(action,open)}</div></div>`:'';
     let content;
     if (k==='fonte') {
       const primary=v=>(totals.get(v)||0)>=compactSourceMinimum;
@@ -560,22 +558,38 @@
     choices.hidden=!open;
     $('[data-do="sourceChoices"]').setAttribute('aria-expanded',open);
   }
-  function showSourceTail(other, visible, animate) {
-    const from=other.getBoundingClientRect().height;
-    // Search, redraws and interrupted toggles must supersede any old animation.
+  // The button follows the last row. Record its position relative to the
+  // sidebar, so a close can return there even after a filter redraw.
+  const facetOrigins=new Map();
+  function showFacetTail(other, visible, animate) {
+    const sc=other.closest('.scroll'), btn=other.nextElementSibling.querySelector('button');
+    const from=other.getBoundingClientRect().height, start=sc.scrollTop;
+    const pos=btn.getBoundingClientRect().top-sc.getBoundingClientRect().top;
+    const origin=facetOrigins.get(other.id) ?? pos;
+    if(animate && visible && !other.dataset.moving)facetOrigins.set(other.id,pos);
     other.getAnimations().forEach(a=>{ a.onfinish=null; a.cancel(); });
     other.inert=!visible;
+    other.hidden=false;
+    const to=visible?other.scrollHeight:0;
+    const end=visible?start+Math.max(0,pos+to-from+btn.offsetHeight+6-sc.clientHeight):
+      start+pos-from-origin;
     const finish=()=>{
       other.hidden=!visible;
       delete other.dataset.moving;
+      if(animate)sc.scrollTop=end;
+      if(animate && !visible)facetOrigins.delete(other.id);
     };
-    if (!animate || reduced.matches || !other.animate) { finish(); return; }
+    if (!animate || reduced.matches || !other.animate || Math.abs(to-from)<1) { finish(); return; }
     other.dataset.moving='';
-    other.hidden=false;
-    const to=visible?other.scrollHeight:0;
-    if (Math.abs(to-from)<1) { finish(); return; }
     const a=other.animate([{height:from+'px'},{height:to+'px'}],
-      {duration:220,easing:'cubic-bezier(.25,.65,.3,1)',fill:'both'});
+      {duration:255,easing:'cubic-bezier(.25,.65,.3,1)',fill:'both'});
+    function follow(){
+      if(!other.isConnected || a.playState!=='running')return;
+      const progress=a.effect.getComputedTiming().progress ?? 0;
+      sc.scrollTop=start+(end-start)*progress;
+      requestAnimationFrame(follow);
+    }
+    requestAnimationFrame(follow);
     a.onfinish=()=>{ finish(); a.cancel(); };
   }
   function filterChoices(input, animate=false) {
@@ -590,7 +604,7 @@
     const expanded=other.dataset.expanded==='true';
     const more=$('[data-do="moreSources"]',container);
     more.hidden=!!term;
-    showSourceTail(other,!!term || expanded,animate);
+    showFacetTail(other,!!term || expanded,animate);
     setDisclosureName(more,expanded);
     const folded=$$('.choice[aria-pressed=true]',other).map(row=>filterLabel('fonte',row.dataset.value));
     if(!expanded && folded.length) {
@@ -2169,7 +2183,7 @@
     all({btn}) {
       showAll=!showAll;
       const other=$('#category-other');
-      other.hidden=other.inert=!showAll;
+      showFacetTail(other,showAll,true);
       setDisclosureName(btn,showAll);
     },
     sort() { sourceSort=sourceSort==='count'?'name':'count'; sidebar(); },
