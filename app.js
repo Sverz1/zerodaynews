@@ -531,7 +531,6 @@
         <span class="sr" id="timeline-status" role="status" aria-atomic="true"></span>
       </nav>
     </div>
-    ${geo?'':breakingHelp()}
     <dialog id="panel" aria-labelledby="heading"></dialog><div id="toast" role="status"></div>`;
     rowObserver.disconnect();
     rowObserver.observe($('#list'),{subtree:true,childList:true,attributeFilter:['class','aria-expanded','aria-pressed','inert','hidden']});
@@ -539,9 +538,6 @@
     timeline?.destroy();
     timeline=createTimeline($('#timeline'), {geo,text,summary,category:t,shortDate:d=>day(d,true),escape:esc,score,
       jump:jumpFromTimeline,loadArchive:loadArchiveMonth,historyStory:showHistoryStory});
-    $('#breaking-help')?.addEventListener('click',e=>{
-      if(e.target===e.currentTarget)e.currentTarget.close();
-    });
     $('#panel').addEventListener('close',returnAside);
     $('#panel').addEventListener('click',e=>{ if(e.target===$('#panel')) closePanel(); });
     $('.brand').onclick=e=>{
@@ -661,22 +657,29 @@
   }
   const breakingHelpTitle=()=>text('Come funziona Breaking','How Breaking is selected');
   function breakingHelp() {
-    // Editorial policy thresholds are not part of the reader payload.
-    // Keep this explanation in sync with selection.breaking in config/editorial_policy.json.
+    // Maxima from selection.breaking and scoring in config/editorial_policy.json.
     const limit=10, hours=96, score=80;
-    return `<dialog id="breaking-help" aria-labelledby="breaking-heading" aria-describedby="breaking-copy">
-      <div class="panel-body"><div class="panel-title">
+    const weights=[
+      [text('Gravità','Severity'),22],
+      [text('Segnali di sfruttamento','Exploitation signals'),14],
+      [text('Prove tecniche e rimedi','Evidence and fixes'),21],
+      [text('Autorevolezza della fonte','Source credibility'),12],
+      [text('Attualità','Recency'),10],
+      [text('Pertinenza e qualità (IA)','Relevance and quality (AI)'),21]
+    ];
+    return `<button type="button" class="breaking-info" aria-expanded="false" aria-controls="breaking-help"
+      aria-label="${breakingHelpTitle()}" aria-describedby="breaking-copy">${icon('info')}</button>
+      <section id="breaking-help" popover="manual" hidden role="note" aria-labelledby="breaking-heading">
         <h2 id="breaking-heading">${breakingHelpTitle()}</h2>
-        <form method="dialog"><button type="submit" autofocus aria-label="${esc(t('close'))}">${icon('chiudi')}</button></form>
-      </div>
-      <div class="content" id="breaking-copy">
-        <p>${text(`La selezione automatica mostra fino a <b>${limit} notizie</b> delle ultime <b>${hours} ore</b>, in ordine di punteggio. La soglia è <b>${score}/100</b>.`,
-          `The automatic selection ranks up to <b>${limit} stories</b> from the last <b>${hours} hours</b> by score. The minimum score is <b>${score}/100</b>.`)}</p>
-        <p>${text('La notizia deve riguardare un problema di gravità critica o uno sfruttamento segnalato, anche nel catalogo KEV. Occorre anche un riscontro come un advisory, una patch o una PoC.',
-          'A critical issue or reported exploitation, including a KEV listing, must be backed by an advisory, a patch or a PoC.')}</p>
-        <p>${text('Contano autorevolezza della fonte, gravità, evidenze e attualità. Quando disponibile, l’IA valuta anche pertinenza e qualità.',
-          'The score weighs source credibility, severity, evidence and recency. When available, AI also rates relevance and quality.')}</p>
-      </div></div></dialog>`;
+        <div id="breaking-copy">
+          <p>${text(`Fino a <b>${limit} notizie</b> delle ultime <b>${hours} ore</b>, ordinate per punteggio. Servono almeno <b>${score}/100</b>.`,
+            `Up to <b>${limit} stories</b> from the last <b>${hours} hours</b>, ranked by score. The minimum is <b>${score}/100</b>.`)}</p>
+          <p>${text('Serve una vulnerabilità critica o uno sfruttamento segnalato, anche nel catalogo KEV, con un riscontro come un advisory, una patch o una PoC.',
+            'A critical vulnerability or reported exploitation, including a KEV listing, needs supporting evidence such as an advisory, a patch or a PoC.')}</p>
+          <h3>${text('Punti massimi per criterio','Maximum points per criterion')}</h3>
+          <dl>${weights.map(([name,value])=>`<dt>${name}</dt><dd>${value}</dd>`).join('')}</dl>
+        </div>
+      </section>`;
   }
   function flag(k) {
     const hint=k==='poc'?text('Segnalazione di PoC pubblica','Public PoC reported'):
@@ -779,8 +782,7 @@
         <span class="sr" id="active-filter-status" role="status" aria-atomic="true"></span>
         ${button('clearAll',icon('broom')+`<span>${text('Azzera filtri','Clear filters')}</span>`,'class="sidebar-clear" '+(canClearFilters()?'':'hidden'))}
       </div><div class="quick-options">${flag('poc')+flag('exploit')+flag('scartate')+flag('cve')}
-        <div class="breaking-pair">${flag('breaking')}${button('breakingHelp',icon('info'),
-          `class="breaking-info" aria-haspopup="dialog" aria-controls="breaking-help" aria-label="${breakingHelpTitle()}"`)}</div>
+        <div class="breaking-pair">${flag('breaking')}${breakingHelp()}</div>
         ${flag('advisory')}</div></section>
       ${groups.map(k=>facet(k,snapshot)).join('')}
       </div><div class="bottom">${button('settings',t('settings'))}
@@ -2713,7 +2715,6 @@
       panel(text('Cronologia CVE','CVE timeline'),'<div class="compact-days"></div>');
       timeline.compact($('.compact-days'));
     },
-    breakingHelp() { $('#breaking-help').showModal(); },
     filters() { panel(t('filters')); $('#panel .content').append($('#aside')); },
     periodCalendar({btn}) { togglePeriodCalendar(btn); },
     periodMove({btn,value}) {
@@ -3010,7 +3011,7 @@
     render();
   });
   document.addEventListener('keydown',e=>{
-    if ($('#panel').open || $('#breaking-help')?.open) return;
+    if ($('#panel').open) return;
     if (e.key==='/' && !e.metaKey && !e.ctrlKey && !e.altKey && !e.target.closest('input,textarea,select')) {
       e.preventDefault();$('#q').focus();
     }
