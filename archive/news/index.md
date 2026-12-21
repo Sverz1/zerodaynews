@@ -1,13 +1,13 @@
 # 0dayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-21T11:31:05.455798Z
-- Notizie: 1328 · selezionate: 1301 · scartate: 27
+- Snapshot: 2026-12-21T11:40:45.121380Z
+- Notizie: 1329 · selezionate: 1302 · scartate: 27
 - Notizie con PoC: 73 · link PoC archiviati: 3452
 - PoC locali: 765
 
 ## Giorni
 
-- [2026-12-21](2026-12-21.md) — 38 notizie
+- [2026-12-21](2026-12-21.md) — 39 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
 - [2026-12-18](2026-12-18.md) — 121 notizie
@@ -65,14 +65,14 @@
 
 ## Categorie
 
-- **ai** — 300 notizie
-- **altro** — 23 notizie
+- **ai** — 301 notizie
+- **altro** — 24 notizie
 - **analisi** — 2 notizie
 - **breach** — 253 notizie
 - **cloud** — 138 notizie
 - **crypto** — 70 notizie
-- **difesa** — 249 notizie
-- **identita** — 89 notizie
+- **difesa** — 250 notizie
+- **identita** — 90 notizie
 - **malware** — 450 notizie
 - **mobile** — 50 notizie
 - **network** — 127 notizie
@@ -100,7 +100,7 @@
 - **crowdstrike** — 10 notizie
 - **cyberscoop** — 8 notizie
 - **cybersecurity360** — 13 notizie
-- **darkreading** — 50 notizie
+- **darkreading** — 51 notizie
 - **exploitdb** — 12 notizie
 - **fulldisclosure** — 15 notizie
 - **githubsecurity** — 3 notizie
@@ -368,6 +368,7 @@
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | securityweek_gnews | Konami Data Breach May Affect 2.2 Million Records |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | infosecuritymag | Japanese Gaming Giant Konami Reveals Theft of Over Eight Million Records |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | infosecuritymag | ICO Warns of Record Year for Cyber-Related Data Breaches |
+| [2026-12-21](2026-12-21.md) | Selezionata | altro | darkreading | Hollie Hennessy: OT has no air gap. Here's what leaders must fix |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | securityweek_gnews | Guitar Center Data Breach Hits Nearly 4.4 Million People |
 | [2026-12-21](2026-12-21.md) | Selezionata | cloud | helpnet | GitHub AI Scan now flags weak cryptography by default |
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | securityaffairs | Fake Christmas invitations used to install remote control software ScreenConnect |
