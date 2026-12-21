@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-21T16:50:52.081675Z
-- Notizie: 1417 · selezionate: 1389 · scartate: 28
+- Snapshot: 2026-12-21T17:01:52.394462Z
+- Notizie: 1419 · selezionate: 1391 · scartate: 28
 - Notizie con PoC: 74 · link PoC archiviati: 3522
 - PoC locali: 835
 
 ## Giorni
 
-- [2026-12-21](2026-12-21.md) — 82 notizie
+- [2026-12-21](2026-12-21.md) — 83 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
 - [2026-12-18](2026-12-18.md) — 123 notizie
@@ -59,14 +59,14 @@
 - [2026-10-25](2026-10-25.md) — 2 notizie
 - [2026-10-23](2026-10-23.md) — 4 notizie
 - [2026-10-22](2026-10-22.md) — 14 notizie
-- [2026-10-21](2026-10-21.md) — 23 notizie
+- [2026-10-21](2026-10-21.md) — 24 notizie
 - [2026-10-20](2026-10-20.md) — 8 notizie
 - [2026-10-19](2026-10-19.md) — 9 notizie
 
 ## Categorie
 
 - **ai** — 326 notizie
-- **altro** — 27 notizie
+- **altro** — 28 notizie
 - **analisi** — 2 notizie
 - **breach** — 267 notizie
 - **cloud** — 144 notizie
@@ -78,12 +78,12 @@
 - **network** — 130 notizie
 - **ot** — 46 notizie
 - **policy** — 108 notizie
-- **redteam** — 393 notizie
+- **redteam** — 394 notizie
 - **ricerca** — 198 notizie
 - **supply** — 45 notizie
 - **threatintel** — 5 notizie
-- **vulnerabilita** — 620 notizie
-- **webapp** — 194 notizie
+- **vulnerabilita** — 621 notizie
+- **webapp** — 195 notizie
 
 ## Fonti
 
@@ -101,10 +101,10 @@
 - **cyberscoop** — 9 notizie
 - **cybersecurity360** — 16 notizie
 - **darkreading** — 53 notizie
-- **exploitdb** — 12 notizie
+- **exploitdb** — 13 notizie
 - **fulldisclosure** — 15 notizie
 - **githubsecurity** — 3 notizie
-- **hackernews** — 19 notizie
+- **hackernews** — 20 notizie
 - **hackread** — 17 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 22 notizie
@@ -410,6 +410,7 @@
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | thn | FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist |
 | [2026-12-21](2026-12-21.md) | Selezionata | vulnerabilita | infosecuritymag | Eurostar Warns Travelers of Scams After Supplier App Incident |
 | [2026-12-21](2026-12-21.md) | Selezionata | policy | bleeping_gnews | European railway operator Eurostar discloses data breach |
+| [2026-12-21](2026-12-21.md) | Selezionata | altro | hackernews | Darktable 5.8.0 Released |
 | [2026-12-21](2026-12-21.md) | Selezionata | mobile | securityaffairs | DarkSword iPhone Exploit Kit Hid on Lavazza’s Websites. Volvo May Be Next |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | agendadigitale | Cybersecurity, quando il legittimo interesse giustifica i controlli sui dati |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | helpnet | Cyberattacks hit two Polish energy firms, causing service disruptions and possible data theft |
@@ -1729,6 +1730,7 @@
 | [2026-10-21](2026-10-21.md) | Selezionata | vulnerabilita | exploitdb | [webapps] pizzafy-1.0 - SQL Injection (SQLi) |
 | [2026-10-21](2026-10-21.md) | Selezionata | vulnerabilita | exploitdb | [webapps] Open eClass 3.15 - Remote Code Execution (RCE) |
 | [2026-10-21](2026-10-21.md) | Selezionata | identita | exploitdb | [webapps] Keycloak 26.7.2 - Unauthenticated Account Takeover |
+| [2026-10-21](2026-10-21.md) | Selezionata | vulnerabilita | exploitdb | [webapps] GUnet Open eClass 3.15 - Remote Code Execution (RCE) |
 | [2026-10-21](2026-10-21.md) | Selezionata | vulnerabilita | exploitdb | [webapps] Automotive Shop Management System 1.0 - SQL Injection (SQLi) |
 | [2026-10-21](2026-10-21.md) | Selezionata | vulnerabilita | exploitdb | [remote] Synametrics Syncrify 6.2 - Command Execution |
 | [2026-10-21](2026-10-21.md) | Selezionata | vulnerabilita | exploitdb | [remote] South River Technologies Titan MFT Server 26.0.0 - Code Execution |
