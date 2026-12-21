@@ -1,13 +1,13 @@
 # 0dayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-21T07:01:41.335497Z
-- Notizie: 1297 · selezionate: 1271 · scartate: 26
+- Snapshot: 2026-12-21T07:29:09.060511Z
+- Notizie: 1298 · selezionate: 1272 · scartate: 26
 - Notizie con PoC: 73 · link PoC archiviati: 3416
 - PoC locali: 761
 
 ## Giorni
 
-- [2026-12-21](2026-12-21.md) — 7 notizie
+- [2026-12-21](2026-12-21.md) — 8 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
 - [2026-12-18](2026-12-18.md) — 121 notizie
@@ -65,15 +65,15 @@
 
 ## Categorie
 
-- **ai** — 292 notizie
+- **ai** — 293 notizie
 - **altro** — 22 notizie
 - **analisi** — 2 notizie
-- **breach** — 244 notizie
+- **breach** — 245 notizie
 - **cloud** — 138 notizie
 - **crypto** — 68 notizie
-- **difesa** — 235 notizie
-- **identita** — 87 notizie
-- **malware** — 443 notizie
+- **difesa** — 236 notizie
+- **identita** — 88 notizie
+- **malware** — 444 notizie
 - **mobile** — 48 notizie
 - **network** — 127 notizie
 - **ot** — 46 notizie
@@ -107,7 +107,7 @@
 - **hackernews** — 16 notizie
 - **hackread** — 12 notizie
 - **hackthebox** — 10 notizie
-- **helpnet** — 17 notizie
+- **helpnet** — 18 notizie
 - **helpnet_mobile** — 5 notizie
 - **infosecuritymag** — 241 notizie
 - **intruder** — 5 notizie
@@ -346,6 +346,7 @@
 
 | Data | Stato | Categoria | Fonte | Titolo |
 | --- | --- | --- | --- | --- |
+| [2026-12-21](2026-12-21.md) | Selezionata | malware | helpnet | Your compromised AI agent may look like a productive one |
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | helpnet | Your browser tabs can spy on each other through the GPU |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | helpnet | Why fake a customer when you can hijack a real one? |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | helpnet | Signs of sensitive data keep turning up in workplace AI prompts |
