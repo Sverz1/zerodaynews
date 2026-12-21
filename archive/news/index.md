@@ -1,13 +1,13 @@
 # 0dayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-21T08:20:46.245112Z
-- Notizie: 1301 · selezionate: 1275 · scartate: 26
+- Snapshot: 2026-12-21T08:40:42.974858Z
+- Notizie: 1304 · selezionate: 1278 · scartate: 26
 - Notizie con PoC: 73 · link PoC archiviati: 3452
 - PoC locali: 765
 
 ## Giorni
 
-- [2026-12-21](2026-12-21.md) — 11 notizie
+- [2026-12-21](2026-12-21.md) — 14 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
 - [2026-12-18](2026-12-18.md) — 121 notizie
@@ -68,12 +68,12 @@
 - **ai** — 293 notizie
 - **altro** — 22 notizie
 - **analisi** — 2 notizie
-- **breach** — 246 notizie
+- **breach** — 248 notizie
 - **cloud** — 138 notizie
 - **crypto** — 69 notizie
 - **difesa** — 237 notizie
-- **identita** — 88 notizie
-- **malware** — 446 notizie
+- **identita** — 89 notizie
+- **malware** — 447 notizie
 - **mobile** — 48 notizie
 - **network** — 127 notizie
 - **ot** — 46 notizie
@@ -107,7 +107,7 @@
 - **hackernews** — 16 notizie
 - **hackread** — 12 notizie
 - **hackthebox** — 10 notizie
-- **helpnet** — 18 notizie
+- **helpnet** — 19 notizie
 - **helpnet_mobile** — 5 notizie
 - **infosecuritymag** — 241 notizie
 - **intruder** — 5 notizie
@@ -128,8 +128,8 @@
 - **record** — 7 notizie
 - **sansisc** — 6 notizie
 - **securelist** — 10 notizie
-- **securityaffairs** — 18 notizie
-- **securityweek_gnews** — 108 notizie
+- **securityaffairs** — 19 notizie
+- **securityweek_gnews** — 109 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 20 notizie
 - **sonatype** — 10 notizie
@@ -351,7 +351,10 @@
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | helpnet | Why fake a customer when you can hijack a real one? |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | helpnet | Signs of sensitive data keep turning up in workplace AI prompts |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | helpnet | RedAmon: Open-source AI penetration testing |
+| [2026-12-21](2026-12-21.md) | Selezionata | breach | helpnet | Native Instruments discloses customer data breach caused by an unrevoked credential |
+| [2026-12-21](2026-12-21.md) | Selezionata | breach | securityweek_gnews | Konami Data Breach May Affect 2.2 Million Records |
 | [2026-12-21](2026-12-21.md) | Selezionata | cloud | helpnet | GitHub AI Scan now flags weak cryptography by default |
+| [2026-12-21](2026-12-21.md) | Selezionata | malware | securityaffairs | Fake Christmas invitations used to install remote control software ScreenConnect |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | thn | FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | agendadigitale | Cybersecurity, quando il legittimo interesse giustifica i controlli sui dati |
 | [2026-12-21](2026-12-21.md) | Selezionata | identita | bleeping_gnews | Critical Keycloak flaw reportedly exploited to hijack accounts |
@@ -439,8 +442,8 @@
 | [2026-12-18](2026-12-18.md) | Selezionata | vulnerabilita | offsec | OffSec Offers Free Monthly Labs as Exploit Timelines Shrink Heading Into 2027 |
 | [2026-12-18](2026-12-18.md) | Selezionata | malware | infosecuritymag | North Korean Hackers Set Up Fake Company to Target Crypto Firms: FBI |
 | [2026-12-18](2026-12-18.md) | Selezionata | malware | thn | New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks |
-| [2026-12-18](2026-12-18.md) | Selezionata | vulnerabilita | bleeping_mobile | New Barracuda ESG vulnerability exploited in zero-day attacks |
 | [2026-12-18](2026-12-18.md) | Selezionata | vulnerabilita | bleeping_gnews | New Barracuda ESG vulnerability exploited in zero-day attacks |
+| [2026-12-18](2026-12-18.md) | Selezionata | vulnerabilita | bleeping_mobile | New Barracuda ESG vulnerability exploited in zero-day attacks |
 | [2026-12-18](2026-12-18.md) | Selezionata | policy | helpnet | NIST wants forensic labs’ deepfake findings to stand up in court |
 | [2026-12-18](2026-12-18.md) | Selezionata | difesa | cybersecurity360 | NIS2, il timoniere e il generale: che cosa significa governare la sicurezza |
 | [2026-12-18](2026-12-18.md) | Selezionata | difesa | agendadigitale | Multa TikTok, perché un avviso sullo schermo può servire a poco |
