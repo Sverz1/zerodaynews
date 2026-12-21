@@ -112,7 +112,11 @@
       return displayNames.get(key).of(v);
     } catch { return v; }
   };
-  const title = it => geo ? lead(it).title : (Object.hasOwn(editorialBriefs,it.id) ? text(...editorialBriefs[it.id].title) : (lang==='it' && it.title_it || it.title));
+  // Reviewed copy also covers old monthly cards and previously cached editions.
+  const reviewed = window.READER_ENGLISH || {items:{},stories:{}};
+  const enTitle = it => (it.title_en && it.title_en!==it.title ? it.title_en : reviewed.items[it.id]?.title) || it.title;
+  const enLead = it => (it.why_en && it.why_en!==it.why ? it.why_en : reviewed.items[it.id]?.why) || it.why_en || it.why || '';
+  const title = it => geo ? lead(it).title : (Object.hasOwn(editorialBriefs,it.id) ? text(...editorialBriefs[it.id].title) : text(it.title_it || it.title,enTitle(it)));
   const editorialBriefs = Object.freeze({
     '42053cb7': {
       title: ['Malware: aggiornamenti compromessi e una backdoor IIS', 'Malware roundup: compromised updates and an IIS backdoor'],
@@ -128,7 +132,7 @@
       ]
     }
   });
-  const why = it => geo ? lead(it).summary : (Object.hasOwn(editorialBriefs,it.id) ? text(...editorialBriefs[it.id].lead) : (lang==='en' && it.why_en || it.why || ''));
+  const why = it => geo ? lead(it).summary : (Object.hasOwn(editorialBriefs,it.id) ? text(...editorialBriefs[it.id].lead) : text(it.why || '',enLead(it)));
   const note = it => lang==='en' && it.note_en || it.note;
   const wanted = k => params.get(k);
   const inItaly = () => geo && wanted('edition')==='it';
@@ -275,7 +279,7 @@
       } : {fonte:[it.source],tipo:[it.genre]};
       it.values.cat=readingCategories(it);
       it.values.periodo=[it.date,it.date.slice(0,7),...(it.added>=DATA.newest-604800?['7g']:[])];
-      it.query = norm([it.title,it.title_it,it.why,it.why_en,it.note,it.note_en,it.vendor?.name,
+      it.query = norm([it.title,it.title_it,enTitle(it),it.why,enLead(it),it.note,it.note_en,it.vendor?.name,
         ...it.values.cat.flatMap(c=>names[c]||[]),...(names[it.genre]||[]),sources.get(it.source)?.name,
         ...(it.cve||[]).map(c=>c+' '+DATA.cves[c]?.product),...(it.fixes||[]).map(f=>f.label),
         ...(it.refs||[]).map(r=>r.label),...(it.articles||[]).flatMap(a=>[a.title,a.summary,a.publisher,a.author]),
@@ -1731,6 +1735,8 @@
       if(prefs.has(id)&&entry?.item?.i===id&&Array.isArray(entry.item.c)) historySaves.set(id,entry);
     }
   } catch {}
+  const historyTitle = item => text(item.l || item.t,
+    item.title_en || byId.get(item.i)?.title_en || reviewed.items[item.i]?.title || item.t);
   function historyCard(date,item,code='') {
     const it={id:item.i};
     const codes=item.c.map(([id,sev,rating])=>`<span class="past-code sev-${esc(sev)}${id===code?' chosen':''}"><strong>${esc(id)}</strong>${rating==null?'':' CVSS '+score(rating)}</span>`).join('');
@@ -1742,7 +1748,7 @@
     row.tabIndex=-1;
     row.innerHTML=`${edgeLike(it)}
       <div class="story-clock"><time datetime="${esc(date)}"><span class="story-day">${esc(day(date,true))}</span></time></div>
-      <div class="headline"><h2 class="ttl" dir="auto">${esc(lang==='it'&&item.l||item.t)}</h2></div>
+      <div class="headline"><h2 class="ttl" dir="auto">${esc(historyTitle(item))}</h2></div>
       <div class="past-codes">${codes}</div><div class="past-source">${esc(item.s)}</div>
       ${code?`<button class="past-close" type="button" ${label(t('close'))}>${icon('chiudi')}</button>`:''}`;
     const like=$('.edge-like',row);
@@ -1765,7 +1771,7 @@
     let previous=visible.at(-1)?.date;
     for(const {date,item} of [...historySaves.values()].sort((a,b)=>b.date.localeCompare(a.date))){
       if(!prefs.has(item.i)||byId.has(item.i)||(wanted('periodo') && !(periodRange()?inRange(date,bounds):date.startsWith(wanted('periodo'))))||
-         (q&&![item.t,item.s,...item.c.map(([id])=>id)].join(' ').toLowerCase().includes(q)))continue;
+         (q&&![item.t,historyTitle(item),item.s,...item.c.map(([id])=>id)].join(' ').toLowerCase().includes(q)))continue;
       $('.empty',list)?.remove();
       if(previous!==date)list.insertAdjacentHTML('beforeend',dayDivider(date));
       list.append(historyCard(date,item));
@@ -2303,7 +2309,8 @@
     const others=relatedItems(it);
     if(!others.length)return '';
     const group=stories.get(it.story);
-    return `<section class="related"><h3>${it.id===group.main?mainLabel():''}${esc(text(group.label,group.label_en)||t('story'))}</h3>
+    const heading=group.label_en && group.label_en!==group.label ? group.label_en : reviewed.stories[group.id] || group.label_en;
+    return `<section class="related"><h3>${it.id===group.main?mainLabel():''}${esc(text(group.label,heading)||t('story'))}</h3>
       <ul>${others.map(row=>{
         const url=originalArticle(row),name=esc(title(row));
         return `<li><time datetime="${row.date}">${esc(day(row.date,true))}</time>
