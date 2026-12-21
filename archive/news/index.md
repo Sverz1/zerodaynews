@@ -1,13 +1,13 @@
 # 0dayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-21T13:50:48.292290Z
-- Notizie: 1345 · selezionate: 1318 · scartate: 27
+- Snapshot: 2026-12-21T14:01:19.771085Z
+- Notizie: 1347 · selezionate: 1320 · scartate: 27
 - Notizie con PoC: 74 · link PoC archiviati: 3522
 - PoC locali: 835
 
 ## Giorni
 
-- [2026-12-21](2026-12-21.md) — 54 notizie
+- [2026-12-21](2026-12-21.md) — 56 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
 - [2026-12-18](2026-12-18.md) — 121 notizie
@@ -65,13 +65,13 @@
 
 ## Categorie
 
-- **ai** — 307 notizie
-- **altro** — 24 notizie
+- **ai** — 308 notizie
+- **altro** — 25 notizie
 - **analisi** — 2 notizie
 - **breach** — 260 notizie
 - **cloud** — 139 notizie
-- **crypto** — 73 notizie
-- **difesa** — 251 notizie
+- **crypto** — 74 notizie
+- **difesa** — 252 notizie
 - **identita** — 90 notizie
 - **malware** — 456 notizie
 - **mobile** — 51 notizie
@@ -82,7 +82,7 @@
 - **ricerca** — 191 notizie
 - **supply** — 42 notizie
 - **threatintel** — 5 notizie
-- **vulnerabilita** — 607 notizie
+- **vulnerabilita** — 608 notizie
 - **webapp** — 190 notizie
 
 ## Fonti
@@ -100,7 +100,7 @@
 - **crowdstrike** — 10 notizie
 - **cyberscoop** — 8 notizie
 - **cybersecurity360** — 13 notizie
-- **darkreading** — 51 notizie
+- **darkreading** — 52 notizie
 - **exploitdb** — 12 notizie
 - **fulldisclosure** — 15 notizie
 - **githubsecurity** — 3 notizie
@@ -109,7 +109,7 @@
 - **hackthebox** — 10 notizie
 - **helpnet** — 21 notizie
 - **helpnet_mobile** — 5 notizie
-- **infosecuritymag** — 244 notizie
+- **infosecuritymag** — 245 notizie
 - **intruder** — 5 notizie
 - **jfrog** — 10 notizie
 - **kev** — 75 notizie
@@ -373,6 +373,7 @@
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | agendadigitale | Multe del digitale, come funzionano gli incassi e la riassegnazione |
 | [2026-12-21](2026-12-21.md) | Selezionata | policy | agendadigitale | Minori online, l’EU KIDS Act cambia le regole del design: cosa prevede |
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | thecyberexpress | Microsoft’s Satya Nadella Asks If AI Is Breaking More Than It Builds |
+| [2026-12-21](2026-12-21.md) | Selezionata | difesa | infosecuritymag | Microsoft Moves Post-Quantum Target to 2027, Citing AI Risks |
 | [2026-12-21](2026-12-21.md) | Selezionata | policy | agendadigitale | L’AI decifra i ricordi: il nuovo problema privacy |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | helpnet | Konami data breach may have exposed up to 2.24 million accounts dating back to 2003 |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | securityweek_gnews | Konami Data Breach May Affect 2.2 Million Records |
@@ -400,6 +401,7 @@
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | securityweek_gnews | British Tax Agency Data Breach Impacts 8.5 Million |
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | thn | Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests |
 | [2026-12-21](2026-12-21.md) | Selezionata | policy | hackernews | Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography |
+| [2026-12-21](2026-12-21.md) | Selezionata | altro | darkreading | America's Cybersecurity Wake-Up Call |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | agendadigitale | AI Act e deepfake non consensuali, perché il divieto europeo non basta |
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | malwarebytes | A week in security (December 14 - December 20) |
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | securelist | A structured approach to SIEM operations: from onboarding log sources to detecting incidents |
