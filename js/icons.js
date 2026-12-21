@@ -51,7 +51,7 @@ document.body.insertAdjacentHTML('afterbegin', `<svg width="0" height="0" aria-h
   <symbol id="i-crypto" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></symbol>
   <symbol id="i-policy" viewBox="0 0 24 24"><path d="M12 3v18M7 21h10"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1z"/><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1z"/></symbol>
   <symbol id="i-filter-bolt" viewBox="0 0 24 24"><path d="M14 2 4 14h7l-1 8 10-12h-7z"/></symbol>
-  <symbol id="i-filter-code" viewBox="0 0 24 24"><path d="m7.4 7.3-5.2 4.7 5.2 4.7M14.2 3.5l-4.4 17m6.8-13.2 5.2 4.7-5.2 4.7"/></symbol>
+  <symbol id="i-broken-wall" viewBox="0 0 24 24"><path d="M1.5 3.5h11l-5 9h4l-3.5 8h-6.5zM22.5 20.5h-10l4.5-11h-4l4-6h5.5zM1.5 9.5h7.6m-7.6 5.3h9M6.5 3.5v6M17 9.5h5.5m-8 5.3h8M18 14.8v5.7"/></symbol>
   <symbol id="i-feed" viewBox="0 0 24 24"><path d="M1 5h4m2 0h16M1 12h4m2 0h16M1 19h4m2 0h16"/></symbol>
   <symbol id="i-funnel" viewBox="0 0 24 24"><path d="M3 5h18l-7 8v5l-4 2v-7L3 5Z"/></symbol>
   <symbol id="i-broom" viewBox="0 0 24 24"><path d="m14 10 5-7m-9 6 6 4-2.5 5.5C11 21 6 21 3 20c1.6-2.5 1.6-4.5 2.8-6.7L10 9Zm-.5 6-2 4m5-2-1.6 3"/></symbol>

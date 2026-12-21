@@ -55,7 +55,7 @@
     critical:['Critica','Critical'],high:['Alta','High'],medium:['Media','Medium'],low:['Bassa','Low'],unknown:['Non nota','Unknown'],
     cat:['Categorie','Categories'],fonte:['Fonti','Sources'],tipo:geo ? ['Contenuto','Content type'] : ['Genere','Genre'],
     periodo:['Periodo','Period'],
-    hot:['Segnalibri','Must-read'],scartate:['Scartate','Discarded'],exploit:['Exploit'],
+    hot:['Segnalibri','Must-read'],scartate:['Scartate','Discarded'],exploit:['Exploited'],
     poc:['PoC','PoC'], defense:['Prompt difesa','Defense prompt'], red:['Prompt red','Red prompt'],
     read:['Lette','Read'],unread:['Non lette','Unread'],breaking:['Breaking'],advisory:['Advisory'],cve:['CVE'],
     settings:['Impostazioni','Settings'],how:['Come funziona','How it works'],
@@ -168,7 +168,13 @@
 
   // Keep the existing deep links. Reading views never become remembered filters.
   const readingView=()=>enabled('unread')?'unread':enabled('read')?'read':null;
+  // Keep the historical keys in storage and accept links in either language.
+  const filterAliases=[['periodo','period'],['scartate','discarded']];
   function normalizeView() {
+    for(const [key,alias] of filterAliases)if(params.has(alias)) {
+      if(!params.has(key))params.set(key,params.get(alias));
+      params.delete(alias);
+    }
     // Older links used an order value to select a subset of the feed.
     if (!geo && wanted('order')==='advisories') {
       params.set('advisory','1');
@@ -193,11 +199,6 @@
     const explicitOrder=params.get('order');
     if (first && !params.size && setting('ricorda')) params = storedFilters('filtri');
     for (const obsolete of ['demo','prova','loghi','v']) params.delete(obsolete);
-    // Keep the historical key in stored filters and accept either spelling in links.
-    if(params.has('period')) {
-      if(!params.has('periodo'))params.set('periodo',params.get('period'));
-      params.delete('period');
-    }
     if (wanted('tipo')==='-') params.delete('tipo');
     if (wanted('fonte')==='-') params.delete('fonte');
     normalizeView();
@@ -225,9 +226,9 @@
     if (geo) store.set('edition',wanted('edition'));
     if (mode==='pushState' && !enabled('pref') && !readingView() && setting('ricorda')) store.set('filtri',filterString());
     const urlParams=new URLSearchParams(params);
-    if(lang==='en' && urlParams.has('periodo')) {
-      urlParams.set('period',urlParams.get('periodo'));
-      urlParams.delete('periodo');
+    if(lang==='en')for(const [key,alias] of filterAliases)if(urlParams.has(key)) {
+      urlParams.set(alias,urlParams.get(key));
+      urlParams.delete(key);
     }
     if (location.protocol!=='file:' && location.search!=='?'+urlParams) history[mode](null,'','?'+urlParams);
   }
@@ -530,6 +531,7 @@
         <span class="sr" id="timeline-status" role="status" aria-atomic="true"></span>
       </nav>
     </div>
+    ${geo?'':breakingHelp()}
     <dialog id="panel" aria-labelledby="heading"></dialog><div id="toast" role="status"></div>`;
     rowObserver.disconnect();
     rowObserver.observe($('#list'),{subtree:true,childList:true,attributeFilter:['class','aria-expanded','aria-pressed','inert','hidden']});
@@ -537,6 +539,9 @@
     timeline?.destroy();
     timeline=createTimeline($('#timeline'), {geo,text,summary,category:t,shortDate:d=>day(d,true),escape:esc,score,
       jump:jumpFromTimeline,loadArchive:loadArchiveMonth,historyStory:showHistoryStory});
+    $('#breaking-help')?.addEventListener('click',e=>{
+      if(e.target===e.currentTarget)e.currentTarget.close();
+    });
     $('#panel').addEventListener('close',returnAside);
     $('#panel').addEventListener('click',e=>{ if(e.target===$('#panel')) closePanel(); });
     $('.brand').onclick=e=>{
@@ -648,15 +653,34 @@
       ${search}${tools}${content}
       ${k==='periodo'?periodCalendar():''}</details>`;
   }
-  const filterGlyphs={poc:'filter-bolt',exploit:'filter-code',read:'check',unread:'mail',hot:'save',breaking:'breaking-outline',scartate:'discard-outline',advisory:'advisory-outline',cve:'cve-mark',
+  const filterGlyphs={poc:'filter-bolt',exploit:'broken-wall',read:'check',unread:'mail',hot:'save',breaking:'breaking-outline',scartate:'discard-outline',advisory:'advisory-outline',cve:'cve-mark',
     fonte:'cerca',periodo:'calendar-outline',tipo:'story'};
   function readingButton(k) {
     const glyph=k==='read'?'read-filled':'unread-filled';
     return button('view',icon(glyph)+'<span>'+t(k)+'</span>',`data-key="${k}" ${on(enabled(k))}`);
   }
+  const breakingHelpTitle=()=>text('Come funziona Breaking','How Breaking is selected');
+  function breakingHelp() {
+    // Editorial policy thresholds are not part of the reader payload.
+    // Keep this explanation in sync with selection.breaking in config/editorial_policy.json.
+    const limit=8, hours=96, score=80;
+    return `<dialog id="breaking-help" aria-labelledby="breaking-heading" aria-describedby="breaking-copy">
+      <div class="panel-body"><div class="panel-title">
+        <h2 id="breaking-heading">${breakingHelpTitle()}</h2>
+        <form method="dialog"><button type="submit" autofocus aria-label="${esc(t('close'))}">${icon('chiudi')}</button></form>
+      </div>
+      <div class="content" id="breaking-copy">
+        <p>${text(`La selezione automatica mostra fino a <b>${limit} notizie</b> delle ultime <b>${hours} ore</b>, in ordine di punteggio. La soglia è <b>${score}/100</b>.`,
+          `The automatic selection ranks up to <b>${limit} stories</b> from the last <b>${hours} hours</b> by score. The minimum score is <b>${score}/100</b>.`)}</p>
+        <p>${text('La notizia deve riguardare un problema di gravità critica o uno sfruttamento segnalato, anche nel catalogo KEV. Occorre anche un riscontro come un advisory, una patch o una PoC.',
+          'A critical issue or reported exploitation, including a KEV listing, must be backed by an advisory, a patch or a PoC.')}</p>
+        <p>${text('Contano autorevolezza della fonte, gravità, evidenze e attualità. Quando disponibile, l’IA valuta anche pertinenza e qualità.',
+          'The score weighs source credibility, severity, evidence and recency. When available, AI also rates relevance and quality.')}</p>
+      </div></div></dialog>`;
+  }
   function flag(k) {
     const hint=k==='poc'?text('Segnalazione di PoC pubblica','Public PoC reported'):
-      k==='exploit'?text('Sfruttamento documentato in attacchi reali','Documented exploitation in real-world attacks'):
+      k==='exploit'?text('Sfruttamento segnalato in attacchi reali','Exploitation reported in real-world attacks'):
       k==='cve'?text('Notizie con almeno una CVE','Stories with at least one CVE'):
       k==='breaking'?text('Filtra le notizie Breaking','Filter breaking stories'):
       k==='advisory'?text('Solo advisory','Advisories only'):
@@ -754,7 +778,10 @@
           <span id="active-filter-count" aria-hidden="true" hidden></span></span>
         <span class="sr" id="active-filter-status" role="status" aria-atomic="true"></span>
         ${button('clearAll',icon('broom')+`<span>${text('Azzera filtri','Clear filters')}</span>`,'class="sidebar-clear" '+(canClearFilters()?'':'hidden'))}
-      </div><div class="quick-options">${flag('poc')+flag('exploit')+flag('scartate')+flag('cve')+flag('breaking')+flag('advisory')}</div></section>
+      </div><div class="quick-options">${flag('poc')+flag('exploit')+flag('scartate')+flag('cve')}
+        <div class="breaking-pair">${flag('breaking')}${button('breakingHelp',icon('info'),
+          `class="breaking-info" aria-haspopup="dialog" aria-controls="breaking-help" aria-label="${breakingHelpTitle()}"`)}</div>
+        ${flag('advisory')}</div></section>
       ${groups.map(k=>facet(k,snapshot)).join('')}
       </div><div class="bottom">${button('settings',t('settings'))}
       ${button('how','?',label(t('how')))}${button('apply',text('Applica','Apply'),'class="apply"')}</div>`;
@@ -1352,10 +1379,7 @@
     const date=geo && wanted('order')!=='latest' && it.date!==dateOf(DATA.newest)?
       `<small>${day(it.date,true)}</small>`:'';
     const marked=it.breaking?'Breaking':it.scartata?t('scartate'):since && it.added>since && !read.has(id)?text('Nuova','New'):'';
-    const breakHint=it.breaking?editorialHint(it):'';
-    const markedHtml=it.breaking
-      ? `<small class="tag">Breaking<button type="button" class="breaking-info" ${label(breakHint,breakHint)}>${icon('info')}</button></small>`
-      : marked?`<small class="tag">${marked}</small>`:'';
+    const markedHtml=marked?`<small class="tag">${marked}</small>`:'';
     const sentence=why(it);
     const group=stories.get(it.story);
     const hasGroup=group && relatedItems(it).length;
@@ -1597,13 +1621,6 @@
       ${action('red','red-preview-emblem','red-preview-emblem',text('Red Prompt','Red Prompt')+' · '+text('Genera un prompt red dinamico per questa vulnerabilità','Generate a dynamic red prompt for this vulnerability'))}
       ${action('purple','reproduce-preview-emblem','reproduce-preview-emblem',text('Reproduce & Fix','Reproduce & Fix')+' · '+text('Genera un prompt dinamico per riprodurre, correggere e verificare','Generate a dynamic reproduce, fix and verify prompt'))}
     </span>`;
-  }
-  function editorialHint(it) {
-    const ed=it.editorial;
-    if(!ed || ed.score==null) return '';
-    const score=Math.round(ed.score);
-    return text(`Punteggio ${score}/100 · fonte, CVE, KEV, exploit, PoC, patch + LLM`,
-      `Score ${score}/100 · source, CVE, KEV, exploit, PoC, patch + LLM`);
   }
   function details(it) {
     const showPrompts=it.cve?.length||it.poc?.available;
@@ -2376,8 +2393,8 @@
     const explanation=geo?text(
       'Ogni riga raccoglie le coperture di un fatto. Titoli originali ed eventuali estratti sono della fonte indicata. Un gruppo editoriale o una ripresa di agenzia conta al massimo una volta. Comunicati e analisi non sono conferme indipendenti.',
       'Each row groups coverage of one event. Headlines and excerpts come from the named publisher. An ownership group or wire report counts at most once. Releases and analysis do not count as independent confirmation.') :
-      text('In evidenza dà precedenza a Breaking, agli aggiornamenti urgenti verificati e alla selezione recente. Scartate include le notizie escluse dalla selezione. Exploit richiede una segnalazione pubblica della fonte. Una semplice PoC non basta.',
-        'Featured prioritises breaking stories, reviewed urgent updates and recent highlights. Discarded includes items outside the selection. Exploit requires a public report from the source. A PoC alone does not qualify.');
+      text('Breaking raccoglie le notizie più urgenti. Scartate include le notizie escluse dalla selezione. Exploited indica uno sfruttamento segnalato in attacchi reali. Una PoC da sola non basta.',
+        'Breaking shows the most urgent stories. Discarded includes items outside the selection. Exploited means a source has reported use in real-world attacks. A PoC alone does not qualify.');
     panel(t('how'),`<p>${explanation}</p>${geo?`<p>${text(
       'In evidenza bilancia freschezza, aggiornamenti, provenienza e pluralità, limitando le ripetizioni. Il luogo del fatto è stimato dal contenuto. I filtri della fonte devono corrispondere alla stessa copertura. Più recenti usa la data dell’ultima copertura.',
       'Featured balances recency, updates, provenance and plurality while limiting repetition. Event locations are estimated from content. Publisher filters must match the same report. Latest uses the most recent report.')}</p>
@@ -2696,6 +2713,7 @@
       panel(text('Cronologia CVE','CVE timeline'),'<div class="compact-days"></div>');
       timeline.compact($('.compact-days'));
     },
+    breakingHelp() { $('#breaking-help').showModal(); },
     filters() { panel(t('filters')); $('#panel .content').append($('#aside')); },
     periodCalendar({btn}) { togglePeriodCalendar(btn); },
     periodMove({btn,value}) {
@@ -2992,7 +3010,7 @@
     render();
   });
   document.addEventListener('keydown',e=>{
-    if ($('#panel').open) return;
+    if ($('#panel').open || $('#breaking-help')?.open) return;
     if (e.key==='/' && !e.metaKey && !e.ctrlKey && !e.altKey && !e.target.closest('input,textarea,select')) {
       e.preventDefault();$('#q').focus();
     }

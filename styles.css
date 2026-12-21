@@ -195,7 +195,7 @@ kbd { font:inherit }
 #aside .mode-state button[aria-pressed="true"] { color:var(--filter-accent); text-decoration:none }
 @media (prefers-reduced-motion: reduce) { #aside .mode-views button { transition:none } }
 #aside .mode-state button { gap:3px }
-#aside .mode-state button .ic,#aside .quick-options > button.filter-with-glyph .ic,
+#aside .mode-state button .ic,#aside .quick-options button.filter-with-glyph .ic,
 #aside .facet-glyph .ic,#aside .source-search > .ic { flex:none; width:15px; height:15px; stroke-width:1.65; color:currentColor }
 #aside .facet-glyph { display:inline-flex; color:var(--meta) }
 #aside summary .facet-glyph .ic { transform:none }
@@ -929,7 +929,7 @@ textarea { min-height:28dvh }
   .it .when > button.toggle[data-do="expand"],
   .it .codes :is(button.cve-code[data-do="cve"],a.cve-code[data-official-record]),
   .it .inside .remedy > a.official,
-  #aside .quick .quick-options > button.filter-with-glyph
+  #aside .quick .quick-options button.filter-with-glyph
 ) {
   min-block-size:44px;
   min-inline-size:min(44px,100%);
@@ -958,7 +958,7 @@ textarea { min-height:28dvh }
   .it .when > button.toggle[data-do="expand"],
   .it .codes :is(button.cve-code[data-do="cve"],a.cve-code[data-official-record]),
   .it .inside .remedy > a.official,
-  #aside .quick .quick-options > button.filter-with-glyph
+  #aside .quick .quick-options button.filter-with-glyph
 ):hover {
   border-color:transparent;
   background:transparent;
@@ -972,14 +972,14 @@ textarea { min-height:28dvh }
   .it .when > button.toggle[data-do="expand"],
   .it .codes :is(button.cve-code[data-do="cve"],a.cve-code[data-official-record]),
   .it .inside .remedy > a.official,
-  #aside .quick .quick-options > button.filter-with-glyph
+  #aside .quick .quick-options button.filter-with-glyph
 ):focus-visible {
   outline:2px solid var(--low);
   outline-offset:2px;
 }
 :is(
   .it .actions > button[data-do="fav"],
-  #aside .quick .quick-options > button.filter-with-glyph
+  #aside .quick .quick-options button.filter-with-glyph
 )[aria-pressed="true"] {
   border-color:transparent;
   background:transparent;
@@ -1580,7 +1580,7 @@ textarea { min-height:28dvh }
   --side-copy:.875rem; --side-note:.75rem; --side-heading:.875rem; --side-glyph:15px;
   font:400 .9375rem/1.5 var(--reader-side-stack,-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif);
 }
-#aside :is(.choice, .bottom button, .quick-options > button),
+#aside :is(.choice, .bottom button, .quick-options button.filter-with-glyph),
 #aside .source-facet-row .source-search > input { font-size:var(--side-copy) }
 #aside :is(.num, .cap, summary, .mode-state button, .sidebar-clear, .source-facet-row > button, .stable-category-tools > button, .genre-facet > button) {
   font-size:var(--side-note);
@@ -1588,7 +1588,7 @@ textarea { min-height:28dvh }
 #aside .quick .filter-heading, #aside .quick .sidebar-clear { font-size:var(--side-note) }
 #aside .num { font-variant-numeric:tabular-nums; color:var(--meta) }
 #aside .choice > .ic:first-child, #aside .mode-state button .ic, #aside .filter-heading .ic,
-#aside .quick-options > button.filter-with-glyph .ic, #aside .facet-glyph .ic, #aside .source-search > .ic {
+#aside .quick-options button.filter-with-glyph .ic, #aside .facet-glyph .ic, #aside .source-search > .ic {
   width:var(--side-glyph); height:var(--side-glyph); flex:none;
 }
 #aside .choice > .ic:first-child { margin-right:0 }
@@ -1635,7 +1635,7 @@ textarea { min-height:28dvh }
 #aside .modes { gap:0 }
 #aside .mode-state { grid-template-columns:repeat(2,minmax(0,1fr)); border-top:1px solid var(--line) }
 #aside .mode-state button { flex-wrap:wrap; column-gap:3px; row-gap:1px; align-content:center; padding-inline:1px }
-#aside .quick-options > button { min-block-size:44px; min-inline-size:44px }
+#aside .quick-options button.filter-with-glyph { min-block-size:44px; min-inline-size:44px }
 @media (pointer:coarse) {
   #aside :is(.choice,summary,[data-do="all"],.bottom button,.source-facet-row button) { min-block-size:44px; min-inline-size:44px }
 }
@@ -2223,25 +2223,25 @@ h1 .brand:hover { text-decoration:none; color:var(--ink) }
 @container quick-filters (max-width:11.5rem) {
   #aside .quick .sidebar-clear .ic { display:none }
 }
-#aside .quick .quick-options > button.filter-with-glyph {
+#aside .quick .quick-options button.filter-with-glyph {
   position:relative; justify-content:flex-start; align-items:center; padding-inline:0; gap:var(--side-gap);
   color:var(--body); border:0; background:transparent; box-shadow:none;
   font-weight:400; line-height:1.25rem; text-decoration:none; white-space:nowrap; transition:none;
 }
-#aside .quick .quick-options > button.filter-with-glyph > .ic {
+#aside .quick .quick-options button.filter-with-glyph > .ic {
   width:var(--side-slot); height:16px; stroke-width:1.9;
 }
-#aside .quick .quick-options > button.filter-with-glyph[data-key=cve] > .ic {
+#aside .quick .quick-options button.filter-with-glyph[data-key=cve] > .ic {
   width:44px; fill:currentColor; stroke:none;
 }
-#aside .quick .quick-options > button.filter-with-glyph:is(:hover,:focus-visible) {
+#aside .quick .quick-options button.filter-with-glyph:is(:hover,:focus-visible) {
   color:var(--ink); text-decoration:none;
 }
-#aside .quick .quick-options > button.filter-with-glyph[aria-pressed=true] {
+#aside .quick .quick-options button.filter-with-glyph[aria-pressed=true] {
   color:var(--filter-accent); text-decoration:none;
 }
 /* The C of the wordmark occupies the same leading slot as the other icons. */
-#aside .quick-options > button[aria-pressed=true]::after {
+#aside .quick-options button.filter-with-glyph[aria-pressed=true]::after {
   content:""; position:absolute; inset-inline-start:calc(var(--side-slot) / 2 - 6px); top:calc(50% + 11px);
   width:12px; height:2px; border-radius:1px; background:currentColor;
 }
@@ -2253,7 +2253,7 @@ h1 .brand:hover { text-decoration:none; color:var(--ink) }
 }
 #aside .cats .choice[aria-pressed=true] > .ic:first-child,
 #aside .cats .choice-status { color:var(--filter-accent); stroke-width:2 }
-#aside .quick-options > button:focus-visible,#aside .choice:focus-visible,
+#aside .quick-options button:focus-visible,#aside .choice:focus-visible,
 #aside [data-group=periodo] summary:focus-visible { outline:2px solid var(--low); outline-offset:-2px }
 #aside .genre-facet > details > summary { gap:var(--side-gap) }
 #aside details[data-group=periodo] > summary { --genre-clear-space:4rem }
@@ -2285,9 +2285,31 @@ h1 .brand:hover { text-decoration:none; color:var(--ink) }
 }
 
 
-.tag:has(.breaking-info) { display:inline-flex; align-items:center; gap:3px; }
-.breaking-info { display:inline-flex; align-items:center; justify-content:center; width:18px; height:18px; padding:0; border:0; background:none; color:inherit; cursor:help; vertical-align:middle; }
-.breaking-info .ic { width:13px; height:13px; stroke-width:1.7; }
-.breaking-info:is(:hover,:focus-visible) { color:var(--ink); }
-.breaking-info:focus-visible { outline:2px solid var(--low); outline-offset:1px; }
-@media(pointer:coarse){ .breaking-info { width:28px; height:28px; margin-block:-5px; } }
+#aside .quick-options { anchor-name:--breaking-filters }
+#aside .breaking-pair { display:flex; align-items:center }
+#aside .quick .breaking-info {
+  flex:none; width:clamp(24px,100cqi - 168px,32px); height:44px; padding:0;
+  color:var(--meta); border:0; background:none;
+}
+#aside .breaking-info .ic { width:16px; height:16px; stroke-width:1.8 }
+#aside .quick .breaking-info:is(:hover,:focus-visible) { color:var(--filter-accent) }
+@media (pointer:coarse) {
+  #aside .quick .breaking-info { width:clamp(24px,100cqi - 168px,44px) }
+}
+/* A separate dialog keeps the mobile filter sheet and its scroll position intact. */
+#breaking-help { width:min(392px,100vw - 28px); box-shadow:0 10px 32px #0002 }
+#breaking-help::backdrop { background:#0003 }
+#breaking-help .panel-title { padding:5px 8px 5px 18px; gap:4px }
+#breaking-help .panel-title h2 { font-size:1rem; line-height:1.25 }
+#breaking-help .panel-title button { width:44px; height:44px }
+#breaking-help .content { padding:15px 18px 17px; font-size:.875rem; line-height:1.5; overflow:auto }
+#breaking-help p { margin:0 }
+#breaking-help p + p { margin-top:10px }
+@supports (position-area:right) {
+  @media (min-width:921px) {
+    :root:not(.large-type) #breaking-help {
+      position-anchor:--breaking-filters; position-area:right; inset:auto;
+      align-self:anchor-center; margin:0 0 0 20px;
+    }
+  }
+}
