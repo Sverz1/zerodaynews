@@ -6225,7 +6225,7 @@
     ],
     "last_checked": "2026-12-21",
     "local": "archive/pocs/gbuyssens/CVE-2026-114938.md",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "gbuyssens/CVE-2026-114938",
     "size": 299,
     "snapshot_kind": "readme",

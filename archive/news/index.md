@@ -1,13 +1,13 @@
 # 0dayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-21T11:10:49.861759Z
-- Notizie: 1326 · selezionate: 1300 · scartate: 26
+- Snapshot: 2026-12-21T11:20:43.711958Z
+- Notizie: 1328 · selezionate: 1301 · scartate: 27
 - Notizie con PoC: 73 · link PoC archiviati: 3452
 - PoC locali: 765
 
 ## Giorni
 
-- [2026-12-21](2026-12-21.md) — 36 notizie
+- [2026-12-21](2026-12-21.md) — 38 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
 - [2026-12-18](2026-12-18.md) — 121 notizie
@@ -65,24 +65,24 @@
 
 ## Categorie
 
-- **ai** — 298 notizie
+- **ai** — 300 notizie
 - **altro** — 23 notizie
 - **analisi** — 2 notizie
 - **breach** — 253 notizie
 - **cloud** — 138 notizie
-- **crypto** — 69 notizie
-- **difesa** — 248 notizie
+- **crypto** — 70 notizie
+- **difesa** — 249 notizie
 - **identita** — 89 notizie
 - **malware** — 450 notizie
 - **mobile** — 50 notizie
 - **network** — 127 notizie
 - **ot** — 46 notizie
 - **policy** — 101 notizie
-- **redteam** — 384 notizie
+- **redteam** — 385 notizie
 - **ricerca** — 186 notizie
 - **supply** — 41 notizie
 - **threatintel** — 5 notizie
-- **vulnerabilita** — 604 notizie
+- **vulnerabilita** — 605 notizie
 - **webapp** — 188 notizie
 
 ## Fonti
@@ -100,7 +100,7 @@
 - **crowdstrike** — 10 notizie
 - **cyberscoop** — 8 notizie
 - **cybersecurity360** — 13 notizie
-- **darkreading** — 48 notizie
+- **darkreading** — 50 notizie
 - **exploitdb** — 12 notizie
 - **fulldisclosure** — 15 notizie
 - **githubsecurity** — 3 notizie
@@ -352,8 +352,10 @@
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | helpnet | Why fake a customer when you can hijack a real one? |
 | [2026-12-21](2026-12-21.md) | Selezionata | vulnerabilita | infosecuritymag | VulnCheck Flags Sharp Rise in Exploited Bugs, Exceeding CISA Figures |
 | [2026-12-21](2026-12-21.md) | Selezionata | altro | hackernews | Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll) |
+| [2026-12-21](2026-12-21.md) | Scartata | vulnerabilita | darkreading | Theresa Lanowitz on AI-driven offensive security and cyber resilience |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | cybersecurity360 | Sistemi IoT e OT: infrastrutture critiche europee sempre più esposte a cyber attacchi |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | helpnet | Signs of sensitive data keep turning up in workplace AI prompts |
+| [2026-12-21](2026-12-21.md) | Selezionata | difesa | darkreading | Rik Turner on AI's double-edged impact on cybersecurity and 2027 risks |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | helpnet | RedAmon: Open-source AI penetration testing |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | agendadigitale | Perché l’Aeronautica lancia l’allarme sugli attacchi con agenti AI |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | cybersecurity360 | Penetration testing con AI: automatizzare le operazioni, non il giudizio strategico |
