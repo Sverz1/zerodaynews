@@ -1,13 +1,13 @@
 # 0dayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-21T10:20:43.924371Z
-- Notizie: 1320 · selezionate: 1294 · scartate: 26
+- Snapshot: 2026-12-21T10:31:10.532162Z
+- Notizie: 1322 · selezionate: 1296 · scartate: 26
 - Notizie con PoC: 73 · link PoC archiviati: 3452
 - PoC locali: 765
 
 ## Giorni
 
-- [2026-12-21](2026-12-21.md) — 30 notizie
+- [2026-12-21](2026-12-21.md) — 32 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
 - [2026-12-18](2026-12-18.md) — 121 notizie
@@ -66,18 +66,18 @@
 ## Categorie
 
 - **ai** — 297 notizie
-- **altro** — 22 notizie
+- **altro** — 23 notizie
 - **analisi** — 2 notizie
 - **breach** — 252 notizie
 - **cloud** — 138 notizie
 - **crypto** — 69 notizie
-- **difesa** — 245 notizie
+- **difesa** — 246 notizie
 - **identita** — 89 notizie
 - **malware** — 450 notizie
 - **mobile** — 50 notizie
 - **network** — 127 notizie
 - **ot** — 46 notizie
-- **policy** — 98 notizie
+- **policy** — 100 notizie
 - **redteam** — 383 notizie
 - **ricerca** — 186 notizie
 - **supply** — 41 notizie
@@ -99,12 +99,12 @@
 - **cloudflareblog** — 10 notizie
 - **crowdstrike** — 10 notizie
 - **cyberscoop** — 8 notizie
-- **cybersecurity360** — 11 notizie
+- **cybersecurity360** — 12 notizie
 - **darkreading** — 48 notizie
 - **exploitdb** — 12 notizie
 - **fulldisclosure** — 15 notizie
 - **githubsecurity** — 3 notizie
-- **hackernews** — 17 notizie
+- **hackernews** — 18 notizie
 - **hackread** — 12 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 19 notizie
@@ -351,6 +351,7 @@
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | helpnet | Your browser tabs can spy on each other through the GPU |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | helpnet | Why fake a customer when you can hijack a real one? |
 | [2026-12-21](2026-12-21.md) | Selezionata | vulnerabilita | infosecuritymag | VulnCheck Flags Sharp Rise in Exploited Bugs, Exceeding CISA Figures |
+| [2026-12-21](2026-12-21.md) | Selezionata | altro | hackernews | Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll) |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | helpnet | Signs of sensitive data keep turning up in workplace AI prompts |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | helpnet | RedAmon: Open-source AI penetration testing |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | cybersecurity360 | Penetration testing con AI: automatizzare le operazioni, non il giudizio strategico |
@@ -368,6 +369,7 @@
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | thn | FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist |
 | [2026-12-21](2026-12-21.md) | Selezionata | mobile | securityaffairs | DarkSword iPhone Exploit Kit Hid on Lavazza’s Websites. Volvo May Be Next |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | agendadigitale | Cybersecurity, quando il legittimo interesse giustifica i controlli sui dati |
+| [2026-12-21](2026-12-21.md) | Selezionata | difesa | cybersecurity360 | Cyber Solidarity Act, la risposta agli attacchi informatici diventa una responsabilità condivisa |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | cybersecurity360 | Crittografia post quantica, perché le banche non possono più aspettare |
 | [2026-12-21](2026-12-21.md) | Selezionata | identita | bleeping_gnews | Critical Keycloak flaw reportedly exploited to hijack accounts |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | agendadigitale | Conservazione dei documenti HR: il nodo dei dati particolari |
