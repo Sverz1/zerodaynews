@@ -1684,10 +1684,6 @@ textarea { min-height:28dvh }
 @media (pointer:coarse),(max-width:920px) {
   #reader .edition-stamp #live { min-height:44px; min-width:44px }
 }
-@media (prefers-reduced-motion:no-preference) {
-  @keyframes filter-in { from { opacity:0; transform:translateY(-4px) } }
-  #aside .cats .choice[aria-pressed=true] .choice-status .ic { animation:filter-in .16s ease-out }
-}
 #count.security-filter-strip {
   position:absolute; inline-size:1px; block-size:1px; margin:-1px; padding:0;
   clip-path:inset(50%); overflow:hidden; white-space:nowrap; border:0;
@@ -2211,4 +2207,64 @@ textarea { min-height:28dvh }
   content:""; position:absolute; inset-inline-end:2px; bottom:3px; width:12px; height:12px;
   background:linear-gradient(var(--body),var(--body)) center/7px 1.5px no-repeat var(--field);
   border-radius:50%; box-shadow:0 0 0 1px var(--line); pointer-events:none;
+}
+
+/* Feedback stays inside existing control slots, including the small-screen trigger. */
+h1 .brand { display:inline-flex; align-items:center; min-block-size:44px }
+h1 .brand:hover { text-decoration:none; color:var(--ink) }
+#filt { position:relative }
+#filt.filtered { color:var(--medium); background:color-mix(in srgb,var(--medium) 10%,var(--bg)) }
+#active-filter-count,#filt.filtered::after {
+  flex:none; display:inline-grid; place-items:center;
+  min-inline-size:1.28rem; block-size:1.28rem; padding:0 4px; border-radius:1rem;
+  font:650 .75rem/1 Inter,sans-serif; font-variant-numeric:tabular-nums;
+  background:var(--medium); color:var(--bg);
+}
+#filt.filtered::after {
+  content:attr(data-count); position:absolute; inset-block-start:-2px; inset-inline-end:-2px;
+  min-inline-size:17px; block-size:17px; font-size:.6875rem; pointer-events:none;
+}
+#sidebar-filter-title:has(#active-filter-count:not([hidden])) { color:var(--medium) }
+#aside #sidebar-filter-title { gap:5px }
+#aside .quick .sidebar-clear { padding-inline:2px; color:var(--medium); text-decoration-color:currentColor }
+@container quick-filters (max-width:13rem) {
+  #aside .quick .sidebar-clear .ic { display:none }
+}
+#aside .quick .quick-options > button:enabled[aria-pressed=true],
+#aside .choice[aria-pressed=true] {
+  background:color-mix(in srgb,var(--medium) 11%,var(--bg));
+  color:var(--ink);
+}
+#aside .quick .quick-options > button:enabled[aria-pressed=true]:not(.cve-filter) {
+  box-shadow:inset 0 -2px var(--medium);
+}
+#aside .cats .choice-status { color:var(--medium) }
+#aside .quick-options > button:focus-visible,#aside .choice:focus-visible,
+#aside [data-group=periodo] summary:focus-visible { outline:2px solid var(--low); outline-offset:-2px }
+#aside details[data-group=periodo] > summary { --genre-clear-space:4rem; gap:6px }
+#aside .period-calendar-toggle { font-size:.8125rem; gap:5px }
+#aside .period-calendar-toggle > .ic { flex:none; width:15px }
+#aside .period-calendar abbr { text-decoration:none }
+#aside .date-modes { display:grid; grid-template-columns:1fr 1fr; gap:4px; margin-block:3px 6px }
+#aside .date-modes button {
+  min-height:36px; font-size:.8rem; color:var(--body); background:var(--field);
+}
+#aside .date-modes button[aria-pressed=true] {
+  color:var(--medium); background:color-mix(in srgb,var(--medium) 12%,var(--bg));
+  box-shadow:inset 0 -2px var(--medium); font-weight:600;
+}
+#aside .date-hint { color:var(--body); font-size:.75rem; text-align:center; line-height:1.5; min-height:1.5em }
+#aside .period-calendar td button { font-size:.8rem; padding:0; border-radius:5px }
+#aside .period-calendar td button[aria-pressed=true] {
+  color:var(--medium); background:color-mix(in srgb,var(--medium) 16%,var(--bg));
+}
+#aside .period-calendar td button.endpoint { background:var(--medium); color:var(--bg) }
+#aside .period-calendar td button.endpoint:focus-visible { outline-color:var(--bg); outline-offset:-4px }
+#aside .genre-facet > details[data-group=periodo]:has(.choice[aria-pressed=true]) > summary { color:var(--medium) }
+@media (pointer:coarse) {
+  #aside .date-modes button,#aside .period-month button,#aside .period-calendar td button { min-height:44px }
+}
+@media (forced-colors:active) {
+  #aside .quick-options button[aria-pressed=true], #aside .period-calendar button[aria-pressed=true],
+  #aside .choice[aria-pressed=true] { outline:2px solid Highlight; outline-offset:-3px }
 }

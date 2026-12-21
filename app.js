@@ -180,6 +180,11 @@
     const explicitOrder=params.get('order');
     if (first && !params.size && setting('ricorda')) params = new URLSearchParams(store.get('filtri')||'');
     for (const obsolete of ['demo','prova','loghi','v']) params.delete(obsolete);
+    // Keep the historical key in stored filters and accept either spelling in links.
+    if(params.has('period')) {
+      if(!params.has('periodo'))params.set('periodo',params.get('period'));
+      params.delete('period');
+    }
     if (wanted('tipo')==='-') params.delete('tipo');
     if (wanted('fonte')==='-') params.delete('fonte');
     if (enabled('unread')) params.delete('read');
@@ -207,7 +212,12 @@
     store.set('lang',lang);
     if (geo) store.set('edition',wanted('edition'));
     if (mode==='pushState' && !enabled('pref') && setting('ricorda')) store.set('filtri',filterString());
-    if (location.protocol!=='file:' && location.search!=='?'+params) history[mode](null,'','?'+params);
+    const urlParams=new URLSearchParams(params);
+    if(lang==='en' && urlParams.has('periodo')) {
+      urlParams.set('period',urlParams.get('periodo'));
+      urlParams.delete('periodo');
+    }
+    if (location.protocol!=='file:' && location.search!=='?'+urlParams) history[mode](null,'','?'+urlParams);
   }
   function change(values,mode) {
     // Keep already loaded pages for every in-place change.
@@ -219,7 +229,8 @@
     if (enabled('unread')) params.delete('read');
     if (enabled('pref')) params.delete('hot');
     sync(mode);
-    render(!geo && Object.keys(values).length===1 && Object.hasOwn(values,'q'));
+    const keys=Object.keys(values);
+    render(!geo && keys.length>0 && keys.every(k=>k==='q' || k==='cat'));
   }
   let lastEdition;
   function editionContent({generatedAt,generatedLabel,...content}) {
@@ -308,10 +319,31 @@
     }
     return !query || terms.every(v=>it.query.includes(v));
   }
+  // ISO days on each card already use Europe/Rome. Treat a closed interval
+  // as one more period choice, shared by filtering and contextual counts.
+  let rangeKey, bounds;
+  function periodRange() {
+    const key=wanted('periodo');
+    if(rangeKey!==key) {
+      rangeKey=key;
+      bounds=null;
+      const pair=key?.split('..');
+      if(pair?.length===2 && pair[0]<=pair[1] && pair.every(validDay))bounds=pair;
+    }
+    return bounds;
+  }
+  function validDay(key) {
+    return /^\d{4}-\d{2}-\d{2}$/.test(key) && Number.isFinite(+calendarDate(key)) && calendarKey(calendarDate(key))===key;
+  }
+  const inRange=(date,range)=>range && date>=range[0] && date<=range[1];
+  function facetValues(it,k) {
+    const values=it.values[k];
+    return k==='periodo' && inRange(it.date,periodRange())?[...values,rangeKey]:values;
+  }
   function matches(it,except) {
     if(!matchesBase(it,except))return false;
     return groups.every(k=>k===except || !params.has(k) || geo && k in articleFields ||
-      selected(k).some(v=>it.values[k].includes(v)));
+      selected(k).some(v=>facetValues(it,k).includes(v)));
   }
   // A facet counts matches with only its own restriction lifted. An item
   // failing two groups cannot contribute to any of the displayed totals.
@@ -323,7 +355,7 @@
       if(!matchesBase(it,'reading'))continue;
       let excluded;
       for(const [k,values] of active) {
-        if(values.some(v=>it.values[k].includes(v)))continue;
+        if(values.some(v=>facetValues(it,k).includes(v)))continue;
         if(excluded)continue items;
         excluded=k;
       }
@@ -333,7 +365,7 @@
       for(const k of groups) {
         if(excluded && excluded!==k)continue;
         const map=counts[k];
-        for(const v of it.values[k])map.set(v,(map.get(v)||0)+1);
+        for(const v of facetValues(it,k))map.set(v,(map.get(v)||0)+1);
       }
     }
     return {matching,counts,reading};
@@ -427,7 +459,7 @@
     $('#reader').innerHTML=`
     <header class="top columns">
       <div class="word">
-        <h1><span class="brand"><span>0day<span>News</span></span></span></h1>
+        <h1><a class="brand" href="?lang=${lang}" aria-label="0dayNews · ${text('Torna alla pagina iniziale','Back to home')}"><span>0day<span>News</span></span></a></h1>
       </div>
       <div class="find">
         <div class="find-controls">
@@ -436,7 +468,7 @@
               ${button('refreshNews','','id="live"')}
             </div>
           </div>
-          ${button('filters',icon('filtri'),'id="filt" '+label(t('filters')))}
+          ${button('filters',icon('filtri'),'id="filt" aria-haspopup="dialog" '+label(t('filters')))}
         </div>
         <div id="refresh-status" role="status" aria-atomic="true"></div>
       </div>
@@ -483,6 +515,20 @@
       jump:jumpFromTimeline,loadArchive:loadArchiveMonth,historyStory:showHistoryStory});
     $('#panel').addEventListener('close',returnAside);
     $('#panel').addEventListener('click',e=>{ if(e.target===$('#panel')) closePanel(); });
+    $('.brand').onclick=e=>{
+      if(e.button || e.ctrlKey || e.metaKey || e.altKey || e.shiftKey)return;
+      e.preventDefault();
+      const keyboard=e.currentTarget.matches(':focus-visible');
+      params=new URLSearchParams();
+      limit=PAGE;
+      showAll=false;
+      facetOrigins.clear();
+      sync();
+      shell();
+      render();
+      window.scrollTo({top:0,behavior:'instant'});
+      if(keyboard)$('.brand').focus({preventScroll:true});
+    };
     $('#q').oninput=e=>change({q:e.target.value},wanted('q')?'replaceState':'pushState');
     if (geo) $('#order').onchange=e=>change({order:e.target.value==='latest'?'latest':''});
     else for (const button of $$('[data-order-mode]')) button.onclick=()=>{
@@ -497,6 +543,11 @@
     if (k==='fonte') return geo?v:sources.get(v)?.name || v;
     if (k==='country'||k==='publisher') return display(v);
     if (k==='language') return display(v,'language');
+    if(k==='periodo' && periodRange() && v===rangeKey) {
+      const fmt=new Intl.DateTimeFormat(locale(),{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'});
+      const dates=bounds.map(calendarDate);
+      return fmt.formatRange?fmt.formatRange(...dates):dates.map(d=>fmt.format(d)).join(' – ');
+    }
     if (k==='periodo' && v!=='7g' && !/^\d{4}-(0[1-9]|1[0-2])(-[0-3]\d)?$/.test(v)) return v;
     if (k==='periodo') return v==='7g'?text('Ultimi 7 giorni','Last 7 days'):v.length===7?
       formatted(Date.parse(v+'-01T12:00Z')/1000,{month:'long',year:'numeric'}):day(v);
@@ -515,7 +566,7 @@
     const chosen=selected(k);
     const counts=view?.counts[k] || new Map();
     if(!view)for (const it of DATA.items.filter(it=>matches(it,k))) {
-      const vals=geo && k in articleFields ? unique(it.articles.filter(a=>matchArticle(a,k)).map(a=>a[articleFields[k]])):it.values[k];
+      const vals=geo && k in articleFields ? unique(it.articles.filter(a=>matchArticle(a,k)).map(a=>a[articleFields[k]])):facetValues(it,k);
       for (const v of vals) counts.set(v,(counts.get(v)||0)+1);
     }
     const cat=k==='cat';
@@ -530,7 +581,7 @@
     if (!cat && k!=='periodo') rows.sort((a,b)=>
       (k==='fonte' && sourceSort==='count' && ((totals.get(b)||0)-(totals.get(a)||0))) ||
       filterLabel(k,a).localeCompare(filterLabel(k,b),locale()));
-    const clear=button('clear',t('reset'),`data-key="${k}"`);
+    const clear=button('clear',t('reset'),`data-key="${k}" ${cat && !geo && !chosen.length?'hidden':''}`);
     const inlineClear=k==='tipo' || k==='periodo';
     const tools=`<div class="group-tools">${inlineClear?'':clear}
       ${cat?button('none',text('Nessuna','None'),`data-key="${k}"`):''}</div>`;
@@ -565,7 +616,7 @@
     if (cat) return `<section class="cats">${geo?`<div class="cap">${t(k)}
       ${button('catTools',icon('filtri'),label(t('filters'))+` aria-expanded="${!!chosen.length}"`)}</div>
       <div id="catTools" ${chosen.length?'':'hidden'}>${tools}</div>`:
-      `<div class="cap stable-category-tools"><span>${t(k)}</span>${chosen.length?clear:''}</div>`}<div id="category-choices">${content}</div></section>`;
+      `<div class="cap stable-category-tools"><span>${t(k)}</span>${clear}</div>`}<div id="category-choices">${content}</div></section>`;
     if (inlineClear) return `<div class="genre-facet"><details data-group="${k}"><summary><span class="facet-glyph">${icon(filterGlyphs[k])}</span>${t(k)} ${chosen.length?'· '+chosen.length:''} ${icon('down')}</summary>
       ${content}${k==='periodo'?periodCalendar():''}</details>${chosen.length?clear:''}</div>`;
     return `<details data-group="${k}"><summary>${t(k)} ${chosen.length?'· '+chosen.length:''} ${icon('down')}</summary>
@@ -611,17 +662,42 @@
     el.innerHTML='<span aria-hidden="true">…</span>';
     return el.outerHTML;
   }
-  // Typing changes the counts, but not the order, labels or selected choices.
-  function refreshCounts(counts) {
+  // A text or category change keeps the same choices, order and scroll container.
+  function refreshChoices(counts) {
+    const categories=new Set(selected('cat'));
     const aside=$('#aside');
     for(const choice of $$('[data-do="facet"]',aside)) {
       const num=$('.num',choice);
       const next=String(counts[choice.dataset.key].get(choice.dataset.value)||0);
       if(num.textContent!==next)num.textContent=next;
+      if(choice.dataset.key!=='cat')continue;
+      const active=categories.has(choice.dataset.value);
+      if(choice.getAttribute('aria-pressed')!==String(active)) {
+        choice.setAttribute('aria-pressed',String(active));
+        $('.choice-status',choice).innerHTML=active?icon('check'):'';
+      }
     }
+    const clear=$('.stable-category-tools [data-do=clear]',aside);
+    if(!categories.size && clear===document.activeElement && clear.matches(':focus-visible'))
+      $('.cats button.choice:not([hidden])',aside)?.focus({preventScroll:true});
+    clear.hidden=!categories.size;
     $('.sidebar-clear',aside).hidden=!canClearFilters();
     const search=$('[data-search="fonte"]',aside);
     if(search?.value)filterChoices(search);
+  }
+  function filterFeedback(active) {
+    const count=active.reduce((n,k)=>n+selected(k).length,wanted('q')?.trim()?1:0);
+    const control=$('#filt');
+    const label=count?t('filters')+' · '+count+' '+text(count===1?'attivo':'attivi','active'):t('filters');
+    control.classList.toggle('filtered',!!count);
+    control.setAttribute('aria-label',label);
+    control.dataset.tip=label;
+    control.dataset.count=String(count);
+    const badge=$('#active-filter-count');
+    badge.hidden=!count;
+    if(badge.textContent!==String(count))badge.textContent=String(count);
+    const status=$('#active-filter-status');
+    if(status.textContent!==label)status.textContent=label;
   }
   function sidebar(snapshot) {
     const a=$('#aside'), sc=$('.scroll',a);
@@ -633,6 +709,7 @@
     const oldMonth=$('#period-calendar [data-month]',a);
     const openMonth=oldMonth && !oldMonth.closest('.period-calendar').inert && oldMonth.dataset.month;
     const monthCursor=openMonth && oldMonth.dataset.cursor;
+    const draft=openMonth && oldMonth.closest('.period-calendar').dataset;
     const current=document.activeElement;
     const keyboard=current.matches(':focus-visible');
     const summaryGroup=current.closest('summary')?.parentElement.dataset.group;
@@ -649,7 +726,9 @@
       ${geo?'':button('readView','','id="mark-view" aria-live="polite"')}
       </div>
       <section class="quick"><div class="cap filter-heading">
-        <span id="sidebar-filter-title">${icon('funnel')}<span>${t('filters')}</span></span>
+        <span id="sidebar-filter-title">${icon('funnel')}<span>${t('filters')}</span>
+          <span id="active-filter-count" aria-hidden="true" hidden></span></span>
+        <span class="sr" id="active-filter-status" role="status" aria-atomic="true"></span>
         ${button('clearAll',icon('broom')+`<span>${text('Azzera filtri','Clear filters')}</span>`,'class="sidebar-clear" '+(canClearFilters()?'':'hidden'))}
       </div><div class="quick-options">${flag('poc')+flag('exploit')+flag('scartate')+flag('cve')}</div></section>
       ${groups.map(k=>facet(k,snapshot)).join('')}
@@ -658,6 +737,8 @@
     if (openMonth) {
       const calendar=$('#period-calendar',a);
       calendar.inert=false;
+      calendar.dataset.mode=draft.mode;
+      if(draft.start && (wanted('periodo')||'')===draft.applied)calendar.dataset.start=draft.start;
       $('[data-do="periodCalendar"]',a).setAttribute('aria-expanded','true');
       drawPeriodMonth(calendar,openMonth,monthCursor);
     }
@@ -1062,11 +1143,8 @@
       ${product?`<span>${esc(product)}</span>`:''}<span>${rating}</span>${n==null?'':`<span>CVSS ${score(n)}</span>`}
       ${verified?external(recordURL,text('Scheda '+registry,registry+' record')+' '+icon('link'),'cve-detail-reference'):''}
       </span>`;
-    const officialLabel=label(code+' · '+registry,text('Apri su ','Open on ')+registry);
-    const link=indicator ? reportNotice(referenceStory,name) :
-      extra ? external(verified?recordURL:'',name,'cve-code',officialLabel) :
-      verified ? external(recordURL,name,'cve-code',`data-official-record ${officialLabel}`) :
-      button('cve',name,`class="cve-code" data-key="${name}" aria-haspopup="dialog" ${tip(text('Mostra dettagli CVE','Show CVE details'))}`);
+    const officialLabel=label(code+' · NIST / NVD',text('Apri su NIST / NVD','Open on NIST / NVD'));
+    const link=external(canonical,name,'cve-code',`data-official-record ${officialLabel}`);
     const points=n==null?'':`<span class="score"><span class="${compactScore?'sr':'score-label'}">CVSS </span>${score(n)}</span>`;
     const unknownListing=registryOnly && !checked && !extra?
       `<span class="no-rating">${text('Stato NVD non verificabile','NVD status unavailable')}</span>`:'';
@@ -1573,13 +1651,13 @@
     $('#more').hidden=limit>=visible.length;
     $('#more').textContent=text('Altre notizie','More stories')+' · '+Math.max(0,visible.length-limit);
   }
-  function render(searchOnly=false) {
+  function render(keepChoices=false) {
     // All read controls share this path, including Clear, saved items and refresh.
     // The browser may clamp scrollTop while replacing the rows. Restore only a
     // valid position in the finished document, with no trailing blank spacer.
     const viewport=document.scrollingElement, before=viewport.scrollTop;
     const snapshot=geo?null:newsView();
-    if(searchOnly && snapshot && $('#period-calendar')?.inert!==false)refreshCounts(snapshot.counts);
+    if(keepChoices && snapshot)refreshChoices(snapshot.counts);
     else sidebar(snapshot);
     if ($('#q').value!==(wanted('q')||'')) $('#q').value=wanted('q')||'';
     const order=wanted('order')||(geo?'featured':'latest');
@@ -1598,7 +1676,7 @@
     if (geo && includeDirect) visible.unshift(direct);
     limit=Math.max(limit,visible.indexOf(direct)+1);
     const active=activeFilterKeys();
-    $('#filt').classList.toggle('filtered',!!active.length);
+    filterFeedback(active);
     const status=viewKey()!=='selezione'?viewName(viewKey()):inItaly()?t(section()):'';
     const regionInfo=inItaly() && section()==='regions' && !wanted('region') ? text('Le regioni con 0 notizie non hanno aggiornamenti verificati.','Regions with 0 stories have no verified updates.') : '';
     $('#count').innerHTML=`${status?status+' · ':''}${!geo||active.length||status||wanted('q')?`<span>${summary(visible.length)}</span>`:''} ${regionInfo?'<small>'+regionInfo+'</small>':''}`;
@@ -1689,7 +1767,7 @@
     const list=$('#list'),q=(wanted('q')||'').trim().toLowerCase();
     let previous=visible.at(-1)?.date;
     for(const {date,item} of [...historySaves.values()].sort((a,b)=>b.date.localeCompare(a.date))){
-      if(!prefs.has(item.i)||byId.has(item.i)||(wanted('periodo')&&!date.startsWith(wanted('periodo')))||
+      if(!prefs.has(item.i)||byId.has(item.i)||(wanted('periodo') && !(periodRange()?inRange(date,bounds):date.startsWith(wanted('periodo'))))||
          (q&&![item.t,item.s,...item.c.map(([id])=>id)].join(' ').toLowerCase().includes(q)))continue;
       $('.empty',list)?.remove();
       if(previous!==date)list.insertAdjacentHTML('beforeend',dayDivider(date));
@@ -2108,9 +2186,14 @@
     else $('[data-do=close]',modal).focus();
   }
   function periodCalendar() {
-    return button('periodCalendar',icon('cal')+t('calendar')+icon('down'),
+    return button('periodCalendar',icon('cal')+text('Giorno o intervallo','Day or range')+icon('down'),
       'class="period-calendar-toggle" aria-controls="period-calendar" aria-expanded="false"')
-      +`<div id="period-calendar" class="period-calendar" inert><div><div data-month="">
+      +`<div id="period-calendar" class="period-calendar" data-mode="${periodRange()?'range':'day'}" inert><div><div data-month="">
+        <div class="date-modes" role="group" aria-label="${text('Selezione date','Date selection')}">
+          ${button('periodMode',text('Giorno','Day'),'data-value="day" '+on(!periodRange()))}
+          ${button('periodMode',text('Intervallo','Range'),'data-value="range" '+on(periodRange()))}
+        </div>
+        <div class="date-hint" id="date-hint" role="status" aria-atomic="true"></div>
         <div class="period-month">
           ${button('periodMove',icon('down'),'data-value="-1" '+label(text('Mese precedente','Previous month')))}
           <span id="period-month-label" data-month-label aria-live="polite"></span>
@@ -2130,13 +2213,32 @@
     next.setUTCDate(Math.min(date.getUTCDate(),end.getUTCDate()));
     return next;
   }
+  function paintSelection(cal) {
+    const {mode,start}=cal.dataset;
+    const range=periodRange();
+    const selected=wanted('periodo');
+    cal.dataset.applied=selected || '';
+    for(const b of $$('[data-do=periodMode]',cal))
+      b.setAttribute('aria-pressed',String(b.dataset.value===mode));
+    const hint=$('.date-hint',cal);
+    const guidance=mode==='day'?text('Scegli un giorno','Choose a date'):
+      start?day(start,true)+' → '+text('Scegli fine','Choose end'):
+      range?text('Scegli un nuovo inizio','Choose a new start'):text('Scegli il primo giorno','Choose the first day');
+    if(hint.textContent!==guidance)hint.textContent=guidance;
+    for(const b of $$('[data-do=periodDate]',cal)) {
+      const key=b.dataset.key;
+      const active=start?key===start:range?inRange(key,range):key===selected;
+      b.setAttribute('aria-pressed',String(active));
+      b.classList.toggle('endpoint',active && (start || !range || range.includes(key)));
+    }
+  }
   function drawPeriodMonth(cal,month,cursor='') {
     const first=calendarDate(month+'-01');
     const latest=dateOf(DATA.newest), today=dateOf(Date.now()/1000);
     const dayLabel=new Intl.DateTimeFormat(locale(),{timeZone:'UTC',dateStyle:'full'});
     const monthLabel=new Intl.DateTimeFormat(locale(),{timeZone:'UTC',month:'long',year:'numeric'});
     const weekdayLabel=new Intl.DateTimeFormat(locale(),{timeZone:'UTC',weekday:'long'});
-    cursor=cursor.startsWith(month)?cursor:month===latest.slice(0,7)?latest:month+'-01';
+    cursor=cursor.startsWith(month) && cursor<=latest?cursor:month===latest.slice(0,7)?latest:month+'-01';
     const state=$('[data-month]',cal);
     state.dataset.month=month;
     state.dataset.cursor=cursor;
@@ -2154,7 +2256,7 @@
       const key=calendarKey(date);
       if (key.startsWith(month)) {
         const attrs=`data-key="${key}" aria-label="${esc(dayLabel.format(date))}" tabindex="${key===cursor?'0':'-1'}"
-          ${key>latest?'disabled':''} ${key===today?'aria-current="date"':''} ${on(wanted('periodo')===key)}`;
+          ${key>latest?'disabled':''} ${key===today?'aria-current="date"':''}`;
         row+=`<td>${button('periodDate',date.getUTCDate(),attrs)}</td>`;
       } else row+='<td></td>';
       if (i%7===6) {
@@ -2166,14 +2268,17 @@
       }
     }
     $('table',cal).innerHTML='<thead><tr>'+cols.join('')+'</tr></thead><tbody>'+body+'</tbody>';
+    paintSelection(cal);
   }
   function togglePeriodCalendar(btn,open=$('#period-calendar').inert) {
     const cal=$('#period-calendar');
-    if (open && !$('[data-month]',cal).dataset.month) {
+    if (open) {
+      delete cal.dataset.start;
+      cal.dataset.mode=periodRange()?'range':'day';
       const latest=dateOf(DATA.newest);
-      const selected=wanted('periodo')||'';
+      const selected=periodRange()?.[0] || wanted('periodo') || '';
       const hasMonth=/^\d{4}-(0[1-9]|1[0-2])(?:-[0-3]\d)?$/.test(selected) && selected.slice(0,7)<=latest.slice(0,7);
-      const cursor=hasMonth && selected.length===10 && selected<=latest && Number.isFinite(+calendarDate(selected)) && calendarKey(calendarDate(selected))===selected?selected:'';
+      const cursor=hasMonth && validDay(selected) && selected<=latest?selected:'';
       drawPeriodMonth(cal,hasMonth?selected.slice(0,7):latest.slice(0,7),cursor);
     }
     cal.inert=!open;
@@ -2547,7 +2652,27 @@
       drawPeriodMonth(cal,next);
       if (btn.disabled) $('[data-do="periodDate"][tabindex="0"]',cal)?.focus();
     },
-    periodDate({key}) {
+    periodMode({btn,value}) {
+      const cal=btn.closest('.period-calendar');
+      cal.dataset.mode=value;
+      delete cal.dataset.start;
+      paintSelection(cal);
+    },
+    periodDate({key,btn}) {
+      const cal=btn.closest('.period-calendar');
+      if(cal.dataset.mode==='range') {
+        const first=cal.dataset.start;
+        if(!first) {
+          cal.dataset.start=key;
+          $('[data-month]',cal).dataset.cursor=key;
+          const previous=$('[data-do=periodDate][tabindex="0"]',cal);
+          if(previous)previous.tabIndex=-1;
+          btn.tabIndex=0;
+          paintSelection(cal);
+          return;
+        }
+        if(first!==key)key=[first,key].sort().join('..');
+      }
       const mobile=$('#panel').contains($('#aside'));
       togglePeriodCalendar($('[data-do="periodCalendar"]'),false);
       filterDay(key);
