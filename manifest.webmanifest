@@ -1,7 +1,7 @@
 {
-  "name": "0dayNews",
-  "short_name": "0dayNews",
-  "description": "0dayNews · Osservatorio indipendente sulla sicurezza informatica",
+  "name": "0DayNews",
+  "short_name": "0DayNews",
+  "description": "0DayNews · Osservatorio indipendente sulla sicurezza informatica",
   "lang": "it",
   "start_url": "./",
   "display": "standalone",

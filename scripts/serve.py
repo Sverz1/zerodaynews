@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Server statico minimo per 0dayNews, con proxy AI locale opzionale.
+"""Server statico minimo per 0DayNews, con proxy AI locale opzionale.
 
 Uso:
     python3 scripts/serve.py [porta] [host]
@@ -116,7 +116,7 @@ def call_openrouter(messages, model, max_tokens, temperature):
             "Authorization": "Bearer " + key,
             "Content-Type": "application/json",
             "HTTP-Referer": "https://sverz1.github.io/zerodaynews/",
-            "X-Title": "0dayNews prompt generator",
+            "X-Title": "0DayNews prompt generator",
         },
         method="POST",
     )
@@ -143,7 +143,7 @@ def call_openrouter(messages, model, max_tokens, temperature):
 
 
 class Handler(http.server.SimpleHTTPRequestHandler):
-    server_version = "0dayNewsLocal/1.0"
+    server_version = "0DayNewsLocal/1.0"
 
     def _json(self, code, payload):
         body = json.dumps(payload, ensure_ascii=False).encode("utf-8")
@@ -218,7 +218,7 @@ def main():
     handler = functools.partial(Handler, directory=root)
     socketserver.TCPServer.allow_reuse_address = True
     with socketserver.ThreadingTCPServer((host, port), handler) as httpd:
-        print(f"0dayNews in ascolto su http://localhost:{port}/ (root: {root})")
+        print(f"0DayNews in ascolto su http://localhost:{port}/ (root: {root})")
         try:
             httpd.serve_forever()
         except KeyboardInterrupt:

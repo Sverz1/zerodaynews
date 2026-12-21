@@ -224,7 +224,7 @@ def render_markdown(data, index):
     item_rows = []
     for date in days:
         rows = sorted(by_date[date], key=lambda it: (-(it.get("added") or 0), it.get("title", "")))
-        lines = [f"# 0dayNews · {date}", "", f"Notizie archiviate: {len(rows)}", ""]
+        lines = [f"# 0DayNews · {date}", "", f"Notizie archiviate: {len(rows)}", ""]
         for it in rows:
             title = it.get("title") or "Senza titolo"
             status = "Scartata" if it.get("scartata") else "Selezionata"
@@ -288,7 +288,7 @@ def render_markdown(data, index):
     poc_items = sum(1 for it in data.get("items", []) if it.get("pocs"))
     poc_links = sum(len(it.get("pocs") or []) for it in data.get("items", []))
     indexed = [
-        "# 0dayNews · Archivio notizie indicizzato", "",
+        "# 0DayNews · Archivio notizie indicizzato", "",
         f"- Snapshot: {data.get('generatedAt', '')}",
         f"- Notizie: {total} · selezionate: {selected} · scartate: {discarded}",
         f"- Notizie con PoC: {poc_items} · link PoC archiviati: {poc_links}",

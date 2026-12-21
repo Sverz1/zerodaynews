@@ -1,6 +1,6 @@
-# 0dayNews
+# 0DayNews
 
-[0dayNews](https://sverz1.github.io/zerodaynews/) è un osservatorio indipendente di cybersecurity in italiano e inglese: feed pubblici, CVE, advisory, PoC pubbliche, KEV e aggiornamenti live. Il sito è statico, senza account, backend o dipendenze a runtime.
+[0DayNews](https://sverz1.github.io/zerodaynews/) è un osservatorio indipendente di cybersecurity in italiano e inglese: feed pubblici, CVE, advisory, PoC pubbliche, KEV e aggiornamenti live. Il sito è statico, senza account, backend o dipendenze a runtime.
 
 ## Avvio locale
 
@@ -37,7 +37,7 @@ python3 -B -m unittest discover -s scripts -p 'test_*.py'
 node scripts/test_editorial.cjs
 ```
 
-Il workflow `.github/workflows/update-data.yml` aggiorna solo 0dayNews e pubblica `data.js` quando cambia.
+Il workflow `.github/workflows/update-data.yml` aggiorna solo 0DayNews e pubblica `data.js` quando cambia.
 
 ## Crediti
 

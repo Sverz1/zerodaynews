@@ -1,4 +1,4 @@
-// 0dayNews · OpenRouter prompt generator helpers
+// 0DayNews · OpenRouter prompt generator helpers
 // Builds a focused meta-prompt for the configured OpenRouter model. The model
 // returns the operational prompt that the reader can copy and run in an
 // authorized lab or assessment scope.

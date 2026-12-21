@@ -1,4 +1,4 @@
-// Locally drawn sprite for 0dayNews.
+// Locally drawn sprite for 0DayNews.
 document.body.insertAdjacentHTML('afterbegin', `<svg width="0" height="0" aria-hidden="true" style="position:absolute">
   <defs>
     <!-- Derive the alpha silhouette of the local monochrome mark on white. -->

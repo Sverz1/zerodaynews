@@ -5,7 +5,7 @@
   const $$ = (s, root=document) => [...root.querySelectorAll(s)];
   const geo = false;
   const base = '';
-  const brand = '0dayNews';
+  const brand = '0DayNews';
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   const PAGE = 24;
   const store = {
@@ -463,7 +463,7 @@
     $('#reader').innerHTML=`
     <header class="top columns">
       <div class="word">
-        <h1><a class="brand" href="?lang=${lang}" aria-label="0dayNews · ${text('Torna alla pagina iniziale','Back to home')}"><span>0day<span>News</span></span></a></h1>
+        <h1><a class="brand" href="?lang=${lang}" aria-label="0DayNews · ${text('Torna alla pagina iniziale','Back to home')}"><span>0Day<span>News</span></span></a></h1>
       </div>
       <div class="find">
         <div class="find-controls">
@@ -1137,8 +1137,8 @@
     const registry=registryOnly?'CVE.org':'NIST / NVD';
     const verified=checked || registryOnly || (canonical && safeUrl(url).toUpperCase()===canonical.toUpperCase());
     const notice=upcoming?text(
-      'Etichetta di 0dayNews. Pubblicato su CVE.org, assente da NVD alla verifica del ',
-      '0dayNews label. Published on CVE.org, absent from NVD when checked on ')+full(Date.parse(listing.checkedAt)/1000):'';
+      'Etichetta di 0DayNews. Pubblicato su CVE.org, assente da NVD alla verifica del ',
+      '0DayNews label. Published on CVE.org, absent from NVD when checked on ')+full(Date.parse(listing.checkedAt)/1000):'';
     const flag=upcoming && !extra?`<span class="upcoming" tabindex="0" role="note" ${label('Upcoming · '+notice,notice)}>Upcoming</span>`:'';
     if (omitRepeatedId) return `<span class="risk sev-${severity}">
       ${product?`<span>${esc(product)}</span>`:''}<span>${rating}</span>${n==null?'':`<span>CVSS ${score(n)}</span>`}

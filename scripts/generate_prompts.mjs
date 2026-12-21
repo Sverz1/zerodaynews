@@ -86,7 +86,7 @@ async function chat({ model, messages, maxTokens = 6000, temperature = 0.15, tim
           'Content-Type': 'application/json',
           'Authorization': 'Bearer ' + API_KEY,
           'HTTP-Referer': 'https://sverz1.github.io/zerodaynews/',
-          'X-Title': '0dayNews vertical prompt cache'
+          'X-Title': '0DayNews vertical prompt cache'
         },
         body,
         signal: AbortSignal.timeout(timeoutMs)
@@ -162,7 +162,7 @@ async function fetchCveRecord(code) {
   for (const item of candidates) {
     try {
       const res = await fetch(item.url, {
-        headers: { 'User-Agent': '0dayNews prompt pipeline', 'Accept': 'application/json' },
+        headers: { 'User-Agent': '0DayNews prompt pipeline', 'Accept': 'application/json' },
         signal: AbortSignal.timeout(30000)
       });
       if (!res.ok) continue;
@@ -233,7 +233,7 @@ async function pocEvidence(poc, selectedCode) {
       for (const name of ['README.md', 'readme.md']) {
         try {
           const res = await fetch(`https://raw.githubusercontent.com/${repo}/HEAD/${name}`, {
-            headers: { 'User-Agent': '0dayNews prompt pipeline' }, signal: AbortSignal.timeout(20000)
+            headers: { 'User-Agent': '0DayNews prompt pipeline' }, signal: AbortSignal.timeout(20000)
           });
           if (!res.ok) continue;
           const text = await res.text();
@@ -279,7 +279,7 @@ async function fetchUrlSource(url, { limit = MAX_URL_SOURCE_CHARS, kind = 'refer
     const entry = { url: clean, kind, label, tags, fetchedAt: new Date().toISOString(), status: 0, contentType: '', text: '', truncated: false, error: '' };
     try {
       const res = await fetch(clean, {
-        headers: { 'User-Agent': 'Mozilla/5.0 (compatible; 0dayNews-research/1.0)', 'Accept': 'text/html,application/xhtml+xml,text/plain,application/json,text/x-diff,*/*' },
+        headers: { 'User-Agent': 'Mozilla/5.0 (compatible; 0DayNews-research/1.0)', 'Accept': 'text/html,application/xhtml+xml,text/plain,application/json,text/x-diff,*/*' },
         redirect: 'follow', signal: AbortSignal.timeout(Number(process.env.SOURCE_TIMEOUT_MS) || 15000)
       });
       entry.status = res.status;
