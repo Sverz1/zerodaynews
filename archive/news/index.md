@@ -1,13 +1,13 @@
 # 0dayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-21T09:01:21.207055Z
-- Notizie: 1305 · selezionate: 1279 · scartate: 26
+- Snapshot: 2026-12-21T09:11:00.111656Z
+- Notizie: 1308 · selezionate: 1282 · scartate: 26
 - Notizie con PoC: 73 · link PoC archiviati: 3452
 - PoC locali: 765
 
 ## Giorni
 
-- [2026-12-21](2026-12-21.md) — 15 notizie
+- [2026-12-21](2026-12-21.md) — 18 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
 - [2026-12-18](2026-12-18.md) — 121 notizie
@@ -65,19 +65,19 @@
 
 ## Categorie
 
-- **ai** — 293 notizie
+- **ai** — 296 notizie
 - **altro** — 22 notizie
 - **analisi** — 2 notizie
 - **breach** — 248 notizie
 - **cloud** — 138 notizie
 - **crypto** — 69 notizie
-- **difesa** — 237 notizie
+- **difesa** — 239 notizie
 - **identita** — 89 notizie
 - **malware** — 447 notizie
 - **mobile** — 48 notizie
 - **network** — 127 notizie
 - **ot** — 46 notizie
-- **policy** — 94 notizie
+- **policy** — 95 notizie
 - **redteam** — 380 notizie
 - **ricerca** — 184 notizie
 - **supply** — 41 notizie
@@ -87,7 +87,7 @@
 
 ## Fonti
 
-- **agendadigitale** — 11 notizie
+- **agendadigitale** — 12 notizie
 - **amnesty** — 3 notizie
 - **bleeping_gnews** — 123 notizie
 - **bleeping_mobile** — 5 notizie
@@ -99,7 +99,7 @@
 - **cloudflareblog** — 10 notizie
 - **crowdstrike** — 10 notizie
 - **cyberscoop** — 8 notizie
-- **cybersecurity360** — 8 notizie
+- **cybersecurity360** — 9 notizie
 - **darkreading** — 48 notizie
 - **exploitdb** — 12 notizie
 - **fulldisclosure** — 15 notizie
@@ -129,7 +129,7 @@
 - **sansisc** — 6 notizie
 - **securelist** — 10 notizie
 - **securityaffairs** — 19 notizie
-- **securityweek_gnews** — 109 notizie
+- **securityweek_gnews** — 110 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 20 notizie
 - **sonatype** — 10 notizie
@@ -358,8 +358,11 @@
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | securityaffairs | Fake Christmas invitations used to install remote control software ScreenConnect |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | thn | FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | agendadigitale | Cybersecurity, quando il legittimo interesse giustifica i controlli sui dati |
+| [2026-12-21](2026-12-21.md) | Selezionata | difesa | cybersecurity360 | Crittografia post quantica, perché le banche non possono più aspettare |
 | [2026-12-21](2026-12-21.md) | Selezionata | identita | bleeping_gnews | Critical Keycloak flaw reportedly exploited to hijack accounts |
+| [2026-12-21](2026-12-21.md) | Selezionata | policy | securityweek_gnews | Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations |
 | [2026-12-21](2026-12-21.md) | Selezionata | policy | hackernews | Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography |
+| [2026-12-21](2026-12-21.md) | Selezionata | difesa | agendadigitale | AI Act e deepfake non consensuali, perché il divieto europeo non basta |
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | malwarebytes | A week in security (December 14 - December 20) |
 | [2026-12-20](2026-12-20.md) | Selezionata | breach | helpnet | Week in review: Deloitte breach exposes staff data, NemesIIS attacks escalate to ransomware |
 | [2026-12-20](2026-12-20.md) | Selezionata | policy | record | Senate approves FISA renewal, sending it to Trump |
