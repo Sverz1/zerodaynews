@@ -69,6 +69,20 @@
     "snapshot_kind": "readme",
     "url": "https://github.com/0xahmetcan/nemesiis-wazuh-detection-lab"
   },
+  "https://github.com/0xcccc666/cve-2020-1472_Tool-collection": {
+    "captured_at": "2026-12-21",
+    "captured_time": "2026-12-21T13:52:08Z",
+    "cves": [
+      "CVE-2020-1472"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/0xcccc666/cve-2020-1472_Tool-collection.md",
+    "remote_alive": true,
+    "repo": "0xcccc666/cve-2020-1472_Tool-collection",
+    "size": 3089,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/0xcccc666/cve-2020-1472_Tool-collection"
+  },
   "https://github.com/0xcypher110/nginx2root_lab": {
     "captured_at": "2026-12-21",
     "captured_time": "2026-12-21T04:09:24Z",
@@ -82,6 +96,20 @@
     "size": 3023,
     "snapshot_kind": "readme",
     "url": "https://github.com/0xcypher110/nginx2root_lab"
+  },
+  "https://github.com/0xkami/CVE-2020-1472": {
+    "captured_at": "2026-12-21",
+    "captured_time": "2026-12-21T13:52:08Z",
+    "cves": [
+      "CVE-2020-1472"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/0xkami/CVE-2020-1472.md",
+    "remote_alive": true,
+    "repo": "0xkami/CVE-2020-1472",
+    "size": 327,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/0xkami/CVE-2020-1472"
   },
   "https://github.com/0xnoobsec/PHP2SHELL": {
     "captured_at": "2026-12-21",
@@ -124,6 +152,20 @@
     "size": 32444,
     "snapshot_kind": "zip",
     "url": "https://github.com/0xsaju/nginx-exploits"
+  },
+  "https://github.com/100HnoMeuNome/ZeroLogon-CVE-2020-1472-lab": {
+    "captured_at": "2026-12-21",
+    "captured_time": "2026-12-21T13:52:08Z",
+    "cves": [
+      "CVE-2020-1472"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/100HnoMeuNome/ZeroLogon-CVE-2020-1472-lab.md",
+    "remote_alive": true,
+    "repo": "100HnoMeuNome/ZeroLogon-CVE-2020-1472-lab",
+    "size": 6477,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/100HnoMeuNome/ZeroLogon-CVE-2020-1472-lab"
   },
   "https://github.com/1337g/CVE-2017-10271": {
     "captured_at": "2026-12-21",
@@ -180,6 +222,20 @@
     "size": 9401,
     "snapshot_kind": "zip",
     "url": "https://github.com/34zY/DirtyWrap"
+  },
+  "https://github.com/422926799/CVE-2020-1472": {
+    "captured_at": "2026-12-21",
+    "captured_time": "2026-12-21T13:52:08Z",
+    "cves": [
+      "CVE-2020-1472"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/422926799/CVE-2020-1472.md",
+    "remote_alive": true,
+    "repo": "422926799/CVE-2020-1472",
+    "size": 345,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/422926799/CVE-2020-1472"
   },
   "https://github.com/7kbstorm/WebLogic_CNVD_C2019_48814": {
     "captured_at": "2026-12-21",
@@ -391,6 +447,48 @@
     "snapshot_kind": "zip",
     "url": "https://github.com/Anhydrite/dirtywrap"
   },
+  "https://github.com/Anonymous-Family/CVE-2020-1472": {
+    "captured_at": "2026-12-21",
+    "captured_time": "2026-12-21T13:52:08Z",
+    "cves": [
+      "CVE-2020-1472"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/Anonymous-Family/CVE-2020-1472.md",
+    "remote_alive": true,
+    "repo": "Anonymous-Family/CVE-2020-1472",
+    "size": 1572,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/Anonymous-Family/CVE-2020-1472"
+  },
+  "https://github.com/Anonymous-Family/Zero-day-scanning": {
+    "captured_at": "2026-12-21",
+    "captured_time": "2026-12-21T13:52:08Z",
+    "cves": [
+      "CVE-2020-1472"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/Anonymous-Family/Zero-day-scanning.md",
+    "remote_alive": true,
+    "repo": "Anonymous-Family/Zero-day-scanning",
+    "size": 5583,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/Anonymous-Family/Zero-day-scanning"
+  },
+  "https://github.com/Anthonyc3rb3ru5/ZeroLogon-to-Shell": {
+    "captured_at": "2026-12-21",
+    "captured_time": "2026-12-21T13:52:08Z",
+    "cves": [
+      "CVE-2020-1472"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/Anthonyc3rb3ru5/ZeroLogon-to-Shell.md",
+    "remote_alive": true,
+    "repo": "Anthonyc3rb3ru5/ZeroLogon-to-Shell",
+    "size": 812,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/Anthonyc3rb3ru5/ZeroLogon-to-Shell"
+  },
   "https://github.com/ArchonXDeadLocksecurity/ArchonX-PHP2Shell": {
     "captured_at": "2026-12-21",
     "captured_time": "2026-12-21T02:22:24Z",
@@ -517,6 +615,20 @@
     "snapshot_kind": "zip",
     "url": "https://github.com/BanroxArt/nemesiis-sweep"
   },
+  "https://github.com/BegdeBekir/ZeroLogonCheck": {
+    "captured_at": "2026-12-21",
+    "captured_time": "2026-12-21T13:52:08Z",
+    "cves": [
+      "CVE-2020-1472"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/BegdeBekir/ZeroLogonCheck.md",
+    "remote_alive": true,
+    "repo": "BegdeBekir/ZeroLogonCheck",
+    "size": 883,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/BegdeBekir/ZeroLogonCheck"
+  },
   "https://github.com/BigBIueWhale/cve-2026-98432-kernel-upgrade": {
     "captured_at": "2026-12-21",
     "captured_time": "2026-12-21T02:22:24Z",
@@ -587,6 +699,20 @@
     "snapshot_kind": "zip",
     "url": "https://github.com/BusyBox13/CVE-2026-145930"
   },
+  "https://github.com/CPO-EH/CVE-2020-1472_ZeroLogonChecker": {
+    "captured_at": "2026-12-21",
+    "captured_time": "2026-12-21T13:52:08Z",
+    "cves": [
+      "CVE-2020-1472"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/CPO-EH/CVE-2020-1472_ZeroLogonChecker.md",
+    "remote_alive": true,
+    "repo": "CPO-EH/CVE-2020-1472_ZeroLogonChecker",
+    "size": 316,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/CPO-EH/CVE-2020-1472_ZeroLogonChecker"
+  },
   "https://github.com/CPS-GAMES/CVE-2026-142748-NemesIIS-Scanner": {
     "captured_at": "2026-12-21",
     "captured_time": "2026-12-21T02:28:08Z",
@@ -614,6 +740,20 @@
     "size": 8936,
     "snapshot_kind": "zip",
     "url": "https://github.com/CVEs-Labs/CVE-2026-145693"
+  },
+  "https://github.com/CanciuCostin/CVE-2020-1472": {
+    "captured_at": "2026-12-21",
+    "captured_time": "2026-12-21T13:52:08Z",
+    "cves": [
+      "CVE-2020-1472"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/CanciuCostin/CVE-2020-1472.md",
+    "remote_alive": true,
+    "repo": "CanciuCostin/CVE-2020-1472",
+    "size": 2543,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/CanciuCostin/CVE-2020-1472"
   },
   "https://github.com/CaterMaoZi/CVE-2026-111497-POC": {
     "captured_at": "2026-12-21",
@@ -1063,6 +1203,34 @@
     "snapshot_kind": "readme",
     "url": "https://github.com/EterNullSec/java4shell-defensive-lab"
   },
+  "https://github.com/Exploitspacks/CVE-2020-1472": {
+    "captured_at": "2026-12-21",
+    "captured_time": "2026-12-21T13:52:08Z",
+    "cves": [
+      "CVE-2020-1472"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/Exploitspacks/CVE-2020-1472.md",
+    "remote_alive": true,
+    "repo": "Exploitspacks/CVE-2020-1472",
+    "size": 303,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/Exploitspacks/CVE-2020-1472"
+  },
+  "https://github.com/F1cus2/-11.-Python-10-Fakhretdinov-D-HW10": {
+    "captured_at": "2026-12-21",
+    "captured_time": "2026-12-21T13:52:08Z",
+    "cves": [
+      "CVE-2020-1472"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/F1cus2/-11.-Python-10-Fakhretdinov-D-HW10.md",
+    "remote_alive": true,
+    "repo": "F1cus2/-11.-Python-10-Fakhretdinov-D-HW10",
+    "size": 2375,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/F1cus2/-11.-Python-10-Fakhretdinov-D-HW10"
+  },
   "https://github.com/FarhadHosen101/PHP2Shell-CVE-2026-109619": {
     "captured_at": "2026-12-21",
     "captured_time": "2026-12-21T02:22:24Z",
@@ -1174,6 +1342,20 @@
     "size": 45599,
     "snapshot_kind": "zip",
     "url": "https://github.com/FranklinF25/http2shell"
+  },
+  "https://github.com/G0urmetD/Zerologon-CVE-2020-1472": {
+    "captured_at": "2026-12-21",
+    "captured_time": "2026-12-21T13:52:08Z",
+    "cves": [
+      "CVE-2020-1472"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/G0urmetD/Zerologon-CVE-2020-1472.md",
+    "remote_alive": true,
+    "repo": "G0urmetD/Zerologon-CVE-2020-1472",
+    "size": 313,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/G0urmetD/Zerologon-CVE-2020-1472"
   },
   "https://github.com/GarphenGate/cve-2026-98432-defender-toolkit": {
     "captured_at": "2026-12-21",
@@ -1538,6 +1720,34 @@
     "size": 962,
     "snapshot_kind": "readme",
     "url": "https://github.com/JamesDarf/tarpioka"
+  },
+  "https://github.com/JayP232/The_big_Zero": {
+    "captured_at": "2026-12-21",
+    "captured_time": "2026-12-21T13:52:08Z",
+    "cves": [
+      "CVE-2020-1472"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/JayP232/The_big_Zero.md",
+    "remote_alive": true,
+    "repo": "JayP232/The_big_Zero",
+    "size": 289,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/JayP232/The_big_Zero"
+  },
+  "https://github.com/JeNilSE/CVE-2020-1472-ZeroLogon-Analysis": {
+    "captured_at": "2026-12-21",
+    "captured_time": "2026-12-21T13:52:08Z",
+    "cves": [
+      "CVE-2020-1472"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/JeNilSE/CVE-2020-1472-ZeroLogon-Analysis.md",
+    "remote_alive": true,
+    "repo": "JeNilSE/CVE-2020-1472-ZeroLogon-Analysis",
+    "size": 329,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/JeNilSE/CVE-2020-1472-ZeroLogon-Analysis"
   },
   "https://github.com/Jerczey/java4shell-ansible-detection": {
     "captured_at": "2026-12-21",
@@ -2253,6 +2463,20 @@
     "snapshot_kind": "zip",
     "url": "https://github.com/Mydxx/NemesIIS-Sentinel"
   },
+  "https://github.com/NAXG/CVE-2020-1472": {
+    "captured_at": "2026-12-21",
+    "captured_time": "2026-12-21T13:52:08Z",
+    "cves": [
+      "CVE-2020-1472"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/NAXG/CVE-2020-1472.md",
+    "remote_alive": true,
+    "repo": "NAXG/CVE-2020-1472",
+    "size": 1514,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/NAXG/CVE-2020-1472"
+  },
   "https://github.com/NCBrady/NemesIIS": {
     "captured_at": "2026-12-21",
     "captured_time": "2026-12-21T02:22:24Z",
@@ -2323,6 +2547,20 @@
     "snapshot_kind": "readme",
     "url": "https://github.com/Nebur692/php-legacy-ubuntu"
   },
+  "https://github.com/Nekoox/zerologon": {
+    "captured_at": "2026-12-21",
+    "captured_time": "2026-12-21T13:52:08Z",
+    "cves": [
+      "CVE-2020-1472"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/Nekoox/zerologon.md",
+    "remote_alive": true,
+    "repo": "Nekoox/zerologon",
+    "size": 281,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/Nekoox/zerologon"
+  },
   "https://github.com/NewbieMt/php2shell-header-amplification-poc": {
     "captured_at": "2026-12-21",
     "captured_time": "2026-12-21T02:22:24Z",
@@ -2364,6 +2602,20 @@
     "size": 83626,
     "snapshot_kind": "zip",
     "url": "https://github.com/Nexxus67/CVE-2026-123633-PoC"
+  },
+  "https://github.com/NickSanzotta/zeroscan": {
+    "captured_at": "2026-12-21",
+    "captured_time": "2026-12-21T13:52:08Z",
+    "cves": [
+      "CVE-2020-1472"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/NickSanzotta/zeroscan.md",
+    "remote_alive": true,
+    "repo": "NickSanzotta/zeroscan",
+    "size": 291,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/NickSanzotta/zeroscan"
   },
   "https://github.com/NinjaMinjax/CVE-2026-142748-NemesIIS-Win2012R2-Fix": {
     "captured_at": "2026-12-21",
@@ -2533,6 +2785,20 @@
     "snapshot_kind": "zip",
     "url": "https://github.com/PVY-Smit/php2shell-defender"
   },
+  "https://github.com/PakwanSK/Simulating-and-preventing-Zerologon-CVE-2020-1472-vulnerability-attacks.": {
+    "captured_at": "2026-12-21",
+    "captured_time": "2026-12-21T13:52:08Z",
+    "cves": [
+      "CVE-2020-1472"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/PakwanSK/Simulating-and-preventing-Zerologon-CVE-2020-1472-vulnerability-attacks..md",
+    "remote_alive": true,
+    "repo": "PakwanSK/Simulating-and-preventing-Zerologon-CVE-2020-1472-vulnerability-attacks.",
+    "size": 1483,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/PakwanSK/Simulating-and-preventing-Zerologon-CVE-2020-1472-vulnerability-attacks."
+  },
   "https://github.com/Pamircil/Symantec-DLP-25.x-26.x-CVE-2026-114938-Java4Shell-Fixing": {
     "captured_at": "2026-12-21",
     "captured_time": "2026-12-21T02:22:24Z",
@@ -2630,6 +2896,20 @@
     "size": 2532,
     "snapshot_kind": "zip",
     "url": "https://github.com/PrasanthNarava/zero-day-php-rce-mitigation"
+  },
+  "https://github.com/Privia-Security/ADZero": {
+    "captured_at": "2026-12-21",
+    "captured_time": "2026-12-21T13:52:08Z",
+    "cves": [
+      "CVE-2020-1472"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/Privia-Security/ADZero.md",
+    "remote_alive": true,
+    "repo": "Privia-Security/ADZero",
+    "size": 3138,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/Privia-Security/ADZero"
   },
   "https://github.com/ProbiusOfficial/CVE-2026-127507": {
     "captured_at": "2026-12-21",
@@ -2827,6 +3107,34 @@
     "snapshot_kind": "zip",
     "url": "https://github.com/RekhanshRajput/CVE-2026-142748-IIS"
   },
+  "https://github.com/RicYaben/CVE-2020-1472-LAB": {
+    "captured_at": "2026-12-21",
+    "captured_time": "2026-12-21T13:52:08Z",
+    "cves": [
+      "CVE-2020-1472"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/RicYaben/CVE-2020-1472-LAB.md",
+    "remote_alive": true,
+    "repo": "RicYaben/CVE-2020-1472-LAB",
+    "size": 301,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/RicYaben/CVE-2020-1472-LAB"
+  },
+  "https://github.com/Rvn0xsy/ZeroLogon": {
+    "captured_at": "2026-12-21",
+    "captured_time": "2026-12-21T13:52:08Z",
+    "cves": [
+      "CVE-2020-1472"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/Rvn0xsy/ZeroLogon.md",
+    "remote_alive": true,
+    "repo": "Rvn0xsy/ZeroLogon",
+    "size": 549,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/Rvn0xsy/ZeroLogon"
+  },
   "https://github.com/SAIM28826/NemesIIS-CVE-2026-142748": {
     "captured_at": "2026-12-21",
     "captured_time": "2026-12-21T02:22:24Z",
@@ -2995,6 +3303,20 @@
     "snapshot_kind": "zip",
     "url": "https://github.com/Secragon/node2shell-radar"
   },
+  "https://github.com/SecuraBV/CVE-2020-1472": {
+    "captured_at": "2026-12-21",
+    "captured_time": "2026-12-21T13:52:08Z",
+    "cves": [
+      "CVE-2020-1472"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/SecuraBV/CVE-2020-1472.md",
+    "remote_alive": true,
+    "repo": "SecuraBV/CVE-2020-1472",
+    "size": 1739,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/SecuraBV/CVE-2020-1472"
+  },
   "https://github.com/SecuritahGuy/IIS-Sentinel-CVE-2026-142748": {
     "captured_at": "2026-12-21",
     "captured_time": "2026-12-21T02:22:24Z",
@@ -3022,6 +3344,20 @@
     "size": 4526,
     "snapshot_kind": "zip",
     "url": "https://github.com/SkyBlueEternal/CNVD-C-2019-48814-CNNVD-201904-961"
+  },
+  "https://github.com/Smileyface101/CrushFTP-AS2-Bypass-Research-CVE-2025-54309": {
+    "captured_at": "2026-12-21",
+    "captured_time": "2026-12-21T13:52:08Z",
+    "cves": [
+      "CVE-2025-54309"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/Smileyface101/CrushFTP-AS2-Bypass-Research-CVE-2025-54309.md",
+    "remote_alive": true,
+    "repo": "Smileyface101/CrushFTP-AS2-Bypass-Research-CVE-2025-54309",
+    "size": 9767,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/Smileyface101/CrushFTP-AS2-Bypass-Research-CVE-2025-54309"
   },
   "https://github.com/SomeTech01/NemesIIS-CVE-2026-142748-parser": {
     "captured_at": "2026-12-21",
@@ -3317,6 +3653,34 @@
     "snapshot_kind": "zip",
     "url": "https://github.com/Tokami05/NemesIIS-CVE-2026-142748"
   },
+  "https://github.com/TuanCui22/ZerologonWithImpacket-CVE2020-1472": {
+    "captured_at": "2026-12-21",
+    "captured_time": "2026-12-21T13:52:08Z",
+    "cves": [
+      "CVE-2020-1472"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/TuanCui22/ZerologonWithImpacket-CVE2020-1472.md",
+    "remote_alive": true,
+    "repo": "TuanCui22/ZerologonWithImpacket-CVE2020-1472",
+    "size": 2527,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/TuanCui22/ZerologonWithImpacket-CVE2020-1472"
+  },
+  "https://github.com/Udyz/Zerologon": {
+    "captured_at": "2026-12-21",
+    "captured_time": "2026-12-21T13:52:08Z",
+    "cves": [
+      "CVE-2020-1472"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/Udyz/Zerologon.md",
+    "remote_alive": true,
+    "repo": "Udyz/Zerologon",
+    "size": 250,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/Udyz/Zerologon"
+  },
   "https://github.com/VABISMO/nginx2root": {
     "captured_at": "2026-12-21",
     "captured_time": "2026-12-21T04:09:24Z",
@@ -3387,6 +3751,20 @@
     "snapshot_kind": "zip",
     "url": "https://github.com/VoidCatalyst/php2shell-scanner"
   },
+  "https://github.com/VoidSec/CVE-2020-1472": {
+    "captured_at": "2026-12-21",
+    "captured_time": "2026-12-21T13:52:08Z",
+    "cves": [
+      "CVE-2020-1472"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/VoidSec/CVE-2020-1472.md",
+    "remote_alive": true,
+    "repo": "VoidSec/CVE-2020-1472",
+    "size": 7680,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/VoidSec/CVE-2020-1472"
+  },
   "https://github.com/WKL-Sec/CVE-2026-109618": {
     "captured_at": "2026-12-21",
     "captured_time": "2026-12-21T02:22:24Z",
@@ -3428,6 +3806,34 @@
     "size": 13496,
     "snapshot_kind": "zip",
     "url": "https://github.com/WebInspectPro/php2shell-poc"
+  },
+  "https://github.com/Whippet0/CVE-2020-1472": {
+    "captured_at": "2026-12-21",
+    "captured_time": "2026-12-21T13:52:08Z",
+    "cves": [
+      "CVE-2020-1472"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/Whippet0/CVE-2020-1472.md",
+    "remote_alive": true,
+    "repo": "Whippet0/CVE-2020-1472",
+    "size": 239,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/Whippet0/CVE-2020-1472"
+  },
+  "https://github.com/WiIs0n/Zerologon_CVE-2020-1472": {
+    "captured_at": "2026-12-21",
+    "captured_time": "2026-12-21T13:52:08Z",
+    "cves": [
+      "CVE-2020-1472"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/WiIs0n/Zerologon_CVE-2020-1472.md",
+    "remote_alive": true,
+    "repo": "WiIs0n/Zerologon_CVE-2020-1472",
+    "size": 1232,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/WiIs0n/Zerologon_CVE-2020-1472"
   },
   "https://github.com/World-Zone-Tecnologia/nemesiis-weaxor": {
     "captured_at": "2026-12-21",
@@ -3526,6 +3932,20 @@
     "size": 68170,
     "snapshot_kind": "zip",
     "url": "https://github.com/Ya0h4cker/CVE-2026-109618-and-CVE-2026-109619"
+  },
+  "https://github.com/YossiSassi/ZeroLogon-Exploitation-Check": {
+    "captured_at": "2026-12-21",
+    "captured_time": "2026-12-21T13:52:08Z",
+    "cves": [
+      "CVE-2020-1472"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/YossiSassi/ZeroLogon-Exploitation-Check.md",
+    "remote_alive": true,
+    "repo": "YossiSassi/ZeroLogon-Exploitation-Check",
+    "size": 1107,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/YossiSassi/ZeroLogon-Exploitation-Check"
   },
   "https://github.com/Yuusuke4/WebLogic_CNVD_C_2019_48814": {
     "captured_at": "2026-12-21",
@@ -3652,6 +4072,20 @@
     "size": 48532,
     "snapshot_kind": "readme",
     "url": "https://github.com/aarsaputra/php2shell"
+  },
+  "https://github.com/abdullah50i/internal-penetration-testing-project-using-Metasploit": {
+    "captured_at": "2026-12-21",
+    "captured_time": "2026-12-21T13:52:08Z",
+    "cves": [
+      "CVE-2020-1472"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/abdullah50i/internal-penetration-testing-project-using-Metasploit.md",
+    "remote_alive": true,
+    "repo": "abdullah50i/internal-penetration-testing-project-using-Metasploit",
+    "size": 379,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/abdullah50i/internal-penetration-testing-project-using-Metasploit"
   },
   "https://github.com/abraxas/php-stale-global-uaf": {
     "captured_at": "2026-12-21",
@@ -4465,6 +4899,20 @@
     "snapshot_kind": "readme",
     "url": "https://github.com/bastet-ai/brotli-firing-range"
   },
+  "https://github.com/bb00/zer0dump": {
+    "captured_at": "2026-12-21",
+    "captured_time": "2026-12-21T13:52:08Z",
+    "cves": [
+      "CVE-2020-1472"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/bb00/zer0dump.md",
+    "remote_alive": true,
+    "repo": "bb00/zer0dump",
+    "size": 522,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/bb00/zer0dump"
+  },
   "https://github.com/bdziyi/CVE-2026-127507": {
     "captured_at": "2026-12-21",
     "captured_time": "2026-12-21T02:22:24Z",
@@ -4535,6 +4983,20 @@
     "snapshot_kind": "zip",
     "url": "https://github.com/bkirkware/j4s-checker"
   },
+  "https://github.com/blackh00d/zerologon-poc": {
+    "captured_at": "2026-12-21",
+    "captured_time": "2026-12-21T13:52:08Z",
+    "cves": [
+      "CVE-2020-1472"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/blackh00d/zerologon-poc.md",
+    "remote_alive": true,
+    "repo": "blackh00d/zerologon-poc",
+    "size": 373,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/blackh00d/zerologon-poc"
+  },
   "https://github.com/blkph0x/CVE-2026-109619-ZendPipelineLab": {
     "captured_at": "2026-12-21",
     "captured_time": "2026-12-21T02:22:24Z",
@@ -4562,6 +5024,20 @@
     "size": 436833,
     "snapshot_kind": "zip",
     "url": "https://github.com/blkph0x/CVE-2026-119618-mod_http2-lab"
+  },
+  "https://github.com/blueisbeautiful/CVE-2025-54309": {
+    "captured_at": "2026-12-21",
+    "captured_time": "2026-12-21T13:52:08Z",
+    "cves": [
+      "CVE-2025-54309"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/blueisbeautiful/CVE-2025-54309.md",
+    "remote_alive": true,
+    "repo": "blueisbeautiful/CVE-2025-54309",
+    "size": 2135,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/blueisbeautiful/CVE-2025-54309"
   },
   "https://github.com/bmcculley/CVE-2017-10271": {
     "captured_at": "2026-12-21",
@@ -4674,6 +5150,20 @@
     "size": 223307,
     "snapshot_kind": "zip",
     "url": "https://github.com/carlbeckel/php2shell-check"
+  },
+  "https://github.com/carlos55ml/zerologon": {
+    "captured_at": "2026-12-21",
+    "captured_time": "2026-12-21T13:52:08Z",
+    "cves": [
+      "CVE-2020-1472"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/carlos55ml/zerologon.md",
+    "remote_alive": true,
+    "repo": "carlos55ml/zerologon",
+    "size": 1888,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/carlos55ml/zerologon"
   },
   "https://github.com/carlosbustillordguez/cve-2026-98432-mitigation": {
     "captured_at": "2026-12-21",
@@ -4815,6 +5305,20 @@
     "snapshot_kind": "zip",
     "url": "https://github.com/cjjduck/weblogic_wls_wsat_rce"
   },
+  "https://github.com/ckq7703/CVE-2020-1472": {
+    "captured_at": "2026-12-21",
+    "captured_time": "2026-12-21T13:52:08Z",
+    "cves": [
+      "CVE-2020-1472"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/ckq7703/CVE-2020-1472.md",
+    "remote_alive": true,
+    "repo": "ckq7703/CVE-2020-1472",
+    "size": 223,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/ckq7703/CVE-2020-1472"
+  },
   "https://github.com/clearhandreview/panos-php2shell-defense": {
     "captured_at": "2026-12-21",
     "captured_time": "2026-12-21T02:22:24Z",
@@ -4884,6 +5388,20 @@
     "size": 19639,
     "snapshot_kind": "zip",
     "url": "https://github.com/coboliqcom/cve-2026-145930-dirty-wrap-ktls-safe-rust"
+  },
+  "https://github.com/commit2main/zerologon-lab": {
+    "captured_at": "2026-12-21",
+    "captured_time": "2026-12-21T13:52:08Z",
+    "cves": [
+      "CVE-2020-1472"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/commit2main/zerologon-lab.md",
+    "remote_alive": true,
+    "repo": "commit2main/zerologon-lab",
+    "size": 957,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/commit2main/zerologon-lab"
   },
   "https://github.com/covertswarmlabs/IIS-Vuln-Patch-Check": {
     "captured_at": "2026-12-21",
@@ -5488,6 +6006,20 @@
     "snapshot_kind": "zip",
     "url": "https://github.com/dinosn/cve-2026-76466"
   },
+  "https://github.com/dirkjanm/CVE-2020-1472": {
+    "captured_at": "2026-12-21",
+    "captured_time": "2026-12-21T13:52:08Z",
+    "cves": [
+      "CVE-2020-1472"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/dirkjanm/CVE-2020-1472.md",
+    "remote_alive": true,
+    "repo": "dirkjanm/CVE-2020-1472",
+    "size": 2359,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/dirkjanm/CVE-2020-1472"
+  },
   "https://github.com/djad04/php2shell-deep-dive": {
     "captured_at": "2026-12-21",
     "captured_time": "2026-12-21T02:22:24Z",
@@ -5726,6 +6258,20 @@
     "snapshot_kind": "zip",
     "url": "https://github.com/emnsec/emn-iis-threat-scanner"
   },
+  "https://github.com/erk3/zeroscan": {
+    "captured_at": "2026-12-21",
+    "captured_time": "2026-12-21T13:52:08Z",
+    "cves": [
+      "CVE-2020-1472"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/erk3/zeroscan.md",
+    "remote_alive": true,
+    "repo": "erk3/zeroscan",
+    "size": 5446,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/erk3/zeroscan"
+  },
   "https://github.com/evenomn/CVE-2026-129496": {
     "captured_at": "2026-12-21",
     "captured_time": "2026-12-21T04:09:24Z",
@@ -5949,6 +6495,20 @@
     "size": 5275,
     "snapshot_kind": "zip",
     "url": "https://github.com/fmdiscioglu/php-cve-2026-109619-checker"
+  },
+  "https://github.com/foregenix/CVE-2025-54309": {
+    "captured_at": "2026-12-21",
+    "captured_time": "2026-12-21T13:52:08Z",
+    "cves": [
+      "CVE-2025-54309"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/foregenix/CVE-2025-54309.md",
+    "remote_alive": true,
+    "repo": "foregenix/CVE-2025-54309",
+    "size": 297,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/foregenix/CVE-2025-54309"
   },
   "https://github.com/fortbridge/cve-2026-111497-wordpress-pingback-brotli": {
     "captured_at": "2026-12-21",
@@ -6371,6 +6931,20 @@
     "snapshot_kind": "zip",
     "url": "https://github.com/githubcdr/nginx-ingress-controller"
   },
+  "https://github.com/googlesky/CVE-2020-1472": {
+    "captured_at": "2026-12-21",
+    "captured_time": "2026-12-21T13:52:08Z",
+    "cves": [
+      "CVE-2020-1472"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/googlesky/CVE-2020-1472.md",
+    "remote_alive": true,
+    "repo": "googlesky/CVE-2020-1472",
+    "size": 4144,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/googlesky/CVE-2020-1472"
+  },
   "https://github.com/googlesky/CVE-2026-111497": {
     "captured_at": "2026-12-21",
     "captured_time": "2026-12-21T02:22:24Z",
@@ -6525,6 +7099,20 @@
     "snapshot_kind": "zip",
     "url": "https://github.com/gracecondition/CVE-2026-145930-POC"
   },
+  "https://github.com/grupooruss/CVE-2020-1472": {
+    "captured_at": "2026-12-21",
+    "captured_time": "2026-12-21T13:52:08Z",
+    "cves": [
+      "CVE-2020-1472"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/grupooruss/CVE-2020-1472.md",
+    "remote_alive": true,
+    "repo": "grupooruss/CVE-2020-1472",
+    "size": 1071,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/grupooruss/CVE-2020-1472"
+  },
   "https://github.com/grupooruss/Division81-CVE-2026-105519-IIS": {
     "captured_at": "2026-12-21",
     "captured_time": "2026-12-21T02:22:24Z",
@@ -6566,6 +7154,34 @@
     "size": 11171,
     "snapshot_kind": "zip",
     "url": "https://github.com/guanting112/ubuntu-dirty-wrap-fix"
+  },
+  "https://github.com/guglia001/MassZeroLogon": {
+    "captured_at": "2026-12-21",
+    "captured_time": "2026-12-21T13:52:08Z",
+    "cves": [
+      "CVE-2020-1472"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/guglia001/MassZeroLogon.md",
+    "remote_alive": true,
+    "repo": "guglia001/MassZeroLogon",
+    "size": 295,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/guglia001/MassZeroLogon"
+  },
+  "https://github.com/hadhub/ad-scanner": {
+    "captured_at": "2026-12-21",
+    "captured_time": "2026-12-21T13:52:08Z",
+    "cves": [
+      "CVE-2020-1472"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/hadhub/ad-scanner.md",
+    "remote_alive": true,
+    "repo": "hadhub/ad-scanner",
+    "size": 283,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/hadhub/ad-scanner"
   },
   "https://github.com/hardenedlinux/linux-rce-poc": {
     "captured_at": "2026-12-21",
@@ -6748,6 +7364,20 @@
     "size": 58961,
     "snapshot_kind": "zip",
     "url": "https://github.com/helixml/sap-saml-ebpf-shield"
+  },
+  "https://github.com/hell-moon/ZeroLogon-Exploit": {
+    "captured_at": "2026-12-21",
+    "captured_time": "2026-12-21T13:52:08Z",
+    "cves": [
+      "CVE-2020-1472"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/hell-moon/ZeroLogon-Exploit.md",
+    "remote_alive": true,
+    "repo": "hell-moon/ZeroLogon-Exploit",
+    "size": 1129,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/hell-moon/ZeroLogon-Exploit"
   },
   "https://github.com/hhemantth/NemesIIS-CVE-2026-142748-Exploitation-Analysis-Detection-Engineering-Lab": {
     "captured_at": "2026-12-21",
@@ -7043,6 +7673,20 @@
     "snapshot_kind": "zip",
     "url": "https://github.com/iosif2/CVE-2026-109619-Cross-Request-UAF-Reproduction"
   },
+  "https://github.com/issamjr/CVE-2025-54309-EXPLOIT": {
+    "captured_at": "2026-12-21",
+    "captured_time": "2026-12-21T13:52:08Z",
+    "cves": [
+      "CVE-2025-54309"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/issamjr/CVE-2025-54309-EXPLOIT.md",
+    "remote_alive": true,
+    "repo": "issamjr/CVE-2025-54309-EXPLOIT",
+    "size": 309,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/issamjr/CVE-2025-54309-EXPLOIT"
+  },
   "https://github.com/ivst/CVE-2026-115560": {
     "captured_at": "2026-12-21",
     "captured_time": "2026-12-21T02:22:24Z",
@@ -7280,6 +7924,20 @@
     "size": 39906,
     "snapshot_kind": "zip",
     "url": "https://github.com/jsik22/java4shell-detection"
+  },
+  "https://github.com/k8gege/CVE-2020-1472-EXP": {
+    "captured_at": "2026-12-21",
+    "captured_time": "2026-12-21T13:52:08Z",
+    "cves": [
+      "CVE-2020-1472"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/k8gege/CVE-2020-1472-EXP.md",
+    "remote_alive": true,
+    "repo": "k8gege/CVE-2020-1472-EXP",
+    "size": 370,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/k8gege/CVE-2020-1472-EXP"
   },
   "https://github.com/kackey621/php2shell-emergency": {
     "captured_at": "2026-12-21",
@@ -7520,6 +8178,20 @@
     "snapshot_kind": "zip",
     "url": "https://github.com/leetnooblet/iis-oob-pdq"
   },
+  "https://github.com/lele8/CVE-2020-1472": {
+    "captured_at": "2026-12-21",
+    "captured_time": "2026-12-21T13:52:08Z",
+    "cves": [
+      "CVE-2020-1472"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/lele8/CVE-2020-1472.md",
+    "remote_alive": true,
+    "repo": "lele8/CVE-2020-1472",
+    "size": 287,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/lele8/CVE-2020-1472"
+  },
   "https://github.com/leon1006965/PuraRoot": {
     "captured_at": "2026-12-21",
     "captured_time": "2026-12-21T02:22:24Z",
@@ -7547,6 +8219,34 @@
     "size": 125479,
     "snapshot_kind": "zip",
     "url": "https://github.com/lesterlam/node2shell"
+  },
+  "https://github.com/ligHthoUse-951/CVE-2020-1472": {
+    "captured_at": "2026-12-21",
+    "captured_time": "2026-12-21T13:52:08Z",
+    "cves": [
+      "CVE-2020-1472"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/ligHthoUse-951/CVE-2020-1472.md",
+    "remote_alive": true,
+    "repo": "ligHthoUse-951/CVE-2020-1472",
+    "size": 305,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/ligHthoUse-951/CVE-2020-1472"
+  },
+  "https://github.com/likeww/MassZeroLogon": {
+    "captured_at": "2026-12-21",
+    "captured_time": "2026-12-21T13:52:08Z",
+    "cves": [
+      "CVE-2020-1472"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/likeww/MassZeroLogon.md",
+    "remote_alive": true,
+    "repo": "likeww/MassZeroLogon",
+    "size": 289,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/likeww/MassZeroLogon"
   },
   "https://github.com/litobro/CVE-2026-105519_check": {
     "captured_at": "2026-12-21",
@@ -7589,6 +8289,20 @@
     "size": 115095,
     "snapshot_kind": "zip",
     "url": "https://github.com/ljt1018168/tp8-upgrade-kit"
+  },
+  "https://github.com/logg-1/0logon": {
+    "captured_at": "2026-12-21",
+    "captured_time": "2026-12-21T13:52:08Z",
+    "cves": [
+      "CVE-2020-1472"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/logg-1/0logon.md",
+    "remote_alive": true,
+    "repo": "logg-1/0logon",
+    "size": 275,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/logg-1/0logon"
   },
   "https://github.com/lowerpower/cve-2026-98432-mitigation": {
     "captured_at": "2026-12-21",
@@ -7743,6 +8457,20 @@
     "size": 19523,
     "snapshot_kind": "zip",
     "url": "https://github.com/mahumadad/CVE-2026-111497-assessment"
+  },
+  "https://github.com/maikelnight/zerologon": {
+    "captured_at": "2026-12-21",
+    "captured_time": "2026-12-21T13:52:08Z",
+    "cves": [
+      "CVE-2020-1472"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/maikelnight/zerologon.md",
+    "remote_alive": true,
+    "repo": "maikelnight/zerologon",
+    "size": 820,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/maikelnight/zerologon"
   },
   "https://github.com/maizarrahman/nginx_cve_2026_audit": {
     "captured_at": "2026-12-21",
@@ -8024,6 +8752,34 @@
     "snapshot_kind": "zip",
     "url": "https://github.com/melzum/php2shell-lab"
   },
+  "https://github.com/metehangelgi/CVE-2020-1472-LAB": {
+    "captured_at": "2026-12-21",
+    "captured_time": "2026-12-21T13:52:08Z",
+    "cves": [
+      "CVE-2020-1472"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/metehangelgi/CVE-2020-1472-LAB.md",
+    "remote_alive": true,
+    "repo": "metehangelgi/CVE-2020-1472-LAB",
+    "size": 3581,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/metehangelgi/CVE-2020-1472-LAB"
+  },
+  "https://github.com/midpipps/CVE-2020-1472-Easy": {
+    "captured_at": "2026-12-21",
+    "captured_time": "2026-12-21T13:52:08Z",
+    "cves": [
+      "CVE-2020-1472"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/midpipps/CVE-2020-1472-Easy.md",
+    "remote_alive": true,
+    "repo": "midpipps/CVE-2020-1472-Easy",
+    "size": 974,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/midpipps/CVE-2020-1472-Easy"
+  },
   "https://github.com/miracle438/node2shell-two-stage": {
     "captured_at": "2026-12-21",
     "captured_time": "2026-12-21T02:22:24Z",
@@ -8051,6 +8807,20 @@
     "size": 13493,
     "snapshot_kind": "zip",
     "url": "https://github.com/mnk-works/cve-2026-111497-rce-checker"
+  },
+  "https://github.com/mods20hh/ZeroLogon-PoC-DC-Pwn": {
+    "captured_at": "2026-12-21",
+    "captured_time": "2026-12-21T13:52:08Z",
+    "cves": [
+      "CVE-2020-1472"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/mods20hh/ZeroLogon-PoC-DC-Pwn.md",
+    "remote_alive": true,
+    "repo": "mods20hh/ZeroLogon-PoC-DC-Pwn",
+    "size": 307,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/mods20hh/ZeroLogon-PoC-DC-Pwn"
   },
   "https://github.com/mohammadReza-Mokhtaryan/NemesIIS-Patch-Checker": {
     "captured_at": "2026-12-21",
@@ -8122,6 +8892,20 @@
     "snapshot_kind": "zip",
     "url": "https://github.com/mrnaeem4/wazuh-php2shell"
   },
+  "https://github.com/mstxq17/cve-2020-1472": {
+    "captured_at": "2026-12-21",
+    "captured_time": "2026-12-21T13:52:08Z",
+    "cves": [
+      "CVE-2020-1472"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/mstxq17/cve-2020-1472.md",
+    "remote_alive": true,
+    "repo": "mstxq17/cve-2020-1472",
+    "size": 6375,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/mstxq17/cve-2020-1472"
+  },
   "https://github.com/muhammedemintombak/pardus21-cve-2026-98432": {
     "captured_at": "2026-12-21",
     "captured_time": "2026-12-21T02:22:24Z",
@@ -8135,6 +8919,20 @@
     "size": 63292,
     "snapshot_kind": "zip",
     "url": "https://github.com/muhammedemintombak/pardus21-cve-2026-98432"
+  },
+  "https://github.com/murataydemir/CVE-2020-1472": {
+    "captured_at": "2026-12-21",
+    "captured_time": "2026-12-21T13:52:08Z",
+    "cves": [
+      "CVE-2020-1472"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/murataydemir/CVE-2020-1472.md",
+    "remote_alive": true,
+    "repo": "murataydemir/CVE-2020-1472",
+    "size": 2630,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/murataydemir/CVE-2020-1472"
   },
   "https://github.com/muw1hid/CS50-CyberSecurity-Final_Project": {
     "captured_at": "2026-12-21",
@@ -8163,6 +8961,34 @@
     "size": 27956,
     "snapshot_kind": "zip",
     "url": "https://github.com/mylesagnew/java2shell-detection"
+  },
+  "https://github.com/mynga17/zerologon-security-lab": {
+    "captured_at": "2026-12-21",
+    "captured_time": "2026-12-21T13:52:08Z",
+    "cves": [
+      "CVE-2020-1472"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/mynga17/zerologon-security-lab.md",
+    "remote_alive": true,
+    "repo": "mynga17/zerologon-security-lab",
+    "size": 5957,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/mynga17/zerologon-security-lab"
+  },
+  "https://github.com/n3rada/zero-effort": {
+    "captured_at": "2026-12-21",
+    "captured_time": "2026-12-21T13:52:08Z",
+    "cves": [
+      "CVE-2020-1472"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/n3rada/zero-effort.md",
+    "remote_alive": true,
+    "repo": "n3rada/zero-effort",
+    "size": 285,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/n3rada/zero-effort"
   },
   "https://github.com/naeemarsalan/cve-2026-145930-dirtywrap-openshift": {
     "captured_at": "2026-12-21",
@@ -8248,6 +9074,34 @@
     "snapshot_kind": "readme",
     "url": "https://github.com/nhwuxiaojun/CVE-2017-10271"
   },
+  "https://github.com/noemvex/apex-predator": {
+    "captured_at": "2026-12-21",
+    "captured_time": "2026-12-21T13:52:08Z",
+    "cves": [
+      "CVE-2020-1472"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/noemvex/apex-predator.md",
+    "remote_alive": true,
+    "repo": "noemvex/apex-predator",
+    "size": 6388,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/noemvex/apex-predator"
+  },
+  "https://github.com/npocmak/CVE-2020-1472": {
+    "captured_at": "2026-12-21",
+    "captured_time": "2026-12-21T13:52:08Z",
+    "cves": [
+      "CVE-2020-1472"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/npocmak/CVE-2020-1472.md",
+    "remote_alive": true,
+    "repo": "npocmak/CVE-2020-1472",
+    "size": 1838,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/npocmak/CVE-2020-1472"
+  },
   "https://github.com/nsrg-fmlorg/kpatch-cve-2026-98432": {
     "captured_at": "2026-12-21",
     "captured_time": "2026-12-21T02:22:24Z",
@@ -8331,6 +9185,20 @@
     "size": 25276,
     "snapshot_kind": "zip",
     "url": "https://github.com/numoru-ia/vite-host-check"
+  },
+  "https://github.com/nyambiblaise/Domain-Controller-DC-Exploitation-with-Metasploit-Impacket": {
+    "captured_at": "2026-12-21",
+    "captured_time": "2026-12-21T13:52:08Z",
+    "cves": [
+      "CVE-2020-1472"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/nyambiblaise/Domain-Controller-DC-Exploitation-with-Metasploit-Impacket.md",
+    "remote_alive": true,
+    "repo": "nyambiblaise/Domain-Controller-DC-Exploitation-with-Metasploit-Impacket",
+    "size": 13274,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/nyambiblaise/Domain-Controller-DC-Exploitation-with-Metasploit-Impacket"
   },
   "https://github.com/odin1024/jianwei-pinpoint": {
     "captured_at": "2026-12-21",
@@ -8892,6 +9760,34 @@
     "snapshot_kind": "zip",
     "url": "https://github.com/renzi25031469/CVE-2026-115560"
   },
+  "https://github.com/rhymeswithmogul/Set-ZerologonMitigation": {
+    "captured_at": "2026-12-21",
+    "captured_time": "2026-12-21T13:52:08Z",
+    "cves": [
+      "CVE-2020-1472"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/rhymeswithmogul/Set-ZerologonMitigation.md",
+    "remote_alive": true,
+    "repo": "rhymeswithmogul/Set-ZerologonMitigation",
+    "size": 690,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/rhymeswithmogul/Set-ZerologonMitigation"
+  },
+  "https://github.com/risksense/zerologon": {
+    "captured_at": "2026-12-21",
+    "captured_time": "2026-12-21T13:52:08Z",
+    "cves": [
+      "CVE-2020-1472"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/risksense/zerologon.md",
+    "remote_alive": true,
+    "repo": "risksense/zerologon",
+    "size": 1546,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/risksense/zerologon"
+  },
   "https://github.com/riyadh920/php2shell-2026-incident-analysis": {
     "captured_at": "2026-12-21",
     "captured_time": "2026-12-21T02:22:24Z",
@@ -9186,6 +10082,20 @@
     "snapshot_kind": "zip",
     "url": "https://github.com/scriptzteam/Paranoid-CVE-2026-98432"
   },
+  "https://github.com/scv-m/zabbix-template-CVE-2020-1472": {
+    "captured_at": "2026-12-21",
+    "captured_time": "2026-12-21T13:52:08Z",
+    "cves": [
+      "CVE-2020-1472"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/scv-m/zabbix-template-CVE-2020-1472.md",
+    "remote_alive": true,
+    "repo": "scv-m/zabbix-template-CVE-2020-1472",
+    "size": 319,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/scv-m/zabbix-template-CVE-2020-1472"
+  },
   "https://github.com/secdev02/IISniper": {
     "captured_at": "2026-12-21",
     "captured_time": "2026-12-21T02:22:24Z",
@@ -9438,6 +10348,20 @@
     "snapshot_kind": "zip",
     "url": "https://github.com/shivrajem/node2shell-detect"
   },
+  "https://github.com/sho-luv/zerologon": {
+    "captured_at": "2026-12-21",
+    "captured_time": "2026-12-21T13:52:08Z",
+    "cves": [
+      "CVE-2020-1472"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/sho-luv/zerologon.md",
+    "remote_alive": true,
+    "repo": "sho-luv/zerologon",
+    "size": 4204,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/sho-luv/zerologon"
+  },
   "https://github.com/siedysoes/php2shell-scanner": {
     "captured_at": "2026-12-21",
     "captured_time": "2026-12-21T02:22:24Z",
@@ -9647,6 +10571,20 @@
     "size": 204673,
     "snapshot_kind": "zip",
     "url": "https://github.com/suominen/CVE-2026-98432"
+  },
+  "https://github.com/sv3nbeast/CVE-2020-1472": {
+    "captured_at": "2026-12-21",
+    "captured_time": "2026-12-21T13:52:08Z",
+    "cves": [
+      "CVE-2020-1472"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/sv3nbeast/CVE-2020-1472.md",
+    "remote_alive": true,
+    "repo": "sv3nbeast/CVE-2020-1472",
+    "size": 480,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/sv3nbeast/CVE-2020-1472"
   },
   "https://github.com/sv3t0sl4v/CVE-2026-98432-Ubuntu-Temporary-Mitigation": {
     "captured_at": "2026-12-21",
@@ -9997,6 +10935,20 @@
     "size": 11684,
     "snapshot_kind": "zip",
     "url": "https://github.com/th3usz1/NemesIIS-Checker"
+  },
+  "https://github.com/thatonesecguy/zerologon-CVE-2020-1472": {
+    "captured_at": "2026-12-21",
+    "captured_time": "2026-12-21T13:52:08Z",
+    "cves": [
+      "CVE-2020-1472"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/thatonesecguy/zerologon-CVE-2020-1472.md",
+    "remote_alive": true,
+    "repo": "thatonesecguy/zerologon-CVE-2020-1472",
+    "size": 2939,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/thatonesecguy/zerologon-CVE-2020-1472"
   },
   "https://github.com/thebarel/CVE-2026-111497": {
     "captured_at": "2026-12-21",
@@ -10447,6 +11399,20 @@
     "snapshot_kind": "zip",
     "url": "https://github.com/weitek/nginx2root"
   },
+  "https://github.com/wrathfulDiety/zerologon": {
+    "captured_at": "2026-12-21",
+    "captured_time": "2026-12-21T13:52:08Z",
+    "cves": [
+      "CVE-2020-1472"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/wrathfulDiety/zerologon.md",
+    "remote_alive": true,
+    "repo": "wrathfulDiety/zerologon",
+    "size": 2716,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/wrathfulDiety/zerologon"
+  },
   "https://github.com/xen0bit/netprobe-cve-2026-98432": {
     "captured_at": "2026-12-21",
     "captured_time": "2026-12-21T02:22:24Z",
@@ -10684,6 +11650,20 @@
     "size": 35435,
     "snapshot_kind": "zip",
     "url": "https://github.com/zenjabba/cve-2026-98432-mitigation"
+  },
+  "https://github.com/zeronetworks/zerologon": {
+    "captured_at": "2026-12-21",
+    "captured_time": "2026-12-21T13:52:08Z",
+    "cves": [
+      "CVE-2020-1472"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/zeronetworks/zerologon.md",
+    "remote_alive": true,
+    "repo": "zeronetworks/zerologon",
+    "size": 1462,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/zeronetworks/zerologon"
   },
   "https://github.com/zhao-xiaogang/cve_2026_98432_livepatch": {
     "captured_at": "2026-12-21",

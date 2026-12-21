@@ -1,20 +1,20 @@
 # 0dayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-21T13:41:01.401651Z
-- Notizie: 1343 · selezionate: 1316 · scartate: 27
-- Notizie con PoC: 73 · link PoC archiviati: 3452
-- PoC locali: 765
+- Snapshot: 2026-12-21T13:50:48.292290Z
+- Notizie: 1345 · selezionate: 1318 · scartate: 27
+- Notizie con PoC: 74 · link PoC archiviati: 3522
+- PoC locali: 835
 
 ## Giorni
 
-- [2026-12-21](2026-12-21.md) — 53 notizie
+- [2026-12-21](2026-12-21.md) — 54 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
 - [2026-12-18](2026-12-18.md) — 121 notizie
 - [2026-12-17](2026-12-17.md) — 130 notizie
 - [2026-12-16](2026-12-16.md) — 105 notizie
 - [2026-12-15](2026-12-15.md) — 82 notizie
-- [2026-12-14](2026-12-14.md) — 58 notizie
+- [2026-12-14](2026-12-14.md) — 59 notizie
 - [2026-12-13](2026-12-13.md) — 1 notizie
 - [2026-12-12](2026-12-12.md) — 5 notizie
 - [2026-12-11](2026-12-11.md) — 46 notizie
@@ -68,28 +68,28 @@
 - **ai** — 307 notizie
 - **altro** — 24 notizie
 - **analisi** — 2 notizie
-- **breach** — 259 notizie
+- **breach** — 260 notizie
 - **cloud** — 139 notizie
-- **crypto** — 72 notizie
+- **crypto** — 73 notizie
 - **difesa** — 251 notizie
 - **identita** — 90 notizie
-- **malware** — 455 notizie
+- **malware** — 456 notizie
 - **mobile** — 51 notizie
-- **network** — 127 notizie
+- **network** — 128 notizie
 - **ot** — 46 notizie
 - **policy** — 104 notizie
-- **redteam** — 385 notizie
+- **redteam** — 386 notizie
 - **ricerca** — 191 notizie
 - **supply** — 42 notizie
 - **threatintel** — 5 notizie
-- **vulnerabilita** — 606 notizie
+- **vulnerabilita** — 607 notizie
 - **webapp** — 190 notizie
 
 ## Fonti
 
 - **agendadigitale** — 17 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 124 notizie
+- **bleeping_gnews** — 125 notizie
 - **bleeping_mobile** — 5 notizie
 - **certagid** — 10 notizie
 - **checkpoint** — 15 notizie
@@ -137,6 +137,7 @@
 - **talos** — 15 notizie
 - **tenable** — 10 notizie
 - **thecyberexpress** — 11 notizie
+- **thedfirreport** — 1 notizie
 - **theregister** — 43 notizie
 - **thn** — 52 notizie
 - **trailofbits** — 7 notizie
@@ -150,6 +151,7 @@
 
 - **CVE-2007-4559** — 1 notizie
 - **CVE-2017-10271** — 1 notizie
+- **CVE-2020-1472** — 1 notizie
 - **CVE-2022-0342** — 3 notizie
 - **CVE-2022-26771** — 3 notizie
 - **CVE-2022-32793** — 3 notizie
@@ -169,6 +171,7 @@
 - **CVE-2025-4576** — 1 notizie
 - **CVE-2025-46337** — 1 notizie
 - **CVE-2025-54249** — 1 notizie
+- **CVE-2025-54309** — 1 notizie
 - **CVE-2026-0342** — 1 notizie
 - **CVE-2026-0768** — 1 notizie
 - **CVE-2026-0769** — 1 notizie
@@ -363,6 +366,7 @@
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | agendadigitale | Perché l’Aeronautica lancia l’allarme sugli attacchi con agenti AI |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | cybersecurity360 | Penetration testing con AI: automatizzare le operazioni, non il giudizio strategico |
 | [2026-12-21](2026-12-21.md) | Selezionata | ricerca | securityweek_gnews | OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities |
+| [2026-12-21](2026-12-21.md) | Selezionata | breach | bleeping_gnews | Nestlé data breach exposed information of 1 million accounts |
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | thn | Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | helpnet | Native Instruments discloses customer data breach caused by an unrevoked credential |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | hackernews | Multiple Bangladeshi banks suspend digital services to address cyberattack risks |
@@ -924,6 +928,7 @@
 | [2026-12-14](2026-12-14.md) | Selezionata | policy | securityweek_gnews | Five European Airlines Disclose Customer Data Breaches |
 | [2026-12-14](2026-12-14.md) | Selezionata | breach | bleeping_gnews | Deloitte discloses data breach affecting employee payroll info |
 | [2026-12-14](2026-12-14.md) | Selezionata | breach | securityweek_gnews | Deloitte Notifies US Employees of Payroll Data Breach |
+| [2026-12-14](2026-12-14.md) | Selezionata | malware | thedfirreport | CrushFTP Exploit Leads to Data Exfiltration and INC Ransomware |
 | [2026-12-14](2026-12-14.md) | Selezionata | vulnerabilita | securityweek_gnews | Critical Vite Vulnerability Exploited Before CVE Publication |
 | [2026-12-14](2026-12-14.md) | Selezionata | vulnerabilita | bleeping_gnews | Critical Python fastcore flaw unpatched 5 months after disclosure |
 | [2026-12-14](2026-12-14.md) | Selezionata | altro | theregister | Cops seize $3M in ransoms, disrupt 300+ servers and domains in Akira crackdown dubbed 'Operation Dystopia' |
