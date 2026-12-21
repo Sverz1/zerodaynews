@@ -176,15 +176,15 @@ class EditorialCoverageTests(unittest.TestCase):
              patch.object(build, "read_snapshot", return_value={"items": archive}), \
              patch.object(build, "fetch_cve_severity", return_value={}), \
              patch.object(build, "check_links", side_effect=lambda urls: urls), \
-             patch.object(build, "fetch_poc_map") as no_lookup:
+             patch.object(build, "fetch_poc_map", return_value={}) as poc_lookup:
             data = build.build()
         self.assertEqual([call.args[0] for call in get.call_args_list], [build.KEV_URL, build.KEV_MIRROR_URL])
         kev = [it for it in data["items"] if it["source"] == "kev"]
         self.assertEqual(len(kev), len(codes))
         self.assertEqual({it["cve"][0] for it in kev}, set(codes))
         self.assertEqual(set(data["cves"]), set(codes))
-        self.assertTrue(all(not it["scartata"] and "pocs" not in it for it in kev))
-        no_lookup.assert_not_called()
+        self.assertTrue(all(not it["scartata"] and not it.get("pocs") for it in kev))
+        poc_lookup.assert_called_once()
         hn = {build.hn_item_id(it): it for it in data["items"] if it["source"] == "hackernews"}
         self.assertEqual(sum(it["source"] == "hackernews" for it in data["items"]), 3)
         self.assertTrue(hn["100000"]["scartata"])
