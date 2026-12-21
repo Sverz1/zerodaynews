@@ -2030,3 +2030,41 @@ textarea { min-height:28dvh }
   .ref-table td:first-child { font-size:.6875rem; }
 }
 @media(pointer:coarse){ .poc-link,.poc-local-link { min-height:44px; } }
+/* Center the official label on the same axis as the two-pixel rail. */
+#list > .it.has-advisory { --advisory-edge:-40px }
+#list > .it.has-advisory::before { inset-inline-start:var(--advisory-edge) }
+#list > .it.has-advisory .featured-advisory-rail {
+  position:absolute; inset:auto; inset-inline-start:calc(var(--advisory-edge) - 21px);
+  inset-block-start:50%; transform:translateY(-50%); inline-size:44px; block-size:88px;
+}
+#list > .it.has-advisory .featured-rail-text {
+  position:absolute; left:50%; top:50%; padding:.42em 0;
+  writing-mode:vertical-rl; transform:translate(-50%,-50%) rotate(180deg);
+  white-space:nowrap; line-height:1.05; letter-spacing:0;
+}
+@media (max-width:1399px) {
+  #list > .it.has-advisory { --advisory-edge:-8px }
+}
+@media (max-width:920px) {
+  #list > .it.has-advisory .featured-advisory-rail { inset-inline-start:-16px }
+  #list > .it.has-advisory .featured-rail-text { left:9px }
+}
+#reader #list .it > .copy > .group-link {
+  display:inline-grid; grid-template-columns:16px minmax(0,auto); column-gap:7px;
+  min-height:44px; max-width:100%; align-content:center; padding-inline:1px 5px;
+  text-align:start; text-decoration:none; font-weight:550; color:var(--low);
+}
+.group-link .story-open,.group-link .story-close {grid-area:1/2}
+.group-link[aria-expanded=true] .story-open,.group-link[aria-expanded=false] .story-close {display:none}
+#reader .group-link::before {
+  content:""; grid-area:1/1; place-self:center; width:7px; height:7px;
+  border:solid currentColor; border-width:0 1.7px 1.7px 0; transform:translateY(-2px) rotate(45deg);
+}
+#reader .group-link[aria-expanded=true]::before {transform:translateY(2px) rotate(225deg)}
+#reader #list .it > .copy > .group-link:is(:hover,:focus-visible) {color:var(--ink)}
+#reader .group-link:focus-visible {outline:2px solid var(--low);outline-offset:-1px}
+@media (prefers-reduced-motion:no-preference) {
+  #reader .group-link::before {transition:transform .18s ease-out}
+  #reader .group-link span {animation:caption-fade .15s ease-out}
+  @keyframes caption-fade {from {opacity:.45} to {opacity:1}}
+}
