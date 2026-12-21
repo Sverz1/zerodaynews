@@ -1428,9 +1428,11 @@
       external(it.officialAdvisory.url,`<span class="featured-rail-text" aria-hidden="true">${text('Advisory','Advisory')}</span>`,
         'featured-advisory-rail',label(text('Bollettino ufficiale','Official advisory'))):'';
     const storyToggle=reading && hasGroup && group.main!==it.id;
+    const summaryOnly=!geo && !target && (sentence || it.editorialCopy || hasGroup);
     const disclosure=storyToggle
       ? button('expand',storyGlyph(),controls+' class="toggle group-link" '+label(storyHint(expanded),storyHint(expanded)))
-      : button('expand',icon('down'),controls+' class="toggle" aria-label="'+esc(text('Dettagli','Details')+' · '+title(it))+'"');
+      : button('expand',icon('down'),controls+' class="toggle" aria-label="'+esc(text('Dettagli','Details')+' · '+title(it))+'"'+
+          (summaryOnly?' data-summary-only '+tip(summaryHint(expanded)):''));
     const clock=`<time datetime="${new Date(stamp*1000).toISOString()}" ${tip(full(stamp))}><span class="story-day">${esc(day(it.date,true))}</span> <span class="story-hour">${time(stamp)}</span></time>`;
     return `<article id="n-${id}" data-k="${id}" tabindex="-1" class="it ${ordinary?'ordinary-story ':featured?'featured-reading ':''}${expanded?'expanded':''} ${read.has(id)?'read':''}${advisoryLink?' has-advisory':''}">
       ${edgeLike(it)}
@@ -1441,13 +1443,12 @@
       ${storyActions(it,target,controls)}</div>
       ${reading?`<div class="story-clock">${clock}</div>`:''}
       <div class="copy">
-        <div class="headline"><h2 class="ttl" dir="auto">${companyLabel(it)}${target?external(target,esc(title(it)),geo?'original':'original title-detail',
+        <div class="headline"><h2 class="ttl" dir="auto">${companyLabel(it)}<span class="headline-text">${target?external(target,esc(title(it)),geo?'original':'original title-detail',
           geo?(title(it)!==it.title?tip(it.title):''):tip(indirect?googleNewsLabel():text('Apri l’originale','Open original'))):
-          !geo && !sentence && !it.editorialCopy && !hasGroup ? esc(title(it)):
-          button('expand',esc(title(it)),'class="title-detail" '+controls+' '+tip(geo?expandHint(expanded):summaryHint(expanded)))}</h2>
+          esc(title(it))}</span></h2>
           ${geo?`<span class="category">${icon(it.cat)}${esc(t(it.cat))}</span>`:
             topicStrip(it)}</div>
-        ${sentence?`<p class="why" dir="auto">${!geo&&target?external(target,esc(sentence),'original',indirect?tip(googleNewsLabel()):''):esc(sentence)}</p>`:''}
+        ${sentence?`<p class="why" dir="auto">${esc(sentence)}</p>`:''}
         ${indirect?external(target,esc(googleNewsLabel()),'via-news'):''}
         ${reading?`<div class="story-disclosure">${disclosure}</div>`:''}
         ${geo||featured?'':urgent(it,true)}
@@ -1932,7 +1933,7 @@
       if (b.matches('.group-link')) {
         b.dataset.tip=storyHint(open);
         b.setAttribute('aria-label',b.dataset.tip);
-      } else b.dataset.tip=!geo&&b.matches('.title-detail')?summaryHint(open):expandHint(open);
+      } else b.dataset.tip=b.hasAttribute('data-summary-only')?summaryHint(open):expandHint(open);
     }
     el.classList.toggle('expanded',open);
     if (open) params.set('item',id);
@@ -2422,7 +2423,7 @@
       <ul>${others.map(row=>{
         const url=originalArticle(row),name=esc(title(row));
         return `<li><time datetime="${row.date}">${esc(day(row.date,true))}</time>
-          <div>${row.id===group.main?mainLabel():''}${url?external(url,name,'related-title'):name}
+          <div>${row.id===group.main?mainLabel():''}${url?external(url,name,'related-title',`data-article="${esc(row.id)}"`):`<span class="related-title">${name}</span>`}
             <small>${esc(sources.get(row.source)?.name||row.source)}</small></div>
           ${button('relatedSave',icon('cuore'),`class="related-save" data-key="${esc(row.id)}" ${on(saved(row))} ${label(saveHint(row),saveHint(row))}`)}</li>`;
       }).join('')}</ul></section>`;
@@ -3066,7 +3067,7 @@
       return actions.readingRefs({btn});
     }
     if (link && el) {
-      const it=byId.get(el.dataset.k);
+      const it=byId.get(link.dataset.article || el.dataset.k);
       if (link.matches('.mz-link')) copy(it.title+'\n'+it.url);
       // Let the browser follow the link before removing the newly read row.
       if (mark(it) && readingView()==='unread') requestAnimationFrame(()=>{
@@ -3075,10 +3076,9 @@
       return;
     }
     if (btn) {
-      if(e.detail && btn.classList.contains('title-detail') && !getSelection().isCollapsed)return;
       const {do:cmd,key,value}=btn.dataset;
       actions[cmd]({btn,key,value,el,it:byId.get(el?.dataset.k||key)});
-    } else if (el && !e.target.closest('button,a,summary,.inside,.story-head,.story-prompt,.reported-poc,.ref-drawer') && getSelection().isCollapsed) actions.expand({el});
+    }
   });
   document.addEventListener('pointerdown',e=>{
     const source=e.target.closest('.source-search');
