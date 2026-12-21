@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-21T17:11:09.593217Z
-- Notizie: 1419 · selezionate: 1351 · scartate: 68
+- Snapshot: 2026-12-21T17:20:53.643436Z
+- Notizie: 1421 · selezionate: 1354 · scartate: 67
 - Notizie con PoC: 74 · link PoC archiviati: 3522
 - PoC locali: 835
 
 ## Giorni
 
-- [2026-12-21](2026-12-21.md) — 83 notizie
+- [2026-12-21](2026-12-21.md) — 85 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
 - [2026-12-18](2026-12-18.md) — 123 notizie
@@ -72,18 +72,18 @@
 - **cloud** — 144 notizie
 - **crypto** — 75 notizie
 - **difesa** — 274 notizie
-- **identita** — 96 notizie
-- **malware** — 492 notizie
+- **identita** — 97 notizie
+- **malware** — 493 notizie
 - **mobile** — 55 notizie
 - **network** — 130 notizie
 - **ot** — 46 notizie
 - **policy** — 108 notizie
-- **redteam** — 394 notizie
-- **ricerca** — 198 notizie
+- **redteam** — 395 notizie
+- **ricerca** — 199 notizie
 - **supply** — 45 notizie
 - **threatintel** — 5 notizie
-- **vulnerabilita** — 621 notizie
-- **webapp** — 195 notizie
+- **vulnerabilita** — 622 notizie
+- **webapp** — 196 notizie
 
 ## Fonti
 
@@ -105,7 +105,7 @@
 - **fulldisclosure** — 15 notizie
 - **githubsecurity** — 3 notizie
 - **hackernews** — 20 notizie
-- **hackread** — 17 notizie
+- **hackread** — 18 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 22 notizie
 - **helpnet_mobile** — 5 notizie
@@ -124,7 +124,7 @@
 - **projectdiscovery** — 1 notizie
 - **projectzero** — 5 notizie
 - **qualys** — 10 notizie
-- **rapid7** — 19 notizie
+- **rapid7** — 20 notizie
 - **record** — 10 notizie
 - **sansisc** — 7 notizie
 - **securelist** — 11 notizie
@@ -395,6 +395,7 @@
 | [2026-12-21](2026-12-21.md) | Selezionata | mobile | thn | Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps |
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | cloudflareblog | Introducing global rate limiting |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | sysdig | Introducing Sysdig’s CLI Scanner MCP Mode |
+| [2026-12-21](2026-12-21.md) | Selezionata | identita | rapid7 | Inside an ARTEX Operator Workflow: How Automation Scales Credential Theft and Follow-on Access |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | infosecuritymag | ICO Warns of Record Year for Cyber-Related Data Breaches |
 | [2026-12-21](2026-12-21.md) | Selezionata | altro | darkreading | How SelectQuote Turned Compliance Into Better Access Control |
 | [2026-12-21](2026-12-21.md) | Selezionata | ricerca | sansisc | How One Script Turned Thousands of Honeypot Events Into Attack Observations [Guest Diary], (Mon, Dec 21st) |
@@ -423,6 +424,7 @@
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | bleeping_gnews | Coinbase data breach exposes customer KYC verification information |
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | helpnet | China-linked attackers used AI agents to target nearly 300 organizations |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | securityweek_gnews | British Tax Agency Data Breach Impacts 8.5 Million |
+| [2026-12-21](2026-12-21.md) | Selezionata | ricerca | hackread | Best Static Analysis Tools for C# and .NET Enterprise Applications (2026) |
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | thn | Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests |
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | hackread | Apple Approved Fake Meta Muse Apps That Could Steal Facebook Sessions |
 | [2026-12-21](2026-12-21.md) | Selezionata | policy | hackernews | Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography |
@@ -975,7 +977,7 @@
 | [2026-12-14](2026-12-14.md) | Scartata | altro | theregister | Australian supermarket Woolworths using ‘manual procedures’ to get food into stores after cyberattacks |
 | [2026-12-14](2026-12-14.md) | Selezionata | malware | bleeping_gnews | Akira ransomware disrupted in global takedown of 300 servers, domains |
 | [2026-12-14](2026-12-14.md) | Selezionata | malware | microsoft_security | Agentic offensive framework used in software supply chain attack affecting hundreds |
-| [2026-12-14](2026-12-14.md) | Scartata | malware | malwarebytes | A week in security (December 7 - December 13) |
+| [2026-12-14](2026-12-14.md) | Selezionata | malware | malwarebytes | A week in security (December 7 - December 13) |
 | [2026-12-14](2026-12-14.md) | Selezionata | policy | wired | A Child Safety Bill Would Make Using Encryption a Liability for Companies |
 | [2026-12-14](2026-12-14.md) | Selezionata | malware | checkpoint | 14th December - Threat Intelligence Report |
 | [2026-12-14](2026-12-14.md) | Selezionata | malware | theregister | 'Without them, Predator was useless': Researchers finger US vendor as spyware strain's 0-day source |
