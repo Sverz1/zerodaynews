@@ -687,7 +687,6 @@
   function staticPocIndicator(it) {
     const p=it.poc;
     if (p?.available!==true) return '';
-    if (enabled('poc') || enabled('exploit')) return '<span class="reported-poc">PoC</span>';
     const repos=publicPocs(it);
     const target=safeUrl(p.url)||safeUrl(repos[0]?.url);
     const n=Number(p.count)||repos.length||1;
@@ -697,7 +696,6 @@
       `<span class="reported-poc" aria-label="${esc(hint)}">${inner}</span>`;
   }
   function pocSection(it) {
-    if (enabled('poc') || enabled('exploit')) return '';
     const repos=publicPocs(it);
     if (!repos.length) return '';
     return `<div class="poc-section">
