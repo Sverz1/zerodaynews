@@ -1517,13 +1517,14 @@ textarea { min-height:28dvh }
 .order-mode { position:relative }
 .order-mode:enabled:is(:hover,:active,:focus-visible) { color:var(--meta); background:none }
 .order-mode:is(:hover,:focus-visible) > .ic { color:var(--ink) }
-.order-mode[aria-pressed=true] > .ic { color:var(--low); stroke-width:2 }
+.order-mode[aria-pressed=true] > .ic { color:var(--view-accent); stroke-width:2 }
 .order-mode[aria-pressed=true]::after {
   content:""; position:absolute; inset-inline-start:8px; inset-block-start:calc(50% + 10px);
-  inline-size:10px; block-size:2px; border-radius:2px; background:var(--low);
+  inline-size:10px; block-size:2px; border-radius:2px; background:var(--view-accent);
 }
 @media (forced-colors:active) { .order-mode[aria-pressed=true]::after { border-top:2px solid Highlight } }
-.order-mode:focus-visible { outline:2px solid var(--low); outline-offset:-2px }
+.order-mode:focus-visible { outline:2px solid currentColor; outline-offset:-2px }
+.order-mode[aria-pressed=true]:focus-visible { outline-color:var(--view-accent) }
 .advisory-group-heading { margin:2px 0 0; padding:6px 0; color:var(--body); font-size:.85rem; font-weight:600 }
 .advisory-group-heading > small { color:var(--meta); margin-inline-start:.35em; font-weight:450 }
 
