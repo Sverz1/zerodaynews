@@ -514,6 +514,8 @@ def evaluate_editorial_policy(data, policy, sources, cache, now=None, log=None):
             evidence.append({"kind": "patch", "urls": patch_urls, "status": "confirmed", "source": "Vendor patch"})
         if advisory_urls:
             evidence.append({"kind": "advisory", "urls": advisory_urls, "status": "confirmed", "source": "Official advisory"})
+        evidence.append({"kind": "source", "ref": it.get("source"), "status": "reported",
+                         "source": src.get("kind", "specialist_press"), "url": it.get("url")})
         it["scartata"] = bool(discard)
         it["editorial"] = {
             "evidence": evidence,
