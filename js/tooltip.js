@@ -71,12 +71,16 @@
       if (el!==owner || !el.isConnected || (!keyboard && !el.matches(':hover'))) return hide();
       const label = el.getAttribute('aria-label');
       const actionLabel = el.querySelector('.action-label');
-      const compact = actionLabel && getComputedStyle(el).getPropertyValue('--story-action-compact').trim()==='1';
+      // The icon-only pair has a full accessible name: short caption · explanation.
+      // Use just the caption in the same peek as the other compact story actions.
+      const iconCaption = !actionLabel && el.matches('.story-tools .story-previews .preview-emblem')
+        ? (el.dataset.tip || label || '').split(' · ', 1)[0].trim() : '';
+      const compact = iconCaption || (actionLabel && getComputedStyle(el).getPropertyValue('--story-action-compact').trim()==='1');
       if (!compact && actionLabel && !el.classList.contains('story-source'))return hide();
       tip.classList.toggle('keyboard-peek',keyboard===true);
       if (compact) {
         el.classList.add('action-peek-owner');
-        tip.textContent=actionLabel.textContent;
+        tip.textContent=iconCaption || actionLabel.textContent;
         tip.setAttribute('aria-hidden','true');
       } else {
         tip.textContent=el.dataset.tip||label;

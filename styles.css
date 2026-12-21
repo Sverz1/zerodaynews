@@ -772,7 +772,7 @@ textarea { min-height:28dvh }
 }
 #tooltip.peek-below::after { inset-block-end:auto; inset-block-start:0 }
 #tooltip.keyboard-peek::after { background:var(--low) }
-#reader .it .story-tools .actions .story-action.action-peek-owner { background:var(--field); color:var(--ink) }
+#reader .it .story-tools .actions :is(.story-action,.preview-emblem).action-peek-owner { background:var(--field); color:var(--ink) }
 
 @media (prefers-reduced-motion:no-preference) {
   #tooltip:not([hidden]) { animation:action-reveal-caption .15s ease-out both }
