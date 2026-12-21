@@ -1,13 +1,13 @@
 # 0dayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-21T12:50:49.995278Z
-- Notizie: 1338 · selezionate: 1311 · scartate: 27
+- Snapshot: 2026-12-21T13:01:15.664853Z
+- Notizie: 1339 · selezionate: 1312 · scartate: 27
 - Notizie con PoC: 73 · link PoC archiviati: 3452
 - PoC locali: 765
 
 ## Giorni
 
-- [2026-12-21](2026-12-21.md) — 48 notizie
+- [2026-12-21](2026-12-21.md) — 49 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
 - [2026-12-18](2026-12-18.md) — 121 notizie
@@ -68,7 +68,7 @@
 - **ai** — 305 notizie
 - **altro** — 24 notizie
 - **analisi** — 2 notizie
-- **breach** — 256 notizie
+- **breach** — 257 notizie
 - **cloud** — 139 notizie
 - **crypto** — 72 notizie
 - **difesa** — 251 notizie
@@ -77,7 +77,7 @@
 - **mobile** — 51 notizie
 - **network** — 127 notizie
 - **ot** — 46 notizie
-- **policy** — 102 notizie
+- **policy** — 103 notizie
 - **redteam** — 385 notizie
 - **ricerca** — 189 notizie
 - **supply** — 41 notizie
@@ -89,7 +89,7 @@
 
 - **agendadigitale** — 17 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 123 notizie
+- **bleeping_gnews** — 124 notizie
 - **bleeping_mobile** — 5 notizie
 - **certagid** — 10 notizie
 - **checkpoint** — 15 notizie
@@ -381,6 +381,7 @@
 | [2026-12-21](2026-12-21.md) | Selezionata | cloud | helpnet | GitHub AI Scan now flags weak cryptography by default |
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | securityaffairs | Fake Christmas invitations used to install remote control software ScreenConnect |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | thn | FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist |
+| [2026-12-21](2026-12-21.md) | Selezionata | policy | bleeping_gnews | European railway operator Eurostar discloses data breach |
 | [2026-12-21](2026-12-21.md) | Selezionata | mobile | securityaffairs | DarkSword iPhone Exploit Kit Hid on Lavazza’s Websites. Volvo May Be Next |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | agendadigitale | Cybersecurity, quando il legittimo interesse giustifica i controlli sui dati |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | cybersecurity360 | Cyber Solidarity Act, la risposta agli attacchi informatici diventa una responsabilità condivisa |
