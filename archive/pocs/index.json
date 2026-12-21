@@ -1707,6 +1707,20 @@
     "snapshot_kind": "zip",
     "url": "https://github.com/K3ysTr0K3R/CVE-2026-142748"
   },
+  "https://github.com/K3ysTr0K3R/NemesIIS-Scanner": {
+    "captured_at": "2026-12-21",
+    "captured_time": "2026-12-21T07:43:39Z",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/K3ysTr0K3R/NemesIIS-Scanner.md",
+    "remote_alive": true,
+    "repo": "K3ysTr0K3R/NemesIIS-Scanner",
+    "size": 9200,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/K3ysTr0K3R/NemesIIS-Scanner"
+  },
   "https://github.com/KKsdall/7kbstormq": {
     "captured_at": "2026-12-21",
     "captured_time": "2026-12-21T02:22:24Z",
@@ -4772,6 +4786,20 @@
     "size": 44193,
     "snapshot_kind": "zip",
     "url": "https://github.com/chjwoo7/java4shell"
+  },
+  "https://github.com/cicinauramaya/NemesIIS-Mitigation": {
+    "captured_at": "2026-12-21",
+    "captured_time": "2026-12-21T07:43:39Z",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/cicinauramaya/NemesIIS-Mitigation.md",
+    "remote_alive": true,
+    "repo": "cicinauramaya/NemesIIS-Mitigation",
+    "size": 4162,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/cicinauramaya/NemesIIS-Mitigation"
   },
   "https://github.com/cjjduck/weblogic_wls_wsat_rce": {
     "captured_at": "2026-12-21",
@@ -10433,6 +10461,20 @@
     "snapshot_kind": "readme",
     "url": "https://github.com/xen0bit/netprobe-cve-2026-98432"
   },
+  "https://github.com/xiaoyi954/aln80-timerroot-bakasu": {
+    "captured_at": "2026-12-21",
+    "captured_time": "2026-12-21T07:43:39Z",
+    "cves": [
+      "CVE-2026-145930"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/xiaoyi954/aln80-timerroot-bakasu.md",
+    "remote_alive": true,
+    "repo": "xiaoyi954/aln80-timerroot-bakasu",
+    "size": 10829,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/xiaoyi954/aln80-timerroot-bakasu"
+  },
   "https://github.com/xilzsec/NemesllS_CVE-2026-142748-POC": {
     "captured_at": "2026-12-21",
     "captured_time": "2026-12-21T02:22:24Z",
@@ -10460,6 +10502,20 @@
     "size": 242802,
     "snapshot_kind": "zip",
     "url": "https://github.com/y0uls/Audit-NemesIIS"
+  },
+  "https://github.com/yakeworld/php2shell": {
+    "captured_at": "2026-12-21",
+    "captured_time": "2026-12-21T07:43:39Z",
+    "cves": [
+      "CVE-2026-109619"
+    ],
+    "last_checked": "2026-12-21",
+    "local": "archive/pocs/yakeworld/php2shell.md",
+    "remote_alive": true,
+    "repo": "yakeworld/php2shell",
+    "size": 2533,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/yakeworld/php2shell"
   },
   "https://github.com/yavuzsemih/brotli-secfix": {
     "captured_at": "2026-12-21",
