@@ -1,13 +1,13 @@
 # 0dayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-21T05:31:02.904875Z
-- Notizie: 1293 · selezionate: 1267 · scartate: 26
+- Snapshot: 2026-12-21T05:40:46.571791Z
+- Notizie: 1294 · selezionate: 1268 · scartate: 26
 - Notizie con PoC: 73 · link PoC archiviati: 3416
 - PoC locali: 761
 
 ## Giorni
 
-- [2026-12-21](2026-12-21.md) — 4 notizie
+- [2026-12-21](2026-12-21.md) — 5 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
 - [2026-12-18](2026-12-18.md) — 121 notizie
@@ -71,8 +71,8 @@
 - **breach** — 243 notizie
 - **cloud** — 137 notizie
 - **crypto** — 68 notizie
-- **difesa** — 233 notizie
-- **identita** — 85 notizie
+- **difesa** — 234 notizie
+- **identita** — 86 notizie
 - **malware** — 442 notizie
 - **mobile** — 48 notizie
 - **network** — 127 notizie
@@ -107,7 +107,7 @@
 - **hackernews** — 16 notizie
 - **hackread** — 12 notizie
 - **hackthebox** — 10 notizie
-- **helpnet** — 14 notizie
+- **helpnet** — 15 notizie
 - **helpnet_mobile** — 5 notizie
 - **infosecuritymag** — 241 notizie
 - **intruder** — 5 notizie
@@ -346,6 +346,7 @@
 
 | Data | Stato | Categoria | Fonte | Titolo |
 | --- | --- | --- | --- | --- |
+| [2026-12-21](2026-12-21.md) | Selezionata | difesa | helpnet | Why fake a customer when you can hijack a real one? |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | helpnet | Signs of sensitive data keep turning up in workplace AI prompts |
 | [2026-12-21](2026-12-21.md) | Selezionata | cloud | helpnet | GitHub AI Scan now flags weak cryptography by default |
 | [2026-12-21](2026-12-21.md) | Selezionata | identita | bleeping_gnews | Critical Keycloak flaw reportedly exploited to hijack accounts |
