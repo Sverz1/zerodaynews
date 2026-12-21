@@ -56,7 +56,8 @@ async function requestPrompt(mode, lang, item, code) {
           'HTTP-Referer': 'https://sverz1.github.io/zerodaynews/',
           'X-Title': '0dayNews prompt cache'
         },
-        body
+        body,
+        signal: AbortSignal.timeout(Number(process.env.PROMPT_TIMEOUT_MS) || 60000)
       });
       if (res.status === 429 || res.status >= 500) {
         lastError = 'HTTP ' + res.status;
@@ -136,7 +137,7 @@ async function main() {
   await Promise.all(Array.from({ length: Math.min(CONCURRENCY, limited.length || 1) }, worker));
   for (const id of modified) {
     const file = path.join(OUT_DIR, id + '.json');
-    fs.writeFileSync(file, JSON.stringify(caches.get(id), null, 2) + '\n');
+    fs.writeFileSync(file, JSON.stringify(caches.get(id)) + '\n');
   }
   const files = fs.readdirSync(OUT_DIR).filter(name => /^[a-f0-9]{8}\.json$/.test(name));
   const ids = {};
