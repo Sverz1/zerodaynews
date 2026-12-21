@@ -616,18 +616,22 @@ option { background:var(--bg) }
 }
 :root[data-theme=light] .mz-link { --mz-shadow:var(--mz-ink) }
 
-/* Original 32 × 32 key sprite. Four fixed 6px corner caps surround
-   unscaled 20px edge tiles. Shadow follows the transparent pixel steps. */
+/* Keep the key and its relief rectangular. Only the inset ink is stepped. */
 .mz-link .mz-rim {
   position:absolute; inset:0; pointer-events:none; box-sizing:border-box; z-index:-1;
-  background:var(--mz-key) padding-box; image-rendering:pixelated;
+  background:var(--mz-key); image-rendering:pixelated;
   border:6px solid transparent; border-radius:0;
-  border-image:url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAIVBMVEUAAAAJCRkAAAD/+M3/3Hb/8pL/rjbzgSOiRCb/zUlhM03K/MxXAAAAAXRSTlMAQObYZgAAAKdJREFUeNrtk8sOwyAMBNF6tZj//+HKD6JUisqpPdWnYT2RDIGxojS6SHKzqrPMjGIqouWqWCQtBUpmEZoBwGZplcBIIUnoujgFXnkkJG9LyUfKHbOrGZD7GDTgmvxeKcS4J2EMAU8CMPeJfFs4DnnaZvafhTJ+IPz/RQnHS/vx2i+FsJLnnHPnF7OEFS8p51W9lmKJIXiQe56p96LY40sP6HbHb+z+AuInCC1LZU0xAAAAAElFTkSuQmCC") 6 repeat;
-  filter:drop-shadow(1px 1px 0 #c56825)
-         drop-shadow(1px 1px 0 #8e4333)
-         drop-shadow(2px 2px 0 var(--mz-shadow));
+  border-image:url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAADFBMVEUAAAAAAAD/8av/uD30/yf/AAAAAXRSTlMAQObYZgAAAGRJREFUeNrNk9sKwCAMQxP9/38eXplOU0GR5UUtB1tjC6fl4SAVAEaFE9nvX8BYFcDnnrQWIIdLYtZQBmYVrgLgGInhSwBnVbY+SGDXhxPA7iv+8RdnfJBNa7e9PThy9Izh9YYebrsCRPHKlyEAAAAASUVORK5CYII=") 6 repeat;
+  box-shadow:2px 2px 0 2px var(--mz-shadow);
 }
-.mz-link:active .mz-rim { filter:drop-shadow(1px 1px 0 var(--mz-shadow)) }
+.mz-link .mz-rim::after {
+  content:""; position:absolute; inset:-6px -9px -9px -6px;
+  border-right:3px solid #e48729; border-bottom:3px solid #a34a24;
+}
+.mz-link:active .mz-rim { box-shadow:1px 1px 0 1px var(--mz-shadow) }
+.mz-link:active .mz-rim::after {
+  inset:-6px -7px -7px -6px; border-width:0 1px 1px 0;
+}
 
 .mz-link:is(:hover,:focus-visible,:active) { --mz-key:#ffe58f; color:var(--mz-ink) }
 .mz-slot:has(:focus-visible) .mz-link { outline:2px solid var(--low,#30bfa1);outline-offset:3px }
