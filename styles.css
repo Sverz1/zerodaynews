@@ -1883,13 +1883,15 @@ textarea { min-height:28dvh }
   #live[aria-busy=true] .ic { animation:news-refresh .7s linear infinite }
 }
 
-#aside .mode-state button { color:var(--body); text-decoration:none }
+#aside .mode-state button { --tab-accent:var(--state-read); color:var(--body); text-decoration:none }
+#aside .mode-state [data-key=unread] { --tab-accent:#ff923d }
+:root[data-theme=light] #aside .mode-state [data-key=unread] { --tab-accent:#5652b5 }
 #aside .mode-state button > .ic { color:var(--meta); fill:none }
 #aside .mode-state button[aria-pressed=true] span { text-decoration:underline 1px; text-underline-offset:.25em }
+#aside .mode-state button[aria-pressed=true][data-count]:not([data-count="0"]) span { color:var(--tab-accent) }
 #aside .mode-state button[data-count]:not([data-count="0"]) > .ic {
-  fill:currentColor; color:var(--state-read); --read-cut:var(--bg);
+  fill:currentColor; color:var(--tab-accent); --read-cut:var(--bg);
 }
-#aside .mode-state [data-key=unread][data-count]:not([data-count="0"]) > .ic { color:var(--state-new) }
 #aside #mark-view {
   width:100%; min-height:36px; border:0; background:none; padding:0 2px;
   font:500 .78rem/1.3 var(--side-font,system-ui,sans-serif); color:var(--body);
