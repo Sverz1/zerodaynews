@@ -1,13 +1,13 @@
 # 0dayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-21T10:50:47.430872Z
-- Notizie: 1323 · selezionate: 1297 · scartate: 26
+- Snapshot: 2026-12-21T11:01:30.157403Z
+- Notizie: 1324 · selezionate: 1298 · scartate: 26
 - Notizie con PoC: 73 · link PoC archiviati: 3452
 - PoC locali: 765
 
 ## Giorni
 
-- [2026-12-21](2026-12-21.md) — 33 notizie
+- [2026-12-21](2026-12-21.md) — 34 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
 - [2026-12-18](2026-12-18.md) — 121 notizie
@@ -71,14 +71,14 @@
 - **breach** — 253 notizie
 - **cloud** — 138 notizie
 - **crypto** — 69 notizie
-- **difesa** — 246 notizie
+- **difesa** — 247 notizie
 - **identita** — 89 notizie
 - **malware** — 450 notizie
 - **mobile** — 50 notizie
 - **network** — 127 notizie
 - **ot** — 46 notizie
 - **policy** — 100 notizie
-- **redteam** — 383 notizie
+- **redteam** — 384 notizie
 - **ricerca** — 186 notizie
 - **supply** — 41 notizie
 - **threatintel** — 5 notizie
@@ -99,7 +99,7 @@
 - **cloudflareblog** — 10 notizie
 - **crowdstrike** — 10 notizie
 - **cyberscoop** — 8 notizie
-- **cybersecurity360** — 12 notizie
+- **cybersecurity360** — 13 notizie
 - **darkreading** — 48 notizie
 - **exploitdb** — 12 notizie
 - **fulldisclosure** — 15 notizie
@@ -352,6 +352,7 @@
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | helpnet | Why fake a customer when you can hijack a real one? |
 | [2026-12-21](2026-12-21.md) | Selezionata | vulnerabilita | infosecuritymag | VulnCheck Flags Sharp Rise in Exploited Bugs, Exceeding CISA Figures |
 | [2026-12-21](2026-12-21.md) | Selezionata | altro | hackernews | Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll) |
+| [2026-12-21](2026-12-21.md) | Selezionata | difesa | cybersecurity360 | Sistemi IoT e OT: infrastrutture critiche europee sempre più esposte a cyber attacchi |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | helpnet | Signs of sensitive data keep turning up in workplace AI prompts |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | helpnet | RedAmon: Open-source AI penetration testing |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | cybersecurity360 | Penetration testing con AI: automatizzare le operazioni, non il giudizio strategico |
