@@ -1,18 +1,18 @@
 # 0dayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-21T15:40:47.176229Z
-- Notizie: 1407 · selezionate: 1379 · scartate: 28
+- Snapshot: 2026-12-21T15:50:45.743880Z
+- Notizie: 1409 · selezionate: 1381 · scartate: 28
 - Notizie con PoC: 74 · link PoC archiviati: 3522
 - PoC locali: 835
 
 ## Giorni
 
-- [2026-12-21](2026-12-21.md) — 73 notizie
+- [2026-12-21](2026-12-21.md) — 74 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
 - [2026-12-18](2026-12-18.md) — 123 notizie
 - [2026-12-17](2026-12-17.md) — 132 notizie
-- [2026-12-16](2026-12-16.md) — 107 notizie
+- [2026-12-16](2026-12-16.md) — 108 notizie
 - [2026-12-15](2026-12-15.md) — 82 notizie
 - [2026-12-14](2026-12-14.md) — 60 notizie
 - [2026-12-13](2026-12-13.md) — 1 notizie
@@ -65,21 +65,21 @@
 
 ## Categorie
 
-- **ai** — 324 notizie
+- **ai** — 325 notizie
 - **altro** — 27 notizie
 - **analisi** — 2 notizie
 - **breach** — 266 notizie
 - **cloud** — 144 notizie
 - **crypto** — 75 notizie
 - **difesa** — 272 notizie
-- **identita** — 91 notizie
-- **malware** — 486 notizie
+- **identita** — 92 notizie
+- **malware** — 488 notizie
 - **mobile** — 55 notizie
 - **network** — 130 notizie
 - **ot** — 46 notizie
 - **policy** — 107 notizie
 - **redteam** — 392 notizie
-- **ricerca** — 196 notizie
+- **ricerca** — 197 notizie
 - **supply** — 45 notizie
 - **threatintel** — 5 notizie
 - **vulnerabilita** — 618 notizie
@@ -90,7 +90,7 @@
 - **agendadigitale** — 17 notizie
 - **amnesty** — 3 notizie
 - **bleeping_gnews** — 127 notizie
-- **bleeping_mobile** — 5 notizie
+- **bleeping_mobile** — 6 notizie
 - **certagid** — 10 notizie
 - **checkpoint** — 15 notizie
 - **cisa** — 30 notizie
@@ -105,7 +105,7 @@
 - **fulldisclosure** — 15 notizie
 - **githubsecurity** — 3 notizie
 - **hackernews** — 19 notizie
-- **hackread** — 15 notizie
+- **hackread** — 16 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 22 notizie
 - **helpnet_mobile** — 5 notizie
@@ -416,6 +416,7 @@
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | helpnet | China-linked attackers used AI agents to target nearly 300 organizations |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | securityweek_gnews | British Tax Agency Data Breach Impacts 8.5 Million |
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | thn | Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests |
+| [2026-12-21](2026-12-21.md) | Selezionata | malware | hackread | Apple Approved Fake Meta Muse Apps That Could Steal Facebook Sessions |
 | [2026-12-21](2026-12-21.md) | Selezionata | policy | hackernews | Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography |
 | [2026-12-21](2026-12-21.md) | Selezionata | altro | darkreading | America's Cybersecurity Wake-Up Call |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | agendadigitale | AI Act e deepfake non consensuali, perché il divieto europeo non basta |
@@ -817,6 +818,7 @@
 | [2026-12-16](2026-12-16.md) | Selezionata | breach | thecyberexpress | Bought a Trezor Wallet in 2021? Your Address May Have Just Leaked |
 | [2026-12-16](2026-12-16.md) | Selezionata | vulnerabilita | securityaffairs | Attackers exploit max-severity SAP NetWeaver flaw to forge administrator logins |
 | [2026-12-16](2026-12-16.md) | Selezionata | cloud | infosecuritymag | Attacker Rigged Bex Log Redactor to Leak Cloud Secrets |
+| [2026-12-16](2026-12-16.md) | Selezionata | malware | bleeping_mobile | Allstate blames service disruptions on AI-driven cyberattacks |
 | [2026-12-16](2026-12-16.md) | Selezionata | malware | bleeping_gnews | Allstate blames service disruptions on AI-driven cyberattacks |
 | [2026-12-16](2026-12-16.md) | Selezionata | vulnerabilita | theregister | Airbus's all-hands bug alarms go off 65 times as AI flaw finding goes into overdrive |
 | [2026-12-16](2026-12-16.md) | Selezionata | breach | securityaffairs | AI-powered attack reportedly breached US Justice Department exploiting NemesIIS flaw |
