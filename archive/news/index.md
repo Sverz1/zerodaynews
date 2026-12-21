@@ -1,13 +1,13 @@
 # 0dayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-21T16:01:26.500341Z
-- Notizie: 1411 · selezionate: 1383 · scartate: 28
+- Snapshot: 2026-12-21T16:10:54.504039Z
+- Notizie: 1412 · selezionate: 1384 · scartate: 28
 - Notizie con PoC: 74 · link PoC archiviati: 3522
 - PoC locali: 835
 
 ## Giorni
 
-- [2026-12-21](2026-12-21.md) — 76 notizie
+- [2026-12-21](2026-12-21.md) — 77 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
 - [2026-12-18](2026-12-18.md) — 123 notizie
@@ -72,8 +72,8 @@
 - **cloud** — 144 notizie
 - **crypto** — 75 notizie
 - **difesa** — 273 notizie
-- **identita** — 93 notizie
-- **malware** — 488 notizie
+- **identita** — 94 notizie
+- **malware** — 489 notizie
 - **mobile** — 55 notizie
 - **network** — 130 notizie
 - **ot** — 46 notizie
@@ -89,7 +89,7 @@
 
 - **agendadigitale** — 17 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 127 notizie
+- **bleeping_gnews** — 128 notizie
 - **bleeping_mobile** — 6 notizie
 - **certagid** — 10 notizie
 - **checkpoint** — 15 notizie
@@ -355,6 +355,7 @@
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | thn | Your Post-Quantum Migration Needs Five Deadlines |
 | [2026-12-21](2026-12-21.md) | Selezionata | ricerca | sysdig | Your AI agents are grading their own homework |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | helpnet | Why fake a customer when you can hijack a real one? |
+| [2026-12-21](2026-12-21.md) | Selezionata | malware | bleeping_gnews | Why Infostealer-Stolen Passwords Outlive the Infection |
 | [2026-12-21](2026-12-21.md) | Selezionata | vulnerabilita | infosecuritymag | VulnCheck Flags Sharp Rise in Exploited Bugs, Exceeding CISA Figures |
 | [2026-12-21](2026-12-21.md) | Selezionata | altro | hackernews | Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll) |
 | [2026-12-21](2026-12-21.md) | Scartata | vulnerabilita | darkreading | Theresa Lanowitz on AI-driven offensive security and cyber resilience |
