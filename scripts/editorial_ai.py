@@ -23,7 +23,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONFIG_DIR = os.path.join(ROOT, "config")
 POLICY_FILE = os.path.join(CONFIG_DIR, "editorial_policy.json")
 SOURCES_FILE = os.path.join(CONFIG_DIR, "sources.json")
-DEFAULT_MODEL = "google/gemini-2.5-flash-lite"
+DEEPSEEK_FLASH = "deepseek/deepseek-v4.1-flash-1214"
+DEFAULT_MODEL = DEEPSEEK_FLASH
+PREVIOUS_MODEL = "google/gemini-2.5-flash-lite"
 FALLBACK_MODEL = "openai/gpt-4.1-nano"
 API_URL = "https://openrouter.ai/api/v1/chat/completions"
 ALLOWED_USE = {"actionable", "context", "noise", "promotional"}
@@ -74,6 +76,17 @@ def item_cache_key(item, model, prompt_version):
         "date": item.get("date"),
     }, ensure_ascii=False, sort_keys=True)
     return sha256(payload)
+
+
+def _cached_signal(entries, item, model, prompt_version):
+    """Reuse an unchanged article's prior signal without relabelling it."""
+    key = item_cache_key(item, model, prompt_version)
+    entry = entries.get(key)
+    if entry is None and model == DEEPSEEK_FLASH:
+        previous_key = item_cache_key(item, PREVIOUS_MODEL, prompt_version)
+        if previous_key in entries:
+            return previous_key, entries[previous_key]
+    return key, entry
 
 
 def load_cache(path):
@@ -150,7 +163,7 @@ def _classify_batch(batch, model, policy, sources, api_key, log=None):
         "\"content_type\":\"vulnerability|advisory|exploit|breach|malware|research|policy|tool|industry|promotional|other\","
         "\"relevance\":0-100,\"quality\":0-100,\"low_signal\":true|false,\"topics\":[\"allowed category ids\"],"
         "\"entities\":[\"up to 4 organizations/products\"],\"story_subject\":\"short lowercase event/product/company key\","
-        "\"breaking_candidate\":true|false,\"reason\":\"max 16 words\"}],\"results count must equal input count\"}.\n"
+        "\"breaking_candidate\":true|false,\"reason\":\"max 16 words\"}]}. The results count must equal the input count.\n"
         "Rules: actionable = vulnerabilities, advisories, active exploitation, PoCs, patches, incidents, threat intelligence or operational defense; "
         "context = useful analysis/policy/research without immediate operational action; noise = generic filler, listicles, event recaps, offers; "
         "promotional = vendor marketing, webinars, sponsored posts, product showcase, sales. "
@@ -166,6 +179,11 @@ def _classify_batch(batch, model, policy, sources, api_key, log=None):
         "temperature": llm_cfg.get("temperature", 0),
         "max_tokens": llm_cfg.get("max_tokens", 3200),
     }
+    if model in (DEEPSEEK_FLASH, FALLBACK_MODEL):
+        payload["response_format"] = {"type": "json_object"}
+    if model == DEEPSEEK_FLASH:
+        payload["reasoning"] = {"effort": "none"}
+        payload["provider"] = {"require_parameters": True}
     res = _openrouter_request(payload, api_key, timeout=llm_cfg.get("timeout_seconds", 60))
     content = (((res.get("choices") or [{}])[0].get("message") or {}).get("content")) or ""
     parsed = _extract_json(content)
@@ -269,18 +287,21 @@ def refresh_llm_cache(items, policy, sources, root=ROOT, api_key=None, log=None)
         return cache
     ttl_days = int(llm_cfg.get("cache_ttl_days") or 45)
     cutoff = datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(days=ttl_days)
-    pending = []
+    pending, expired = [], []
     for it in items:
         if it.get("source") == "kev":
             continue
-        key = item_cache_key(it, model, prompt_version)
-        entry = entries.get(key)
-        stale = False
-        if entry:
-            classified = _parse_iso(entry.get("classified_at"))
-            stale = bool(classified and classified < cutoff)
-        if not entry or stale:
-            pending.append((it, key))
+        _, entry = _cached_signal(entries, it, model, prompt_version)
+        if not entry:
+            pending.append(it)
+            continue
+        classified = _parse_iso(entry.get("classified_at"))
+        if classified and classified.tzinfo is None:
+            classified = classified.replace(tzinfo=datetime.timezone.utc)
+        if not classified or classified < cutoff:
+            expired.append(it)
+    # Reserve the per-run allowance for uncached articles before renewals.
+    pending.extend(expired)
     max_items = int(os.environ.get("EDITORIAL_LLM_MAX_ITEMS") or llm_cfg.get("max_items_per_run") or 300)
     if max_items > 0:
         pending = pending[:max_items]
@@ -290,7 +311,6 @@ def refresh_llm_cache(items, policy, sources, root=ROOT, api_key=None, log=None)
     batches = [pending[i:i + batch_size] for i in range(0, len(pending), batch_size)]
     concurrency = max(1, min(12, int(llm_cfg.get("concurrency") or 4)))
     lock = threading.Lock()
-    done = 0
     failed = 0
     total = len(pending)
     started = time.time()
@@ -299,9 +319,8 @@ def refresh_llm_cache(items, policy, sources, root=ROOT, api_key=None, log=None)
     usage = _load_usage(usage_file)
     spent_this_run = 0.0
 
-    def run_batch(pair):
+    def run_batch(batch):
         nonlocal failed, spent_this_run
-        batch, keys = pair
         with lock:
             if _budget_left(usage, budget) <= 0.0005:
                 failed += len(batch)
@@ -345,16 +364,16 @@ def refresh_llm_cache(items, policy, sources, root=ROOT, api_key=None, log=None)
         return 0
 
     with concurrent.futures.ThreadPoolExecutor(max_workers=concurrency) as ex:
-        futures = [ex.submit(run_batch, ([it for it, _ in batch], [k for _, k in batch])) for batch in batches]
+        futures = [ex.submit(run_batch, batch) for batch in batches]
         for fut in concurrent.futures.as_completed(futures):
-            done += len(batches[0]) if False else 0
             try:
                 fut.result()
             except Exception:
                 pass
             # progress is based on saved entries below
-    # Keep only cache entries needed for current items (plus a small recent tail).
-    current_keys = {item_cache_key(it, model, prompt_version) for it in items if it.get("source") != "kev"}
+    # A deferred or failed renewal must not evict the article's last valid signal.
+    current_keys = {_cached_signal(entries, it, model, prompt_version)[0]
+                    for it in items if it.get("source") != "kev"}
     cache["entries"] = {k: v for k, v in entries.items() if k in current_keys}
     save_cache(cache_path, cache)
     if log:
@@ -408,8 +427,7 @@ def evaluate_editorial_policy(data, policy, sources, cache, now=None, log=None):
             "role": "reporting"
         })
         model_used = os.environ.get("EDITORIAL_LLM_MODEL") or cfg_model
-        cache_key = item_cache_key(it, model_used, prompt_version)
-        llm = entries.get(cache_key)
+        cache_key, llm = _cached_signal(entries, it, model_used, prompt_version)
         if not llm:
             # Fallback deterministic profile when the LLM cache is absent.
             structured = bool(it.get("cve") or it.get("poc", {}).get("available") or it.get("fixes"))

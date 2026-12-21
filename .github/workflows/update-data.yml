@@ -37,7 +37,7 @@ jobs:
         id: cyber
         env:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTERAPI }}
-          EDITORIAL_LLM_MODEL: google/gemini-2.5-flash-lite
+          EDITORIAL_LLM_MODEL: deepseek/deepseek-v4.1-flash-1214
         run: python3 -B scripts/build_data.py
 
       - name: Archive PoCs and generate indexed Markdown

@@ -3,7 +3,7 @@
   "prompt_version": "editorial-zero-shot-v1",
   "llm": {
     "enabled": true,
-    "model": "google/gemini-2.5-flash-lite",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
     "fallback_model": "openai/gpt-4.1-nano",
     "batch_size": 12,
     "concurrency": 4,
