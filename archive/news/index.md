@@ -1,13 +1,13 @@
 # 0dayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-21T13:10:45.073152Z
-- Notizie: 1342 · selezionate: 1315 · scartate: 27
+- Snapshot: 2026-12-21T13:20:42.986725Z
+- Notizie: 1343 · selezionate: 1316 · scartate: 27
 - Notizie con PoC: 73 · link PoC archiviati: 3452
 - PoC locali: 765
 
 ## Giorni
 
-- [2026-12-21](2026-12-21.md) — 52 notizie
+- [2026-12-21](2026-12-21.md) — 53 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
 - [2026-12-18](2026-12-18.md) — 121 notizie
@@ -68,7 +68,7 @@
 - **ai** — 307 notizie
 - **altro** — 24 notizie
 - **analisi** — 2 notizie
-- **breach** — 258 notizie
+- **breach** — 259 notizie
 - **cloud** — 139 notizie
 - **crypto** — 72 notizie
 - **difesa** — 251 notizie
@@ -77,7 +77,7 @@
 - **mobile** — 51 notizie
 - **network** — 127 notizie
 - **ot** — 46 notizie
-- **policy** — 103 notizie
+- **policy** — 104 notizie
 - **redteam** — 385 notizie
 - **ricerca** — 191 notizie
 - **supply** — 42 notizie
@@ -125,7 +125,7 @@
 - **projectzero** — 5 notizie
 - **qualys** — 10 notizie
 - **rapid7** — 19 notizie
-- **record** — 7 notizie
+- **record** — 8 notizie
 - **sansisc** — 7 notizie
 - **securelist** — 11 notizie
 - **securityaffairs** — 21 notizie
@@ -358,6 +358,7 @@
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | helpnet | Signs of sensitive data keep turning up in workplace AI prompts |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | darkreading | Rik Turner on AI's double-edged impact on cybersecurity and 2027 risks |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | helpnet | RedAmon: Open-source AI penetration testing |
+| [2026-12-21](2026-12-21.md) | Selezionata | breach | record | Rail operator Eurostar discloses data breach involving third-party software provider |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | malwarebytes | Quest Diagnostics reveals scale of breach as 2.45 million patients are notified |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | agendadigitale | Perché l’Aeronautica lancia l’allarme sugli attacchi con agenti AI |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | cybersecurity360 | Penetration testing con AI: automatizzare le operazioni, non il giudizio strategico |
