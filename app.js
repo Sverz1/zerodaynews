@@ -490,12 +490,12 @@
         <div class="find-controls">
           <div class="search-stack"><label class="search">${icon('cerca')}<input type="search" autocomplete="off" id="q" placeholder="${search}" aria-label="${search}" aria-keyshortcuts="/" value="${esc(wanted('q'))}"><kbd>/</kbd></label>
             <div class="edition-stamp"><time id="edition-clock"><span></span><span class="time-value"></span></time>
+              <div id="refresh-status" role="status" aria-atomic="true"></div>
               ${button('refreshNews','','id="live"')}
             </div>
           </div>
           ${button('filters',icon('filtri'),'id="filt" aria-haspopup="dialog" '+label(t('filters')))}
         </div>
-        <div id="refresh-status" role="status" aria-atomic="true"></div>
       </div>
       <div class="tools">
         ${button('compactTimeline','CVE','id="compact-timeline" aria-haspopup="dialog" '+label(text('Cronologia CVE','CVE timeline')))}
@@ -2561,7 +2561,7 @@
     const status=$('#refresh-status');
     if(!status)return;
     status.textContent=message;
-    if(!persist)noticeTimer=setTimeout(()=>{status.textContent=''},8500);
+    if(!persist)noticeTimer=setTimeout(()=>{status.textContent=''},2400);
   }
   function parseEdition(raw) {
     // Parse the static assignment as JSON. Never evaluate downloaded JavaScript.
@@ -2593,24 +2593,24 @@
     delete $('#live').dataset.result;
     let outcome='error';
     lastCheck=now;
-    if(manual)refreshNotice(text('Consulto l’ultima edizione…','Checking the latest edition…'),true);
+    if(manual)refreshNotice(text('Verifica…','Checking…'),true);
     freshness();
     const controller=new AbortController();
     const stop=setTimeout(()=>controller.abort(),15000);
-    let issue=text('Connessione non disponibile','Connection unavailable');
+    let issue=text('Errore di rete','Network error');
     try {
       const response=await fetch('data.js?refresh='+now,{cache:'no-store',signal:controller.signal});
       if(!response.ok){
-        issue=text('Edizione non disponibile','Edition unavailable')+' (HTTP '+response.status+')';
+        issue=text('Errore HTTP ','HTTP error ')+response.status;
         throw Error('http');
       }
       const raw=await response.text();
-      issue=text('Formato dell’edizione non valido','Invalid edition format');
+      issue=text('Formato non valido','Invalid format');
       const snapshot=parseEdition(raw);
       const delta=Date.parse(snapshot.generatedAt)-Date.parse(DATA.generatedAt);
       if(delta<0){
         outcome='stale';
-        if(manual)refreshNotice(text('Edizione precedente. Riprova tra poco.','Older edition received. Try again shortly.'));
+        if(manual)refreshNotice(text('Edizione precedente','Older edition'));
         return;
       }
       // Compare the entire edition, including off-screen items. A changed
@@ -2619,7 +2619,7 @@
       const added=new Set(snapshot.items.filter(row=>row.id && !row.scartata &&
         !previous.has(row.id)).map(row=>row.id)).size;
       const changed=editionContent(snapshot)!==lastEdition;
-      issue=text('Errore di visualizzazione','Unable to display this edition');
+      issue=text('Errore di lettura','Display error');
       if(changed)accept(snapshot);
       else {
         DATA.generatedAt=snapshot.generatedAt;
@@ -2628,14 +2628,12 @@
       // Static hosting can confirm publication only. Do not report a source check.
       outcome='edition';
       if(manual || added) {
-        const at=new Date().toLocaleTimeString(locale(),{hour:'2-digit',minute:'2-digit'});
-        const news=added===0?text('Nessuna novità pubblicata','No new stories published'):
-          added===1?text('1 nuova notizia pubblicata','1 new story published'):
-          added+text(' nuove notizie pubblicate',' new stories published');
-        refreshNotice(at+' · '+news+'\n'+text('Fonti non ricontrollate','Sources not rechecked'));
+        refreshNotice(added===0 ? text('Nessuna novità','No new stories') :
+          added===1 ? text('1 nuova notizia','1 new story') :
+          added+text(' nuove notizie',' new stories'));
       }
     } catch {
-      if(manual)refreshNotice(controller.signal.aborted?text('Tempo di attesa scaduto','Request timed out'):issue);
+      if(manual)refreshNotice(controller.signal.aborted?text('Tempo scaduto','Request timed out'):issue);
     } finally {
       clearTimeout(stop);
       checking=false;

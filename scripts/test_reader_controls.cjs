@@ -213,13 +213,12 @@ async function check(browser,width,lang){
   assert.ok((await loc('.it .ttl').textContent()).includes('updated'));
   assert.notEqual((await stamp())[0],before[0]);
   const notice=()=>loc('#refresh-status').innerText();
-  assert.match(await notice(),lang==='it'?/Nessuna novità pubblicata/:/No new stories published/);
-  assert.match(await notice(),lang==='it'?/Fonti non ricontrollate/:/Sources not rechecked/);
+  assert.equal(await notice(),lang==='it'?'Nessuna novità':'No new stories');
   assert.equal(await loc('#refresh-status').evaluate(n=>n.scrollWidth<=n.clientWidth && n.scrollHeight<=n.clientHeight),true);
   data.items.push({...data.items[1],id:'new1'}, {...data.items[1],id:'new2'}, {...data.items[1],id:'new3',scartata:true});
   data.generatedAt='2026-12-21T01:06:00Z';
   await clock(5100);await clickLive();await complete('edition');assert.equal(requests,4);
-  assert.match(await notice(),lang==='it'?/2 nuove notizie pubblicate/:/2 new stories published/);
+  assert.equal(await notice(),lang==='it'?'2 nuove notizie':'2 new stories');
   assert.deepEqual((await stamp()).slice(1),before.slice(1));
   data.generatedAt='2026-12-21T01:00:00Z';
   await clock(5100);await clickLive();await complete('stale');assert.equal(requests,5);
