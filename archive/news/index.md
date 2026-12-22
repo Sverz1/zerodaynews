@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-22T19:10:59.903261Z
-- Notizie: 1608 · selezionate: 1519 · scartate: 89
+- Snapshot: 2026-12-22T19:33:35.442111Z
+- Notizie: 1610 · selezionate: 1521 · scartate: 89
 - Notizie con PoC: 128 · link PoC archiviati: 4384
 - PoC locali: 1128
 
 ## Giorni
 
-- [2026-12-22](2026-12-22.md) — 144 notizie
+- [2026-12-22](2026-12-22.md) — 146 notizie
 - [2026-12-21](2026-12-21.md) — 121 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
@@ -69,16 +69,16 @@
 - **ai** — 376 notizie
 - **altro** — 35 notizie
 - **analisi** — 2 notizie
-- **breach** — 305 notizie
+- **breach** — 306 notizie
 - **cloud** — 164 notizie
 - **crypto** — 90 notizie
 - **difesa** — 303 notizie
 - **identita** — 120 notizie
-- **malware** — 561 notizie
+- **malware** — 563 notizie
 - **mobile** — 68 notizie
 - **network** — 151 notizie
 - **ot** — 46 notizie
-- **policy** — 120 notizie
+- **policy** — 122 notizie
 - **redteam** — 506 notizie
 - **ricerca** — 217 notizie
 - **supply** — 50 notizie
@@ -96,7 +96,7 @@
 - **checkpoint** — 16 notizie
 - **cisa** — 30 notizie
 - **cisanews** — 6 notizie
-- **citizenlab** — 10 notizie
+- **citizenlab** — 11 notizie
 - **cloudflareblog** — 13 notizie
 - **crowdstrike** — 10 notizie
 - **cyberscoop** — 16 notizie
@@ -129,7 +129,7 @@
 - **record** — 18 notizie
 - **sansisc** — 8 notizie
 - **securelist** — 12 notizie
-- **securityaffairs** — 26 notizie
+- **securityaffairs** — 27 notizie
 - **securityweek_gnews** — 129 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 22 notizie
@@ -409,6 +409,7 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | thecyberexpress | The Faces Behind ShinyHunters: US Charges Two French Hackers Over BreachForums |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | record | Suspected cyberattack disrupts major Russian pharmacy chains |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | hackread | SugarBabies Dating Site Leak Exposes 2.2M Photos, Videos and ID Docs |
+| [2026-12-22](2026-12-22.md) | Selezionata | breach | securityaffairs | ShinyHunters: US Unmasks Two Suspects Behind Major Data Theft Campaigns |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | cybersecurity360 | Prompt Injection: l’allegato che dà ordini al tuo agente AI |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | thn | OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | hackernews | OpenWrt 25.12.7 fixes critical vulnerability |
@@ -448,6 +449,7 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | agendadigitale | Falsi allarmi bomba a scuola, i rischi oltre la minaccia informatica |
 | [2026-12-22](2026-12-22.md) | Selezionata | policy | record | FTC sues Roblox, alleging it failed to protect children from predators |
 | [2026-12-22](2026-12-22.md) | Selezionata | ricerca | trailofbits | Escaping the Lean web editor's sandbox |
+| [2026-12-22](2026-12-22.md) | Selezionata | policy | citizenlab | EU Plenary Debate on AdFection |
 | [2026-12-22](2026-12-22.md) | Scartata | policy | hackernews | DeepSeek prices may be causing Anthropic to influence government regulations |
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | agendadigitale | DORA, NIS2 e rischio quantistico: come le direttive UE impattano la crittografia |
 | [2026-12-22](2026-12-22.md) | Scartata | malware | helpnet | Cybersecurity jobs available right now: December 22, 2026 |
