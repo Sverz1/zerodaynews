@@ -1,12 +1,12 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-22T12:33:49Z
+Generated: 2026-12-22T12:42:40Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 249 | 247 | 2 | 0 | 1 | 2 | 32.7 | 10 |
 | BleepingComputer (bleeping_gnews) | aggregator | discovery | 137 | 129 | 8 | 0 | 0 | 0 | 30.0 | 17 |
-| SecurityWeek (securityweek_gnews) | aggregator | discovery | 123 | 116 | 7 | 0 | 0 | 0 | 29.1 | 12 |
+| SecurityWeek (securityweek_gnews) | aggregator | discovery | 125 | 118 | 7 | 0 | 0 | 0 | 29.2 | 12 |
 | CISA KEV (kev) | authority | core | 75 | 75 | 0 | 0 | 14 | 41 | 71.8 | 8 |
 | The Hacker News (thn) | specialist_press | supplemental | 64 | 63 | 1 | 1 | 6 | 10 | 44.4 | 15 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 59 | 53 | 6 | 0 | 0 | 1 | 27.9 | 6 |
@@ -20,7 +20,7 @@ Generated: 2026-12-22T12:33:49Z
 | Sysdig (sysdig) | commercial_research | supplemental | 29 | 27 | 2 | 0 | 0 | 4 | 33.5 | 4 |
 | Security Affairs (securityaffairs) | independent_press | supplemental | 24 | 23 | 1 | 1 | 6 | 5 | 47.8 | 6 |
 | Wired Security (wired) | independent_press | supplemental | 23 | 22 | 1 | 0 | 0 | 0 | 28.0 | 0 |
-| Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 24 | 21 | 3 | 0 | 0 | 0 | 27.2 | 4 |
+| Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 24 | 21 | 3 | 0 | 0 | 0 | 27.1 | 4 |
 | Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 19 | 19 | 0 | 0 | 0 | 0 | 31.1 | 2 |
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 21 | 19 | 2 | 0 | 0 | 0 | 33.7 | 2 |
 | Hackread (hackread) | independent_press | supplemental | 23 | 19 | 4 | 0 | 0 | 0 | 28.8 | 1 |
@@ -34,10 +34,10 @@ Generated: 2026-12-22T12:33:49Z
 | CyberScoop (cyberscoop) | independent_press | supplemental | 13 | 13 | 0 | 0 | 0 | 0 | 34.0 | 1 |
 | Exploit-DB (exploitdb) | reference_archive | supplemental | 13 | 13 | 0 | 0 | 0 | 0 | 30.6 | 1 |
 | Microsoft Security (microsoft_security) | official_vendor | core | 14 | 13 | 1 | 0 | 1 | 1 | 35.2 | 0 |
-| The Record (record) | independent_press | supplemental | 13 | 13 | 0 | 0 | 0 | 1 | 38.9 | 3 |
+| The Record (record) | independent_press | supplemental | 13 | 13 | 0 | 0 | 0 | 1 | 38.8 | 3 |
+| Hacker News (hackernews) | aggregator | discovery | 23 | 12 | 11 | 0 | 0 | 0 | 16.3 | 1 |
 | Securelist (securelist) | commercial_research | supplemental | 12 | 12 | 0 | 0 | 1 | 1 | 37.0 | 0 |
-| CERT-AGID (certagid) | authority | core | 11 | 11 | 0 | 0 | 0 | 0 | 34.5 | 0 |
-| Hacker News (hackernews) | aggregator | discovery | 23 | 11 | 12 | 0 | 0 | 0 | 15.0 | 1 |
+| CERT-AGID (certagid) | authority | core | 11 | 11 | 0 | 0 | 0 | 0 | 34.4 | 0 |
 | KrebsOnSecurity (krebsonsecurity) | specialist_press | supplemental | 11 | 11 | 0 | 0 | 0 | 0 | 31.8 | 1 |
 | Sonatype (sonatype) | commercial_research | supplemental | 11 | 11 | 0 | 0 | 1 | 2 | 40.0 | 1 |
 | Citizen Lab (citizenlab) | research | supplemental | 10 | 10 | 0 | 0 | 0 | 0 | 29.6 | 0 |
@@ -50,7 +50,7 @@ Generated: 2026-12-22T12:33:49Z
 | Tenable (tenable) | commercial_research | supplemental | 11 | 9 | 2 | 0 | 3 | 3 | 39.5 | 2 |
 | SANS ISC (sansisc) | research | supplemental | 8 | 8 | 0 | 0 | 0 | 0 | 25.0 | 0 |
 | Trail of Bits (trailofbits) | research | supplemental | 8 | 8 | 0 | 0 | 0 | 2 | 42.7 | 1 |
-| BleepingComputer Mobile (bleeping_mobile) | specialist_press | supplemental | 8 | 7 | 1 | 0 | 0 | 0 | 30.9 | 4 |
+| BleepingComputer Mobile (bleeping_mobile) | specialist_press | supplemental | 8 | 7 | 1 | 0 | 0 | 0 | 30.8 | 4 |
 | CISA News (cisanews) | authority | core | 6 | 6 | 0 | 0 | 0 | 0 | 34.1 | 2 |
 | Help Net Security Mobile (helpnet_mobile) | specialist_press | supplemental | 5 | 5 | 0 | 0 | 0 | 0 | 30.7 | 0 |
 | Intruder (intruder) | commercial_research | supplemental | 5 | 5 | 0 | 0 | 0 | 0 | 37.2 | 0 |

@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-22T12:31:13.178930Z
-- Notizie: 1539 · selezionate: 1456 · scartate: 83
+- Snapshot: 2026-12-22T12:40:49.886247Z
+- Notizie: 1541 · selezionate: 1459 · scartate: 82
 - Notizie con PoC: 116 · link PoC archiviati: 4035
 - PoC locali: 1022
 
 ## Giorni
 
-- [2026-12-22](2026-12-22.md) — 80 notizie
+- [2026-12-22](2026-12-22.md) — 82 notizie
 - [2026-12-21](2026-12-21.md) — 119 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
@@ -69,12 +69,12 @@
 - **ai** — 359 notizie
 - **altro** — 33 notizie
 - **analisi** — 2 notizie
-- **breach** — 289 notizie
+- **breach** — 290 notizie
 - **cloud** — 155 notizie
 - **crypto** — 88 notizie
 - **difesa** — 290 notizie
 - **identita** — 111 notizie
-- **malware** — 541 notizie
+- **malware** — 542 notizie
 - **mobile** — 67 notizie
 - **network** — 145 notizie
 - **ot** — 46 notizie
@@ -130,7 +130,7 @@
 - **sansisc** — 8 notizie
 - **securelist** — 12 notizie
 - **securityaffairs** — 24 notizie
-- **securityweek_gnews** — 123 notizie
+- **securityweek_gnews** — 125 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 21 notizie
 - **sonatype** — 11 notizie
@@ -390,7 +390,7 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | theregister | Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack |
 | [2026-12-22](2026-12-22.md) | Selezionata | cloud | securityweek_gnews | Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | infosecuritymag | ICO Reprimands HMRC for Six-Year-Old Unpatched Flaw |
-| [2026-12-22](2026-12-22.md) | Scartata | altro | hackernews | I'm canceling my Anthropic Max subscription |
+| [2026-12-22](2026-12-22.md) | Selezionata | altro | hackernews | I'm canceling my Anthropic Max subscription |
 | [2026-12-22](2026-12-22.md) | Scartata | mobile | malwarebytes | How we learned to ship Android updates every two weeks |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | securelist | How I taught a fly to detect vishing emails |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | fulldisclosure | Hardcoded Azure Functions API Key in Built Brands (puffrelay.built.com) - 709 Employee Records, 5, 567 Vendor Records |
@@ -401,6 +401,7 @@
 | [2026-12-22](2026-12-22.md) | Scartata | policy | hackernews | DeepSeek prices may be causing Anthropic to influence government regulations |
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | agendadigitale | DORA, NIS2 e rischio quantistico: come le direttive UE impattano la crittografia |
 | [2026-12-22](2026-12-22.md) | Scartata | malware | helpnet | Cybersecurity jobs available right now: December 22, 2026 |
+| [2026-12-22](2026-12-22.md) | Selezionata | malware | securityweek_gnews | Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners |
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | agendadigitale | Crittografia post-quantum in Italia, le priorità per la sicurezza |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | cybersecurity360 | Crittografia post-quantistica nel settore finanziario: la sfida è il coordinamento |
 | [2026-12-22](2026-12-22.md) | Scartata | cloud | cybersecurity360 | Cloud Lifetime, pCloud propone fino a 10 TB con un pagamento una tantum |
@@ -446,6 +447,7 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | mobile | fulldisclosure | APPLE-SA-12-21-2026-1 iOS 27.3.1 and iPadOS 27.3.1 |
 | [2026-12-22](2026-12-22.md) | Selezionata | policy | record | AI agents used in hacking campaign targeting US, European defense industries |
 | [2026-12-22](2026-12-22.md) | Selezionata | ricerca | sansisc | 1.1.1.1 Leaves Belgium: What About Your IoT Devices?, (Tue, Dec 22nd) |
+| [2026-12-22](2026-12-22.md) | Selezionata | breach | securityweek_gnews | 1 Million Email Addresses Exposed in Nestle Data Breach |
 | [2026-12-21](2026-12-21.md) | Selezionata | mobile | cybersecurity360 | iPhone a rischio su siti Lavazza e altri violati: la minaccia |
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | helpnet | Your compromised AI agent may look like a productive one |
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | helpnet | Your browser tabs can spy on each other through the GPU |
