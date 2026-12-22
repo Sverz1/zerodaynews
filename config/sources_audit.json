@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-22T17:15:24Z",
+  "generatedAt": "2026-12-22T17:28:17Z",
   "sources": {
     "agendadigitale": {
-      "avg_score": 31.4,
+      "avg_score": 31.3,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -59,15 +59,15 @@
       "weight": 72
     },
     "bleeping_gnews": {
-      "avg_score": 30.0,
+      "avg_score": 30.1,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
       "discarded": 8,
       "hot": 0,
-      "items": 141,
-      "kept": 133,
-      "kept_ratio": 0.943,
+      "items": 142,
+      "kept": 134,
+      "kept_ratio": 0.944,
       "kind": "aggregator",
       "name": "BleepingComputer",
       "poc_items": 0,
@@ -667,14 +667,14 @@
       "weight": 84
     },
     "osssec": {
-      "avg_score": 45.4,
+      "avg_score": 45.2,
       "breaking": 0,
       "commercial_interest": false,
-      "cve_items": 22,
+      "cve_items": 24,
       "discarded": 0,
       "hot": 0,
-      "items": 31,
-      "kept": 31,
+      "items": 36,
+      "kept": 36,
       "kept_ratio": 1.0,
       "kind": "community",
       "name": "oss-sec",
@@ -933,14 +933,14 @@
       "weight": 72
     },
     "sonatype": {
-      "avg_score": 40.0,
+      "avg_score": 39.4,
       "breaking": 0,
       "commercial_interest": true,
       "cve_items": 2,
       "discarded": 0,
       "hot": 1,
-      "items": 11,
-      "kept": 11,
+      "items": 12,
+      "kept": 12,
       "kept_ratio": 1.0,
       "kind": "commercial_research",
       "name": "Sonatype",

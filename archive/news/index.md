@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-22T17:13:38.024754Z
-- Notizie: 1576 · selezionate: 1488 · scartate: 88
+- Snapshot: 2026-12-22T17:20:56.670099Z
+- Notizie: 1583 · selezionate: 1495 · scartate: 88
 - Notizie con PoC: 128 · link PoC archiviati: 4384
 - PoC locali: 1128
 
 ## Giorni
 
-- [2026-12-22](2026-12-22.md) — 114 notizie
+- [2026-12-22](2026-12-22.md) — 121 notizie
 - [2026-12-21](2026-12-21.md) — 120 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
@@ -66,31 +66,31 @@
 
 ## Categorie
 
-- **ai** — 374 notizie
+- **ai** — 375 notizie
 - **altro** — 34 notizie
 - **analisi** — 2 notizie
 - **breach** — 300 notizie
-- **cloud** — 159 notizie
+- **cloud** — 161 notizie
 - **crypto** — 89 notizie
 - **difesa** — 301 notizie
-- **identita** — 114 notizie
-- **malware** — 555 notizie
+- **identita** — 115 notizie
+- **malware** — 557 notizie
 - **mobile** — 68 notizie
-- **network** — 146 notizie
+- **network** — 147 notizie
 - **ot** — 46 notizie
 - **policy** — 119 notizie
-- **redteam** — 489 notizie
-- **ricerca** — 215 notizie
-- **supply** — 48 notizie
+- **redteam** — 494 notizie
+- **ricerca** — 216 notizie
+- **supply** — 49 notizie
 - **threatintel** — 5 notizie
-- **vulnerabilita** — 678 notizie
-- **webapp** — 222 notizie
+- **vulnerabilita** — 683 notizie
+- **webapp** — 223 notizie
 
 ## Fonti
 
 - **agendadigitale** — 21 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 141 notizie
+- **bleeping_gnews** — 142 notizie
 - **bleeping_mobile** — 8 notizie
 - **certagid** — 11 notizie
 - **checkpoint** — 16 notizie
@@ -120,7 +120,7 @@
 - **metasploit_blog** — 4 notizie
 - **microsoft_security** — 14 notizie
 - **offsec** — 16 notizie
-- **osssec** — 31 notizie
+- **osssec** — 36 notizie
 - **portswiggerresearch** — 11 notizie
 - **projectdiscovery** — 1 notizie
 - **projectzero** — 5 notizie
@@ -133,7 +133,7 @@
 - **securityweek_gnews** — 129 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 22 notizie
-- **sonatype** — 11 notizie
+- **sonatype** — 12 notizie
 - **sysdig** — 29 notizie
 - **talos** — 15 notizie
 - **tenable** — 11 notizie
@@ -297,6 +297,7 @@
 - **CVE-2026-147761** — 1 notizie
 - **CVE-2026-148715** — 1 notizie
 - **CVE-2026-149556** — 1 notizie
+- **CVE-2026-149590** — 1 notizie
 - **CVE-2026-149932** — 1 notizie
 - **CVE-2026-149933** — 1 notizie
 - **CVE-2026-149934** — 1 notizie
@@ -319,6 +320,8 @@
 - **CVE-2026-155310** — 1 notizie
 - **CVE-2026-155311** — 1 notizie
 - **CVE-2026-155334** — 1 notizie
+- **CVE-2026-155801** — 1 notizie
+- **CVE-2026-155802** — 1 notizie
 - **CVE-2026-15911** — 1 notizie
 - **CVE-2026-20961** — 1 notizie
 - **CVE-2026-23871** — 1 notizie
@@ -360,6 +363,7 @@
 - **CVE-2026-93645** — 1 notizie
 - **CVE-2026-93646** — 1 notizie
 - **CVE-2026-93680** — 1 notizie
+- **CVE-2026-95690** — 1 notizie
 - **CVE-2026-98432** — 2 notizie
 
 ## Indice notizie
@@ -372,6 +376,7 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | portswiggerresearch | XSS golfing with AI |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | infosecuritymag | Windows Updates Left Unpatched Weeks After Release |
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | githubsecurity | What if your data analytics agent can learn in between requests? |
+| [2026-12-22](2026-12-22.md) | Selezionata | malware | bleeping_gnews | Vercel removes 9,100 malicious AI skills stealing Windows credentials |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | record | USPS says it contained cyberattack after finding suspicious activity on servers |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | bleeping_gnews | USPS confirms cyberattack after 'The Cabal' claims data theft |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | bleeping_gnews | US charges ShinyHunters members with operating BreachForums hacker forum |
@@ -380,6 +385,7 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | record | UK PM tells ministers to move faster on cyber defense as AI risk accelerates |
 | [2026-12-22](2026-12-22.md) | Selezionata | altro | thn | U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies |
 | [2026-12-22](2026-12-22.md) | Selezionata | altro | theregister | Two more alleged ShinyHunters named while accusations fly of murder-for-hire plot against ex-Google threat hunter |
+| [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | osssec | Two Emacs arbitrary code execution vulnerabilities |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | thn | Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | infosecuritymag | Thousands of Fake AI Agent Skills Push Windows Infostealer |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | thecyberexpress | The Faces Behind ShinyHunters: US Charges Two French Hackers Over BreachForums |
@@ -387,6 +393,7 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | hackread | SugarBabies Dating Site Leak Exposes 2.2M Photos, Videos and ID Docs |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | cybersecurity360 | Prompt Injection: l’allegato che dà ordini al tuo agente AI |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | thn | OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access |
+| [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | osssec | OpenSSL: 3 Low severity fixes merged publicly: X.509, EVP (base64 encoding) and DTLS |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | securityweek_gnews | OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | helpnet | OpenAI’s GPT-6.2 Cyber finds and fixes vulnerabilities without source code |
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | cybersecurity360 | OpenAI e i matrimoni virtuali degli agenti AI: cosa non ha funzionato nei controlli di sicurezza |
@@ -445,6 +452,8 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | osssec | CVE-2026-107749: Apache NimBLE: Reachable assertion in periodic advertising synchronization in NimBLE controller |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | osssec | CVE-2026-107235: Apache Mynewt: Stack buffer overflow in configuration name parsing |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | osssec | CVE-2026-107234: Apache Mynewt: Improper input validation in OIC (CoAP) message processing |
+| [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | osssec | CVE request for request smuggling vulnerability in Spiffy (HTTP server for CHICKEN) |
+| [2026-12-22](2026-12-22.md) | Selezionata | malware | osssec | CVE request for denial of service in intarweb (HTTP library for CHICKEN) |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | record | British tax agency rejects hack ‘cover-up’ claims after 8.5 million people’s data stolen |
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | helpnet | Brava Voyage brings real-world SecOps to the CTF arena |
 | [2026-12-22](2026-12-22.md) | Selezionata | policy | cyberscoop | Beijing is recruiting the engineers behind American AI |
@@ -461,6 +470,7 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | mobile | securityweek_gnews | Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack |
 | [2026-12-22](2026-12-22.md) | Selezionata | mobile | thn | Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks |
 | [2026-12-22](2026-12-22.md) | Selezionata | mobile | securityaffairs | Apple Fixes Exploited iPhone Zero-Day and Serious TLS Security Flaw |
+| [2026-12-22](2026-12-22.md) | Selezionata | cloud | osssec | Apache Syncope 4.2.0 / 4.1.5: 24 CVEs fixed (combined announcement) |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | helpnet | Anthropic puts limits on Claude Opus 5.6’s hacking skills |
 | [2026-12-22](2026-12-22.md) | Selezionata | altro | thn | Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities |
 | [2026-12-22](2026-12-22.md) | Scartata | identita | helpnet | Airia expands AI control plane with agent identity and delegation controls |
@@ -478,6 +488,7 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | mobile | fulldisclosure | APPLE-SA-12-21-2026-1 iOS 27.3.1 and iPadOS 27.3.1 |
 | [2026-12-22](2026-12-22.md) | Selezionata | policy | record | AI agents used in hacking campaign targeting US, European defense industries |
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | securityaffairs | AI Agents Target Over 130 Defense and Aerospace Organizations in Hacking Campaign |
+| [2026-12-22](2026-12-22.md) | Selezionata | ricerca | sonatype | 2026: A Year of Progress, and a Lot of Waste Still to Find |
 | [2026-12-22](2026-12-22.md) | Selezionata | ricerca | sansisc | 1.1.1.1 Leaves Belgium: What About Your IoT Devices?, (Tue, Dec 22nd) |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | securityweek_gnews | 1 Million Email Addresses Exposed in Nestle Data Breach |
 | [2026-12-21](2026-12-21.md) | Selezionata | mobile | cybersecurity360 | iPhone a rischio su siti Lavazza e altri violati: la minaccia |
