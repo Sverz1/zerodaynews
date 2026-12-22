@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-22T20:10:56.808045Z
-- Notizie: 1614 · selezionate: 1525 · scartate: 89
+- Snapshot: 2026-12-22T20:20:56.830567Z
+- Notizie: 1616 · selezionate: 1527 · scartate: 89
 - Notizie con PoC: 128 · link PoC archiviati: 4384
 - PoC locali: 1128
 
 ## Giorni
 
-- [2026-12-22](2026-12-22.md) — 149 notizie
+- [2026-12-22](2026-12-22.md) — 151 notizie
 - [2026-12-21](2026-12-21.md) — 122 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
@@ -67,23 +67,23 @@
 ## Categorie
 
 - **ai** — 379 notizie
-- **altro** — 35 notizie
+- **altro** — 36 notizie
 - **analisi** — 2 notizie
 - **breach** — 307 notizie
 - **cloud** — 164 notizie
 - **crypto** — 91 notizie
 - **difesa** — 304 notizie
 - **identita** — 120 notizie
-- **malware** — 564 notizie
+- **malware** — 565 notizie
 - **mobile** — 68 notizie
 - **network** — 151 notizie
 - **ot** — 46 notizie
 - **policy** — 122 notizie
 - **redteam** — 506 notizie
-- **ricerca** — 219 notizie
+- **ricerca** — 220 notizie
 - **supply** — 50 notizie
 - **threatintel** — 5 notizie
-- **vulnerabilita** — 700 notizie
+- **vulnerabilita** — 701 notizie
 - **webapp** — 232 notizie
 
 ## Fonti
@@ -101,11 +101,11 @@
 - **crowdstrike** — 10 notizie
 - **cyberscoop** — 17 notizie
 - **cybersecurity360** — 23 notizie
-- **darkreading** — 57 notizie
+- **darkreading** — 58 notizie
 - **exploitdb** — 13 notizie
 - **fulldisclosure** — 27 notizie
 - **githubsecurity** — 4 notizie
-- **hackernews** — 26 notizie
+- **hackernews** — 27 notizie
 - **hackread** — 24 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 36 notizie
@@ -385,6 +385,7 @@
 | --- | --- | --- | --- | --- |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | snyk | pymilvus 3.0.6: How a Hijacked sre-ci-robot Account Shipped a Credential Stealer Through Trusted Publishing |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | osssec | hashcat 8.0.0: --restore quoting bypass in fish/PowerShell (incomplete CVE-2026-68766 fix), --debug-mode stack leak |
+| [2026-12-22](2026-12-22.md) | Selezionata | malware | darkreading | Zero-Click RCE Chain Opens Devices to Takeover via Google Messages |
 | [2026-12-22](2026-12-22.md) | Selezionata | cloud | helpnet | Your AI agent installed a package, but who checked what came with it? |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | malwarebytes | Yazio breach exposes deeply personal data of millions of users |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | portswiggerresearch | XSS golfing with AI |
@@ -455,6 +456,7 @@
 | [2026-12-22](2026-12-22.md) | Scartata | policy | hackernews | DeepSeek prices may be causing Anthropic to influence government regulations |
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | agendadigitale | DORA, NIS2 e rischio quantistico: come le direttive UE impattano la crittografia |
 | [2026-12-22](2026-12-22.md) | Scartata | malware | helpnet | Cybersecurity jobs available right now: December 22, 2026 |
+| [2026-12-22](2026-12-22.md) | Selezionata | altro | hackernews | Cyberattack forces Japan's Suntory to halt alcohol, food shipments |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | securityweek_gnews | Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners |
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | agendadigitale | Crittografia post-quantum in Italia, le priorità per la sicurezza |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | cybersecurity360 | Crittografia post-quantistica nel settore finanziario: la sfida è il coordinamento |

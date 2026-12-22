@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-22T20:13:07Z
+Generated: 2026-12-22T20:23:21Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -9,10 +9,10 @@ Generated: 2026-12-22T20:13:07Z
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 129 | 121 | 8 | 0 | 0 | 0 | 28.9 | 16 |
 | CISA KEV (kev) | authority | core | 77 | 77 | 0 | 0 | 12 | 49 | 72.7 | 9 |
 | The Hacker News (thn) | specialist_press | supplemental | 67 | 66 | 1 | 1 | 7 | 10 | 44.3 | 18 |
-| Dark Reading (darkreading) | specialist_press | supplemental | 57 | 54 | 3 | 0 | 1 | 1 | 33.5 | 4 |
+| Dark Reading (darkreading) | specialist_press | supplemental | 58 | 55 | 3 | 0 | 1 | 1 | 33.6 | 4 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 59 | 53 | 6 | 0 | 0 | 1 | 27.9 | 6 |
 | Wiz (wiz) | commercial_research | supplemental | 57 | 51 | 6 | 0 | 2 | 6 | 33.3 | 6 |
-| oss-sec (osssec) | community | supplemental | 46 | 46 | 0 | 0 | 0 | 0 | 51.1 | 1 |
+| oss-sec (osssec) | community | supplemental | 46 | 46 | 0 | 0 | 0 | 0 | 51.0 | 1 |
 | The Register (theregister) | independent_press | supplemental | 47 | 43 | 4 | 0 | 2 | 3 | 34.1 | 9 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 36 | 33 | 3 | 0 | 1 | 1 | 33.9 | 2 |
 | CISA (cisa) | authority | core | 30 | 30 | 0 | 0 | 6 | 8 | 64.0 | 3 |
@@ -34,10 +34,10 @@ Generated: 2026-12-22T20:13:07Z
 | OffSec (offsec) | research | supplemental | 16 | 14 | 2 | 0 | 1 | 1 | 29.8 | 1 |
 | The Cyber Express (thecyberexpress) | independent_press | supplemental | 14 | 14 | 0 | 0 | 3 | 3 | 44.4 | 5 |
 | Exploit-DB (exploitdb) | reference_archive | supplemental | 13 | 13 | 0 | 0 | 0 | 0 | 30.6 | 1 |
+| Hacker News (hackernews) | aggregator | discovery | 27 | 13 | 14 | 0 | 0 | 0 | 15.1 | 1 |
 | Microsoft Security (microsoft_security) | official_vendor | core | 14 | 13 | 1 | 0 | 1 | 1 | 35.1 | 0 |
 | Citizen Lab (citizenlab) | research | supplemental | 12 | 12 | 0 | 0 | 0 | 0 | 30.8 | 0 |
 | Cloudflare Blog (cloudflareblog) | official_vendor | core | 13 | 12 | 1 | 0 | 0 | 0 | 33.9 | 1 |
-| Hacker News (hackernews) | aggregator | discovery | 26 | 12 | 14 | 0 | 0 | 0 | 14.4 | 1 |
 | Securelist (securelist) | commercial_research | supplemental | 12 | 12 | 0 | 0 | 1 | 1 | 36.9 | 0 |
 | Sonatype (sonatype) | commercial_research | supplemental | 12 | 12 | 0 | 0 | 1 | 2 | 39.4 | 1 |
 | CERT-AGID (certagid) | authority | core | 11 | 11 | 0 | 0 | 0 | 0 | 34.4 | 0 |
