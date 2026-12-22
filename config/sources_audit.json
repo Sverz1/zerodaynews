@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T13:52:30Z",
+  "generatedAt": "2026-12-22T14:04:23Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 31.0,
@@ -363,7 +363,7 @@
       "weight": 90
     },
     "hackernews": {
-      "avg_score": 14.4,
+      "avg_score": 14.3,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -464,8 +464,8 @@
       "cve_items": 2,
       "discarded": 2,
       "hot": 1,
-      "items": 249,
-      "kept": 247,
+      "items": 250,
+      "kept": 248,
       "kept_ratio": 0.992,
       "kind": "independent_press",
       "name": "Infosecurity Magazine",
@@ -473,7 +473,7 @@
       "primary_stories": 6,
       "role": "reporting",
       "status": "supplemental",
-      "stories": 10,
+      "stories": 11,
       "weight": 82
     },
     "intruder": {
@@ -686,14 +686,14 @@
       "weight": 62
     },
     "portswiggerresearch": {
-      "avg_score": 32.9,
+      "avg_score": 33.6,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
       "discarded": 0,
       "hot": 0,
-      "items": 10,
-      "kept": 10,
+      "items": 11,
+      "kept": 11,
       "kept_ratio": 1.0,
       "kind": "research",
       "name": "PortSwigger Research",
@@ -876,14 +876,14 @@
       "weight": 82
     },
     "securityweek_gnews": {
-      "avg_score": 29.1,
+      "avg_score": 29.2,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
       "discarded": 7,
       "hot": 0,
-      "items": 125,
-      "kept": 118,
+      "items": 126,
+      "kept": 119,
       "kept_ratio": 0.944,
       "kind": "aggregator",
       "name": "SecurityWeek",
@@ -1078,10 +1078,10 @@
       "kind": "specialist_press",
       "name": "The Hacker News",
       "poc_items": 10,
-      "primary_stories": 6,
+      "primary_stories": 7,
       "role": "reporting",
       "status": "supplemental",
-      "stories": 15,
+      "stories": 16,
       "weight": 78
     },
     "trailofbits": {

@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-22T13:50:50.976103Z
-- Notizie: 1547 · selezionate: 1462 · scartate: 85
+- Snapshot: 2026-12-22T14:01:29.723361Z
+- Notizie: 1550 · selezionate: 1465 · scartate: 85
 - Notizie con PoC: 116 · link PoC archiviati: 4035
 - PoC locali: 1022
 
 ## Giorni
 
-- [2026-12-22](2026-12-22.md) — 87 notizie
+- [2026-12-22](2026-12-22.md) — 90 notizie
 - [2026-12-21](2026-12-21.md) — 120 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
@@ -66,7 +66,7 @@
 
 ## Categorie
 
-- **ai** — 363 notizie
+- **ai** — 366 notizie
 - **altro** — 34 notizie
 - **analisi** — 2 notizie
 - **breach** — 292 notizie
@@ -74,7 +74,7 @@
 - **crypto** — 89 notizie
 - **difesa** — 292 notizie
 - **identita** — 112 notizie
-- **malware** — 543 notizie
+- **malware** — 544 notizie
 - **mobile** — 67 notizie
 - **network** — 146 notizie
 - **ot** — 46 notizie
@@ -83,8 +83,8 @@
 - **ricerca** — 214 notizie
 - **supply** — 46 notizie
 - **threatintel** — 5 notizie
-- **vulnerabilita** — 669 notizie
-- **webapp** — 221 notizie
+- **vulnerabilita** — 671 notizie
+- **webapp** — 222 notizie
 
 ## Fonti
 
@@ -110,7 +110,7 @@
 - **hackthebox** — 10 notizie
 - **helpnet** — 34 notizie
 - **helpnet_mobile** — 5 notizie
-- **infosecuritymag** — 249 notizie
+- **infosecuritymag** — 250 notizie
 - **intruder** — 5 notizie
 - **jfrog** — 10 notizie
 - **kev** — 75 notizie
@@ -121,7 +121,7 @@
 - **microsoft_security** — 14 notizie
 - **offsec** — 16 notizie
 - **osssec** — 31 notizie
-- **portswiggerresearch** — 10 notizie
+- **portswiggerresearch** — 11 notizie
 - **projectdiscovery** — 1 notizie
 - **projectzero** — 5 notizie
 - **qualys** — 11 notizie
@@ -130,7 +130,7 @@
 - **sansisc** — 8 notizie
 - **securelist** — 12 notizie
 - **securityaffairs** — 24 notizie
-- **securityweek_gnews** — 125 notizie
+- **securityweek_gnews** — 126 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 21 notizie
 - **sonatype** — 11 notizie
@@ -369,15 +369,18 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | snyk | pymilvus 3.0.6: How a Hijacked sre-ci-robot Account Shipped a Credential Stealer Through Trusted Publishing |
 | [2026-12-22](2026-12-22.md) | Selezionata | cloud | helpnet | Your AI agent installed a package, but who checked what came with it? |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | malwarebytes | Yazio breach exposes deeply personal data of millions of users |
+| [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | portswiggerresearch | XSS golfing with AI |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | infosecuritymag | Windows Updates Left Unpatched Weeks After Release |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | bleeping_gnews | US charges ShinyHunters members of operating BreachForums hacker forum |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | securityweek_gnews | US Charges Two Suspected ShinyHunters Hackers Held in France |
 | [2026-12-22](2026-12-22.md) | Selezionata | altro | thn | U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies |
 | [2026-12-22](2026-12-22.md) | Selezionata | altro | theregister | Two more alleged ShinyHunters named while accusations fly of murder-for-hire plot against ex-Google threat hunter |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | thn | Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym |
+| [2026-12-22](2026-12-22.md) | Selezionata | malware | infosecuritymag | Thousands of Fake AI Agent Skills Push Windows Infostealer |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | thecyberexpress | The Faces Behind ShinyHunters: US Charges Two French Hackers Over BreachForums |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | hackread | SugarBabies Dating Site Leak Exposes 2.2M Photos, Videos and ID Docs |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | thn | OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access |
+| [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | securityweek_gnews | OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | helpnet | OpenAI’s GPT-6.2 Cyber finds and fixes vulnerabilities without source code |
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | cybersecurity360 | OpenAI e i matrimoni virtuali degli agenti AI: cosa non ha funzionato nei controlli di sicurezza |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | helpnet | Open-weight AI models are just a few months behind the best closed ones at hacking |
