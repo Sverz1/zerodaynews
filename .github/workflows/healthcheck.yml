@@ -1,0 +1,42 @@
+name: Health check 0dayNews
+
+on:
+  schedule:
+    - cron: "9,29,49 * * * *"
+  workflow_dispatch:
+
+permissions:
+  actions: write
+  contents: read
+
+concurrency:
+  group: healthcheck
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Check live data and PoC storage
+        id: health
+        continue-on-error: true
+        run: python3 -B scripts/health_check.py
+      - name: Trigger a fresh update when unhealthy
+        if: steps.health.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          curl -sS -f -X POST \
+            -H "Authorization: Bearer $GH_TOKEN" \
+            -H "Accept: application/vnd.github+json" \
+            -H "X-GitHub-Api-Version: 2022-11-28" \
+            "https://api.github.com/repos/${GITHUB_REPOSITORY}/actions/workflows/update-data.yml/dispatches" \
+            -d '{"ref":"main"}'
+          echo "Health check failed: dispatched a fresh Update 0dayNews data run." >&2
+      - name: Report unhealthy status without blocking recovery
+        if: steps.health.outcome == 'failure'
+        run: echo "Auto-recovery triggered; see the previous step and the Update workflow." >> "$GITHUB_STEP_SUMMARY"

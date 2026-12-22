@@ -928,10 +928,10 @@
     // Hacker News links point to the submitted article or to the HN thread.
     if (it.source==='hackernews') {
       const hnThread=url.hostname==='news.ycombinator.com' && /^\/item\/?$/.test(url.pathname) && /^\?id=\d+$/.test(url.search);
-      if (!url.search || hnThread) return url.href;
+      if (!url.search || hnThread || it.sourceLinkVerified===true) return url.href;
       return '';
     }
-    if (url.search) return '';
+    if (url.search && it.sourceLinkVerified!==true) return '';
     // A publisher credit does not make an advisory or homepage its article.
     if (it.source==='cisa' && url.hostname==='www.cisa.gov' &&
         /^\/news-events\/(?:alerts\/\d{4}\/\d{2}\/\d{2}\/[a-z0-9-]+|ics(?:-medical)?-advisories\/(?:icsa|icsma)-[a-z0-9-]+)\/?$/i.test(url.pathname)) return url.href;
@@ -939,6 +939,8 @@
         /^\/\d+\/malware\/security-affairs-malware-newsletter-round-\d+\.html$/i.test(url.pathname)) return url.href;
     if (url.pathname.length <= 1 || /\/(?:tags?|categories?|authors?|search|feeds?)(?:\/|$)/i.test(url.pathname)) return '';
     if (it.source==='kev' || url.hostname==='news.google.com') return url.href;
+    // The feed URL was validated during the build: accept cross-published/source alias hosts automatically.
+    if (it.sourceLinkVerified===true) return url.href;
     const host=url.hostname.replace(/^www\./,'');
     const site=(sources.get(it.source)?.site||'').toLowerCase().replace(/^www\./,'');
     const hostAliases={welivesecurity:['eset.com'],githubsecurity:['blog.github.com'],cyberscoop:['statescoop.com']};

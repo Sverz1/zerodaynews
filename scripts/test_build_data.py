@@ -182,6 +182,7 @@ class LinkTests(unittest.TestCase):
             build.verify_items(items, cves, False)
         self.assertNotIn("url", cves[cve])
         self.assertEqual(items[0]["poc"], {"available": False})
+        self.assertTrue(items[0]["sourceLinkVerified"])
 
 
 class ExtraSourceArchiveTests(unittest.TestCase):

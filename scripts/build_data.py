@@ -1266,6 +1266,8 @@ def verify_items(items, cves, skip_poc):
         urls.add(it["url"])
         urls.update(r["url"] for r in it["refs"] + it["fixes"])
     valid = check_links(urls)
+    for it in items:
+        it["sourceLinkVerified"] = it.get("url", "") in valid
     for info in cves.values():
         if info["url"] not in valid:
             del info["url"]
