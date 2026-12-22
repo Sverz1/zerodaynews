@@ -1,14 +1,14 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-22T19:50:57.841181Z
-- Notizie: 1612 · selezionate: 1523 · scartate: 89
+- Snapshot: 2026-12-22T20:01:25.031303Z
+- Notizie: 1614 · selezionate: 1525 · scartate: 89
 - Notizie con PoC: 128 · link PoC archiviati: 4384
 - PoC locali: 1128
 
 ## Giorni
 
-- [2026-12-22](2026-12-22.md) — 148 notizie
-- [2026-12-21](2026-12-21.md) — 121 notizie
+- [2026-12-22](2026-12-22.md) — 149 notizie
+- [2026-12-21](2026-12-21.md) — 122 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
 - [2026-12-18](2026-12-18.md) — 125 notizie
@@ -66,13 +66,13 @@
 
 ## Categorie
 
-- **ai** — 378 notizie
+- **ai** — 379 notizie
 - **altro** — 35 notizie
 - **analisi** — 2 notizie
-- **breach** — 306 notizie
+- **breach** — 307 notizie
 - **cloud** — 164 notizie
-- **crypto** — 90 notizie
-- **difesa** — 303 notizie
+- **crypto** — 91 notizie
+- **difesa** — 304 notizie
 - **identita** — 120 notizie
 - **malware** — 564 notizie
 - **mobile** — 68 notizie
@@ -80,7 +80,7 @@
 - **ot** — 46 notizie
 - **policy** — 122 notizie
 - **redteam** — 506 notizie
-- **ricerca** — 218 notizie
+- **ricerca** — 219 notizie
 - **supply** — 50 notizie
 - **threatintel** — 5 notizie
 - **vulnerabilita** — 700 notizie
@@ -101,7 +101,7 @@
 - **crowdstrike** — 10 notizie
 - **cyberscoop** — 17 notizie
 - **cybersecurity360** — 23 notizie
-- **darkreading** — 56 notizie
+- **darkreading** — 57 notizie
 - **exploitdb** — 13 notizie
 - **fulldisclosure** — 27 notizie
 - **githubsecurity** — 4 notizie
@@ -126,7 +126,7 @@
 - **projectzero** — 5 notizie
 - **qualys** — 11 notizie
 - **rapid7** — 21 notizie
-- **record** — 18 notizie
+- **record** — 19 notizie
 - **sansisc** — 8 notizie
 - **securelist** — 12 notizie
 - **securityaffairs** — 27 notizie
@@ -445,6 +445,7 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | securityweek_gnews | Hackers Accessed Data of 26.5 Million Yazio Users |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | thn | Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | thn | Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes |
+| [2026-12-22](2026-12-22.md) | Selezionata | breach | record | Guitar Center says 4.3 million had payment card info stolen during Black Friday breach |
 | [2026-12-22](2026-12-22.md) | Scartata | vulnerabilita | securityweek_gnews | Game Over: Continue? |
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | helpnet | Federal Authorization to Operate (ATO) is a decision about trust |
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | agendadigitale | Falsi allarmi bomba a scuola, i rischi oltre la minaccia informatica |
@@ -644,6 +645,7 @@
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | bleeping_gnews | AI-powered ARTEX attacks target US chipmakers, federal agencies |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | welivesecurity | AI, quantum computers and your encryption: What changed and what to do now |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | securityweek_gnews | AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration |
+| [2026-12-21](2026-12-21.md) | Selezionata | ricerca | darkreading | AI Auditors Are Training Up to Find Proof of Governance in Action |
 | [2026-12-21](2026-12-21.md) | Selezionata | ricerca | darkreading | AI Auditors Are Training Up to Find Proof of Governance In Action |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | agendadigitale | AI Act e deepfake non consensuali, perché il divieto europeo non basta |
 | [2026-12-21](2026-12-21.md) | Scartata | malware | malwarebytes | A week in security (December 14 - December 20) |

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T19:55:01Z",
+  "generatedAt": "2026-12-22T20:03:45Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 31.2,
@@ -192,7 +192,7 @@
       "weight": 84
     },
     "cloudflareblog": {
-      "avg_score": 34.0,
+      "avg_score": 33.9,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -274,9 +274,9 @@
       "cve_items": 1,
       "discarded": 3,
       "hot": 1,
-      "items": 56,
-      "kept": 53,
-      "kept_ratio": 0.946,
+      "items": 57,
+      "kept": 54,
+      "kept_ratio": 0.947,
       "kind": "specialist_press",
       "name": "Dark Reading",
       "poc_items": 1,
@@ -382,7 +382,7 @@
       "weight": 48
     },
     "hackread": {
-      "avg_score": 29.1,
+      "avg_score": 29.0,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -781,14 +781,14 @@
       "weight": 72
     },
     "record": {
-      "avg_score": 38.5,
+      "avg_score": 38.7,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
       "discarded": 0,
       "hot": 0,
-      "items": 18,
-      "kept": 18,
+      "items": 19,
+      "kept": 19,
       "kept_ratio": 1.0,
       "kind": "independent_press",
       "name": "The Record",
@@ -796,7 +796,7 @@
       "primary_stories": 1,
       "role": "reporting",
       "status": "supplemental",
-      "stories": 4,
+      "stories": 5,
       "weight": 82
     },
     "ret2": {
@@ -888,10 +888,10 @@
       "kind": "aggregator",
       "name": "SecurityWeek",
       "poc_items": 0,
-      "primary_stories": 7,
+      "primary_stories": 8,
       "role": "discovery",
       "status": "discovery",
-      "stories": 15,
+      "stories": 16,
       "weight": 48
     },
     "sentinellabs": {
