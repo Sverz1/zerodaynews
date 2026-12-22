@@ -423,16 +423,38 @@ function visiblePocs(item) {
   });
 }
 
+function stableCveForHash(raw) {
+  if (!raw) return null;
+  if (raw.containers) {
+    const cna = raw.containers.cna || {};
+    return {
+      id: raw.cveMetadata?.cveId || null,
+      state: raw.cveMetadata?.state || null,
+      cna: {
+        descriptions: cna.descriptions || null,
+        affected: cna.affected || null,
+        problemTypes: cna.problemTypes || null,
+        metrics: cna.metrics || null,
+        configurations: cna.configurations || null,
+        references: cna.references || null,
+        credits: cna.credits || null,
+        timeline: cna.timeline || null
+      },
+      adp: (raw.containers.adp || []).map(a => ({ metrics: a.metrics || null, references: a.references || null }))
+    };
+  }
+  return raw.vulnerabilities?.[0]?.cve || raw;
+}
+
 async function collectEvidence(item, selectedCode) {
   const codes = [...new Set((item.cve || []).filter(c => /^CVE-\d{4}-\d{4,}$/i.test(c)).map(c => c.toUpperCase()))];
   const cveCodes = codes.length ? codes : (selectedCode ? [selectedCode.toUpperCase()] : []);
   const cves = await Promise.all(cveCodes.map(fetchCveRecord));
   const allPocs = visiblePocs(item);
   const pocList = allPocs.slice().sort((a, b) => {
-    const am = selectedCode && a.cve === selectedCode ? 1 : 0;
-    const bm = selectedCode && b.cve === selectedCode ? 1 : 0;
-    if (am !== bm) return bm - am;
-    return (Number(b.stars) || 0) - (Number(a.stars) || 0);
+    const stars = (Number(b.stars) || 0) - (Number(a.stars) || 0);
+    if (stars) return stars;
+    return String(a.repo || a.url || '').localeCompare(String(b.repo || b.url || ''));
   }).slice(0, POC_LIMIT);
   const pocs = await Promise.all(pocList.map(p => pocEvidence(p, selectedCode)));
   const fixes = (item.fixes || []).slice(0, 10).map(f => ({ kind: f.kind, label: f.label, cve: f.cve, product: f.product, url: f.url }));
@@ -441,11 +463,12 @@ async function collectEvidence(item, selectedCode) {
   for (const c of cves) cveRefsByCode[c.code] = cveReferenceList(c.raw);
   const { sources, patchDiffs } = await collectExternalSources(item, cves, cveRefsByCode);
   const hashPayload = {
+    hashVersion: 3,
     item: item.id,
-    selectedCode: selectedCode || '',
-    cves: cves.map(c => ({ code: c.code, source: c.source, raw: c.raw || null })),
-    pocs: pocs.map(p => ({ repo: p.repo, captured_at: p.captured_at, files: p.files, excerpt: p.excerpt, local: p.local })),
-    sources: sources.map(x => ({ url: x.url, kind: x.kind, status: x.status, text: x.text, error: x.error })),
+    cves: cves.map(c => ({ code: c.code, source: c.source, raw: stableCveForHash(c.raw) })),
+    pocs: pocs.map(p => ({ repo: p.repo, cve: p.cve, captured_at: p.captured_at, files: p.files, excerpt: p.excerpt, local: p.local })),
+    // Advisory page HTML and fetch errors are volatile: only stable URLs count.
+    sources: sources.map(x => ({ url: x.url, kind: x.kind })),
     patchDiffs: patchDiffs.map(x => ({ url: x.url, sourceUrl: x.sourceUrl, text: x.text })),
     fixes,
     refs
@@ -878,6 +901,20 @@ async function main() {
         evidence = await getEvidence(item, code);
         if (process.env.PROMPT_DEBUG === '1') console.error(`EVIDENCE ${item.id} ${code || '-'} ${Date.now() - t0}ms cve=${evidence.cves.length} sources=${evidence.sources?.length} diffs=${evidence.patchDiffs?.length} pocs=${evidence.pocs.length}`);
         const analysisEntry = readJson(path.join(ANALYSIS_DIR, item.id + '.json'));
+        if (process.env.PROMPT_MIGRATE_HASH === '1') {
+          for (const k of Object.keys(cache)) {
+            if (cache[k] && cache[k].prompt && cache[k].pipeline === PIPELINE_VERSION) {
+              cache[k].evidenceSha = evidence.sha;
+            }
+          }
+          persist(item.id);
+          if (analysisEntry && analysisEntry.analysis) {
+            analysisEntry.evidenceSha = evidence.sha;
+            fs.writeFileSync(path.join(ANALYSIS_DIR, item.id + '.json'), JSON.stringify(analysisEntry) + '\n');
+          }
+          done++;
+          continue;
+        }
         const analysisFresh = analysisEntry && analysisEntry.analysisVersion === ANALYSIS_VERSION &&
           analysisEntry.evidenceSha === evidence.sha && analysisEntry.analysis;
         todo = FORCE ? modes : modes.filter((mode, i) => !validEntry(cache[keys[i]], evidence, skillKeys));
