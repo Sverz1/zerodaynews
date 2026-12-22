@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-22T12:20:56.484227Z
-- Notizie: 1535 · selezionate: 1452 · scartate: 83
+- Snapshot: 2026-12-22T12:31:13.178930Z
+- Notizie: 1539 · selezionate: 1456 · scartate: 83
 - Notizie con PoC: 116 · link PoC archiviati: 4035
 - PoC locali: 1022
 
 ## Giorni
 
-- [2026-12-22](2026-12-22.md) — 76 notizie
+- [2026-12-22](2026-12-22.md) — 80 notizie
 - [2026-12-21](2026-12-21.md) — 119 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
@@ -66,24 +66,24 @@
 
 ## Categorie
 
-- **ai** — 358 notizie
+- **ai** — 359 notizie
 - **altro** — 33 notizie
 - **analisi** — 2 notizie
-- **breach** — 288 notizie
-- **cloud** — 154 notizie
-- **crypto** — 87 notizie
-- **difesa** — 289 notizie
-- **identita** — 110 notizie
-- **malware** — 538 notizie
-- **mobile** — 66 notizie
-- **network** — 144 notizie
+- **breach** — 289 notizie
+- **cloud** — 155 notizie
+- **crypto** — 88 notizie
+- **difesa** — 290 notizie
+- **identita** — 111 notizie
+- **malware** — 541 notizie
+- **mobile** — 67 notizie
+- **network** — 145 notizie
 - **ot** — 46 notizie
-- **policy** — 117 notizie
-- **redteam** — 477 notizie
-- **ricerca** — 212 notizie
+- **policy** — 118 notizie
+- **redteam** — 479 notizie
+- **ricerca** — 213 notizie
 - **supply** — 46 notizie
 - **threatintel** — 5 notizie
-- **vulnerabilita** — 666 notizie
+- **vulnerabilita** — 669 notizie
 - **webapp** — 221 notizie
 
 ## Fonti
@@ -106,9 +106,9 @@
 - **fulldisclosure** — 27 notizie
 - **githubsecurity** — 3 notizie
 - **hackernews** — 23 notizie
-- **hackread** — 22 notizie
+- **hackread** — 23 notizie
 - **hackthebox** — 10 notizie
-- **helpnet** — 30 notizie
+- **helpnet** — 31 notizie
 - **helpnet_mobile** — 5 notizie
 - **infosecuritymag** — 249 notizie
 - **intruder** — 5 notizie
@@ -126,10 +126,10 @@
 - **projectzero** — 5 notizie
 - **qualys** — 11 notizie
 - **rapid7** — 20 notizie
-- **record** — 12 notizie
+- **record** — 13 notizie
 - **sansisc** — 8 notizie
 - **securelist** — 12 notizie
-- **securityaffairs** — 23 notizie
+- **securityaffairs** — 24 notizie
 - **securityweek_gnews** — 123 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 21 notizie
@@ -278,7 +278,7 @@
 - **CVE-2026-142748** — 18 notizie
 - **CVE-2026-144285** — 1 notizie
 - **CVE-2026-144435** — 1 notizie
-- **CVE-2026-145459** — 1 notizie
+- **CVE-2026-145459** — 2 notizie
 - **CVE-2026-145693** — 2 notizie
 - **CVE-2026-145705** — 6 notizie
 - **CVE-2026-145717** — 1 notizie
@@ -375,11 +375,13 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | altro | theregister | Two more alleged ShinyHunters named while accusations fly of murder-for-hire plot against ex-Google threat hunter |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | thn | Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | thecyberexpress | The Faces Behind ShinyHunters: US Charges Two French Hackers Over BreachForums |
+| [2026-12-22](2026-12-22.md) | Selezionata | breach | hackread | SugarBabies Dating Site Leak Exposes 2.2M Photos, Videos and ID Docs |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | thn | OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | helpnet | OpenAI’s GPT-6.2 Cyber finds and fixes vulnerabilities without source code |
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | cybersecurity360 | OpenAI e i matrimoni virtuali degli agenti AI: cosa non ha funzionato nei controlli di sicurezza |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | helpnet | Open-weight AI models are just a few months behind the best closed ones at hacking |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | thn | Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign |
+| [2026-12-22](2026-12-22.md) | Selezionata | malware | helpnet | Microsoft CEO warns AI could drive up the price of staying safe |
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | securityweek_gnews | Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense |
 | [2026-12-22](2026-12-22.md) | Scartata | difesa | microsoft_security | Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX |
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | cybersecurity360 | La FRIA: che cos’è, chi la deve fare e che cosa aggiunge alla DPIA |
@@ -428,6 +430,7 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | bleeping_mobile | Apple patches MobileBackup zero-day flaw exploited in attacks |
 | [2026-12-22](2026-12-22.md) | Selezionata | mobile | securityweek_gnews | Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack |
 | [2026-12-22](2026-12-22.md) | Selezionata | mobile | thn | Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks |
+| [2026-12-22](2026-12-22.md) | Selezionata | mobile | securityaffairs | Apple Fixes Exploited iPhone Zero-Day and Serious TLS Security Flaw |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | helpnet | Anthropic puts limits on Claude Opus 5.6’s hacking skills |
 | [2026-12-22](2026-12-22.md) | Selezionata | altro | thn | Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | fulldisclosure | APPLE-SA-12-21-2026-9 tvOS 27.3.1 |
@@ -441,6 +444,7 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | fulldisclosure | APPLE-SA-12-21-2026-11 watchOS 26.6.2 |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | fulldisclosure | APPLE-SA-12-21-2026-10 watchOS 27.3.1 |
 | [2026-12-22](2026-12-22.md) | Selezionata | mobile | fulldisclosure | APPLE-SA-12-21-2026-1 iOS 27.3.1 and iPadOS 27.3.1 |
+| [2026-12-22](2026-12-22.md) | Selezionata | policy | record | AI agents used in hacking campaign targeting US, European defense industries |
 | [2026-12-22](2026-12-22.md) | Selezionata | ricerca | sansisc | 1.1.1.1 Leaves Belgium: What About Your IoT Devices?, (Tue, Dec 22nd) |
 | [2026-12-21](2026-12-21.md) | Selezionata | mobile | cybersecurity360 | iPhone a rischio su siti Lavazza e altri violati: la minaccia |
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | helpnet | Your compromised AI agent may look like a productive one |

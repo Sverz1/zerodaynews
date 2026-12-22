@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-22T12:23:03Z
+Generated: 2026-12-22T12:33:49Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -8,22 +8,22 @@ Generated: 2026-12-22T12:23:03Z
 | BleepingComputer (bleeping_gnews) | aggregator | discovery | 137 | 129 | 8 | 0 | 0 | 0 | 30.0 | 17 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 123 | 116 | 7 | 0 | 0 | 0 | 29.1 | 12 |
 | CISA KEV (kev) | authority | core | 75 | 75 | 0 | 0 | 14 | 41 | 71.8 | 8 |
-| The Hacker News (thn) | specialist_press | supplemental | 64 | 63 | 1 | 1 | 6 | 10 | 44.4 | 14 |
+| The Hacker News (thn) | specialist_press | supplemental | 64 | 63 | 1 | 1 | 6 | 10 | 44.4 | 15 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 59 | 53 | 6 | 0 | 0 | 1 | 27.9 | 6 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 55 | 52 | 3 | 0 | 1 | 1 | 33.7 | 4 |
 | Wiz (wiz) | commercial_research | supplemental | 57 | 51 | 6 | 0 | 2 | 6 | 33.3 | 6 |
 | The Register (theregister) | independent_press | supplemental | 47 | 43 | 4 | 0 | 2 | 3 | 34.2 | 9 |
-| oss-sec (osssec) | community | supplemental | 31 | 31 | 0 | 0 | 0 | 0 | 45.6 | 1 |
+| oss-sec (osssec) | community | supplemental | 31 | 31 | 0 | 0 | 0 | 0 | 45.5 | 1 |
 | CISA (cisa) | authority | core | 30 | 30 | 0 | 0 | 6 | 7 | 63.8 | 3 |
-| Help Net Security (helpnet) | specialist_press | supplemental | 30 | 29 | 1 | 1 | 1 | 1 | 36.1 | 3 |
+| Help Net Security (helpnet) | specialist_press | supplemental | 31 | 30 | 1 | 1 | 1 | 1 | 36.1 | 3 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 27 | 27 | 0 | 0 | 0 | 0 | 32.2 | 2 |
 | Sysdig (sysdig) | commercial_research | supplemental | 29 | 27 | 2 | 0 | 0 | 4 | 33.5 | 4 |
-| Security Affairs (securityaffairs) | independent_press | supplemental | 23 | 22 | 1 | 1 | 6 | 5 | 46.9 | 5 |
+| Security Affairs (securityaffairs) | independent_press | supplemental | 24 | 23 | 1 | 1 | 6 | 5 | 47.8 | 6 |
 | Wired Security (wired) | independent_press | supplemental | 23 | 22 | 1 | 0 | 0 | 0 | 28.0 | 0 |
 | Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 24 | 21 | 3 | 0 | 0 | 0 | 27.2 | 4 |
 | Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 19 | 19 | 0 | 0 | 0 | 0 | 31.1 | 2 |
-| Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 21 | 19 | 2 | 0 | 0 | 0 | 33.8 | 2 |
-| Hackread (hackread) | independent_press | supplemental | 22 | 18 | 4 | 0 | 0 | 0 | 28.3 | 1 |
+| Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 21 | 19 | 2 | 0 | 0 | 0 | 33.7 | 2 |
+| Hackread (hackread) | independent_press | supplemental | 23 | 19 | 4 | 0 | 0 | 0 | 28.8 | 1 |
 | Rapid7 (rapid7) | commercial_research | supplemental | 20 | 17 | 3 | 0 | 4 | 5 | 44.9 | 2 |
 | Snyk (snyk) | commercial_research | supplemental | 21 | 17 | 4 | 0 | 0 | 1 | 27.0 | 1 |
 | Check Point Research (checkpoint) | commercial_research | supplemental | 16 | 16 | 0 | 0 | 0 | 1 | 32.0 | 1 |
@@ -34,7 +34,7 @@ Generated: 2026-12-22T12:23:03Z
 | CyberScoop (cyberscoop) | independent_press | supplemental | 13 | 13 | 0 | 0 | 0 | 0 | 34.0 | 1 |
 | Exploit-DB (exploitdb) | reference_archive | supplemental | 13 | 13 | 0 | 0 | 0 | 0 | 30.6 | 1 |
 | Microsoft Security (microsoft_security) | official_vendor | core | 14 | 13 | 1 | 0 | 1 | 1 | 35.2 | 0 |
-| The Record (record) | independent_press | supplemental | 12 | 12 | 0 | 0 | 0 | 1 | 38.5 | 3 |
+| The Record (record) | independent_press | supplemental | 13 | 13 | 0 | 0 | 0 | 1 | 38.9 | 3 |
 | Securelist (securelist) | commercial_research | supplemental | 12 | 12 | 0 | 0 | 1 | 1 | 37.0 | 0 |
 | CERT-AGID (certagid) | authority | core | 11 | 11 | 0 | 0 | 0 | 0 | 34.5 | 0 |
 | Hacker News (hackernews) | aggregator | discovery | 23 | 11 | 12 | 0 | 0 | 0 | 15.0 | 1 |
