@@ -1,14 +1,14 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-22T18:20:54.813304Z
-- Notizie: 1602 · selezionate: 1514 · scartate: 88
+- Snapshot: 2026-12-22T18:31:35.142129Z
+- Notizie: 1605 · selezionate: 1516 · scartate: 89
 - Notizie con PoC: 128 · link PoC archiviati: 4384
 - PoC locali: 1128
 
 ## Giorni
 
-- [2026-12-22](2026-12-22.md) — 140 notizie
-- [2026-12-21](2026-12-21.md) — 120 notizie
+- [2026-12-22](2026-12-22.md) — 142 notizie
+- [2026-12-21](2026-12-21.md) — 121 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
 - [2026-12-18](2026-12-18.md) — 124 notizie
@@ -67,23 +67,23 @@
 ## Categorie
 
 - **ai** — 376 notizie
-- **altro** — 34 notizie
+- **altro** — 35 notizie
 - **analisi** — 2 notizie
 - **breach** — 304 notizie
-- **cloud** — 162 notizie
+- **cloud** — 163 notizie
 - **crypto** — 90 notizie
 - **difesa** — 301 notizie
 - **identita** — 120 notizie
 - **malware** — 559 notizie
 - **mobile** — 68 notizie
-- **network** — 150 notizie
+- **network** — 151 notizie
 - **ot** — 46 notizie
 - **policy** — 120 notizie
 - **redteam** — 504 notizie
 - **ricerca** — 217 notizie
 - **supply** — 50 notizie
 - **threatintel** — 5 notizie
-- **vulnerabilita** — 698 notizie
+- **vulnerabilita** — 699 notizie
 - **webapp** — 232 notizie
 
 ## Fonti
@@ -97,7 +97,7 @@
 - **cisa** — 30 notizie
 - **cisanews** — 6 notizie
 - **citizenlab** — 10 notizie
-- **cloudflareblog** — 12 notizie
+- **cloudflareblog** — 13 notizie
 - **crowdstrike** — 10 notizie
 - **cyberscoop** — 16 notizie
 - **cybersecurity360** — 23 notizie
@@ -105,7 +105,7 @@
 - **exploitdb** — 13 notizie
 - **fulldisclosure** — 27 notizie
 - **githubsecurity** — 4 notizie
-- **hackernews** — 24 notizie
+- **hackernews** — 26 notizie
 - **hackread** — 23 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 36 notizie
@@ -407,6 +407,7 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | hackread | SugarBabies Dating Site Leak Exposes 2.2M Photos, Videos and ID Docs |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | cybersecurity360 | Prompt Injection: l’allegato che dà ordini al tuo agente AI |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | thn | OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access |
+| [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | hackernews | OpenWrt 25.12.7 fixes critical vulnerability |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | osssec | OpenSSL: 3 Low severity fixes merged publicly: X.509, EVP (base64 encoding) and DTLS |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | securityweek_gnews | OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | helpnet | OpenAI’s GPT-6.2 Cyber finds and fixes vulnerabilities without source code |
@@ -430,6 +431,7 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | infosecuritymag | ICO Reprimands HMRC for Six-Year-Old Unpatched Flaw |
 | [2026-12-22](2026-12-22.md) | Scartata | altro | hackernews | I'm canceling my Anthropic Max subscription |
 | [2026-12-22](2026-12-22.md) | Scartata | mobile | malwarebytes | How we learned to ship Android updates every two weeks |
+| [2026-12-22](2026-12-22.md) | Selezionata | cloud | cloudflareblog | How we built UDP flood protection for Cloudflare Realtime |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | securelist | How I taught a fly to detect vishing emails |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | fulldisclosure | Hardcoded Azure Functions API Key in Built Brands (puffrelay.built.com) - 709 Employee Records, 5, 567 Vendor Records |
 | [2026-12-22](2026-12-22.md) | Selezionata | mobile | helpnet | Hackers use espionage-grade iPhone exploit kits to steal crypto, hijack social media accounts |
@@ -520,6 +522,7 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | ricerca | sonatype | 2026: A Year of Progress, and a Lot of Waste Still to Find |
 | [2026-12-22](2026-12-22.md) | Selezionata | ricerca | sansisc | 1.1.1.1 Leaves Belgium: What About Your IoT Devices?, (Tue, Dec 22nd) |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | securityweek_gnews | 1 Million Email Addresses Exposed in Nestle Data Breach |
+| [2026-12-21](2026-12-21.md) | Scartata | altro | hackernews | “I can't give you that tokenizer” |
 | [2026-12-21](2026-12-21.md) | Selezionata | mobile | cybersecurity360 | iPhone a rischio su siti Lavazza e altri violati: la minaccia |
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | helpnet | Your compromised AI agent may look like a productive one |
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | helpnet | Your browser tabs can spy on each other through the GPU |
