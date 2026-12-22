@@ -18,6 +18,8 @@ jobs:
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
@@ -75,8 +77,14 @@ jobs:
           git add data.js archive editorial config/sources_audit.json
           git commit -m "Refresh news snapshot, archive and editorial reports"
           for i in 1 2 3 4 5; do
-            git pull --rebase origin main
-            if git push origin HEAD:main; then
+            git fetch origin main
+            if git pull --rebase origin main; then
+              if git push origin HEAD:main; then
+                exit 0
+              fi
+            else
+              git rebase --abort 2>/dev/null || true
+              echo "A newer snapshot was published during this run; skipping stale push." >&2
               exit 0
             fi
             sleep 5

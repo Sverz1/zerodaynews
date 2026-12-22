@@ -19,6 +19,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: main
           fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
@@ -49,8 +50,14 @@ jobs:
           git add prompts
           git commit -m "Generate OpenRouter prompt cache"
           for i in 1 2 3 4 5; do
-            git pull --rebase origin main
-            if git push origin HEAD:main; then
+            git fetch origin main
+            if git pull --rebase origin main; then
+              if git push origin HEAD:main; then
+                exit 0
+              fi
+            else
+              git rebase --abort 2>/dev/null || true
+              echo "Main advanced during prompt generation; skipping stale push." >&2
               exit 0
             fi
             sleep 5
