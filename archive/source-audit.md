@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-22T17:33:49Z
+Generated: 2026-12-22T17:43:54Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -8,8 +8,8 @@ Generated: 2026-12-22T17:33:49Z
 | BleepingComputer (bleeping_gnews) | aggregator | discovery | 142 | 134 | 8 | 0 | 0 | 0 | 30.1 | 19 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 129 | 121 | 8 | 0 | 0 | 0 | 29.0 | 15 |
 | CISA KEV (kev) | authority | core | 75 | 75 | 0 | 0 | 14 | 49 | 72.5 | 7 |
-| The Hacker News (thn) | specialist_press | supplemental | 65 | 64 | 1 | 1 | 6 | 10 | 44.3 | 16 |
-| Dark Reading (darkreading) | specialist_press | supplemental | 56 | 53 | 3 | 0 | 1 | 1 | 33.6 | 4 |
+| The Hacker News (thn) | specialist_press | supplemental | 65 | 64 | 1 | 1 | 6 | 10 | 44.2 | 16 |
+| Dark Reading (darkreading) | specialist_press | supplemental | 56 | 53 | 3 | 0 | 1 | 1 | 33.5 | 4 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 59 | 53 | 6 | 0 | 0 | 1 | 27.9 | 6 |
 | Wiz (wiz) | commercial_research | supplemental | 57 | 51 | 6 | 0 | 2 | 6 | 33.3 | 6 |
 | The Register (theregister) | independent_press | supplemental | 47 | 43 | 4 | 0 | 2 | 3 | 34.1 | 9 |
