@@ -159,7 +159,7 @@
     if(e.pointerType!=='touch' && e.pointerType!=='pen')return;
     const el=e.target.closest('[data-tip]');
     if(!el || el.id==='live' || el.closest('a,[aria-haspopup],[aria-expanded]') || el.querySelector('.action-label'))return;
-    if(el.matches('.category-toggle,.company') ||
+    if(el.matches('.category-toggle,.company,.poc-origin') ||
        (el.matches('button') && !el.textContent.trim() && el.querySelector('svg')))touched=el;
   },true);
   document.addEventListener('pointercancel',()=>{touched=null},true);

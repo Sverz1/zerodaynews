@@ -1201,6 +1201,32 @@
     return file?`<span class="pubmark" aria-hidden="true" data-publisher="${esc(publisher)}"><img width="22" height="22" src="assets/sources/${esc(file)}?v=36" alt=""></span>`:
       `<span class="mono" aria-hidden="true">${initials}</span>`;
   }
+  // Choose only from local artwork, using the printed source name.
+  const referenceKey=name=>name.toLowerCase().replace(/[\s._()/–—-]+/g,'');
+  function referenceMark(name) {
+    const key=referenceKey(name);
+    const image=(file,style)=>`<img class="${style}" src="assets/${file}" alt="" width="20" height="20">`;
+    switch(key) {
+      case 'github': case 'githubcom': case 'githubsecurity':
+        return image('sources/githubsecurity.png','ref-github');
+      case 'exploitdb': case 'exploitdbcom': case 'edb':
+        // A small vector silhouette of the 16px local favicon.
+        return '<svg class="ref-edb" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">'+
+          '<g transform="rotate(32 12 12)"><path d="M7.5 8a4.3 4.3 0 0 0 0 8A7 7 0 0 1 7.5 8M9 7.5Q16 5 21 12Q16 19 9 16.5Q6 12 9 7.5"/>'+
+          '<path d="M5 10 2 7m3 7-3 3m9-9-3-3H5m6 11-3 3H5m9-11 2-3m-2 11 2 3m1-10 3-2h2m-5 8 3 2h2" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" fill="none"/></g></svg>';
+      case 'gitlab': case 'gitlabcom':
+        return image('vendors/gitlab.png','ref-gitlab');
+      case 'nvd': case 'nistnvd': case 'nvdnist': case 'nvdnistgov':
+        return '<svg class="ref-nvd" viewBox="0 0 26 22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true">'+
+          '<ellipse cx="13" cy="4.5" rx="11" ry="3"/><path d="M2 5v4m22-4v4M2 16v1.5c0 4 22 4 22 0V16"/>'+
+          '<path d="M4 16v-6l4 6v-6m2.5 0 2.5 6 2.5-6M18 10v6h1a3 3 0 0 0 0-6z"/></svg>';
+      case 'cve': case 'cveorg': return icon('cve-mark');
+    }
+    const publisher=SOURCE_ICONS.has(key)?key:[...sources.values()].find(s=>s.name && referenceKey(s.name)===key)?.id;
+    return SOURCE_ICONS.has(publisher)?publisherMark(publisher,name):'';
+  }
+  const unidentifiedMark='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">'+
+    '<circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg>';
   function paper(it,a) {
     const name=geo?a.publisher:sources.get(it.source)?.name||it.source;
     const mark=publisherMark(it.source,name,geo?DATA.outlets[a.feed]?.icon:null);
@@ -1307,24 +1333,35 @@
           : localExternal(target.href,inner,'reported-poc',label(hint,hint)))
       : external(target.href,inner,'reported-poc',label(hint,hint));
   }
+  const sourcePrefix=/^PoC\s*(?:(?:su|on|via|from|da)\s+|[:·–—]\s*)/i;
+  function referenceOrigin(name,linked=false) {
+    if(!name)return '';
+    const hint=text('Fonte','Source')+' · '+name;
+    const attr=linked?'aria-hidden="true"':`role="img" tabindex="0" ${label(hint,hint)}`;
+    return `<span class="poc-origin" ${attr}>${referenceMark(name)||unidentifiedMark}</span>`;
+  }
   function pocTable(it) {
     const repos=tablePocs(it);
     if (!repos.length) return '';
     const rows=repos.map(r=>{
       const target=pocTarget(r);
       const repoName=r.repo||r.name||r.url||r.local||'PoC';
-      const linkHtml=esc(repoName)+' '+icon('link');
+      const sourceName=String(r.origin||'').trim().replace(sourcePrefix,'').trim();
+      const caption=String(r.repo||r.name||'').trim();
+      const sourceOnly=sourcePrefix.test(caption)?caption.replace(sourcePrefix,'').trim():
+        (!r.repo && caption && (referenceKey(caption)===referenceKey(sourceName) || referenceMark(caption))?caption:'');
+      const linkHtml=sourceOnly?referenceOrigin(sourceOnly,true):esc(repoName)+' '+icon('link');
       const captured=captureLabel(captureValue(r));
-      const title=target.localOnly
+      const title=(sourceOnly?sourceOnly+' · ':'')+(target.localOnly
         ? text('PoC locale, preso il ','Local PoC, captured on ')+captured
-        : text('Apri repository PoC pubblico','Open public PoC repository');
+        : text('Apri repository PoC pubblico','Open public PoC repository'));
       const primary=target.localOnly
         ? (target.archive
             ? archiveDownload(target.href,linkHtml,'poc-link',label(title,title))
             : downloadExternal(target.href,linkHtml,'poc-link',label(title,title)))
         : external(target.href,linkHtml,'poc-link',label(title,title));
       const stars=r.stars!=null&&Number(r.stars)>0?`<small class="ref-stars">★ ${Number(r.stars)}</small>`:'';
-      const origin=r.origin?`<span class="poc-origin" title="${esc(text('Fonte','Source')+': '+r.origin)}">${esc(r.origin)}</span>`:'';
+      const origin=sourceOnly && referenceKey(sourceOnly)===referenceKey(sourceName)?'':referenceOrigin(sourceName);
       const copyUrl=target.archive||target.local;
       const downloadText=esc(captured||text('data sconosciuta','unknown date'));
       const sourceLabel=target.archive
