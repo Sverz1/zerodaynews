@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T14:12:51Z",
+  "generatedAt": "2026-12-22T14:23:39Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 31.0,
@@ -363,15 +363,15 @@
       "weight": 90
     },
     "hackernews": {
-      "avg_score": 14.3,
+      "avg_score": 15.5,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
-      "discarded": 13,
+      "discarded": 12,
       "hot": 0,
       "items": 24,
-      "kept": 11,
-      "kept_ratio": 0.458,
+      "kept": 12,
+      "kept_ratio": 0.5,
       "kind": "aggregator",
       "name": "Hacker News",
       "poc_items": 0,
@@ -610,7 +610,7 @@
       "weight": 72
     },
     "microsoft_security": {
-      "avg_score": 35.2,
+      "avg_score": 35.1,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
@@ -1009,7 +1009,7 @@
       "weight": 72
     },
     "thecyberexpress": {
-      "avg_score": 44.6,
+      "avg_score": 44.5,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 3,
