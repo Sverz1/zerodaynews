@@ -21,6 +21,8 @@ const INDEX_FILE = path.join(OUT_DIR, 'index.js');
 const USAGE_FILE = path.join(OUT_DIR, 'usage.json');
 const DAILY_BUDGET_USD = Math.max(0, Number(process.env.PROMPT_DAILY_BUDGET_USD ?? 0.20));
 const MONTHLY_BUDGET_USD = Math.max(0, Number(process.env.PROMPT_MONTHLY_BUDGET_USD ?? 1.50));
+const CALL_RESERVE_USD = Math.max(0, Number(process.env.PROMPT_CALL_RESERVE_USD ?? 0.005));
+const DRY_RUN = process.env.PROMPT_DRY_RUN === '1';
 const EVIDENCE_CACHE = process.env.PROMPT_EVIDENCE_CACHE || path.join(ROOT, '.cache', 'evidence');
 const PYTHON = process.env.PYTHON_BIN || 'python3';
 
@@ -81,7 +83,7 @@ async function chat({ model, messages, maxTokens = 6000, temperature = 0.15, tim
     reasoning: reasoningParam(reasoning)
   });
   let lastError = '';
-  for (let attempt = 1; attempt <= 5; attempt++) {
+  for (let attempt = 1; attempt <= 3; attempt++) {
     try {
       const res = await fetch(API, {
         method: 'POST',
@@ -103,9 +105,13 @@ async function chat({ model, messages, maxTokens = 6000, temperature = 0.15, tim
       const payload = await res.json().catch(() => ({}));
       if (!res.ok) {
         const msg = payload?.error?.message || ('HTTP ' + res.status);
-        if ([400, 401, 402, 403].includes(res.status)) throw new Error(msg);
+        if ([400, 401, 402, 403].includes(res.status)) {
+          const fatal = new Error(msg);
+          fatal.fatal = true;
+          throw fatal;
+        }
         lastError = msg;
-        if (attempt < 5) await sleep(1200 * attempt * attempt);
+        if (attempt < 3) await sleep(1200 * attempt * attempt);
         continue;
       }
       const content = payload?.choices?.[0]?.message?.content || '';
@@ -113,8 +119,9 @@ async function chat({ model, messages, maxTokens = 6000, temperature = 0.15, tim
       if (process.env.PROMPT_DEBUG === '1') console.error(`CHAT ${model} finish=${payload?.choices?.[0]?.finish_reason} usage=${JSON.stringify(payload.usage)}`);
       return { content, model: payload.model || model, usage: payload.usage || null, finishReason: payload?.choices?.[0]?.finish_reason || '' };
     } catch (error) {
+      if (error?.fatal) throw error;
       lastError = String(error?.message || error).slice(0, 300);
-      if (attempt < 5) await sleep(1200 * attempt * attempt);
+      if (attempt < 3) await sleep(1200 * attempt * attempt);
     }
   }
   throw new Error(lastError || 'OpenRouter request failed');
@@ -127,7 +134,13 @@ async function callJson({ model, messages, maxTokens, temperature, label, retryT
   for (let attempt = 1; attempt <= 3; attempt++) {
     try {
       if (!canSpend()) throw new Error('PROMPT_BUDGET_EXCEEDED');
-      const res = await chat({ model, messages, maxTokens: budget, temperature, reasoning });
+      reservedUsd += CALL_RESERVE_USD;
+      let res;
+      try {
+        res = await chat({ model, messages, maxTokens: budget, temperature, reasoning });
+      } finally {
+        reservedUsd = Math.max(0, reservedUsd - CALL_RESERVE_USD);
+      }
       recordSpend(res.usage, label);
       if (res.finishReason === 'length') {
         if (retryTruncated && budget < 16000) {
@@ -141,6 +154,7 @@ async function callJson({ model, messages, maxTokens, temperature, label, retryT
       return { obj, model: res.model, usage: res.usage };
     } catch (error) {
       last = String(error?.message || error).slice(0, 240);
+      if (error?.fatal || /PROMPT_BUDGET_EXCEEDED/.test(last)) throw error;
       if (/truncated/i.test(last)) throw new Error(`${label || 'JSON generation'} failed: ${last}`);
       if (attempt < 3) await sleep(800 * attempt);
     }
@@ -152,6 +166,12 @@ function readJson(file) {
   try { return JSON.parse(fs.readFileSync(file, 'utf8')); } catch { return null; }
 }
 function ensureDir(dir) { fs.mkdirSync(dir, { recursive: true }); }
+function writeFileAtomic(file, content) {
+  ensureDir(path.dirname(file));
+  const tmp = file + '.' + process.pid + '.tmp';
+  fs.writeFileSync(tmp, content);
+  fs.renameSync(tmp, file);
+}
 
 function loadPromptUsage() {
   const today = new Date().toISOString().slice(0, 10);
@@ -164,19 +184,30 @@ function loadPromptUsage() {
   return data;
 }
 let promptUsage = loadPromptUsage();
+let reservedUsd = 0;
+function daysLeftInMonth() {
+  const now = new Date();
+  const last = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth() + 1, 0)).getUTCDate();
+  return Math.max(1, last - now.getUTCDate() + 1);
+}
+function availableToday() {
+  const dayLeft = DAILY_BUDGET_USD - promptUsage.day_usd;
+  const monthLeft = MONTHLY_BUDGET_USD - promptUsage.month_usd;
+  return Math.max(0, Math.min(dayLeft, monthLeft / daysLeftInMonth()));
+}
 function canSpend() {
   if (DAILY_BUDGET_USD <= 0 || MONTHLY_BUDGET_USD <= 0) return false;
-  return promptUsage.day_usd < DAILY_BUDGET_USD && promptUsage.month_usd < MONTHLY_BUDGET_USD;
+  return availableToday() - reservedUsd > Math.max(0.0001, CALL_RESERVE_USD);
 }
 function recordSpend(usage, label = '') {
   const cost = Math.max(0, Number(usage?.cost) || 0);
   if (!cost) return;
   promptUsage.day_usd = Number((promptUsage.day_usd + cost).toFixed(6));
   promptUsage.month_usd = Number((promptUsage.month_usd + cost).toFixed(6));
+  promptUsage.calls = (Number(promptUsage.calls) || 0) + 1;
   promptUsage.last_run = new Date().toISOString();
   promptUsage.last_label = label.slice(0, 120);
-  ensureDir(OUT_DIR);
-  fs.writeFileSync(USAGE_FILE, JSON.stringify(promptUsage, null, 2) + '\n');
+  writeFileAtomic(USAGE_FILE, JSON.stringify(promptUsage, null, 2) + '\n');
 }
 
 // --- Raw evidence collection -------------------------------------------------
@@ -567,7 +598,7 @@ function compactEvidence(evidence, analysis, includeExcerpts = true) {
     rawJson: clip(c.rawJson || '', 6000)
   }) : ({
     code: c.code, source: c.source, url: c.url, error: c.error || undefined,
-    rawJson: clip(c.rawJson || '', 2400)
+    rawJson: clip(c.rawJson || '', 2000)
   }));
   const pocs = evidence.pocs.map(p => includeExcerpts ? {
     repo: p.repo, url: p.url, cve: p.cve, stars: p.stars, local: p.local,
@@ -578,29 +609,29 @@ function compactEvidence(evidence, analysis, includeExcerpts = true) {
   } : {
     repo: p.repo, url: p.url, cve: p.cve, stars: p.stars, local: p.local,
     captured_at: p.captured_at, remote_alive: p.remote_alive, kind: p.kind,
-    files_total: p.files_total, files: (p.files || []).slice(0, 14),
-    excerpt: clip(p.excerpt || '', 1400),
+    files_total: p.files_total, files: (p.files || []).slice(0, 10),
+    excerpt: clip(p.excerpt || '', 1100),
     truncated: p.truncated || undefined
   });
   const sourcesAll = evidence.sources || [];
-  const sources = (includeExcerpts ? sourcesAll : sourcesAll.slice(0, 4)).map(s => ({
+  const sources = (includeExcerpts ? sourcesAll : sourcesAll.slice(0, 3)).map(s => ({
     kind: s.kind, label: s.label, cve: s.cve || undefined, tags: s.tags || undefined,
     url: s.url, status: s.status || undefined, contentType: s.contentType || undefined,
     error: s.error || undefined, fetchedAt: s.fetchedAt,
-    text: clip(s.text || '', includeExcerpts ? 4200 : 900), truncated: s.truncated || undefined
+    text: clip(s.text || '', includeExcerpts ? 4200 : 600), truncated: s.truncated || undefined
   }));
   const diffsAll = evidence.patchDiffs || [];
   const patchDiffs = (includeExcerpts ? diffsAll : diffsAll.slice(0, 2)).map(d => ({
     sourceUrl: d.sourceUrl, url: d.url, label: d.label || undefined, cve: d.cve || undefined,
     fetchedAt: d.fetchedAt, truncated: d.truncated || undefined,
-    text: clip(d.text || '', includeExcerpts ? 5200 : 3200)
+    text: clip(d.text || '', includeExcerpts ? 5200 : 2600)
   }));
   return {
     item: evidence.item,
     selectedCode: evidence.selectedCode,
     cves,
     pocs,
-    pocCatalog: includeExcerpts ? evidence.pocCatalog : (evidence.pocCatalog || []).slice(0, 16),
+    pocCatalog: includeExcerpts ? evidence.pocCatalog : (evidence.pocCatalog || []).slice(0, 10),
     sources,
     patchDiffs,
     fixes: evidence.fixes,
@@ -686,15 +717,15 @@ function draftMessages({ item, code, lang, modes, evidence, analysis, skillKeys 
     modeBlock(modes)
   ].join('\n\n');
   const user = [
+    'EVIDENCE PACKAGE (JSON):',
+    JSON.stringify(compactEvidence(evidence, analysis, false), null, 2),
+    '',
     'TASK: Write the FIRST-PASS operational prompts for the requested modes, in ' + language + '.',
-    'Use the analysis dossier and raw evidence below. The dossier was generated by a model that read the raw CVE and raw PoC files; verify it against the raw excerpts and prefer raw evidence when they differ.',
+    'Use the analysis dossier and raw evidence above. The dossier was generated by a model that read the raw CVE and raw PoC files; verify it against the raw excerpts and prefer raw evidence when they differ.',
     'Make every prompt directly executable by a competent security agent, with concrete phase gates, exact supplied CVE/component/version facts, patch-diff changes, vulnerable code path, audited PoC files/behavior, supplied URLs, safe commands/requests or placeholders, expected output, stop conditions and reporting.',
     'Red and purple must be vertical offensive pentester/red-team instructions with stealth/evasive tradecraft in an authorized lab. Fix must apply the fix and verify closure with local CLI/version/config/diff checks WITHOUT executing an exploit or active PoC. Blue/defense and identify-breach read logs and check breach evidence without payloads. Purple does offensive exploit first, then blue detection and fix verification.',
     '',
-    outputRules(lang, modes),
-    '',
-    'EVIDENCE PACKAGE (JSON):',
-    JSON.stringify(compactEvidence(evidence, analysis, false), null, 2)
+    outputRules(lang, modes)
   ].join('\n');
   return [{ role: 'system', content: system }, { role: 'user', content: user }];
 }
@@ -711,13 +742,13 @@ function refineMessages({ item, code, lang, modes, evidence, analysis, skillKeys
     modeBlock(modes)
   ].join('\n\n');
   const user = [
-    'TASK: Adversarially refine these first-pass prompts. Every final prompt must be complete, ready-to-copy and strictly evidence-grounded.',
-    'DRAFTS (JSON):',
-    JSON.stringify(drafts, null, 2),
-    '',
     'RAW EVIDENCE AND ANALYSIS (JSON):',
     JSON.stringify(compactEvidence(evidence, analysis, false), null, 2),
     '',
+    'DRAFTS (JSON):',
+    JSON.stringify(drafts, null, 2),
+    '',
+    'TASK: Adversarially refine these first-pass prompts. Every final prompt must be complete, ready-to-copy and strictly evidence-grounded.',
     outputRules(lang, modes),
     '',
     'REFINEMENT CHECKLIST:',
@@ -764,8 +795,10 @@ async function generateModeBatch(args) {
   try {
     return await requestModeJson(args);
   } catch (error) {
+    const message = String(error?.message || error);
+    if (error?.fatal || /PROMPT_BUDGET_EXCEEDED/.test(message) || /\b(?:400|401|402|403)\b/.test(message) || /credit|unauthorized|forbidden|insufficient/i.test(message)) throw error;
     if (args.modes.length > 1) {
-      console.error(`BATCH RETRY split ${args.item.id} ${args.code || '-'} ${args.lang} [${args.modes.join(',')}]: ${String(error?.message || error).slice(0, 160)}`);
+      console.error(`BATCH RETRY split ${args.item.id} ${args.code || '-'} ${args.lang} [${args.modes.join(',')}]: ${message.slice(0, 160)}`);
       const out = { prompts: {}, model: args.model, usage: null };
       for (const mode of args.modes) {
         const single = await requestModeJson({ ...args, modes: [mode] });
@@ -808,7 +841,7 @@ async function analyzeItem(item, evidence, skillKeys) {
     analysis: res.obj
   };
   ensureDir(ANALYSIS_DIR);
-  fs.writeFileSync(file, JSON.stringify(entry) + '\n');
+  writeFileAtomic(file, JSON.stringify(entry) + '\n');
   return entry;
 }
 
@@ -823,7 +856,7 @@ function modesFor(item, codes) {
 }
 
 async function main() {
-  if (!API_KEY) throw new Error('OPENROUTER_API_KEY is required (repository secret OPENROUTERAPI)');
+  if (!API_KEY && !DRY_RUN) throw new Error('OPENROUTER_API_KEY is required (repository secret OPENROUTERAPI)');
   ensureDir(OUT_DIR);
   ensureDir(ANALYSIS_DIR);
   const modeOrder = ['red', 'purple', 'fix', 'defense', 'identifyBreach', 'recovery'];
@@ -850,7 +883,7 @@ async function main() {
   const writeIndex = () => {
     const ids = {};
     for (const id of [...writtenIds].sort()) ids[id] = 1;
-    fs.writeFileSync(INDEX_FILE, 'window.OBS_PROMPT_ITEMS = ' + JSON.stringify(ids) + ';\n');
+    writeFileAtomic(INDEX_FILE, 'window.OBS_PROMPT_ITEMS = ' + JSON.stringify(ids) + ';\n');
   };
   const loadCache = item => {
     if (!caches.has(item.id)) {
@@ -860,7 +893,7 @@ async function main() {
     return caches.get(item.id);
   };
   const persist = id => {
-    fs.writeFileSync(path.join(OUT_DIR, id + '.json'), JSON.stringify(caches.get(id)) + '\n');
+    writeFileAtomic(path.join(OUT_DIR, id + '.json'), JSON.stringify(caches.get(id)) + '\n');
     if (!writtenIds.has(id)) { writtenIds.add(id); writeIndex(); }
   };
   const evidenceCache = new Map();
@@ -882,6 +915,7 @@ async function main() {
     JSON.stringify(entry.skillKeys) === JSON.stringify(skillKeys);
 
   let done = 0, generated = 0, failed = 0, analyzed = 0, budgetStopped = false;
+  let dryGroups = 0, dryPrompts = 0, dryAnalyses = 0;
   let cursor = 0;
   async function worker() {
     while (true) {
@@ -910,7 +944,7 @@ async function main() {
           persist(item.id);
           if (analysisEntry && analysisEntry.analysis) {
             analysisEntry.evidenceSha = evidence.sha;
-            fs.writeFileSync(path.join(ANALYSIS_DIR, item.id + '.json'), JSON.stringify(analysisEntry) + '\n');
+            writeFileAtomic(path.join(ANALYSIS_DIR, item.id + '.json'), JSON.stringify(analysisEntry) + '\n');
           }
           done++;
           continue;
@@ -919,6 +953,13 @@ async function main() {
           analysisEntry.evidenceSha === evidence.sha && analysisEntry.analysis;
         todo = FORCE ? modes : modes.filter((mode, i) => !validEntry(cache[keys[i]], evidence, skillKeys));
         if (!todo.length) { done++; continue; }
+        if (DRY_RUN) {
+          dryGroups++;
+          dryPrompts += todo.length;
+          if (!analysisFresh) dryAnalyses++;
+          done++;
+          continue;
+        }
         let analysis = analysisEntry;
         if (!analysisFresh) {
           const ta = Date.now();
@@ -990,6 +1031,7 @@ async function main() {
   }
   await Promise.all(Array.from({ length: Math.min(CONCURRENCY, selectedGroups.length || 1) }, worker));
   writeIndex();
+  if (DRY_RUN) console.log(`Dry run: ${dryGroups} groups / ${dryPrompts} prompts / ${dryAnalyses} analyses would be generated; existing cache=${writtenIds.size} items`);
   console.log(`Done: ${generated} prompts generated, ${analyzed} analyses, ${failed} failed, ${writtenIds.size} cached items; budget day=${promptUsage.day_usd.toFixed(4)} USD month=${promptUsage.month_usd.toFixed(4)} USD`);
 }
 main().catch(error => { console.error(error?.message || error); process.exit(1); });

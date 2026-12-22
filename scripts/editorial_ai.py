@@ -260,8 +260,12 @@ def _save_usage(path, usage):
 def _budget_left(usage, budget):
     daily = float(budget.get("daily", 0.25))
     monthly = float(budget.get("monthly", 2.0))
-    return max(0.0, min(daily - float(usage.get("day_usd", 0.0)),
-                        monthly - float(usage.get("month_usd", 0.0))))
+    now = datetime.datetime.now(datetime.timezone.utc)
+    next_month = datetime.datetime(now.year + (1 if now.month == 12 else 0), (now.month % 12) + 1, 1, tzinfo=datetime.timezone.utc)
+    days_left = max(1, (next_month.date() - now.date()).days + 1)
+    daily_left = daily - float(usage.get("day_usd", 0.0))
+    monthly_per_day = (monthly - float(usage.get("month_usd", 0.0))) / days_left
+    return max(0.0, min(daily_left, monthly_per_day))
 
 
 def _parse_iso(value):
