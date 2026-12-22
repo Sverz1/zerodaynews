@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-22T14:01:29.723361Z
-- Notizie: 1550 · selezionate: 1465 · scartate: 85
+- Snapshot: 2026-12-22T14:10:53.102765Z
+- Notizie: 1552 · selezionate: 1467 · scartate: 85
 - Notizie con PoC: 116 · link PoC archiviati: 4035
 - PoC locali: 1022
 
 ## Giorni
 
-- [2026-12-22](2026-12-22.md) — 90 notizie
+- [2026-12-22](2026-12-22.md) — 92 notizie
 - [2026-12-21](2026-12-21.md) — 120 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
@@ -69,12 +69,12 @@
 - **ai** — 366 notizie
 - **altro** — 34 notizie
 - **analisi** — 2 notizie
-- **breach** — 292 notizie
+- **breach** — 293 notizie
 - **cloud** — 156 notizie
 - **crypto** — 89 notizie
 - **difesa** — 292 notizie
-- **identita** — 112 notizie
-- **malware** — 544 notizie
+- **identita** — 113 notizie
+- **malware** — 545 notizie
 - **mobile** — 67 notizie
 - **network** — 146 notizie
 - **ot** — 46 notizie
@@ -115,7 +115,7 @@
 - **jfrog** — 10 notizie
 - **kev** — 75 notizie
 - **krebsonsecurity** — 11 notizie
-- **malwarebytes** — 25 notizie
+- **malwarebytes** — 26 notizie
 - **metasploit** — 8 notizie
 - **metasploit_blog** — 4 notizie
 - **microsoft_security** — 14 notizie
@@ -130,7 +130,7 @@
 - **sansisc** — 8 notizie
 - **securelist** — 12 notizie
 - **securityaffairs** — 24 notizie
-- **securityweek_gnews** — 126 notizie
+- **securityweek_gnews** — 127 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 21 notizie
 - **sonatype** — 11 notizie
@@ -408,6 +408,7 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | securityweek_gnews | Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners |
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | agendadigitale | Crittografia post-quantum in Italia, le priorità per la sicurezza |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | cybersecurity360 | Crittografia post-quantistica nel settore finanziario: la sfida è il coordinamento |
+| [2026-12-22](2026-12-22.md) | Selezionata | identita | malwarebytes | Coinbase customers’ stolen ID details could fuel identity fraud |
 | [2026-12-22](2026-12-22.md) | Scartata | cloud | cybersecurity360 | Cloud Lifetime, pCloud propone fino a 10 TB con un pagamento una tantum |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | thn | ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants |
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | cybersecurity360 | Cifratura a rischio, la stretta svizzera apre all’intelligence e minaccia le chat globali |
@@ -431,6 +432,7 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | policy | cyberscoop | Beijing is recruiting the engineers behind American AI |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | thecyberexpress | Before You Log Off for Christmas, Australia’s Cyber Agency Has a Checklist |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | qualys | Australia’s Cyber Incidents: Lessons in Exposure Management and Risk Reduction |
+| [2026-12-22](2026-12-22.md) | Selezionata | malware | securityweek_gnews | Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | helpnet | Attackers breach Yodeck cloud, push malware to devices running customers’ screens |
 | [2026-12-22](2026-12-22.md) | Scartata | altro | hackernews | Astra Refuses to Write Code |
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | helpnet | Approving AI requests all day? The fix is fewer approvals, not more attention |
