@@ -34,7 +34,7 @@ jobs:
           PROMPT_DRAFT_REASONING: "off"
           PROMPT_REFINE_REASONING: "off"
           PROMPT_ANALYSIS_REASONING: "low"
-          PROMPT_DAILY_BUDGET_USD: "0.20"
+          PROMPT_DAILY_BUDGET_USD: "1.00"
           PROMPT_MONTHLY_BUDGET_USD: "1.50"
         run: node scripts/generate_prompts.mjs
 

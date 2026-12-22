@@ -19,7 +19,7 @@ const OUT_DIR = path.join(ROOT, 'prompts');
 const ANALYSIS_DIR = path.join(OUT_DIR, 'analysis');
 const INDEX_FILE = path.join(OUT_DIR, 'index.js');
 const USAGE_FILE = path.join(OUT_DIR, 'usage.json');
-const DAILY_BUDGET_USD = Math.max(0, Number(process.env.PROMPT_DAILY_BUDGET_USD ?? 0.20));
+const DAILY_BUDGET_USD = Math.max(0, Number(process.env.PROMPT_DAILY_BUDGET_USD ?? 1.00));
 const MONTHLY_BUDGET_USD = Math.max(0, Number(process.env.PROMPT_MONTHLY_BUDGET_USD ?? 1.50));
 const CALL_RESERVE_USD = Math.max(0, Number(process.env.PROMPT_CALL_RESERVE_USD ?? 0.005));
 const DRY_RUN = process.env.PROMPT_DRY_RUN === '1';
