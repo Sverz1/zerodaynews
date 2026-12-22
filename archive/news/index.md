@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-22T17:40:51.373649Z
-- Notizie: 1584 · selezionate: 1496 · scartate: 88
+- Snapshot: 2026-12-22T17:50:51.875973Z
+- Notizie: 1593 · selezionate: 1505 · scartate: 88
 - Notizie con PoC: 128 · link PoC archiviati: 4384
 - PoC locali: 1128
 
 ## Giorni
 
-- [2026-12-22](2026-12-22.md) — 122 notizie
+- [2026-12-22](2026-12-22.md) — 131 notizie
 - [2026-12-21](2026-12-21.md) — 120 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
@@ -69,22 +69,22 @@
 - **ai** — 375 notizie
 - **altro** — 34 notizie
 - **analisi** — 2 notizie
-- **breach** — 300 notizie
+- **breach** — 303 notizie
 - **cloud** — 162 notizie
 - **crypto** — 89 notizie
 - **difesa** — 301 notizie
-- **identita** — 115 notizie
-- **malware** — 557 notizie
+- **identita** — 118 notizie
+- **malware** — 558 notizie
 - **mobile** — 68 notizie
-- **network** — 147 notizie
+- **network** — 149 notizie
 - **ot** — 46 notizie
 - **policy** — 119 notizie
-- **redteam** — 495 notizie
+- **redteam** — 502 notizie
 - **ricerca** — 216 notizie
 - **supply** — 49 notizie
 - **threatintel** — 5 notizie
-- **vulnerabilita** — 684 notizie
-- **webapp** — 223 notizie
+- **vulnerabilita** — 691 notizie
+- **webapp** — 230 notizie
 
 ## Fonti
 
@@ -99,7 +99,7 @@
 - **citizenlab** — 10 notizie
 - **cloudflareblog** — 12 notizie
 - **crowdstrike** — 10 notizie
-- **cyberscoop** — 15 notizie
+- **cyberscoop** — 16 notizie
 - **cybersecurity360** — 23 notizie
 - **darkreading** — 56 notizie
 - **exploitdb** — 13 notizie
@@ -120,13 +120,13 @@
 - **metasploit_blog** — 4 notizie
 - **microsoft_security** — 14 notizie
 - **offsec** — 16 notizie
-- **osssec** — 37 notizie
+- **osssec** — 44 notizie
 - **portswiggerresearch** — 11 notizie
 - **projectdiscovery** — 1 notizie
 - **projectzero** — 5 notizie
 - **qualys** — 11 notizie
 - **rapid7** — 20 notizie
-- **record** — 16 notizie
+- **record** — 17 notizie
 - **sansisc** — 8 notizie
 - **securelist** — 12 notizie
 - **securityaffairs** — 26 notizie
@@ -207,6 +207,7 @@
 - **CVE-2026-120705** — 2 notizie
 - **CVE-2026-121004** — 1 notizie
 - **CVE-2026-121005** — 1 notizie
+- **CVE-2026-121605** — 1 notizie
 - **CVE-2026-121879** — 1 notizie
 - **CVE-2026-123007** — 1 notizie
 - **CVE-2026-123633** — 2 notizie
@@ -273,6 +274,7 @@
 - **CVE-2026-140125** — 1 notizie
 - **CVE-2026-140328** — 1 notizie
 - **CVE-2026-141110** — 1 notizie
+- **CVE-2026-141361** — 1 notizie
 - **CVE-2026-142119** — 2 notizie
 - **CVE-2026-142383** — 3 notizie
 - **CVE-2026-142748** — 18 notizie
@@ -291,6 +293,11 @@
 - **CVE-2026-146868** — 3 notizie
 - **CVE-2026-146879** — 2 notizie
 - **CVE-2026-146888** — 2 notizie
+- **CVE-2026-147182** — 1 notizie
+- **CVE-2026-147194** — 1 notizie
+- **CVE-2026-147195** — 1 notizie
+- **CVE-2026-147196** — 1 notizie
+- **CVE-2026-147197** — 1 notizie
 - **CVE-2026-147536** — 1 notizie
 - **CVE-2026-147577** — 1 notizie
 - **CVE-2026-147700** — 1 notizie
@@ -380,11 +387,13 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | githubsecurity | What if your data analytics agent can learn in between requests? |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | bleeping_gnews | Vercel removes 9,100 malicious AI skills stealing Windows credentials |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | record | USPS says it contained cyberattack after finding suspicious activity on servers |
+| [2026-12-22](2026-12-22.md) | Selezionata | malware | cyberscoop | USPS confirms cyberattack after extortion group claims theft of customer, employee data |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | bleeping_gnews | USPS confirms cyberattack after 'The Cabal' claims data theft |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | bleeping_gnews | US charges ShinyHunters members with operating BreachForums hacker forum |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | bleeping_gnews | US charges ShinyHunters members of operating BreachForums hacker forum |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | securityweek_gnews | US Charges Two Suspected ShinyHunters Hackers Held in France |
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | record | UK PM tells ministers to move faster on cyber defense as AI risk accelerates |
+| [2026-12-22](2026-12-22.md) | Selezionata | breach | record | UK Labour Party confirms member data ‘accessed’ in cyber incident |
 | [2026-12-22](2026-12-22.md) | Selezionata | altro | thn | U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies |
 | [2026-12-22](2026-12-22.md) | Selezionata | altro | theregister | Two more alleged ShinyHunters named while accusations fly of murder-for-hire plot against ex-Google threat hunter |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | osssec | Two Emacs arbitrary code execution vulnerabilities |
@@ -440,6 +449,12 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | cybersecurity360 | Cifratura a rischio, la stretta svizzera apre all’intelligence e minaccia le chat globali |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | infosecuritymag | Card Skimmer Hides Stolen Data in WebRTC Channels, Evading Logs |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | osssec | CVE-2026-151692: Apache NimBLE: Improper input validation in link layer control procedures in NimBLE controller |
+| [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | osssec | CVE-2026-147197: Apache CouchDB: Authenticated blind SSRF via POST /_replicate |
+| [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | osssec | CVE-2026-147196: Apache CouchDB: JavaScript _rewrite functions can escape the database |
+| [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | osssec | CVE-2026-147195: Apache CouchDB: Low-privilege atom-table exhaustion via replication socket_options/ibrowse_options |
+| [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | osssec | CVE-2026-147194: Apache CouchDB: Replicator member become owner of other member’s replication job document |
+| [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | osssec | CVE-2026-147182: Apache CouchDB: Potential Credential and Document Disclosure |
+| [2026-12-22](2026-12-22.md) | Selezionata | breach | osssec | CVE-2026-141361: Apache CouchDB: Proxy-Authorization Header Exposed to Design Document Request Objects |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | osssec | CVE-2026-125428: Apache NimBLE: Out-of-bounds access in NimBLE LE Audio broadcast sink and BASS |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | osssec | CVE-2026-125427: Apache Mynewt: Stack buffer overflow in JSON string decoding |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | osssec | CVE-2026-125426: Apache Mynewt: Improper input validation in USB mass storage drivers |
@@ -450,6 +465,7 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | osssec | CVE-2026-125417: Apache NimBLE: Authentication bypass and bond overwrite in NimBLE host security manager |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | osssec | CVE-2026-125416: Apache NimBLE: Improper input validation in L2CAP credit based channels in NimBLE host |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | osssec | CVE-2026-125413: Apache Mynewt: Out-of-bounds read and reachable assertion in lwIP socket receive |
+| [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | osssec | CVE-2026-121605: Apache CouchDB: CRLF Header Injection |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | osssec | CVE-2026-107760: Apache NimBLE: Out-of-bounds read in extended advertising PDU handling in NimBLE controller |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | osssec | CVE-2026-107749: Apache NimBLE: Reachable assertion in periodic advertising synchronization in NimBLE controller |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | osssec | CVE-2026-107235: Apache Mynewt: Stack buffer overflow in configuration name parsing |
