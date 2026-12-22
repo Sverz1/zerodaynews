@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-22T23:01:24.960447Z
-- Notizie: 1625 · selezionate: 1533 · scartate: 92
+- Snapshot: 2026-12-22T23:10:49.529346Z
+- Notizie: 1627 · selezionate: 1535 · scartate: 92
 - Notizie con PoC: 127 · link PoC archiviati: 4377
 - PoC locali: 1128
 
 ## Giorni
 
-- [2026-12-22](2026-12-22.md) — 160 notizie
+- [2026-12-22](2026-12-22.md) — 162 notizie
 - [2026-12-21](2026-12-21.md) — 123 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
@@ -69,28 +69,28 @@
 - **ai** — 383 notizie
 - **altro** — 40 notizie
 - **analisi** — 2 notizie
-- **breach** — 311 notizie
+- **breach** — 312 notizie
 - **cloud** — 166 notizie
 - **crypto** — 91 notizie
 - **difesa** — 304 notizie
 - **identita** — 121 notizie
-- **malware** — 570 notizie
+- **malware** — 571 notizie
 - **mobile** — 68 notizie
-- **network** — 151 notizie
+- **network** — 152 notizie
 - **ot** — 46 notizie
 - **policy** — 123 notizie
 - **redteam** — 506 notizie
 - **ricerca** — 221 notizie
 - **supply** — 51 notizie
 - **threatintel** — 5 notizie
-- **vulnerabilita** — 702 notizie
+- **vulnerabilita** — 703 notizie
 - **webapp** — 235 notizie
 
 ## Fonti
 
 - **agendadigitale** — 21 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 144 notizie
+- **bleeping_gnews** — 145 notizie
 - **bleeping_mobile** — 8 notizie
 - **certagid** — 11 notizie
 - **checkpoint** — 16 notizie
@@ -142,7 +142,7 @@
 - **theregister** — 48 notizie
 - **thn** — 67 notizie
 - **trailofbits** — 8 notizie
-- **unit42** — 16 notizie
+- **unit42** — 17 notizie
 - **watchtowr** — 1 notizie
 - **welivesecurity** — 59 notizie
 - **wired** — 24 notizie
@@ -438,6 +438,7 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | theregister | Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack |
 | [2026-12-22](2026-12-22.md) | Selezionata | cloud | securityweek_gnews | Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack |
 | [2026-12-22](2026-12-22.md) | Scartata | malware | cloudflareblog | Introducing Autonomous WAF: The attack is in the pattern |
+| [2026-12-22](2026-12-22.md) | Selezionata | breach | bleeping_gnews | Insurance giant Sompo warns of breach exposing 27.6 million records |
 | [2026-12-22](2026-12-22.md) | Scartata | altro | theregister | If someone you love is freaking out about AI, have them read this article |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | infosecuritymag | ICO Reprimands HMRC for Six-Year-Old Unpatched Flaw |
 | [2026-12-22](2026-12-22.md) | Scartata | altro | hackernews | I'm canceling my Anthropic Max subscription |
@@ -540,6 +541,7 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | policy | record | AI agents used in hacking campaign targeting US, European defense industries |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | cyberscoop | AI agents are accelerating cyberattacks against states. Can they keep up? |
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | securityaffairs | AI Agents Target Over 130 Defense and Aerospace Organizations in Hacking Campaign |
+| [2026-12-22](2026-12-22.md) | Selezionata | malware | unit42 | A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127 |
 | [2026-12-22](2026-12-22.md) | Selezionata | ricerca | sonatype | 2026: A Year of Progress, and a Lot of Waste Still to Find |
 | [2026-12-22](2026-12-22.md) | Selezionata | ricerca | sansisc | 1.1.1.1 Leaves Belgium: What About Your IoT Devices?, (Tue, Dec 22nd) |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | securityweek_gnews | 1 Million Email Addresses Exposed in Nestle Data Breach |
