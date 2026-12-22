@@ -1195,7 +1195,7 @@
     ],
     "last_checked": "2026-12-22",
     "local": "archive/pocs/CPS-GAMES/CVE-2026-142748-NemesIIS-Scanner.md",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "CPS-GAMES/CVE-2026-142748-NemesIIS-Scanner",
     "size": 333,
     "snapshot_kind": "readme",
@@ -1675,7 +1675,7 @@
     ],
     "last_checked": "2026-12-22",
     "local": "archive/pocs/DDITTech/Writeup-CVE-2026-142748.zip",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "DDITTech/Writeup-CVE-2026-142748",
     "size": 1661,
     "snapshot_kind": "zip",
@@ -1781,6 +1781,20 @@
     "snapshot_kind": "readme",
     "url": "https://github.com/DeFexNN/defex-ngnix"
   },
+  "https://github.com/Dere3046/ElevateMe_noLKM": {
+    "captured_at": "2026-12-22",
+    "captured_time": "2026-12-22T10:42:38Z",
+    "cves": [
+      "CVE-2026-52910"
+    ],
+    "last_checked": "2026-12-22",
+    "local": "archive/pocs/Dere3046/ElevateMe_noLKM.md",
+    "remote_alive": true,
+    "repo": "Dere3046/ElevateMe_noLKM",
+    "size": 297,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/Dere3046/ElevateMe_noLKM"
+  },
   "https://github.com/Dere3046/ScreenOff": {
     "archive_key": "p/497adc11ec86e17f48528b7c4896287e.zip",
     "archive_sha256": "578ffd5189e46d4373c4069f6a0bb212ff3dc8c7be02c20b7a5937769219cb9d",
@@ -1801,6 +1815,20 @@
     "snapshot_kind": "zip",
     "url": "https://github.com/Dere3046/ScreenOff"
   },
+  "https://github.com/DesDoTvl/CVE-2025-4123grafana": {
+    "captured_at": "2026-12-22",
+    "captured_time": "2026-12-22T10:42:38Z",
+    "cves": [
+      "CVE-2025-4123"
+    ],
+    "last_checked": "2026-12-22",
+    "local": "archive/pocs/DesDoTvl/CVE-2025-4123grafana.md",
+    "remote_alive": true,
+    "repo": "DesDoTvl/CVE-2025-4123grafana",
+    "size": 307,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/DesDoTvl/CVE-2025-4123grafana"
+  },
   "https://github.com/DistributedIT/cve2026-114938-java4shell-check": {
     "archive_key": "p/f3b40adfeb34a1b429d8515a911a2001.md",
     "archive_sha256": "1e6d5801435c42405de205cad522a6f7b0eb8d90cd6e808d5ea88ef28d02c056",
@@ -1815,7 +1843,7 @@
     ],
     "last_checked": "2026-12-22",
     "local": "archive/pocs/DistributedIT/cve2026-114938-java4shell-check.md",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "DistributedIT/cve2026-114938-java4shell-check",
     "size": 339,
     "snapshot_kind": "readme",
@@ -2055,7 +2083,7 @@
     ],
     "last_checked": "2026-12-22",
     "local": "archive/pocs/Exploitspacks/CVE-2020-1472.md",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "Exploitspacks/CVE-2020-1472",
     "size": 303,
     "snapshot_kind": "readme",
@@ -2329,7 +2357,7 @@
     ],
     "last_checked": "2026-12-22",
     "local": "archive/pocs/G0urmetD/Zerologon-CVE-2020-1472.md",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "G0urmetD/Zerologon-CVE-2020-1472",
     "size": 313,
     "snapshot_kind": "readme",
@@ -2389,7 +2417,7 @@
     ],
     "last_checked": "2026-12-22",
     "local": "archive/pocs/Ghost-Bx1/DotNet-HTTP2Shell-CVE-2026-111497.md",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "Ghost-Bx1/DotNet-HTTP2Shell-CVE-2026-111497",
     "size": 335,
     "snapshot_kind": "readme",
@@ -2409,7 +2437,7 @@
     ],
     "last_checked": "2026-12-22",
     "local": "archive/pocs/Ghost-Bx1/Node2Shell-CVE-2026-111497.md",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "Ghost-Bx1/Node2Shell-CVE-2026-111497",
     "size": 321,
     "snapshot_kind": "readme",
@@ -2474,6 +2502,20 @@
     "size": 70350,
     "snapshot_kind": "zip",
     "url": "https://github.com/Ghost-Bx1/nginx-exploits"
+  },
+  "https://github.com/Ghost-Bx1/vmware-exploits": {
+    "captured_at": "2026-12-22",
+    "captured_time": "2026-12-22T10:42:38Z",
+    "cves": [
+      "CVE-2026-123890"
+    ],
+    "last_checked": "2026-12-22",
+    "local": "archive/pocs/Ghost-Bx1/vmware-exploits.md",
+    "remote_alive": true,
+    "repo": "Ghost-Bx1/vmware-exploits",
+    "size": 299,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/Ghost-Bx1/vmware-exploits"
   },
   "https://github.com/GitJump/NemesIIS-Triage": {
     "archive_key": "p/ccf3a4a3690f84b425522869b0f87c43.md",
@@ -2929,7 +2971,7 @@
     ],
     "last_checked": "2026-12-22",
     "local": "archive/pocs/J47-DLK/CVE-2026-109619-ZendPipelineLab.md",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "J47-DLK/CVE-2026-109619-ZendPipelineLab",
     "size": 327,
     "snapshot_kind": "readme",
@@ -3049,7 +3091,7 @@
     ],
     "last_checked": "2026-12-22",
     "local": "archive/pocs/JeNilSE/CVE-2020-1472-ZeroLogon-Analysis.md",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "JeNilSE/CVE-2020-1472-ZeroLogon-Analysis",
     "size": 329,
     "snapshot_kind": "readme",
@@ -3129,7 +3171,7 @@
     ],
     "last_checked": "2026-12-22",
     "local": "archive/pocs/Jonathan1010/CVE-2026-102764.md",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "Jonathan1010/CVE-2026-102764",
     "size": 305,
     "snapshot_kind": "readme",
@@ -3149,7 +3191,7 @@
     ],
     "last_checked": "2026-12-22",
     "local": "archive/pocs/Jonathan1010/CVE-2026-109618.md",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "Jonathan1010/CVE-2026-109618",
     "size": 305,
     "snapshot_kind": "readme",
@@ -3169,7 +3211,7 @@
     ],
     "last_checked": "2026-12-22",
     "local": "archive/pocs/Jonathan1010/CVE-2026-109619.md",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "Jonathan1010/CVE-2026-109619",
     "size": 305,
     "snapshot_kind": "readme",
@@ -3189,7 +3231,7 @@
     ],
     "last_checked": "2026-12-22",
     "local": "archive/pocs/Jonathan1010/CVE-2026-116606.md",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "Jonathan1010/CVE-2026-116606",
     "size": 305,
     "snapshot_kind": "readme",
@@ -3209,11 +3251,81 @@
     ],
     "last_checked": "2026-12-22",
     "local": "archive/pocs/Jonathan1010/CVE-2026-123903.md",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "Jonathan1010/CVE-2026-123903",
     "size": 305,
     "snapshot_kind": "readme",
     "url": "https://github.com/Jonathan1010/CVE-2026-123903"
+  },
+  "https://github.com/Jonathan1010/CVE-2026-129448": {
+    "captured_at": "2026-12-22",
+    "captured_time": "2026-12-22T10:42:38Z",
+    "cves": [
+      "CVE-2026-129448"
+    ],
+    "last_checked": "2026-12-22",
+    "local": "archive/pocs/Jonathan1010/CVE-2026-129448.md",
+    "remote_alive": true,
+    "repo": "Jonathan1010/CVE-2026-129448",
+    "size": 305,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/Jonathan1010/CVE-2026-129448"
+  },
+  "https://github.com/Jonathan1010/CVE-2026-133968": {
+    "captured_at": "2026-12-22",
+    "captured_time": "2026-12-22T10:42:38Z",
+    "cves": [
+      "CVE-2026-133968"
+    ],
+    "last_checked": "2026-12-22",
+    "local": "archive/pocs/Jonathan1010/CVE-2026-133968.md",
+    "remote_alive": true,
+    "repo": "Jonathan1010/CVE-2026-133968",
+    "size": 305,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/Jonathan1010/CVE-2026-133968"
+  },
+  "https://github.com/Jonathan1010/CVE-2026-136716": {
+    "captured_at": "2026-12-22",
+    "captured_time": "2026-12-22T10:42:38Z",
+    "cves": [
+      "CVE-2026-136716"
+    ],
+    "last_checked": "2026-12-22",
+    "local": "archive/pocs/Jonathan1010/CVE-2026-136716.md",
+    "remote_alive": true,
+    "repo": "Jonathan1010/CVE-2026-136716",
+    "size": 305,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/Jonathan1010/CVE-2026-136716"
+  },
+  "https://github.com/Jonathan1010/CVE-2026-147577": {
+    "captured_at": "2026-12-22",
+    "captured_time": "2026-12-22T10:42:38Z",
+    "cves": [
+      "CVE-2026-147577"
+    ],
+    "last_checked": "2026-12-22",
+    "local": "archive/pocs/Jonathan1010/CVE-2026-147577.md",
+    "remote_alive": true,
+    "repo": "Jonathan1010/CVE-2026-147577",
+    "size": 305,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/Jonathan1010/CVE-2026-147577"
+  },
+  "https://github.com/Jonathan1010/CVE-2026-61500": {
+    "captured_at": "2026-12-22",
+    "captured_time": "2026-12-22T10:42:38Z",
+    "cves": [
+      "CVE-2026-61500"
+    ],
+    "last_checked": "2026-12-22",
+    "local": "archive/pocs/Jonathan1010/CVE-2026-61500.md",
+    "remote_alive": true,
+    "repo": "Jonathan1010/CVE-2026-61500",
+    "size": 303,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/Jonathan1010/CVE-2026-61500"
   },
   "https://github.com/Jonathan1010/CVE-2026-86206": {
     "archive_key": "p/fcd2ec9b98d5c717b6f74d5bd0baaa4a.md",
@@ -3229,7 +3341,7 @@
     ],
     "last_checked": "2026-12-22",
     "local": "archive/pocs/Jonathan1010/CVE-2026-86206.md",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "Jonathan1010/CVE-2026-86206",
     "size": 303,
     "snapshot_kind": "readme",
@@ -3249,7 +3361,7 @@
     ],
     "last_checked": "2026-12-22",
     "local": "archive/pocs/Jonathan1010/CVE-2026-86207.md",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "Jonathan1010/CVE-2026-86207",
     "size": 303,
     "snapshot_kind": "readme",
@@ -3335,6 +3447,20 @@
     "snapshot_kind": "zip",
     "url": "https://github.com/KKsdall/7kbstormq"
   },
+  "https://github.com/Kamal-Hegazi/CVE-2025-29927-Next.js-Middleware-Authorization-Bypass": {
+    "captured_at": "2026-12-22",
+    "captured_time": "2026-12-22T10:42:38Z",
+    "cves": [
+      "CVE-2025-29927"
+    ],
+    "last_checked": "2026-12-22",
+    "local": "archive/pocs/Kamal-Hegazi/CVE-2025-29927-Next.js-Middleware-Authorization-Bypass.md",
+    "remote_alive": true,
+    "repo": "Kamal-Hegazi/CVE-2025-29927-Next.js-Middleware-Authorization-Bypass",
+    "size": 383,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/Kamal-Hegazi/CVE-2025-29927-Next.js-Middleware-Authorization-Bypass"
+  },
   "https://github.com/KarpelesLab/broccoli2shell": {
     "archive_key": "p/f2a0b263df4445cd9b17038d1a8ae27e.zip",
     "archive_sha256": "fe1d925dd37f89814b655efb2262f2c055cecade52dca6758ce597308b6711be",
@@ -3374,6 +3500,20 @@
     "size": 72710,
     "snapshot_kind": "zip",
     "url": "https://github.com/KaulikMakwana/php2shell-lab"
+  },
+  "https://github.com/KaztoRay/CVE-2025-29927-Research": {
+    "captured_at": "2026-12-22",
+    "captured_time": "2026-12-22T10:42:38Z",
+    "cves": [
+      "CVE-2025-29927"
+    ],
+    "last_checked": "2026-12-22",
+    "local": "archive/pocs/KaztoRay/CVE-2025-29927-Research.md",
+    "remote_alive": true,
+    "repo": "KaztoRay/CVE-2025-29927-Research",
+    "size": 313,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/KaztoRay/CVE-2025-29927-Research"
   },
   "https://github.com/Khatim-Aly/nemesIIS-poc": {
     "archive_key": "p/6a64dcd7b1a999fcddac2a49d378838a.zip",
@@ -4175,6 +4315,20 @@
     "snapshot_kind": "zip",
     "url": "https://github.com/Mydxx/NemesIIS-Sentinel"
   },
+  "https://github.com/N3k0t-dev/bughunter-cyber-intel-dashboard": {
+    "captured_at": "2026-12-22",
+    "captured_time": "2026-12-22T10:42:38Z",
+    "cves": [
+      "CVE-2025-29927"
+    ],
+    "last_checked": "2026-12-22",
+    "local": "archive/pocs/N3k0t-dev/bughunter-cyber-intel-dashboard.md",
+    "remote_alive": true,
+    "repo": "N3k0t-dev/bughunter-cyber-intel-dashboard",
+    "size": 331,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/N3k0t-dev/bughunter-cyber-intel-dashboard"
+  },
   "https://github.com/NAXG/CVE-2020-1472": {
     "archive_key": "p/871856f5b37074f67f637e3539608b7a.md",
     "archive_sha256": "40b94c11259409d5ba4c77aa654e658e372725a64af1c3430564e5cce8090939",
@@ -4329,7 +4483,7 @@
     ],
     "last_checked": "2026-12-22",
     "local": "archive/pocs/Nbill27/php2sherlloktakparani.md",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "Nbill27/php2sherlloktakparani",
     "size": 307,
     "snapshot_kind": "readme",
@@ -4389,7 +4543,7 @@
     ],
     "last_checked": "2026-12-22",
     "local": "archive/pocs/Nekoox/zerologon.md",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "Nekoox/zerologon",
     "size": 281,
     "snapshot_kind": "readme",
@@ -4489,7 +4643,7 @@
     ],
     "last_checked": "2026-12-22",
     "local": "archive/pocs/NickSanzotta/zeroscan.md",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "NickSanzotta/zeroscan",
     "size": 291,
     "snapshot_kind": "readme",
@@ -4534,6 +4688,20 @@
     "size": 26031,
     "snapshot_kind": "zip",
     "url": "https://github.com/NinjaMinjax/CVE-2026-142748-NemesIIS-Win2012R2-Fix"
+  },
+  "https://github.com/Nostraxiten/CVE-2026-61500": {
+    "captured_at": "2026-12-22",
+    "captured_time": "2026-12-22T10:42:38Z",
+    "cves": [
+      "CVE-2026-61500"
+    ],
+    "last_checked": "2026-12-22",
+    "local": "archive/pocs/Nostraxiten/CVE-2026-61500.md",
+    "remote_alive": true,
+    "repo": "Nostraxiten/CVE-2026-61500",
+    "size": 301,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/Nostraxiten/CVE-2026-61500"
   },
   "https://github.com/Nyamort/brotli-pingback-lab": {
     "archive_key": "p/11290db87e306f43b37fdcc1d3081989.zip",
@@ -5189,7 +5357,7 @@
     ],
     "last_checked": "2026-12-22",
     "local": "archive/pocs/R0B1NL1N/Oracle-WebLogic-WLS-WSAT.md",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "R0B1NL1N/Oracle-WebLogic-WLS-WSAT",
     "size": 315,
     "snapshot_kind": "readme",
@@ -5289,7 +5457,7 @@
     ],
     "last_checked": "2026-12-22",
     "local": "archive/pocs/RicYaben/CVE-2020-1472-LAB.md",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "RicYaben/CVE-2020-1472-LAB",
     "size": 301,
     "snapshot_kind": "readme",
@@ -5355,6 +5523,34 @@
     "snapshot_kind": "zip",
     "url": "https://github.com/SAMsploit1/nemesiis-wazuh"
   },
+  "https://github.com/Sable-Research/CVE-2026-103406-Analysis": {
+    "captured_at": "2026-12-22",
+    "captured_time": "2026-12-22T10:42:38Z",
+    "cves": [
+      "CVE-2026-103406"
+    ],
+    "last_checked": "2026-12-22",
+    "local": "archive/pocs/Sable-Research/CVE-2026-103406-Analysis.md",
+    "remote_alive": true,
+    "repo": "Sable-Research/CVE-2026-103406-Analysis",
+    "size": 327,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/Sable-Research/CVE-2026-103406-Analysis"
+  },
+  "https://github.com/Sable-Research/CVE-2026-123890-Research": {
+    "captured_at": "2026-12-22",
+    "captured_time": "2026-12-22T10:42:38Z",
+    "cves": [
+      "CVE-2026-123890"
+    ],
+    "last_checked": "2026-12-22",
+    "local": "archive/pocs/Sable-Research/CVE-2026-123890-Research.md",
+    "remote_alive": true,
+    "repo": "Sable-Research/CVE-2026-123890-Research",
+    "size": 327,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/Sable-Research/CVE-2026-123890-Research"
+  },
   "https://github.com/Sable-Research/CVE-2026-131524-Private-Module": {
     "archive_key": "p/bdb9019a229730cee84c195394e0962f.md",
     "archive_sha256": "22c10ce76af930f4544c9d12104546d37c98f6967d315378ed8b960f9441391d",
@@ -5369,7 +5565,7 @@
     ],
     "last_checked": "2026-12-22",
     "local": "archive/pocs/Sable-Research/CVE-2026-131524-Private-Module.md",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "Sable-Research/CVE-2026-131524-Private-Module",
     "size": 339,
     "snapshot_kind": "readme",
@@ -5389,11 +5585,39 @@
     ],
     "last_checked": "2026-12-22",
     "local": "archive/pocs/Sable-Research/CVE-2026-142748-Analysis.md",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "Sable-Research/CVE-2026-142748-Analysis",
     "size": 327,
     "snapshot_kind": "readme",
     "url": "https://github.com/Sable-Research/CVE-2026-142748-Analysis"
+  },
+  "https://github.com/Sable-Research/CVE-2026-145717": {
+    "captured_at": "2026-12-22",
+    "captured_time": "2026-12-22T10:42:38Z",
+    "cves": [
+      "CVE-2026-145717"
+    ],
+    "last_checked": "2026-12-22",
+    "local": "archive/pocs/Sable-Research/CVE-2026-145717.md",
+    "remote_alive": true,
+    "repo": "Sable-Research/CVE-2026-145717",
+    "size": 309,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/Sable-Research/CVE-2026-145717"
+  },
+  "https://github.com/Sable-Research/CVE-2026-147577-Private-Module": {
+    "captured_at": "2026-12-22",
+    "captured_time": "2026-12-22T10:42:38Z",
+    "cves": [
+      "CVE-2026-147577"
+    ],
+    "last_checked": "2026-12-22",
+    "local": "archive/pocs/Sable-Research/CVE-2026-147577-Private-Module.md",
+    "remote_alive": true,
+    "repo": "Sable-Research/CVE-2026-147577-Private-Module",
+    "size": 339,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/Sable-Research/CVE-2026-147577-Private-Module"
   },
   "https://github.com/Sable-Research/brotli-decoder-overflow": {
     "archive_key": "p/675ce0fc420764fb3e6dc1f5ca84f304.md",
@@ -5409,7 +5633,7 @@
     ],
     "last_checked": "2026-12-22",
     "local": "archive/pocs/Sable-Research/brotli-decoder-overflow.md",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "Sable-Research/brotli-decoder-overflow",
     "size": 325,
     "snapshot_kind": "readme",
@@ -5655,6 +5879,20 @@
     "snapshot_kind": "zip",
     "url": "https://github.com/SkyBlueEternal/CNVD-C-2019-48814-CNNVD-201904-961"
   },
+  "https://github.com/Slvignesh05/CVE-2025-29927": {
+    "captured_at": "2026-12-22",
+    "captured_time": "2026-12-22T10:42:38Z",
+    "cves": [
+      "CVE-2025-29927"
+    ],
+    "last_checked": "2026-12-22",
+    "local": "archive/pocs/Slvignesh05/CVE-2025-29927.md",
+    "remote_alive": true,
+    "repo": "Slvignesh05/CVE-2025-29927",
+    "size": 301,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/Slvignesh05/CVE-2025-29927"
+  },
   "https://github.com/Smileyface101/CrushFTP-AS2-Bypass-Research-CVE-2025-54309": {
     "archive_key": "p/693a689bb7310e9bd260506f22bde58b.md",
     "archive_sha256": "19a64f1dd32cb844cf355d9eb50225dbf9ccae4c1165906354047d9b3d432e24",
@@ -5709,7 +5947,7 @@
     ],
     "last_checked": "2026-12-22",
     "local": "archive/pocs/SonaCreator216/Rootbeer-Mochi.md",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "SonaCreator216/Rootbeer-Mochi",
     "size": 307,
     "snapshot_kind": "readme",
@@ -6149,7 +6387,7 @@
     ],
     "last_checked": "2026-12-22",
     "local": "archive/pocs/TimmyTurner51/brotli-lab.md",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "TimmyTurner51/brotli-lab",
     "size": 297,
     "snapshot_kind": "readme",
@@ -6289,7 +6527,7 @@
     ],
     "last_checked": "2026-12-22",
     "local": "archive/pocs/VKKKV/php2shell-exp.md",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "VKKKV/php2shell-exp",
     "size": 287,
     "snapshot_kind": "readme",
@@ -6309,7 +6547,7 @@
     ],
     "last_checked": "2026-12-22",
     "local": "archive/pocs/Vajhra/npm-patcher.md",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "Vajhra/npm-patcher",
     "size": 285,
     "snapshot_kind": "readme",
@@ -6789,7 +7027,7 @@
     ],
     "last_checked": "2026-12-22",
     "local": "archive/pocs/ZeroHackOrg/barracuda-esg-zeroday-cve-2026-116606-analysis.md",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "ZeroHackOrg/barracuda-esg-zeroday-cve-2026-116606-analysis",
     "size": 365,
     "snapshot_kind": "readme",
@@ -6809,7 +7047,7 @@
     ],
     "last_checked": "2026-12-22",
     "local": "archive/pocs/ZeroHackOrg/node2shell-poc.md",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "ZeroHackOrg/node2shell-poc",
     "size": 301,
     "snapshot_kind": "readme",
@@ -6854,6 +7092,20 @@
     "size": 6253,
     "snapshot_kind": "readme",
     "url": "https://github.com/a1ohadance/nemesiis-scanner"
+  },
+  "https://github.com/a9v8i/CVE-2025-29927": {
+    "captured_at": "2026-12-22",
+    "captured_time": "2026-12-22T10:42:38Z",
+    "cves": [
+      "CVE-2025-29927"
+    ],
+    "last_checked": "2026-12-22",
+    "local": "archive/pocs/a9v8i/CVE-2025-29927.md",
+    "remote_alive": true,
+    "repo": "a9v8i/CVE-2025-29927",
+    "size": 289,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/a9v8i/CVE-2025-29927"
   },
   "https://github.com/aarsaputra/php2shell": {
     "archive_key": "p/f07f60b73f282064de64fdbd450df2bd.md",
@@ -7189,7 +7441,7 @@
     ],
     "last_checked": "2026-12-22",
     "local": "archive/pocs/aduli198/CVE-2026-123007_nginx2root.md",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "aduli198/CVE-2026-123007_nginx2root",
     "size": 319,
     "snapshot_kind": "readme",
@@ -7494,6 +7746,20 @@
     "size": 214639,
     "snapshot_kind": "zip",
     "url": "https://github.com/alihussainzada/CVE-2025-29927-PoC"
+  },
+  "https://github.com/alinaclark672377250/CVE-2025-29927-POC": {
+    "captured_at": "2026-12-22",
+    "captured_time": "2026-12-22T10:42:38Z",
+    "cves": [
+      "CVE-2025-29927"
+    ],
+    "last_checked": "2026-12-22",
+    "local": "archive/pocs/alinaclark672377250/CVE-2025-29927-POC.md",
+    "remote_alive": true,
+    "repo": "alinaclark672377250/CVE-2025-29927-POC",
+    "size": 325,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/alinaclark672377250/CVE-2025-29927-POC"
   },
   "https://github.com/alperenkesk/CVE-2026-105519-CVE-2026-142748-Vulnerability-Check": {
     "archive_key": "p/90ba0fd5efc3bd8488784646c98e6cbf.zip",
@@ -8469,7 +8735,7 @@
     ],
     "last_checked": "2026-12-22",
     "local": "archive/pocs/bigb0x/php2shell-poc.md",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "bigb0x/php2shell-poc",
     "size": 289,
     "snapshot_kind": "readme",
@@ -8629,7 +8895,7 @@
     ],
     "last_checked": "2026-12-22",
     "local": "archive/pocs/bmcculley/CVE-2017-10271.md",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "bmcculley/CVE-2017-10271",
     "size": 297,
     "snapshot_kind": "readme",
@@ -10617,12 +10883,17 @@
     "url": "https://github.com/elkhaoudari/CVE-2025-29927-Python"
   },
   "https://github.com/elmatador27/cve-2025-29927-nextjs-check": {
+    "captured_at": "2026-12-22",
+    "captured_time": "2026-12-22T10:42:38Z",
     "cves": [
       "CVE-2025-29927"
     ],
     "last_checked": "2026-12-22",
-    "remote_alive": false,
+    "local": "archive/pocs/elmatador27/cve-2025-29927-nextjs-check.md",
+    "remote_alive": true,
     "repo": "elmatador27/cve-2025-29927-nextjs-check",
+    "size": 327,
+    "snapshot_kind": "readme",
     "url": "https://github.com/elmatador27/cve-2025-29927-nextjs-check"
   },
   "https://github.com/elmatador27/cve-2026-111182-orjson-check": {
@@ -10639,7 +10910,7 @@
     ],
     "last_checked": "2026-12-22",
     "local": "archive/pocs/elmatador27/cve-2026-111182-orjson-check.md",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "elmatador27/cve-2026-111182-orjson-check",
     "size": 329,
     "snapshot_kind": "readme",
@@ -10659,7 +10930,7 @@
     ],
     "last_checked": "2026-12-22",
     "local": "archive/pocs/elmatador27/cve-2026-140097-vite-check.md",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "elmatador27/cve-2026-140097-vite-check",
     "size": 325,
     "snapshot_kind": "readme",
@@ -10679,7 +10950,7 @@
     ],
     "last_checked": "2026-12-22",
     "local": "archive/pocs/elmatador27/cve-2026-142748-nemesiis-check.md",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "elmatador27/cve-2026-142748-nemesiis-check",
     "size": 333,
     "snapshot_kind": "readme",
@@ -10719,7 +10990,7 @@
     ],
     "last_checked": "2026-12-22",
     "local": "archive/pocs/emirwtz/CVE-2026-111497.md",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "emirwtz/CVE-2026-111497",
     "size": 295,
     "snapshot_kind": "readme",
@@ -15031,7 +15302,7 @@
     ],
     "last_checked": "2026-12-22",
     "local": "archive/pocs/mcpmark-eval-liuhezi/cve-2025-29927-audit.md",
-    "remote_alive": true,
+    "remote_alive": false,
     "repo": "mcpmark-eval-liuhezi/cve-2025-29927-audit",
     "size": 331,
     "snapshot_kind": "readme",
@@ -15331,7 +15602,7 @@
     ],
     "last_checked": "2026-12-22",
     "local": "archive/pocs/mods20hh/ZeroLogon-PoC-DC-Pwn.md",
-    "remote_alive": true,
+    "remote_alive": false,
     "repo": "mods20hh/ZeroLogon-PoC-DC-Pwn",
     "size": 307,
     "snapshot_kind": "readme",
@@ -15631,7 +15902,7 @@
     ],
     "last_checked": "2026-12-22",
     "local": "archive/pocs/n3rada/zero-effort.md",
-    "remote_alive": true,
+    "remote_alive": false,
     "repo": "n3rada/zero-effort",
     "size": 285,
     "snapshot_kind": "readme",
@@ -15751,7 +16022,7 @@
     ],
     "last_checked": "2026-12-22",
     "local": "archive/pocs/nhwuxiaojun/CVE-2017-10271.md",
-    "remote_alive": true,
+    "remote_alive": false,
     "repo": "nhwuxiaojun/CVE-2017-10271",
     "size": 301,
     "snapshot_kind": "readme",
@@ -16231,7 +16502,7 @@
     ],
     "last_checked": "2026-12-22",
     "local": "archive/pocs/piecar21/CVE-2026-109619.md",
-    "remote_alive": true,
+    "remote_alive": false,
     "repo": "piecar21/CVE-2026-109619",
     "size": 297,
     "snapshot_kind": "readme",
@@ -16251,7 +16522,7 @@
     ],
     "last_checked": "2026-12-22",
     "local": "archive/pocs/piecar21/CVE-2026-111497.md",
-    "remote_alive": true,
+    "remote_alive": false,
     "repo": "piecar21/CVE-2026-111497",
     "size": 297,
     "snapshot_kind": "readme",
@@ -17051,7 +17322,7 @@
     ],
     "last_checked": "2026-12-22",
     "local": "archive/pocs/rzkyp/java4shell-lab.md",
-    "remote_alive": true,
+    "remote_alive": false,
     "repo": "rzkyp/java4shell-lab",
     "size": 289,
     "snapshot_kind": "readme",
@@ -17165,7 +17436,7 @@
     ],
     "last_checked": "2026-12-22",
     "local": "archive/pocs/sahbaazansari/CVE-2025-29927.md",
-    "remote_alive": true,
+    "remote_alive": false,
     "repo": "sahbaazansari/CVE-2025-29927",
     "size": 305,
     "snapshot_kind": "readme",
@@ -17259,7 +17530,7 @@
     ],
     "last_checked": "2026-12-22",
     "local": "archive/pocs/sanMuSec/vcenter-80u3m-patch-download.md",
-    "remote_alive": true,
+    "remote_alive": false,
     "repo": "sanMuSec/vcenter-80u3m-patch-download",
     "size": 323,
     "snapshot_kind": "readme",
@@ -17379,7 +17650,7 @@
     ],
     "last_checked": "2026-12-22",
     "local": "archive/pocs/scv-m/zabbix-template-CVE-2020-1472.md",
-    "remote_alive": true,
+    "remote_alive": false,
     "repo": "scv-m/zabbix-template-CVE-2020-1472",
     "size": 319,
     "snapshot_kind": "readme",
