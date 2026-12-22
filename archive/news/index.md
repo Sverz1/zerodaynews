@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-22T11:20:51.872380Z
-- Notizie: 1524 · selezionate: 1441 · scartate: 83
+- Snapshot: 2026-12-22T11:31:08.399798Z
+- Notizie: 1526 · selezionate: 1443 · scartate: 83
 - Notizie con PoC: 116 · link PoC archiviati: 4035
 - PoC locali: 1022
 
 ## Giorni
 
-- [2026-12-22](2026-12-22.md) — 65 notizie
+- [2026-12-22](2026-12-22.md) — 67 notizie
 - [2026-12-21](2026-12-21.md) — 119 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
@@ -66,24 +66,24 @@
 
 ## Categorie
 
-- **ai** — 352 notizie
+- **ai** — 354 notizie
 - **altro** — 32 notizie
 - **analisi** — 2 notizie
 - **breach** — 286 notizie
-- **cloud** — 151 notizie
+- **cloud** — 152 notizie
 - **crypto** — 86 notizie
 - **difesa** — 288 notizie
-- **identita** — 108 notizie
-- **malware** — 533 notizie
+- **identita** — 109 notizie
+- **malware** — 535 notizie
 - **mobile** — 65 notizie
 - **network** — 144 notizie
 - **ot** — 46 notizie
 - **policy** — 116 notizie
 - **redteam** — 472 notizie
-- **ricerca** — 209 notizie
+- **ricerca** — 210 notizie
 - **supply** — 46 notizie
 - **threatintel** — 5 notizie
-- **vulnerabilita** — 661 notizie
+- **vulnerabilita** — 662 notizie
 - **webapp** — 220 notizie
 
 ## Fonti
@@ -108,7 +108,7 @@
 - **hackernews** — 23 notizie
 - **hackread** — 22 notizie
 - **hackthebox** — 10 notizie
-- **helpnet** — 29 notizie
+- **helpnet** — 30 notizie
 - **helpnet_mobile** — 5 notizie
 - **infosecuritymag** — 249 notizie
 - **intruder** — 5 notizie
@@ -139,7 +139,7 @@
 - **tenable** — 11 notizie
 - **thecyberexpress** — 14 notizie
 - **thedfirreport** — 1 notizie
-- **theregister** — 45 notizie
+- **theregister** — 46 notizie
 - **thn** — 62 notizie
 - **trailofbits** — 7 notizie
 - **unit42** — 16 notizie
@@ -381,6 +381,7 @@
 | [2026-12-22](2026-12-22.md) | Scartata | difesa | microsoft_security | Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX |
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | cybersecurity360 | La FRIA: che cos’è, chi la deve fare e che cosa aggiunge alla DPIA |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | securityaffairs | Konami Warns of Data Breach Affecting Up to 2.24 Million Customers |
+| [2026-12-22](2026-12-22.md) | Selezionata | malware | theregister | Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack |
 | [2026-12-22](2026-12-22.md) | Selezionata | cloud | securityweek_gnews | Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | infosecuritymag | ICO Reprimands HMRC for Six-Year-Old Unpatched Flaw |
 | [2026-12-22](2026-12-22.md) | Scartata | altro | hackernews | I'm canceling my Anthropic Max subscription |
@@ -419,6 +420,7 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | bleeping_mobile | Apple patches MobileBackup zero-day flaw exploited in attacks |
 | [2026-12-22](2026-12-22.md) | Selezionata | mobile | securityweek_gnews | Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack |
 | [2026-12-22](2026-12-22.md) | Selezionata | mobile | thn | Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks |
+| [2026-12-22](2026-12-22.md) | Selezionata | malware | helpnet | Anthropic puts limits on Claude Opus 5.6’s hacking skills |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | fulldisclosure | APPLE-SA-12-21-2026-9 tvOS 27.3.1 |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | fulldisclosure | APPLE-SA-12-21-2026-8 macOS Sonoma 14.8.10 |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | fulldisclosure | APPLE-SA-12-21-2026-7 macOS Sequoia 15.8.5 |
