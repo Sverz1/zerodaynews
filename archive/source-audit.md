@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-22T14:33:20Z
+Generated: 2026-12-22T14:43:00Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -13,15 +13,15 @@ Generated: 2026-12-22T14:33:20Z
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 59 | 53 | 6 | 0 | 0 | 1 | 27.9 | 6 |
 | Wiz (wiz) | commercial_research | supplemental | 57 | 51 | 6 | 0 | 2 | 6 | 33.3 | 6 |
 | The Register (theregister) | independent_press | supplemental | 47 | 43 | 4 | 0 | 2 | 3 | 34.2 | 9 |
-| Help Net Security (helpnet) | specialist_press | supplemental | 34 | 32 | 2 | 0 | 1 | 1 | 35.2 | 2 |
+| Help Net Security (helpnet) | specialist_press | supplemental | 35 | 32 | 3 | 0 | 1 | 1 | 34.3 | 2 |
 | oss-sec (osssec) | community | supplemental | 31 | 31 | 0 | 0 | 0 | 0 | 45.3 | 1 |
 | CISA (cisa) | authority | core | 30 | 30 | 0 | 0 | 6 | 7 | 63.8 | 3 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 27 | 27 | 0 | 0 | 0 | 0 | 32.1 | 2 |
 | Sysdig (sysdig) | commercial_research | supplemental | 29 | 27 | 2 | 0 | 0 | 4 | 33.5 | 4 |
 | Security Affairs (securityaffairs) | independent_press | supplemental | 25 | 24 | 1 | 1 | 6 | 5 | 47.5 | 7 |
 | Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 26 | 23 | 3 | 0 | 0 | 0 | 28.2 | 4 |
-| Wired Security (wired) | independent_press | supplemental | 23 | 22 | 1 | 0 | 0 | 0 | 28.0 | 0 |
-| Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 19 | 19 | 0 | 0 | 0 | 0 | 31.0 | 2 |
+| Wired Security (wired) | independent_press | supplemental | 23 | 22 | 1 | 0 | 0 | 0 | 27.9 | 0 |
+| Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 21 | 21 | 0 | 0 | 0 | 0 | 31.5 | 2 |
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 21 | 19 | 2 | 0 | 0 | 0 | 33.6 | 2 |
 | Hackread (hackread) | independent_press | supplemental | 23 | 19 | 4 | 0 | 0 | 0 | 28.7 | 1 |
 | Rapid7 (rapid7) | commercial_research | supplemental | 20 | 17 | 3 | 0 | 4 | 5 | 44.9 | 2 |
@@ -41,7 +41,7 @@ Generated: 2026-12-22T14:33:20Z
 | KrebsOnSecurity (krebsonsecurity) | specialist_press | supplemental | 11 | 11 | 0 | 0 | 0 | 0 | 31.8 | 1 |
 | PortSwigger Research (portswiggerresearch) | research | supplemental | 11 | 11 | 0 | 0 | 0 | 0 | 33.6 | 0 |
 | Sonatype (sonatype) | commercial_research | supplemental | 11 | 11 | 0 | 0 | 1 | 2 | 40.0 | 1 |
-| Citizen Lab (citizenlab) | research | supplemental | 10 | 10 | 0 | 0 | 0 | 0 | 29.6 | 0 |
+| Citizen Lab (citizenlab) | research | supplemental | 10 | 10 | 0 | 0 | 0 | 0 | 29.5 | 0 |
 | Cloudflare Blog (cloudflareblog) | official_vendor | core | 11 | 10 | 1 | 0 | 0 | 0 | 32.6 | 1 |
 | CrowdStrike (crowdstrike) | commercial_research | supplemental | 10 | 10 | 0 | 0 | 2 | 2 | 39.9 | 0 |
 | JFrog (jfrog) | commercial_research | supplemental | 10 | 10 | 0 | 0 | 0 | 0 | 29.4 | 0 |

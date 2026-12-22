@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-22T14:33:20Z",
+  "generatedAt": "2026-12-22T14:43:00Z",
   "sources": {
     "agendadigitale": {
-      "avg_score": 31.0,
+      "avg_score": 31.5,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
       "discarded": 0,
       "hot": 0,
-      "items": 19,
-      "kept": 19,
+      "items": 21,
+      "kept": 21,
       "kept_ratio": 1.0,
       "kind": "specialist_press",
       "name": "Agenda Digitale Sicurezza",
@@ -173,7 +173,7 @@
       "weight": 100
     },
     "citizenlab": {
-      "avg_score": 29.6,
+      "avg_score": 29.5,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -420,15 +420,15 @@
       "weight": 72
     },
     "helpnet": {
-      "avg_score": 35.2,
+      "avg_score": 34.3,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
-      "discarded": 2,
+      "discarded": 3,
       "hot": 1,
-      "items": 34,
+      "items": 35,
       "kept": 32,
-      "kept_ratio": 0.941,
+      "kept_ratio": 0.914,
       "kind": "specialist_press",
       "name": "Help Net Security",
       "poc_items": 1,
@@ -1161,7 +1161,7 @@
       "weight": 78
     },
     "wired": {
-      "avg_score": 28.0,
+      "avg_score": 27.9,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,

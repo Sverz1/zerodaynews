@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-22T14:31:15.901874Z
-- Notizie: 1554 · selezionate: 1469 · scartate: 85
+- Snapshot: 2026-12-22T14:41:03.090219Z
+- Notizie: 1557 · selezionate: 1471 · scartate: 86
 - Notizie con PoC: 116 · link PoC archiviati: 4035
 - PoC locali: 1022
 
 ## Giorni
 
-- [2026-12-22](2026-12-22.md) — 94 notizie
+- [2026-12-22](2026-12-22.md) — 97 notizie
 - [2026-12-21](2026-12-21.md) — 120 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
@@ -66,13 +66,13 @@
 
 ## Categorie
 
-- **ai** — 366 notizie
+- **ai** — 367 notizie
 - **altro** — 34 notizie
 - **analisi** — 2 notizie
-- **breach** — 294 notizie
+- **breach** — 295 notizie
 - **cloud** — 156 notizie
 - **crypto** — 89 notizie
-- **difesa** — 293 notizie
+- **difesa** — 295 notizie
 - **identita** — 113 notizie
 - **malware** — 547 notizie
 - **mobile** — 67 notizie
@@ -80,7 +80,7 @@
 - **ot** — 46 notizie
 - **policy** — 118 notizie
 - **redteam** — 480 notizie
-- **ricerca** — 214 notizie
+- **ricerca** — 215 notizie
 - **supply** — 46 notizie
 - **threatintel** — 5 notizie
 - **vulnerabilita** — 672 notizie
@@ -88,7 +88,7 @@
 
 ## Fonti
 
-- **agendadigitale** — 19 notizie
+- **agendadigitale** — 21 notizie
 - **amnesty** — 3 notizie
 - **bleeping_gnews** — 137 notizie
 - **bleeping_mobile** — 8 notizie
@@ -108,7 +108,7 @@
 - **hackernews** — 24 notizie
 - **hackread** — 23 notizie
 - **hackthebox** — 10 notizie
-- **helpnet** — 34 notizie
+- **helpnet** — 35 notizie
 - **helpnet_mobile** — 5 notizie
 - **infosecuritymag** — 250 notizie
 - **intruder** — 5 notizie
@@ -402,6 +402,7 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | mobile | helpnet | Hackers use espionage-grade iPhone exploit kits to steal crypto, hijack social media accounts |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | thecyberexpress | Hackers Hit Eurostar Supplier Days Before Christmas, Exposing Passenger Bookings |
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | helpnet | Federal Authorization to Operate (ATO) is a decision about trust |
+| [2026-12-22](2026-12-22.md) | Selezionata | difesa | agendadigitale | Falsi allarmi bomba a scuola, i rischi oltre la minaccia informatica |
 | [2026-12-22](2026-12-22.md) | Selezionata | ricerca | trailofbits | Escaping the Lean web editor's sandbox |
 | [2026-12-22](2026-12-22.md) | Scartata | policy | hackernews | DeepSeek prices may be causing Anthropic to influence government regulations |
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | agendadigitale | DORA, NIS2 e rischio quantistico: come le direttive UE impattano la crittografia |
@@ -409,6 +410,7 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | securityweek_gnews | Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners |
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | agendadigitale | Crittografia post-quantum in Italia, le priorità per la sicurezza |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | cybersecurity360 | Crittografia post-quantistica nel settore finanziario: la sfida è il coordinamento |
+| [2026-12-22](2026-12-22.md) | Selezionata | breach | agendadigitale | Come proteggere gli archivi di identità: cosa insegna il data breach a PosteCert |
 | [2026-12-22](2026-12-22.md) | Selezionata | identita | malwarebytes | Coinbase customers’ stolen ID details could fuel identity fraud |
 | [2026-12-22](2026-12-22.md) | Scartata | cloud | cybersecurity360 | Cloud Lifetime, pCloud propone fino a 10 TB con un pagamento una tantum |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | thn | ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants |
@@ -445,6 +447,7 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | helpnet | Anthropic puts limits on Claude Opus 5.6’s hacking skills |
 | [2026-12-22](2026-12-22.md) | Selezionata | altro | thn | Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities |
 | [2026-12-22](2026-12-22.md) | Scartata | identita | helpnet | Airia expands AI control plane with agent identity and delegation controls |
+| [2026-12-22](2026-12-22.md) | Scartata | ricerca | helpnet | Abstract introduces real-time detection and response for AI-driven threats |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | fulldisclosure | APPLE-SA-12-21-2026-9 tvOS 27.3.1 |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | fulldisclosure | APPLE-SA-12-21-2026-8 macOS Sonoma 14.8.10 |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | fulldisclosure | APPLE-SA-12-21-2026-7 macOS Sequoia 15.8.5 |
