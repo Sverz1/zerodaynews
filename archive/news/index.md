@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-22T16:01:29.202125Z
-- Notizie: 1569 · selezionate: 1482 · scartate: 87
-- Notizie con PoC: 128 · link PoC archiviati: 4367
+- Snapshot: 2026-12-22T16:10:55.749941Z
+- Notizie: 1570 · selezionate: 1482 · scartate: 88
+- Notizie con PoC: 128 · link PoC archiviati: 4382
 - PoC locali: 1127
 
 ## Giorni
 
-- [2026-12-22](2026-12-22.md) — 107 notizie
+- [2026-12-22](2026-12-22.md) — 108 notizie
 - [2026-12-21](2026-12-21.md) — 120 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
@@ -70,9 +70,9 @@
 - **altro** — 34 notizie
 - **analisi** — 2 notizie
 - **breach** — 299 notizie
-- **cloud** — 158 notizie
+- **cloud** — 159 notizie
 - **crypto** — 89 notizie
-- **difesa** — 297 notizie
+- **difesa** — 298 notizie
 - **identita** — 114 notizie
 - **malware** — 551 notizie
 - **mobile** — 67 notizie
@@ -104,7 +104,7 @@
 - **darkreading** — 56 notizie
 - **exploitdb** — 13 notizie
 - **fulldisclosure** — 27 notizie
-- **githubsecurity** — 3 notizie
+- **githubsecurity** — 4 notizie
 - **hackernews** — 24 notizie
 - **hackread** — 23 notizie
 - **hackthebox** — 10 notizie
@@ -371,6 +371,7 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | malwarebytes | Yazio breach exposes deeply personal data of millions of users |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | portswiggerresearch | XSS golfing with AI |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | infosecuritymag | Windows Updates Left Unpatched Weeks After Release |
+| [2026-12-22](2026-12-22.md) | Selezionata | difesa | githubsecurity | What if your data analytics agent can learn in between requests? |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | record | USPS says it contained cyberattack after finding suspicious activity on servers |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | bleeping_gnews | US charges ShinyHunters members with operating BreachForums hacker forum |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | bleeping_gnews | US charges ShinyHunters members of operating BreachForums hacker forum |
@@ -401,7 +402,7 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | theregister | Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack |
 | [2026-12-22](2026-12-22.md) | Selezionata | cloud | securityweek_gnews | Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | infosecuritymag | ICO Reprimands HMRC for Six-Year-Old Unpatched Flaw |
-| [2026-12-22](2026-12-22.md) | Selezionata | altro | hackernews | I'm canceling my Anthropic Max subscription |
+| [2026-12-22](2026-12-22.md) | Scartata | altro | hackernews | I'm canceling my Anthropic Max subscription |
 | [2026-12-22](2026-12-22.md) | Scartata | mobile | malwarebytes | How we learned to ship Android updates every two weeks |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | securelist | How I taught a fly to detect vishing emails |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | fulldisclosure | Hardcoded Azure Functions API Key in Built Brands (puffrelay.built.com) - 709 Employee Records, 5, 567 Vendor Records |

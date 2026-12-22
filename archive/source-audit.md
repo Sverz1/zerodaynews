@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-22T16:03:24Z
+Generated: 2026-12-22T16:13:04Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -22,7 +22,7 @@ Generated: 2026-12-22T16:03:24Z
 | Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 26 | 23 | 3 | 0 | 0 | 0 | 28.2 | 4 |
 | Wired Security (wired) | independent_press | supplemental | 23 | 22 | 1 | 0 | 0 | 0 | 27.9 | 0 |
 | Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 21 | 21 | 0 | 0 | 0 | 0 | 31.4 | 2 |
-| Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 23 | 21 | 2 | 0 | 0 | 0 | 34.1 | 2 |
+| Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 23 | 21 | 2 | 0 | 0 | 0 | 34.0 | 2 |
 | Hackread (hackread) | independent_press | supplemental | 23 | 19 | 4 | 0 | 0 | 0 | 28.7 | 1 |
 | Rapid7 (rapid7) | commercial_research | supplemental | 20 | 17 | 3 | 0 | 4 | 7 | 46.3 | 2 |
 | Snyk (snyk) | commercial_research | supplemental | 21 | 17 | 4 | 0 | 0 | 1 | 26.9 | 1 |
@@ -35,9 +35,9 @@ Generated: 2026-12-22T16:03:24Z
 | The Cyber Express (thecyberexpress) | independent_press | supplemental | 14 | 14 | 0 | 0 | 3 | 3 | 44.5 | 4 |
 | Exploit-DB (exploitdb) | reference_archive | supplemental | 13 | 13 | 0 | 0 | 0 | 0 | 30.6 | 1 |
 | Microsoft Security (microsoft_security) | official_vendor | core | 14 | 13 | 1 | 0 | 1 | 1 | 35.1 | 0 |
-| Hacker News (hackernews) | aggregator | discovery | 24 | 12 | 12 | 0 | 0 | 0 | 15.4 | 1 |
 | Securelist (securelist) | commercial_research | supplemental | 12 | 12 | 0 | 0 | 1 | 1 | 37.0 | 0 |
 | CERT-AGID (certagid) | authority | core | 11 | 11 | 0 | 0 | 0 | 0 | 34.4 | 0 |
+| Hacker News (hackernews) | aggregator | discovery | 24 | 11 | 13 | 0 | 0 | 0 | 14.3 | 1 |
 | KrebsOnSecurity (krebsonsecurity) | specialist_press | supplemental | 11 | 11 | 0 | 0 | 0 | 0 | 31.7 | 1 |
 | PortSwigger Research (portswiggerresearch) | research | supplemental | 11 | 11 | 0 | 0 | 0 | 0 | 33.6 | 0 |
 | Sonatype (sonatype) | commercial_research | supplemental | 11 | 11 | 0 | 0 | 1 | 2 | 40.0 | 1 |
@@ -58,8 +58,8 @@ Generated: 2026-12-22T16:03:24Z
 | Google Project Zero (projectzero) | research | supplemental | 5 | 5 | 0 | 0 | 0 | 1 | 39.8 | 1 |
 | Metasploit Blog (metasploit_blog) | commercial_research | supplemental | 4 | 4 | 0 | 0 | 0 | 2 | 54.7 | 0 |
 | Amnesty Security Lab (amnesty) | research | supplemental | 3 | 3 | 0 | 0 | 0 | 0 | 31.1 | 0 |
+| GitHub Security (githubsecurity) | official_vendor | core | 4 | 3 | 1 | 0 | 0 | 0 | 31.6 | 0 |
 | SentinelLabs (sentinellabs) | commercial_research | supplemental | 3 | 3 | 0 | 0 | 0 | 0 | 31.0 | 0 |
-| GitHub Security (githubsecurity) | official_vendor | core | 3 | 2 | 1 | 0 | 0 | 0 | 30.9 | 0 |
 | ProjectDiscovery (projectdiscovery) | commercial_research | supplemental | 1 | 1 | 0 | 0 | 0 | 0 | 28.8 | 0 |
 | The DFIR Report (thedfirreport) | specialist_press | core | 1 | 1 | 0 | 0 | 0 | 1 | 78.1 | 0 |
 | watchTowr Labs (watchtowr) | commercial_research | core | 1 | 1 | 0 | 0 | 0 | 1 | 77.3 | 0 |
