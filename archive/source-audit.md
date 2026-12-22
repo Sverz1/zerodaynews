@@ -1,12 +1,12 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-22T11:52:46Z
+Generated: 2026-12-22T12:03:59Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 249 | 247 | 2 | 0 | 1 | 2 | 32.7 | 10 |
-| BleepingComputer (bleeping_gnews) | aggregator | discovery | 136 | 128 | 8 | 0 | 0 | 0 | 29.9 | 17 |
-| SecurityWeek (securityweek_gnews) | aggregator | discovery | 122 | 115 | 7 | 0 | 0 | 0 | 29.1 | 12 |
+| BleepingComputer (bleeping_gnews) | aggregator | discovery | 137 | 129 | 8 | 0 | 0 | 0 | 30.0 | 17 |
+| SecurityWeek (securityweek_gnews) | aggregator | discovery | 123 | 116 | 7 | 0 | 0 | 0 | 29.1 | 12 |
 | CISA KEV (kev) | authority | core | 75 | 75 | 0 | 0 | 14 | 41 | 71.8 | 8 |
 | The Hacker News (thn) | specialist_press | supplemental | 62 | 61 | 1 | 1 | 6 | 10 | 44.7 | 14 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 59 | 53 | 6 | 0 | 0 | 1 | 27.9 | 6 |
@@ -14,7 +14,7 @@ Generated: 2026-12-22T11:52:46Z
 | Wiz (wiz) | commercial_research | supplemental | 57 | 51 | 6 | 0 | 2 | 6 | 33.3 | 6 |
 | The Register (theregister) | independent_press | supplemental | 46 | 42 | 4 | 0 | 2 | 3 | 34.0 | 9 |
 | oss-sec (osssec) | community | supplemental | 31 | 31 | 0 | 0 | 0 | 0 | 45.6 | 1 |
-| CISA (cisa) | authority | core | 30 | 30 | 0 | 1 | 6 | 7 | 63.8 | 3 |
+| CISA (cisa) | authority | core | 30 | 30 | 0 | 0 | 6 | 7 | 63.8 | 3 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 30 | 29 | 1 | 1 | 1 | 1 | 36.2 | 3 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 27 | 27 | 0 | 0 | 0 | 0 | 32.2 | 2 |
 | Sysdig (sysdig) | commercial_research | supplemental | 29 | 27 | 2 | 0 | 0 | 4 | 33.5 | 4 |
@@ -34,11 +34,11 @@ Generated: 2026-12-22T11:52:46Z
 | CyberScoop (cyberscoop) | independent_press | supplemental | 13 | 13 | 0 | 0 | 0 | 0 | 34.0 | 1 |
 | Exploit-DB (exploitdb) | reference_archive | supplemental | 13 | 13 | 0 | 0 | 0 | 0 | 30.6 | 1 |
 | Microsoft Security (microsoft_security) | official_vendor | core | 14 | 13 | 1 | 0 | 1 | 1 | 35.2 | 0 |
+| The Record (record) | independent_press | supplemental | 12 | 12 | 0 | 0 | 0 | 1 | 38.5 | 3 |
 | Securelist (securelist) | commercial_research | supplemental | 12 | 12 | 0 | 0 | 1 | 1 | 37.1 | 0 |
 | CERT-AGID (certagid) | authority | core | 11 | 11 | 0 | 0 | 0 | 0 | 34.5 | 0 |
 | Hacker News (hackernews) | aggregator | discovery | 23 | 11 | 12 | 0 | 0 | 0 | 15.1 | 1 |
 | KrebsOnSecurity (krebsonsecurity) | specialist_press | supplemental | 11 | 11 | 0 | 0 | 0 | 0 | 31.8 | 1 |
-| The Record (record) | independent_press | supplemental | 11 | 11 | 0 | 0 | 0 | 1 | 38.5 | 3 |
 | Sonatype (sonatype) | commercial_research | supplemental | 11 | 11 | 0 | 0 | 1 | 2 | 40.0 | 1 |
 | Citizen Lab (citizenlab) | research | supplemental | 10 | 10 | 0 | 0 | 0 | 0 | 29.6 | 0 |
 | Cloudflare Blog (cloudflareblog) | official_vendor | core | 11 | 10 | 1 | 0 | 0 | 0 | 32.7 | 1 |

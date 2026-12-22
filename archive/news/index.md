@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-22T11:50:54.676905Z
-- Notizie: 1528 · selezionate: 1445 · scartate: 83
+- Snapshot: 2026-12-22T12:01:29.113489Z
+- Notizie: 1531 · selezionate: 1448 · scartate: 83
 - Notizie con PoC: 116 · link PoC archiviati: 4035
 - PoC locali: 1022
 
 ## Giorni
 
-- [2026-12-22](2026-12-22.md) — 69 notizie
+- [2026-12-22](2026-12-22.md) — 72 notizie
 - [2026-12-21](2026-12-21.md) — 119 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
@@ -66,31 +66,31 @@
 
 ## Categorie
 
-- **ai** — 354 notizie
+- **ai** — 355 notizie
 - **altro** — 32 notizie
 - **analisi** — 2 notizie
-- **breach** — 287 notizie
-- **cloud** — 153 notizie
+- **breach** — 288 notizie
+- **cloud** — 154 notizie
 - **crypto** — 87 notizie
 - **difesa** — 289 notizie
 - **identita** — 110 notizie
-- **malware** — 536 notizie
+- **malware** — 537 notizie
 - **mobile** — 65 notizie
 - **network** — 144 notizie
 - **ot** — 46 notizie
-- **policy** — 116 notizie
+- **policy** — 117 notizie
 - **redteam** — 473 notizie
 - **ricerca** — 210 notizie
 - **supply** — 46 notizie
 - **threatintel** — 5 notizie
-- **vulnerabilita** — 662 notizie
+- **vulnerabilita** — 663 notizie
 - **webapp** — 220 notizie
 
 ## Fonti
 
 - **agendadigitale** — 19 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 136 notizie
+- **bleeping_gnews** — 137 notizie
 - **bleeping_mobile** — 8 notizie
 - **certagid** — 11 notizie
 - **checkpoint** — 16 notizie
@@ -126,11 +126,11 @@
 - **projectzero** — 5 notizie
 - **qualys** — 11 notizie
 - **rapid7** — 20 notizie
-- **record** — 11 notizie
+- **record** — 12 notizie
 - **sansisc** — 8 notizie
 - **securelist** — 12 notizie
 - **securityaffairs** — 23 notizie
-- **securityweek_gnews** — 122 notizie
+- **securityweek_gnews** — 123 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 21 notizie
 - **sonatype** — 11 notizie
@@ -370,6 +370,7 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | cloud | helpnet | Your AI agent installed a package, but who checked what came with it? |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | infosecuritymag | Windows Updates Left Unpatched Weeks After Release |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | bleeping_gnews | US charges ShinyHunters members of operating BreachForums hacker forum |
+| [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | securityweek_gnews | US Charges Two Suspected ShinyHunters Hackers Held in France |
 | [2026-12-22](2026-12-22.md) | Selezionata | altro | thn | U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies |
 | [2026-12-22](2026-12-22.md) | Selezionata | altro | theregister | Two more alleged ShinyHunters named while accusations fly of murder-for-hire plot against ex-Google threat hunter |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | thecyberexpress | The Faces Behind ShinyHunters: US Charges Two French Hackers Over BreachForums |
@@ -382,6 +383,7 @@
 | [2026-12-22](2026-12-22.md) | Scartata | difesa | microsoft_security | Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX |
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | cybersecurity360 | La FRIA: che cos’è, chi la deve fare e che cosa aggiunge alla DPIA |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | securityaffairs | Konami Warns of Data Breach Affecting Up to 2.24 Million Customers |
+| [2026-12-22](2026-12-22.md) | Selezionata | cloud | bleeping_gnews | Ivanti shuts down ITSM cloud services after AI-driven cyberattack |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | theregister | Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack |
 | [2026-12-22](2026-12-22.md) | Selezionata | cloud | securityweek_gnews | Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | infosecuritymag | ICO Reprimands HMRC for Six-Year-Old Unpatched Flaw |
@@ -415,6 +417,7 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | osssec | CVE-2026-107749: Apache NimBLE: Reachable assertion in periodic advertising synchronization in NimBLE controller |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | osssec | CVE-2026-107235: Apache Mynewt: Stack buffer overflow in configuration name parsing |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | osssec | CVE-2026-107234: Apache Mynewt: Improper input validation in OIC (CoAP) message processing |
+| [2026-12-22](2026-12-22.md) | Selezionata | breach | record | British tax agency rejects hack ‘cover-up’ claims after 8.5 million people’s data stolen |
 | [2026-12-22](2026-12-22.md) | Selezionata | policy | cyberscoop | Beijing is recruiting the engineers behind American AI |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | thecyberexpress | Before You Log Off for Christmas, Australia’s Cyber Agency Has a Checklist |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | qualys | Australia’s Cyber Incidents: Lessons in Exposure Management and Risk Reduction |
