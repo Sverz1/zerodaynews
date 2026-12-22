@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-22T12:03:59Z
+Generated: 2026-12-22T12:13:08Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -34,10 +34,10 @@ Generated: 2026-12-22T12:03:59Z
 | CyberScoop (cyberscoop) | independent_press | supplemental | 13 | 13 | 0 | 0 | 0 | 0 | 34.0 | 1 |
 | Exploit-DB (exploitdb) | reference_archive | supplemental | 13 | 13 | 0 | 0 | 0 | 0 | 30.6 | 1 |
 | Microsoft Security (microsoft_security) | official_vendor | core | 14 | 13 | 1 | 0 | 1 | 1 | 35.2 | 0 |
+| Hacker News (hackernews) | aggregator | discovery | 23 | 12 | 11 | 0 | 0 | 0 | 16.3 | 1 |
 | The Record (record) | independent_press | supplemental | 12 | 12 | 0 | 0 | 0 | 1 | 38.5 | 3 |
 | Securelist (securelist) | commercial_research | supplemental | 12 | 12 | 0 | 0 | 1 | 1 | 37.1 | 0 |
 | CERT-AGID (certagid) | authority | core | 11 | 11 | 0 | 0 | 0 | 0 | 34.5 | 0 |
-| Hacker News (hackernews) | aggregator | discovery | 23 | 11 | 12 | 0 | 0 | 0 | 15.1 | 1 |
 | KrebsOnSecurity (krebsonsecurity) | specialist_press | supplemental | 11 | 11 | 0 | 0 | 0 | 0 | 31.8 | 1 |
 | Sonatype (sonatype) | commercial_research | supplemental | 11 | 11 | 0 | 0 | 1 | 2 | 40.0 | 1 |
 | Citizen Lab (citizenlab) | research | supplemental | 10 | 10 | 0 | 0 | 0 | 0 | 29.6 | 0 |
