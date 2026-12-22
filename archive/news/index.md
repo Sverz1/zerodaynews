@@ -1,14 +1,14 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-22T13:10:54.617453Z
-- Notizie: 1542 · selezionate: 1460 · scartate: 82
+- Snapshot: 2026-12-22T13:20:54.100862Z
+- Notizie: 1543 · selezionate: 1461 · scartate: 82
 - Notizie con PoC: 116 · link PoC archiviati: 4035
 - PoC locali: 1022
 
 ## Giorni
 
 - [2026-12-22](2026-12-22.md) — 83 notizie
-- [2026-12-21](2026-12-21.md) — 119 notizie
+- [2026-12-21](2026-12-21.md) — 120 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
 - [2026-12-18](2026-12-18.md) — 124 notizie
@@ -66,13 +66,13 @@
 
 ## Categorie
 
-- **ai** — 360 notizie
+- **ai** — 361 notizie
 - **altro** — 33 notizie
 - **analisi** — 2 notizie
 - **breach** — 290 notizie
 - **cloud** — 155 notizie
-- **crypto** — 88 notizie
-- **difesa** — 291 notizie
+- **crypto** — 89 notizie
+- **difesa** — 292 notizie
 - **identita** — 111 notizie
 - **malware** — 542 notizie
 - **mobile** — 67 notizie
@@ -80,7 +80,7 @@
 - **ot** — 46 notizie
 - **policy** — 118 notizie
 - **redteam** — 479 notizie
-- **ricerca** — 213 notizie
+- **ricerca** — 214 notizie
 - **supply** — 46 notizie
 - **threatintel** — 5 notizie
 - **vulnerabilita** — 669 notizie
@@ -101,7 +101,7 @@
 - **crowdstrike** — 10 notizie
 - **cyberscoop** — 13 notizie
 - **cybersecurity360** — 21 notizie
-- **darkreading** — 55 notizie
+- **darkreading** — 56 notizie
 - **exploitdb** — 13 notizie
 - **fulldisclosure** — 27 notizie
 - **githubsecurity** — 3 notizie
@@ -561,6 +561,7 @@
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | bleeping_gnews | AI-powered ARTEX attacks target US chipmakers, federal agencies |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | welivesecurity | AI, quantum computers and your encryption: What changed and what to do now |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | securityweek_gnews | AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration |
+| [2026-12-21](2026-12-21.md) | Selezionata | ricerca | darkreading | AI Auditors Are Training Up to Find Proof of Governance In Action |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | agendadigitale | AI Act e deepfake non consensuali, perché il divieto europeo non basta |
 | [2026-12-21](2026-12-21.md) | Scartata | malware | malwarebytes | A week in security (December 14 - December 20) |
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | securelist | A structured approach to SIEM operations: from onboarding log sources to detecting incidents |

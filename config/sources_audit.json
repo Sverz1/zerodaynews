@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T13:12:47Z",
+  "generatedAt": "2026-12-22T13:23:20Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 31.1,
@@ -274,9 +274,9 @@
       "cve_items": 1,
       "discarded": 3,
       "hot": 1,
-      "items": 55,
-      "kept": 52,
-      "kept_ratio": 0.945,
+      "items": 56,
+      "kept": 53,
+      "kept_ratio": 0.946,
       "kind": "specialist_press",
       "name": "Dark Reading",
       "poc_items": 1,
