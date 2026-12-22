@@ -2072,11 +2072,17 @@ textarea { min-height:28dvh }
 .poc-origin > :is(img,svg,.pubmark) {
   width:20px; height:20px; object-fit:contain; scale:1; pointer-events:none;
 }
-.poc-origin > .ref-edb { width:22px; height:22px; color:#ff782d }
-:root[data-theme=light] .poc-origin > .ref-edb { color:#b84404 }
+/* Isolate the pictogram on the left of the original OffSec wordmark, excluding the D. */
+.poc-origin > .ref-edb {
+  width:22px; height:22px; background:#ff782d;
+  mask:url("assets/sources/edb-offsec.png") left top / 313% auto no-repeat;
+  clip-path:polygon(0 0,100% 0,100% 78%,83% 78%,81% 57%,59% 57%,59% 100%,0 100%);
+}
+:root[data-theme=light] .poc-origin > .ref-edb { background:#005aa0 }
 .poc-origin > .ref-nvd { width:24px; color:var(--low) }
 .poc-origin > svg.ic { width:24px; fill:currentColor; stroke:none }
-:root:not([data-theme=light]) .ref-github { filter:invert(1) }
+:root[data-theme=light] .poc-origin > .ref-gh-dark,
+:root:not([data-theme=light]) .poc-origin > .ref-gh-light { display:none }
 .poc-origin:is(:hover,:focus-visible), .poc-link:focus-visible .poc-origin { color:var(--ink); background:var(--hover) }
 @media(pointer:coarse) { .poc-link:has(> .poc-origin) { min-inline-size:44px; min-block-size:44px } }
 .poc-local-link { color:var(--low); font-size:.75rem; text-decoration:underline; text-underline-offset:2px; }

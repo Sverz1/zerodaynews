@@ -1201,26 +1201,34 @@
     return file?`<span class="pubmark" aria-hidden="true" data-publisher="${esc(publisher)}"><img width="22" height="22" src="assets/sources/${esc(file)}?v=36" alt=""></span>`:
       `<span class="mono" aria-hidden="true">${initials}</span>`;
   }
-  // Choose only from local artwork, using the printed source name.
-  const referenceKey=name=>name.toLowerCase().replace(/[\s._()/–—-]+/g,'');
+  // Identifiers for the visible brand only. Keep the publisher's name ahead of any URL.
+  const referenceAliases=new Map([
+    ['githubcom','github'],['githubsecurity','github'],['githubrepository','github'],
+    ['gitlabcom','gitlab'],['gitlabrepository','gitlab'],
+    ['exploitdbcom','exploitdb'],['edb','exploitdb'],['exploitdatabase','exploitdb'],
+    ['nistnvd','nvd'],['nvdnist','nvd'],['nvdnistgov','nvd'],['nationalvulnerabilitydatabase','nvd'],
+    ['cveorg','cve'],['cisagov','cisa']
+  ]);
+  function referenceKey(name) {
+    const key=name.toLowerCase().replace(/^(?:https?:\/\/)?(?:www\.)?/,'')
+      .replace(/[\s._()/–—-]+/g,'').replace(/^(github|gitlab|exploitdb|nvd)poc$/,'$1');
+    return referenceAliases.get(key)||key;
+  }
   function referenceMark(name) {
     const key=referenceKey(name);
-    const image=(file,style)=>`<img class="${style}" src="assets/${file}" alt="" width="20" height="20">`;
+    const image=(file,style)=>`<img class="${style}" src="assets/sources/${file}" alt="" width="20" height="20">`;
     switch(key) {
-      case 'github': case 'githubcom': case 'githubsecurity':
-        return image('sources/githubsecurity.png','ref-github');
-      case 'exploitdb': case 'exploitdbcom': case 'edb':
-        // A small vector silhouette of the 16px local favicon.
-        return '<svg class="ref-edb" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">'+
-          '<g transform="rotate(32 12 12)"><path d="M7.5 8a4.3 4.3 0 0 0 0 8A7 7 0 0 1 7.5 8M9 7.5Q16 5 21 12Q16 19 9 16.5Q6 12 9 7.5"/>'+
-          '<path d="M5 10 2 7m3 7-3 3m9-9-3-3H5m6 11-3 3H5m9-11 2-3m-2 11 2 3m1-10 3-2h2m-5 8 3 2h2" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" fill="none"/></g></svg>';
-      case 'gitlab': case 'gitlabcom':
-        return image('vendors/gitlab.png','ref-gitlab');
-      case 'nvd': case 'nistnvd': case 'nvdnist': case 'nvdnistgov':
+      case 'github':
+        return image('github-invertocat-black.svg','ref-gh-light')+image('github-invertocat-white.svg','ref-gh-dark');
+      case 'exploitdb':
+        return '<span class="ref-edb" aria-hidden="true"></span>';
+      case 'gitlab':
+        return image('gitlab-logomark.svg','ref-gitlab');
+      case 'nvd':
         return '<svg class="ref-nvd" viewBox="0 0 26 22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true">'+
           '<ellipse cx="13" cy="4.5" rx="11" ry="3"/><path d="M2 5v4m22-4v4M2 16v1.5c0 4 22 4 22 0V16"/>'+
           '<path d="M4 16v-6l4 6v-6m2.5 0 2.5 6 2.5-6M18 10v6h1a3 3 0 0 0 0-6z"/></svg>';
-      case 'cve': case 'cveorg': return icon('cve-mark');
+      case 'cve': return icon('cve-mark');
     }
     const publisher=SOURCE_ICONS.has(key)?key:[...sources.values()].find(s=>s.name && referenceKey(s.name)===key)?.id;
     return SOURCE_ICONS.has(publisher)?publisherMark(publisher,name):'';
@@ -1334,6 +1342,19 @@
       : external(target.href,inner,'reported-poc',label(hint,hint));
   }
   const sourcePrefix=/^PoC\s*(?:(?:su|on|via|from|da)\s+|[:·–—]\s*)/i;
+  function referenceHostLabel(url) {
+    // Match exact publisher hosts only. Never inspect a redirect or request a favicon.
+    const host=/^https?:\/\/(?:www\.)?([^/?#:]+)(?:[/?#]|$)/i.exec(url||'')?.[1].toLowerCase();
+    switch(host) {
+      case 'github.com': case 'gist.github.com': case 'raw.githubusercontent.com':return 'GitHub';
+      case 'gitlab.com':return 'GitLab';
+      case 'exploit-db.com':return 'Exploit-DB';
+      case 'nvd.nist.gov':return 'NVD';
+      case 'cve.org':return 'CVE.org';
+      case 'cisa.gov':return 'CISA';
+      default:return '';
+    }
+  }
   function referenceOrigin(name,linked=false) {
     if(!name)return '';
     const hint=text('Fonte','Source')+' · '+name;
@@ -1361,7 +1382,8 @@
             : downloadExternal(target.href,linkHtml,'poc-link',label(title,title)))
         : external(target.href,linkHtml,'poc-link',label(title,title));
       const stars=r.stars!=null&&Number(r.stars)>0?`<small class="ref-stars">★ ${Number(r.stars)}</small>`:'';
-      const origin=sourceOnly && referenceKey(sourceOnly)===referenceKey(sourceName)?'':referenceOrigin(sourceName);
+      const origin=sourceOnly && referenceKey(sourceOnly)===referenceKey(sourceName)
+        ? '' : referenceOrigin(sourceName||(!sourceOnly && referenceHostLabel(r.url)));
       const copyUrl=target.archive||target.local;
       const downloadText=esc(captured||text('data sconosciuta','unknown date'));
       const sourceLabel=target.archive
