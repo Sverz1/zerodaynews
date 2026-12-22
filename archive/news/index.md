@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-22T18:01:22.057526Z
-- Notizie: 1598 · selezionate: 1510 · scartate: 88
+- Snapshot: 2026-12-22T18:10:52.342266Z
+- Notizie: 1599 · selezionate: 1511 · scartate: 88
 - Notizie con PoC: 128 · link PoC archiviati: 4384
 - PoC locali: 1128
 
 ## Giorni
 
-- [2026-12-22](2026-12-22.md) — 136 notizie
+- [2026-12-22](2026-12-22.md) — 137 notizie
 - [2026-12-21](2026-12-21.md) — 120 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
@@ -66,7 +66,7 @@
 
 ## Categorie
 
-- **ai** — 375 notizie
+- **ai** — 376 notizie
 - **altro** — 34 notizie
 - **analisi** — 2 notizie
 - **breach** — 303 notizie
@@ -83,7 +83,7 @@
 - **ricerca** — 216 notizie
 - **supply** — 50 notizie
 - **threatintel** — 5 notizie
-- **vulnerabilita** — 696 notizie
+- **vulnerabilita** — 697 notizie
 - **webapp** — 232 notizie
 
 ## Fonti
@@ -145,7 +145,7 @@
 - **unit42** — 16 notizie
 - **watchtowr** — 1 notizie
 - **welivesecurity** — 59 notizie
-- **wired** — 23 notizie
+- **wired** — 24 notizie
 - **wiz** — 57 notizie
 
 ## CVE
@@ -401,6 +401,7 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | osssec | Two Emacs arbitrary code execution vulnerabilities |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | thn | Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | infosecuritymag | Thousands of Fake AI Agent Skills Push Windows Infostealer |
+| [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | wired | There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | thecyberexpress | The Faces Behind ShinyHunters: US Charges Two French Hackers Over BreachForums |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | record | Suspected cyberattack disrupts major Russian pharmacy chains |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | hackread | SugarBabies Dating Site Leak Exposes 2.2M Photos, Videos and ID Docs |
