@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-22T14:20:55.103728Z
-- Notizie: 1552 · selezionate: 1468 · scartate: 84
+- Snapshot: 2026-12-22T14:31:15.901874Z
+- Notizie: 1554 · selezionate: 1469 · scartate: 85
 - Notizie con PoC: 116 · link PoC archiviati: 4035
 - PoC locali: 1022
 
 ## Giorni
 
-- [2026-12-22](2026-12-22.md) — 92 notizie
+- [2026-12-22](2026-12-22.md) — 94 notizie
 - [2026-12-21](2026-12-21.md) — 120 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
@@ -69,21 +69,21 @@
 - **ai** — 366 notizie
 - **altro** — 34 notizie
 - **analisi** — 2 notizie
-- **breach** — 293 notizie
+- **breach** — 294 notizie
 - **cloud** — 156 notizie
 - **crypto** — 89 notizie
-- **difesa** — 292 notizie
+- **difesa** — 293 notizie
 - **identita** — 113 notizie
-- **malware** — 545 notizie
+- **malware** — 547 notizie
 - **mobile** — 67 notizie
 - **network** — 146 notizie
 - **ot** — 46 notizie
 - **policy** — 118 notizie
-- **redteam** — 479 notizie
+- **redteam** — 480 notizie
 - **ricerca** — 214 notizie
 - **supply** — 46 notizie
 - **threatintel** — 5 notizie
-- **vulnerabilita** — 671 notizie
+- **vulnerabilita** — 672 notizie
 - **webapp** — 222 notizie
 
 ## Fonti
@@ -126,10 +126,10 @@
 - **projectzero** — 5 notizie
 - **qualys** — 11 notizie
 - **rapid7** — 20 notizie
-- **record** — 13 notizie
+- **record** — 14 notizie
 - **sansisc** — 8 notizie
 - **securelist** — 12 notizie
-- **securityaffairs** — 24 notizie
+- **securityaffairs** — 25 notizie
 - **securityweek_gnews** — 127 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 21 notizie
@@ -378,6 +378,7 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | thn | Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | infosecuritymag | Thousands of Fake AI Agent Skills Push Windows Infostealer |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | thecyberexpress | The Faces Behind ShinyHunters: US Charges Two French Hackers Over BreachForums |
+| [2026-12-22](2026-12-22.md) | Selezionata | malware | record | Suspected cyberattack disrupts major Russian pharmacy chains |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | hackread | SugarBabies Dating Site Leak Exposes 2.2M Photos, Videos and ID Docs |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | thn | OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | securityweek_gnews | OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code |
@@ -394,7 +395,7 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | theregister | Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack |
 | [2026-12-22](2026-12-22.md) | Selezionata | cloud | securityweek_gnews | Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | infosecuritymag | ICO Reprimands HMRC for Six-Year-Old Unpatched Flaw |
-| [2026-12-22](2026-12-22.md) | Selezionata | altro | hackernews | I'm canceling my Anthropic Max subscription |
+| [2026-12-22](2026-12-22.md) | Scartata | altro | hackernews | I'm canceling my Anthropic Max subscription |
 | [2026-12-22](2026-12-22.md) | Scartata | mobile | malwarebytes | How we learned to ship Android updates every two weeks |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | securelist | How I taught a fly to detect vishing emails |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | fulldisclosure | Hardcoded Azure Functions API Key in Built Brands (puffrelay.built.com) - 709 Employee Records, 5, 567 Vendor Records |
@@ -456,6 +457,7 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | fulldisclosure | APPLE-SA-12-21-2026-10 watchOS 27.3.1 |
 | [2026-12-22](2026-12-22.md) | Selezionata | mobile | fulldisclosure | APPLE-SA-12-21-2026-1 iOS 27.3.1 and iPadOS 27.3.1 |
 | [2026-12-22](2026-12-22.md) | Selezionata | policy | record | AI agents used in hacking campaign targeting US, European defense industries |
+| [2026-12-22](2026-12-22.md) | Selezionata | difesa | securityaffairs | AI Agents Target Over 130 Defense and Aerospace Organizations in Hacking Campaign |
 | [2026-12-22](2026-12-22.md) | Selezionata | ricerca | sansisc | 1.1.1.1 Leaves Belgium: What About Your IoT Devices?, (Tue, Dec 22nd) |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | securityweek_gnews | 1 Million Email Addresses Exposed in Nestle Data Breach |
 | [2026-12-21](2026-12-21.md) | Selezionata | mobile | cybersecurity360 | iPhone a rischio su siti Lavazza e altri violati: la minaccia |
