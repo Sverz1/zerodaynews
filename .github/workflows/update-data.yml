@@ -24,6 +24,12 @@ jobs:
           cache: pip
           cache-dependency-path: .github/workflows/update-data.yml
 
+      - name: Cache Argos Italian to English pack
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/zerodaynews
+          key: argos-it-en-1_0-${{ runner.os }}-v1
+
       - name: Install local Italian to English translator for news copy
         run: >-
           python3 -m pip install --only-binary=:all: ctranslate2==4.6.3 sentencepiece==0.2.1

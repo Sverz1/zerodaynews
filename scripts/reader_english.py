@@ -9,7 +9,9 @@ import hashlib
 import json
 from pathlib import Path
 import re
+import sys
 import tempfile
+import time
 import urllib.request
 import zipfile
 
@@ -17,6 +19,7 @@ ITALIAN = {"agendadigitale", "cybersecurity360", "certagid"}
 REVIEW = Path(__file__).resolve().parents[1] / "js" / "reader-english.js"
 PACK = "https://argos-net.com/v1/translate-it_en-1_0.argosmodel"
 DIGEST = "d2dd23b8b702f612b8127f07c7a0391f5f2a8b93344e6ddc9dd93c81824e85cb"
+UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36"
 # Common function words and editorial verbs. Ignore quoted passages and URLs.
 PARTICLES = set("""alla alle degli dei delle della del gli sul sulle sulla nel nelle nella negli
 nei dai dal dalla agli con per dell nell all dall sui sugli""".split())
@@ -58,9 +61,10 @@ def pack_path():
     if pack.is_file() and hashlib.sha256(pack.read_bytes()).hexdigest() == DIGEST:
         return pack
     root.mkdir(exist_ok=True, parents=True)
-    for attempt in range(2):
+    for attempt in range(3):
         try:
-            with urllib.request.urlopen(PACK, timeout=60) as response:
+            req = urllib.request.Request(PACK, headers={"User-Agent": UA, "Accept": "*/*"})
+            with urllib.request.urlopen(req, timeout=180) as response:
                 data = response.read(110_000_000)
             if hashlib.sha256(data).hexdigest() != DIGEST:
                 raise ValueError("Unexpected translation pack checksum")
@@ -69,8 +73,9 @@ def pack_path():
             Path(temp.name).replace(pack)
             return pack
         except (OSError, ValueError):
-            if attempt:
+            if attempt == 2:
                 raise
+            time.sleep(1.5 * (attempt + 1))
 
 
 def local_translator(pack=None):
@@ -99,7 +104,8 @@ def localize(data, previous=None, translate=None):
     copy = reviewed()
     cache = {item["id"]: item for item in (previous or {}).get("items", [])}
     stories = {story["id"]: story for story in (previous or {}).get("stories", [])}
-    stats = {"reviewed": 0, "reused": 0, "translated": 0}
+    stats = {"reviewed": 0, "reused": 0, "translated": 0, "fallback": 0}
+    translator_unavailable = False
 
     def render(source, current, approved, old, native):
         nonlocal translate
@@ -119,8 +125,22 @@ def localize(data, previous=None, translate=None):
         if not hits and english >= 2:
             return source
         if translate is None:
-            translate = local_translator()
-        value = translate(source).strip()
+            if translator_unavailable:
+                stats["fallback"] += 1
+                return old or current or source
+            try:
+                translate = local_translator()
+            except Exception as exc:
+                translator_unavailable = True
+                print(f"  ! translation pack unavailable, keeping source/previous English: {str(exc)[:120]}", file=sys.stderr)
+                stats["fallback"] += 1
+                return old or current or source
+        try:
+            value = translate(source).strip()
+        except Exception as exc:
+            print(f"  ! translation failed, keeping previous English: {str(exc)[:120]}", file=sys.stderr)
+            stats["fallback"] += 1
+            return old or current or source
         if not value or italian(value, minimum=2 if native and value == source else 3):
             # Do not publish untranslated Italian as EN on a translation failure.
             raise ValueError("Missing or untranslated English editorial copy")
