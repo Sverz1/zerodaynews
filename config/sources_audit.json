@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-22T13:23:20Z",
+  "generatedAt": "2026-12-22T13:33:43Z",
   "sources": {
     "agendadigitale": {
-      "avg_score": 31.1,
+      "avg_score": 31.0,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -667,7 +667,7 @@
       "weight": 84
     },
     "osssec": {
-      "avg_score": 45.5,
+      "avg_score": 45.4,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 22,
@@ -857,7 +857,7 @@
       "weight": 72
     },
     "securityaffairs": {
-      "avg_score": 47.8,
+      "avg_score": 47.7,
       "breaking": 1,
       "commercial_interest": false,
       "cve_items": 7,
