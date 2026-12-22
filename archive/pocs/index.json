@@ -1,5 +1,11 @@
 {
   "https://github.com/0x0Luk/0xMiddleware": {
+    "archive_key": "p/2df9e8cac8e7fb948530c8485cc4ec98.md",
+    "archive_sha256": "838d106a4da8156077ebe6e1bfb38d33468f9533a52d43a271ff924e5ae448b3",
+    "archive_size": 287,
+    "archive_uid": "2df9e8cac8e7fb948530c8485cc4ec98",
+    "archive_uploaded_at": "2026-12-22T15:15:56Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/2df9e8cac8e7fb948530c8485cc4ec98.md",
     "captured_at": "2026-12-22",
     "captured_time": "2026-12-22T10:38:50Z",
     "cves": [
@@ -854,6 +860,12 @@
     "url": "https://github.com/B1a0k/pcx"
   },
   "https://github.com/B1ack4sh/Blackash-CVE-2025-29927": {
+    "archive_key": "p/c48dffb5c5215f4ac8d31b9887c83b0b.md",
+    "archive_sha256": "628b0381171437ed48c2799b0196378f088ac6edc87193be7f1aef2739802c11",
+    "archive_size": 313,
+    "archive_uid": "c48dffb5c5215f4ac8d31b9887c83b0b",
+    "archive_uploaded_at": "2026-12-22T15:15:56Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/c48dffb5c5215f4ac8d31b9887c83b0b.md",
     "captured_at": "2026-12-22",
     "captured_time": "2026-12-22T10:38:50Z",
     "cves": [
@@ -868,6 +880,12 @@
     "url": "https://github.com/B1ack4sh/Blackash-CVE-2025-29927"
   },
   "https://github.com/B1ack4sh/Blackash-CVE-2025-4123": {
+    "archive_key": "p/de241b4198bdf3b4ac6a31963d2674b7.md",
+    "archive_sha256": "736d3150ae25407a27535bdfdc56fd7778cf4d9b08e4f9c0038371c633717ad8",
+    "archive_size": 311,
+    "archive_uid": "de241b4198bdf3b4ac6a31963d2674b7",
+    "archive_uploaded_at": "2026-12-22T15:15:56Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/de241b4198bdf3b4ac6a31963d2674b7.md",
     "captured_at": "2026-12-22",
     "captured_time": "2026-12-22T10:38:50Z",
     "cves": [
@@ -1782,6 +1800,12 @@
     "url": "https://github.com/DeFexNN/defex-ngnix"
   },
   "https://github.com/Dere3046/ElevateMe_noLKM": {
+    "archive_key": "p/d9f25e8f1d5a61aea6c62393bed9c8bd.md",
+    "archive_sha256": "610df7a7821905ba57341410b23b1243aadb26660fd97f6d81268d8599ed1b46",
+    "archive_size": 297,
+    "archive_uid": "d9f25e8f1d5a61aea6c62393bed9c8bd",
+    "archive_uploaded_at": "2026-12-22T15:15:56Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/d9f25e8f1d5a61aea6c62393bed9c8bd.md",
     "captured_at": "2026-12-22",
     "captured_time": "2026-12-22T10:42:38Z",
     "cves": [
@@ -1816,6 +1840,12 @@
     "url": "https://github.com/Dere3046/ScreenOff"
   },
   "https://github.com/DesDoTvl/CVE-2025-4123grafana": {
+    "archive_key": "p/3d74a3f30a2d272d6ed39483797b6d1a.md",
+    "archive_sha256": "b8d99d258f5f32e48ca8d07176105699895463b7f28ed94edeb946a5714a0d23",
+    "archive_size": 307,
+    "archive_uid": "3d74a3f30a2d272d6ed39483797b6d1a",
+    "archive_uploaded_at": "2026-12-22T15:15:56Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/3d74a3f30a2d272d6ed39483797b6d1a.md",
     "captured_at": "2026-12-22",
     "captured_time": "2026-12-22T10:42:38Z",
     "cves": [
@@ -2090,6 +2120,12 @@
     "url": "https://github.com/Exploitspacks/CVE-2020-1472"
   },
   "https://github.com/Extenedi/ZeroLogon-PoC-DC-Pwn": {
+    "archive_key": "p/c683242b333660e6302677f10175da66.zip",
+    "archive_sha256": "715fddd55f0819a30f8b5a3840063b2681a85f72f16f83ed8fe9e80b72f86121",
+    "archive_size": 24898,
+    "archive_uid": "c683242b333660e6302677f10175da66",
+    "archive_uploaded_at": "2026-12-22T15:15:56Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/c683242b333660e6302677f10175da66.zip",
     "captured_at": "2026-12-22",
     "captured_time": "2026-12-22T10:38:50Z",
     "cves": [
@@ -2504,6 +2540,12 @@
     "url": "https://github.com/Ghost-Bx1/nginx-exploits"
   },
   "https://github.com/Ghost-Bx1/vmware-exploits": {
+    "archive_key": "p/99978a1da04f009c4ae19b10669bee8f.md",
+    "archive_sha256": "e633dad6091d44edaa14ffa194f51b5f6e3726588f0c14eeb17211cefdb37b71",
+    "archive_size": 299,
+    "archive_uid": "99978a1da04f009c4ae19b10669bee8f",
+    "archive_uploaded_at": "2026-12-22T15:15:56Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/99978a1da04f009c4ae19b10669bee8f.md",
     "captured_at": "2026-12-22",
     "captured_time": "2026-12-22T10:42:38Z",
     "cves": [
@@ -3258,6 +3300,12 @@
     "url": "https://github.com/Jonathan1010/CVE-2026-123903"
   },
   "https://github.com/Jonathan1010/CVE-2026-129448": {
+    "archive_key": "p/bb56033e8ac68e4b7e6e887e79d8cd8a.md",
+    "archive_sha256": "751b662479c19852a3913acc364067a3583146a2bcfbb7133a9f7864dcc3fb57",
+    "archive_size": 305,
+    "archive_uid": "bb56033e8ac68e4b7e6e887e79d8cd8a",
+    "archive_uploaded_at": "2026-12-22T15:15:56Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/bb56033e8ac68e4b7e6e887e79d8cd8a.md",
     "captured_at": "2026-12-22",
     "captured_time": "2026-12-22T10:42:38Z",
     "cves": [
@@ -3272,6 +3320,12 @@
     "url": "https://github.com/Jonathan1010/CVE-2026-129448"
   },
   "https://github.com/Jonathan1010/CVE-2026-133968": {
+    "archive_key": "p/464f2ad9f9a8b131619a5b379bca1c6f.md",
+    "archive_sha256": "9da8136a3b01a7490990468ea689519c1e5703b1fa6fc040e0d1ddea2d9c716d",
+    "archive_size": 305,
+    "archive_uid": "464f2ad9f9a8b131619a5b379bca1c6f",
+    "archive_uploaded_at": "2026-12-22T15:15:58Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/464f2ad9f9a8b131619a5b379bca1c6f.md",
     "captured_at": "2026-12-22",
     "captured_time": "2026-12-22T10:42:38Z",
     "cves": [
@@ -3286,6 +3340,12 @@
     "url": "https://github.com/Jonathan1010/CVE-2026-133968"
   },
   "https://github.com/Jonathan1010/CVE-2026-136716": {
+    "archive_key": "p/8a82d7c5a2fdb1f5ad4abb18fcb003c3.md",
+    "archive_sha256": "47efc8921616bf803d2d8c6aec5120faa0a3e8fa8f9a41815e01a5af0e81d940",
+    "archive_size": 305,
+    "archive_uid": "8a82d7c5a2fdb1f5ad4abb18fcb003c3",
+    "archive_uploaded_at": "2026-12-22T15:15:57Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/8a82d7c5a2fdb1f5ad4abb18fcb003c3.md",
     "captured_at": "2026-12-22",
     "captured_time": "2026-12-22T10:42:38Z",
     "cves": [
@@ -3300,6 +3360,12 @@
     "url": "https://github.com/Jonathan1010/CVE-2026-136716"
   },
   "https://github.com/Jonathan1010/CVE-2026-147577": {
+    "archive_key": "p/1db9e10c60f4cfb4722112a66f77453c.md",
+    "archive_sha256": "9107d319b89a3d6411be5c137c96b43dfc208ccacde012f2218e53a4df1915ce",
+    "archive_size": 305,
+    "archive_uid": "1db9e10c60f4cfb4722112a66f77453c",
+    "archive_uploaded_at": "2026-12-22T15:15:58Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/1db9e10c60f4cfb4722112a66f77453c.md",
     "captured_at": "2026-12-22",
     "captured_time": "2026-12-22T10:42:38Z",
     "cves": [
@@ -3314,6 +3380,12 @@
     "url": "https://github.com/Jonathan1010/CVE-2026-147577"
   },
   "https://github.com/Jonathan1010/CVE-2026-61500": {
+    "archive_key": "p/c1b926209437e6b5b8d7f8fa13037ec4.md",
+    "archive_sha256": "bec9c859a8d87432bdc1da1dfa15d7e5a9f46e94945a44a84261d8a606086862",
+    "archive_size": 303,
+    "archive_uid": "c1b926209437e6b5b8d7f8fa13037ec4",
+    "archive_uploaded_at": "2026-12-22T15:15:57Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/c1b926209437e6b5b8d7f8fa13037ec4.md",
     "captured_at": "2026-12-22",
     "captured_time": "2026-12-22T10:42:38Z",
     "cves": [
@@ -3448,6 +3520,12 @@
     "url": "https://github.com/KKsdall/7kbstormq"
   },
   "https://github.com/Kamal-Hegazi/CVE-2025-29927-Next.js-Middleware-Authorization-Bypass": {
+    "archive_key": "p/e8d1a1754bbb3c018ad9faee610bfb49.md",
+    "archive_sha256": "99e3139554258cbb8df2148cb6b229bac4568ca9343ddf71ba93eb36ed350c34",
+    "archive_size": 383,
+    "archive_uid": "e8d1a1754bbb3c018ad9faee610bfb49",
+    "archive_uploaded_at": "2026-12-22T15:15:57Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/e8d1a1754bbb3c018ad9faee610bfb49.md",
     "captured_at": "2026-12-22",
     "captured_time": "2026-12-22T10:42:38Z",
     "cves": [
@@ -3502,6 +3580,12 @@
     "url": "https://github.com/KaulikMakwana/php2shell-lab"
   },
   "https://github.com/KaztoRay/CVE-2025-29927-Research": {
+    "archive_key": "p/7f5bd4c6b135abd5aea2ebf11afd2eac.md",
+    "archive_sha256": "342446561e554bd71df8986f29dca4f7da4a3922cef48a53ab541b931fe054cd",
+    "archive_size": 313,
+    "archive_uid": "7f5bd4c6b135abd5aea2ebf11afd2eac",
+    "archive_uploaded_at": "2026-12-22T15:15:57Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/7f5bd4c6b135abd5aea2ebf11afd2eac.md",
     "captured_at": "2026-12-22",
     "captured_time": "2026-12-22T10:42:38Z",
     "cves": [
@@ -4316,6 +4400,12 @@
     "url": "https://github.com/Mydxx/NemesIIS-Sentinel"
   },
   "https://github.com/N3k0t-dev/bughunter-cyber-intel-dashboard": {
+    "archive_key": "p/70c6101b07f4c34cb1b79513a5d4b680.md",
+    "archive_sha256": "de9c0db814c57098c3a5577c0f8b000e7f0ab1198071ce4becf6aa34977cc4b3",
+    "archive_size": 331,
+    "archive_uid": "70c6101b07f4c34cb1b79513a5d4b680",
+    "archive_uploaded_at": "2026-12-22T15:15:57Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/70c6101b07f4c34cb1b79513a5d4b680.md",
     "captured_at": "2026-12-22",
     "captured_time": "2026-12-22T10:42:38Z",
     "cves": [
@@ -4690,6 +4780,12 @@
     "url": "https://github.com/NinjaMinjax/CVE-2026-142748-NemesIIS-Win2012R2-Fix"
   },
   "https://github.com/Nostraxiten/CVE-2026-61500": {
+    "archive_key": "p/8e2c9303537e014ef685407c1b16374b.md",
+    "archive_sha256": "294dafbf1e590728e11d804f0894e333a3f43454de8607108b5025129c892fd3",
+    "archive_size": 301,
+    "archive_uid": "8e2c9303537e014ef685407c1b16374b",
+    "archive_uploaded_at": "2026-12-22T15:15:57Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/8e2c9303537e014ef685407c1b16374b.md",
     "captured_at": "2026-12-22",
     "captured_time": "2026-12-22T10:42:38Z",
     "cves": [
@@ -5524,6 +5620,12 @@
     "url": "https://github.com/SAMsploit1/nemesiis-wazuh"
   },
   "https://github.com/Sable-Research/CVE-2026-103406-Analysis": {
+    "archive_key": "p/c66d8a8c2aba51d0f35231ce25720fba.md",
+    "archive_sha256": "ba9213595b8475186dc2497154e9310f356ecbf76ed8a3c8209942036848c9ba",
+    "archive_size": 327,
+    "archive_uid": "c66d8a8c2aba51d0f35231ce25720fba",
+    "archive_uploaded_at": "2026-12-22T15:15:57Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/c66d8a8c2aba51d0f35231ce25720fba.md",
     "captured_at": "2026-12-22",
     "captured_time": "2026-12-22T10:42:38Z",
     "cves": [
@@ -5538,6 +5640,12 @@
     "url": "https://github.com/Sable-Research/CVE-2026-103406-Analysis"
   },
   "https://github.com/Sable-Research/CVE-2026-123890-Research": {
+    "archive_key": "p/37c17b6016030576ab0ce404debcbf9f.md",
+    "archive_sha256": "e7e83e675c7d39a2adfe4ada1922fe064122d2b65d00f3b18091e5d25d629931",
+    "archive_size": 327,
+    "archive_uid": "37c17b6016030576ab0ce404debcbf9f",
+    "archive_uploaded_at": "2026-12-22T15:15:57Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/37c17b6016030576ab0ce404debcbf9f.md",
     "captured_at": "2026-12-22",
     "captured_time": "2026-12-22T10:42:38Z",
     "cves": [
@@ -5592,6 +5700,12 @@
     "url": "https://github.com/Sable-Research/CVE-2026-142748-Analysis"
   },
   "https://github.com/Sable-Research/CVE-2026-145717": {
+    "archive_key": "p/b792c075ac3ca546072c4598feb35d77.md",
+    "archive_sha256": "abcf2e9c0a3ab700059e09e5ef6e867f4a920d414c299a3fec22c245f6714685",
+    "archive_size": 309,
+    "archive_uid": "b792c075ac3ca546072c4598feb35d77",
+    "archive_uploaded_at": "2026-12-22T15:15:57Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/b792c075ac3ca546072c4598feb35d77.md",
     "captured_at": "2026-12-22",
     "captured_time": "2026-12-22T10:42:38Z",
     "cves": [
@@ -5606,6 +5720,12 @@
     "url": "https://github.com/Sable-Research/CVE-2026-145717"
   },
   "https://github.com/Sable-Research/CVE-2026-147577-Private-Module": {
+    "archive_key": "p/11770b6b5d29f8257cbcef4286f66f32.md",
+    "archive_sha256": "737a6bcde0673bb66b7716e572e0beae48f5f004fc543608789a4139e16c5955",
+    "archive_size": 339,
+    "archive_uid": "11770b6b5d29f8257cbcef4286f66f32",
+    "archive_uploaded_at": "2026-12-22T15:15:57Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/11770b6b5d29f8257cbcef4286f66f32.md",
     "captured_at": "2026-12-22",
     "captured_time": "2026-12-22T10:42:38Z",
     "cves": [
@@ -5880,6 +6000,12 @@
     "url": "https://github.com/SkyBlueEternal/CNVD-C-2019-48814-CNNVD-201904-961"
   },
   "https://github.com/Slvignesh05/CVE-2025-29927": {
+    "archive_key": "p/6085f44950e90c975a260eef2f709205.md",
+    "archive_sha256": "11e92e59da018992f55935df13f836fe7d35c3f065d109893560aa7075af1176",
+    "archive_size": 301,
+    "archive_uid": "6085f44950e90c975a260eef2f709205",
+    "archive_uploaded_at": "2026-12-22T15:15:57Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/6085f44950e90c975a260eef2f709205.md",
     "captured_at": "2026-12-22",
     "captured_time": "2026-12-22T10:42:38Z",
     "cves": [
@@ -7094,6 +7220,12 @@
     "url": "https://github.com/a1ohadance/nemesiis-scanner"
   },
   "https://github.com/a9v8i/CVE-2025-29927": {
+    "archive_key": "p/b69e5fed57a0d531db26b0c2be51699e.md",
+    "archive_sha256": "a1c306d91391752ed0c7315df9ca6e9248dd52d41ae332ef41ef21eaa8e07855",
+    "archive_size": 289,
+    "archive_uid": "b69e5fed57a0d531db26b0c2be51699e",
+    "archive_uploaded_at": "2026-12-22T15:15:57Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/b69e5fed57a0d531db26b0c2be51699e.md",
     "captured_at": "2026-12-22",
     "captured_time": "2026-12-22T10:42:38Z",
     "cves": [
@@ -7748,6 +7880,12 @@
     "url": "https://github.com/alihussainzada/CVE-2025-29927-PoC"
   },
   "https://github.com/alinaclark672377250/CVE-2025-29927-POC": {
+    "archive_key": "p/1953bd6b81e4ccaf6651a610dda9774f.md",
+    "archive_sha256": "a7603827ada5b6d4d0a2a79e838a9ab2286e93010c1b408871c4b0a52ef514fb",
+    "archive_size": 325,
+    "archive_uid": "1953bd6b81e4ccaf6651a610dda9774f",
+    "archive_uploaded_at": "2026-12-22T15:15:57Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/1953bd6b81e4ccaf6651a610dda9774f.md",
     "captured_at": "2026-12-22",
     "captured_time": "2026-12-22T10:42:38Z",
     "cves": [
@@ -10883,6 +11021,12 @@
     "url": "https://github.com/elkhaoudari/CVE-2025-29927-Python"
   },
   "https://github.com/elmatador27/cve-2025-29927-nextjs-check": {
+    "archive_key": "p/060c62455784c1c95a25947e1f9316fb.md",
+    "archive_sha256": "a4dcd2db288bb67730148c99091192b71f3ed6dabe8ee8c81f90d11ad4288e04",
+    "archive_size": 327,
+    "archive_uid": "060c62455784c1c95a25947e1f9316fb",
+    "archive_uploaded_at": "2026-12-22T15:15:57Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/060c62455784c1c95a25947e1f9316fb.md",
     "captured_at": "2026-12-22",
     "captured_time": "2026-12-22T10:42:38Z",
     "cves": [
@@ -13078,6 +13222,12 @@
     "url": "https://github.com/hayupisama/quarkus-brotli-audit"
   },
   "https://github.com/hazartaspinar/PHP-Exploit-Pack": {
+    "archive_key": "p/515df751fbeb14ba1c3f691982422b20.zip",
+    "archive_sha256": "3d0e93202ca648308755553a1c6c54be7b4986e8041228ec98b2412066549dc5",
+    "archive_size": 25638,
+    "archive_uid": "515df751fbeb14ba1c3f691982422b20",
+    "archive_uploaded_at": "2026-12-22T15:15:58Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/515df751fbeb14ba1c3f691982422b20.zip",
     "captured_at": "2026-12-22",
     "captured_time": "2026-12-22T10:38:50Z",
     "cves": [
@@ -13112,6 +13262,12 @@
     "url": "https://github.com/hdp1972be-svg/cve_2026_98432_guard"
   },
   "https://github.com/hed1ad/CVE-2025-29927": {
+    "archive_key": "p/16cac29eca5191ef93f578caf50601fe.md",
+    "archive_sha256": "4473d2ff6ed4d95306b6d3e5fe22fadd5ec4f5fd76b480c8b7c86f4c0f7cf189",
+    "archive_size": 291,
+    "archive_uid": "16cac29eca5191ef93f578caf50601fe",
+    "archive_uploaded_at": "2026-12-22T15:15:58Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/16cac29eca5191ef93f578caf50601fe.md",
     "captured_at": "2026-12-22",
     "captured_time": "2026-12-22T10:38:50Z",
     "cves": [
@@ -14066,6 +14222,12 @@
     "url": "https://github.com/kasem545/IIS2Bleed-CVE-2026-145705"
   },
   "https://github.com/kayabaguette/cve-2026-105519": {
+    "archive_key": "p/9b2e8fa0c6ec26a5de1899f60660ddf8.zip",
+    "archive_sha256": "85255c161c7020a3b8df18fc9252d6f557088359ec5cbaf90e515f7b93fa11eb",
+    "archive_size": 33388,
+    "archive_uid": "9b2e8fa0c6ec26a5de1899f60660ddf8",
+    "archive_uploaded_at": "2026-12-22T15:15:58Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/9b2e8fa0c6ec26a5de1899f60660ddf8.zip",
     "captured_at": "2026-12-22",
     "captured_time": "2026-12-22T10:38:50Z",
     "cves": [
@@ -14200,6 +14362,12 @@
     "url": "https://github.com/kjry8sb/java4shell_CVE-2026-114938"
   },
   "https://github.com/kk12-30/CVE-2025-4123": {
+    "archive_key": "p/2b028b1f220e9a77a44b59234a9eae08.md",
+    "archive_sha256": "afd9a42b264f36022272e1560902f98f8ec1b40f0ff388ceaecdc7108934ca1c",
+    "archive_size": 291,
+    "archive_uid": "2b028b1f220e9a77a44b59234a9eae08",
+    "archive_uploaded_at": "2026-12-22T15:15:58Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/2b028b1f220e9a77a44b59234a9eae08.md",
     "captured_at": "2026-12-22",
     "captured_time": "2026-12-22T10:38:50Z",
     "cves": [
@@ -15295,6 +15463,12 @@
     "url": "https://github.com/mazdel/php2shell-poc"
   },
   "https://github.com/mcpmark-eval-liuhezi/cve-2025-29927-audit": {
+    "archive_key": "p/489beb3b2b40c626f30e87e813d48bd7.md",
+    "archive_sha256": "9c15399cceebae1549fa26f02a394759af07f0e67f67625bfc6ac963910b49b8",
+    "archive_size": 331,
+    "archive_uid": "489beb3b2b40c626f30e87e813d48bd7",
+    "archive_uploaded_at": "2026-12-22T15:15:58Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/489beb3b2b40c626f30e87e813d48bd7.md",
     "captured_at": "2026-12-22",
     "captured_time": "2026-12-22T10:38:50Z",
     "cves": [
@@ -17322,7 +17496,7 @@
     ],
     "last_checked": "2026-12-22",
     "local": "archive/pocs/rzkyp/java4shell-lab.md",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "rzkyp/java4shell-lab",
     "size": 289,
     "snapshot_kind": "readme",
@@ -17429,6 +17603,12 @@
     "url": "https://github.com/sagsooz/CVE-2025-29927"
   },
   "https://github.com/sahbaazansari/CVE-2025-29927": {
+    "archive_key": "p/bde470521f2fbbe349e04168a92afcaf.md",
+    "archive_sha256": "2b8dd7ccc238a57846a5f2043587221155cecb436a74f13749be36a70c3965bb",
+    "archive_size": 305,
+    "archive_uid": "bde470521f2fbbe349e04168a92afcaf",
+    "archive_uploaded_at": "2026-12-22T15:15:58Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/bde470521f2fbbe349e04168a92afcaf.md",
     "captured_at": "2026-12-22",
     "captured_time": "2026-12-22T10:38:50Z",
     "cves": [
@@ -17436,7 +17616,7 @@
     ],
     "last_checked": "2026-12-22",
     "local": "archive/pocs/sahbaazansari/CVE-2025-29927.md",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "sahbaazansari/CVE-2025-29927",
     "size": 305,
     "snapshot_kind": "readme",
@@ -17523,6 +17703,12 @@
     "url": "https://github.com/sam00/CVE-2026-98432-POC-Exploit"
   },
   "https://github.com/sanMuSec/vcenter-80u3m-patch-download": {
+    "archive_key": "p/cc5dac2eaa6858049f7171ff9c92f0b4.md",
+    "archive_sha256": "2fc23fe9c6a2e33d075c3c818c7695ea1a202fa3c26f8affe9d651f6fc0579e1",
+    "archive_size": 323,
+    "archive_uid": "cc5dac2eaa6858049f7171ff9c92f0b4",
+    "archive_uploaded_at": "2026-12-22T15:15:58Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/cc5dac2eaa6858049f7171ff9c92f0b4.md",
     "captured_at": "2026-12-22",
     "captured_time": "2026-12-22T10:38:50Z",
     "cves": [
@@ -17530,7 +17716,7 @@
     ],
     "last_checked": "2026-12-22",
     "local": "archive/pocs/sanMuSec/vcenter-80u3m-patch-download.md",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "sanMuSec/vcenter-80u3m-patch-download",
     "size": 323,
     "snapshot_kind": "readme",
@@ -17650,7 +17836,7 @@
     ],
     "last_checked": "2026-12-22",
     "local": "archive/pocs/scv-m/zabbix-template-CVE-2020-1472.md",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "scv-m/zabbix-template-CVE-2020-1472",
     "size": 319,
     "snapshot_kind": "readme",
@@ -19037,6 +19223,12 @@
     "url": "https://github.com/therealgulltop/NemesIIS-check"
   },
   "https://github.com/thiagosmith/CVE-2026-105519": {
+    "archive_key": "p/b70ed4193e5b48688a8b30953fdb8d45.md",
+    "archive_sha256": "2eda61319a461582929e2a9329e2eb6fc5eb5fa5c4f1c19b9c5a5e58041f1631",
+    "archive_size": 4972,
+    "archive_uid": "b70ed4193e5b48688a8b30953fdb8d45",
+    "archive_uploaded_at": "2026-12-22T15:15:58Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/b70ed4193e5b48688a8b30953fdb8d45.md",
     "captured_at": "2026-12-22",
     "captured_time": "2026-12-22T10:38:50Z",
     "cves": [
@@ -19051,6 +19243,12 @@
     "url": "https://github.com/thiagosmith/CVE-2026-105519"
   },
   "https://github.com/thiagosmith/CVE-2026-142748": {
+    "archive_key": "p/a8d68d078f24fe51c2adfed20ee7be75.md",
+    "archive_sha256": "2b4515199eea4c589999f52fbe782755f4cb400761a632a814d0d424099e6f48",
+    "archive_size": 3286,
+    "archive_uid": "a8d68d078f24fe51c2adfed20ee7be75",
+    "archive_uploaded_at": "2026-12-22T15:15:58Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/a8d68d078f24fe51c2adfed20ee7be75.md",
     "captured_at": "2026-12-22",
     "captured_time": "2026-12-22T10:38:50Z",
     "cves": [
@@ -19065,6 +19263,12 @@
     "url": "https://github.com/thiagosmith/CVE-2026-142748"
   },
   "https://github.com/thiagosmith/CVE-2026-145705": {
+    "archive_key": "p/867deed49df47f5ffcc46464d994f077.md",
+    "archive_sha256": "baf9fa476057234b4c00639d8e0f57a3c4aff56a12c3c1ed03280051f24a9aec",
+    "archive_size": 4223,
+    "archive_uid": "867deed49df47f5ffcc46464d994f077",
+    "archive_uploaded_at": "2026-12-22T15:15:58Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/867deed49df47f5ffcc46464d994f077.md",
     "captured_at": "2026-12-22",
     "captured_time": "2026-12-22T10:38:50Z",
     "cves": [
