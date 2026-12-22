@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-22T19:40:53.207521Z
-- Notizie: 1610 · selezionate: 1521 · scartate: 89
+- Snapshot: 2026-12-22T19:50:57.841181Z
+- Notizie: 1612 · selezionate: 1523 · scartate: 89
 - Notizie con PoC: 128 · link PoC archiviati: 4384
 - PoC locali: 1128
 
 ## Giorni
 
-- [2026-12-22](2026-12-22.md) — 146 notizie
+- [2026-12-22](2026-12-22.md) — 148 notizie
 - [2026-12-21](2026-12-21.md) — 121 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
@@ -66,7 +66,7 @@
 
 ## Categorie
 
-- **ai** — 376 notizie
+- **ai** — 378 notizie
 - **altro** — 35 notizie
 - **analisi** — 2 notizie
 - **breach** — 306 notizie
@@ -74,13 +74,13 @@
 - **crypto** — 90 notizie
 - **difesa** — 303 notizie
 - **identita** — 120 notizie
-- **malware** — 563 notizie
+- **malware** — 564 notizie
 - **mobile** — 68 notizie
 - **network** — 151 notizie
 - **ot** — 46 notizie
 - **policy** — 122 notizie
 - **redteam** — 506 notizie
-- **ricerca** — 217 notizie
+- **ricerca** — 218 notizie
 - **supply** — 50 notizie
 - **threatintel** — 5 notizie
 - **vulnerabilita** — 700 notizie
@@ -96,10 +96,10 @@
 - **checkpoint** — 16 notizie
 - **cisa** — 30 notizie
 - **cisanews** — 6 notizie
-- **citizenlab** — 11 notizie
+- **citizenlab** — 12 notizie
 - **cloudflareblog** — 13 notizie
 - **crowdstrike** — 10 notizie
-- **cyberscoop** — 16 notizie
+- **cyberscoop** — 17 notizie
 - **cybersecurity360** — 23 notizie
 - **darkreading** — 56 notizie
 - **exploitdb** — 13 notizie
@@ -409,6 +409,7 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | thecyberexpress | The Faces Behind ShinyHunters: US Charges Two French Hackers Over BreachForums |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | record | Suspected cyberattack disrupts major Russian pharmacy chains |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | hackread | SugarBabies Dating Site Leak Exposes 2.2M Photos, Videos and ID Docs |
+| [2026-12-22](2026-12-22.md) | Selezionata | ricerca | citizenlab | Submissions to Canada’s House of Commons Standing Committee on the Status of Women: Study on the Impacts of AI on Women, Girls, and 2SLGBTQIA+ Individuals |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | securityaffairs | ShinyHunters: US Unmasks Two Suspects Behind Major Data Theft Campaigns |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | cybersecurity360 | Prompt Injection: l’allegato che dà ordini al tuo agente AI |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | thn | OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access |
@@ -525,6 +526,7 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | fulldisclosure | APPLE-SA-12-21-2026-10 watchOS 27.3.1 |
 | [2026-12-22](2026-12-22.md) | Selezionata | mobile | fulldisclosure | APPLE-SA-12-21-2026-1 iOS 27.3.1 and iPadOS 27.3.1 |
 | [2026-12-22](2026-12-22.md) | Selezionata | policy | record | AI agents used in hacking campaign targeting US, European defense industries |
+| [2026-12-22](2026-12-22.md) | Selezionata | malware | cyberscoop | AI agents are accelerating cyberattacks against states. Can they keep up? |
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | securityaffairs | AI Agents Target Over 130 Defense and Aerospace Organizations in Hacking Campaign |
 | [2026-12-22](2026-12-22.md) | Selezionata | ricerca | sonatype | 2026: A Year of Progress, and a Lot of Waste Still to Find |
 | [2026-12-22](2026-12-22.md) | Selezionata | ricerca | sansisc | 1.1.1.1 Leaves Belgium: What About Your IoT Devices?, (Tue, Dec 22nd) |
