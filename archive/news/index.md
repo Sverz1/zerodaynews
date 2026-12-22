@@ -1,20 +1,20 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-22T20:31:15.381169Z
+- Snapshot: 2026-12-22T20:40:51.082099Z
 - Notizie: 1616 · selezionate: 1527 · scartate: 89
-- Notizie con PoC: 128 · link PoC archiviati: 4384
+- Notizie con PoC: 127 · link PoC archiviati: 4377
 - PoC locali: 1128
 
 ## Giorni
 
-- [2026-12-22](2026-12-22.md) — 151 notizie
+- [2026-12-22](2026-12-22.md) — 152 notizie
 - [2026-12-21](2026-12-21.md) — 122 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
 - [2026-12-18](2026-12-18.md) — 125 notizie
 - [2026-12-17](2026-12-17.md) — 132 notizie
 - [2026-12-16](2026-12-16.md) — 109 notizie
-- [2026-12-15](2026-12-15.md) — 82 notizie
+- [2026-12-15](2026-12-15.md) — 81 notizie
 - [2026-12-14](2026-12-14.md) — 60 notizie
 - [2026-12-13](2026-12-13.md) — 1 notizie
 - [2026-12-12](2026-12-12.md) — 5 notizie
@@ -72,7 +72,7 @@
 - **breach** — 307 notizie
 - **cloud** — 164 notizie
 - **crypto** — 91 notizie
-- **difesa** — 304 notizie
+- **difesa** — 303 notizie
 - **identita** — 120 notizie
 - **malware** — 565 notizie
 - **mobile** — 68 notizie
@@ -84,7 +84,7 @@
 - **supply** — 50 notizie
 - **threatintel** — 5 notizie
 - **vulnerabilita** — 701 notizie
-- **webapp** — 232 notizie
+- **webapp** — 233 notizie
 
 ## Fonti
 
@@ -216,7 +216,7 @@
 - **CVE-2026-123633** — 2 notizie
 - **CVE-2026-123793** — 1 notizie
 - **CVE-2026-123890** — 1 notizie
-- **CVE-2026-123903** — 4 notizie
+- **CVE-2026-123903** — 3 notizie
 - **CVE-2026-125131** — 1 notizie
 - **CVE-2026-125160** — 1 notizie
 - **CVE-2026-125413** — 1 notizie
@@ -271,19 +271,19 @@
 - **CVE-2026-136858** — 1 notizie
 - **CVE-2026-137843** — 1 notizie
 - **CVE-2026-137897** — 1 notizie
-- **CVE-2026-138442** — 2 notizie
+- **CVE-2026-138442** — 3 notizie
 - **CVE-2026-139934** — 2 notizie
 - **CVE-2026-140097** — 2 notizie
 - **CVE-2026-140125** — 1 notizie
 - **CVE-2026-140328** — 1 notizie
 - **CVE-2026-141110** — 1 notizie
 - **CVE-2026-141361** — 1 notizie
-- **CVE-2026-142119** — 2 notizie
+- **CVE-2026-142119** — 1 notizie
 - **CVE-2026-142383** — 3 notizie
 - **CVE-2026-142748** — 18 notizie
 - **CVE-2026-144285** — 1 notizie
 - **CVE-2026-144435** — 1 notizie
-- **CVE-2026-145459** — 3 notizie
+- **CVE-2026-145459** — 4 notizie
 - **CVE-2026-145693** — 2 notizie
 - **CVE-2026-145705** — 6 notizie
 - **CVE-2026-145717** — 1 notizie
@@ -495,6 +495,7 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | osssec | CVE request for denial of service in intarweb (HTTP library for CHICKEN) |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | kev | CISA KEV: ServiceNow ServiceNow AI Platform - CVE-2026-138442 |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | kev | CISA KEV: Apple iOS and iPadOS - CVE-2026-145459 |
+| [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | cisa | CISA Adds Two Known Exploited Vulnerabilities to Catalog |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | record | British tax agency rejects hack ‘cover-up’ claims after 8.5 million people’s data stolen |
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | helpnet | Brava Voyage brings real-world SecOps to the CTF arena |
 | [2026-12-22](2026-12-22.md) | Selezionata | policy | cyberscoop | Beijing is recruiting the engineers behind American AI |
@@ -1128,7 +1129,6 @@
 | [2026-12-15](2026-12-15.md) | Selezionata | identita | theregister | Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets |
 | [2026-12-15](2026-12-15.md) | Selezionata | vulnerabilita | kev | CISA KEV: ONLYOFFICE Workspace - CVE-2026-142119 |
 | [2026-12-15](2026-12-15.md) | Selezionata | vulnerabilita | kev | CISA KEV: Broadcom VMware vCenter Server - CVE-2026-123903 |
-| [2026-12-15](2026-12-15.md) | Selezionata | vulnerabilita | cisa | CISA Adds Two Known Exploited Vulnerabilities to Catalog |
 | [2026-12-15](2026-12-15.md) | Scartata | policy | wired | Border Patrol Agent Charged With Murder in Alex Pretti’s Killing |
 | [2026-12-15](2026-12-15.md) | Selezionata | malware | unit42 | Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2 |
 | [2026-12-15](2026-12-15.md) | Selezionata | malware | thn | Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs |
