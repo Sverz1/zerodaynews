@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-22T22:30:42.530479Z
-- Notizie: 1622 · selezionate: 1532 · scartate: 90
+- Snapshot: 2026-12-22T22:41:06.071079Z
+- Notizie: 1624 · selezionate: 1533 · scartate: 91
 - Notizie con PoC: 127 · link PoC archiviati: 4377
 - PoC locali: 1128
 
 ## Giorni
 
-- [2026-12-22](2026-12-22.md) — 157 notizie
+- [2026-12-22](2026-12-22.md) — 159 notizie
 - [2026-12-21](2026-12-21.md) — 123 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
@@ -66,22 +66,22 @@
 
 ## Categorie
 
-- **ai** — 381 notizie
-- **altro** — 38 notizie
+- **ai** — 382 notizie
+- **altro** — 39 notizie
 - **analisi** — 2 notizie
-- **breach** — 310 notizie
+- **breach** — 311 notizie
 - **cloud** — 166 notizie
 - **crypto** — 91 notizie
 - **difesa** — 304 notizie
 - **identita** — 121 notizie
-- **malware** — 569 notizie
+- **malware** — 570 notizie
 - **mobile** — 68 notizie
 - **network** — 151 notizie
 - **ot** — 46 notizie
 - **policy** — 123 notizie
 - **redteam** — 506 notizie
 - **ricerca** — 221 notizie
-- **supply** — 50 notizie
+- **supply** — 51 notizie
 - **threatintel** — 5 notizie
 - **vulnerabilita** — 702 notizie
 - **webapp** — 235 notizie
@@ -101,11 +101,11 @@
 - **crowdstrike** — 10 notizie
 - **cyberscoop** — 17 notizie
 - **cybersecurity360** — 23 notizie
-- **darkreading** — 58 notizie
+- **darkreading** — 59 notizie
 - **exploitdb** — 13 notizie
 - **fulldisclosure** — 27 notizie
 - **githubsecurity** — 4 notizie
-- **hackernews** — 29 notizie
+- **hackernews** — 30 notizie
 - **hackread** — 24 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 36 notizie
@@ -518,9 +518,11 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | mobile | thn | Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks |
 | [2026-12-22](2026-12-22.md) | Selezionata | mobile | securityaffairs | Apple Fixes Exploited iPhone Zero-Day and Serious TLS Security Flaw |
 | [2026-12-22](2026-12-22.md) | Selezionata | cloud | osssec | Apache Syncope 4.2.0 / 4.1.5: 24 CVEs fixed (combined announcement) |
+| [2026-12-22](2026-12-22.md) | Scartata | altro | hackernews | Anthropic's Crypto-Notes |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | helpnet | Anthropic puts limits on Claude Opus 5.6’s hacking skills |
 | [2026-12-22](2026-12-22.md) | Selezionata | altro | hackernews | Anthropic is speedrunning the "trust" problem |
 | [2026-12-22](2026-12-22.md) | Selezionata | altro | thn | Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities |
+| [2026-12-22](2026-12-22.md) | Selezionata | breach | darkreading | Alleged ShinyHunters Members, BreachForums Founders Indicted |
 | [2026-12-22](2026-12-22.md) | Scartata | identita | helpnet | Airia expands AI control plane with agent identity and delegation controls |
 | [2026-12-22](2026-12-22.md) | Scartata | ricerca | helpnet | Abstract introduces real-time detection and response for AI-driven threats |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | fulldisclosure | APPLE-SA-12-21-2026-9 tvOS 27.3.1 |

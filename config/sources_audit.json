@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T22:34:29Z",
+  "generatedAt": "2026-12-22T22:43:45Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 31.0,
@@ -97,7 +97,7 @@
       "weight": 78
     },
     "certagid": {
-      "avg_score": 34.4,
+      "avg_score": 34.3,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -268,15 +268,15 @@
       "weight": 78
     },
     "darkreading": {
-      "avg_score": 33.6,
+      "avg_score": 33.7,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
       "discarded": 3,
       "hot": 1,
-      "items": 58,
-      "kept": 55,
-      "kept_ratio": 0.948,
+      "items": 59,
+      "kept": 56,
+      "kept_ratio": 0.949,
       "kind": "specialist_press",
       "name": "Dark Reading",
       "poc_items": 1,
@@ -363,15 +363,15 @@
       "weight": 90
     },
     "hackernews": {
-      "avg_score": 16.0,
+      "avg_score": 15.4,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
-      "discarded": 14,
+      "discarded": 15,
       "hot": 0,
-      "items": 29,
+      "items": 30,
       "kept": 15,
-      "kept_ratio": 0.517,
+      "kept_ratio": 0.5,
       "kind": "aggregator",
       "name": "Hacker News",
       "poc_items": 0,
@@ -857,7 +857,7 @@
       "weight": 72
     },
     "securityaffairs": {
-      "avg_score": 45.8,
+      "avg_score": 45.7,
       "breaking": 2,
       "commercial_interest": false,
       "cve_items": 7,
