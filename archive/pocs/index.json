@@ -36,7 +36,7 @@
     "last_checked": "2026-12-22",
     "local": "archive/pocs/0x0Luk/0xMiddleware.md",
     "origin": "PoC-in-GitHub",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "0x0Luk/0xMiddleware",
     "size": 287,
     "snapshot_kind": "readme",
@@ -207,7 +207,7 @@
     "last_checked": "2026-12-22",
     "local": "archive/pocs/0xSpuddy/cve-2026-98432-check.md",
     "origin": "PoC-in-GitHub",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "0xSpuddy/cve-2026-98432-check",
     "size": 307,
     "snapshot_kind": "readme",
@@ -23599,7 +23599,7 @@
     "archive_uploaded_at": "2026-12-22T15:48:21Z",
     "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/5b77baef0f0e42019c8b43ed85f8a0b9.md",
     "captured_at": "2026-12-22",
-    "captured_time": "2026-12-22T16:12:51Z",
+    "captured_time": "2026-12-22T16:22:47Z",
     "cves": [
       "CVE-2020-1472"
     ],
