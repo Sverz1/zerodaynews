@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-22T13:31:13.832955Z
-- Notizie: 1543 · selezionate: 1461 · scartate: 82
+- Snapshot: 2026-12-22T13:40:52.142265Z
+- Notizie: 1546 · selezionate: 1461 · scartate: 85
 - Notizie con PoC: 116 · link PoC archiviati: 4035
 - PoC locali: 1022
 
 ## Giorni
 
-- [2026-12-22](2026-12-22.md) — 83 notizie
+- [2026-12-22](2026-12-22.md) — 86 notizie
 - [2026-12-21](2026-12-21.md) — 120 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
@@ -66,14 +66,14 @@
 
 ## Categorie
 
-- **ai** — 361 notizie
-- **altro** — 33 notizie
+- **ai** — 363 notizie
+- **altro** — 34 notizie
 - **analisi** — 2 notizie
-- **breach** — 290 notizie
+- **breach** — 291 notizie
 - **cloud** — 155 notizie
 - **crypto** — 89 notizie
 - **difesa** — 292 notizie
-- **identita** — 111 notizie
+- **identita** — 112 notizie
 - **malware** — 542 notizie
 - **mobile** — 67 notizie
 - **network** — 146 notizie
@@ -105,17 +105,17 @@
 - **exploitdb** — 13 notizie
 - **fulldisclosure** — 27 notizie
 - **githubsecurity** — 3 notizie
-- **hackernews** — 23 notizie
+- **hackernews** — 24 notizie
 - **hackread** — 23 notizie
 - **hackthebox** — 10 notizie
-- **helpnet** — 32 notizie
+- **helpnet** — 33 notizie
 - **helpnet_mobile** — 5 notizie
 - **infosecuritymag** — 249 notizie
 - **intruder** — 5 notizie
 - **jfrog** — 10 notizie
 - **kev** — 75 notizie
 - **krebsonsecurity** — 11 notizie
-- **malwarebytes** — 24 notizie
+- **malwarebytes** — 25 notizie
 - **metasploit** — 8 notizie
 - **metasploit_blog** — 4 notizie
 - **microsoft_security** — 14 notizie
@@ -368,6 +368,7 @@
 | --- | --- | --- | --- | --- |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | snyk | pymilvus 3.0.6: How a Hijacked sre-ci-robot Account Shipped a Credential Stealer Through Trusted Publishing |
 | [2026-12-22](2026-12-22.md) | Selezionata | cloud | helpnet | Your AI agent installed a package, but who checked what came with it? |
+| [2026-12-22](2026-12-22.md) | Selezionata | breach | malwarebytes | Yazio breach exposes deeply personal data of millions of users |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | infosecuritymag | Windows Updates Left Unpatched Weeks After Release |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | bleeping_gnews | US charges ShinyHunters members of operating BreachForums hacker forum |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | securityweek_gnews | US Charges Two Suspected ShinyHunters Hackers Held in France |
@@ -390,7 +391,7 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | theregister | Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack |
 | [2026-12-22](2026-12-22.md) | Selezionata | cloud | securityweek_gnews | Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | infosecuritymag | ICO Reprimands HMRC for Six-Year-Old Unpatched Flaw |
-| [2026-12-22](2026-12-22.md) | Selezionata | altro | hackernews | I'm canceling my Anthropic Max subscription |
+| [2026-12-22](2026-12-22.md) | Scartata | altro | hackernews | I'm canceling my Anthropic Max subscription |
 | [2026-12-22](2026-12-22.md) | Scartata | mobile | malwarebytes | How we learned to ship Android updates every two weeks |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | securelist | How I taught a fly to detect vishing emails |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | fulldisclosure | Hardcoded Azure Functions API Key in Built Brands (puffrelay.built.com) - 709 Employee Records, 5, 567 Vendor Records |
@@ -427,6 +428,7 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | policy | cyberscoop | Beijing is recruiting the engineers behind American AI |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | thecyberexpress | Before You Log Off for Christmas, Australia’s Cyber Agency Has a Checklist |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | qualys | Australia’s Cyber Incidents: Lessons in Exposure Management and Risk Reduction |
+| [2026-12-22](2026-12-22.md) | Scartata | altro | hackernews | Astra Refuses to Write Code |
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | helpnet | Approving AI requests all day? The fix is fewer approvals, not more attention |
 | [2026-12-22](2026-12-22.md) | Selezionata | mobile | theregister | Apple wraps up another iPhone zero-day just in time for Christmas |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | bleeping_mobile | Apple patches MobileBackup zero-day flaw exploited in attacks |
@@ -435,6 +437,7 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | mobile | securityaffairs | Apple Fixes Exploited iPhone Zero-Day and Serious TLS Security Flaw |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | helpnet | Anthropic puts limits on Claude Opus 5.6’s hacking skills |
 | [2026-12-22](2026-12-22.md) | Selezionata | altro | thn | Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities |
+| [2026-12-22](2026-12-22.md) | Scartata | identita | helpnet | Airia expands AI control plane with agent identity and delegation controls |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | fulldisclosure | APPLE-SA-12-21-2026-9 tvOS 27.3.1 |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | fulldisclosure | APPLE-SA-12-21-2026-8 macOS Sonoma 14.8.10 |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | fulldisclosure | APPLE-SA-12-21-2026-7 macOS Sequoia 15.8.5 |
