@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-22T17:20:56.670099Z
-- Notizie: 1583 · selezionate: 1495 · scartate: 88
+- Snapshot: 2026-12-22T17:31:19.217295Z
+- Notizie: 1584 · selezionate: 1496 · scartate: 88
 - Notizie con PoC: 128 · link PoC archiviati: 4384
 - PoC locali: 1128
 
 ## Giorni
 
-- [2026-12-22](2026-12-22.md) — 121 notizie
+- [2026-12-22](2026-12-22.md) — 122 notizie
 - [2026-12-21](2026-12-21.md) — 120 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
@@ -70,7 +70,7 @@
 - **altro** — 34 notizie
 - **analisi** — 2 notizie
 - **breach** — 300 notizie
-- **cloud** — 161 notizie
+- **cloud** — 162 notizie
 - **crypto** — 89 notizie
 - **difesa** — 301 notizie
 - **identita** — 115 notizie
@@ -79,11 +79,11 @@
 - **network** — 147 notizie
 - **ot** — 46 notizie
 - **policy** — 119 notizie
-- **redteam** — 494 notizie
+- **redteam** — 495 notizie
 - **ricerca** — 216 notizie
 - **supply** — 49 notizie
 - **threatintel** — 5 notizie
-- **vulnerabilita** — 683 notizie
+- **vulnerabilita** — 684 notizie
 - **webapp** — 223 notizie
 
 ## Fonti
@@ -120,7 +120,7 @@
 - **metasploit_blog** — 4 notizie
 - **microsoft_security** — 14 notizie
 - **offsec** — 16 notizie
-- **osssec** — 36 notizie
+- **osssec** — 37 notizie
 - **portswiggerresearch** — 11 notizie
 - **projectdiscovery** — 1 notizie
 - **projectzero** — 5 notizie
@@ -341,6 +341,7 @@
 - **CVE-2026-64979** — 1 notizie
 - **CVE-2026-65320** — 1 notizie
 - **CVE-2026-65321** — 1 notizie
+- **CVE-2026-68766** — 1 notizie
 - **CVE-2026-73571** — 1 notizie
 - **CVE-2026-76466** — 2 notizie
 - **CVE-2026-81572** — 1 notizie
@@ -371,6 +372,7 @@
 | Data | Stato | Categoria | Fonte | Titolo |
 | --- | --- | --- | --- | --- |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | snyk | pymilvus 3.0.6: How a Hijacked sre-ci-robot Account Shipped a Credential Stealer Through Trusted Publishing |
+| [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | osssec | hashcat 8.0.0: --restore quoting bypass in fish/PowerShell (incomplete CVE-2026-68766 fix), --debug-mode stack leak |
 | [2026-12-22](2026-12-22.md) | Selezionata | cloud | helpnet | Your AI agent installed a package, but who checked what came with it? |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | malwarebytes | Yazio breach exposes deeply personal data of millions of users |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | portswiggerresearch | XSS golfing with AI |
