@@ -1,6 +1,7 @@
 """Verifiche offline del formato usato dall'interfaccia e dal workflow."""
 import datetime
 import json
+import tempfile
 import unittest
 from unittest.mock import patch
 
@@ -107,6 +108,7 @@ class LinkTests(unittest.TestCase):
             codes[1]: [{"url": "https://github.com/acme/two", "name": "acme/two", "stars": 5}],
         }
         with patch.object(build, "fetch_poc_map", return_value=repos), \
+             patch.object(build, "fetch_extra_poc_map", return_value={}), \
              patch.object(build, "check_links", side_effect=lambda urls: urls), \
              patch.object(build, "load_poc_archive", return_value={}):
             build.verify_items(items, cves, False)
@@ -114,17 +116,87 @@ class LinkTests(unittest.TestCase):
                          [("acme/two", codes[1]), ("acme/one", codes[0])])
         self.assertEqual(items[0]["poc"]["count"], 2)
 
+    def test_extra_poc_sources_and_origin_labels(self):
+        cve = "CVE-2000-0001"
+        items = [{"url": "https://example.org/news", "cve": [cve], "refs": [], "fixes": [], "source": "helpnet"}]
+        cves = {cve: {"url": build.NVD + cve}}
+        github_repo = {"url": "https://github.com/acme/poc", "name": "acme/poc", "stars": 9,
+                       "origin": "PoC-in-GitHub"}
+        extra = {cve: [
+            {"url": "https://gitlab.com/acme/poc", "name": "acme/poc", "stars": 4, "origin": "GitLab"},
+            {"url": "https://www.exploit-db.com/exploits/12345", "name": "EDB-12345", "stars": 0, "origin": "Exploit-DB"},
+            {"url": "https://example.org/nvd-exploit", "name": "example.org/nvd-exploit", "stars": 0, "origin": "NVD"},
+            {"url": "https://github.com/acme/poc", "name": "acme/poc", "stars": 9, "origin": "NVD"},
+        ]}
+        with patch.object(build, "fetch_poc_map", return_value={cve: [github_repo]}), \
+             patch.object(build, "fetch_extra_poc_map", return_value=extra), \
+             patch.object(build, "check_links", side_effect=lambda urls: urls), \
+             patch.object(build, "load_poc_archive", return_value={}):
+            build.verify_items(items, cves, False)
+        pocs = items[0]["pocs"]
+        self.assertEqual(len(pocs), 4)
+        by_url = {p["url"]: p for p in pocs}
+        self.assertEqual(by_url["https://github.com/acme/poc"]["origin"], "PoC-in-GitHub")
+        self.assertEqual(by_url["https://gitlab.com/acme/poc"]["origin"], "GitLab")
+        self.assertEqual(by_url["https://www.exploit-db.com/exploits/12345"]["origin"], "Exploit-DB")
+        self.assertEqual(by_url["https://example.org/nvd-exploit"]["origin"], "NVD")
+        self.assertEqual(items[0]["poc"]["count"], 4)
+        self.assertIn("origin", items[0]["poc"])
+
+    def test_extra_source_cache_and_origins(self):
+        cve = "CVE-2099-0001"
+        sources = {
+            "nvd": [{"url": "https://example.org/nvd-poc", "name": "example.org/nvd-poc", "stars": 0}],
+            "exploitdb": [{"url": "https://www.exploit-db.com/exploits/99999", "name": "EDB-99999", "stars": 0}],
+            "gitlab": [{"url": "https://gitlab.com/acme/poc", "name": "acme/poc", "stars": 2}],
+            "github_search": [{"url": "https://github.com/acme/search-poc", "name": "acme/search-poc", "stars": 5}],
+        }
+        with tempfile.TemporaryDirectory() as tmp:
+            path = tmp + "/exploit_sources.json"
+            with patch.object(build, "EXTRA_SOURCES_FILE", path), \
+                 patch.object(build, "fetch_nvd_exploits", return_value=sources["nvd"]) as nvd, \
+                 patch.object(build, "fetch_exploitdb", return_value=sources["exploitdb"]) as edb, \
+                 patch.object(build, "fetch_gitlab_projects", return_value=sources["gitlab"]) as gl, \
+                 patch.object(build, "fetch_github_search", return_value=sources["github_search"]) as gh, \
+                 patch.object(build, "_github_token", return_value="token"):
+                result = build.fetch_extra_poc_map([cve])
+                self.assertEqual({row["origin"] for row in result[cve]},
+                                 {"NVD", "Exploit-DB", "GitLab", "GitHub Search"})
+                self.assertEqual(len(json.load(open(path))["cves"][cve].keys()), 4)
+                # A fresh cache means no second network call.
+                again = build.fetch_extra_poc_map([cve])
+                self.assertEqual(len(again[cve]), 4)
+                self.assertEqual(nvd.call_count, 1)
+                self.assertEqual(edb.call_count, 1)
+                self.assertEqual(gl.call_count, 1)
+                self.assertEqual(gh.call_count, 1)
+
     def test_unavailable_link(self):
         cve = "CVE-2000-0001"
         url = "https://example.org/news"
         items = [{"url": url, "cve": [cve], "refs": [], "fixes": []}]
         cves = {cve: {"url": build.NVD + cve}}
         with patch.object(build, "fetch_poc_map", return_value={cve: [{"url": url + "/gone"}]}), \
+             patch.object(build, "fetch_extra_poc_map", return_value={}), \
              patch.object(build, "check_links", return_value={url}):
             build.verify_items(items, cves, False)
         self.assertNotIn("url", cves[cve])
         self.assertEqual(items[0]["poc"], {"available": False})
 
+
+class ExtraSourceArchiveTests(unittest.TestCase):
+    def test_extra_source_urls(self):
+        import archive_pocs as archive
+        self.assertEqual(archive.gitlab_path("https://gitlab.com/acme/team/poc"), "acme/team/poc")
+        self.assertEqual(archive.exploitdb_id("https://www.exploit-db.com/exploits/50590"), "50590")
+        self.assertIsNone(archive.exploitdb_id("https://www.exploit-db.com/exploits/not-a-number"))
+        self.assertTrue(archive.default_local_rel("https://gitlab.com/acme/poc").startswith("archive/pocs/gitlab/"))
+        self.assertEqual(archive.default_local_rel("https://www.exploit-db.com/exploits/50590"),
+                         "archive/pocs/exploitdb/EDB-50590.md")
+        self.assertTrue(archive.default_local_rel("https://example.org/exploit/1").startswith("archive/pocs/refs/"))
+        self.assertTrue(archive.poc_url_valid("https://www.exploit-db.com/exploits/50590"))
+        self.assertFalse(archive.poc_url_valid("http://example.org/poc"))
+        self.assertFalse(archive.poc_url_valid("https://user:pass@example.org/poc"))
 
 class StoryTests(unittest.TestCase):
     def test_auto_story_clustering(self):
@@ -176,7 +248,8 @@ class EditorialCoverageTests(unittest.TestCase):
              patch.object(build, "read_snapshot", return_value={"items": archive}), \
              patch.object(build, "fetch_cve_severity", return_value={}), \
              patch.object(build, "check_links", side_effect=lambda urls: urls), \
-             patch.object(build, "fetch_poc_map", return_value={}) as poc_lookup:
+             patch.object(build, "fetch_poc_map", return_value={}) as poc_lookup, \
+             patch.object(build, "fetch_extra_poc_map", return_value={}):
             data = build.build()
         self.assertEqual([call.args[0] for call in get.call_args_list], [build.KEV_URL, build.KEV_MIRROR_URL])
         kev = [it for it in data["items"] if it["source"] == "kev"]

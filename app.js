@@ -1312,7 +1312,8 @@
             ? archiveDownload(target.href,linkHtml,'poc-link',label(title,title))
             : downloadExternal(target.href,linkHtml,'poc-link',label(title,title)))
         : external(target.href,linkHtml,'poc-link',label(title,title));
-      const stars=r.stars!=null?`<small class="ref-stars">★ ${Number(r.stars)}</small>`:'';
+      const stars=r.stars!=null&&Number(r.stars)>0?`<small class="ref-stars">★ ${Number(r.stars)}</small>`:'';
+      const origin=r.origin?`<span class="poc-origin" title="${esc(text('Fonte','Source')+': '+r.origin)}">${esc(r.origin)}</span>`:'';
       const copyUrl=target.archive||target.local;
       const downloadText=esc(captured||text('data sconosciuta','unknown date'));
       const sourceLabel=target.archive
@@ -1326,7 +1327,7 @@
         : `<span class="ref-missing">${esc(text('Non archiviata','Not archived'))}</span>`;
       const codes=(Array.isArray(r.cves)&&r.cves.length?r.cves:[r.cve]).filter(Boolean);
       return `<tr><td><span class="cve-code">${esc(unique(codes).join(', '))}</span></td>
-        <td><div class="ref-repo">${primary}${stars}</div></td>
+        <td><div class="ref-repo">${primary}${stars}${origin}</div></td>
         <td>${local}</td></tr>`;
     }).join('');
     const caption=text('PoC pubbliche','Public PoCs')+' · '+repositories(repos.length);

@@ -6,7 +6,7 @@ Uso:
     python3 scripts/build_data.py --cache /tmp       # usa i feed già scaricati in /tmp/feed_*.xml
 """
 from __future__ import annotations
-import argparse, datetime, email.utils, glob, gzip, hashlib, html, json, os, re, sys, time
+import argparse, datetime, email.utils, glob, gzip, hashlib, html, json, os, re, sys, threading, time
 import http.client, ipaddress, socket, urllib.error, urllib.request, urllib.parse
 from collections import Counter
 import xml.etree.ElementTree as ET
@@ -843,6 +843,26 @@ def enrich_severity(items):
 # --- PoC pubbliche (PoC-in-GitHub) -----------------------------------------
 
 POC_API = "https://poc-in-github.motikan2010.net/api/v1/?cve_id="
+NVD_API = "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId="
+EXPLOITDB_SEARCH = "https://www.exploit-db.com/search?cve="
+GITLAB_SEARCH = "https://gitlab.com/api/v4/projects?search="
+GITHUB_SEARCH = "https://api.github.com/search/repositories?q="
+EXTRA_SOURCES_FILE = os.path.join(ROOT, "archive", "pocs", "exploit_sources.json")
+EXTRA_SOURCES_TTL = 7 * 24 * 3600
+EXTRA_SOURCES = ("nvd", "exploitdb", "gitlab", "github_search")
+EXTRA_LABELS = {
+    "poc-in-github": "PoC-in-GitHub",
+    "github_search": "GitHub Search",
+    "gitlab": "GitLab",
+    "exploitdb": "Exploit-DB",
+    "nvd": "NVD",
+}
+EXTRA_ORIGIN_RANK = {"PoC-in-GitHub": 0, "GitHub Search": 1, "GitLab": 2, "Exploit-DB": 3, "NVD": 4}
+_NVD_LOCK = threading.Lock()
+_NVD_LAST = [0.0]
+_GH_LOCK = threading.Lock()
+_GH_LAST = [0.0]
+_NO_TOKEN_LOGGED = [False]
 
 def fetch_poc_map(cves):
     """Restituisce {cve: [repo, ...]} interrogando PoC-in-GitHub; tollera i fallimenti."""
@@ -864,6 +884,7 @@ def fetch_poc_map(cves):
                         "url": url,
                         "name": p.get("full_name") or p.get("name") or url.rsplit("/", 1)[-1],
                         "stars": int(p.get("stargazers_count") or 0),
+                        "origin": EXTRA_LABELS["poc-in-github"],
                     })
                 return cve, cleaned
             except Exception:
@@ -874,6 +895,303 @@ def fetch_poc_map(cves):
         for cve, pocs in ex.map(one, cves):
             if pocs is not None:
                 result[cve] = pocs
+    return result
+
+def _http_json(url, headers=None, timeout=15, retries=1):
+    req_headers = {
+        "User-Agent": UA,
+        "Accept": "application/json, text/plain, */*",
+        "Accept-Encoding": "gzip",
+    }
+    req_headers.update(headers or {})
+    for attempt in range(retries + 1):
+        try:
+            req = urllib.request.Request(url, headers=req_headers)
+            with urllib.request.urlopen(req, timeout=timeout) as response:
+                raw = response.read()
+                if raw[:2] == b"\x1f\x8b":
+                    raw = gzip.decompress(raw)
+            return json.loads(raw)
+        except Exception:
+            if attempt < retries:
+                time.sleep(1.2 * (attempt + 1))
+    return None
+
+def _poc_repo_name(url, fallback=""):
+    try:
+        parts = urllib.parse.urlsplit(url)
+        host = (parts.hostname or "").lower()
+        segs = [p for p in parts.path.split("/") if p]
+        if host == "github.com" and len(segs) >= 2:
+            return f"{segs[0]}/{segs[1].removesuffix('.git')}"
+        if host == "gitlab.com" and segs:
+            clean = []
+            for seg in segs:
+                if seg == "-":
+                    break
+                clean.append(seg)
+            if clean:
+                return "/".join(clean)
+        if host in ("exploit-db.com", "www.exploit-db.com") and len(segs) >= 2 and segs[0] == "exploits":
+            return f"EDB-{segs[1]}"
+        if fallback:
+            return fallback
+        path = parts.path.rstrip("/")
+        return (host + path)[:120] or url[:120]
+    except Exception:
+        return (fallback or url)[:120]
+
+def load_extra_sources():
+    try:
+        with open(EXTRA_SOURCES_FILE, encoding="utf-8") as f:
+            data = json.load(f)
+        if isinstance(data, dict) and isinstance(data.get("cves"), dict):
+            return data
+    except (OSError, ValueError):
+        pass
+    return {"version": 1, "updated_at": "", "cves": {}}
+
+def save_extra_sources(cache):
+    os.makedirs(os.path.dirname(EXTRA_SOURCES_FILE), exist_ok=True)
+    cache["version"] = 1
+    cache["updated_at"] = datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
+    tmp = EXTRA_SOURCES_FILE + f".{os.getpid()}.tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(cache, f, ensure_ascii=False, indent=2, sort_keys=True)
+        f.write("\n")
+    os.replace(tmp, EXTRA_SOURCES_FILE)
+
+def _wait_rate(lock, last, interval):
+    with lock:
+        wait = last[0] + interval - time.time()
+        if wait > 0:
+            time.sleep(wait)
+        last[0] = time.time()
+
+def fetch_nvd_exploits(cve):
+    interval = 0.7 if os.environ.get("NVD_API_KEY") else 6.1
+    _wait_rate(_NVD_LOCK, _NVD_LAST, interval)
+    headers = {}
+    if os.environ.get("NVD_API_KEY"):
+        headers["apiKey"] = os.environ["NVD_API_KEY"]
+    data = _http_json(NVD_API + urllib.parse.quote(cve), headers=headers, timeout=20, retries=1)
+    if not isinstance(data, dict):
+        return None
+    vulns = data.get("vulnerabilities") or []
+    if not vulns:
+        return []
+    seen = set()
+    out = []
+    for ref in (vulns[0].get("cve") or {}).get("references") or []:
+        if not isinstance(ref, dict):
+            continue
+        tags = {str(tag).lower() for tag in (ref.get("tags") or [])}
+        if "exploit" not in tags:
+            continue
+        url = str(ref.get("url") or "").strip()
+        if not url.startswith("https://") or url in seen:
+            continue
+        seen.add(url)
+        out.append({"url": url, "name": _poc_repo_name(url), "stars": 0, "title": "NVD exploit reference"})
+    return out
+
+def fetch_exploitdb(cve):
+    body = cve.split("-", 1)[1] if "-" in cve else cve
+    headers = {
+        "X-Requested-With": "XMLHttpRequest",
+        "Referer": "https://www.exploit-db.com/",
+    }
+    data = _http_json(EXPLOITDB_SEARCH + urllib.parse.quote(body), headers=headers, timeout=15, retries=1)
+    if not isinstance(data, dict):
+        return None
+    out = []
+    seen = set()
+    for rec in data.get("data") or []:
+        if not isinstance(rec, dict):
+            continue
+        eid = str(rec.get("id") or "").strip()
+        if not re.fullmatch(r"\d+", eid):
+            continue
+        codes = []
+        for code in rec.get("code") or []:
+            if isinstance(code, dict):
+                codes.append(str(code.get("code") or ""))
+        if body not in codes and not any(body in c for c in codes):
+            continue
+        url = f"https://www.exploit-db.com/exploits/{eid}"
+        if url in seen:
+            continue
+        seen.add(url)
+        desc = rec.get("description")
+        title = ""
+        if isinstance(desc, list) and desc:
+            title = str(desc[-1])
+        elif isinstance(desc, str):
+            title = desc
+        out.append({"url": url, "name": f"EDB-{eid}", "stars": 0, "title": title.strip()})
+    out.sort(key=lambda row: row["name"], reverse=True)
+    return out
+
+def fetch_gitlab_projects(cve):
+    url = (GITLAB_SEARCH + urllib.parse.quote(cve) +
+           "&per_page=20&order_by=last_activity_at&sort=desc")
+    headers = {}
+    if (os.environ.get("GITLAB_TOKEN") or "").strip():
+        headers["PRIVATE-TOKEN"] = os.environ["GITLAB_TOKEN"].strip()
+    data = _http_json(url, headers=headers, timeout=15, retries=1)
+    if not isinstance(data, list):
+        return None
+    limit = int(os.environ.get("EXPLOIT_SOURCE_MAX_PER_CVE", "6"))
+    out = []
+    seen = set()
+    needle = cve.upper()
+    for proj in data:
+        if not isinstance(proj, dict):
+            continue
+        web_url = str(proj.get("web_url") or "").strip()
+        if not web_url.startswith("https://gitlab.com/") or web_url in seen:
+            continue
+        text = " ".join(str(proj.get(k) or "") for k in ("name", "path_with_namespace", "description")).upper()
+        if needle not in text:
+            continue
+        seen.add(web_url)
+        out.append({
+            "url": web_url,
+            "name": str(proj.get("path_with_namespace") or _poc_repo_name(web_url)),
+            "stars": int(proj.get("star_count") or 0),
+            "title": str(proj.get("description") or "").strip()[:200],
+        })
+    out.sort(key=lambda row: (-row["stars"], row["name"]))
+    return out[:limit]
+
+def _github_token():
+    for key in ("POC_GITHUB_TOKEN", "GITHUB_TOKEN", "GH_TOKEN"):
+        value = (os.environ.get(key) or "").strip()
+        if value:
+            return value
+    return ""
+
+def fetch_github_search(cve, token):
+    if not token:
+        return None
+    _wait_rate(_GH_LOCK, _GH_LAST, 2.1)
+    query = urllib.parse.quote(f'"{cve}" in:name,description')
+    url = f"{GITHUB_SEARCH}{query}&sort=stars&order=desc&per_page=10"
+    headers = {
+        "Authorization": f"Bearer {token}",
+        "Accept": "application/vnd.github+json",
+        "X-GitHub-Api-Version": "2022-11-28",
+    }
+    data = _http_json(url, headers=headers, timeout=15, retries=1)
+    if not isinstance(data, dict):
+        return None
+    limit = int(os.environ.get("EXPLOIT_SOURCE_MAX_PER_CVE", "6"))
+    out = []
+    seen = set()
+    needle = cve.upper()
+    for repo in data.get("items") or []:
+        if not isinstance(repo, dict):
+            continue
+        html_url = str(repo.get("html_url") or "").strip()
+        if not html_url.startswith("https://github.com/") or html_url in seen:
+            continue
+        full_name = str(repo.get("full_name") or _poc_repo_name(html_url))
+        text = " ".join([full_name, str(repo.get("name") or ""), str(repo.get("description") or "")]).upper()
+        if needle not in text:
+            continue
+        seen.add(html_url)
+        out.append({
+            "url": html_url,
+            "name": full_name,
+            "stars": int(repo.get("stargazers_count") or 0),
+            "title": str(repo.get("description") or "").strip()[:200],
+        })
+    out.sort(key=lambda row: (-row["stars"], row["name"]))
+    return out[:limit]
+
+def fetch_extra_poc_map(cves):
+    """Cerca exploit anche su NVD, Exploit-DB, GitLab e ricerca repository GitHub."""
+    clean_cves = sorted({c for c in cves if isinstance(c, str) and re.fullmatch(r"CVE-\d{4}-\d{4,}", c)})
+    if not clean_cves:
+        return {}
+    cache = load_extra_sources()
+    records = cache.setdefault("cves", {})
+    now = time.time()
+    limit = int(os.environ.get("EXPLOIT_SOURCES_REFRESH_LIMIT", "35"))
+    changed = False
+    token = _github_token()
+    fetchers = {
+        "nvd": lambda cve: fetch_nvd_exploits(cve),
+        "exploitdb": lambda cve: fetch_exploitdb(cve),
+        "gitlab": lambda cve: fetch_gitlab_projects(cve),
+        "github_search": lambda cve: fetch_github_search(cve, token),
+    }
+    if not token and not _NO_TOKEN_LOGGED[0]:
+        _NO_TOKEN_LOGGED[0] = True
+        print("  ! GitHub search senza token: imposta POC_GITHUB_TOKEN o GITHUB_TOKEN", file=sys.stderr)
+    for source in EXTRA_SOURCES:
+        pending = []
+        for cve in clean_cves:
+            rec = records.get(cve) or {}
+            state = rec.get(source)
+            if not isinstance(state, dict) or not isinstance(state.get("items"), list):
+                pending.append((0, cve))
+            elif now - float(state.get("fetched_at") or 0) > EXTRA_SOURCES_TTL:
+                pending.append((1, cve))
+        pending.sort()
+        pending = [cve for _, cve in pending[:limit]]
+        if not pending:
+            continue
+        if source == "github_search" and not token:
+            continue
+        if source == "nvd":
+            max_workers = 1
+        elif source == "github_search":
+            max_workers = 1
+        else:
+            max_workers = 4
+        def one(cve):
+            return cve, fetchers[source](cve)
+        with ThreadPoolExecutor(max_workers=max_workers) as ex:
+            for cve, items in ex.map(one, pending):
+                if items is None:
+                    continue
+                rec = records.setdefault(cve, {})
+                rec[source] = {
+                    "fetched_at": now,
+                    "items": items,
+                }
+                changed = True
+    if changed:
+        save_extra_sources(cache)
+    result = {}
+    for cve in clean_cves:
+        rec = records.get(cve) or {}
+        entries = []
+        seen = set()
+        for source in EXTRA_SOURCES:
+            state = rec.get(source)
+            if not isinstance(state, dict):
+                continue
+            label = EXTRA_LABELS[source]
+            for item in state.get("items") or []:
+                if not isinstance(item, dict):
+                    continue
+                url = str(item.get("url") or "").strip().rstrip("/")
+                if not url.startswith("https://") or url in seen:
+                    continue
+                seen.add(url)
+                entry = {
+                    "url": url,
+                    "name": str(item.get("name") or _poc_repo_name(url)),
+                    "stars": int(item.get("stars") or 0),
+                    "origin": label,
+                }
+                if item.get("title"):
+                    entry["title"] = str(item["title"])
+                entries.append(entry)
+        if entries:
+            result[cve] = entries
     return result
 
 def link_key(url):
@@ -907,6 +1225,19 @@ def verify_items(items, cves, skip_poc):
     # Le schede KEV sono avvisi per remediation, non input alla ricerca PoC.
     news_cves = {cve for it in items for cve in it.get("cve", [])}
     repos = {} if skip_poc or not news_cves else fetch_poc_map(sorted(news_cves))
+    extra_repos = {}
+    if not skip_poc and news_cves:
+        try:
+            extra_repos = fetch_extra_poc_map(sorted(news_cves))
+        except Exception as exc:
+            print(f"  ! fonti exploit aggiuntive non aggiornate: {str(exc)[:160]}", file=sys.stderr)
+    for cve, entries in extra_repos.items():
+        bucket = repos.setdefault(cve, [])
+        present = {row.get("url") for row in bucket}
+        for row in entries:
+            if row.get("url") not in present:
+                bucket.append(row)
+                present.add(row.get("url"))
     archive = load_poc_archive()
     archived_by_cve = {}
     for aurl, entry in archive.items():
@@ -918,6 +1249,7 @@ def verify_items(items, cves, skip_poc):
                 "url": aurl,
                 "name": entry.get("repo") or aurl.rstrip("/").rsplit("/", 1)[-1],
                 "stars": int(entry.get("stars") or 0),
+                "origin": entry.get("origin") or "PoC-in-GitHub",
                 "local": local,
                 "captured_at": entry.get("captured_at") or "",
                 "captured_time": entry.get("captured_time") or "",
@@ -950,12 +1282,20 @@ def verify_items(items, cves, skip_poc):
         seen = {link_key(it["url"]), *(link_key(NVD + c) for c in ids)}
         candidates = {}
         def add_candidate(cve, url, repo):
-            if url in candidates:
-                cves, old = candidates[url]
+            origin = repo.get("origin") or "PoC-in-GitHub"
+            repo = dict(repo, origin=origin)
+            key = link_key(url)
+            if key in candidates:
+                cves, old = candidates[key]
                 if cve not in cves:
                     cves.append(cve)
+                origins = list(dict.fromkeys([*(old.get("origins") or [old.get("origin") or "PoC-in-GitHub"]), origin]))
+                old["origins"] = origins
+                old["origin"] = min(origins, key=lambda x: EXTRA_ORIGIN_RANK.get(x, 99))
+                if not old.get("title") and repo.get("title"):
+                    old["title"] = repo["title"]
                 return
-            candidates[url] = ([cve], repo)
+            candidates[key] = ([cve], repo)
         for cve in ids:
             for repo in repos.get(cve, []):
                 if repo["url"] in valid and link_key(repo["url"]) not in seen:
@@ -965,6 +1305,8 @@ def verify_items(items, cves, skip_poc):
                         local = ""
                     add_candidate(cve, repo["url"], {
                         "url": repo["url"], "name": repo["name"], "stars": repo["stars"],
+                        "origin": repo.get("origin") or entry.get("origin") or "PoC-in-GitHub",
+                        "title": repo.get("title") or "",
                         "remote_alive": True,
                         **({"local": local, "captured_at": entry.get("captured_at") or "",
                             "captured_time": entry.get("captured_time") or "",
@@ -979,6 +1321,8 @@ def verify_items(items, cves, skip_poc):
                         continue
                     add_candidate(cve, archived["url"], {
                         "url": archived["url"], "name": archived["name"], "stars": archived["stars"],
+                        "origin": archived.get("origin") or "PoC-in-GitHub",
+                        "title": archived.get("title") or "",
                         "local": archived["local"], "captured_at": archived["captured_at"],
                         "captured_time": archived.get("captured_time") or "",
                         "archive_url": archived.get("archive_url") or "",
@@ -993,7 +1337,12 @@ def verify_items(items, cves, skip_poc):
             first_cves, repo = ordered[0]
             def poc_entry(cs, r):
                 out = {"url": r["url"], "repo": r["name"], "stars": r["stars"], "cve": cs[0],
+                       "origin": r.get("origin") or "PoC-in-GitHub",
                        "remote_alive": bool(r.get("remote_alive", True))}
+                if r.get("title"):
+                    out["title"] = r["title"]
+                if r.get("origins"):
+                    out["origins"] = r["origins"]
                 if len(cs) > 1:
                     out["cves"] = cs
                 if r.get("local"):
@@ -1009,6 +1358,7 @@ def verify_items(items, cves, skip_poc):
             it["pocs"] = [poc_entry(cs, r) for cs, r in ordered]
             it["poc"] = {"available": True, "url": repo["url"], "repo": repo["name"],
                          "stars": repo["stars"], "count": len(ordered), "cve": first_cves[0],
+                         "origin": repo.get("origin") or "PoC-in-GitHub",
                          "remote_alive": bool(repo.get("remote_alive", True))}
             if repo.get("local"):
                 it["poc"]["local"] = repo["local"]

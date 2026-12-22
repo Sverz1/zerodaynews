@@ -2062,6 +2062,7 @@ textarea { min-height:28dvh }
 .poc-link .ic { inline-size:12px; block-size:12px; flex:none; }
 .poc-link:is(:hover,:focus-visible) { color:var(--ink); text-decoration:underline; text-underline-offset:2px; }
 .ref-stars { color:var(--meta); font-size:.72rem; white-space:nowrap; }
+.poc-origin { color:var(--meta); font:500 .62rem/1.3 var(--mono); letter-spacing:.02em; white-space:nowrap; opacity:.9; }
 .poc-local-link { color:var(--low); font-size:.75rem; text-decoration:underline; text-underline-offset:2px; }
 .poc-local-link:hover,.poc-local-link:focus-visible { color:var(--ink); }
 .ref-local,.ref-missing { color:var(--meta); font-size:.75rem; }

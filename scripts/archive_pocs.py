@@ -35,6 +35,8 @@ TODAY = NOW_UTC.date().isoformat()
 CAPTURE_TS = NOW_UTC.isoformat().replace("+00:00", "Z")
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36"
 MAX_ZIP_BYTES = 512 * 1024
+MAX_TEXT_BYTES = 512 * 1024
+ORIGIN_RANK = {"PoC-in-GitHub": 0, "GitHub Search": 1, "GitLab": 2, "Exploit-DB": 3, "NVD": 4}
 
 
 def read_data():
@@ -90,6 +92,70 @@ def local_rel(owner, repo):
     return f"archive/pocs/{safe_owner}/{safe_repo}.zip"
 
 
+def gitlab_path(url):
+    if not isinstance(url, str):
+        return None
+    try:
+        u = urllib.parse.urlsplit(url)
+        if u.scheme != "https" or u.hostname != "gitlab.com" or u.username or u.password:
+            return None
+        parts = [p for p in u.path.split("/") if p]
+        if not parts:
+            return None
+        clean = []
+        for part in parts:
+            if part == "-":
+                break
+            if not re.fullmatch(r"[A-Za-z0-9_.-]+", part):
+                return None
+            clean.append(part)
+        if not clean:
+            return None
+        return "/".join(clean)
+    except Exception:
+        return None
+
+
+def exploitdb_id(url):
+    if not isinstance(url, str):
+        return None
+    try:
+        u = urllib.parse.urlsplit(url)
+        if u.scheme != "https" or u.hostname not in ("exploit-db.com", "www.exploit-db.com") or u.username or u.password:
+            return None
+        m = re.fullmatch(r"/exploits/(\d+)/?", u.path)
+        return m.group(1) if m else None
+    except Exception:
+        return None
+
+
+def poc_url_valid(url):
+    if not isinstance(url, str):
+        return False
+    try:
+        u = urllib.parse.urlsplit(url)
+        return (u.scheme == "https" and bool(u.hostname) and not u.username and not u.password
+                and not u.port and len(url) <= 2048)
+    except Exception:
+        return False
+
+
+def default_local_rel(url):
+    gh = github_parts(url)
+    if gh:
+        return local_rel(*gh)
+    gl = gitlab_path(url)
+    if gl:
+        safe = re.sub(r"[^A-Za-z0-9._-]+", "-", gl.replace("/", "__"))[:180]
+        return f"archive/pocs/gitlab/{safe}.zip"
+    eid = exploitdb_id(url)
+    if eid:
+        return f"archive/pocs/exploitdb/EDB-{eid}.md"
+    import hashlib as _hashlib
+    digest = _hashlib.sha1(url.encode("utf-8")).hexdigest()[:16]
+    return f"archive/pocs/refs/{digest}.md"
+
+
 def remote_alive(url):
     """HEAD/GET sulla pagina GitHub: 404/410 = rimosso; errori di rete = non dichiarare morto."""
     try:
@@ -114,12 +180,18 @@ def remote_alive(url):
 
 
 def download_zip(url, destination):
-    owner, repo = github_parts(url)
-    if not (owner and repo):
-        return False, "URL GitHub non valido"
+    """Salva lo snapshot ZIP di un repository GitHub o GitLab entro il limite locale."""
     destination = ROOT / destination
     destination.parent.mkdir(parents=True, exist_ok=True)
-    zip_url = f"https://github.com/{owner}/{repo}/archive/HEAD.zip"
+    kit = github_parts(url)
+    if kit:
+        owner, repo = kit
+        zip_url = f"https://github.com/{owner}/{repo}/archive/HEAD.zip"
+    else:
+        gl = gitlab_path(url)
+        if not gl:
+            return False, "URL repository non valido"
+        zip_url = f"https://gitlab.com/{gl}/-/archive/HEAD/HEAD.zip"
     tmp = destination.with_name(destination.name + f".{os.getpid()}.part")
     try:
         req = urllib.request.Request(zip_url, headers={"User-Agent": UA})
@@ -146,15 +218,29 @@ def download_zip(url, destination):
         return False, str(error)[:160]
 
 
-def download_readme(url, owner, repo, destination):
+def download_readme(url, destination, label=""):
     """Per repository grandi conserva almeno README e metadati locali."""
     destination = ROOT / destination
     destination.parent.mkdir(parents=True, exist_ok=True)
-    candidates = [
-        f"https://raw.githubusercontent.com/{owner}/{repo}/HEAD/README.md",
-        f"https://raw.githubusercontent.com/{owner}/{repo}/HEAD/readme.md",
-        f"https://raw.githubusercontent.com/{owner}/{repo}/HEAD/README.rst",
-    ]
+    candidates = []
+    gh = github_parts(url)
+    if gh:
+        owner, repo = gh
+        label = label or f"{owner}/{repo}"
+        candidates = [
+            f"https://raw.githubusercontent.com/{owner}/{repo}/HEAD/README.md",
+            f"https://raw.githubusercontent.com/{owner}/{repo}/HEAD/readme.md",
+            f"https://raw.githubusercontent.com/{owner}/{repo}/HEAD/README.rst",
+        ]
+    else:
+        gl = gitlab_path(url)
+        if gl:
+            label = label or gl
+            candidates = [
+                f"https://gitlab.com/{gl}/-/raw/HEAD/README.md",
+                f"https://gitlab.com/{gl}/-/raw/HEAD/readme.md",
+                f"https://gitlab.com/{gl}/-/raw/HEAD/README.rst",
+            ]
     body = ""
     for raw_url in candidates:
         try:
@@ -166,7 +252,7 @@ def download_readme(url, owner, repo, destination):
                 break
         except Exception:
             continue
-    header = [f"# Snapshot locale PoC · {owner}/{repo}", "", f"- URL originale: {url}", f"- Preso il: {TODAY}", "- Tipo: README / metadati (repository oltre il limite ZIP locale)", ""]
+    header = [f"# Snapshot locale PoC · {label}", "", f"- URL originale: {url}", f"- Preso il: {TODAY}", "- Tipo: README / metadati (repository oltre il limite ZIP locale)", ""]
     if body:
         header += ["## README", "", body, ""]
     else:
@@ -175,9 +261,63 @@ def download_readme(url, owner, repo, destination):
     return True
 
 
+def _save_text_snapshot(destination, title, url, body, kind):
+    destination = ROOT / destination
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    header = [
+        f"# Snapshot locale PoC · {title or url}",
+        "",
+        f"- URL originale: {url}",
+        f"- Preso il: {TODAY}",
+        f"- Tipo: {kind}",
+        "",
+    ]
+    destination.write_text("\n".join(header) + (body or "") + "\n", encoding="utf-8")
+    return True
+
+
+def download_exploitdb(url, destination):
+    eid = exploitdb_id(url)
+    if not eid:
+        return False, "URL Exploit-DB non valido"
+    try:
+        req = urllib.request.Request(f"https://www.exploit-db.com/download/{eid}", headers={"User-Agent": UA})
+        with urllib.request.urlopen(req, timeout=25) as response:
+            raw = response.read(MAX_TEXT_BYTES)
+        text = raw.decode("utf-8", "replace").strip()
+        if not text:
+            raise ValueError("exploit vuoto")
+        _save_text_snapshot(destination, f"Exploit-DB {eid}", url, "```\n" + text + "\n```", "Exploit-DB raw download")
+        return True, ""
+    except Exception as error:
+        return False, str(error)[:160]
+
+
+def download_web_snapshot(url, destination, title=""):
+    body = ""
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "text/html, text/plain, application/json, */*"})
+        with urllib.request.urlopen(req, timeout=20) as response:
+            ctype = (response.headers.get("Content-Type") or "").lower()
+            raw = response.read(MAX_TEXT_BYTES)
+        text = raw.decode("utf-8", "replace")
+        if "html" in ctype or "<html" in text[:500].lower():
+            text = re.sub(r"(?is)<(script|style)[^>]*>.*?</\1>", " ", text)
+            text = re.sub(r"(?s)<[^>]+>", " ", text)
+            text = html.unescape(text)
+            text = re.sub(r"\s+", " ", text).strip()
+        else:
+            text = text.strip()
+        body = text[:30000]
+        note = "Snapshot testuale della pagina"
+    except Exception as error:
+        note = f"Pagina non scaricabile al momento ({str(error)[:100]}); resta il riferimento originale."
+    _save_text_snapshot(destination, title or url, url, body, note)
+    return True, ""
+
+
 def local_md_rel(owner, repo):
     return local_rel(owner, repo)[:-4] + ".md"
-
 
 def capture_timestamp(path, recorded=""):
     """Restituisce un timestamp UTC con giorno e ora per la copia locale."""
@@ -270,15 +410,16 @@ def render_markdown(data, index):
                     local_only = poc.get("remote_alive") is False or not remote
                     poc_codes = list(dict.fromkeys([*(poc.get("cves") or []), *( [poc.get("cve")] if poc.get("cve") else [] )]))
                     code_note = f" — {', '.join('`'+c+'`' for c in poc_codes)}" if poc_codes else ""
+                    origin = poc.get("origin") or "PoC-in-GitHub"
                     if local_only and local:
                         url = local_md_path(local)
                         note = f"locale, preso il {captured}" if captured else "locale"
-                        lines.append(f"  - {md_link(name, url)} — {note}{code_note}")
+                        lines.append(f"  - {md_link(name, url)} — {note} · {origin}{code_note}")
                     else:
                         line = f"  - {md_link(name, remote)}"
                         if local:
                             line += f" · {md_link('download copia locale' + (f' (presa il {captured})' if captured else ''), local_md_path(local))}"
-                        line += code_note
+                        line += code_note + f" · {origin}"
                         lines.append(line)
             lines.append("")
             item_rows.append((date, status, cat, src, title, it.get("id")))
@@ -326,7 +467,7 @@ def main():
         cves = [c for c in (item.get("cve") or []) if isinstance(c, str)]
         for poc in item.get("pocs") or []:
             remote = poc.get("remote_url") or poc.get("url")
-            if not github_parts(remote):
+            if not poc_url_valid(remote):
                 continue
             referenced[remote] = True
             bucket = remote_to_cves.setdefault(remote, {})
@@ -344,6 +485,12 @@ def main():
             # Add previously captured archive data for URLs not yet in index.
             if remote not in index:
                 index[remote] = {"url": remote}
+            origin = poc.get("origin") or ("PoC-in-GitHub" if github_parts(remote) else "PoC")
+            old_origin = index[remote].get("origin")
+            if not old_origin or ORIGIN_RANK.get(origin, 99) < ORIGIN_RANK.get(old_origin, 99):
+                index[remote]["origin"] = origin
+            if poc.get("title") and not index[remote].get("title"):
+                index[remote]["title"] = poc["title"]
     # Preserve CVEs previously attached to archive entries.
     for remote, cves in remote_to_cves.items():
         entry = index.setdefault(remote, {"url": remote})
@@ -351,51 +498,82 @@ def main():
         # from older multi-CVE snapshots never survive a refresh.
         entry["cves"] = sorted(cves)
         owner_repo = github_parts(remote)
+        gl_path = gitlab_path(remote)
+        eid = exploitdb_id(remote)
         if owner_repo:
             entry["repo"] = "/".join(owner_repo)
-            default_local = local_rel(*owner_repo)
-            if entry.get("local") and not (ROOT / entry["local"]).exists():
-                entry.pop("local", None)
-            if not entry.get("local"):
-                entry["local"] = default_local
+        elif gl_path:
+            entry["repo"] = gl_path
+        elif eid:
+            entry["repo"] = f"EDB-{eid}"
+        else:
+            entry["repo"] = entry.get("repo") or (entry.get("title") or remote)[:120]
+        default_local = default_local_rel(remote)
+        if entry.get("local") and not (ROOT / entry["local"]).exists():
+            entry.pop("local", None)
+        if not entry.get("local"):
+            entry["local"] = default_local
     # Check and archive referenced URLs. Existing files are reused; new or missing ones are fetched.
     urls = sorted(referenced)
     def work(url):
         entry = index[url]
-        owner_repo = github_parts(url)
-        if not owner_repo:
-            return url, entry, False
-        owner, repo = owner_repo
-        zip_local = local_rel(owner, repo)
-        md_local = local_md_rel(owner, repo)
+        zip_local = default_local_rel(url)
+        md_local = zip_local[:-4] + ".md" if zip_local.endswith(".zip") else zip_local
         zip_path = ROOT / zip_local
         md_path = ROOT / md_local
+        is_repo = bool(github_parts(url) or gitlab_path(url))
+        is_edb = bool(exploitdb_id(url))
         # Existing oversized ZIPs are replaced by a lightweight README snapshot.
         if zip_path.exists() and zip_path.stat().st_size > MAX_ZIP_BYTES:
             zip_path.unlink(missing_ok=True)
         existing = zip_path if zip_path.exists() else (md_path if md_path.exists() else None)
         alive = remote_alive(url)
         note = ""
-        if alive and existing is None:
-            ok, err = download_zip(url, zip_local)
-            if ok:
-                existing = zip_path
-                entry["local"] = zip_local
-                entry["snapshot_kind"] = "zip"
-                entry["captured_at"] = TODAY
-                entry["captured_time"] = CAPTURE_TS
-                note = "downloaded"
-            else:
-                download_readme(url, owner, repo, md_local)
+        if is_repo:
+            if alive and existing is None:
+                ok, err = download_zip(url, zip_local)
+                if ok:
+                    existing = zip_path
+                    entry["local"] = zip_local
+                    entry["snapshot_kind"] = "zip"
+                    entry["captured_at"] = TODAY
+                    entry["captured_time"] = CAPTURE_TS
+                    note = "downloaded"
+                else:
+                    label = "/".join(github_parts(url) or ()) or (gitlab_path(url) or "")
+                    download_readme(url, md_local, label)
+                    existing = md_path
+                    entry["local"] = md_local
+                    entry["snapshot_kind"] = "readme"
+                    entry["captured_at"] = TODAY
+                    entry["captured_time"] = CAPTURE_TS
+                    note = f"readme fallback ({err})"
+        elif is_edb:
+            if alive and existing is None:
+                ok, err = download_exploitdb(url, md_local)
+                if ok:
+                    existing = md_path
+                    entry["local"] = md_local
+                    entry["snapshot_kind"] = "exploit"
+                    entry["captured_at"] = TODAY
+                    entry["captured_time"] = CAPTURE_TS
+                    note = "exploit-db snapshot"
+                else:
+                    entry.pop("local", None)
+                    note = f"exploit-db fallback ({err})"
+        else:
+            if alive and existing is None:
+                download_web_snapshot(url, md_local, entry.get("title") or entry.get("repo") or "")
                 existing = md_path
                 entry["local"] = md_local
-                entry["snapshot_kind"] = "readme"
+                entry["snapshot_kind"] = "web"
                 entry["captured_at"] = TODAY
                 entry["captured_time"] = CAPTURE_TS
-                note = f"readme fallback ({err})"
+                note = "web snapshot"
         if existing is not None:
             entry["local"] = zip_local if existing == zip_path else md_local
-            entry["snapshot_kind"] = "zip" if existing == zip_path else "readme"
+            if entry.get("snapshot_kind") not in ("zip", "readme", "exploit", "web"):
+                entry["snapshot_kind"] = "zip" if existing == zip_path else "readme"
             if not entry.get("captured_at"):
                 entry["captured_at"] = datetime.datetime.fromtimestamp(existing.stat().st_mtime, datetime.timezone.utc).date().isoformat()
             entry["captured_time"] = capture_timestamp(existing, entry.get("captured_time") or entry.get("captured_at"))
@@ -486,7 +664,7 @@ def main():
             remote = poc.get("remote_url") or poc.get("url")
             entry = index.get(remote) if remote else None
             if not entry:
-                if github_parts(remote) or not poc.get("local"):
+                if not poc.get("local"):
                     continue
                 entry = {}
             local = entry.get("local") if entry.get("local") and (ROOT / entry["local"]).exists() else ""
@@ -497,6 +675,10 @@ def main():
             if remote:
                 p["url"] = remote
                 p["remote_url"] = remote
+            origin = entry.get("origin") or p.get("origin") or ("PoC-in-GitHub" if github_parts(remote) else "PoC")
+            p["origin"] = origin
+            if entry.get("title") and not p.get("title"):
+                p["title"] = entry["title"]
             p["remote_alive"] = bool(alive)
             if local:
                 p["local"] = local
@@ -530,6 +712,7 @@ def main():
                 "stars": first.get("stars", 0),
                 "count": len(pocs),
                 "cve": first.get("cve") or (item.get("cve") or [None])[0],
+                "origin": first.get("origin") or "PoC-in-GitHub",
                 "remote_alive": first.get("remote_alive", True),
             })
             if first.get("local"):
