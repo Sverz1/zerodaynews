@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-22T11:10:51.806775Z
-- Notizie: 1522 · selezionate: 1439 · scartate: 83
+- Snapshot: 2026-12-22T11:20:51.872380Z
+- Notizie: 1524 · selezionate: 1441 · scartate: 83
 - Notizie con PoC: 116 · link PoC archiviati: 4035
 - PoC locali: 1022
 
 ## Giorni
 
-- [2026-12-22](2026-12-22.md) — 63 notizie
+- [2026-12-22](2026-12-22.md) — 65 notizie
 - [2026-12-21](2026-12-21.md) — 119 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
@@ -66,13 +66,13 @@
 
 ## Categorie
 
-- **ai** — 351 notizie
+- **ai** — 352 notizie
 - **altro** — 32 notizie
 - **analisi** — 2 notizie
 - **breach** — 286 notizie
 - **cloud** — 151 notizie
 - **crypto** — 86 notizie
-- **difesa** — 286 notizie
+- **difesa** — 288 notizie
 - **identita** — 108 notizie
 - **malware** — 533 notizie
 - **mobile** — 65 notizie
@@ -100,7 +100,7 @@
 - **cloudflareblog** — 11 notizie
 - **crowdstrike** — 10 notizie
 - **cyberscoop** — 13 notizie
-- **cybersecurity360** — 20 notizie
+- **cybersecurity360** — 21 notizie
 - **darkreading** — 55 notizie
 - **exploitdb** — 13 notizie
 - **fulldisclosure** — 27 notizie
@@ -130,7 +130,7 @@
 - **sansisc** — 8 notizie
 - **securelist** — 12 notizie
 - **securityaffairs** — 23 notizie
-- **securityweek_gnews** — 121 notizie
+- **securityweek_gnews** — 122 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 20 notizie
 - **sonatype** — 11 notizie
@@ -377,6 +377,7 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | cybersecurity360 | OpenAI e i matrimoni virtuali degli agenti AI: cosa non ha funzionato nei controlli di sicurezza |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | helpnet | Open-weight AI models are just a few months behind the best closed ones at hacking |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | thn | Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign |
+| [2026-12-22](2026-12-22.md) | Selezionata | difesa | securityweek_gnews | Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense |
 | [2026-12-22](2026-12-22.md) | Scartata | difesa | microsoft_security | Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX |
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | cybersecurity360 | La FRIA: che cos’è, chi la deve fare e che cosa aggiunge alla DPIA |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | securityaffairs | Konami Warns of Data Breach Affecting Up to 2.24 Million Customers |
@@ -395,6 +396,7 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | cybersecurity360 | Crittografia post-quantistica nel settore finanziario: la sfida è il coordinamento |
 | [2026-12-22](2026-12-22.md) | Scartata | cloud | cybersecurity360 | Cloud Lifetime, pCloud propone fino a 10 TB con un pagamento una tantum |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | thn | ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants |
+| [2026-12-22](2026-12-22.md) | Selezionata | difesa | cybersecurity360 | Cifratura a rischio, la stretta svizzera apre all’intelligence e minaccia le chat globali |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | osssec | CVE-2026-151692: Apache NimBLE: Improper input validation in link layer control procedures in NimBLE controller |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | osssec | CVE-2026-125428: Apache NimBLE: Out-of-bounds access in NimBLE LE Audio broadcast sink and BASS |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | osssec | CVE-2026-125427: Apache Mynewt: Stack buffer overflow in JSON string decoding |

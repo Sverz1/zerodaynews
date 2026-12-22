@@ -1,12 +1,12 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-22T11:12:49Z
+Generated: 2026-12-22T11:22:54Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 249 | 247 | 2 | 0 | 1 | 2 | 32.7 | 10 |
 | BleepingComputer (bleeping_gnews) | aggregator | discovery | 136 | 128 | 8 | 0 | 0 | 0 | 29.9 | 17 |
-| SecurityWeek (securityweek_gnews) | aggregator | discovery | 121 | 114 | 7 | 0 | 0 | 0 | 29.1 | 12 |
+| SecurityWeek (securityweek_gnews) | aggregator | discovery | 122 | 115 | 7 | 0 | 0 | 0 | 29.1 | 12 |
 | CISA KEV (kev) | authority | core | 75 | 75 | 0 | 0 | 14 | 41 | 71.8 | 8 |
 | The Hacker News (thn) | specialist_press | supplemental | 62 | 61 | 1 | 1 | 6 | 10 | 44.7 | 14 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 59 | 53 | 6 | 0 | 0 | 1 | 27.9 | 6 |
@@ -21,9 +21,9 @@ Generated: 2026-12-22T11:12:49Z
 | Security Affairs (securityaffairs) | independent_press | supplemental | 23 | 22 | 1 | 1 | 6 | 5 | 47.0 | 5 |
 | Wired Security (wired) | independent_press | supplemental | 23 | 22 | 1 | 0 | 0 | 0 | 28.0 | 0 |
 | Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 24 | 21 | 3 | 0 | 0 | 0 | 27.2 | 4 |
+| Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 21 | 19 | 2 | 0 | 0 | 0 | 33.8 | 2 |
 | Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 18 | 18 | 0 | 0 | 0 | 0 | 30.8 | 2 |
-| Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 20 | 18 | 2 | 0 | 0 | 0 | 33.6 | 2 |
-| Hackread (hackread) | independent_press | supplemental | 22 | 18 | 4 | 0 | 0 | 0 | 28.4 | 1 |
+| Hackread (hackread) | independent_press | supplemental | 22 | 18 | 4 | 0 | 0 | 0 | 28.3 | 1 |
 | Rapid7 (rapid7) | commercial_research | supplemental | 20 | 17 | 3 | 0 | 4 | 5 | 44.9 | 2 |
 | Check Point Research (checkpoint) | commercial_research | supplemental | 16 | 16 | 0 | 0 | 0 | 1 | 32.0 | 1 |
 | Snyk (snyk) | commercial_research | supplemental | 20 | 16 | 4 | 0 | 0 | 1 | 26.3 | 1 |
