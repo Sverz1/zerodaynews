@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-22T10:52:50Z
+Generated: 2026-12-22T11:03:33Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -22,7 +22,7 @@ Generated: 2026-12-22T10:52:50Z
 | Wired Security (wired) | independent_press | supplemental | 23 | 22 | 1 | 0 | 0 | 0 | 28.0 | 0 |
 | Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 24 | 21 | 3 | 0 | 0 | 0 | 27.2 | 4 |
 | Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 18 | 18 | 0 | 0 | 0 | 0 | 30.8 | 2 |
-| Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 20 | 18 | 2 | 0 | 0 | 0 | 33.7 | 2 |
+| Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 20 | 18 | 2 | 0 | 0 | 0 | 33.6 | 2 |
 | Hackread (hackread) | independent_press | supplemental | 22 | 18 | 4 | 0 | 0 | 0 | 28.4 | 1 |
 | Rapid7 (rapid7) | commercial_research | supplemental | 20 | 17 | 3 | 0 | 4 | 5 | 44.9 | 2 |
 | Check Point Research (checkpoint) | commercial_research | supplemental | 16 | 16 | 0 | 0 | 0 | 1 | 32.0 | 1 |
@@ -30,10 +30,10 @@ Generated: 2026-12-22T10:52:50Z
 | Unit 42 (unit42) | commercial_research | supplemental | 16 | 16 | 0 | 0 | 1 | 2 | 37.7 | 2 |
 | Cisco Talos (talos) | commercial_research | supplemental | 15 | 15 | 0 | 0 | 2 | 2 | 36.5 | 0 |
 | OffSec (offsec) | research | supplemental | 16 | 14 | 2 | 0 | 1 | 1 | 29.8 | 1 |
-| The Cyber Express (thecyberexpress) | independent_press | supplemental | 14 | 14 | 0 | 0 | 3 | 3 | 44.7 | 4 |
+| The Cyber Express (thecyberexpress) | independent_press | supplemental | 14 | 14 | 0 | 0 | 3 | 3 | 44.6 | 4 |
 | Exploit-DB (exploitdb) | reference_archive | supplemental | 13 | 13 | 0 | 0 | 0 | 0 | 30.6 | 1 |
 | Microsoft Security (microsoft_security) | official_vendor | core | 14 | 13 | 1 | 0 | 1 | 1 | 35.2 | 0 |
-| CyberScoop (cyberscoop) | independent_press | supplemental | 12 | 12 | 0 | 0 | 0 | 0 | 33.6 | 1 |
+| CyberScoop (cyberscoop) | independent_press | supplemental | 12 | 12 | 0 | 0 | 0 | 0 | 33.5 | 1 |
 | Securelist (securelist) | commercial_research | supplemental | 12 | 12 | 0 | 0 | 1 | 1 | 37.1 | 0 |
 | CERT-AGID (certagid) | authority | core | 11 | 11 | 0 | 0 | 0 | 0 | 34.5 | 0 |
 | Hacker News (hackernews) | aggregator | discovery | 23 | 11 | 12 | 0 | 0 | 0 | 15.1 | 1 |
