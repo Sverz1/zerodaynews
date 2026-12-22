@@ -930,7 +930,12 @@
         /^\/news-events\/(?:alerts\/\d{4}\/\d{2}\/\d{2}\/[a-z0-9-]+|ics(?:-medical)?-advisories\/(?:icsa|icsma)-[a-z0-9-]+)\/?$/i.test(url.pathname)) return url.href;
     if (it.editorialVerified===true && it.source==='securityaffairs' && url.hostname==='securityaffairs.com' &&
         /^\/\d+\/malware\/security-affairs-malware-newsletter-round-\d+\.html$/i.test(url.pathname)) return url.href;
-    return '';
+    if (url.pathname.length <= 1 || /\/(?:tags?|categories?|authors?|search|feeds?)(?:\/|$)/i.test(url.pathname)) return '';
+    if (it.source==='kev' || url.hostname==='news.google.com') return url.href;
+    const host=url.hostname.replace(/^www\./,'');
+    const site=(sources.get(it.source)?.site||'').toLowerCase().replace(/^www\./,'');
+    if(site && host!==site && !host.endsWith('.'+site)) return '';
+    return url.href;
   }
   // Manual publisher checks only. The feed, browser and any model may not populate this table.
   const editorialLinkReviews=Object.freeze({});
