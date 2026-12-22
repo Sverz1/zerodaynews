@@ -1156,10 +1156,13 @@
     return r.source===it.source && r.added===it.added && r.url===it.url;
   }
   function googleNewsLabel(){return text('Apri tramite Google News','Open via Google News')}
+  function isGoogleNewsItem(it) {
+    return /^https:\/\/news\.google\.com\//.test(String(it.url||''));
+  }
   function originalArticle(it,a) {
     const checked=editorialLink(it,a);
     if(!geo && !checked.url && !Object.hasOwn(editorialLinkReviews,it.id)){
-      if(googleNewsMatch(it))return it.url;
+      if(googleNewsMatch(it) || isGoogleNewsItem(it))return it.url;
       const match=verifiedPressDestinations[it.id];
       if(match && match.source===it.source && match.added===it.added &&
           (it.source!=='hackernews'||match.url===it.url))return match.url;
@@ -1412,7 +1415,7 @@
     const a=geo?lead(it):null;
     const id=it.id;
     const target=originalArticle(it,a);
-    const indirect=!geo && target && target===it.url && googleNewsMatch(it);
+    const indirect=!geo && target && target===it.url && (googleNewsMatch(it) || isGoogleNewsItem(it));
     const expanded=wanted('item') && keyOf(it).includes(wanted('item'));
     const controls=`aria-expanded="${!!expanded}" aria-controls="d-${id}"`;
     const stamp=it.added;
