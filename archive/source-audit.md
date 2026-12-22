@@ -1,11 +1,11 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-22T11:03:33Z
+Generated: 2026-12-22T11:12:49Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 249 | 247 | 2 | 0 | 1 | 2 | 32.7 | 10 |
-| BleepingComputer (bleeping_gnews) | aggregator | discovery | 135 | 127 | 8 | 0 | 0 | 0 | 29.9 | 17 |
+| BleepingComputer (bleeping_gnews) | aggregator | discovery | 136 | 128 | 8 | 0 | 0 | 0 | 29.9 | 17 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 121 | 114 | 7 | 0 | 0 | 0 | 29.1 | 12 |
 | CISA KEV (kev) | authority | core | 75 | 75 | 0 | 0 | 14 | 41 | 71.8 | 8 |
 | The Hacker News (thn) | specialist_press | supplemental | 62 | 61 | 1 | 1 | 6 | 10 | 44.7 | 14 |
@@ -31,9 +31,9 @@ Generated: 2026-12-22T11:03:33Z
 | Cisco Talos (talos) | commercial_research | supplemental | 15 | 15 | 0 | 0 | 2 | 2 | 36.5 | 0 |
 | OffSec (offsec) | research | supplemental | 16 | 14 | 2 | 0 | 1 | 1 | 29.8 | 1 |
 | The Cyber Express (thecyberexpress) | independent_press | supplemental | 14 | 14 | 0 | 0 | 3 | 3 | 44.6 | 4 |
+| CyberScoop (cyberscoop) | independent_press | supplemental | 13 | 13 | 0 | 0 | 0 | 0 | 34.0 | 1 |
 | Exploit-DB (exploitdb) | reference_archive | supplemental | 13 | 13 | 0 | 0 | 0 | 0 | 30.6 | 1 |
 | Microsoft Security (microsoft_security) | official_vendor | core | 14 | 13 | 1 | 0 | 1 | 1 | 35.2 | 0 |
-| CyberScoop (cyberscoop) | independent_press | supplemental | 12 | 12 | 0 | 0 | 0 | 0 | 33.5 | 1 |
 | Securelist (securelist) | commercial_research | supplemental | 12 | 12 | 0 | 0 | 1 | 1 | 37.1 | 0 |
 | CERT-AGID (certagid) | authority | core | 11 | 11 | 0 | 0 | 0 | 0 | 34.5 | 0 |
 | Hacker News (hackernews) | aggregator | discovery | 23 | 11 | 12 | 0 | 0 | 0 | 15.1 | 1 |
@@ -48,7 +48,7 @@ Generated: 2026-12-22T11:03:33Z
 | Qualys (qualys) | commercial_research | supplemental | 11 | 10 | 1 | 1 | 1 | 2 | 37.5 | 2 |
 | Hack The Box (hackthebox) | commercial_research | supplemental | 10 | 9 | 1 | 0 | 1 | 1 | 31.2 | 1 |
 | Tenable (tenable) | commercial_research | supplemental | 11 | 9 | 2 | 0 | 3 | 3 | 39.5 | 2 |
-| SANS ISC (sansisc) | research | supplemental | 8 | 8 | 0 | 0 | 0 | 0 | 25.1 | 0 |
+| SANS ISC (sansisc) | research | supplemental | 8 | 8 | 0 | 0 | 0 | 0 | 25.0 | 0 |
 | BleepingComputer Mobile (bleeping_mobile) | specialist_press | supplemental | 8 | 7 | 1 | 0 | 0 | 0 | 30.9 | 4 |
 | Trail of Bits (trailofbits) | research | supplemental | 7 | 7 | 0 | 0 | 0 | 2 | 42.8 | 1 |
 | CISA News (cisanews) | authority | core | 6 | 6 | 0 | 0 | 0 | 0 | 34.1 | 2 |

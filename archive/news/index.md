@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-22T11:01:50.825085Z
-- Notizie: 1520 · selezionate: 1437 · scartate: 83
+- Snapshot: 2026-12-22T11:10:51.806775Z
+- Notizie: 1522 · selezionate: 1439 · scartate: 83
 - Notizie con PoC: 116 · link PoC archiviati: 4035
 - PoC locali: 1022
 
 ## Giorni
 
-- [2026-12-22](2026-12-22.md) — 61 notizie
+- [2026-12-22](2026-12-22.md) — 63 notizie
 - [2026-12-21](2026-12-21.md) — 119 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
@@ -66,10 +66,10 @@
 
 ## Categorie
 
-- **ai** — 350 notizie
+- **ai** — 351 notizie
 - **altro** — 32 notizie
 - **analisi** — 2 notizie
-- **breach** — 285 notizie
+- **breach** — 286 notizie
 - **cloud** — 151 notizie
 - **crypto** — 86 notizie
 - **difesa** — 286 notizie
@@ -78,7 +78,7 @@
 - **mobile** — 65 notizie
 - **network** — 144 notizie
 - **ot** — 46 notizie
-- **policy** — 115 notizie
+- **policy** — 116 notizie
 - **redteam** — 472 notizie
 - **ricerca** — 209 notizie
 - **supply** — 46 notizie
@@ -90,7 +90,7 @@
 
 - **agendadigitale** — 18 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 135 notizie
+- **bleeping_gnews** — 136 notizie
 - **bleeping_mobile** — 8 notizie
 - **certagid** — 11 notizie
 - **checkpoint** — 16 notizie
@@ -99,7 +99,7 @@
 - **citizenlab** — 10 notizie
 - **cloudflareblog** — 11 notizie
 - **crowdstrike** — 10 notizie
-- **cyberscoop** — 12 notizie
+- **cyberscoop** — 13 notizie
 - **cybersecurity360** — 20 notizie
 - **darkreading** — 55 notizie
 - **exploitdb** — 13 notizie
@@ -368,6 +368,7 @@
 | --- | --- | --- | --- | --- |
 | [2026-12-22](2026-12-22.md) | Selezionata | cloud | helpnet | Your AI agent installed a package, but who checked what came with it? |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | infosecuritymag | Windows Updates Left Unpatched Weeks After Release |
+| [2026-12-22](2026-12-22.md) | Selezionata | breach | bleeping_gnews | US charges ShinyHunters members of operating BreachForums hacker forum |
 | [2026-12-22](2026-12-22.md) | Selezionata | altro | thn | U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies |
 | [2026-12-22](2026-12-22.md) | Selezionata | altro | theregister | Two more alleged ShinyHunters named while accusations fly of murder-for-hire plot against ex-Google threat hunter |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | thecyberexpress | The Faces Behind ShinyHunters: US Charges Two French Hackers Over BreachForums |
@@ -409,6 +410,7 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | osssec | CVE-2026-107749: Apache NimBLE: Reachable assertion in periodic advertising synchronization in NimBLE controller |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | osssec | CVE-2026-107235: Apache Mynewt: Stack buffer overflow in configuration name parsing |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | osssec | CVE-2026-107234: Apache Mynewt: Improper input validation in OIC (CoAP) message processing |
+| [2026-12-22](2026-12-22.md) | Selezionata | policy | cyberscoop | Beijing is recruiting the engineers behind American AI |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | thecyberexpress | Before You Log Off for Christmas, Australia’s Cyber Agency Has a Checklist |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | qualys | Australia’s Cyber Incidents: Lessons in Exposure Management and Risk Reduction |
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | helpnet | Approving AI requests all day? The fix is fewer approvals, not more attention |
