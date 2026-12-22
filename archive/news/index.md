@@ -1,14 +1,14 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-22T21:31:08.387274Z
-- Notizie: 1620 · selezionate: 1530 · scartate: 90
+- Snapshot: 2026-12-22T21:40:51.788333Z
+- Notizie: 1621 · selezionate: 1531 · scartate: 90
 - Notizie con PoC: 127 · link PoC archiviati: 4377
 - PoC locali: 1128
 
 ## Giorni
 
 - [2026-12-22](2026-12-22.md) — 156 notizie
-- [2026-12-21](2026-12-21.md) — 122 notizie
+- [2026-12-21](2026-12-21.md) — 123 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
 - [2026-12-18](2026-12-18.md) — 125 notizie
@@ -67,7 +67,7 @@
 ## Categorie
 
 - **ai** — 381 notizie
-- **altro** — 37 notizie
+- **altro** — 38 notizie
 - **analisi** — 2 notizie
 - **breach** — 309 notizie
 - **cloud** — 165 notizie
@@ -105,7 +105,7 @@
 - **exploitdb** — 13 notizie
 - **fulldisclosure** — 27 notizie
 - **githubsecurity** — 4 notizie
-- **hackernews** — 28 notizie
+- **hackernews** — 29 notizie
 - **hackread** — 24 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 36 notizie
@@ -578,6 +578,7 @@
 | [2026-12-21](2026-12-21.md) | Scartata | altro | hackernews | OpenAI Voyager announced |
 | [2026-12-21](2026-12-21.md) | Selezionata | ricerca | securityweek_gnews | OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities |
 | [2026-12-21](2026-12-21.md) | Scartata | vulnerabilita | bleeping_gnews | Normally $540, lifetime access to GPT, Claude, and more is $65 today |
+| [2026-12-21](2026-12-21.md) | Selezionata | altro | hackernews | New York governor vetoes threat to the open web |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | bleeping_gnews | Nestlé data breach exposed information of 1 million accounts |
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | thn | Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | helpnet | Native Instruments discloses customer data breach caused by an unrevoked credential |
