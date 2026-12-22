@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T22:43:45Z",
+  "generatedAt": "2026-12-22T22:52:50Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 31.0,
@@ -667,7 +667,7 @@
       "weight": 84
     },
     "osssec": {
-      "avg_score": 50.9,
+      "avg_score": 50.8,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 34,
@@ -1047,15 +1047,15 @@
       "weight": 78
     },
     "theregister": {
-      "avg_score": 34.0,
+      "avg_score": 33.3,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 3,
-      "discarded": 4,
+      "discarded": 5,
       "hot": 2,
-      "items": 47,
+      "items": 48,
       "kept": 43,
-      "kept_ratio": 0.915,
+      "kept_ratio": 0.896,
       "kind": "independent_press",
       "name": "The Register",
       "poc_items": 3,

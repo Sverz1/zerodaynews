@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-22T22:41:06.071079Z
-- Notizie: 1624 · selezionate: 1533 · scartate: 91
+- Snapshot: 2026-12-22T22:50:46.837269Z
+- Notizie: 1625 · selezionate: 1533 · scartate: 92
 - Notizie con PoC: 127 · link PoC archiviati: 4377
 - PoC locali: 1128
 
 ## Giorni
 
-- [2026-12-22](2026-12-22.md) — 159 notizie
+- [2026-12-22](2026-12-22.md) — 160 notizie
 - [2026-12-21](2026-12-21.md) — 123 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
@@ -66,8 +66,8 @@
 
 ## Categorie
 
-- **ai** — 382 notizie
-- **altro** — 39 notizie
+- **ai** — 383 notizie
+- **altro** — 40 notizie
 - **analisi** — 2 notizie
 - **breach** — 311 notizie
 - **cloud** — 166 notizie
@@ -139,7 +139,7 @@
 - **tenable** — 11 notizie
 - **thecyberexpress** — 14 notizie
 - **thedfirreport** — 1 notizie
-- **theregister** — 47 notizie
+- **theregister** — 48 notizie
 - **thn** — 67 notizie
 - **trailofbits** — 8 notizie
 - **unit42** — 16 notizie
@@ -438,6 +438,7 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | theregister | Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack |
 | [2026-12-22](2026-12-22.md) | Selezionata | cloud | securityweek_gnews | Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack |
 | [2026-12-22](2026-12-22.md) | Scartata | malware | cloudflareblog | Introducing Autonomous WAF: The attack is in the pattern |
+| [2026-12-22](2026-12-22.md) | Scartata | altro | theregister | If someone you love is freaking out about AI, have them read this article |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | infosecuritymag | ICO Reprimands HMRC for Six-Year-Old Unpatched Flaw |
 | [2026-12-22](2026-12-22.md) | Scartata | altro | hackernews | I'm canceling my Anthropic Max subscription |
 | [2026-12-22](2026-12-22.md) | Scartata | mobile | malwarebytes | How we learned to ship Android updates every two weeks |
