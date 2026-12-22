@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T18:43:21Z",
+  "generatedAt": "2026-12-22T18:54:07Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 31.3,
@@ -382,22 +382,22 @@
       "weight": 48
     },
     "hackread": {
-      "avg_score": 28.6,
+      "avg_score": 29.1,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
       "discarded": 4,
       "hot": 0,
-      "items": 23,
-      "kept": 19,
-      "kept_ratio": 0.826,
+      "items": 24,
+      "kept": 20,
+      "kept_ratio": 0.833,
       "kind": "independent_press",
       "name": "Hackread",
       "poc_items": 0,
       "primary_stories": 0,
       "role": "reporting",
       "status": "supplemental",
-      "stories": 1,
+      "stories": 2,
       "weight": 82
     },
     "hackthebox": {
@@ -591,14 +591,14 @@
       "weight": 72
     },
     "metasploit_blog": {
-      "avg_score": 54.7,
+      "avg_score": 48.9,
       "breaking": 0,
       "commercial_interest": true,
       "cve_items": 2,
       "discarded": 0,
       "hot": 0,
-      "items": 4,
-      "kept": 4,
+      "items": 5,
+      "kept": 5,
       "kept_ratio": 1.0,
       "kind": "commercial_research",
       "name": "Metasploit Blog",
@@ -762,15 +762,15 @@
       "weight": 72
     },
     "rapid7": {
-      "avg_score": 46.2,
+      "avg_score": 46.4,
       "breaking": 0,
       "commercial_interest": true,
-      "cve_items": 8,
+      "cve_items": 9,
       "discarded": 3,
       "hot": 4,
-      "items": 20,
-      "kept": 17,
-      "kept_ratio": 0.85,
+      "items": 21,
+      "kept": 18,
+      "kept_ratio": 0.857,
       "kind": "commercial_research",
       "name": "Rapid7",
       "poc_items": 7,
@@ -1078,10 +1078,10 @@
       "kind": "specialist_press",
       "name": "The Hacker News",
       "poc_items": 10,
-      "primary_stories": 7,
+      "primary_stories": 8,
       "role": "reporting",
       "status": "supplemental",
-      "stories": 17,
+      "stories": 18,
       "weight": 78
     },
     "trailofbits": {

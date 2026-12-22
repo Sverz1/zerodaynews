@@ -1,17 +1,17 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-22T18:40:52.004169Z
-- Notizie: 1605 · selezionate: 1516 · scartate: 89
+- Snapshot: 2026-12-22T18:50:59.376160Z
+- Notizie: 1608 · selezionate: 1519 · scartate: 89
 - Notizie con PoC: 128 · link PoC archiviati: 4384
 - PoC locali: 1128
 
 ## Giorni
 
-- [2026-12-22](2026-12-22.md) — 142 notizie
+- [2026-12-22](2026-12-22.md) — 144 notizie
 - [2026-12-21](2026-12-21.md) — 121 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
-- [2026-12-18](2026-12-18.md) — 124 notizie
+- [2026-12-18](2026-12-18.md) — 125 notizie
 - [2026-12-17](2026-12-17.md) — 132 notizie
 - [2026-12-16](2026-12-16.md) — 109 notizie
 - [2026-12-15](2026-12-15.md) — 82 notizie
@@ -69,21 +69,21 @@
 - **ai** — 376 notizie
 - **altro** — 35 notizie
 - **analisi** — 2 notizie
-- **breach** — 304 notizie
-- **cloud** — 163 notizie
+- **breach** — 305 notizie
+- **cloud** — 164 notizie
 - **crypto** — 90 notizie
-- **difesa** — 301 notizie
+- **difesa** — 303 notizie
 - **identita** — 120 notizie
-- **malware** — 559 notizie
+- **malware** — 561 notizie
 - **mobile** — 68 notizie
 - **network** — 151 notizie
 - **ot** — 46 notizie
 - **policy** — 120 notizie
-- **redteam** — 504 notizie
+- **redteam** — 506 notizie
 - **ricerca** — 217 notizie
 - **supply** — 50 notizie
 - **threatintel** — 5 notizie
-- **vulnerabilita** — 699 notizie
+- **vulnerabilita** — 700 notizie
 - **webapp** — 232 notizie
 
 ## Fonti
@@ -106,7 +106,7 @@
 - **fulldisclosure** — 27 notizie
 - **githubsecurity** — 4 notizie
 - **hackernews** — 26 notizie
-- **hackread** — 23 notizie
+- **hackread** — 24 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 36 notizie
 - **helpnet_mobile** — 5 notizie
@@ -117,7 +117,7 @@
 - **krebsonsecurity** — 11 notizie
 - **malwarebytes** — 26 notizie
 - **metasploit** — 8 notizie
-- **metasploit_blog** — 4 notizie
+- **metasploit_blog** — 5 notizie
 - **microsoft_security** — 14 notizie
 - **offsec** — 16 notizie
 - **osssec** — 46 notizie
@@ -125,7 +125,7 @@
 - **projectdiscovery** — 1 notizie
 - **projectzero** — 5 notizie
 - **qualys** — 11 notizie
-- **rapid7** — 20 notizie
+- **rapid7** — 21 notizie
 - **record** — 18 notizie
 - **sansisc** — 8 notizie
 - **securelist** — 12 notizie
@@ -197,6 +197,9 @@
 - **CVE-2026-111497** — 4 notizie
 - **CVE-2026-111560** — 1 notizie
 - **CVE-2026-111799** — 1 notizie
+- **CVE-2026-113805** — 1 notizie
+- **CVE-2026-113806** — 1 notizie
+- **CVE-2026-113807** — 1 notizie
 - **CVE-2026-114938** — 3 notizie
 - **CVE-2026-115560** — 3 notizie
 - **CVE-2026-116606** — 1 notizie
@@ -393,6 +396,7 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | bleeping_gnews | USPS confirms cyberattack after 'The Cabal' claims data theft |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | bleeping_gnews | US charges ShinyHunters members with operating BreachForums hacker forum |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | bleeping_gnews | US charges ShinyHunters members of operating BreachForums hacker forum |
+| [2026-12-22](2026-12-22.md) | Selezionata | malware | hackread | US Indicts Two ShinyHunters Hackers Over $30M Extortion Scheme |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | securityweek_gnews | US Charges Two Suspected ShinyHunters Hackers Held in France |
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | record | UK PM tells ministers to move faster on cyber defense as AI risk accelerates |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | record | UK Labour Party confirms member data ‘accessed’ in cyber incident |
@@ -476,6 +480,7 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | osssec | CVE-2026-125416: Apache NimBLE: Improper input validation in L2CAP credit based channels in NimBLE host |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | osssec | CVE-2026-125413: Apache Mynewt: Out-of-bounds read and reachable assertion in lwIP socket receive |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | osssec | CVE-2026-121605: Apache CouchDB: CRLF Header Injection |
+| [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | rapid7 | CVE-2026-113805, CVE-2026-113806, CVE-2026-113807: Cloud Inventory / ScanWorkX / Multiple CVEs |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | osssec | CVE-2026-107760: Apache NimBLE: Out-of-bounds read in extended advertising PDU handling in NimBLE controller |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | osssec | CVE-2026-107749: Apache NimBLE: Reachable assertion in periodic advertising synchronization in NimBLE controller |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | osssec | CVE-2026-107235: Apache Mynewt: Stack buffer overflow in configuration name parsing |
@@ -735,6 +740,7 @@
 | [2026-12-18](2026-12-18.md) | Selezionata | breach | record | More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads |
 | [2026-12-18](2026-12-18.md) | Selezionata | difesa | cyberscoop | Microsoft joins tech industry push for faster post-quantum encryption adoption |
 | [2026-12-18](2026-12-18.md) | Selezionata | cloud | securityweek_gnews | Microsoft Security Scan Triggered Major Azure Outage |
+| [2026-12-18](2026-12-18.md) | Selezionata | difesa | metasploit_blog | Metasploit Wrapup: NemesIIS, PHP2Shell, and a plugin to use NVIDIA’s garak scanner straight from Metasploit |
 | [2026-12-18](2026-12-18.md) | Selezionata | difesa | rapid7 | Metasploit Wrapup: NemesIIS, PHP2Shell, and a plugin to use NVIDIA’s garak scanner straight from Metasploit |
 | [2026-12-18](2026-12-18.md) | Selezionata | vulnerabilita | osssec | MediaTek mt_wifi AP driver: WPA2/WPA3 authentication bypasses in GL.iNet's fixed firmware and in MediaTek's own source |
 | [2026-12-18](2026-12-18.md) | Selezionata | vulnerabilita | darkreading | Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack |
