@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-22T20:40:51.082099Z
-- Notizie: 1616 · selezionate: 1527 · scartate: 89
+- Snapshot: 2026-12-22T20:50:55.210646Z
+- Notizie: 1618 · selezionate: 1529 · scartate: 89
 - Notizie con PoC: 127 · link PoC archiviati: 4377
 - PoC locali: 1128
 
 ## Giorni
 
-- [2026-12-22](2026-12-22.md) — 152 notizie
+- [2026-12-22](2026-12-22.md) — 154 notizie
 - [2026-12-21](2026-12-21.md) — 122 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
@@ -66,25 +66,25 @@
 
 ## Categorie
 
-- **ai** — 379 notizie
-- **altro** — 36 notizie
+- **ai** — 380 notizie
+- **altro** — 37 notizie
 - **analisi** — 2 notizie
-- **breach** — 307 notizie
+- **breach** — 308 notizie
 - **cloud** — 164 notizie
 - **crypto** — 91 notizie
-- **difesa** — 303 notizie
+- **difesa** — 304 notizie
 - **identita** — 120 notizie
-- **malware** — 565 notizie
+- **malware** — 566 notizie
 - **mobile** — 68 notizie
 - **network** — 151 notizie
 - **ot** — 46 notizie
 - **policy** — 122 notizie
 - **redteam** — 506 notizie
-- **ricerca** — 220 notizie
+- **ricerca** — 221 notizie
 - **supply** — 50 notizie
 - **threatintel** — 5 notizie
-- **vulnerabilita** — 701 notizie
-- **webapp** — 233 notizie
+- **vulnerabilita** — 702 notizie
+- **webapp** — 235 notizie
 
 ## Fonti
 
@@ -105,7 +105,7 @@
 - **exploitdb** — 13 notizie
 - **fulldisclosure** — 27 notizie
 - **githubsecurity** — 4 notizie
-- **hackernews** — 27 notizie
+- **hackernews** — 28 notizie
 - **hackread** — 24 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 36 notizie
@@ -132,7 +132,7 @@
 - **securityaffairs** — 27 notizie
 - **securityweek_gnews** — 129 notizie
 - **sentinellabs** — 3 notizie
-- **snyk** — 22 notizie
+- **snyk** — 23 notizie
 - **sonatype** — 12 notizie
 - **sysdig** — 29 notizie
 - **talos** — 15 notizie
@@ -421,6 +421,7 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | cybersecurity360 | OpenAI e i matrimoni virtuali degli agenti AI: cosa non ha funzionato nei controlli di sicurezza |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | helpnet | Open-weight AI models are just a few months behind the best closed ones at hacking |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | thn | New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA |
+| [2026-12-22](2026-12-22.md) | Selezionata | malware | snyk | NemesIIS Changed the Patch-to-Worm Clock - Snyk API & Web Detects It Today |
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | cybersecurity360 | NIS2 alla prova degli attacchi agentici: le raccomandazioni di Enisa |
 | [2026-12-22](2026-12-22.md) | Scartata | policy | securityaffairs | My New Book is out! THE CYBERCRIME FACTORY: The New Illegal Industry at the Crossroads of Cybercrime, Geopolitics and Artificial Intelligence |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | thn | Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign |
@@ -515,6 +516,7 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | mobile | securityaffairs | Apple Fixes Exploited iPhone Zero-Day and Serious TLS Security Flaw |
 | [2026-12-22](2026-12-22.md) | Selezionata | cloud | osssec | Apache Syncope 4.2.0 / 4.1.5: 24 CVEs fixed (combined announcement) |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | helpnet | Anthropic puts limits on Claude Opus 5.6’s hacking skills |
+| [2026-12-22](2026-12-22.md) | Selezionata | altro | hackernews | Anthropic is speedrunning the "trust" problem |
 | [2026-12-22](2026-12-22.md) | Selezionata | altro | thn | Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities |
 | [2026-12-22](2026-12-22.md) | Scartata | identita | helpnet | Airia expands AI control plane with agent identity and delegation controls |
 | [2026-12-22](2026-12-22.md) | Scartata | ricerca | helpnet | Abstract introduces real-time detection and response for AI-driven threats |
