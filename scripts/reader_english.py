@@ -108,7 +108,7 @@ def localize(data, previous=None, translate=None):
     translator_unavailable = False
 
     def render(source, current, approved, old, native):
-        nonlocal translate
+        nonlocal translate, translator_unavailable
         if not source:
             return current
         if current and current != source and not italian(current):
