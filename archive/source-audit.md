@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-22T20:03:45Z
+Generated: 2026-12-22T20:13:07Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -47,7 +47,7 @@ Generated: 2026-12-22T20:03:45Z
 | JFrog (jfrog) | commercial_research | supplemental | 10 | 10 | 0 | 0 | 0 | 0 | 29.4 | 0 |
 | Qualys (qualys) | commercial_research | supplemental | 11 | 10 | 1 | 1 | 1 | 2 | 37.4 | 2 |
 | Hack The Box (hackthebox) | commercial_research | supplemental | 10 | 9 | 1 | 0 | 1 | 1 | 31.2 | 1 |
-| Tenable (tenable) | commercial_research | supplemental | 11 | 9 | 2 | 0 | 3 | 3 | 39.5 | 2 |
+| Tenable (tenable) | commercial_research | supplemental | 11 | 9 | 2 | 0 | 3 | 3 | 39.4 | 2 |
 | SANS ISC (sansisc) | research | supplemental | 8 | 8 | 0 | 0 | 0 | 0 | 24.8 | 0 |
 | Trail of Bits (trailofbits) | research | supplemental | 8 | 8 | 0 | 0 | 0 | 2 | 42.6 | 1 |
 | BleepingComputer Mobile (bleeping_mobile) | specialist_press | supplemental | 8 | 7 | 1 | 0 | 0 | 0 | 30.7 | 5 |
