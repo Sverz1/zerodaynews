@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-22T15:39:05.051962Z
-- Notizie: 1566 · selezionate: 1479 · scartate: 87
-- Notizie con PoC: 128 · link PoC archiviati: 4366
-- PoC locali: 1126
+- Snapshot: 2026-12-22T15:50:53.194092Z
+- Notizie: 1568 · selezionate: 1481 · scartate: 87
+- Notizie con PoC: 128 · link PoC archiviati: 4367
+- PoC locali: 1127
 
 ## Giorni
 
-- [2026-12-22](2026-12-22.md) — 104 notizie
+- [2026-12-22](2026-12-22.md) — 106 notizie
 - [2026-12-21](2026-12-21.md) — 120 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
@@ -66,11 +66,11 @@
 
 ## Categorie
 
-- **ai** — 370 notizie
+- **ai** — 371 notizie
 - **altro** — 34 notizie
 - **analisi** — 2 notizie
 - **breach** — 299 notizie
-- **cloud** — 156 notizie
+- **cloud** — 157 notizie
 - **crypto** — 89 notizie
 - **difesa** — 297 notizie
 - **identita** — 113 notizie
@@ -83,7 +83,7 @@
 - **ricerca** — 215 notizie
 - **supply** — 47 notizie
 - **threatintel** — 5 notizie
-- **vulnerabilita** — 674 notizie
+- **vulnerabilita** — 676 notizie
 - **webapp** — 222 notizie
 
 ## Fonti
@@ -99,7 +99,7 @@
 - **citizenlab** — 10 notizie
 - **cloudflareblog** — 11 notizie
 - **crowdstrike** — 10 notizie
-- **cyberscoop** — 13 notizie
+- **cyberscoop** — 14 notizie
 - **cybersecurity360** — 23 notizie
 - **darkreading** — 56 notizie
 - **exploitdb** — 13 notizie
@@ -130,7 +130,7 @@
 - **sansisc** — 8 notizie
 - **securelist** — 12 notizie
 - **securityaffairs** — 26 notizie
-- **securityweek_gnews** — 127 notizie
+- **securityweek_gnews** — 128 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 21 notizie
 - **sonatype** — 11 notizie
@@ -396,16 +396,18 @@
 | [2026-12-22](2026-12-22.md) | Scartata | difesa | microsoft_security | Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX |
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | cybersecurity360 | La FRIA: che cos’è, chi la deve fare e che cosa aggiunge alla DPIA |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | securityaffairs | Konami Warns of Data Breach Affecting Up to 2.24 Million Customers |
+| [2026-12-22](2026-12-22.md) | Selezionata | cloud | cyberscoop | Ivanti takes ITSM cloud offline after automated attack using AI tools |
 | [2026-12-22](2026-12-22.md) | Selezionata | cloud | bleeping_gnews | Ivanti shuts down ITSM cloud services after AI-driven cyberattack |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | theregister | Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack |
 | [2026-12-22](2026-12-22.md) | Selezionata | cloud | securityweek_gnews | Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | infosecuritymag | ICO Reprimands HMRC for Six-Year-Old Unpatched Flaw |
-| [2026-12-22](2026-12-22.md) | Scartata | altro | hackernews | I'm canceling my Anthropic Max subscription |
+| [2026-12-22](2026-12-22.md) | Selezionata | altro | hackernews | I'm canceling my Anthropic Max subscription |
 | [2026-12-22](2026-12-22.md) | Scartata | mobile | malwarebytes | How we learned to ship Android updates every two weeks |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | securelist | How I taught a fly to detect vishing emails |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | fulldisclosure | Hardcoded Azure Functions API Key in Built Brands (puffrelay.built.com) - 709 Employee Records, 5, 567 Vendor Records |
 | [2026-12-22](2026-12-22.md) | Selezionata | mobile | helpnet | Hackers use espionage-grade iPhone exploit kits to steal crypto, hijack social media accounts |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | thecyberexpress | Hackers Hit Eurostar Supplier Days Before Christmas, Exposing Passenger Bookings |
+| [2026-12-22](2026-12-22.md) | Scartata | vulnerabilita | securityweek_gnews | Game Over: Continue? |
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | helpnet | Federal Authorization to Operate (ATO) is a decision about trust |
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | agendadigitale | Falsi allarmi bomba a scuola, i rischi oltre la minaccia informatica |
 | [2026-12-22](2026-12-22.md) | Selezionata | ricerca | trailofbits | Escaping the Lean web editor's sandbox |
