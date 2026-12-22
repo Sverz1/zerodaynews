@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-22T16:41:11.445717Z
-- Notizie: 1571 · selezionate: 1484 · scartate: 87
+- Snapshot: 2026-12-22T16:50:59.411142Z
+- Notizie: 1574 · selezionate: 1486 · scartate: 88
 - Notizie con PoC: 128 · link PoC archiviati: 4384
 - PoC locali: 1128
 
 ## Giorni
 
-- [2026-12-22](2026-12-22.md) — 109 notizie
+- [2026-12-22](2026-12-22.md) — 112 notizie
 - [2026-12-21](2026-12-21.md) — 120 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
@@ -69,12 +69,12 @@
 - **ai** — 373 notizie
 - **altro** — 34 notizie
 - **analisi** — 2 notizie
-- **breach** — 299 notizie
+- **breach** — 300 notizie
 - **cloud** — 159 notizie
 - **crypto** — 89 notizie
-- **difesa** — 299 notizie
+- **difesa** — 300 notizie
 - **identita** — 114 notizie
-- **malware** — 551 notizie
+- **malware** — 553 notizie
 - **mobile** — 67 notizie
 - **network** — 146 notizie
 - **ot** — 46 notizie
@@ -83,14 +83,14 @@
 - **ricerca** — 215 notizie
 - **supply** — 48 notizie
 - **threatintel** — 5 notizie
-- **vulnerabilita** — 676 notizie
+- **vulnerabilita** — 677 notizie
 - **webapp** — 222 notizie
 
 ## Fonti
 
 - **agendadigitale** — 21 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 140 notizie
+- **bleeping_gnews** — 141 notizie
 - **bleeping_mobile** — 8 notizie
 - **certagid** — 11 notizie
 - **checkpoint** — 16 notizie
@@ -130,9 +130,9 @@
 - **sansisc** — 8 notizie
 - **securelist** — 12 notizie
 - **securityaffairs** — 26 notizie
-- **securityweek_gnews** — 128 notizie
+- **securityweek_gnews** — 129 notizie
 - **sentinellabs** — 3 notizie
-- **snyk** — 21 notizie
+- **snyk** — 22 notizie
 - **sonatype** — 11 notizie
 - **sysdig** — 29 notizie
 - **talos** — 15 notizie
@@ -373,6 +373,7 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | infosecuritymag | Windows Updates Left Unpatched Weeks After Release |
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | githubsecurity | What if your data analytics agent can learn in between requests? |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | record | USPS says it contained cyberattack after finding suspicious activity on servers |
+| [2026-12-22](2026-12-22.md) | Selezionata | breach | bleeping_gnews | USPS confirms cyberattack after 'The Cabal' claims data theft |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | bleeping_gnews | US charges ShinyHunters members with operating BreachForums hacker forum |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | bleeping_gnews | US charges ShinyHunters members of operating BreachForums hacker forum |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | securityweek_gnews | US Charges Two Suspected ShinyHunters Hackers Held in France |
@@ -396,6 +397,7 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | helpnet | Microsoft CEO warns AI could drive up the price of staying safe |
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | securityweek_gnews | Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense |
 | [2026-12-22](2026-12-22.md) | Scartata | difesa | microsoft_security | Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX |
+| [2026-12-22](2026-12-22.md) | Selezionata | malware | snyk | LeaderboardCoup on skills.sh: what Snyk's scans of the malicious skills show |
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | cybersecurity360 | La FRIA: che cos’è, chi la deve fare e che cosa aggiunge alla DPIA |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | securityaffairs | Konami Warns of Data Breach Affecting Up to 2.24 Million Customers |
 | [2026-12-22](2026-12-22.md) | Selezionata | cloud | cyberscoop | Ivanti takes ITSM cloud offline after automated attack using AI tools |
@@ -403,12 +405,13 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | theregister | Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack |
 | [2026-12-22](2026-12-22.md) | Selezionata | cloud | securityweek_gnews | Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | infosecuritymag | ICO Reprimands HMRC for Six-Year-Old Unpatched Flaw |
-| [2026-12-22](2026-12-22.md) | Selezionata | altro | hackernews | I'm canceling my Anthropic Max subscription |
+| [2026-12-22](2026-12-22.md) | Scartata | altro | hackernews | I'm canceling my Anthropic Max subscription |
 | [2026-12-22](2026-12-22.md) | Scartata | mobile | malwarebytes | How we learned to ship Android updates every two weeks |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | securelist | How I taught a fly to detect vishing emails |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | fulldisclosure | Hardcoded Azure Functions API Key in Built Brands (puffrelay.built.com) - 709 Employee Records, 5, 567 Vendor Records |
 | [2026-12-22](2026-12-22.md) | Selezionata | mobile | helpnet | Hackers use espionage-grade iPhone exploit kits to steal crypto, hijack social media accounts |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | thecyberexpress | Hackers Hit Eurostar Supplier Days Before Christmas, Exposing Passenger Bookings |
+| [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | securityweek_gnews | Hackers Accessed Data of 26.5 Million Yazio Users |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | thn | Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials |
 | [2026-12-22](2026-12-22.md) | Scartata | vulnerabilita | securityweek_gnews | Game Over: Continue? |
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | helpnet | Federal Authorization to Operate (ATO) is a decision about trust |

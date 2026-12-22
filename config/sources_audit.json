@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T16:43:04Z",
+  "generatedAt": "2026-12-22T16:53:24Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 31.4,
@@ -65,8 +65,8 @@
       "cve_items": 0,
       "discarded": 8,
       "hot": 0,
-      "items": 140,
-      "kept": 132,
+      "items": 141,
+      "kept": 133,
       "kept_ratio": 0.943,
       "kind": "aggregator",
       "name": "BleepingComputer",
@@ -363,15 +363,15 @@
       "weight": 90
     },
     "hackernews": {
-      "avg_score": 15.5,
+      "avg_score": 14.2,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
-      "discarded": 12,
+      "discarded": 13,
       "hot": 0,
       "items": 24,
-      "kept": 12,
-      "kept_ratio": 0.5,
+      "kept": 11,
+      "kept_ratio": 0.458,
       "kind": "aggregator",
       "name": "Hacker News",
       "poc_items": 0,
@@ -382,7 +382,7 @@
       "weight": 48
     },
     "hackread": {
-      "avg_score": 28.7,
+      "avg_score": 28.6,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -420,7 +420,7 @@
       "weight": 72
     },
     "helpnet": {
-      "avg_score": 34.2,
+      "avg_score": 34.1,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
@@ -568,7 +568,7 @@
       "primary_stories": 0,
       "role": "reporting",
       "status": "supplemental",
-      "stories": 4,
+      "stories": 5,
       "weight": 78
     },
     "metasploit": {
@@ -857,7 +857,7 @@
       "weight": 72
     },
     "securityaffairs": {
-      "avg_score": 45.9,
+      "avg_score": 45.8,
       "breaking": 1,
       "commercial_interest": false,
       "cve_items": 7,
@@ -876,22 +876,22 @@
       "weight": 82
     },
     "securityweek_gnews": {
-      "avg_score": 28.9,
+      "avg_score": 29.0,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
       "discarded": 8,
       "hot": 0,
-      "items": 128,
-      "kept": 120,
+      "items": 129,
+      "kept": 121,
       "kept_ratio": 0.938,
       "kind": "aggregator",
       "name": "SecurityWeek",
       "poc_items": 0,
-      "primary_stories": 6,
+      "primary_stories": 7,
       "role": "discovery",
       "status": "discovery",
-      "stories": 14,
+      "stories": 15,
       "weight": 48
     },
     "sentinellabs": {
@@ -914,15 +914,15 @@
       "weight": 72
     },
     "snyk": {
-      "avg_score": 26.9,
+      "avg_score": 27.5,
       "breaking": 0,
       "commercial_interest": true,
       "cve_items": 1,
       "discarded": 4,
       "hot": 0,
-      "items": 21,
-      "kept": 17,
-      "kept_ratio": 0.81,
+      "items": 22,
+      "kept": 18,
+      "kept_ratio": 0.818,
       "kind": "commercial_research",
       "name": "Snyk",
       "poc_items": 1,
