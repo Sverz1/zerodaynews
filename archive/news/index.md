@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-22T15:50:53.194092Z
-- Notizie: 1568 · selezionate: 1481 · scartate: 87
+- Snapshot: 2026-12-22T16:01:29.202125Z
+- Notizie: 1569 · selezionate: 1482 · scartate: 87
 - Notizie con PoC: 128 · link PoC archiviati: 4367
 - PoC locali: 1127
 
 ## Giorni
 
-- [2026-12-22](2026-12-22.md) — 106 notizie
+- [2026-12-22](2026-12-22.md) — 107 notizie
 - [2026-12-21](2026-12-21.md) — 120 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
@@ -66,22 +66,22 @@
 
 ## Categorie
 
-- **ai** — 371 notizie
+- **ai** — 372 notizie
 - **altro** — 34 notizie
 - **analisi** — 2 notizie
 - **breach** — 299 notizie
-- **cloud** — 157 notizie
+- **cloud** — 158 notizie
 - **crypto** — 89 notizie
 - **difesa** — 297 notizie
-- **identita** — 113 notizie
-- **malware** — 550 notizie
+- **identita** — 114 notizie
+- **malware** — 551 notizie
 - **mobile** — 67 notizie
 - **network** — 146 notizie
 - **ot** — 46 notizie
 - **policy** — 119 notizie
 - **redteam** — 489 notizie
 - **ricerca** — 215 notizie
-- **supply** — 47 notizie
+- **supply** — 48 notizie
 - **threatintel** — 5 notizie
 - **vulnerabilita** — 676 notizie
 - **webapp** — 222 notizie
@@ -140,7 +140,7 @@
 - **thecyberexpress** — 14 notizie
 - **thedfirreport** — 1 notizie
 - **theregister** — 47 notizie
-- **thn** — 64 notizie
+- **thn** — 65 notizie
 - **trailofbits** — 8 notizie
 - **unit42** — 16 notizie
 - **watchtowr** — 1 notizie
@@ -407,6 +407,7 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | fulldisclosure | Hardcoded Azure Functions API Key in Built Brands (puffrelay.built.com) - 709 Employee Records, 5, 567 Vendor Records |
 | [2026-12-22](2026-12-22.md) | Selezionata | mobile | helpnet | Hackers use espionage-grade iPhone exploit kits to steal crypto, hijack social media accounts |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | thecyberexpress | Hackers Hit Eurostar Supplier Days Before Christmas, Exposing Passenger Bookings |
+| [2026-12-22](2026-12-22.md) | Selezionata | malware | thn | Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials |
 | [2026-12-22](2026-12-22.md) | Scartata | vulnerabilita | securityweek_gnews | Game Over: Continue? |
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | helpnet | Federal Authorization to Operate (ATO) is a decision about trust |
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | agendadigitale | Falsi allarmi bomba a scuola, i rischi oltre la minaccia informatica |

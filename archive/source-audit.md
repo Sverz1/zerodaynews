@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-22T15:53:10Z
+Generated: 2026-12-22T16:03:24Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -8,7 +8,7 @@ Generated: 2026-12-22T15:53:10Z
 | BleepingComputer (bleeping_gnews) | aggregator | discovery | 140 | 132 | 8 | 0 | 0 | 0 | 30.0 | 19 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 128 | 120 | 8 | 0 | 0 | 0 | 28.9 | 14 |
 | CISA KEV (kev) | authority | core | 75 | 75 | 0 | 0 | 14 | 49 | 72.5 | 7 |
-| The Hacker News (thn) | specialist_press | supplemental | 64 | 63 | 1 | 1 | 6 | 10 | 44.3 | 16 |
+| The Hacker News (thn) | specialist_press | supplemental | 65 | 64 | 1 | 1 | 6 | 10 | 44.3 | 16 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 56 | 53 | 3 | 0 | 1 | 1 | 33.6 | 4 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 59 | 53 | 6 | 0 | 0 | 1 | 27.9 | 6 |
 | Wiz (wiz) | commercial_research | supplemental | 57 | 51 | 6 | 0 | 2 | 6 | 33.3 | 6 |
@@ -28,7 +28,7 @@ Generated: 2026-12-22T15:53:10Z
 | Snyk (snyk) | commercial_research | supplemental | 21 | 17 | 4 | 0 | 0 | 1 | 26.9 | 1 |
 | Check Point Research (checkpoint) | commercial_research | supplemental | 16 | 16 | 0 | 0 | 0 | 1 | 32.0 | 1 |
 | Unit 42 (unit42) | commercial_research | supplemental | 16 | 16 | 0 | 0 | 1 | 2 | 37.7 | 2 |
-| The Record (record) | independent_press | supplemental | 15 | 15 | 0 | 0 | 0 | 1 | 39.0 | 4 |
+| The Record (record) | independent_press | supplemental | 15 | 15 | 0 | 0 | 0 | 1 | 38.9 | 4 |
 | Cisco Talos (talos) | commercial_research | supplemental | 15 | 15 | 0 | 0 | 2 | 2 | 36.5 | 0 |
 | CyberScoop (cyberscoop) | independent_press | supplemental | 14 | 14 | 0 | 0 | 0 | 0 | 34.5 | 1 |
 | OffSec (offsec) | research | supplemental | 16 | 14 | 2 | 0 | 1 | 1 | 29.8 | 1 |
