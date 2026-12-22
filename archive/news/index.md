@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-22T17:01:32.346654Z
-- Notizie: 1574 · selezionate: 1486 · scartate: 88
+- Snapshot: 2026-12-22T17:13:38.024754Z
+- Notizie: 1576 · selezionate: 1488 · scartate: 88
 - Notizie con PoC: 128 · link PoC archiviati: 4384
 - PoC locali: 1128
 
 ## Giorni
 
-- [2026-12-22](2026-12-22.md) — 112 notizie
+- [2026-12-22](2026-12-22.md) — 114 notizie
 - [2026-12-21](2026-12-21.md) — 120 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
@@ -66,16 +66,16 @@
 
 ## Categorie
 
-- **ai** — 373 notizie
+- **ai** — 374 notizie
 - **altro** — 34 notizie
 - **analisi** — 2 notizie
 - **breach** — 300 notizie
 - **cloud** — 159 notizie
 - **crypto** — 89 notizie
-- **difesa** — 300 notizie
+- **difesa** — 301 notizie
 - **identita** — 114 notizie
-- **malware** — 553 notizie
-- **mobile** — 67 notizie
+- **malware** — 555 notizie
+- **mobile** — 68 notizie
 - **network** — 146 notizie
 - **ot** — 46 notizie
 - **policy** — 119 notizie
@@ -83,7 +83,7 @@
 - **ricerca** — 215 notizie
 - **supply** — 48 notizie
 - **threatintel** — 5 notizie
-- **vulnerabilita** — 677 notizie
+- **vulnerabilita** — 678 notizie
 - **webapp** — 222 notizie
 
 ## Fonti
@@ -97,9 +97,9 @@
 - **cisa** — 30 notizie
 - **cisanews** — 6 notizie
 - **citizenlab** — 10 notizie
-- **cloudflareblog** — 11 notizie
+- **cloudflareblog** — 12 notizie
 - **crowdstrike** — 10 notizie
-- **cyberscoop** — 14 notizie
+- **cyberscoop** — 15 notizie
 - **cybersecurity360** — 23 notizie
 - **darkreading** — 56 notizie
 - **exploitdb** — 13 notizie
@@ -397,6 +397,7 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | helpnet | Microsoft CEO warns AI could drive up the price of staying safe |
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | securityweek_gnews | Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense |
 | [2026-12-22](2026-12-22.md) | Scartata | difesa | microsoft_security | Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX |
+| [2026-12-22](2026-12-22.md) | Selezionata | malware | cloudflareblog | Lessons from the front lines: Defending against AI-powered cyber attacks |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | snyk | LeaderboardCoup on skills.sh: what Snyk's scans of the malicious skills show |
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | cybersecurity360 | La FRIA: che cos’è, chi la deve fare e che cosa aggiunge alla DPIA |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | securityaffairs | Konami Warns of Data Breach Affecting Up to 2.24 Million Customers |
@@ -455,6 +456,7 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | helpnet | Archetyp dark web drug market founder sentenced to nine years in prison |
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | helpnet | Approving AI requests all day? The fix is fewer approvals, not more attention |
 | [2026-12-22](2026-12-22.md) | Selezionata | mobile | theregister | Apple wraps up another iPhone zero-day just in time for Christmas |
+| [2026-12-22](2026-12-22.md) | Selezionata | mobile | cyberscoop | Apple patches iPhone flaws, including one suspected in targeted attacks |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | bleeping_mobile | Apple patches MobileBackup zero-day flaw exploited in attacks |
 | [2026-12-22](2026-12-22.md) | Selezionata | mobile | securityweek_gnews | Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack |
 | [2026-12-22](2026-12-22.md) | Selezionata | mobile | thn | Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks |
