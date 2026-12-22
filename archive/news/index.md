@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-22T15:20:54.140160Z
-- Notizie: 1563 · selezionate: 1477 · scartate: 86
+- Snapshot: 2026-12-22T15:31:16.108162Z
+- Notizie: 1565 · selezionate: 1478 · scartate: 87
 - Notizie con PoC: 116 · link PoC archiviati: 4035
 - PoC locali: 1022
 
 ## Giorni
 
-- [2026-12-22](2026-12-22.md) — 101 notizie
+- [2026-12-22](2026-12-22.md) — 103 notizie
 - [2026-12-21](2026-12-21.md) — 120 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
@@ -66,7 +66,7 @@
 
 ## Categorie
 
-- **ai** — 368 notizie
+- **ai** — 370 notizie
 - **altro** — 34 notizie
 - **analisi** — 2 notizie
 - **breach** — 298 notizie
@@ -74,16 +74,16 @@
 - **crypto** — 89 notizie
 - **difesa** — 297 notizie
 - **identita** — 113 notizie
-- **malware** — 548 notizie
+- **malware** — 549 notizie
 - **mobile** — 67 notizie
 - **network** — 146 notizie
 - **ot** — 46 notizie
-- **policy** — 118 notizie
+- **policy** — 119 notizie
 - **redteam** — 481 notizie
 - **ricerca** — 215 notizie
 - **supply** — 47 notizie
 - **threatintel** — 5 notizie
-- **vulnerabilita** — 673 notizie
+- **vulnerabilita** — 674 notizie
 - **webapp** — 222 notizie
 
 ## Fonti
@@ -100,7 +100,7 @@
 - **cloudflareblog** — 11 notizie
 - **crowdstrike** — 10 notizie
 - **cyberscoop** — 13 notizie
-- **cybersecurity360** — 22 notizie
+- **cybersecurity360** — 23 notizie
 - **darkreading** — 56 notizie
 - **exploitdb** — 13 notizie
 - **fulldisclosure** — 27 notizie
@@ -129,7 +129,7 @@
 - **record** — 14 notizie
 - **sansisc** — 8 notizie
 - **securelist** — 12 notizie
-- **securityaffairs** — 25 notizie
+- **securityaffairs** — 26 notizie
 - **securityweek_gnews** — 127 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 21 notizie
@@ -381,12 +381,14 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | thecyberexpress | The Faces Behind ShinyHunters: US Charges Two French Hackers Over BreachForums |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | record | Suspected cyberattack disrupts major Russian pharmacy chains |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | hackread | SugarBabies Dating Site Leak Exposes 2.2M Photos, Videos and ID Docs |
+| [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | cybersecurity360 | Prompt Injection: l’allegato che dà ordini al tuo agente AI |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | thn | OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | securityweek_gnews | OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | helpnet | OpenAI’s GPT-6.2 Cyber finds and fixes vulnerabilities without source code |
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | cybersecurity360 | OpenAI e i matrimoni virtuali degli agenti AI: cosa non ha funzionato nei controlli di sicurezza |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | helpnet | Open-weight AI models are just a few months behind the best closed ones at hacking |
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | cybersecurity360 | NIS2 alla prova degli attacchi agentici: le raccomandazioni di Enisa |
+| [2026-12-22](2026-12-22.md) | Scartata | policy | securityaffairs | My New Book is out! THE CYBERCRIME FACTORY: The New Illegal Industry at the Crossroads of Cybercrime, Geopolitics and Artificial Intelligence |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | thn | Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | helpnet | Microsoft CEO warns AI could drive up the price of staying safe |
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | securityweek_gnews | Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense |
