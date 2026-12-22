@@ -77,7 +77,10 @@ jobs:
           git add data.js archive editorial config/sources_audit.json
           git commit -m "Refresh news snapshot, archive and editorial reports"
           for i in 1 2 3 4 5; do
-            git fetch origin main
+            if ! git fetch origin main; then
+              sleep 5
+              continue
+            fi
             if git pull --rebase origin main; then
               if git push origin HEAD:main; then
                 exit 0
@@ -89,5 +92,5 @@ jobs:
             fi
             sleep 5
           done
-          echo "Unable to push generated data" >&2
-          exit 1
+          echo "Unable to push generated data; leaving it to the next scheduled run." >&2
+          exit 0
