@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-22T18:10:52.342266Z
-- Notizie: 1599 · selezionate: 1511 · scartate: 88
+- Snapshot: 2026-12-22T18:20:54.813304Z
+- Notizie: 1602 · selezionate: 1514 · scartate: 88
 - Notizie con PoC: 128 · link PoC archiviati: 4384
 - PoC locali: 1128
 
 ## Giorni
 
-- [2026-12-22](2026-12-22.md) — 137 notizie
+- [2026-12-22](2026-12-22.md) — 140 notizie
 - [2026-12-21](2026-12-21.md) — 120 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
@@ -69,21 +69,21 @@
 - **ai** — 376 notizie
 - **altro** — 34 notizie
 - **analisi** — 2 notizie
-- **breach** — 303 notizie
+- **breach** — 304 notizie
 - **cloud** — 162 notizie
-- **crypto** — 89 notizie
+- **crypto** — 90 notizie
 - **difesa** — 301 notizie
-- **identita** — 118 notizie
-- **malware** — 558 notizie
+- **identita** — 120 notizie
+- **malware** — 559 notizie
 - **mobile** — 68 notizie
-- **network** — 149 notizie
+- **network** — 150 notizie
 - **ot** — 46 notizie
-- **policy** — 119 notizie
+- **policy** — 120 notizie
 - **redteam** — 504 notizie
-- **ricerca** — 216 notizie
+- **ricerca** — 217 notizie
 - **supply** — 50 notizie
 - **threatintel** — 5 notizie
-- **vulnerabilita** — 697 notizie
+- **vulnerabilita** — 698 notizie
 - **webapp** — 232 notizie
 
 ## Fonti
@@ -126,7 +126,7 @@
 - **projectzero** — 5 notizie
 - **qualys** — 11 notizie
 - **rapid7** — 20 notizie
-- **record** — 17 notizie
+- **record** — 18 notizie
 - **sansisc** — 8 notizie
 - **securelist** — 12 notizie
 - **securityaffairs** — 26 notizie
@@ -140,7 +140,7 @@
 - **thecyberexpress** — 14 notizie
 - **thedfirreport** — 1 notizie
 - **theregister** — 47 notizie
-- **thn** — 65 notizie
+- **thn** — 67 notizie
 - **trailofbits** — 8 notizie
 - **unit42** — 16 notizie
 - **watchtowr** — 1 notizie
@@ -412,6 +412,7 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | helpnet | OpenAI’s GPT-6.2 Cyber finds and fixes vulnerabilities without source code |
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | cybersecurity360 | OpenAI e i matrimoni virtuali degli agenti AI: cosa non ha funzionato nei controlli di sicurezza |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | helpnet | Open-weight AI models are just a few months behind the best closed ones at hacking |
+| [2026-12-22](2026-12-22.md) | Selezionata | malware | thn | New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA |
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | cybersecurity360 | NIS2 alla prova degli attacchi agentici: le raccomandazioni di Enisa |
 | [2026-12-22](2026-12-22.md) | Scartata | policy | securityaffairs | My New Book is out! THE CYBERCRIME FACTORY: The New Illegal Industry at the Crossroads of Cybercrime, Geopolitics and Artificial Intelligence |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | thn | Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign |
@@ -435,9 +436,11 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | thecyberexpress | Hackers Hit Eurostar Supplier Days Before Christmas, Exposing Passenger Bookings |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | securityweek_gnews | Hackers Accessed Data of 26.5 Million Yazio Users |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | thn | Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials |
+| [2026-12-22](2026-12-22.md) | Selezionata | breach | thn | Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes |
 | [2026-12-22](2026-12-22.md) | Scartata | vulnerabilita | securityweek_gnews | Game Over: Continue? |
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | helpnet | Federal Authorization to Operate (ATO) is a decision about trust |
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | agendadigitale | Falsi allarmi bomba a scuola, i rischi oltre la minaccia informatica |
+| [2026-12-22](2026-12-22.md) | Selezionata | policy | record | FTC sues Roblox, alleging it failed to protect children from predators |
 | [2026-12-22](2026-12-22.md) | Selezionata | ricerca | trailofbits | Escaping the Lean web editor's sandbox |
 | [2026-12-22](2026-12-22.md) | Scartata | policy | hackernews | DeepSeek prices may be causing Anthropic to influence government regulations |
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | agendadigitale | DORA, NIS2 e rischio quantistico: come le direttive UE impattano la crittografia |

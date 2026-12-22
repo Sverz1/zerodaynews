@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-22T18:13:21Z
+Generated: 2026-12-22T18:22:58Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -8,11 +8,11 @@ Generated: 2026-12-22T18:13:21Z
 | BleepingComputer (bleeping_gnews) | aggregator | discovery | 143 | 135 | 8 | 0 | 0 | 0 | 30.1 | 19 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 129 | 121 | 8 | 0 | 0 | 0 | 29.0 | 15 |
 | CISA KEV (kev) | authority | core | 77 | 77 | 0 | 0 | 12 | 49 | 72.7 | 9 |
-| The Hacker News (thn) | specialist_press | supplemental | 65 | 64 | 1 | 1 | 7 | 10 | 44.5 | 17 |
+| The Hacker News (thn) | specialist_press | supplemental | 67 | 66 | 1 | 1 | 7 | 10 | 44.4 | 17 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 56 | 53 | 3 | 0 | 1 | 1 | 33.5 | 4 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 59 | 53 | 6 | 0 | 0 | 1 | 27.9 | 6 |
 | Wiz (wiz) | commercial_research | supplemental | 57 | 51 | 6 | 0 | 2 | 6 | 33.3 | 6 |
-| oss-sec (osssec) | community | supplemental | 46 | 46 | 0 | 0 | 0 | 0 | 47.3 | 1 |
+| oss-sec (osssec) | community | supplemental | 46 | 46 | 0 | 0 | 0 | 0 | 48.1 | 1 |
 | The Register (theregister) | independent_press | supplemental | 47 | 43 | 4 | 0 | 2 | 3 | 34.1 | 9 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 36 | 33 | 3 | 0 | 1 | 1 | 34.0 | 2 |
 | CISA (cisa) | authority | core | 30 | 30 | 0 | 0 | 6 | 8 | 64.0 | 3 |
@@ -24,11 +24,11 @@ Generated: 2026-12-22T18:13:21Z
 | Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 21 | 21 | 0 | 0 | 0 | 0 | 31.3 | 2 |
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 23 | 21 | 2 | 0 | 0 | 0 | 33.9 | 2 |
 | Hackread (hackread) | independent_press | supplemental | 23 | 19 | 4 | 0 | 0 | 0 | 28.6 | 1 |
+| The Record (record) | independent_press | supplemental | 18 | 18 | 0 | 0 | 0 | 1 | 38.6 | 4 |
 | Snyk (snyk) | commercial_research | supplemental | 22 | 18 | 4 | 0 | 0 | 1 | 27.5 | 1 |
 | Rapid7 (rapid7) | commercial_research | supplemental | 20 | 17 | 3 | 0 | 4 | 7 | 46.2 | 2 |
-| The Record (record) | independent_press | supplemental | 17 | 17 | 0 | 0 | 0 | 1 | 38.8 | 4 |
 | Check Point Research (checkpoint) | commercial_research | supplemental | 16 | 16 | 0 | 0 | 0 | 1 | 32.0 | 1 |
-| CyberScoop (cyberscoop) | independent_press | supplemental | 16 | 16 | 0 | 0 | 0 | 0 | 35.5 | 2 |
+| CyberScoop (cyberscoop) | independent_press | supplemental | 16 | 16 | 0 | 0 | 0 | 0 | 35.4 | 2 |
 | Unit 42 (unit42) | commercial_research | supplemental | 16 | 16 | 0 | 0 | 1 | 2 | 37.7 | 2 |
 | Cisco Talos (talos) | commercial_research | supplemental | 15 | 15 | 0 | 0 | 2 | 2 | 36.5 | 0 |
 | OffSec (offsec) | research | supplemental | 16 | 14 | 2 | 0 | 1 | 1 | 29.8 | 1 |
