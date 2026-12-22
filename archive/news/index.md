@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-22T20:50:55.210646Z
-- Notizie: 1618 · selezionate: 1529 · scartate: 89
+- Snapshot: 2026-12-22T21:01:21.853725Z
+- Notizie: 1619 · selezionate: 1529 · scartate: 90
 - Notizie con PoC: 127 · link PoC archiviati: 4377
 - PoC locali: 1128
 
 ## Giorni
 
-- [2026-12-22](2026-12-22.md) — 154 notizie
+- [2026-12-22](2026-12-22.md) — 155 notizie
 - [2026-12-21](2026-12-21.md) — 122 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
@@ -66,19 +66,19 @@
 
 ## Categorie
 
-- **ai** — 380 notizie
+- **ai** — 381 notizie
 - **altro** — 37 notizie
 - **analisi** — 2 notizie
 - **breach** — 308 notizie
-- **cloud** — 164 notizie
+- **cloud** — 165 notizie
 - **crypto** — 91 notizie
 - **difesa** — 304 notizie
 - **identita** — 120 notizie
-- **malware** — 566 notizie
+- **malware** — 567 notizie
 - **mobile** — 68 notizie
 - **network** — 151 notizie
 - **ot** — 46 notizie
-- **policy** — 122 notizie
+- **policy** — 123 notizie
 - **redteam** — 506 notizie
 - **ricerca** — 221 notizie
 - **supply** — 50 notizie
@@ -97,7 +97,7 @@
 - **cisa** — 30 notizie
 - **cisanews** — 6 notizie
 - **citizenlab** — 12 notizie
-- **cloudflareblog** — 13 notizie
+- **cloudflareblog** — 14 notizie
 - **crowdstrike** — 10 notizie
 - **cyberscoop** — 17 notizie
 - **cybersecurity360** — 23 notizie
@@ -436,6 +436,7 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | cloud | bleeping_gnews | Ivanti shuts down ITSM cloud services after AI-driven cyberattack |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | theregister | Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack |
 | [2026-12-22](2026-12-22.md) | Selezionata | cloud | securityweek_gnews | Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack |
+| [2026-12-22](2026-12-22.md) | Scartata | malware | cloudflareblog | Introducing Autonomous WAF: The attack is in the pattern |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | infosecuritymag | ICO Reprimands HMRC for Six-Year-Old Unpatched Flaw |
 | [2026-12-22](2026-12-22.md) | Scartata | altro | hackernews | I'm canceling my Anthropic Max subscription |
 | [2026-12-22](2026-12-22.md) | Scartata | mobile | malwarebytes | How we learned to ship Android updates every two weeks |
