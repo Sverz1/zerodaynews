@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-22T14:51:08.800761Z
-- Notizie: 1557 · selezionate: 1471 · scartate: 86
+- Snapshot: 2026-12-22T15:01:29.211302Z
+- Notizie: 1559 · selezionate: 1473 · scartate: 86
 - Notizie con PoC: 116 · link PoC archiviati: 4035
 - PoC locali: 1022
 
 ## Giorni
 
-- [2026-12-22](2026-12-22.md) — 97 notizie
+- [2026-12-22](2026-12-22.md) — 99 notizie
 - [2026-12-21](2026-12-21.md) — 120 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
@@ -69,10 +69,10 @@
 - **ai** — 367 notizie
 - **altro** — 34 notizie
 - **analisi** — 2 notizie
-- **breach** — 295 notizie
+- **breach** — 296 notizie
 - **cloud** — 156 notizie
 - **crypto** — 89 notizie
-- **difesa** — 295 notizie
+- **difesa** — 296 notizie
 - **identita** — 113 notizie
 - **malware** — 547 notizie
 - **mobile** — 67 notizie
@@ -108,9 +108,9 @@
 - **hackernews** — 24 notizie
 - **hackread** — 23 notizie
 - **hackthebox** — 10 notizie
-- **helpnet** — 35 notizie
+- **helpnet** — 36 notizie
 - **helpnet_mobile** — 5 notizie
-- **infosecuritymag** — 250 notizie
+- **infosecuritymag** — 251 notizie
 - **intruder** — 5 notizie
 - **jfrog** — 10 notizie
 - **kev** — 75 notizie
@@ -415,6 +415,7 @@
 | [2026-12-22](2026-12-22.md) | Scartata | cloud | cybersecurity360 | Cloud Lifetime, pCloud propone fino a 10 TB con un pagamento una tantum |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | thn | ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants |
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | cybersecurity360 | Cifratura a rischio, la stretta svizzera apre all’intelligence e minaccia le chat globali |
+| [2026-12-22](2026-12-22.md) | Selezionata | breach | infosecuritymag | Card Skimmer Hides Stolen Data in WebRTC Channels, Evading Logs |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | osssec | CVE-2026-151692: Apache NimBLE: Improper input validation in link layer control procedures in NimBLE controller |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | osssec | CVE-2026-125428: Apache NimBLE: Out-of-bounds access in NimBLE LE Audio broadcast sink and BASS |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | osssec | CVE-2026-125427: Apache Mynewt: Stack buffer overflow in JSON string decoding |
@@ -438,6 +439,7 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | securityweek_gnews | Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | helpnet | Attackers breach Yodeck cloud, push malware to devices running customers’ screens |
 | [2026-12-22](2026-12-22.md) | Scartata | altro | hackernews | Astra Refuses to Write Code |
+| [2026-12-22](2026-12-22.md) | Selezionata | difesa | helpnet | Archetyp dark web drug market founder sentenced to nine years in prison |
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | helpnet | Approving AI requests all day? The fix is fewer approvals, not more attention |
 | [2026-12-22](2026-12-22.md) | Selezionata | mobile | theregister | Apple wraps up another iPhone zero-day just in time for Christmas |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | bleeping_mobile | Apple patches MobileBackup zero-day flaw exploited in attacks |

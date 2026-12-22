@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T14:52:59Z",
+  "generatedAt": "2026-12-22T15:04:43Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 31.5,
@@ -426,9 +426,9 @@
       "cve_items": 1,
       "discarded": 3,
       "hot": 1,
-      "items": 35,
-      "kept": 32,
-      "kept_ratio": 0.914,
+      "items": 36,
+      "kept": 33,
+      "kept_ratio": 0.917,
       "kind": "specialist_press",
       "name": "Help Net Security",
       "poc_items": 1,
@@ -464,8 +464,8 @@
       "cve_items": 2,
       "discarded": 2,
       "hot": 1,
-      "items": 250,
-      "kept": 248,
+      "items": 251,
+      "kept": 249,
       "kept_ratio": 0.992,
       "kind": "independent_press",
       "name": "Infosecurity Magazine",
@@ -781,7 +781,7 @@
       "weight": 72
     },
     "record": {
-      "avg_score": 38.9,
+      "avg_score": 38.8,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
@@ -857,7 +857,7 @@
       "weight": 72
     },
     "securityaffairs": {
-      "avg_score": 47.5,
+      "avg_score": 47.4,
       "breaking": 1,
       "commercial_interest": false,
       "cve_items": 7,
