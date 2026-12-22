@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-22T15:33:22Z
+Generated: 2026-12-22T15:42:55Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -21,16 +21,16 @@ Generated: 2026-12-22T15:33:22Z
 | Security Affairs (securityaffairs) | independent_press | supplemental | 26 | 24 | 2 | 1 | 6 | 5 | 45.7 | 7 |
 | Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 26 | 23 | 3 | 0 | 0 | 0 | 28.2 | 4 |
 | Wired Security (wired) | independent_press | supplemental | 23 | 22 | 1 | 0 | 0 | 0 | 27.9 | 0 |
-| Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 21 | 21 | 0 | 0 | 0 | 0 | 31.5 | 2 |
+| Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 21 | 21 | 0 | 0 | 0 | 0 | 31.4 | 2 |
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 23 | 21 | 2 | 0 | 0 | 0 | 34.1 | 2 |
 | Hackread (hackread) | independent_press | supplemental | 23 | 19 | 4 | 0 | 0 | 0 | 28.7 | 1 |
 | Rapid7 (rapid7) | commercial_research | supplemental | 20 | 17 | 3 | 0 | 4 | 5 | 44.9 | 2 |
 | Snyk (snyk) | commercial_research | supplemental | 21 | 17 | 4 | 0 | 0 | 1 | 27.0 | 1 |
 | Check Point Research (checkpoint) | commercial_research | supplemental | 16 | 16 | 0 | 0 | 0 | 1 | 32.0 | 1 |
 | Unit 42 (unit42) | commercial_research | supplemental | 16 | 16 | 0 | 0 | 1 | 2 | 37.7 | 2 |
+| The Record (record) | independent_press | supplemental | 15 | 15 | 0 | 0 | 0 | 1 | 39.0 | 4 |
 | Cisco Talos (talos) | commercial_research | supplemental | 15 | 15 | 0 | 0 | 2 | 2 | 36.5 | 0 |
 | OffSec (offsec) | research | supplemental | 16 | 14 | 2 | 0 | 1 | 1 | 29.8 | 1 |
-| The Record (record) | independent_press | supplemental | 14 | 14 | 0 | 0 | 0 | 1 | 38.8 | 4 |
 | The Cyber Express (thecyberexpress) | independent_press | supplemental | 14 | 14 | 0 | 0 | 3 | 3 | 44.5 | 4 |
 | CyberScoop (cyberscoop) | independent_press | supplemental | 13 | 13 | 0 | 0 | 0 | 0 | 33.8 | 1 |
 | Exploit-DB (exploitdb) | reference_archive | supplemental | 13 | 13 | 0 | 0 | 0 | 0 | 30.6 | 1 |
@@ -38,7 +38,7 @@ Generated: 2026-12-22T15:33:22Z
 | Securelist (securelist) | commercial_research | supplemental | 12 | 12 | 0 | 0 | 1 | 1 | 37.0 | 0 |
 | CERT-AGID (certagid) | authority | core | 11 | 11 | 0 | 0 | 0 | 0 | 34.4 | 0 |
 | Hacker News (hackernews) | aggregator | discovery | 24 | 11 | 13 | 0 | 0 | 0 | 14.3 | 1 |
-| KrebsOnSecurity (krebsonsecurity) | specialist_press | supplemental | 11 | 11 | 0 | 0 | 0 | 0 | 31.8 | 1 |
+| KrebsOnSecurity (krebsonsecurity) | specialist_press | supplemental | 11 | 11 | 0 | 0 | 0 | 0 | 31.7 | 1 |
 | PortSwigger Research (portswiggerresearch) | research | supplemental | 11 | 11 | 0 | 0 | 0 | 0 | 33.6 | 0 |
 | Sonatype (sonatype) | commercial_research | supplemental | 11 | 11 | 0 | 0 | 1 | 2 | 40.0 | 1 |
 | Citizen Lab (citizenlab) | research | supplemental | 10 | 10 | 0 | 0 | 0 | 0 | 29.5 | 0 |
