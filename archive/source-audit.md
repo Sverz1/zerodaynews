@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-22T12:42:40Z
+Generated: 2026-12-22T13:03:34Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -10,12 +10,12 @@ Generated: 2026-12-22T12:42:40Z
 | CISA KEV (kev) | authority | core | 75 | 75 | 0 | 0 | 14 | 41 | 71.8 | 8 |
 | The Hacker News (thn) | specialist_press | supplemental | 64 | 63 | 1 | 1 | 6 | 10 | 44.4 | 15 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 59 | 53 | 6 | 0 | 0 | 1 | 27.9 | 6 |
-| Dark Reading (darkreading) | specialist_press | supplemental | 55 | 52 | 3 | 0 | 1 | 1 | 33.7 | 4 |
+| Dark Reading (darkreading) | specialist_press | supplemental | 55 | 52 | 3 | 0 | 1 | 1 | 33.6 | 4 |
 | Wiz (wiz) | commercial_research | supplemental | 57 | 51 | 6 | 0 | 2 | 6 | 33.3 | 6 |
 | The Register (theregister) | independent_press | supplemental | 47 | 43 | 4 | 0 | 2 | 3 | 34.2 | 9 |
+| Help Net Security (helpnet) | specialist_press | supplemental | 32 | 31 | 1 | 1 | 1 | 1 | 36.0 | 3 |
 | oss-sec (osssec) | community | supplemental | 31 | 31 | 0 | 0 | 0 | 0 | 45.5 | 1 |
 | CISA (cisa) | authority | core | 30 | 30 | 0 | 0 | 6 | 7 | 63.8 | 3 |
-| Help Net Security (helpnet) | specialist_press | supplemental | 31 | 30 | 1 | 1 | 1 | 1 | 36.1 | 3 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 27 | 27 | 0 | 0 | 0 | 0 | 32.2 | 2 |
 | Sysdig (sysdig) | commercial_research | supplemental | 29 | 27 | 2 | 0 | 0 | 4 | 33.5 | 4 |
 | Security Affairs (securityaffairs) | independent_press | supplemental | 24 | 23 | 1 | 1 | 6 | 5 | 47.8 | 6 |
@@ -31,7 +31,7 @@ Generated: 2026-12-22T12:42:40Z
 | Cisco Talos (talos) | commercial_research | supplemental | 15 | 15 | 0 | 0 | 2 | 2 | 36.5 | 0 |
 | OffSec (offsec) | research | supplemental | 16 | 14 | 2 | 0 | 1 | 1 | 29.8 | 1 |
 | The Cyber Express (thecyberexpress) | independent_press | supplemental | 14 | 14 | 0 | 0 | 3 | 3 | 44.6 | 4 |
-| CyberScoop (cyberscoop) | independent_press | supplemental | 13 | 13 | 0 | 0 | 0 | 0 | 34.0 | 1 |
+| CyberScoop (cyberscoop) | independent_press | supplemental | 13 | 13 | 0 | 0 | 0 | 0 | 33.9 | 1 |
 | Exploit-DB (exploitdb) | reference_archive | supplemental | 13 | 13 | 0 | 0 | 0 | 0 | 30.6 | 1 |
 | Microsoft Security (microsoft_security) | official_vendor | core | 14 | 13 | 1 | 0 | 1 | 1 | 35.2 | 0 |
 | The Record (record) | independent_press | supplemental | 13 | 13 | 0 | 0 | 0 | 1 | 38.8 | 3 |

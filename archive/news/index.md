@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-22T12:40:49.886247Z
-- Notizie: 1541 · selezionate: 1459 · scartate: 82
+- Snapshot: 2026-12-22T13:01:27.431481Z
+- Notizie: 1542 · selezionate: 1460 · scartate: 82
 - Notizie con PoC: 116 · link PoC archiviati: 4035
 - PoC locali: 1022
 
 ## Giorni
 
-- [2026-12-22](2026-12-22.md) — 82 notizie
+- [2026-12-22](2026-12-22.md) — 83 notizie
 - [2026-12-21](2026-12-21.md) — 119 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
@@ -66,17 +66,17 @@
 
 ## Categorie
 
-- **ai** — 359 notizie
+- **ai** — 360 notizie
 - **altro** — 33 notizie
 - **analisi** — 2 notizie
 - **breach** — 290 notizie
 - **cloud** — 155 notizie
 - **crypto** — 88 notizie
-- **difesa** — 290 notizie
+- **difesa** — 291 notizie
 - **identita** — 111 notizie
 - **malware** — 542 notizie
 - **mobile** — 67 notizie
-- **network** — 145 notizie
+- **network** — 146 notizie
 - **ot** — 46 notizie
 - **policy** — 118 notizie
 - **redteam** — 479 notizie
@@ -108,7 +108,7 @@
 - **hackernews** — 23 notizie
 - **hackread** — 23 notizie
 - **hackthebox** — 10 notizie
-- **helpnet** — 31 notizie
+- **helpnet** — 32 notizie
 - **helpnet_mobile** — 5 notizie
 - **infosecuritymag** — 249 notizie
 - **intruder** — 5 notizie
@@ -423,6 +423,7 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | osssec | CVE-2026-107235: Apache Mynewt: Stack buffer overflow in configuration name parsing |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | osssec | CVE-2026-107234: Apache Mynewt: Improper input validation in OIC (CoAP) message processing |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | record | British tax agency rejects hack ‘cover-up’ claims after 8.5 million people’s data stolen |
+| [2026-12-22](2026-12-22.md) | Selezionata | difesa | helpnet | Brava Voyage brings real-world SecOps to the CTF arena |
 | [2026-12-22](2026-12-22.md) | Selezionata | policy | cyberscoop | Beijing is recruiting the engineers behind American AI |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | thecyberexpress | Before You Log Off for Christmas, Australia’s Cyber Agency Has a Checklist |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | qualys | Australia’s Cyber Incidents: Lessons in Exposure Management and Risk Reduction |
