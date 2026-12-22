@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-22T12:10:53.876370Z
-- Notizie: 1531 · selezionate: 1449 · scartate: 82
+- Snapshot: 2026-12-22T12:20:56.484227Z
+- Notizie: 1535 · selezionate: 1452 · scartate: 83
 - Notizie con PoC: 116 · link PoC archiviati: 4035
 - PoC locali: 1022
 
 ## Giorni
 
-- [2026-12-22](2026-12-22.md) — 72 notizie
+- [2026-12-22](2026-12-22.md) — 76 notizie
 - [2026-12-21](2026-12-21.md) — 119 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
@@ -66,25 +66,25 @@
 
 ## Categorie
 
-- **ai** — 355 notizie
-- **altro** — 32 notizie
+- **ai** — 358 notizie
+- **altro** — 33 notizie
 - **analisi** — 2 notizie
 - **breach** — 288 notizie
 - **cloud** — 154 notizie
 - **crypto** — 87 notizie
 - **difesa** — 289 notizie
 - **identita** — 110 notizie
-- **malware** — 537 notizie
-- **mobile** — 65 notizie
+- **malware** — 538 notizie
+- **mobile** — 66 notizie
 - **network** — 144 notizie
 - **ot** — 46 notizie
 - **policy** — 117 notizie
-- **redteam** — 473 notizie
-- **ricerca** — 210 notizie
+- **redteam** — 477 notizie
+- **ricerca** — 212 notizie
 - **supply** — 46 notizie
 - **threatintel** — 5 notizie
-- **vulnerabilita** — 663 notizie
-- **webapp** — 220 notizie
+- **vulnerabilita** — 666 notizie
+- **webapp** — 221 notizie
 
 ## Fonti
 
@@ -139,9 +139,9 @@
 - **tenable** — 11 notizie
 - **thecyberexpress** — 14 notizie
 - **thedfirreport** — 1 notizie
-- **theregister** — 46 notizie
-- **thn** — 62 notizie
-- **trailofbits** — 7 notizie
+- **theregister** — 47 notizie
+- **thn** — 64 notizie
+- **trailofbits** — 8 notizie
 - **unit42** — 16 notizie
 - **watchtowr** — 1 notizie
 - **welivesecurity** — 59 notizie
@@ -373,6 +373,7 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | securityweek_gnews | US Charges Two Suspected ShinyHunters Hackers Held in France |
 | [2026-12-22](2026-12-22.md) | Selezionata | altro | thn | U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies |
 | [2026-12-22](2026-12-22.md) | Selezionata | altro | theregister | Two more alleged ShinyHunters named while accusations fly of murder-for-hire plot against ex-Google threat hunter |
+| [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | thn | Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | thecyberexpress | The Faces Behind ShinyHunters: US Charges Two French Hackers Over BreachForums |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | thn | OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | helpnet | OpenAI’s GPT-6.2 Cyber finds and fixes vulnerabilities without source code |
@@ -387,13 +388,14 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | theregister | Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack |
 | [2026-12-22](2026-12-22.md) | Selezionata | cloud | securityweek_gnews | Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | infosecuritymag | ICO Reprimands HMRC for Six-Year-Old Unpatched Flaw |
-| [2026-12-22](2026-12-22.md) | Selezionata | altro | hackernews | I'm canceling my Anthropic Max subscription |
+| [2026-12-22](2026-12-22.md) | Scartata | altro | hackernews | I'm canceling my Anthropic Max subscription |
 | [2026-12-22](2026-12-22.md) | Scartata | mobile | malwarebytes | How we learned to ship Android updates every two weeks |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | securelist | How I taught a fly to detect vishing emails |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | fulldisclosure | Hardcoded Azure Functions API Key in Built Brands (puffrelay.built.com) - 709 Employee Records, 5, 567 Vendor Records |
 | [2026-12-22](2026-12-22.md) | Selezionata | mobile | helpnet | Hackers use espionage-grade iPhone exploit kits to steal crypto, hijack social media accounts |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | thecyberexpress | Hackers Hit Eurostar Supplier Days Before Christmas, Exposing Passenger Bookings |
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | helpnet | Federal Authorization to Operate (ATO) is a decision about trust |
+| [2026-12-22](2026-12-22.md) | Selezionata | ricerca | trailofbits | Escaping the Lean web editor's sandbox |
 | [2026-12-22](2026-12-22.md) | Scartata | policy | hackernews | DeepSeek prices may be causing Anthropic to influence government regulations |
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | agendadigitale | DORA, NIS2 e rischio quantistico: come le direttive UE impattano la crittografia |
 | [2026-12-22](2026-12-22.md) | Scartata | malware | helpnet | Cybersecurity jobs available right now: December 22, 2026 |
@@ -422,10 +424,12 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | thecyberexpress | Before You Log Off for Christmas, Australia’s Cyber Agency Has a Checklist |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | qualys | Australia’s Cyber Incidents: Lessons in Exposure Management and Risk Reduction |
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | helpnet | Approving AI requests all day? The fix is fewer approvals, not more attention |
+| [2026-12-22](2026-12-22.md) | Selezionata | mobile | theregister | Apple wraps up another iPhone zero-day just in time for Christmas |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | bleeping_mobile | Apple patches MobileBackup zero-day flaw exploited in attacks |
 | [2026-12-22](2026-12-22.md) | Selezionata | mobile | securityweek_gnews | Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack |
 | [2026-12-22](2026-12-22.md) | Selezionata | mobile | thn | Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | helpnet | Anthropic puts limits on Claude Opus 5.6’s hacking skills |
+| [2026-12-22](2026-12-22.md) | Selezionata | altro | thn | Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | fulldisclosure | APPLE-SA-12-21-2026-9 tvOS 27.3.1 |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | fulldisclosure | APPLE-SA-12-21-2026-8 macOS Sonoma 14.8.10 |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | fulldisclosure | APPLE-SA-12-21-2026-7 macOS Sequoia 15.8.5 |

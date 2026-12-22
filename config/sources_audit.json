@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T12:13:08Z",
+  "generatedAt": "2026-12-22T12:23:03Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 31.1,
@@ -192,7 +192,7 @@
       "weight": 84
     },
     "cloudflareblog": {
-      "avg_score": 32.7,
+      "avg_score": 32.6,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -363,15 +363,15 @@
       "weight": 90
     },
     "hackernews": {
-      "avg_score": 16.3,
+      "avg_score": 15.0,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
-      "discarded": 11,
+      "discarded": 12,
       "hot": 0,
       "items": 23,
-      "kept": 12,
-      "kept_ratio": 0.522,
+      "kept": 11,
+      "kept_ratio": 0.478,
       "kind": "aggregator",
       "name": "Hacker News",
       "poc_items": 0,
@@ -420,7 +420,7 @@
       "weight": 72
     },
     "helpnet": {
-      "avg_score": 36.2,
+      "avg_score": 36.1,
       "breaking": 1,
       "commercial_interest": false,
       "cve_items": 1,
@@ -838,7 +838,7 @@
       "weight": 84
     },
     "securelist": {
-      "avg_score": 37.1,
+      "avg_score": 37.0,
       "breaking": 0,
       "commercial_interest": true,
       "cve_items": 1,
@@ -1047,15 +1047,15 @@
       "weight": 78
     },
     "theregister": {
-      "avg_score": 34.0,
+      "avg_score": 34.2,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 3,
       "discarded": 4,
       "hot": 2,
-      "items": 46,
-      "kept": 42,
-      "kept_ratio": 0.913,
+      "items": 47,
+      "kept": 43,
+      "kept_ratio": 0.915,
       "kind": "independent_press",
       "name": "The Register",
       "poc_items": 3,
@@ -1066,14 +1066,14 @@
       "weight": 82
     },
     "thn": {
-      "avg_score": 44.7,
+      "avg_score": 44.4,
       "breaking": 1,
       "commercial_interest": false,
       "cve_items": 14,
       "discarded": 1,
       "hot": 6,
-      "items": 62,
-      "kept": 61,
+      "items": 64,
+      "kept": 63,
       "kept_ratio": 0.984,
       "kind": "specialist_press",
       "name": "The Hacker News",
@@ -1085,14 +1085,14 @@
       "weight": 78
     },
     "trailofbits": {
-      "avg_score": 42.8,
+      "avg_score": 42.7,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 2,
       "discarded": 0,
       "hot": 0,
-      "items": 7,
-      "kept": 7,
+      "items": 8,
+      "kept": 8,
       "kept_ratio": 1.0,
       "kind": "research",
       "name": "Trail of Bits",
