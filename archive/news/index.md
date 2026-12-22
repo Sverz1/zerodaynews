@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-22T15:01:29.211302Z
-- Notizie: 1559 · selezionate: 1473 · scartate: 86
+- Snapshot: 2026-12-22T15:10:54.160381Z
+- Notizie: 1561 · selezionate: 1475 · scartate: 86
 - Notizie con PoC: 116 · link PoC archiviati: 4035
 - PoC locali: 1022
 
 ## Giorni
 
-- [2026-12-22](2026-12-22.md) — 99 notizie
+- [2026-12-22](2026-12-22.md) — 101 notizie
 - [2026-12-21](2026-12-21.md) — 120 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
@@ -66,13 +66,13 @@
 
 ## Categorie
 
-- **ai** — 367 notizie
+- **ai** — 368 notizie
 - **altro** — 34 notizie
 - **analisi** — 2 notizie
-- **breach** — 296 notizie
+- **breach** — 297 notizie
 - **cloud** — 156 notizie
 - **crypto** — 89 notizie
-- **difesa** — 296 notizie
+- **difesa** — 297 notizie
 - **identita** — 113 notizie
 - **malware** — 547 notizie
 - **mobile** — 67 notizie
@@ -81,7 +81,7 @@
 - **policy** — 118 notizie
 - **redteam** — 480 notizie
 - **ricerca** — 215 notizie
-- **supply** — 46 notizie
+- **supply** — 47 notizie
 - **threatintel** — 5 notizie
 - **vulnerabilita** — 672 notizie
 - **webapp** — 222 notizie
@@ -90,7 +90,7 @@
 
 - **agendadigitale** — 21 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 137 notizie
+- **bleeping_gnews** — 138 notizie
 - **bleeping_mobile** — 8 notizie
 - **certagid** — 11 notizie
 - **checkpoint** — 16 notizie
@@ -100,7 +100,7 @@
 - **cloudflareblog** — 11 notizie
 - **crowdstrike** — 10 notizie
 - **cyberscoop** — 13 notizie
-- **cybersecurity360** — 21 notizie
+- **cybersecurity360** — 22 notizie
 - **darkreading** — 56 notizie
 - **exploitdb** — 13 notizie
 - **fulldisclosure** — 27 notizie
@@ -371,6 +371,7 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | malwarebytes | Yazio breach exposes deeply personal data of millions of users |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | portswiggerresearch | XSS golfing with AI |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | infosecuritymag | Windows Updates Left Unpatched Weeks After Release |
+| [2026-12-22](2026-12-22.md) | Selezionata | breach | bleeping_gnews | US charges ShinyHunters members with operating BreachForums hacker forum |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | bleeping_gnews | US charges ShinyHunters members of operating BreachForums hacker forum |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | securityweek_gnews | US Charges Two Suspected ShinyHunters Hackers Held in France |
 | [2026-12-22](2026-12-22.md) | Selezionata | altro | thn | U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies |
@@ -385,6 +386,7 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | helpnet | OpenAI’s GPT-6.2 Cyber finds and fixes vulnerabilities without source code |
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | cybersecurity360 | OpenAI e i matrimoni virtuali degli agenti AI: cosa non ha funzionato nei controlli di sicurezza |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | helpnet | Open-weight AI models are just a few months behind the best closed ones at hacking |
+| [2026-12-22](2026-12-22.md) | Selezionata | difesa | cybersecurity360 | NIS2 alla prova degli attacchi agentici: le raccomandazioni di Enisa |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | thn | Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | helpnet | Microsoft CEO warns AI could drive up the price of staying safe |
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | securityweek_gnews | Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense |

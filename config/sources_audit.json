@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T15:04:43Z",
+  "generatedAt": "2026-12-22T15:12:56Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 31.5,
@@ -65,16 +65,16 @@
       "cve_items": 0,
       "discarded": 8,
       "hot": 0,
-      "items": 137,
-      "kept": 129,
+      "items": 138,
+      "kept": 130,
       "kept_ratio": 0.942,
       "kind": "aggregator",
       "name": "BleepingComputer",
       "poc_items": 0,
-      "primary_stories": 14,
+      "primary_stories": 15,
       "role": "discovery",
       "status": "discovery",
-      "stories": 17,
+      "stories": 18,
       "weight": 48
     },
     "bleeping_mobile": {
@@ -249,15 +249,15 @@
       "weight": 82
     },
     "cybersecurity360": {
-      "avg_score": 33.6,
+      "avg_score": 33.9,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
       "discarded": 2,
       "hot": 0,
-      "items": 21,
-      "kept": 19,
-      "kept_ratio": 0.905,
+      "items": 22,
+      "kept": 20,
+      "kept_ratio": 0.909,
       "kind": "specialist_press",
       "name": "Cybersecurity360",
       "poc_items": 0,
