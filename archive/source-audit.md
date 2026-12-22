@@ -1,14 +1,14 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-22T15:17:41Z
+Generated: 2026-12-22T15:23:03Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 251 | 249 | 2 | 0 | 1 | 2 | 32.7 | 11 |
-| BleepingComputer (bleeping_gnews) | aggregator | discovery | 138 | 130 | 8 | 0 | 0 | 0 | 29.9 | 18 |
+| BleepingComputer (bleeping_gnews) | aggregator | discovery | 140 | 132 | 8 | 0 | 0 | 0 | 30.0 | 18 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 127 | 120 | 7 | 0 | 0 | 0 | 29.2 | 12 |
 | CISA KEV (kev) | authority | core | 75 | 75 | 0 | 0 | 14 | 41 | 71.8 | 8 |
-| The Hacker News (thn) | specialist_press | supplemental | 64 | 63 | 1 | 1 | 6 | 10 | 44.4 | 16 |
+| The Hacker News (thn) | specialist_press | supplemental | 64 | 63 | 1 | 1 | 6 | 10 | 44.3 | 16 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 56 | 53 | 3 | 0 | 1 | 1 | 33.6 | 4 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 59 | 53 | 6 | 0 | 0 | 1 | 27.9 | 6 |
 | Wiz (wiz) | commercial_research | supplemental | 57 | 51 | 6 | 0 | 2 | 6 | 33.3 | 6 |
@@ -22,7 +22,7 @@ Generated: 2026-12-22T15:17:41Z
 | Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 26 | 23 | 3 | 0 | 0 | 0 | 28.2 | 4 |
 | Wired Security (wired) | independent_press | supplemental | 23 | 22 | 1 | 0 | 0 | 0 | 27.9 | 0 |
 | Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 21 | 21 | 0 | 0 | 0 | 0 | 31.5 | 2 |
-| Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 22 | 20 | 2 | 0 | 0 | 0 | 33.9 | 2 |
+| Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 22 | 20 | 2 | 0 | 0 | 0 | 33.8 | 2 |
 | Hackread (hackread) | independent_press | supplemental | 23 | 19 | 4 | 0 | 0 | 0 | 28.7 | 1 |
 | Rapid7 (rapid7) | commercial_research | supplemental | 20 | 17 | 3 | 0 | 4 | 5 | 44.9 | 2 |
 | Snyk (snyk) | commercial_research | supplemental | 21 | 17 | 4 | 0 | 0 | 1 | 27.0 | 1 |

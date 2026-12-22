@@ -1,7 +1,7 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-22T15:10:54.160381Z
-- Notizie: 1561 · selezionate: 1475 · scartate: 86
+- Snapshot: 2026-12-22T15:20:54.140160Z
+- Notizie: 1563 · selezionate: 1477 · scartate: 86
 - Notizie con PoC: 116 · link PoC archiviati: 4035
 - PoC locali: 1022
 
@@ -25,9 +25,9 @@
 - [2026-12-07](2026-12-07.md) — 35 notizie
 - [2026-12-06](2026-12-06.md) — 5 notizie
 - [2026-12-05](2026-12-05.md) — 5 notizie
-- [2026-12-04](2026-12-04.md) — 28 notizie
+- [2026-12-04](2026-12-04.md) — 29 notizie
 - [2026-12-03](2026-12-03.md) — 38 notizie
-- [2026-12-02](2026-12-02.md) — 36 notizie
+- [2026-12-02](2026-12-02.md) — 37 notizie
 - [2026-12-01](2026-12-01.md) — 27 notizie
 - [2026-11-30](2026-11-30.md) — 28 notizie
 - [2026-11-29](2026-11-29.md) — 1 notizie
@@ -69,28 +69,28 @@
 - **ai** — 368 notizie
 - **altro** — 34 notizie
 - **analisi** — 2 notizie
-- **breach** — 297 notizie
+- **breach** — 298 notizie
 - **cloud** — 156 notizie
 - **crypto** — 89 notizie
 - **difesa** — 297 notizie
 - **identita** — 113 notizie
-- **malware** — 547 notizie
+- **malware** — 548 notizie
 - **mobile** — 67 notizie
 - **network** — 146 notizie
 - **ot** — 46 notizie
 - **policy** — 118 notizie
-- **redteam** — 480 notizie
+- **redteam** — 481 notizie
 - **ricerca** — 215 notizie
 - **supply** — 47 notizie
 - **threatintel** — 5 notizie
-- **vulnerabilita** — 672 notizie
+- **vulnerabilita** — 673 notizie
 - **webapp** — 222 notizie
 
 ## Fonti
 
 - **agendadigitale** — 21 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 138 notizie
+- **bleeping_gnews** — 140 notizie
 - **bleeping_mobile** — 8 notizie
 - **certagid** — 11 notizie
 - **checkpoint** — 16 notizie
@@ -1401,6 +1401,7 @@
 | [2026-12-04](2026-12-04.md) | Selezionata | altro | darkreading | How Frontier Models Change Everything & Nothing About Cybersecurity |
 | [2026-12-04](2026-12-04.md) | Selezionata | malware | checkpoint | Hidden Infostealers in Browser Extensions: A YouTube Campaign Targeting Roblox Players |
 | [2026-12-04](2026-12-04.md) | Selezionata | malware | bleeping_gnews | Hackers now exploiting critical Veeam flaws patched in August |
+| [2026-12-04](2026-12-04.md) | Selezionata | malware | bleeping_gnews | Hackers exploit new Acronis Backup vulnerability in the wild |
 | [2026-12-04](2026-12-04.md) | Selezionata | cloud | wiz | Fast, Governed Cloud Response: Wiz Cloud Remediation and Response Is Now Generally Available |
 | [2026-12-04](2026-12-04.md) | Selezionata | vulnerabilita | securityweek_gnews | F5 Bets $700 Million on AI Agent Security With Zenity Deal |
 | [2026-12-04](2026-12-04.md) | Selezionata | vulnerabilita | infosecuritymag | ENISA Joins CISA and MITRE As Top-Level Root in the CVE Program |
@@ -1464,6 +1465,7 @@
 | [2026-12-02](2026-12-02.md) | Scartata | malware | rapid7 | Rapid7 Named a Leader in the 2026 Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems |
 | [2026-12-02](2026-12-02.md) | Selezionata | breach | securityweek_gnews | Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million |
 | [2026-12-02](2026-12-02.md) | Selezionata | ricerca | unit42 | Perspectives on the Cryptographic Threat Horizon |
+| [2026-12-02](2026-12-02.md) | Selezionata | breach | bleeping_gnews | Osaic Wealth data breach impacts personal info of 3.3 million people |
 | [2026-12-02](2026-12-02.md) | Selezionata | breach | securityweek_gnews | Osaic Wealth Data Breach Affects 3.3 Million Individuals |
 | [2026-12-02](2026-12-02.md) | Selezionata | mobile | bleeping_mobile | New TZRat Android malware silently livestreams victims’ screens |
 | [2026-12-02](2026-12-02.md) | Selezionata | ot | unit42 | Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems |
