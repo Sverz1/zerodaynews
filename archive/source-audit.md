@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-22T13:03:34Z
+Generated: 2026-12-22T13:12:47Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -13,7 +13,7 @@ Generated: 2026-12-22T13:03:34Z
 | Dark Reading (darkreading) | specialist_press | supplemental | 55 | 52 | 3 | 0 | 1 | 1 | 33.6 | 4 |
 | Wiz (wiz) | commercial_research | supplemental | 57 | 51 | 6 | 0 | 2 | 6 | 33.3 | 6 |
 | The Register (theregister) | independent_press | supplemental | 47 | 43 | 4 | 0 | 2 | 3 | 34.2 | 9 |
-| Help Net Security (helpnet) | specialist_press | supplemental | 32 | 31 | 1 | 1 | 1 | 1 | 36.0 | 3 |
+| Help Net Security (helpnet) | specialist_press | supplemental | 32 | 31 | 1 | 0 | 1 | 1 | 36.0 | 2 |
 | oss-sec (osssec) | community | supplemental | 31 | 31 | 0 | 0 | 0 | 0 | 45.5 | 1 |
 | CISA (cisa) | authority | core | 30 | 30 | 0 | 0 | 6 | 7 | 63.8 | 3 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 27 | 27 | 0 | 0 | 0 | 0 | 32.2 | 2 |
@@ -35,7 +35,7 @@ Generated: 2026-12-22T13:03:34Z
 | Exploit-DB (exploitdb) | reference_archive | supplemental | 13 | 13 | 0 | 0 | 0 | 0 | 30.6 | 1 |
 | Microsoft Security (microsoft_security) | official_vendor | core | 14 | 13 | 1 | 0 | 1 | 1 | 35.2 | 0 |
 | The Record (record) | independent_press | supplemental | 13 | 13 | 0 | 0 | 0 | 1 | 38.8 | 3 |
-| Hacker News (hackernews) | aggregator | discovery | 23 | 12 | 11 | 0 | 0 | 0 | 16.3 | 1 |
+| Hacker News (hackernews) | aggregator | discovery | 23 | 12 | 11 | 0 | 0 | 0 | 16.2 | 1 |
 | Securelist (securelist) | commercial_research | supplemental | 12 | 12 | 0 | 0 | 1 | 1 | 37.0 | 0 |
 | CERT-AGID (certagid) | authority | core | 11 | 11 | 0 | 0 | 0 | 0 | 34.4 | 0 |
 | KrebsOnSecurity (krebsonsecurity) | specialist_press | supplemental | 11 | 11 | 0 | 0 | 0 | 0 | 31.8 | 1 |
