@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-22T21:20:51.980408Z
-- Notizie: 1619 · selezionate: 1529 · scartate: 90
+- Snapshot: 2026-12-22T21:31:08.387274Z
+- Notizie: 1620 · selezionate: 1530 · scartate: 90
 - Notizie con PoC: 127 · link PoC archiviati: 4377
 - PoC locali: 1128
 
 ## Giorni
 
-- [2026-12-22](2026-12-22.md) — 155 notizie
+- [2026-12-22](2026-12-22.md) — 156 notizie
 - [2026-12-21](2026-12-21.md) — 122 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
@@ -69,12 +69,12 @@
 - **ai** — 381 notizie
 - **altro** — 37 notizie
 - **analisi** — 2 notizie
-- **breach** — 308 notizie
+- **breach** — 309 notizie
 - **cloud** — 165 notizie
 - **crypto** — 91 notizie
 - **difesa** — 304 notizie
-- **identita** — 120 notizie
-- **malware** — 567 notizie
+- **identita** — 121 notizie
+- **malware** — 568 notizie
 - **mobile** — 68 notizie
 - **network** — 151 notizie
 - **ot** — 46 notizie
@@ -129,7 +129,7 @@
 - **record** — 19 notizie
 - **sansisc** — 8 notizie
 - **securelist** — 12 notizie
-- **securityaffairs** — 27 notizie
+- **securityaffairs** — 28 notizie
 - **securityweek_gnews** — 129 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 23 notizie
@@ -388,6 +388,7 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | darkreading | Zero-Click RCE Chain Opens Devices to Takeover via Google Messages |
 | [2026-12-22](2026-12-22.md) | Selezionata | cloud | helpnet | Your AI agent installed a package, but who checked what came with it? |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | malwarebytes | Yazio breach exposes deeply personal data of millions of users |
+| [2026-12-22](2026-12-22.md) | Selezionata | breach | securityaffairs | Yazio Data Breach Impacts 26.5 Million Users |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | portswiggerresearch | XSS golfing with AI |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | infosecuritymag | Windows Updates Left Unpatched Weeks After Release |
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | githubsecurity | What if your data analytics agent can learn in between requests? |

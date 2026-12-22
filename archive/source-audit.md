@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-22T21:23:33Z
+Generated: 2026-12-22T21:33:10Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -18,7 +18,7 @@ Generated: 2026-12-22T21:23:33Z
 | CISA (cisa) | authority | core | 30 | 30 | 0 | 1 | 6 | 7 | 64.1 | 4 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 27 | 27 | 0 | 0 | 0 | 0 | 31.8 | 2 |
 | Sysdig (sysdig) | commercial_research | supplemental | 29 | 27 | 2 | 0 | 0 | 4 | 33.5 | 4 |
-| Security Affairs (securityaffairs) | independent_press | supplemental | 27 | 25 | 2 | 2 | 7 | 6 | 45.9 | 8 |
+| Security Affairs (securityaffairs) | independent_press | supplemental | 28 | 26 | 2 | 2 | 7 | 6 | 45.8 | 9 |
 | Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 26 | 23 | 3 | 0 | 0 | 0 | 28.1 | 5 |
 | Wired Security (wired) | independent_press | supplemental | 24 | 23 | 1 | 0 | 0 | 0 | 28.4 | 0 |
 | Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 21 | 21 | 0 | 0 | 0 | 0 | 31.1 | 2 |
@@ -26,7 +26,7 @@ Generated: 2026-12-22T21:23:33Z
 | Hackread (hackread) | independent_press | supplemental | 24 | 20 | 4 | 0 | 0 | 0 | 29.0 | 2 |
 | The Record (record) | independent_press | supplemental | 19 | 19 | 0 | 0 | 0 | 1 | 38.6 | 5 |
 | Snyk (snyk) | commercial_research | supplemental | 23 | 19 | 4 | 0 | 0 | 1 | 27.9 | 1 |
-| Rapid7 (rapid7) | commercial_research | supplemental | 21 | 18 | 3 | 0 | 4 | 7 | 46.4 | 2 |
+| Rapid7 (rapid7) | commercial_research | supplemental | 21 | 18 | 3 | 0 | 4 | 7 | 47.2 | 2 |
 | CyberScoop (cyberscoop) | independent_press | supplemental | 17 | 17 | 0 | 0 | 0 | 0 | 35.4 | 2 |
 | Check Point Research (checkpoint) | commercial_research | supplemental | 16 | 16 | 0 | 0 | 0 | 1 | 31.9 | 1 |
 | Unit 42 (unit42) | commercial_research | supplemental | 16 | 16 | 0 | 0 | 1 | 2 | 37.6 | 2 |
