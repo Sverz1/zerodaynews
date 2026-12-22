@@ -924,7 +924,14 @@
     const raw=safeUrl(geo?a?.url:it.url);
     if (!raw || geo) return raw;
     const url=new URL(raw);
-    if (url.protocol!=='https:' || url.port || url.search || url.hash) return '';
+    if (url.protocol!=='https:' || url.port || url.hash) return '';
+    // Hacker News links point to the submitted article or to the HN thread.
+    if (it.source==='hackernews') {
+      const hnThread=url.hostname==='news.ycombinator.com' && /^\/item\/?$/.test(url.pathname) && /^\?id=\d+$/.test(url.search);
+      if (!url.search || hnThread) return url.href;
+      return '';
+    }
+    if (url.search) return '';
     // A publisher credit does not make an advisory or homepage its article.
     if (it.source==='cisa' && url.hostname==='www.cisa.gov' &&
         /^\/news-events\/(?:alerts\/\d{4}\/\d{2}\/\d{2}\/[a-z0-9-]+|ics(?:-medical)?-advisories\/(?:icsa|icsma)-[a-z0-9-]+)\/?$/i.test(url.pathname)) return url.href;
@@ -934,7 +941,9 @@
     if (it.source==='kev' || url.hostname==='news.google.com') return url.href;
     const host=url.hostname.replace(/^www\./,'');
     const site=(sources.get(it.source)?.site||'').toLowerCase().replace(/^www\./,'');
-    if(site && host!==site && !host.endsWith('.'+site)) return '';
+    const hostAliases={welivesecurity:['eset.com'],githubsecurity:['blog.github.com'],cyberscoop:['statescoop.com']};
+    const allowed=[site,...(hostAliases[it.source]||[])].filter(Boolean);
+    if(site && !allowed.some(h=>host===h || host.endsWith('.'+h))) return '';
     return url.href;
   }
   // Manual publisher checks only. The feed, browser and any model may not populate this table.
