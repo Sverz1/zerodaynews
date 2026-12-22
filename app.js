@@ -2154,13 +2154,41 @@
   const featuredDefensiveModes=['defense','identifyBreach','recovery'];
   const promptDrafts=new WeakMap();
   const promptCacheFiles=new Map();
+  let promptIndexState={at:0,ids:null,promise:null};
   function promptLabel(mode,featured) {
     return text(...defensiveModes[mode].label);
   }
+  async function freshPromptIndex() {
+    if (promptIndexState.ids && Date.now()-promptIndexState.at<30000) return promptIndexState.ids;
+    if (!promptIndexState.promise) {
+      promptIndexState.promise=fetch('prompts/index.js?t='+Date.now(),{cache:'no-store'})
+        .then(r=>r.ok?r.text():'')
+        .then(raw=>{
+          let ids={};
+          try {
+            const start=raw.indexOf('{'), end=raw.lastIndexOf('}');
+            if(start>=0 && end>start) ids=JSON.parse(raw.slice(start,end+1));
+          } catch {}
+          if (!Object.keys(ids).length && window.OBS_PROMPT_ITEMS) ids=window.OBS_PROMPT_ITEMS;
+          promptIndexState={at:Date.now(),ids,promise:null};
+          return ids;
+        })
+        .catch(()=>{
+          const ids=window.OBS_PROMPT_ITEMS||{};
+          promptIndexState={at:Date.now(),ids,promise:null};
+          return ids;
+        });
+    }
+    return promptIndexState.promise;
+  }
   async function cachedPrompt(mode,it,code) {
-    if (!window.OBS_PROMPT_ITEMS?.[it.id]) return null;
+    const ids=await freshPromptIndex();
+    if (!ids?.[it.id]) return null;
     if (!promptCacheFiles.has(it.id)) {
-      promptCacheFiles.set(it.id,getJSON('prompts/'+it.id+'.json').catch(()=>null));
+      const request=getJSON('prompts/'+it.id+'.json?t='+Date.now()).catch(()=>null);
+      promptCacheFiles.set(it.id,request);
+      const loaded=await request;
+      if (!loaded) { promptCacheFiles.delete(it.id); return null; }
     }
     const cache=await promptCacheFiles.get(it.id);
     const entry=cache?.[`${code||'-'}:${lang}:${mode}`];
