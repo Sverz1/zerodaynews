@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T17:54:19Z",
+  "generatedAt": "2026-12-22T18:03:41Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 31.3,
@@ -65,8 +65,8 @@
       "cve_items": 0,
       "discarded": 8,
       "hot": 0,
-      "items": 142,
-      "kept": 134,
+      "items": 143,
+      "kept": 135,
       "kept_ratio": 0.944,
       "kind": "aggregator",
       "name": "BleepingComputer",
@@ -515,22 +515,22 @@
       "weight": 72
     },
     "kev": {
-      "avg_score": 72.5,
+      "avg_score": 72.7,
       "breaking": 0,
       "commercial_interest": false,
-      "cve_items": 75,
+      "cve_items": 77,
       "discarded": 0,
-      "hot": 14,
-      "items": 75,
-      "kept": 75,
+      "hot": 12,
+      "items": 77,
+      "kept": 77,
       "kept_ratio": 1.0,
       "kind": "authority",
       "name": "CISA KEV",
       "poc_items": 49,
-      "primary_stories": 1,
+      "primary_stories": 2,
       "role": "primary_evidence",
       "status": "core",
-      "stories": 7,
+      "stories": 9,
       "weight": 100
     },
     "krebsonsecurity": {
@@ -667,14 +667,14 @@
       "weight": 84
     },
     "osssec": {
-      "avg_score": 46.9,
+      "avg_score": 47.3,
       "breaking": 0,
       "commercial_interest": false,
-      "cve_items": 32,
+      "cve_items": 34,
       "discarded": 0,
       "hot": 0,
-      "items": 44,
-      "kept": 44,
+      "items": 46,
+      "kept": 46,
       "kept_ratio": 1.0,
       "kind": "community",
       "name": "oss-sec",
@@ -857,12 +857,12 @@
       "weight": 72
     },
     "securityaffairs": {
-      "avg_score": 45.8,
-      "breaking": 1,
+      "avg_score": 46.3,
+      "breaking": 2,
       "commercial_interest": false,
       "cve_items": 7,
       "discarded": 2,
-      "hot": 6,
+      "hot": 7,
       "items": 26,
       "kept": 24,
       "kept_ratio": 0.923,
@@ -1066,12 +1066,12 @@
       "weight": 82
     },
     "thn": {
-      "avg_score": 44.2,
-      "breaking": 0,
+      "avg_score": 44.5,
+      "breaking": 1,
       "commercial_interest": false,
       "cve_items": 14,
       "discarded": 1,
-      "hot": 6,
+      "hot": 7,
       "items": 65,
       "kept": 64,
       "kept_ratio": 0.985,
@@ -1081,7 +1081,7 @@
       "primary_stories": 7,
       "role": "reporting",
       "status": "supplemental",
-      "stories": 16,
+      "stories": 17,
       "weight": 78
     },
     "trailofbits": {

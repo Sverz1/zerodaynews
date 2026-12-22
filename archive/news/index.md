@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-22T17:50:51.875973Z
-- Notizie: 1593 · selezionate: 1505 · scartate: 88
+- Snapshot: 2026-12-22T18:01:22.057526Z
+- Notizie: 1598 · selezionate: 1510 · scartate: 88
 - Notizie con PoC: 128 · link PoC archiviati: 4384
 - PoC locali: 1128
 
 ## Giorni
 
-- [2026-12-22](2026-12-22.md) — 131 notizie
+- [2026-12-22](2026-12-22.md) — 136 notizie
 - [2026-12-21](2026-12-21.md) — 120 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
@@ -79,18 +79,18 @@
 - **network** — 149 notizie
 - **ot** — 46 notizie
 - **policy** — 119 notizie
-- **redteam** — 502 notizie
+- **redteam** — 504 notizie
 - **ricerca** — 216 notizie
-- **supply** — 49 notizie
+- **supply** — 50 notizie
 - **threatintel** — 5 notizie
-- **vulnerabilita** — 691 notizie
-- **webapp** — 230 notizie
+- **vulnerabilita** — 696 notizie
+- **webapp** — 232 notizie
 
 ## Fonti
 
 - **agendadigitale** — 21 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 142 notizie
+- **bleeping_gnews** — 143 notizie
 - **bleeping_mobile** — 8 notizie
 - **certagid** — 11 notizie
 - **checkpoint** — 16 notizie
@@ -113,14 +113,14 @@
 - **infosecuritymag** — 251 notizie
 - **intruder** — 5 notizie
 - **jfrog** — 10 notizie
-- **kev** — 75 notizie
+- **kev** — 77 notizie
 - **krebsonsecurity** — 11 notizie
 - **malwarebytes** — 26 notizie
 - **metasploit** — 8 notizie
 - **metasploit_blog** — 4 notizie
 - **microsoft_security** — 14 notizie
 - **offsec** — 16 notizie
-- **osssec** — 44 notizie
+- **osssec** — 46 notizie
 - **portswiggerresearch** — 11 notizie
 - **projectdiscovery** — 1 notizie
 - **projectzero** — 5 notizie
@@ -268,7 +268,7 @@
 - **CVE-2026-136858** — 1 notizie
 - **CVE-2026-137843** — 1 notizie
 - **CVE-2026-137897** — 1 notizie
-- **CVE-2026-138442** — 1 notizie
+- **CVE-2026-138442** — 2 notizie
 - **CVE-2026-139934** — 2 notizie
 - **CVE-2026-140097** — 2 notizie
 - **CVE-2026-140125** — 1 notizie
@@ -280,7 +280,7 @@
 - **CVE-2026-142748** — 18 notizie
 - **CVE-2026-144285** — 1 notizie
 - **CVE-2026-144435** — 1 notizie
-- **CVE-2026-145459** — 2 notizie
+- **CVE-2026-145459** — 3 notizie
 - **CVE-2026-145693** — 2 notizie
 - **CVE-2026-145705** — 6 notizie
 - **CVE-2026-145717** — 1 notizie
@@ -298,6 +298,8 @@
 - **CVE-2026-147195** — 1 notizie
 - **CVE-2026-147196** — 1 notizie
 - **CVE-2026-147197** — 1 notizie
+- **CVE-2026-147198** — 1 notizie
+- **CVE-2026-147205** — 1 notizie
 - **CVE-2026-147536** — 1 notizie
 - **CVE-2026-147577** — 1 notizie
 - **CVE-2026-147700** — 1 notizie
@@ -449,6 +451,8 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | cybersecurity360 | Cifratura a rischio, la stretta svizzera apre all’intelligence e minaccia le chat globali |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | infosecuritymag | Card Skimmer Hides Stolen Data in WebRTC Channels, Evading Logs |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | osssec | CVE-2026-151692: Apache NimBLE: Improper input validation in link layer control procedures in NimBLE controller |
+| [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | osssec | CVE-2026-147205: Apache CouchDB: Gzip request bodies inflate to the 4 GB default limit |
+| [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | osssec | CVE-2026-147198: Apache CouchDB: Authenticated configuration denylist bypass via the log file leads to OS command execution |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | osssec | CVE-2026-147197: Apache CouchDB: Authenticated blind SSRF via POST /_replicate |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | osssec | CVE-2026-147196: Apache CouchDB: JavaScript _rewrite functions can escape the database |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | osssec | CVE-2026-147195: Apache CouchDB: Low-privilege atom-table exhaustion via replication socket_options/ibrowse_options |
@@ -472,6 +476,8 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | osssec | CVE-2026-107234: Apache Mynewt: Improper input validation in OIC (CoAP) message processing |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | osssec | CVE request for request smuggling vulnerability in Spiffy (HTTP server for CHICKEN) |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | osssec | CVE request for denial of service in intarweb (HTTP library for CHICKEN) |
+| [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | kev | CISA KEV: ServiceNow ServiceNow AI Platform - CVE-2026-138442 |
+| [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | kev | CISA KEV: Apple iOS and iPadOS - CVE-2026-145459 |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | record | British tax agency rejects hack ‘cover-up’ claims after 8.5 million people’s data stolen |
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | helpnet | Brava Voyage brings real-world SecOps to the CTF arena |
 | [2026-12-22](2026-12-22.md) | Selezionata | policy | cyberscoop | Beijing is recruiting the engineers behind American AI |
@@ -480,6 +486,7 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | securityweek_gnews | Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | helpnet | Attackers breach Yodeck cloud, push malware to devices running customers’ screens |
 | [2026-12-22](2026-12-22.md) | Scartata | altro | hackernews | Astra Refuses to Write Code |
+| [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | bleeping_gnews | Archetyp dark web marketplace admin gets nine years in prison |
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | helpnet | Archetyp dark web drug market founder sentenced to nine years in prison |
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | helpnet | Approving AI requests all day? The fix is fewer approvals, not more attention |
 | [2026-12-22](2026-12-22.md) | Selezionata | mobile | theregister | Apple wraps up another iPhone zero-day just in time for Christmas |
