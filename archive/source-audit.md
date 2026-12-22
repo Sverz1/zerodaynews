@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-22T16:22:52Z
+Generated: 2026-12-22T16:34:20Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -27,10 +27,10 @@ Generated: 2026-12-22T16:22:52Z
 | Rapid7 (rapid7) | commercial_research | supplemental | 20 | 17 | 3 | 0 | 4 | 7 | 46.3 | 2 |
 | Snyk (snyk) | commercial_research | supplemental | 21 | 17 | 4 | 0 | 0 | 1 | 26.9 | 1 |
 | Check Point Research (checkpoint) | commercial_research | supplemental | 16 | 16 | 0 | 0 | 0 | 1 | 32.0 | 1 |
+| The Record (record) | independent_press | supplemental | 16 | 16 | 0 | 0 | 0 | 1 | 38.8 | 4 |
 | Unit 42 (unit42) | commercial_research | supplemental | 16 | 16 | 0 | 0 | 1 | 2 | 37.7 | 2 |
-| The Record (record) | independent_press | supplemental | 15 | 15 | 0 | 0 | 0 | 1 | 38.9 | 4 |
 | Cisco Talos (talos) | commercial_research | supplemental | 15 | 15 | 0 | 0 | 2 | 2 | 36.5 | 0 |
-| CyberScoop (cyberscoop) | independent_press | supplemental | 14 | 14 | 0 | 0 | 0 | 0 | 34.5 | 1 |
+| CyberScoop (cyberscoop) | independent_press | supplemental | 14 | 14 | 0 | 0 | 0 | 0 | 34.4 | 1 |
 | OffSec (offsec) | research | supplemental | 16 | 14 | 2 | 0 | 1 | 1 | 29.8 | 1 |
 | The Cyber Express (thecyberexpress) | independent_press | supplemental | 14 | 14 | 0 | 0 | 3 | 3 | 44.5 | 4 |
 | Exploit-DB (exploitdb) | reference_archive | supplemental | 13 | 13 | 0 | 0 | 0 | 0 | 30.6 | 1 |

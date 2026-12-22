@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-22T16:21:14.814836Z
-- Notizie: 1570 · selezionate: 1482 · scartate: 88
-- Notizie con PoC: 128 · link PoC archiviati: 4382
-- PoC locali: 1127
+- Snapshot: 2026-12-22T16:31:15.030988Z
+- Notizie: 1571 · selezionate: 1483 · scartate: 88
+- Notizie con PoC: 128 · link PoC archiviati: 4384
+- PoC locali: 1128
 
 ## Giorni
 
-- [2026-12-22](2026-12-22.md) — 108 notizie
+- [2026-12-22](2026-12-22.md) — 109 notizie
 - [2026-12-21](2026-12-21.md) — 120 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
@@ -66,13 +66,13 @@
 
 ## Categorie
 
-- **ai** — 372 notizie
+- **ai** — 373 notizie
 - **altro** — 34 notizie
 - **analisi** — 2 notizie
 - **breach** — 299 notizie
 - **cloud** — 159 notizie
 - **crypto** — 89 notizie
-- **difesa** — 298 notizie
+- **difesa** — 299 notizie
 - **identita** — 114 notizie
 - **malware** — 551 notizie
 - **mobile** — 67 notizie
@@ -126,7 +126,7 @@
 - **projectzero** — 5 notizie
 - **qualys** — 11 notizie
 - **rapid7** — 20 notizie
-- **record** — 15 notizie
+- **record** — 16 notizie
 - **sansisc** — 8 notizie
 - **securelist** — 12 notizie
 - **securityaffairs** — 26 notizie
@@ -376,6 +376,7 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | bleeping_gnews | US charges ShinyHunters members with operating BreachForums hacker forum |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | bleeping_gnews | US charges ShinyHunters members of operating BreachForums hacker forum |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | securityweek_gnews | US Charges Two Suspected ShinyHunters Hackers Held in France |
+| [2026-12-22](2026-12-22.md) | Selezionata | difesa | record | UK PM tells ministers to move faster on cyber defense as AI risk accelerates |
 | [2026-12-22](2026-12-22.md) | Selezionata | altro | thn | U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies |
 | [2026-12-22](2026-12-22.md) | Selezionata | altro | theregister | Two more alleged ShinyHunters named while accusations fly of murder-for-hire plot against ex-Google threat hunter |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | thn | Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym |
