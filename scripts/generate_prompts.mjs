@@ -18,6 +18,9 @@ const SKILLS = JSON.parse(fs.readFileSync(path.join(ROOT, 'scripts/offensive_ski
 const OUT_DIR = path.join(ROOT, 'prompts');
 const ANALYSIS_DIR = path.join(OUT_DIR, 'analysis');
 const INDEX_FILE = path.join(OUT_DIR, 'index.js');
+const USAGE_FILE = path.join(OUT_DIR, 'usage.json');
+const DAILY_BUDGET_USD = Math.max(0, Number(process.env.PROMPT_DAILY_BUDGET_USD ?? 0.20));
+const MONTHLY_BUDGET_USD = Math.max(0, Number(process.env.PROMPT_MONTHLY_BUDGET_USD ?? 1.50));
 const EVIDENCE_CACHE = process.env.PROMPT_EVIDENCE_CACHE || path.join(ROOT, '.cache', 'evidence');
 const PYTHON = process.env.PYTHON_BIN || 'python3';
 
@@ -118,11 +121,14 @@ async function chat({ model, messages, maxTokens = 6000, temperature = 0.15, tim
 }
 
 async function callJson({ model, messages, maxTokens, temperature, label, retryTruncated = false, reasoning = process.env.PROMPT_REASONING || 'off' }) {
+  if (!canSpend()) throw new Error('PROMPT_BUDGET_EXCEEDED');
   let last = '';
   let budget = maxTokens;
   for (let attempt = 1; attempt <= 3; attempt++) {
     try {
+      if (!canSpend()) throw new Error('PROMPT_BUDGET_EXCEEDED');
       const res = await chat({ model, messages, maxTokens: budget, temperature, reasoning });
+      recordSpend(res.usage, label);
       if (res.finishReason === 'length') {
         if (retryTruncated && budget < 16000) {
           budget = Math.min(16000, budget + 3500);
@@ -146,6 +152,32 @@ function readJson(file) {
   try { return JSON.parse(fs.readFileSync(file, 'utf8')); } catch { return null; }
 }
 function ensureDir(dir) { fs.mkdirSync(dir, { recursive: true }); }
+
+function loadPromptUsage() {
+  const today = new Date().toISOString().slice(0, 10);
+  const month = today.slice(0, 7);
+  let data = readJson(USAGE_FILE) || {};
+  if (data.day !== today) { data.day = today; data.day_usd = 0; }
+  if (data.month !== month) { data.month = month; data.month_usd = 0; }
+  data.day_usd = Number(data.day_usd) || 0;
+  data.month_usd = Number(data.month_usd) || 0;
+  return data;
+}
+let promptUsage = loadPromptUsage();
+function canSpend() {
+  if (DAILY_BUDGET_USD <= 0 || MONTHLY_BUDGET_USD <= 0) return false;
+  return promptUsage.day_usd < DAILY_BUDGET_USD && promptUsage.month_usd < MONTHLY_BUDGET_USD;
+}
+function recordSpend(usage, label = '') {
+  const cost = Math.max(0, Number(usage?.cost) || 0);
+  if (!cost) return;
+  promptUsage.day_usd = Number((promptUsage.day_usd + cost).toFixed(6));
+  promptUsage.month_usd = Number((promptUsage.month_usd + cost).toFixed(6));
+  promptUsage.last_run = new Date().toISOString();
+  promptUsage.last_label = label.slice(0, 120);
+  ensureDir(OUT_DIR);
+  fs.writeFileSync(USAGE_FILE, JSON.stringify(promptUsage, null, 2) + '\n');
+}
 
 // --- Raw evidence collection -------------------------------------------------
 
@@ -826,10 +858,11 @@ async function main() {
     entry.skillPackVersion === SKILLS.version && entry.skillKeys &&
     JSON.stringify(entry.skillKeys) === JSON.stringify(skillKeys);
 
-  let done = 0, generated = 0, failed = 0, analyzed = 0;
+  let done = 0, generated = 0, failed = 0, analyzed = 0, budgetStopped = false;
   let cursor = 0;
   async function worker() {
     while (true) {
+      if (budgetStopped) return;
       const idx = cursor++;
       if (idx >= selectedGroups.length) return;
       const group = selectedGroups[idx];
@@ -905,15 +938,21 @@ async function main() {
           console.log(`Progress groups ${done}/${selectedGroups.length} generated=${generated} analyses=${analyzed} failed=${failed}`);
         }
       } catch (error) {
+        const message = String(error?.message || error);
+        if (/PROMPT_BUDGET_EXCEEDED/.test(message)) {
+          budgetStopped = true;
+          console.error(`Budget raggiunto (${promptUsage.day_usd.toFixed(4)} USD oggi / ${MONTHLY_BUDGET_USD} USD mese): nuove generazioni fermate`);
+          return;
+        }
         failed++;
         done++;
-        console.error(`FAIL ${item.id} ${code || '-'} ${lang}: ${String(error?.message || error).slice(0, 220)}`);
+        console.error(`FAIL ${item.id} ${code || '-'} ${lang}: ${message.slice(0, 220)}`);
         if (failed >= 25 && generated === 0) throw new Error('OpenRouter requests are all failing; stopping');
       }
     }
   }
   await Promise.all(Array.from({ length: Math.min(CONCURRENCY, selectedGroups.length || 1) }, worker));
   writeIndex();
-  console.log(`Done: ${generated} prompts generated, ${analyzed} analyses, ${failed} failed, ${writtenIds.size} cached items`);
+  console.log(`Done: ${generated} prompts generated, ${analyzed} analyses, ${failed} failed, ${writtenIds.size} cached items; budget day=${promptUsage.day_usd.toFixed(4)} USD month=${promptUsage.month_usd.toFixed(4)} USD`);
 }
 main().catch(error => { console.error(error?.message || error); process.exit(1); });
