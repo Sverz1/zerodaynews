@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T22:12:57Z",
+  "generatedAt": "2026-12-22T22:22:54Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 31.1,
@@ -65,8 +65,8 @@
       "cve_items": 0,
       "discarded": 8,
       "hot": 0,
-      "items": 143,
-      "kept": 135,
+      "items": 144,
+      "kept": 136,
       "kept_ratio": 0.944,
       "kind": "aggregator",
       "name": "BleepingComputer",
@@ -147,7 +147,7 @@
       "kind": "authority",
       "name": "CISA",
       "poc_items": 7,
-      "primary_stories": 2,
+      "primary_stories": 3,
       "role": "primary_evidence",
       "status": "core",
       "stories": 4,
@@ -173,7 +173,7 @@
       "weight": 100
     },
     "citizenlab": {
-      "avg_score": 30.8,
+      "avg_score": 30.7,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -249,7 +249,7 @@
       "weight": 82
     },
     "cybersecurity360": {
-      "avg_score": 33.7,
+      "avg_score": 33.6,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -781,7 +781,7 @@
       "weight": 72
     },
     "record": {
-      "avg_score": 38.6,
+      "avg_score": 38.5,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
@@ -1067,7 +1067,7 @@
     },
     "thn": {
       "avg_score": 44.2,
-      "breaking": 1,
+      "breaking": 0,
       "commercial_interest": false,
       "cve_items": 14,
       "discarded": 1,
@@ -1078,7 +1078,7 @@
       "kind": "specialist_press",
       "name": "The Hacker News",
       "poc_items": 10,
-      "primary_stories": 8,
+      "primary_stories": 7,
       "role": "reporting",
       "status": "supplemental",
       "stories": 18,

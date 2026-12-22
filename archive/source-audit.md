@@ -1,14 +1,14 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-22T22:12:57Z
+Generated: 2026-12-22T22:22:54Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 251 | 249 | 2 | 0 | 1 | 2 | 32.7 | 11 |
-| BleepingComputer (bleeping_gnews) | aggregator | discovery | 143 | 135 | 8 | 0 | 0 | 0 | 30.0 | 19 |
+| BleepingComputer (bleeping_gnews) | aggregator | discovery | 144 | 136 | 8 | 0 | 0 | 0 | 30.0 | 19 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 129 | 121 | 8 | 0 | 0 | 0 | 28.9 | 16 |
 | CISA KEV (kev) | authority | core | 77 | 77 | 0 | 0 | 12 | 49 | 72.7 | 9 |
-| The Hacker News (thn) | specialist_press | supplemental | 67 | 66 | 1 | 1 | 7 | 10 | 44.2 | 18 |
+| The Hacker News (thn) | specialist_press | supplemental | 67 | 66 | 1 | 0 | 7 | 10 | 44.2 | 18 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 58 | 55 | 3 | 0 | 1 | 1 | 33.6 | 4 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 59 | 53 | 6 | 0 | 0 | 1 | 27.9 | 6 |
 | Wiz (wiz) | commercial_research | supplemental | 57 | 51 | 6 | 0 | 2 | 6 | 33.3 | 6 |
@@ -22,9 +22,9 @@ Generated: 2026-12-22T22:12:57Z
 | Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 26 | 23 | 3 | 0 | 0 | 0 | 28.1 | 5 |
 | Wired Security (wired) | independent_press | supplemental | 24 | 23 | 1 | 0 | 0 | 0 | 28.3 | 0 |
 | Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 21 | 21 | 0 | 0 | 0 | 0 | 31.1 | 2 |
-| Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 23 | 21 | 2 | 0 | 0 | 0 | 33.7 | 2 |
+| Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 23 | 21 | 2 | 0 | 0 | 0 | 33.6 | 2 |
 | Hackread (hackread) | independent_press | supplemental | 24 | 20 | 4 | 0 | 0 | 0 | 28.9 | 2 |
-| The Record (record) | independent_press | supplemental | 19 | 19 | 0 | 0 | 0 | 1 | 38.6 | 5 |
+| The Record (record) | independent_press | supplemental | 19 | 19 | 0 | 0 | 0 | 1 | 38.5 | 5 |
 | Snyk (snyk) | commercial_research | supplemental | 23 | 19 | 4 | 0 | 0 | 1 | 27.9 | 1 |
 | Rapid7 (rapid7) | commercial_research | supplemental | 21 | 18 | 3 | 0 | 4 | 7 | 47.2 | 2 |
 | CyberScoop (cyberscoop) | independent_press | supplemental | 17 | 17 | 0 | 0 | 0 | 0 | 35.3 | 2 |
@@ -36,7 +36,7 @@ Generated: 2026-12-22T22:12:57Z
 | The Cyber Express (thecyberexpress) | independent_press | supplemental | 14 | 14 | 0 | 0 | 3 | 3 | 44.3 | 5 |
 | Exploit-DB (exploitdb) | reference_archive | supplemental | 13 | 13 | 0 | 0 | 0 | 0 | 30.6 | 1 |
 | Microsoft Security (microsoft_security) | official_vendor | core | 14 | 13 | 1 | 0 | 1 | 1 | 35.0 | 0 |
-| Citizen Lab (citizenlab) | research | supplemental | 12 | 12 | 0 | 0 | 0 | 0 | 30.8 | 0 |
+| Citizen Lab (citizenlab) | research | supplemental | 12 | 12 | 0 | 0 | 0 | 0 | 30.7 | 0 |
 | Cloudflare Blog (cloudflareblog) | official_vendor | core | 14 | 12 | 2 | 0 | 0 | 0 | 31.9 | 1 |
 | Securelist (securelist) | commercial_research | supplemental | 12 | 12 | 0 | 0 | 1 | 1 | 36.9 | 0 |
 | Sonatype (sonatype) | commercial_research | supplemental | 12 | 12 | 0 | 0 | 1 | 2 | 39.3 | 1 |

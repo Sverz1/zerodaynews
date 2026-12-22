@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-22T22:10:52.422886Z
-- Notizie: 1621 · selezionate: 1531 · scartate: 90
+- Snapshot: 2026-12-22T22:20:51.724965Z
+- Notizie: 1622 · selezionate: 1532 · scartate: 90
 - Notizie con PoC: 127 · link PoC archiviati: 4377
 - PoC locali: 1128
 
 ## Giorni
 
-- [2026-12-22](2026-12-22.md) — 156 notizie
+- [2026-12-22](2026-12-22.md) — 157 notizie
 - [2026-12-21](2026-12-21.md) — 123 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
@@ -69,12 +69,12 @@
 - **ai** — 381 notizie
 - **altro** — 38 notizie
 - **analisi** — 2 notizie
-- **breach** — 309 notizie
-- **cloud** — 165 notizie
+- **breach** — 310 notizie
+- **cloud** — 166 notizie
 - **crypto** — 91 notizie
 - **difesa** — 304 notizie
 - **identita** — 121 notizie
-- **malware** — 568 notizie
+- **malware** — 569 notizie
 - **mobile** — 68 notizie
 - **network** — 151 notizie
 - **ot** — 46 notizie
@@ -90,7 +90,7 @@
 
 - **agendadigitale** — 21 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 143 notizie
+- **bleeping_gnews** — 144 notizie
 - **bleeping_mobile** — 8 notizie
 - **certagid** — 11 notizie
 - **checkpoint** — 16 notizie
@@ -445,6 +445,7 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | securelist | How I taught a fly to detect vishing emails |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | fulldisclosure | Hardcoded Azure Functions API Key in Built Brands (puffrelay.built.com) - 709 Employee Records, 5, 567 Vendor Records |
 | [2026-12-22](2026-12-22.md) | Selezionata | mobile | helpnet | Hackers use espionage-grade iPhone exploit kits to steal crypto, hijack social media accounts |
+| [2026-12-22](2026-12-22.md) | Selezionata | breach | bleeping_gnews | Hackers breach Microsoft Cloud Partner environments at Dicker Data |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | thecyberexpress | Hackers Hit Eurostar Supplier Days Before Christmas, Exposing Passenger Bookings |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | securityweek_gnews | Hackers Accessed Data of 26.5 Million Yazio Users |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | thn | Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials |
