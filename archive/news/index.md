@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-22T11:40:53.828636Z
-- Notizie: 1526 · selezionate: 1443 · scartate: 83
+- Snapshot: 2026-12-22T11:50:54.676905Z
+- Notizie: 1528 · selezionate: 1445 · scartate: 83
 - Notizie con PoC: 116 · link PoC archiviati: 4035
 - PoC locali: 1022
 
 ## Giorni
 
-- [2026-12-22](2026-12-22.md) — 67 notizie
+- [2026-12-22](2026-12-22.md) — 69 notizie
 - [2026-12-21](2026-12-21.md) — 119 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
@@ -69,17 +69,17 @@
 - **ai** — 354 notizie
 - **altro** — 32 notizie
 - **analisi** — 2 notizie
-- **breach** — 286 notizie
-- **cloud** — 152 notizie
-- **crypto** — 86 notizie
-- **difesa** — 288 notizie
-- **identita** — 109 notizie
-- **malware** — 535 notizie
+- **breach** — 287 notizie
+- **cloud** — 153 notizie
+- **crypto** — 87 notizie
+- **difesa** — 289 notizie
+- **identita** — 110 notizie
+- **malware** — 536 notizie
 - **mobile** — 65 notizie
 - **network** — 144 notizie
 - **ot** — 46 notizie
 - **policy** — 116 notizie
-- **redteam** — 472 notizie
+- **redteam** — 473 notizie
 - **ricerca** — 210 notizie
 - **supply** — 46 notizie
 - **threatintel** — 5 notizie
@@ -88,7 +88,7 @@
 
 ## Fonti
 
-- **agendadigitale** — 18 notizie
+- **agendadigitale** — 19 notizie
 - **amnesty** — 3 notizie
 - **bleeping_gnews** — 136 notizie
 - **bleeping_mobile** — 8 notizie
@@ -132,7 +132,7 @@
 - **securityaffairs** — 23 notizie
 - **securityweek_gnews** — 122 notizie
 - **sentinellabs** — 3 notizie
-- **snyk** — 20 notizie
+- **snyk** — 21 notizie
 - **sonatype** — 11 notizie
 - **sysdig** — 29 notizie
 - **talos** — 15 notizie
@@ -366,6 +366,7 @@
 
 | Data | Stato | Categoria | Fonte | Titolo |
 | --- | --- | --- | --- | --- |
+| [2026-12-22](2026-12-22.md) | Selezionata | malware | snyk | pymilvus 3.0.6: How a Hijacked sre-ci-robot Account Shipped a Credential Stealer Through Trusted Publishing |
 | [2026-12-22](2026-12-22.md) | Selezionata | cloud | helpnet | Your AI agent installed a package, but who checked what came with it? |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | infosecuritymag | Windows Updates Left Unpatched Weeks After Release |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | bleeping_gnews | US charges ShinyHunters members of operating BreachForums hacker forum |
@@ -392,6 +393,7 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | thecyberexpress | Hackers Hit Eurostar Supplier Days Before Christmas, Exposing Passenger Bookings |
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | helpnet | Federal Authorization to Operate (ATO) is a decision about trust |
 | [2026-12-22](2026-12-22.md) | Scartata | policy | hackernews | DeepSeek prices may be causing Anthropic to influence government regulations |
+| [2026-12-22](2026-12-22.md) | Selezionata | difesa | agendadigitale | DORA, NIS2 e rischio quantistico: come le direttive UE impattano la crittografia |
 | [2026-12-22](2026-12-22.md) | Scartata | malware | helpnet | Cybersecurity jobs available right now: December 22, 2026 |
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | agendadigitale | Crittografia post-quantum in Italia, le priorità per la sicurezza |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | cybersecurity360 | Crittografia post-quantistica nel settore finanziario: la sfida è il coordinamento |

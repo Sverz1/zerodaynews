@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-22T11:42:53Z
+Generated: 2026-12-22T11:52:46Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -13,20 +13,20 @@ Generated: 2026-12-22T11:42:53Z
 | Dark Reading (darkreading) | specialist_press | supplemental | 55 | 52 | 3 | 0 | 1 | 1 | 33.7 | 4 |
 | Wiz (wiz) | commercial_research | supplemental | 57 | 51 | 6 | 0 | 2 | 6 | 33.3 | 6 |
 | The Register (theregister) | independent_press | supplemental | 46 | 42 | 4 | 0 | 2 | 3 | 34.0 | 9 |
-| oss-sec (osssec) | community | supplemental | 31 | 31 | 0 | 0 | 0 | 0 | 45.4 | 1 |
+| oss-sec (osssec) | community | supplemental | 31 | 31 | 0 | 0 | 0 | 0 | 45.6 | 1 |
 | CISA (cisa) | authority | core | 30 | 30 | 0 | 1 | 6 | 7 | 63.8 | 3 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 30 | 29 | 1 | 1 | 1 | 1 | 36.2 | 3 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 27 | 27 | 0 | 0 | 0 | 0 | 32.2 | 2 |
-| Sysdig (sysdig) | commercial_research | supplemental | 29 | 27 | 2 | 0 | 0 | 4 | 33.6 | 4 |
+| Sysdig (sysdig) | commercial_research | supplemental | 29 | 27 | 2 | 0 | 0 | 4 | 33.5 | 4 |
 | Security Affairs (securityaffairs) | independent_press | supplemental | 23 | 22 | 1 | 1 | 6 | 5 | 46.9 | 5 |
 | Wired Security (wired) | independent_press | supplemental | 23 | 22 | 1 | 0 | 0 | 0 | 28.0 | 0 |
 | Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 24 | 21 | 3 | 0 | 0 | 0 | 27.2 | 4 |
+| Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 19 | 19 | 0 | 0 | 0 | 0 | 31.1 | 2 |
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 21 | 19 | 2 | 0 | 0 | 0 | 33.8 | 2 |
-| Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 18 | 18 | 0 | 0 | 0 | 0 | 30.8 | 2 |
 | Hackread (hackread) | independent_press | supplemental | 22 | 18 | 4 | 0 | 0 | 0 | 28.3 | 1 |
 | Rapid7 (rapid7) | commercial_research | supplemental | 20 | 17 | 3 | 0 | 4 | 5 | 44.9 | 2 |
+| Snyk (snyk) | commercial_research | supplemental | 21 | 17 | 4 | 0 | 0 | 1 | 27.0 | 1 |
 | Check Point Research (checkpoint) | commercial_research | supplemental | 16 | 16 | 0 | 0 | 0 | 1 | 32.0 | 1 |
-| Snyk (snyk) | commercial_research | supplemental | 20 | 16 | 4 | 0 | 0 | 1 | 26.3 | 1 |
 | Unit 42 (unit42) | commercial_research | supplemental | 16 | 16 | 0 | 0 | 1 | 2 | 37.7 | 2 |
 | Cisco Talos (talos) | commercial_research | supplemental | 15 | 15 | 0 | 0 | 2 | 2 | 36.5 | 0 |
 | OffSec (offsec) | research | supplemental | 16 | 14 | 2 | 0 | 1 | 1 | 29.8 | 1 |
@@ -38,7 +38,7 @@ Generated: 2026-12-22T11:42:53Z
 | CERT-AGID (certagid) | authority | core | 11 | 11 | 0 | 0 | 0 | 0 | 34.5 | 0 |
 | Hacker News (hackernews) | aggregator | discovery | 23 | 11 | 12 | 0 | 0 | 0 | 15.1 | 1 |
 | KrebsOnSecurity (krebsonsecurity) | specialist_press | supplemental | 11 | 11 | 0 | 0 | 0 | 0 | 31.8 | 1 |
-| The Record (record) | independent_press | supplemental | 11 | 11 | 0 | 0 | 0 | 1 | 38.6 | 3 |
+| The Record (record) | independent_press | supplemental | 11 | 11 | 0 | 0 | 0 | 1 | 38.5 | 3 |
 | Sonatype (sonatype) | commercial_research | supplemental | 11 | 11 | 0 | 0 | 1 | 2 | 40.0 | 1 |
 | Citizen Lab (citizenlab) | research | supplemental | 10 | 10 | 0 | 0 | 0 | 0 | 29.6 | 0 |
 | Cloudflare Blog (cloudflareblog) | official_vendor | core | 11 | 10 | 1 | 0 | 0 | 0 | 32.7 | 1 |
