@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-22T13:40:52.142265Z
-- Notizie: 1546 · selezionate: 1461 · scartate: 85
+- Snapshot: 2026-12-22T13:50:50.976103Z
+- Notizie: 1547 · selezionate: 1462 · scartate: 85
 - Notizie con PoC: 116 · link PoC archiviati: 4035
 - PoC locali: 1022
 
 ## Giorni
 
-- [2026-12-22](2026-12-22.md) — 86 notizie
+- [2026-12-22](2026-12-22.md) — 87 notizie
 - [2026-12-21](2026-12-21.md) — 120 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
@@ -69,12 +69,12 @@
 - **ai** — 363 notizie
 - **altro** — 34 notizie
 - **analisi** — 2 notizie
-- **breach** — 291 notizie
-- **cloud** — 155 notizie
+- **breach** — 292 notizie
+- **cloud** — 156 notizie
 - **crypto** — 89 notizie
 - **difesa** — 292 notizie
 - **identita** — 112 notizie
-- **malware** — 542 notizie
+- **malware** — 543 notizie
 - **mobile** — 67 notizie
 - **network** — 146 notizie
 - **ot** — 46 notizie
@@ -108,7 +108,7 @@
 - **hackernews** — 24 notizie
 - **hackread** — 23 notizie
 - **hackthebox** — 10 notizie
-- **helpnet** — 33 notizie
+- **helpnet** — 34 notizie
 - **helpnet_mobile** — 5 notizie
 - **infosecuritymag** — 249 notizie
 - **intruder** — 5 notizie
@@ -428,6 +428,7 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | policy | cyberscoop | Beijing is recruiting the engineers behind American AI |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | thecyberexpress | Before You Log Off for Christmas, Australia’s Cyber Agency Has a Checklist |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | qualys | Australia’s Cyber Incidents: Lessons in Exposure Management and Risk Reduction |
+| [2026-12-22](2026-12-22.md) | Selezionata | breach | helpnet | Attackers breach Yodeck cloud, push malware to devices running customers’ screens |
 | [2026-12-22](2026-12-22.md) | Scartata | altro | hackernews | Astra Refuses to Write Code |
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | helpnet | Approving AI requests all day? The fix is fewer approvals, not more attention |
 | [2026-12-22](2026-12-22.md) | Selezionata | mobile | theregister | Apple wraps up another iPhone zero-day just in time for Christmas |

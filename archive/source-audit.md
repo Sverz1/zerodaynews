@@ -1,19 +1,19 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-22T13:43:36Z
+Generated: 2026-12-22T13:52:30Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 249 | 247 | 2 | 0 | 1 | 2 | 32.7 | 10 |
-| BleepingComputer (bleeping_gnews) | aggregator | discovery | 137 | 129 | 8 | 0 | 0 | 0 | 30.0 | 17 |
-| SecurityWeek (securityweek_gnews) | aggregator | discovery | 125 | 118 | 7 | 0 | 0 | 0 | 29.2 | 12 |
+| BleepingComputer (bleeping_gnews) | aggregator | discovery | 137 | 129 | 8 | 0 | 0 | 0 | 29.9 | 17 |
+| SecurityWeek (securityweek_gnews) | aggregator | discovery | 125 | 118 | 7 | 0 | 0 | 0 | 29.1 | 12 |
 | CISA KEV (kev) | authority | core | 75 | 75 | 0 | 0 | 14 | 41 | 71.8 | 8 |
 | The Hacker News (thn) | specialist_press | supplemental | 64 | 63 | 1 | 1 | 6 | 10 | 44.4 | 15 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 56 | 53 | 3 | 0 | 1 | 1 | 33.6 | 4 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 59 | 53 | 6 | 0 | 0 | 1 | 27.9 | 6 |
 | Wiz (wiz) | commercial_research | supplemental | 57 | 51 | 6 | 0 | 2 | 6 | 33.3 | 6 |
 | The Register (theregister) | independent_press | supplemental | 47 | 43 | 4 | 0 | 2 | 3 | 34.2 | 9 |
-| Help Net Security (helpnet) | specialist_press | supplemental | 33 | 31 | 2 | 0 | 1 | 1 | 35.0 | 2 |
+| Help Net Security (helpnet) | specialist_press | supplemental | 34 | 32 | 2 | 0 | 1 | 1 | 35.2 | 2 |
 | oss-sec (osssec) | community | supplemental | 31 | 31 | 0 | 0 | 0 | 0 | 45.4 | 1 |
 | CISA (cisa) | authority | core | 30 | 30 | 0 | 0 | 6 | 7 | 63.8 | 3 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 27 | 27 | 0 | 0 | 0 | 0 | 32.1 | 2 |
@@ -34,7 +34,7 @@ Generated: 2026-12-22T13:43:36Z
 | CyberScoop (cyberscoop) | independent_press | supplemental | 13 | 13 | 0 | 0 | 0 | 0 | 33.9 | 1 |
 | Exploit-DB (exploitdb) | reference_archive | supplemental | 13 | 13 | 0 | 0 | 0 | 0 | 30.6 | 1 |
 | Microsoft Security (microsoft_security) | official_vendor | core | 14 | 13 | 1 | 0 | 1 | 1 | 35.2 | 0 |
-| The Record (record) | independent_press | supplemental | 13 | 13 | 0 | 0 | 0 | 1 | 38.8 | 3 |
+| The Record (record) | independent_press | supplemental | 13 | 13 | 0 | 0 | 0 | 1 | 38.7 | 3 |
 | Securelist (securelist) | commercial_research | supplemental | 12 | 12 | 0 | 0 | 1 | 1 | 37.0 | 0 |
 | CERT-AGID (certagid) | authority | core | 11 | 11 | 0 | 0 | 0 | 0 | 34.4 | 0 |
 | Hacker News (hackernews) | aggregator | discovery | 24 | 11 | 13 | 0 | 0 | 0 | 14.4 | 1 |
