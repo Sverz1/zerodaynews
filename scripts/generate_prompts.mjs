@@ -34,6 +34,8 @@ const CONCURRENCY = Math.max(1, Math.min(64, Number(process.env.PROMPT_CONCURREN
 const LIMIT = Math.max(0, Number(process.env.PROMPT_LIMIT) || 0);
 const LANGS = (process.env.PROMPT_LANGS || 'it,en').split(',').map(x => x.trim()).filter(x => x === 'it' || x === 'en');
 const MODES = (process.env.PROMPT_MODES || 'fix,defense,red,purple').split(',').map(x => x.trim()).filter(x => AI.MODES.includes(x));
+const REFINE_MODES = new Set((process.env.PROMPT_REFINE_MODES ?? 'red,purple').split(',').map(x => x.trim()).filter(x => MODES.includes(x)));
+const PROMPT_STYLE_VERSION = 'concise-v1';
 const BATCH_SIZE = Math.max(1, Math.min(6, Number(process.env.PROMPT_BATCH_SIZE) || 6));
 const FORCE = process.env.PROMPT_FORCE === '1';
 const POC_LIMIT = Math.max(1, Math.min(8, Number(process.env.PROMPT_POC_LIMIT) || 5));
@@ -692,12 +694,12 @@ function outputRules(lang, modes) {
     'Return ONLY a valid JSON object with exactly these keys: ' + JSON.stringify(modes) + '.',
     'Each value must be one complete ready-to-copy operational prompt string in ' + language + '.',
     'Do not wrap the JSON in markdown fences. Escape newlines as JSON strings. No preamble, no explanation after the JSON.',
-    'Each prompt target length: 450-750 words. Be dense, vertical, concrete and operational, not generic. Do not expand with filler.',
+    'Each prompt must be concise and operational: target 250-380 words in English or 280-420 words in Italian, and stay within 1400-2200 characters (hard cap 2200 characters). Use short headings and compact numbered phases; omit filler, repetition, long preambles, obvious explanations and generic checklists.',
     'Use only supplied URLs, CVEs, versions, paths, commands and PoC facts. Never invent links or fixed versions. Mark missing facts [DA VERIFICARE] or [TO VERIFY].',
     'Never use em/en long dashes; use plain hyphens.',
-    'Include authorization/scope gate, numbered phases, concrete commands or requests (or explicit placeholders), pass/fail criteria, evidence capture, stop conditions, cleanup/rollback and final report format.',
-    'Explicitly reference which raw CVE facts, advisory/patch diff facts, vulnerable code path and audited PoC files/behavior the operator must rely on.',
-    'If a patch diff exists, explain what it changes and use it for the Fix phase; if not, state patch_status and use official version/advisory/local CLI checks only.',
+    'Include compact authorization/scope gate, numbered phases, concrete commands or requests (or explicit placeholders), pass/fail criteria, evidence capture, stop conditions, cleanup/rollback and final report format.',
+    'Explicitly reference the exact raw CVE facts, advisory/patch diff facts, vulnerable code path and audited PoC files/behavior the operator must rely on, without repeating long evidence excerpts.',
+    'If a patch diff exists, explain in one line what it changes and use it for the Fix phase; if not, state patch_status and use official version/advisory/local CLI checks only.',
     'MODE-SPECIFIC PRECISION: RED is an offensive pentester/red teamer: active controlled exploit, vertical step-by-step payload/request construction, stealth and evasive tradecraft (low-noise recon, throttling/jitter, encoding/parser awareness, log footprint, cleanup, deconfliction). PURPLE first performs that stealthy offensive exploit, then proves log detection, applies the fix and verifies closure. DEFENSE and IDENTIFY BREACH read logs, hunt breach evidence, produce concrete detection queries and containment/escalation; never run payloads. FIX executes the official fix/mitigation and verifies closure WITHOUT executing any exploit or active PoC, using local CLI/version/package/config/diff/health checks and reporting that no exploit validation was run. RECOVERY restores safely with backup/rollback and monitoring.',
     'Do not claim a PoC works without auditing it. Never instruct persistence, DoS, real data exfiltration, third-party targeting or destructive payloads.'
   ].join('\n');
@@ -736,7 +738,7 @@ function refineMessages({ item, code, lang, modes, evidence, analysis, skillKeys
     'Your job is to REFINE draft operational prompts so they are strictly grounded in the raw CVE/PoC evidence, genuinely vertical and safe.',
     'Read the raw evidence excerpt and analysis dossier, compare each draft sentence against them, and remove or mark any unsupported claim, invented version, invented command, invented URL or generic filler.',
     'Check that every prompt names the exact CVE/product/component, applies the relevant vertical skill checks, uses the raw patch diff/vulnerable code path and audited PoC files/behavior only when supported, and includes authorization gates, concrete phases, evidence, stop conditions, cleanup and report format.',
-    'Keep the same language and same mode keys. Strengthen specificity, operational sequencing and pass/fail criteria. Do not shorten away required safety gates.',
+    'Keep the same language and same mode keys. Strengthen specificity, operational sequencing and pass/fail criteria, but compress wording aggressively: every final prompt must stay within the same 1400-2200 character hard cap. Preserve required safety gates, exact evidence facts, stop conditions and report format; do not add filler or repeat the draft.',
     'Return ONLY the refined JSON object with the same keys; no commentary, no markdown fences.',
     skillBlock(skillKeys),
     modeBlock(modes)
@@ -753,6 +755,7 @@ function refineMessages({ item, code, lang, modes, evidence, analysis, skillKeys
     '',
     'REFINEMENT CHECKLIST:',
     '- Remove any claim not backed by raw CVE, PoC excerpt, analysis or supplied link.',
+    '- Compress and de-duplicate aggressively; keep only operational substance and exact facts; target 1400-2200 characters.',
     '- Replace generic advice with exact phase steps, checks, inputs, expected outputs and pass/fail conditions.',
     '- Verification must use the actual PoC mechanism or a concrete minimal validator from the CVE facts.',
     '- Fix any wrong mode scope (defense/identifyBreach/recovery must not run active exploits).',
@@ -772,7 +775,7 @@ async function requestModeJson({ stage, item, code, lang, modes, evidence, analy
   const messages = stage === 'draft'
     ? draftMessages({ item, code, lang, modes, evidence, analysis, skillKeys })
     : refineMessages({ item, code, lang, modes, evidence, analysis, skillKeys, drafts });
-  const maxTokens = Math.max(4000, Math.min(15000, 2200 * modes.length));
+  const maxTokens = Math.max(2400, Math.min(8000, 1200 * modes.length));
   const reasoning = stage === 'draft' ? (process.env.PROMPT_DRAFT_REASONING || 'off') : (process.env.PROMPT_REFINE_REASONING || 'off');
   const result = await callJson({
     model, messages, maxTokens,
@@ -880,6 +883,32 @@ async function main() {
 
   const caches = new Map();
   const writtenIds = new Set(fs.readdirSync(OUT_DIR).filter(name => /^[a-f0-9]{8}\.json$/.test(name)).map(name => name.replace(/\.json$/, '')));
+  const promptReuse = new Map();
+  const reuseKeyOf = (entry, fallbackKey = '') => {
+    const parts = String(fallbackKey).split(':');
+    const code = entry.selectedCode || (parts[0] && parts[0] !== '-' ? parts[0] : '');
+    const langKey = entry.language || parts[1] || '';
+    const mode = entry.mode || parts[2] || '';
+    if (!['it', 'en'].includes(langKey) || !mode) return '';
+    return `${code || '-'}:${langKey}:${mode}`;
+  };
+  const rememberReuse = (id, cache) => {
+    for (const [key, entry] of Object.entries(cache)) {
+      if (!entry?.prompt || entry.pipeline !== PIPELINE_VERSION || entry.refined !== true || entry.analysisVersion !== ANALYSIS_VERSION) continue;
+      const mapKey = reuseKeyOf(entry, key);
+      if (!mapKey) continue;
+      const prev = promptReuse.get(mapKey);
+      if (!prev || String(entry.generatedAt || '') > String(prev.entry.generatedAt || '')) {
+        promptReuse.set(mapKey, { entry, fromId: id });
+      }
+    }
+  };
+  for (const name of fs.readdirSync(OUT_DIR)) {
+    if (!/^[a-f0-9]{8}\.json$/.test(name)) continue;
+    const data = readJson(path.join(OUT_DIR, name));
+    if (!data || typeof data !== 'object') continue;
+    rememberReuse(name.replace(/\.json$/, ''), data);
+  }
   const writeIndex = () => {
     const ids = {};
     for (const id of [...writtenIds].sort()) ids[id] = 1;
@@ -914,7 +943,7 @@ async function main() {
     entry.skillPackVersion === SKILLS.version && entry.skillKeys &&
     JSON.stringify(entry.skillKeys) === JSON.stringify(skillKeys);
 
-  let done = 0, generated = 0, failed = 0, analyzed = 0, budgetStopped = false;
+  let done = 0, generated = 0, failed = 0, analyzed = 0, reused = 0, budgetStopped = false;
   let dryGroups = 0, dryPrompts = 0, dryAnalyses = 0;
   let cursor = 0;
   async function worker() {
@@ -952,6 +981,34 @@ async function main() {
         const analysisFresh = analysisEntry && analysisEntry.analysisVersion === ANALYSIS_VERSION &&
           analysisEntry.evidenceSha === evidence.sha && analysisEntry.analysis;
         todo = FORCE ? modes : modes.filter((mode, i) => !validEntry(cache[keys[i]], evidence, skillKeys));
+        if (!FORCE && todo.length) {
+          const reusedModes = [];
+          for (const mode of todo) {
+            const mapKey = `${code || '-'}:${lang}:${mode}`;
+            const source = promptReuse.get(mapKey);
+            if (!source || source.fromId === item.id) continue;
+            const key = `${code || '-'}:${lang}:${mode}`;
+            cache[key] = {
+              ...source.entry,
+              language: lang,
+              selectedCode: code || '',
+              mode,
+              evidenceSha: evidence.sha,
+              skillPackVersion: SKILLS.version,
+              skillKeys,
+              generatedAt: new Date().toISOString(),
+              reusedFrom: source.fromId,
+              reusedAt: new Date().toISOString()
+            };
+            reusedModes.push(mode);
+            reused++;
+            if (!DRY_RUN) persist(item.id);
+          }
+          if (reusedModes.length) {
+            todo = todo.filter(mode => !reusedModes.includes(mode));
+            rememberReuse(item.id, cache);
+          }
+        }
         if (!todo.length) { done++; continue; }
         if (DRY_RUN) {
           dryGroups++;
@@ -976,17 +1033,23 @@ async function main() {
             skillKeys, drafts: null, model: MODEL
           });
           if (process.env.PROMPT_DEBUG === '1') console.error(`DRAFT ${item.id} ${code || '-'} ${lang} ${Date.now() - td}ms`);
-          const tr = Date.now();
-          const refined = await generateModeBatch({
-            stage: 'refine', item, code, lang, modes: batch, evidence, analysis,
-            skillKeys, drafts: draft.prompts, model: REFINE_MODEL
-          });
-          if (process.env.PROMPT_DEBUG === '1') console.error(`REFINE ${item.id} ${code || '-'} ${lang} ${Date.now() - tr}ms`);
+          const refineBatch = batch.filter(mode => REFINE_MODES.has(mode));
+          let refined = { prompts: {}, model: REFINE_MODEL };
+          if (refineBatch.length) {
+            const tr = Date.now();
+            const draftsForRefine = Object.fromEntries(refineBatch.map(mode => [mode, draft.prompts[mode]]));
+            refined = await generateModeBatch({
+              stage: 'refine', item, code, lang, modes: refineBatch, evidence, analysis,
+              skillKeys, drafts: draftsForRefine, model: REFINE_MODEL
+            });
+            if (process.env.PROMPT_DEBUG === '1') console.error(`REFINE ${item.id} ${code || '-'} ${lang} ${Date.now() - tr}ms`);
+          }
           for (const mode of batch) {
             const key = `${code || '-'}:${lang}:${mode}`;
+            const refineApplied = refineBatch.includes(mode);
             cache[key] = {
-              prompt: refined.prompts[mode],
-              model: refined.model || REFINE_MODEL,
+              prompt: refined.prompts[mode] || draft.prompts[mode],
+              model: refineApplied ? (refined.model || REFINE_MODEL) : (draft.model || MODEL),
               draftModel: draft.model || MODEL,
               analysisModel: analysis.model || ANALYSIS_MODEL,
               generatedAt: new Date().toISOString(),
@@ -994,6 +1057,8 @@ async function main() {
               selectedCode: code || '',
               mode,
               refined: true,
+              refineApplied,
+              styleVersion: PROMPT_STYLE_VERSION,
               pipeline: PIPELINE_VERSION,
               analysisVersion: ANALYSIS_VERSION,
               evidenceSha: evidence.sha,
@@ -1010,6 +1075,7 @@ async function main() {
             generated++;
           }
           persist(item.id);
+          rememberReuse(item.id, cache);
         }
         done++;
         if (done % 10 === 0 || done === selectedGroups.length) {
@@ -1032,6 +1098,6 @@ async function main() {
   await Promise.all(Array.from({ length: Math.min(CONCURRENCY, selectedGroups.length || 1) }, worker));
   writeIndex();
   if (DRY_RUN) console.log(`Dry run: ${dryGroups} groups / ${dryPrompts} prompts / ${dryAnalyses} analyses would be generated; existing cache=${writtenIds.size} items`);
-  console.log(`Done: ${generated} prompts generated, ${analyzed} analyses, ${failed} failed, ${writtenIds.size} cached items; budget day=${promptUsage.day_usd.toFixed(4)} USD month=${promptUsage.month_usd.toFixed(4)} USD`);
+  console.log(`Done: ${generated} prompts generated, ${analyzed} analyses, ${failed} failed, ${reused} reused, ${writtenIds.size} cached items; budget day=${promptUsage.day_usd.toFixed(4)} USD month=${promptUsage.month_usd.toFixed(4)} USD`);
 }
 main().catch(error => { console.error(error?.message || error); process.exit(1); });

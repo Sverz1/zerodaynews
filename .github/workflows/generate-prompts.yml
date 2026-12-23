@@ -31,6 +31,7 @@ jobs:
           OPENROUTER_MODEL: deepseek/deepseek-v4.1-flash-1214
           PROMPT_CONCURRENCY: "16"
           PROMPT_BATCH_SIZE: "4"
+          PROMPT_REFINE_MODES: "red,purple"
           PROMPT_DRAFT_REASONING: "off"
           PROMPT_REFINE_REASONING: "off"
           PROMPT_ANALYSIS_REASONING: "low"
