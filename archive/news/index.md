@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-23T14:31:16.931840Z
-- Notizie: 1694 · selezionate: 1590 · scartate: 104
+- Snapshot: 2026-12-23T14:40:58.351812Z
+- Notizie: 1698 · selezionate: 1593 · scartate: 105
 - Notizie con PoC: 129 · link PoC archiviati: 4537
 - PoC locali: 1137
 
 ## Giorni
 
-- [2026-12-23](2026-12-23.md) — 56 notizie
+- [2026-12-23](2026-12-23.md) — 60 notizie
 - [2026-12-22](2026-12-22.md) — 168 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
 - [2026-12-20](2026-12-20.md) — 18 notizie
@@ -66,25 +66,25 @@
 
 ## Categorie
 
-- **ai** — 409 notizie
-- **altro** — 42 notizie
+- **ai** — 410 notizie
+- **altro** — 43 notizie
 - **analisi** — 2 notizie
 - **breach** — 324 notizie
 - **cloud** — 169 notizie
 - **crypto** — 96 notizie
-- **difesa** — 326 notizie
+- **difesa** — 327 notizie
 - **identita** — 127 notizie
-- **malware** — 589 notizie
+- **malware** — 591 notizie
 - **mobile** — 74 notizie
 - **network** — 156 notizie
 - **ot** — 46 notizie
 - **policy** — 129 notizie
-- **redteam** — 522 notizie
+- **redteam** — 523 notizie
 - **ricerca** — 225 notizie
 - **supply** — 51 notizie
 - **threatintel** — 5 notizie
-- **vulnerabilita** — 732 notizie
-- **webapp** — 245 notizie
+- **vulnerabilita** — 733 notizie
+- **webapp** — 246 notizie
 
 ## Fonti
 
@@ -100,12 +100,12 @@
 - **cloudflareblog** — 14 notizie
 - **crowdstrike** — 10 notizie
 - **cyberscoop** — 17 notizie
-- **cybersecurity360** — 29 notizie
+- **cybersecurity360** — 30 notizie
 - **darkreading** — 60 notizie
 - **exploitdb** — 13 notizie
 - **fulldisclosure** — 27 notizie
 - **githubsecurity** — 4 notizie
-- **hackernews** — 31 notizie
+- **hackernews** — 32 notizie
 - **hackread** — 24 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 55 notizie
@@ -126,11 +126,11 @@
 - **projectzero** — 5 notizie
 - **qualys** — 11 notizie
 - **rapid7** — 21 notizie
-- **record** — 19 notizie
+- **record** — 20 notizie
 - **sansisc** — 9 notizie
 - **securelist** — 13 notizie
 - **securityaffairs** — 30 notizie
-- **securityweek_gnews** — 134 notizie
+- **securityweek_gnews** — 135 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 23 notizie
 - **sonatype** — 12 notizie
@@ -399,6 +399,7 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | mobile | thn | WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats |
 | [2026-12-23](2026-12-23.md) | Selezionata | breach | securityweek_gnews | Voya Financial Discloses Data Breach Impacting Thousands |
 | [2026-12-23](2026-12-23.md) | Selezionata | breach | securityweek_gnews | Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk |
+| [2026-12-23](2026-12-23.md) | Scartata | altro | hackernews | Undocumented Hacker News Features |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | securityaffairs | U.S. CISA adds ServiceNow and Apple flaws to its Known Exploited Vulnerabilities catalog |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | helpnet | They had backups, but 54% got only part of their data back |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | securelist | The signed checkpoint that told two different stories: the Verus-Ethereum incident |
@@ -422,6 +423,8 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | infosecuritymag | Ivanti Takes ITSM Service Offline After ARTEX Attack |
 | [2026-12-23](2026-12-23.md) | Selezionata | ricerca | trailofbits | It’s 10 p.m. Do you know what your crypto is doing? |
 | [2026-12-23](2026-12-23.md) | Selezionata | breach | thecyberexpress | IKEA Data Breach: Customer Review Data Copied in Third-Party Cyberattack |
+| [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | cybersecurity360 | IIS2Bleed, oltre la patch: anatomia dell’exploit e strategie di difesa per i server IIS |
+| [2026-12-23](2026-12-23.md) | Selezionata | malware | record | Hackers test bank accounts after cyberattack on French accounting software firm |
 | [2026-12-23](2026-12-23.md) | Selezionata | mobile | thn | Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets |
 | [2026-12-23](2026-12-23.md) | Selezionata | breach | thn | Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | helpnet | Google DeepMind adds security checks between AI agents and their actions |
@@ -448,6 +451,7 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | mobile | malwarebytes | Apple fixes exploited iPhone flaw in latest security update |
 | [2026-12-23](2026-12-23.md) | Selezionata | breach | helpnet | Alleged ShinyHunters members accused of hacking over 60 companies, founding BreachForums |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | helpnet | AI-driven attack forces Ivanti to shut down its cloud ITSM platform |
+| [2026-12-23](2026-12-23.md) | Selezionata | difesa | securityweek_gnews | AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | helpnet | A 90-day plan for securing enterprise AI |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | thn | 548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | snyk | pymilvus 3.0.6: How a Hijacked sre-ci-robot Account Shipped a Credential Stealer Through Trusted Publishing |
