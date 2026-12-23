@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-23T22:31:06.380614Z
-- Notizie: 1734 · selezionate: 1624 · scartate: 110
+- Snapshot: 2026-12-23T22:40:49.660918Z
+- Notizie: 1735 · selezionate: 1625 · scartate: 110
 - Notizie con PoC: 134 · link PoC archiviati: 4551
 - PoC locali: 1140
 
 ## Giorni
 
-- [2026-12-23](2026-12-23.md) — 94 notizie
+- [2026-12-23](2026-12-23.md) — 95 notizie
 - [2026-12-22](2026-12-22.md) — 170 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
 - [2026-12-20](2026-12-20.md) — 18 notizie
@@ -66,7 +66,7 @@
 
 ## Categorie
 
-- **ai** — 421 notizie
+- **ai** — 422 notizie
 - **altro** — 47 notizie
 - **analisi** — 2 notizie
 - **breach** — 334 notizie
@@ -83,7 +83,7 @@
 - **ricerca** — 228 notizie
 - **supply** — 52 notizie
 - **threatintel** — 5 notizie
-- **vulnerabilita** — 750 notizie
+- **vulnerabilita** — 751 notizie
 - **webapp** — 249 notizie
 
 ## Fonti
@@ -129,7 +129,7 @@
 - **record** — 24 notizie
 - **sansisc** — 9 notizie
 - **securelist** — 13 notizie
-- **securityaffairs** — 31 notizie
+- **securityaffairs** — 32 notizie
 - **securityweek_gnews** — 136 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 24 notizie
@@ -487,6 +487,7 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | thn | Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware |
 | [2026-12-23](2026-12-23.md) | Selezionata | mobile | malwarebytes | Apple fixes exploited iPhone flaw in latest security update |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | thn | Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner |
+| [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | securityaffairs | Anthropic Says Its OSS Scanner Helped Fix More Than 21,000 Vulnerabilities |
 | [2026-12-23](2026-12-23.md) | Selezionata | breach | helpnet | Alleged ShinyHunters members accused of hacking over 60 companies, founding BreachForums |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | helpnet | AI-driven attack forces Ivanti to shut down its cloud ITSM platform |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | securityweek_gnews | AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe |

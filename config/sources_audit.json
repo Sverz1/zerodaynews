@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T22:34:31Z",
+  "generatedAt": "2026-12-23T22:42:55Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 30.0,
@@ -857,22 +857,22 @@
       "weight": 72
     },
     "securityaffairs": {
-      "avg_score": 45.9,
+      "avg_score": 45.6,
       "breaking": 1,
       "commercial_interest": false,
       "cve_items": 8,
       "discarded": 2,
       "hot": 6,
-      "items": 31,
-      "kept": 29,
-      "kept_ratio": 0.935,
+      "items": 32,
+      "kept": 30,
+      "kept_ratio": 0.938,
       "kind": "independent_press",
       "name": "Security Affairs",
       "poc_items": 6,
       "primary_stories": 2,
       "role": "reporting",
       "status": "supplemental",
-      "stories": 8,
+      "stories": 9,
       "weight": 82
     },
     "securityweek_gnews": {
@@ -1066,7 +1066,7 @@
       "weight": 82
     },
     "thn": {
-      "avg_score": 43.3,
+      "avg_score": 43.2,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 15,
@@ -1078,10 +1078,10 @@
       "kind": "specialist_press",
       "name": "The Hacker News",
       "poc_items": 10,
-      "primary_stories": 9,
+      "primary_stories": 10,
       "role": "reporting",
       "status": "supplemental",
-      "stories": 17,
+      "stories": 18,
       "weight": 78
     },
     "trailofbits": {
