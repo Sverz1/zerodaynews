@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T00:38:08Z",
+  "generatedAt": "2026-12-23T00:43:10Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 30.9,
@@ -420,7 +420,7 @@
       "weight": 72
     },
     "helpnet": {
-      "avg_score": 33.6,
+      "avg_score": 33.5,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
@@ -781,7 +781,7 @@
       "weight": 72
     },
     "record": {
-      "avg_score": 38.4,
+      "avg_score": 38.3,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
@@ -1066,7 +1066,7 @@
       "weight": 82
     },
     "thn": {
-      "avg_score": 44.2,
+      "avg_score": 44.1,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 14,
