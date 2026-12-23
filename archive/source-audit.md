@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-23T17:38:19Z
+Generated: 2026-12-23T17:43:26Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -11,7 +11,7 @@ Generated: 2026-12-23T17:38:19Z
 | CISA KEV (kev) | authority | core | 77 | 77 | 0 | 0 | 12 | 49 | 72.6 | 9 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 60 | 56 | 4 | 0 | 1 | 1 | 32.8 | 4 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 59 | 52 | 7 | 0 | 0 | 1 | 27.3 | 6 |
-| oss-sec (osssec) | community | supplemental | 51 | 51 | 0 | 0 | 0 | 0 | 50.8 | 1 |
+| oss-sec (osssec) | community | supplemental | 51 | 51 | 0 | 0 | 0 | 0 | 50.7 | 1 |
 | Wiz (wiz) | commercial_research | supplemental | 57 | 50 | 7 | 0 | 2 | 6 | 32.9 | 6 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 55 | 49 | 6 | 0 | 2 | 2 | 31.8 | 6 |
 | The Register (theregister) | independent_press | supplemental | 48 | 43 | 5 | 0 | 2 | 3 | 33.1 | 9 |
@@ -24,7 +24,7 @@ Generated: 2026-12-23T17:38:19Z
 | Wired Security (wired) | independent_press | supplemental | 26 | 25 | 1 | 0 | 0 | 0 | 28.5 | 0 |
 | Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 23 | 23 | 0 | 0 | 0 | 0 | 30.3 | 2 |
 | The Record (record) | independent_press | supplemental | 22 | 22 | 0 | 0 | 0 | 1 | 37.3 | 5 |
-| Hackread (hackread) | independent_press | supplemental | 24 | 20 | 4 | 0 | 0 | 0 | 28.1 | 2 |
+| Hackread (hackread) | independent_press | supplemental | 24 | 20 | 4 | 0 | 0 | 0 | 28.0 | 2 |
 | Snyk (snyk) | commercial_research | supplemental | 24 | 19 | 5 | 0 | 0 | 1 | 26.5 | 1 |
 | CyberScoop (cyberscoop) | independent_press | supplemental | 18 | 18 | 0 | 0 | 0 | 0 | 34.1 | 2 |
 | Rapid7 (rapid7) | commercial_research | supplemental | 21 | 18 | 3 | 0 | 4 | 7 | 46.8 | 2 |
@@ -37,7 +37,7 @@ Generated: 2026-12-23T17:38:19Z
 | OffSec (offsec) | research | supplemental | 16 | 14 | 2 | 0 | 1 | 1 | 29.8 | 1 |
 | CERT-AGID (certagid) | authority | core | 13 | 13 | 0 | 0 | 0 | 0 | 35.8 | 0 |
 | Exploit-DB (exploitdb) | reference_archive | supplemental | 13 | 13 | 0 | 0 | 0 | 0 | 30.6 | 1 |
-| Securelist (securelist) | commercial_research | supplemental | 13 | 13 | 0 | 0 | 1 | 1 | 36.7 | 0 |
+| Securelist (securelist) | commercial_research | supplemental | 13 | 13 | 0 | 0 | 1 | 1 | 36.6 | 0 |
 | Citizen Lab (citizenlab) | research | supplemental | 12 | 12 | 0 | 0 | 0 | 0 | 30.4 | 0 |
 | Cloudflare Blog (cloudflareblog) | official_vendor | core | 14 | 12 | 2 | 0 | 0 | 0 | 31.3 | 1 |
 | Sonatype (sonatype) | commercial_research | supplemental | 12 | 12 | 0 | 0 | 1 | 2 | 39.0 | 1 |
