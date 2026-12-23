@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-23T12:17:19Z",
+  "generatedAt": "2026-12-23T12:22:55Z",
   "sources": {
     "agendadigitale": {
-      "avg_score": 30.7,
+      "avg_score": 30.6,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -59,7 +59,7 @@
       "weight": 72
     },
     "bleeping_gnews": {
-      "avg_score": 29.7,
+      "avg_score": 29.6,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -420,22 +420,22 @@
       "weight": 72
     },
     "helpnet": {
-      "avg_score": 33.5,
+      "avg_score": 32.1,
       "breaking": 0,
       "commercial_interest": false,
-      "cve_items": 1,
-      "discarded": 3,
-      "hot": 1,
-      "items": 45,
-      "kept": 42,
-      "kept_ratio": 0.933,
+      "cve_items": 2,
+      "discarded": 6,
+      "hot": 2,
+      "items": 55,
+      "kept": 49,
+      "kept_ratio": 0.891,
       "kind": "specialist_press",
       "name": "Help Net Security",
-      "poc_items": 1,
+      "poc_items": 2,
       "primary_stories": 0,
       "role": "reporting",
       "status": "supplemental",
-      "stories": 5,
+      "stories": 6,
       "weight": 78
     },
     "helpnet_mobile": {
@@ -553,15 +553,15 @@
       "weight": 78
     },
     "malwarebytes": {
-      "avg_score": 27.8,
+      "avg_score": 28.4,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
       "discarded": 3,
       "hot": 0,
-      "items": 26,
-      "kept": 23,
-      "kept_ratio": 0.885,
+      "items": 27,
+      "kept": 24,
+      "kept_ratio": 0.889,
       "kind": "specialist_press",
       "name": "Malwarebytes Labs",
       "poc_items": 0,
@@ -872,7 +872,7 @@
       "primary_stories": 2,
       "role": "reporting",
       "status": "supplemental",
-      "stories": 9,
+      "stories": 8,
       "weight": 82
     },
     "securityweek_gnews": {
@@ -976,7 +976,7 @@
       "commercial_interest": true,
       "cve_items": 2,
       "discarded": 0,
-      "hot": 2,
+      "hot": 1,
       "items": 15,
       "kept": 15,
       "kept_ratio": 1.0,
