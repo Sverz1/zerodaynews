@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-23T05:03:50Z
+Generated: 2026-12-23T05:13:23Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -11,14 +11,14 @@ Generated: 2026-12-23T05:03:50Z
 | The Hacker News (thn) | specialist_press | supplemental | 67 | 66 | 1 | 0 | 6 | 10 | 44.0 | 18 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 59 | 56 | 3 | 0 | 1 | 1 | 33.6 | 4 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 59 | 52 | 7 | 0 | 0 | 1 | 27.4 | 6 |
-| oss-sec (osssec) | community | supplemental | 49 | 49 | 0 | 0 | 0 | 0 | 50.7 | 1 |
+| oss-sec (osssec) | community | supplemental | 49 | 49 | 0 | 0 | 0 | 0 | 50.6 | 1 |
 | Wiz (wiz) | commercial_research | supplemental | 55 | 49 | 6 | 0 | 2 | 6 | 33.4 | 6 |
 | The Register (theregister) | independent_press | supplemental | 48 | 43 | 5 | 0 | 2 | 3 | 33.3 | 9 |
-| Help Net Security (helpnet) | specialist_press | supplemental | 36 | 33 | 3 | 0 | 1 | 1 | 33.2 | 3 |
+| Help Net Security (helpnet) | specialist_press | supplemental | 37 | 34 | 3 | 0 | 1 | 1 | 33.3 | 3 |
 | CISA (cisa) | authority | core | 30 | 30 | 0 | 1 | 6 | 7 | 64.1 | 4 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 27 | 27 | 0 | 0 | 0 | 0 | 31.4 | 2 |
 | Sysdig (sysdig) | commercial_research | supplemental | 29 | 27 | 2 | 0 | 0 | 4 | 33.4 | 4 |
-| Security Affairs (securityaffairs) | independent_press | supplemental | 28 | 26 | 2 | 2 | 7 | 6 | 45.4 | 9 |
+| Security Affairs (securityaffairs) | independent_press | supplemental | 28 | 26 | 2 | 2 | 7 | 6 | 45.3 | 9 |
 | Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 26 | 23 | 3 | 0 | 0 | 0 | 27.9 | 5 |
 | Wired Security (wired) | independent_press | supplemental | 24 | 23 | 1 | 0 | 0 | 0 | 28.2 | 0 |
 | Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 21 | 21 | 0 | 0 | 0 | 0 | 30.7 | 2 |
