@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-23T07:52:48Z
+Generated: 2026-12-23T08:08:52Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -11,7 +11,7 @@ Generated: 2026-12-23T07:52:48Z
 | The Hacker News (thn) | specialist_press | supplemental | 67 | 66 | 1 | 0 | 6 | 10 | 43.9 | 18 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 59 | 56 | 3 | 0 | 1 | 1 | 33.5 | 4 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 59 | 52 | 7 | 0 | 0 | 1 | 27.4 | 6 |
-| oss-sec (osssec) | community | supplemental | 51 | 51 | 0 | 0 | 0 | 0 | 50.3 | 1 |
+| oss-sec (osssec) | community | supplemental | 51 | 51 | 0 | 0 | 0 | 0 | 50.2 | 1 |
 | Wiz (wiz) | commercial_research | supplemental | 55 | 49 | 6 | 0 | 2 | 6 | 33.4 | 6 |
 | The Register (theregister) | independent_press | supplemental | 48 | 43 | 5 | 0 | 2 | 3 | 33.3 | 9 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 41 | 38 | 3 | 0 | 1 | 1 | 33.4 | 3 |
@@ -20,8 +20,8 @@ Generated: 2026-12-23T07:52:48Z
 | Sysdig (sysdig) | commercial_research | supplemental | 29 | 27 | 2 | 0 | 0 | 4 | 33.4 | 4 |
 | Security Affairs (securityaffairs) | independent_press | supplemental | 28 | 26 | 2 | 2 | 7 | 6 | 45.2 | 9 |
 | Wired Security (wired) | independent_press | supplemental | 25 | 24 | 1 | 0 | 0 | 0 | 28.4 | 0 |
+| Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 23 | 23 | 0 | 0 | 0 | 0 | 30.9 | 2 |
 | Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 26 | 23 | 3 | 0 | 0 | 0 | 27.9 | 5 |
-| Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 21 | 21 | 0 | 0 | 0 | 0 | 30.5 | 2 |
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 23 | 21 | 2 | 0 | 0 | 0 | 33.0 | 2 |
 | Hackread (hackread) | independent_press | supplemental | 24 | 20 | 4 | 0 | 0 | 0 | 28.5 | 2 |
 | The Record (record) | independent_press | supplemental | 19 | 19 | 0 | 0 | 0 | 1 | 37.8 | 5 |

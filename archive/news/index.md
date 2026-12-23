@@ -1,14 +1,14 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-23T07:50:51.936920Z
-- Notizie: 1637 · selezionate: 1542 · scartate: 95
+- Snapshot: 2026-12-23T08:01:24.447135Z
+- Notizie: 1639 · selezionate: 1544 · scartate: 95
 - Notizie con PoC: 128 · link PoC archiviati: 4426
 - PoC locali: 1137
 
 ## Giorni
 
-- [2026-12-23](2026-12-23.md) — 14 notizie
-- [2026-12-22](2026-12-22.md) — 165 notizie
+- [2026-12-23](2026-12-23.md) — 15 notizie
+- [2026-12-22](2026-12-22.md) — 166 notizie
 - [2026-12-21](2026-12-21.md) — 123 notizie
 - [2026-12-20](2026-12-20.md) — 18 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
@@ -66,19 +66,19 @@
 
 ## Categorie
 
-- **ai** — 385 notizie
+- **ai** — 386 notizie
 - **altro** — 40 notizie
 - **analisi** — 2 notizie
 - **breach** — 310 notizie
 - **cloud** — 163 notizie
 - **crypto** — 92 notizie
-- **difesa** — 309 notizie
+- **difesa** — 310 notizie
 - **identita** — 122 notizie
 - **malware** — 572 notizie
 - **mobile** — 69 notizie
 - **network** — 155 notizie
 - **ot** — 46 notizie
-- **policy** — 124 notizie
+- **policy** — 126 notizie
 - **redteam** — 512 notizie
 - **ricerca** — 221 notizie
 - **supply** — 50 notizie
@@ -88,7 +88,7 @@
 
 ## Fonti
 
-- **agendadigitale** — 21 notizie
+- **agendadigitale** — 23 notizie
 - **amnesty** — 3 notizie
 - **bleeping_gnews** — 146 notizie
 - **bleeping_mobile** — 9 notizie
@@ -397,6 +397,7 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | helpnet | They had backups, but 54% got only part of their data back |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | microsoft_security | Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | helpnet | Someone pasted confidential data into a chatbot? Here’s what to ask first |
+| [2026-12-23](2026-12-23.md) | Selezionata | policy | agendadigitale | Se Claude ci denuncia all’FBI: ma quale privacy sui chatbot |
 | [2026-12-23](2026-12-23.md) | Selezionata | policy | wired | Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | Mail-Make versions before 0.24.0 for Perl (7 CVEs) |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | helpnet | GHOSTS: Free user simulation framework for cyber training and exercise |
@@ -488,6 +489,7 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | ricerca | trailofbits | Escaping the Lean web editor's sandbox |
 | [2026-12-22](2026-12-22.md) | Selezionata | policy | citizenlab | EU Plenary Debate on AdFection |
 | [2026-12-22](2026-12-22.md) | Scartata | policy | hackernews | DeepSeek prices may be causing Anthropic to influence government regulations |
+| [2026-12-22](2026-12-22.md) | Selezionata | difesa | agendadigitale | DSA, segnalatori attendibili: come funzionano le notifiche prioritarie |
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | agendadigitale | DORA, NIS2 e rischio quantistico: come le direttive UE impattano la crittografia |
 | [2026-12-22](2026-12-22.md) | Scartata | malware | helpnet | Cybersecurity jobs available right now: December 22, 2026 |
 | [2026-12-22](2026-12-22.md) | Selezionata | altro | hackernews | Cyberattack forces Japan's Suntory to halt alcohol, food shipments |

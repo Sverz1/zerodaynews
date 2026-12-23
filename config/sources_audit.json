@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-23T07:52:48Z",
+  "generatedAt": "2026-12-23T08:08:52Z",
   "sources": {
     "agendadigitale": {
-      "avg_score": 30.5,
+      "avg_score": 30.9,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
       "discarded": 0,
       "hot": 0,
-      "items": 21,
-      "kept": 21,
+      "items": 23,
+      "kept": 23,
       "kept_ratio": 1.0,
       "kind": "specialist_press",
       "name": "Agenda Digitale Sicurezza",
@@ -667,7 +667,7 @@
       "weight": 84
     },
     "osssec": {
-      "avg_score": 50.3,
+      "avg_score": 50.2,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 39,
