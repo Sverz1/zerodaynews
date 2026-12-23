@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T21:13:26Z",
+  "generatedAt": "2026-12-23T21:23:16Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 30.1,
@@ -192,7 +192,7 @@
       "weight": 84
     },
     "cloudflareblog": {
-      "avg_score": 29.3,
+      "avg_score": 29.2,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -667,7 +667,7 @@
       "weight": 84
     },
     "osssec": {
-      "avg_score": 50.5,
+      "avg_score": 50.4,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 39,
@@ -838,7 +838,7 @@
       "weight": 84
     },
     "securelist": {
-      "avg_score": 36.6,
+      "avg_score": 36.5,
       "breaking": 0,
       "commercial_interest": true,
       "cve_items": 1,
@@ -1104,7 +1104,7 @@
       "weight": 84
     },
     "unit42": {
-      "avg_score": 37.6,
+      "avg_score": 37.5,
       "breaking": 0,
       "commercial_interest": true,
       "cve_items": 2,
