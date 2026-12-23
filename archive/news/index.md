@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-23T10:31:10.655749Z
-- Notizie: 1660 · selezionate: 1562 · scartate: 98
+- Snapshot: 2026-12-23T10:40:54.035235Z
+- Notizie: 1662 · selezionate: 1563 · scartate: 99
 - Notizie con PoC: 128 · link PoC archiviati: 4426
 - PoC locali: 1137
 
 ## Giorni
 
-- [2026-12-23](2026-12-23.md) — 35 notizie
+- [2026-12-23](2026-12-23.md) — 37 notizie
 - [2026-12-22](2026-12-22.md) — 166 notizie
 - [2026-12-21](2026-12-21.md) — 124 notizie
 - [2026-12-20](2026-12-20.md) — 18 notizie
@@ -66,19 +66,19 @@
 
 ## Categorie
 
-- **ai** — 396 notizie
+- **ai** — 397 notizie
 - **altro** — 41 notizie
 - **analisi** — 2 notizie
 - **breach** — 315 notizie
 - **cloud** — 164 notizie
 - **crypto** — 93 notizie
-- **difesa** — 315 notizie
+- **difesa** — 317 notizie
 - **identita** — 123 notizie
 - **malware** — 580 notizie
 - **mobile** — 71 notizie
 - **network** — 154 notizie
 - **ot** — 46 notizie
-- **policy** — 127 notizie
+- **policy** — 128 notizie
 - **redteam** — 516 notizie
 - **ricerca** — 222 notizie
 - **supply** — 50 notizie
@@ -100,7 +100,7 @@
 - **cloudflareblog** — 14 notizie
 - **crowdstrike** — 10 notizie
 - **cyberscoop** — 17 notizie
-- **cybersecurity360** — 26 notizie
+- **cybersecurity360** — 28 notizie
 - **darkreading** — 59 notizie
 - **exploitdb** — 13 notizie
 - **fulldisclosure** — 27 notizie
@@ -403,6 +403,7 @@
 | [2026-12-23](2026-12-23.md) | Scartata | altro | hackernews | Tell HN: Claude Is Stopping My Everything |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | microsoft_security | Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | helpnet | Someone pasted confidential data into a chatbot? Here’s what to ask first |
+| [2026-12-23](2026-12-23.md) | Selezionata | difesa | cybersecurity360 | Shadow AI: il rischio più pericoloso legato all’AI è già in azienda |
 | [2026-12-23](2026-12-23.md) | Selezionata | policy | agendadigitale | Se Claude ci denuncia all’FBI: ma quale privacy sui chatbot |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | cybersecurity360 | NIS2 e misure rafforzate: vediamo se siamo giunti al traguardo |
 | [2026-12-23](2026-12-23.md) | Selezionata | policy | wired | Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place |
@@ -418,6 +419,7 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | cybersecurity360 | DevSecOps e AI: come ridurre i falsi positivi nell’analisi di sicurezza del codice |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | helpnet | Defending against agentic attacks without replacing your security stack |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | microsoft_security | Defending against a critical JSON.parse vulnerability in Node.js |
+| [2026-12-23](2026-12-23.md) | Scartata | difesa | cybersecurity360 | Decreto Cyber Resilience Act: responsabilità dei fabbricanti e multe |
 | [2026-12-23](2026-12-23.md) | Scartata | difesa | cybersecurity360 | Cyber Resilience Act e Cyber Solidarity Act: i decreti italiani |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | CryptX versions before 0.092_001 for Perl (2 CVEs) |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | securityweek_gnews | Critical Trellix Vulnerabilities Linked to Zero-Day Attacks |
