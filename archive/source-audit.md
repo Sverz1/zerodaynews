@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-23T06:47:53Z
+Generated: 2026-12-23T06:53:57Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -11,7 +11,7 @@ Generated: 2026-12-23T06:47:53Z
 | The Hacker News (thn) | specialist_press | supplemental | 67 | 66 | 1 | 0 | 6 | 10 | 43.9 | 18 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 59 | 56 | 3 | 0 | 1 | 1 | 33.5 | 4 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 59 | 52 | 7 | 0 | 0 | 1 | 27.4 | 6 |
-| oss-sec (osssec) | community | supplemental | 51 | 51 | 0 | 0 | 0 | 0 | 50.4 | 1 |
+| oss-sec (osssec) | community | supplemental | 51 | 51 | 0 | 0 | 0 | 0 | 50.3 | 1 |
 | Wiz (wiz) | commercial_research | supplemental | 55 | 49 | 6 | 0 | 2 | 6 | 33.4 | 6 |
 | The Register (theregister) | independent_press | supplemental | 48 | 43 | 5 | 0 | 2 | 3 | 33.3 | 9 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 40 | 37 | 3 | 0 | 1 | 1 | 33.4 | 3 |
@@ -23,7 +23,7 @@ Generated: 2026-12-23T06:47:53Z
 | Wired Security (wired) | independent_press | supplemental | 24 | 23 | 1 | 0 | 0 | 0 | 28.2 | 0 |
 | Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 21 | 21 | 0 | 0 | 0 | 0 | 30.6 | 2 |
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 23 | 21 | 2 | 0 | 0 | 0 | 33.1 | 2 |
-| Hackread (hackread) | independent_press | supplemental | 24 | 20 | 4 | 0 | 0 | 0 | 28.6 | 2 |
+| Hackread (hackread) | independent_press | supplemental | 24 | 20 | 4 | 0 | 0 | 0 | 28.5 | 2 |
 | The Record (record) | independent_press | supplemental | 19 | 19 | 0 | 0 | 0 | 1 | 37.9 | 5 |
 | Snyk (snyk) | commercial_research | supplemental | 23 | 19 | 4 | 0 | 0 | 1 | 27.8 | 1 |
 | Rapid7 (rapid7) | commercial_research | supplemental | 21 | 18 | 3 | 0 | 4 | 7 | 47.1 | 2 |
@@ -42,7 +42,7 @@ Generated: 2026-12-23T06:47:53Z
 | Sonatype (sonatype) | commercial_research | supplemental | 12 | 12 | 0 | 0 | 1 | 2 | 39.2 | 1 |
 | CERT-AGID (certagid) | authority | core | 11 | 11 | 0 | 0 | 0 | 0 | 34.3 | 0 |
 | KrebsOnSecurity (krebsonsecurity) | specialist_press | supplemental | 11 | 11 | 0 | 0 | 0 | 0 | 31.6 | 1 |
-| PortSwigger Research (portswiggerresearch) | research | supplemental | 11 | 11 | 0 | 0 | 0 | 0 | 33.5 | 0 |
+| PortSwigger Research (portswiggerresearch) | research | supplemental | 11 | 11 | 0 | 0 | 0 | 0 | 33.4 | 0 |
 | CrowdStrike (crowdstrike) | commercial_research | supplemental | 10 | 10 | 0 | 0 | 2 | 2 | 39.9 | 0 |
 | JFrog (jfrog) | commercial_research | supplemental | 10 | 10 | 0 | 0 | 0 | 0 | 29.4 | 0 |
 | Qualys (qualys) | commercial_research | supplemental | 11 | 10 | 1 | 1 | 1 | 2 | 37.3 | 2 |
