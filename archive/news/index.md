@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-23T08:10:49.719011Z
-- Notizie: 1641 · selezionate: 1546 · scartate: 95
+- Snapshot: 2026-12-23T08:20:51.055720Z
+- Notizie: 1642 · selezionate: 1547 · scartate: 95
 - Notizie con PoC: 128 · link PoC archiviati: 4426
 - PoC locali: 1137
 
 ## Giorni
 
-- [2026-12-23](2026-12-23.md) — 16 notizie
+- [2026-12-23](2026-12-23.md) — 17 notizie
 - [2026-12-22](2026-12-22.md) — 166 notizie
 - [2026-12-21](2026-12-21.md) — 124 notizie
 - [2026-12-20](2026-12-20.md) — 18 notizie
@@ -66,24 +66,24 @@
 
 ## Categorie
 
-- **ai** — 387 notizie
+- **ai** — 388 notizie
 - **altro** — 40 notizie
 - **analisi** — 2 notizie
 - **breach** — 311 notizie
 - **cloud** — 163 notizie
 - **crypto** — 92 notizie
-- **difesa** — 310 notizie
+- **difesa** — 311 notizie
 - **identita** — 122 notizie
-- **malware** — 572 notizie
+- **malware** — 573 notizie
 - **mobile** — 69 notizie
 - **network** — 155 notizie
 - **ot** — 46 notizie
 - **policy** — 126 notizie
-- **redteam** — 512 notizie
+- **redteam** — 513 notizie
 - **ricerca** — 221 notizie
 - **supply** — 50 notizie
 - **threatintel** — 5 notizie
-- **vulnerabilita** — 713 notizie
+- **vulnerabilita** — 714 notizie
 - **webapp** — 239 notizie
 
 ## Fonti
@@ -108,7 +108,7 @@
 - **hackernews** — 30 notizie
 - **hackread** — 24 notizie
 - **hackthebox** — 10 notizie
-- **helpnet** — 41 notizie
+- **helpnet** — 42 notizie
 - **helpnet_mobile** — 5 notizie
 - **infosecuritymag** — 246 notizie
 - **intruder** — 5 notizie
@@ -402,6 +402,7 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | Mail-Make versions before 0.24.0 for Perl (7 CVEs) |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | helpnet | GHOSTS: Free user simulation framework for cyber training and exercise |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | cybersecurity360 | DevSecOps e AI: come ridurre i falsi positivi nell’analisi di sicurezza del codice |
+| [2026-12-23](2026-12-23.md) | Selezionata | malware | helpnet | Defending against agentic attacks without replacing your security stack |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | microsoft_security | Defending against a critical JSON.parse vulnerability in Node.js |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | CryptX versions before 0.092_001 for Perl (2 CVEs) |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | securityweek_gnews | Critical Trellix Vulnerabilities Linked to Zero-Day Attacks |
