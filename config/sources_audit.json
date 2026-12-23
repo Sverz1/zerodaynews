@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T14:12:58Z",
+  "generatedAt": "2026-12-23T14:23:15Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 30.5,
@@ -306,7 +306,7 @@
       "weight": 68
     },
     "fulldisclosure": {
-      "avg_score": 31.0,
+      "avg_score": 30.9,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -781,7 +781,7 @@
       "weight": 72
     },
     "record": {
-      "avg_score": 37.3,
+      "avg_score": 37.2,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
@@ -952,7 +952,7 @@
       "weight": 72
     },
     "sysdig": {
-      "avg_score": 33.4,
+      "avg_score": 33.3,
       "breaking": 0,
       "commercial_interest": true,
       "cve_items": 4,
@@ -1009,7 +1009,7 @@
       "weight": 72
     },
     "thecyberexpress": {
-      "avg_score": 43.6,
+      "avg_score": 43.5,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 3,
