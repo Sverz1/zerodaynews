@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-23T13:40:58.267159Z
-- Notizie: 1690 · selezionate: 1588 · scartate: 102
+- Snapshot: 2026-12-23T13:50:52.599366Z
+- Notizie: 1691 · selezionate: 1588 · scartate: 103
 - Notizie con PoC: 129 · link PoC archiviati: 4537
 - PoC locali: 1137
 
 ## Giorni
 
-- [2026-12-23](2026-12-23.md) — 53 notizie
+- [2026-12-23](2026-12-23.md) — 54 notizie
 - [2026-12-22](2026-12-22.md) — 167 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
 - [2026-12-20](2026-12-20.md) — 18 notizie
@@ -66,7 +66,7 @@
 
 ## Categorie
 
-- **ai** — 407 notizie
+- **ai** — 408 notizie
 - **altro** — 42 notizie
 - **analisi** — 2 notizie
 - **breach** — 323 notizie
@@ -80,7 +80,7 @@
 - **ot** — 46 notizie
 - **policy** — 129 notizie
 - **redteam** — 521 notizie
-- **ricerca** — 224 notizie
+- **ricerca** — 225 notizie
 - **supply** — 51 notizie
 - **threatintel** — 5 notizie
 - **vulnerabilita** — 730 notizie
@@ -146,7 +146,7 @@
 - **watchtowr** — 1 notizie
 - **welivesecurity** — 59 notizie
 - **wired** — 26 notizie
-- **wiz** — 55 notizie
+- **wiz** — 56 notizie
 
 ## CVE
 
@@ -410,6 +410,7 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | bleeping_gnews | ServiceNow warns of AI Platform zero-day exploited in attacks |
 | [2026-12-23](2026-12-23.md) | Selezionata | policy | agendadigitale | Se Claude ci denuncia all’FBI: ma quale privacy sui chatbot |
 | [2026-12-23](2026-12-23.md) | Selezionata | identita | thn | Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins |
+| [2026-12-23](2026-12-23.md) | Scartata | ricerca | wiz | Santa’s Second List: Which AI Agents Are Naughty or Nice? |
 | [2026-12-23](2026-12-23.md) | Selezionata | breach | thn | Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | cybersecurity360 | Quantum computing, la doppia agenda dei Ceo tra investimenti e sicurezza |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | cybersecurity360 | NIS2 e misure rafforzate: vediamo se siamo giunti al traguardo |

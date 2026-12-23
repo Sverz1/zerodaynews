@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-23T13:43:46Z
+Generated: 2026-12-23T13:53:06Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -13,22 +13,22 @@ Generated: 2026-12-23T13:43:46Z
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 59 | 52 | 7 | 0 | 0 | 1 | 27.3 | 6 |
 | oss-sec (osssec) | community | supplemental | 51 | 51 | 0 | 0 | 0 | 0 | 50.4 | 1 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 55 | 49 | 6 | 0 | 2 | 2 | 32.0 | 6 |
-| Wiz (wiz) | commercial_research | supplemental | 55 | 49 | 6 | 0 | 2 | 6 | 33.4 | 6 |
+| Wiz (wiz) | commercial_research | supplemental | 56 | 49 | 7 | 0 | 2 | 6 | 32.8 | 6 |
 | The Register (theregister) | independent_press | supplemental | 48 | 43 | 5 | 0 | 2 | 3 | 33.2 | 9 |
 | CISA (cisa) | authority | core | 30 | 30 | 0 | 1 | 6 | 7 | 64.1 | 4 |
 | Security Affairs (securityaffairs) | independent_press | supplemental | 30 | 28 | 2 | 1 | 7 | 6 | 46.0 | 8 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 27 | 27 | 0 | 0 | 0 | 0 | 31.0 | 2 |
 | Sysdig (sysdig) | commercial_research | supplemental | 29 | 27 | 2 | 0 | 0 | 4 | 33.4 | 4 |
-| Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 29 | 25 | 4 | 0 | 0 | 0 | 33.7 | 2 |
+| Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 29 | 25 | 4 | 0 | 0 | 0 | 33.6 | 2 |
 | Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 28 | 25 | 3 | 0 | 0 | 0 | 28.7 | 6 |
 | Wired Security (wired) | independent_press | supplemental | 26 | 25 | 1 | 0 | 0 | 0 | 28.6 | 0 |
 | Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 23 | 23 | 0 | 0 | 0 | 0 | 30.6 | 2 |
 | Hackread (hackread) | independent_press | supplemental | 24 | 20 | 4 | 0 | 0 | 0 | 28.2 | 2 |
 | The Record (record) | independent_press | supplemental | 19 | 19 | 0 | 0 | 0 | 1 | 37.3 | 5 |
 | Snyk (snyk) | commercial_research | supplemental | 23 | 19 | 4 | 0 | 0 | 1 | 27.7 | 1 |
-| Rapid7 (rapid7) | commercial_research | supplemental | 21 | 18 | 3 | 0 | 4 | 7 | 47.0 | 2 |
+| Rapid7 (rapid7) | commercial_research | supplemental | 21 | 18 | 3 | 0 | 4 | 7 | 46.9 | 2 |
 | CyberScoop (cyberscoop) | independent_press | supplemental | 17 | 17 | 0 | 0 | 0 | 0 | 34.3 | 2 |
-| Unit 42 (unit42) | commercial_research | supplemental | 17 | 17 | 0 | 0 | 1 | 2 | 37.7 | 2 |
+| Unit 42 (unit42) | commercial_research | supplemental | 17 | 17 | 0 | 0 | 1 | 2 | 37.6 | 2 |
 | Check Point Research (checkpoint) | commercial_research | supplemental | 16 | 16 | 0 | 0 | 0 | 1 | 31.8 | 1 |
 | Hacker News (hackernews) | aggregator | discovery | 31 | 15 | 16 | 0 | 0 | 0 | 14.3 | 1 |
 | Microsoft Security (microsoft_security) | official_vendor | core | 16 | 15 | 1 | 1 | 2 | 2 | 38.7 | 0 |
@@ -37,7 +37,7 @@ Generated: 2026-12-23T13:43:46Z
 | OffSec (offsec) | research | supplemental | 16 | 14 | 2 | 0 | 1 | 1 | 29.8 | 1 |
 | CERT-AGID (certagid) | authority | core | 13 | 13 | 0 | 0 | 0 | 0 | 35.9 | 0 |
 | Exploit-DB (exploitdb) | reference_archive | supplemental | 13 | 13 | 0 | 0 | 0 | 0 | 30.6 | 1 |
-| Securelist (securelist) | commercial_research | supplemental | 13 | 13 | 0 | 0 | 1 | 1 | 36.8 | 0 |
+| Securelist (securelist) | commercial_research | supplemental | 13 | 13 | 0 | 0 | 1 | 1 | 36.7 | 0 |
 | Citizen Lab (citizenlab) | research | supplemental | 12 | 12 | 0 | 0 | 0 | 0 | 30.5 | 0 |
 | Cloudflare Blog (cloudflareblog) | official_vendor | core | 14 | 12 | 2 | 0 | 0 | 0 | 31.4 | 1 |
 | Sonatype (sonatype) | commercial_research | supplemental | 12 | 12 | 0 | 0 | 1 | 2 | 39.1 | 1 |
@@ -58,7 +58,7 @@ Generated: 2026-12-23T13:43:46Z
 | Metasploit Blog (metasploit_blog) | commercial_research | supplemental | 5 | 5 | 0 | 0 | 0 | 2 | 48.9 | 0 |
 | Google Project Zero (projectzero) | research | supplemental | 5 | 5 | 0 | 0 | 0 | 1 | 39.8 | 1 |
 | Amnesty Security Lab (amnesty) | research | supplemental | 3 | 3 | 0 | 0 | 0 | 0 | 31.1 | 0 |
-| GitHub Security (githubsecurity) | official_vendor | core | 4 | 3 | 1 | 0 | 0 | 0 | 31.1 | 0 |
+| GitHub Security (githubsecurity) | official_vendor | core | 4 | 3 | 1 | 0 | 0 | 0 | 31.0 | 0 |
 | SentinelLabs (sentinellabs) | commercial_research | supplemental | 3 | 3 | 0 | 0 | 0 | 0 | 31.0 | 0 |
 | ProjectDiscovery (projectdiscovery) | commercial_research | supplemental | 1 | 1 | 0 | 0 | 0 | 0 | 28.8 | 0 |
 | The DFIR Report (thedfirreport) | specialist_press | core | 1 | 1 | 0 | 0 | 0 | 1 | 78.1 | 0 |
