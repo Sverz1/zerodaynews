@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T03:13:07Z",
+  "generatedAt": "2026-12-23T03:23:44Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 30.8,
@@ -420,7 +420,7 @@
       "weight": 72
     },
     "helpnet": {
-      "avg_score": 33.4,
+      "avg_score": 33.3,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
@@ -520,7 +520,7 @@
       "commercial_interest": false,
       "cve_items": 77,
       "discarded": 0,
-      "hot": 13,
+      "hot": 12,
       "items": 77,
       "kept": 77,
       "kept_ratio": 1.0,
@@ -610,18 +610,18 @@
       "weight": 72
     },
     "microsoft_security": {
-      "avg_score": 34.9,
-      "breaking": 0,
+      "avg_score": 38.6,
+      "breaking": 1,
       "commercial_interest": false,
-      "cve_items": 1,
+      "cve_items": 2,
       "discarded": 1,
-      "hot": 1,
-      "items": 14,
-      "kept": 13,
-      "kept_ratio": 0.929,
+      "hot": 2,
+      "items": 15,
+      "kept": 14,
+      "kept_ratio": 0.933,
       "kind": "official_vendor",
       "name": "Microsoft Security",
-      "poc_items": 1,
+      "poc_items": 2,
       "primary_stories": 0,
       "role": "official_vendor",
       "status": "core",
@@ -781,7 +781,7 @@
       "weight": 72
     },
     "record": {
-      "avg_score": 38.2,
+      "avg_score": 38.1,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
@@ -1161,7 +1161,7 @@
       "weight": 78
     },
     "wired": {
-      "avg_score": 28.3,
+      "avg_score": 28.2,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,

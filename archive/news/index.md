@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-23T03:10:51.953626Z
-- Notizie: 1626 · selezionate: 1531 · scartate: 95
-- Notizie con PoC: 127 · link PoC archiviati: 4377
-- PoC locali: 1128
+- Snapshot: 2026-12-23T03:21:21.106232Z
+- Notizie: 1627 · selezionate: 1532 · scartate: 95
+- Notizie con PoC: 128 · link PoC archiviati: 4382
+- PoC locali: 1132
 
 ## Giorni
 
-- [2026-12-23](2026-12-23.md) — 3 notizie
+- [2026-12-23](2026-12-23.md) — 4 notizie
 - [2026-12-22](2026-12-22.md) — 165 notizie
 - [2026-12-21](2026-12-21.md) — 123 notizie
 - [2026-12-20](2026-12-20.md) — 18 notizie
@@ -72,19 +72,19 @@
 - **breach** — 308 notizie
 - **cloud** — 163 notizie
 - **crypto** — 92 notizie
-- **difesa** — 302 notizie
+- **difesa** — 303 notizie
 - **identita** — 120 notizie
 - **malware** — 571 notizie
 - **mobile** — 69 notizie
 - **network** — 152 notizie
 - **ot** — 46 notizie
 - **policy** — 122 notizie
-- **redteam** — 509 notizie
+- **redteam** — 510 notizie
 - **ricerca** — 220 notizie
 - **supply** — 50 notizie
 - **threatintel** — 5 notizie
-- **vulnerabilita** — 707 notizie
-- **webapp** — 235 notizie
+- **vulnerabilita** — 708 notizie
+- **webapp** — 236 notizie
 
 ## Fonti
 
@@ -118,7 +118,7 @@
 - **malwarebytes** — 26 notizie
 - **metasploit** — 8 notizie
 - **metasploit_blog** — 5 notizie
-- **microsoft_security** — 14 notizie
+- **microsoft_security** — 15 notizie
 - **offsec** — 16 notizie
 - **osssec** — 49 notizie
 - **portswiggerresearch** — 11 notizie
@@ -284,6 +284,7 @@
 - **CVE-2026-142119** — 1 notizie
 - **CVE-2026-142383** — 3 notizie
 - **CVE-2026-142748** — 18 notizie
+- **CVE-2026-143945** — 1 notizie
 - **CVE-2026-144285** — 1 notizie
 - **CVE-2026-144435** — 1 notizie
 - **CVE-2026-145459** — 4 notizie
@@ -392,6 +393,7 @@
 | Data | Stato | Categoria | Fonte | Titolo |
 | --- | --- | --- | --- | --- |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | Mail-Make versions before 0.24.0 for Perl (7 CVEs) |
+| [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | microsoft_security | Defending against a critical JSON.parse vulnerability in Node.js |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | CryptX versions before 0.092_001 for Perl (2 CVEs) |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | CHI for Perl (5 CVEs) |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | snyk | pymilvus 3.0.6: How a Hijacked sre-ci-robot Account Shipped a Credential Stealer Through Trusted Publishing |
