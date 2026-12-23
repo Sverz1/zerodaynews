@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-23T09:50:51.186006Z
-- Notizie: 1655 · selezionate: 1558 · scartate: 97
+- Snapshot: 2026-12-23T10:01:29.412944Z
+- Notizie: 1657 · selezionate: 1560 · scartate: 97
 - Notizie con PoC: 128 · link PoC archiviati: 4426
 - PoC locali: 1137
 
 ## Giorni
 
-- [2026-12-23](2026-12-23.md) — 30 notizie
+- [2026-12-23](2026-12-23.md) — 32 notizie
 - [2026-12-22](2026-12-22.md) — 166 notizie
 - [2026-12-21](2026-12-21.md) — 124 notizie
 - [2026-12-20](2026-12-20.md) — 18 notizie
@@ -66,15 +66,15 @@
 
 ## Categorie
 
-- **ai** — 393 notizie
+- **ai** — 394 notizie
 - **altro** — 40 notizie
 - **analisi** — 2 notizie
-- **breach** — 314 notizie
+- **breach** — 315 notizie
 - **cloud** — 164 notizie
 - **crypto** — 93 notizie
 - **difesa** — 315 notizie
 - **identita** — 123 notizie
-- **malware** — 577 notizie
+- **malware** — 579 notizie
 - **mobile** — 71 notizie
 - **network** — 154 notizie
 - **ot** — 46 notizie
@@ -108,9 +108,9 @@
 - **hackernews** — 30 notizie
 - **hackread** — 24 notizie
 - **hackthebox** — 10 notizie
-- **helpnet** — 44 notizie
+- **helpnet** — 45 notizie
 - **helpnet_mobile** — 5 notizie
-- **infosecuritymag** — 247 notizie
+- **infosecuritymag** — 248 notizie
 - **intruder** — 5 notizie
 - **jfrog** — 10 notizie
 - **kev** — 77 notizie
@@ -407,6 +407,7 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | bleeping_gnews | Man pleads guilty to laundering crypto stolen in $190 million heist |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | Mail-Make versions before 0.24.0 for Perl (7 CVEs) |
 | [2026-12-23](2026-12-23.md) | Selezionata | cloud | bleeping_gnews | Ivanti shuts down ITSM cloud services after AI-driven cyberattack |
+| [2026-12-23](2026-12-23.md) | Selezionata | malware | infosecuritymag | Ivanti Takes ITSM Service Offline After ARTEX Attack |
 | [2026-12-23](2026-12-23.md) | Selezionata | breach | thn | Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | helpnet | Google DeepMind adds security checks between AI agents and their actions |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | helpnet | GHOSTS: Free user simulation framework for cyber training and exercise |
@@ -422,6 +423,7 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | securityweek_gnews | CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | CHI for Perl (5 CVEs) |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | helpnet | Blame for AI agent misbehavior falls on vendors and staff almost equally |
+| [2026-12-23](2026-12-23.md) | Selezionata | breach | helpnet | Alleged ShinyHunters members accused of hacking over 60 companies, founding BreachForums |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | helpnet | AI-driven attack forces Ivanti to shut down its cloud ITSM platform |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | helpnet | A 90-day plan for securing enterprise AI |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | snyk | pymilvus 3.0.6: How a Hijacked sre-ci-robot Account Shipped a Credential Stealer Through Trusted Publishing |

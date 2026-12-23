@@ -1,10 +1,10 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-23T09:53:15Z
+Generated: 2026-12-23T10:03:58Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 247 | 245 | 2 | 0 | 1 | 2 | 32.7 | 11 |
+| Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 248 | 246 | 2 | 0 | 1 | 2 | 32.7 | 11 |
 | BleepingComputer (bleeping_gnews) | aggregator | discovery | 148 | 138 | 10 | 0 | 0 | 0 | 29.5 | 21 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 133 | 124 | 9 | 0 | 0 | 0 | 28.8 | 16 |
 | CISA KEV (kev) | authority | core | 77 | 77 | 0 | 0 | 12 | 49 | 72.6 | 9 |
@@ -14,7 +14,7 @@ Generated: 2026-12-23T09:53:15Z
 | oss-sec (osssec) | community | supplemental | 51 | 51 | 0 | 0 | 0 | 0 | 50.7 | 1 |
 | Wiz (wiz) | commercial_research | supplemental | 55 | 49 | 6 | 0 | 2 | 6 | 33.4 | 6 |
 | The Register (theregister) | independent_press | supplemental | 48 | 43 | 5 | 0 | 2 | 3 | 33.3 | 9 |
-| Help Net Security (helpnet) | specialist_press | supplemental | 44 | 41 | 3 | 0 | 1 | 1 | 33.6 | 4 |
+| Help Net Security (helpnet) | specialist_press | supplemental | 45 | 42 | 3 | 0 | 1 | 1 | 33.7 | 5 |
 | CISA (cisa) | authority | core | 30 | 30 | 0 | 1 | 6 | 7 | 64.1 | 4 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 27 | 27 | 0 | 0 | 0 | 0 | 31.2 | 2 |
 | Security Affairs (securityaffairs) | independent_press | supplemental | 29 | 27 | 2 | 3 | 7 | 6 | 46.6 | 9 |
@@ -48,9 +48,9 @@ Generated: 2026-12-23T09:53:15Z
 | Qualys (qualys) | commercial_research | supplemental | 11 | 10 | 1 | 1 | 1 | 2 | 37.3 | 2 |
 | BleepingComputer Mobile (bleeping_mobile) | specialist_press | supplemental | 10 | 9 | 1 | 0 | 0 | 0 | 31.6 | 7 |
 | Hack The Box (hackthebox) | commercial_research | supplemental | 10 | 9 | 1 | 0 | 1 | 1 | 31.2 | 1 |
-| SANS ISC (sansisc) | research | supplemental | 9 | 9 | 0 | 0 | 0 | 0 | 25.9 | 0 |
+| SANS ISC (sansisc) | research | supplemental | 9 | 9 | 0 | 0 | 0 | 0 | 25.8 | 0 |
 | Tenable (tenable) | commercial_research | supplemental | 11 | 9 | 2 | 0 | 3 | 3 | 39.3 | 2 |
-| Trail of Bits (trailofbits) | research | supplemental | 8 | 8 | 0 | 0 | 0 | 2 | 42.5 | 1 |
+| Trail of Bits (trailofbits) | research | supplemental | 8 | 8 | 0 | 0 | 0 | 2 | 42.4 | 1 |
 | CISA News (cisanews) | authority | core | 6 | 6 | 0 | 0 | 0 | 0 | 34.1 | 2 |
 | Help Net Security Mobile (helpnet_mobile) | specialist_press | supplemental | 5 | 5 | 0 | 0 | 0 | 0 | 30.7 | 0 |
 | Intruder (intruder) | commercial_research | supplemental | 5 | 5 | 0 | 0 | 0 | 0 | 37.2 | 0 |

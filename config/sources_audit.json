@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T09:53:15Z",
+  "generatedAt": "2026-12-23T10:03:58Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 30.8,
@@ -420,22 +420,22 @@
       "weight": 72
     },
     "helpnet": {
-      "avg_score": 33.6,
+      "avg_score": 33.7,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
       "discarded": 3,
       "hot": 1,
-      "items": 44,
-      "kept": 41,
-      "kept_ratio": 0.932,
+      "items": 45,
+      "kept": 42,
+      "kept_ratio": 0.933,
       "kind": "specialist_press",
       "name": "Help Net Security",
       "poc_items": 1,
       "primary_stories": 0,
       "role": "reporting",
       "status": "supplemental",
-      "stories": 4,
+      "stories": 5,
       "weight": 78
     },
     "helpnet_mobile": {
@@ -464,8 +464,8 @@
       "cve_items": 2,
       "discarded": 2,
       "hot": 1,
-      "items": 247,
-      "kept": 245,
+      "items": 248,
+      "kept": 246,
       "kept_ratio": 0.992,
       "kind": "independent_press",
       "name": "Infosecurity Magazine",
@@ -819,7 +819,7 @@
       "weight": 84
     },
     "sansisc": {
-      "avg_score": 25.9,
+      "avg_score": 25.8,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -1085,7 +1085,7 @@
       "weight": 78
     },
     "trailofbits": {
-      "avg_score": 42.5,
+      "avg_score": 42.4,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 2,
