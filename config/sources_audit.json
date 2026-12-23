@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T14:47:56Z",
+  "generatedAt": "2026-12-23T14:53:23Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 30.5,
@@ -173,7 +173,7 @@
       "weight": 100
     },
     "citizenlab": {
-      "avg_score": 30.5,
+      "avg_score": 30.4,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -249,7 +249,7 @@
       "weight": 82
     },
     "cybersecurity360": {
-      "avg_score": 33.9,
+      "avg_score": 33.8,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -914,15 +914,15 @@
       "weight": 72
     },
     "snyk": {
-      "avg_score": 27.7,
+      "avg_score": 26.6,
       "breaking": 0,
       "commercial_interest": true,
       "cve_items": 1,
-      "discarded": 4,
+      "discarded": 5,
       "hot": 0,
-      "items": 23,
+      "items": 24,
       "kept": 19,
-      "kept_ratio": 0.826,
+      "kept_ratio": 0.792,
       "kind": "commercial_research",
       "name": "Snyk",
       "poc_items": 1,

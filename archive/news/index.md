@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-23T14:40:58.351812Z
-- Notizie: 1698 · selezionate: 1593 · scartate: 105
+- Snapshot: 2026-12-23T14:50:55.550368Z
+- Notizie: 1699 · selezionate: 1593 · scartate: 106
 - Notizie con PoC: 129 · link PoC archiviati: 4537
 - PoC locali: 1137
 
 ## Giorni
 
-- [2026-12-23](2026-12-23.md) — 60 notizie
+- [2026-12-23](2026-12-23.md) — 61 notizie
 - [2026-12-22](2026-12-22.md) — 168 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
 - [2026-12-20](2026-12-20.md) — 18 notizie
@@ -66,13 +66,13 @@
 
 ## Categorie
 
-- **ai** — 410 notizie
+- **ai** — 411 notizie
 - **altro** — 43 notizie
 - **analisi** — 2 notizie
 - **breach** — 324 notizie
 - **cloud** — 169 notizie
 - **crypto** — 96 notizie
-- **difesa** — 327 notizie
+- **difesa** — 328 notizie
 - **identita** — 127 notizie
 - **malware** — 591 notizie
 - **mobile** — 74 notizie
@@ -80,7 +80,7 @@
 - **ot** — 46 notizie
 - **policy** — 129 notizie
 - **redteam** — 523 notizie
-- **ricerca** — 225 notizie
+- **ricerca** — 226 notizie
 - **supply** — 51 notizie
 - **threatintel** — 5 notizie
 - **vulnerabilita** — 733 notizie
@@ -132,7 +132,7 @@
 - **securityaffairs** — 30 notizie
 - **securityweek_gnews** — 135 notizie
 - **sentinellabs** — 3 notizie
-- **snyk** — 23 notizie
+- **snyk** — 24 notizie
 - **sonatype** — 12 notizie
 - **sysdig** — 29 notizie
 - **talos** — 15 notizie
@@ -419,6 +419,7 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | policy | wired | Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | bleeping_gnews | Man pleads guilty to laundering crypto stolen in $190 million heist |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | Mail-Make versions before 0.24.0 for Perl (7 CVEs) |
+| [2026-12-23](2026-12-23.md) | Scartata | difesa | snyk | Machine-Speed Attacks Need Machine-Speed Defense: Snyk Partners with CMU CyLab |
 | [2026-12-23](2026-12-23.md) | Selezionata | cloud | bleeping_gnews | Ivanti shuts down ITSM cloud services after AI-driven cyberattack |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | infosecuritymag | Ivanti Takes ITSM Service Offline After ARTEX Attack |
 | [2026-12-23](2026-12-23.md) | Selezionata | ricerca | trailofbits | It’s 10 p.m. Do you know what your crypto is doing? |
