@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-23T17:43:26Z
+Generated: 2026-12-23T17:53:44Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -17,13 +17,13 @@ Generated: 2026-12-23T17:43:26Z
 | The Register (theregister) | independent_press | supplemental | 48 | 43 | 5 | 0 | 2 | 3 | 33.1 | 9 |
 | CISA (cisa) | authority | core | 30 | 30 | 0 | 1 | 6 | 7 | 64.0 | 4 |
 | Security Affairs (securityaffairs) | independent_press | supplemental | 30 | 28 | 2 | 1 | 6 | 6 | 45.8 | 8 |
-| Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 31 | 27 | 4 | 0 | 0 | 0 | 33.8 | 2 |
+| Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 31 | 27 | 4 | 0 | 0 | 0 | 33.7 | 2 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 27 | 27 | 0 | 0 | 0 | 0 | 30.8 | 2 |
 | Sysdig (sysdig) | commercial_research | supplemental | 29 | 27 | 2 | 0 | 0 | 4 | 33.3 | 4 |
 | Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 28 | 25 | 3 | 0 | 0 | 0 | 28.6 | 6 |
 | Wired Security (wired) | independent_press | supplemental | 26 | 25 | 1 | 0 | 0 | 0 | 28.5 | 0 |
 | Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 23 | 23 | 0 | 0 | 0 | 0 | 30.3 | 2 |
-| The Record (record) | independent_press | supplemental | 22 | 22 | 0 | 0 | 0 | 1 | 37.3 | 5 |
+| The Record (record) | independent_press | supplemental | 22 | 22 | 0 | 0 | 0 | 1 | 37.2 | 5 |
 | Hackread (hackread) | independent_press | supplemental | 24 | 20 | 4 | 0 | 0 | 0 | 28.0 | 2 |
 | Snyk (snyk) | commercial_research | supplemental | 24 | 19 | 5 | 0 | 0 | 1 | 26.5 | 1 |
 | CyberScoop (cyberscoop) | independent_press | supplemental | 18 | 18 | 0 | 0 | 0 | 0 | 34.1 | 2 |
@@ -31,7 +31,7 @@ Generated: 2026-12-23T17:43:26Z
 | Unit 42 (unit42) | commercial_research | supplemental | 17 | 17 | 0 | 0 | 1 | 2 | 37.6 | 2 |
 | Check Point Research (checkpoint) | commercial_research | supplemental | 16 | 16 | 0 | 0 | 0 | 1 | 31.8 | 1 |
 | Hacker News (hackernews) | aggregator | discovery | 34 | 15 | 19 | 0 | 0 | 0 | 12.9 | 1 |
-| Microsoft Security (microsoft_security) | official_vendor | core | 16 | 15 | 1 | 1 | 2 | 2 | 38.6 | 0 |
+| Microsoft Security (microsoft_security) | official_vendor | core | 16 | 15 | 1 | 1 | 2 | 2 | 38.5 | 0 |
 | Cisco Talos (talos) | commercial_research | supplemental | 15 | 15 | 0 | 0 | 2 | 2 | 36.5 | 0 |
 | The Cyber Express (thecyberexpress) | independent_press | supplemental | 15 | 15 | 0 | 0 | 3 | 3 | 43.4 | 5 |
 | OffSec (offsec) | research | supplemental | 16 | 14 | 2 | 0 | 1 | 1 | 29.8 | 1 |
