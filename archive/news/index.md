@@ -1,7 +1,7 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-22T23:50:55.716041Z
-- Notizie: 1627 · selezionate: 1535 · scartate: 92
+- Snapshot: 2026-12-23T00:01:28.215240Z
+- Notizie: 1618 · selezionate: 1526 · scartate: 92
 - Notizie con PoC: 127 · link PoC archiviati: 4377
 - PoC locali: 1128
 
@@ -62,35 +62,34 @@
 - [2026-10-22](2026-10-22.md) — 14 notizie
 - [2026-10-21](2026-10-21.md) — 24 notizie
 - [2026-10-20](2026-10-20.md) — 8 notizie
-- [2026-10-19](2026-10-19.md) — 9 notizie
 
 ## Categorie
 
-- **ai** — 383 notizie
+- **ai** — 381 notizie
 - **altro** — 40 notizie
 - **analisi** — 2 notizie
-- **breach** — 312 notizie
-- **cloud** — 166 notizie
+- **breach** — 308 notizie
+- **cloud** — 163 notizie
 - **crypto** — 91 notizie
-- **difesa** — 304 notizie
-- **identita** — 121 notizie
-- **malware** — 571 notizie
+- **difesa** — 301 notizie
+- **identita** — 120 notizie
+- **malware** — 569 notizie
 - **mobile** — 68 notizie
 - **network** — 152 notizie
 - **ot** — 46 notizie
-- **policy** — 123 notizie
-- **redteam** — 506 notizie
-- **ricerca** — 221 notizie
-- **supply** — 51 notizie
+- **policy** — 122 notizie
+- **redteam** — 505 notizie
+- **ricerca** — 220 notizie
+- **supply** — 50 notizie
 - **threatintel** — 5 notizie
-- **vulnerabilita** — 703 notizie
+- **vulnerabilita** — 700 notizie
 - **webapp** — 235 notizie
 
 ## Fonti
 
 - **agendadigitale** — 21 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 145 notizie
+- **bleeping_gnews** — 144 notizie
 - **bleeping_mobile** — 8 notizie
 - **certagid** — 11 notizie
 - **checkpoint** — 16 notizie
@@ -110,7 +109,7 @@
 - **hackthebox** — 10 notizie
 - **helpnet** — 36 notizie
 - **helpnet_mobile** — 5 notizie
-- **infosecuritymag** — 251 notizie
+- **infosecuritymag** — 246 notizie
 - **intruder** — 5 notizie
 - **jfrog** — 10 notizie
 - **kev** — 77 notizie
@@ -144,9 +143,9 @@
 - **trailofbits** — 8 notizie
 - **unit42** — 17 notizie
 - **watchtowr** — 1 notizie
-- **welivesecurity** — 59 notizie
+- **welivesecurity** — 58 notizie
 - **wired** — 24 notizie
-- **wiz** — 57 notizie
+- **wiz** — 55 notizie
 
 ## CVE
 
@@ -2001,12 +2000,3 @@
 | [2026-10-20](2026-10-20.md) | Selezionata | malware | wiz | From Phishing to LLMjacking: Threat Actors Targeting Cloud Billing Accounts for LLM Usage |
 | [2026-10-20](2026-10-20.md) | Selezionata | difesa | welivesecurity | Fake CAPTCHA scam: How to spot ClickFix and what to do next |
 | [2026-10-20](2026-10-20.md) | Selezionata | difesa | infosecuritymag | AI Agent Adoption Creates Risk as Oversight Struggles to Keep Pace, Splunk Finds |
-| [2026-10-19](2026-10-19.md) | Selezionata | ricerca | welivesecurity | What is threat detection and response? The wide world of TDR |
-| [2026-10-19](2026-10-19.md) | Selezionata | vulnerabilita | infosecuritymag | US Cybersecurity Job Postings Fall 26%, Hitting Four Year Low |
-| [2026-10-19](2026-10-19.md) | Selezionata | cloud | wiz | Supply Chain Zero Days: Closing the Gap Between Publication and Detection |
-| [2026-10-19](2026-10-19.md) | Selezionata | breach | infosecuritymag | OpenCode Breach Could Affect OpenAI, Anthropic and Google |
-| [2026-10-19](2026-10-19.md) | Selezionata | cloud | wiz | Loud, Fast, and Everywhere: Anatomy of a Real AI-Driven Cloud Attack |
-| [2026-10-19](2026-10-19.md) | Selezionata | malware | bleeping_gnews | Hackers hijack AOMEI update servers to secretly spread malware |
-| [2026-10-19](2026-10-19.md) | Selezionata | vulnerabilita | infosecuritymag | Exploited Vulnerabilities Typically Take Three Months to Patch, Moody’s Finds |
-| [2026-10-19](2026-10-19.md) | Selezionata | cloud | infosecuritymag | ConnectWise Shuts Off Cloud Services After ‘Unauthorized Access’ to Microsoft 365 Tenants |
-| [2026-10-19](2026-10-19.md) | Selezionata | breach | infosecuritymag | Conduent Agrees to Pay $80m to Settle Data Breach Class Action |
