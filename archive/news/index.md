@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-23T16:50:54.111868Z
-- Notizie: 1708 · selezionate: 1600 · scartate: 108
+- Snapshot: 2026-12-23T17:01:34.661872Z
+- Notizie: 1712 · selezionate: 1604 · scartate: 108
 - Notizie con PoC: 129 · link PoC archiviati: 4537
 - PoC locali: 1137
 
 ## Giorni
 
-- [2026-12-23](2026-12-23.md) — 70 notizie
+- [2026-12-23](2026-12-23.md) — 74 notizie
 - [2026-12-22](2026-12-22.md) — 169 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
 - [2026-12-20](2026-12-20.md) — 18 notizie
@@ -66,25 +66,25 @@
 
 ## Categorie
 
-- **ai** — 413 notizie
+- **ai** — 415 notizie
 - **altro** — 45 notizie
 - **analisi** — 2 notizie
 - **breach** — 329 notizie
-- **cloud** — 169 notizie
+- **cloud** — 170 notizie
 - **crypto** — 96 notizie
 - **difesa** — 329 notizie
-- **identita** — 127 notizie
-- **malware** — 594 notizie
-- **mobile** — 75 notizie
-- **network** — 157 notizie
+- **identita** — 129 notizie
+- **malware** — 597 notizie
+- **mobile** — 76 notizie
+- **network** — 158 notizie
 - **ot** — 46 notizie
 - **policy** — 130 notizie
-- **redteam** — 525 notizie
-- **ricerca** — 227 notizie
+- **redteam** — 526 notizie
+- **ricerca** — 228 notizie
 - **supply** — 52 notizie
 - **threatintel** — 5 notizie
-- **vulnerabilita** — 735 notizie
-- **webapp** — 246 notizie
+- **vulnerabilita** — 737 notizie
+- **webapp** — 247 notizie
 
 ## Fonti
 
@@ -99,7 +99,7 @@
 - **citizenlab** — 12 notizie
 - **cloudflareblog** — 14 notizie
 - **crowdstrike** — 10 notizie
-- **cyberscoop** — 17 notizie
+- **cyberscoop** — 18 notizie
 - **cybersecurity360** — 30 notizie
 - **darkreading** — 60 notizie
 - **exploitdb** — 13 notizie
@@ -140,13 +140,13 @@
 - **thecyberexpress** — 15 notizie
 - **thedfirreport** — 1 notizie
 - **theregister** — 48 notizie
-- **thn** — 77 notizie
+- **thn** — 79 notizie
 - **trailofbits** — 9 notizie
 - **unit42** — 17 notizie
 - **watchtowr** — 1 notizie
 - **welivesecurity** — 59 notizie
 - **wired** — 26 notizie
-- **wiz** — 56 notizie
+- **wiz** — 57 notizie
 
 ## CVE
 
@@ -334,6 +334,7 @@
 - **CVE-2026-155034** — 1 notizie
 - **CVE-2026-155035** — 1 notizie
 - **CVE-2026-155036** — 1 notizie
+- **CVE-2026-155101** — 1 notizie
 - **CVE-2026-155111** — 1 notizie
 - **CVE-2026-155112** — 1 notizie
 - **CVE-2026-155117** — 1 notizie
@@ -416,7 +417,9 @@
 | [2026-12-23](2026-12-23.md) | Scartata | ricerca | wiz | Santa’s Second List: Which AI Agents Are Naughty or Nice? |
 | [2026-12-23](2026-12-23.md) | Selezionata | breach | thn | Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | cybersecurity360 | Quantum computing, la doppia agenda dei Ceo tra investimenti e sicurezza |
+| [2026-12-23](2026-12-23.md) | Selezionata | malware | cyberscoop | Palo Alto Networks to buy offensive AI security startup Terra Security |
 | [2026-12-23](2026-12-23.md) | Selezionata | breach | tenable | Oh SnApigee! How a vulnerability chain left customer data exposed in Google Cloud’s API gateway |
+| [2026-12-23](2026-12-23.md) | Selezionata | mobile | thn | New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | cybersecurity360 | NIS2 e misure rafforzate: vediamo se siamo giunti al traguardo |
 | [2026-12-23](2026-12-23.md) | Selezionata | policy | wired | Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | bleeping_gnews | Man pleads guilty to laundering crypto stolen in $190 million heist |
@@ -448,8 +451,10 @@
 | [2026-12-23](2026-12-23.md) | Scartata | difesa | cybersecurity360 | Decreto Cyber Resilience Act: responsabilità dei fabbricanti e multe |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | thn | DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers |
 | [2026-12-23](2026-12-23.md) | Scartata | difesa | cybersecurity360 | Cyber Resilience Act e Cyber Solidarity Act: i decreti italiani |
+| [2026-12-23](2026-12-23.md) | Selezionata | malware | wiz | Cyber Incident Velocity in the Age of AI-Enabled Attackers |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | CryptX versions before 0.092_001 for Perl (2 CVEs) |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | securityweek_gnews | Critical Trellix Vulnerabilities Linked to Zero-Day Attacks |
+| [2026-12-23](2026-12-23.md) | Selezionata | identita | thn | Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | CVE-2026-156463: Apache APISIX Ingress Controller: Secret disclosure via Ingress and Gateway API resources |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | CVE-2026-156462: Apache APISIX Ingress Controller: Unauthenticated access to admission webhook validation |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | infosecuritymag | CISA Sets Christmas Day Deadline For ServiceNow Zero-Day Fix |

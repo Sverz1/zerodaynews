@@ -1,19 +1,19 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-23T16:53:12Z
+Generated: 2026-12-23T17:04:24Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 250 | 248 | 2 | 0 | 1 | 2 | 32.8 | 12 |
 | BleepingComputer (bleeping_gnews) | aggregator | discovery | 152 | 142 | 10 | 0 | 0 | 0 | 29.7 | 21 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 135 | 126 | 9 | 0 | 0 | 0 | 28.7 | 18 |
+| The Hacker News (thn) | specialist_press | supplemental | 79 | 78 | 1 | 0 | 6 | 10 | 43.6 | 18 |
 | CISA KEV (kev) | authority | core | 77 | 77 | 0 | 0 | 12 | 49 | 72.6 | 9 |
-| The Hacker News (thn) | specialist_press | supplemental | 77 | 76 | 1 | 0 | 6 | 10 | 43.3 | 18 |
-| Dark Reading (darkreading) | specialist_press | supplemental | 60 | 56 | 4 | 0 | 1 | 1 | 32.9 | 4 |
+| Dark Reading (darkreading) | specialist_press | supplemental | 60 | 56 | 4 | 0 | 1 | 1 | 32.8 | 4 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 59 | 52 | 7 | 0 | 0 | 1 | 27.3 | 6 |
 | oss-sec (osssec) | community | supplemental | 51 | 51 | 0 | 0 | 0 | 0 | 50.2 | 1 |
+| Wiz (wiz) | commercial_research | supplemental | 57 | 50 | 7 | 0 | 2 | 6 | 32.9 | 6 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 55 | 49 | 6 | 0 | 2 | 2 | 31.8 | 6 |
-| Wiz (wiz) | commercial_research | supplemental | 56 | 49 | 7 | 0 | 2 | 6 | 32.8 | 6 |
 | The Register (theregister) | independent_press | supplemental | 48 | 43 | 5 | 0 | 2 | 3 | 33.1 | 9 |
 | CISA (cisa) | authority | core | 30 | 30 | 0 | 1 | 6 | 7 | 64.0 | 4 |
 | Security Affairs (securityaffairs) | independent_press | supplemental | 30 | 28 | 2 | 1 | 6 | 6 | 45.9 | 8 |
@@ -26,14 +26,14 @@ Generated: 2026-12-23T16:53:12Z
 | The Record (record) | independent_press | supplemental | 22 | 22 | 0 | 0 | 0 | 1 | 37.3 | 5 |
 | Hackread (hackread) | independent_press | supplemental | 24 | 20 | 4 | 0 | 0 | 0 | 28.1 | 2 |
 | Snyk (snyk) | commercial_research | supplemental | 24 | 19 | 5 | 0 | 0 | 1 | 26.5 | 1 |
+| CyberScoop (cyberscoop) | independent_press | supplemental | 18 | 18 | 0 | 0 | 0 | 0 | 34.2 | 2 |
 | Rapid7 (rapid7) | commercial_research | supplemental | 21 | 18 | 3 | 0 | 4 | 7 | 46.8 | 2 |
-| CyberScoop (cyberscoop) | independent_press | supplemental | 17 | 17 | 0 | 0 | 0 | 0 | 34.1 | 2 |
 | Unit 42 (unit42) | commercial_research | supplemental | 17 | 17 | 0 | 0 | 1 | 2 | 37.6 | 2 |
 | Check Point Research (checkpoint) | commercial_research | supplemental | 16 | 16 | 0 | 0 | 0 | 1 | 31.8 | 1 |
 | Hacker News (hackernews) | aggregator | discovery | 34 | 15 | 19 | 0 | 0 | 0 | 13.0 | 1 |
 | Microsoft Security (microsoft_security) | official_vendor | core | 16 | 15 | 1 | 1 | 2 | 2 | 38.6 | 0 |
 | Cisco Talos (talos) | commercial_research | supplemental | 15 | 15 | 0 | 0 | 2 | 2 | 36.5 | 0 |
-| The Cyber Express (thecyberexpress) | independent_press | supplemental | 15 | 15 | 0 | 0 | 3 | 3 | 43.5 | 5 |
+| The Cyber Express (thecyberexpress) | independent_press | supplemental | 15 | 15 | 0 | 0 | 3 | 3 | 43.4 | 5 |
 | OffSec (offsec) | research | supplemental | 16 | 14 | 2 | 0 | 1 | 1 | 29.8 | 1 |
 | CERT-AGID (certagid) | authority | core | 13 | 13 | 0 | 0 | 0 | 0 | 35.8 | 0 |
 | Exploit-DB (exploitdb) | reference_archive | supplemental | 13 | 13 | 0 | 0 | 0 | 0 | 30.6 | 1 |
