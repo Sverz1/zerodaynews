@@ -1201,8 +1201,9 @@
     return file?`<span class="pubmark" aria-hidden="true" data-publisher="${esc(publisher)}"><img width="22" height="22" src="assets/sources/${esc(file)}?v=36" alt=""></span>`:
       `<span class="mono" aria-hidden="true">${initials}</span>`;
   }
-  // Identifiers for the visible brand only. Keep the publisher's name ahead of any URL.
+  // These aliases affect only the source artwork, never the stored attribution or link.
   const referenceAliases=new Map([
+    ['pocingithub','github'],['githubsearch','github'],
     ['githubcom','github'],['githubsecurity','github'],['githubrepository','github'],
     ['gitlabcom','gitlab'],['gitlabrepository','gitlab'],
     ['exploitdbcom','exploitdb'],['edb','exploitdb'],['exploitdatabase','exploitdb'],
@@ -1344,8 +1345,11 @@
   const sourcePrefix=/^PoC\s*(?:(?:su|on|via|from|da)\s+|[:·–—]\s*)/i;
   function referenceHostLabel(url) {
     // Match exact publisher hosts only. Never inspect a redirect or request a favicon.
-    const host=/^https?:\/\/(?:www\.)?([^/?#:]+)(?:[/?#]|$)/i.exec(url||'')?.[1].toLowerCase();
-    switch(host) {
+    if(!/^https?:\/\//i.test(url))return '';
+    let site;
+    try { site=new URL(url); } catch { return ''; }
+    if(site.username || site.password || site.port)return '';
+    switch(site.hostname.replace(/^www\./,'')) {
       case 'github.com': case 'gist.github.com': case 'raw.githubusercontent.com':return 'GitHub';
       case 'gitlab.com':return 'GitLab';
       case 'exploit-db.com':return 'Exploit-DB';
@@ -1355,9 +1359,9 @@
       default:return '';
     }
   }
-  function referenceOrigin(name,linked=false) {
+  function referenceOrigin(name,linked=false,destination=false) {
     if(!name)return '';
-    const hint=text('Fonte','Source')+' · '+name;
+    const hint=(destination?text('Destinazione','Destination'):text('Fonte','Source'))+' · '+name;
     const attr=linked?'aria-hidden="true"':`role="img" tabindex="0" ${label(hint,hint)}`;
     return `<span class="poc-origin" ${attr}>${referenceMark(name)||unidentifiedMark}</span>`;
   }
@@ -1371,9 +1375,13 @@
       const caption=String(r.repo||r.name||'').trim();
       const sourceOnly=sourcePrefix.test(caption)?caption.replace(sourcePrefix,'').trim():
         (!r.repo && caption && (referenceKey(caption)===referenceKey(sourceName) || referenceMark(caption))?caption:'');
-      const linkHtml=sourceOnly?referenceOrigin(sourceOnly,true):esc(repoName)+' '+icon('link');
+      // A reporting source can differ from the site the link actually opens.
+      const destination=target.localOnly?'':referenceHostLabel(target.href);
+      const reported=sourceOnly||sourceName;
+      const markName=destination||(referenceKey(reported)==='github'?'GitHub':reported);
+      const linkHtml=sourceOnly?referenceOrigin(markName,true):esc(repoName)+' '+icon('link');
       const captured=captureLabel(captureValue(r));
-      const title=(sourceOnly?sourceOnly+' · ':'')+(target.localOnly
+      const title=(destination||sourceOnly?markName+' · ':'')+(target.localOnly
         ? text('PoC locale, preso il ','Local PoC, captured on ')+captured
         : text('Apri repository PoC pubblico','Open public PoC repository'));
       const primary=target.localOnly
@@ -1382,8 +1390,7 @@
             : downloadExternal(target.href,linkHtml,'poc-link',label(title,title)))
         : external(target.href,linkHtml,'poc-link',label(title,title));
       const stars=r.stars!=null&&Number(r.stars)>0?`<small class="ref-stars">★ ${Number(r.stars)}</small>`:'';
-      const origin=sourceOnly && referenceKey(sourceOnly)===referenceKey(sourceName)
-        ? '' : referenceOrigin(sourceName||(!sourceOnly && referenceHostLabel(r.url)));
+      const origin=sourceOnly?'':referenceOrigin(markName,false,!!destination);
       const copyUrl=target.archive||target.local;
       const downloadText=esc(captured||text('data sconosciuta','unknown date'));
       const sourceLabel=target.archive
