@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T20:33:30Z",
+  "generatedAt": "2026-12-23T21:08:41Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 30.1,
@@ -59,34 +59,34 @@
       "weight": 72
     },
     "bleeping_gnews": {
-      "avg_score": 29.7,
+      "avg_score": 29.8,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
       "discarded": 10,
       "hot": 0,
-      "items": 153,
-      "kept": 143,
-      "kept_ratio": 0.935,
+      "items": 156,
+      "kept": 146,
+      "kept_ratio": 0.936,
       "kind": "aggregator",
       "name": "BleepingComputer",
       "poc_items": 0,
-      "primary_stories": 18,
+      "primary_stories": 19,
       "role": "discovery",
       "status": "discovery",
-      "stories": 21,
+      "stories": 22,
       "weight": 48
     },
     "bleeping_mobile": {
-      "avg_score": 31.9,
+      "avg_score": 32.7,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
       "discarded": 1,
       "hot": 0,
-      "items": 11,
-      "kept": 10,
-      "kept_ratio": 0.909,
+      "items": 12,
+      "kept": 11,
+      "kept_ratio": 0.917,
       "kind": "specialist_press",
       "name": "BleepingComputer Mobile",
       "poc_items": 0,
@@ -230,7 +230,7 @@
       "weight": 72
     },
     "cyberscoop": {
-      "avg_score": 34.1,
+      "avg_score": 34.0,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -242,7 +242,7 @@
       "kind": "independent_press",
       "name": "CyberScoop",
       "poc_items": 0,
-      "primary_stories": 1,
+      "primary_stories": 0,
       "role": "reporting",
       "status": "supplemental",
       "stories": 2,
@@ -268,15 +268,15 @@
       "weight": 78
     },
     "darkreading": {
-      "avg_score": 32.9,
+      "avg_score": 33.0,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
       "discarded": 4,
       "hot": 1,
-      "items": 61,
-      "kept": 57,
-      "kept_ratio": 0.934,
+      "items": 62,
+      "kept": 58,
+      "kept_ratio": 0.935,
       "kind": "specialist_press",
       "name": "Dark Reading",
       "poc_items": 1,
@@ -325,7 +325,7 @@
       "weight": 62
     },
     "githubsecurity": {
-      "avg_score": 30.9,
+      "avg_score": 30.8,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -363,7 +363,7 @@
       "weight": 90
     },
     "hackernews": {
-      "avg_score": 12.9,
+      "avg_score": 12.8,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -420,7 +420,7 @@
       "weight": 72
     },
     "helpnet": {
-      "avg_score": 31.6,
+      "avg_score": 31.5,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 2,
@@ -781,7 +781,7 @@
       "weight": 72
     },
     "record": {
-      "avg_score": 37.3,
+      "avg_score": 37.2,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
@@ -819,7 +819,7 @@
       "weight": 84
     },
     "sansisc": {
-      "avg_score": 25.5,
+      "avg_score": 25.4,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -990,7 +990,7 @@
       "weight": 72
     },
     "tenable": {
-      "avg_score": 39.4,
+      "avg_score": 39.3,
       "breaking": 0,
       "commercial_interest": true,
       "cve_items": 3,
@@ -1066,15 +1066,15 @@
       "weight": 82
     },
     "thn": {
-      "avg_score": 43.4,
+      "avg_score": 43.3,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 15,
       "discarded": 1,
       "hot": 6,
-      "items": 79,
-      "kept": 78,
-      "kept_ratio": 0.987,
+      "items": 80,
+      "kept": 79,
+      "kept_ratio": 0.988,
       "kind": "specialist_press",
       "name": "The Hacker News",
       "poc_items": 10,

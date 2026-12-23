@@ -4033,7 +4033,7 @@
     "last_checked": "2026-12-23",
     "local": "archive/pocs/Jonathan1010/CVE-2026-61500.md",
     "origin": "PoC-in-GitHub",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "Jonathan1010/CVE-2026-61500",
     "size": 303,
     "snapshot_kind": "readme",
@@ -5158,7 +5158,7 @@
     "last_checked": "2026-12-23",
     "local": "archive/pocs/N3k0t-dev/bughunter-cyber-intel-dashboard.md",
     "origin": "PoC-in-GitHub",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "N3k0t-dev/bughunter-cyber-intel-dashboard",
     "size": 331,
     "snapshot_kind": "readme",
@@ -24056,7 +24056,7 @@
     "archive_uploaded_at": "2026-12-23T00:04:14Z",
     "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/5b77baef0f0e42019c8b43ed85f8a0b9.md",
     "captured_at": "2026-12-23",
-    "captured_time": "2026-12-23T20:33:21Z",
+    "captured_time": "2026-12-23T21:08:34Z",
     "cves": [
       "CVE-2020-1472"
     ],

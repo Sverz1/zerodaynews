@@ -1,14 +1,14 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-23T20:31:31.648382Z
-- Notizie: 1725 · selezionate: 1616 · scartate: 109
+- Snapshot: 2026-12-23T21:06:24.648147Z
+- Notizie: 1731 · selezionate: 1622 · scartate: 109
 - Notizie con PoC: 134 · link PoC archiviati: 4551
 - PoC locali: 1140
 
 ## Giorni
 
-- [2026-12-23](2026-12-23.md) — 87 notizie
-- [2026-12-22](2026-12-22.md) — 169 notizie
+- [2026-12-23](2026-12-23.md) — 92 notizie
+- [2026-12-22](2026-12-22.md) — 170 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
 - [2026-12-20](2026-12-20.md) — 18 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
@@ -66,32 +66,32 @@
 
 ## Categorie
 
-- **ai** — 416 notizie
-- **altro** — 45 notizie
+- **ai** — 419 notizie
+- **altro** — 46 notizie
 - **analisi** — 2 notizie
-- **breach** — 333 notizie
+- **breach** — 334 notizie
 - **cloud** — 171 notizie
 - **crypto** — 97 notizie
-- **difesa** — 331 notizie
-- **identita** — 130 notizie
-- **malware** — 600 notizie
-- **mobile** — 76 notizie
-- **network** — 158 notizie
+- **difesa** — 332 notizie
+- **identita** — 131 notizie
+- **malware** — 604 notizie
+- **mobile** — 77 notizie
+- **network** — 159 notizie
 - **ot** — 46 notizie
 - **policy** — 130 notizie
-- **redteam** — 532 notizie
+- **redteam** — 534 notizie
 - **ricerca** — 228 notizie
 - **supply** — 52 notizie
 - **threatintel** — 5 notizie
-- **vulnerabilita** — 746 notizie
+- **vulnerabilita** — 750 notizie
 - **webapp** — 249 notizie
 
 ## Fonti
 
 - **agendadigitale** — 23 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 153 notizie
-- **bleeping_mobile** — 11 notizie
+- **bleeping_gnews** — 156 notizie
+- **bleeping_mobile** — 12 notizie
 - **certagid** — 13 notizie
 - **checkpoint** — 16 notizie
 - **cisa** — 31 notizie
@@ -101,7 +101,7 @@
 - **crowdstrike** — 10 notizie
 - **cyberscoop** — 19 notizie
 - **cybersecurity360** — 31 notizie
-- **darkreading** — 61 notizie
+- **darkreading** — 62 notizie
 - **exploitdb** — 13 notizie
 - **fulldisclosure** — 27 notizie
 - **githubsecurity** — 4 notizie
@@ -140,7 +140,7 @@
 - **thecyberexpress** — 15 notizie
 - **thedfirreport** — 1 notizie
 - **theregister** — 48 notizie
-- **thn** — 79 notizie
+- **thn** — 80 notizie
 - **trailofbits** — 9 notizie
 - **unit42** — 17 notizie
 - **watchtowr** — 1 notizie
@@ -402,6 +402,7 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | ricerca | sansisc | Wireshark's Process Metadata Capture, (Wed, Dec 23rd) |
 | [2026-12-23](2026-12-23.md) | Selezionata | altro | thn | Why Helpdesk Verification Has to Work Both Ways |
 | [2026-12-23](2026-12-23.md) | Selezionata | mobile | thn | WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats |
+| [2026-12-23](2026-12-23.md) | Selezionata | breach | bleeping_gnews | W3C resets all account passwords after hackers breach its systems |
 | [2026-12-23](2026-12-23.md) | Selezionata | breach | securityweek_gnews | Voya Financial Discloses Data Breach Impacting Thousands |
 | [2026-12-23](2026-12-23.md) | Selezionata | breach | securityweek_gnews | Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk |
 | [2026-12-23](2026-12-23.md) | Scartata | altro | hackernews | Undocumented Hacker News Features |
@@ -435,6 +436,7 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | cloud | bleeping_gnews | Ivanti shuts down ITSM cloud services after AI-driven cyberattack |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | infosecuritymag | Ivanti Takes ITSM Service Offline After ARTEX Attack |
 | [2026-12-23](2026-12-23.md) | Selezionata | ricerca | trailofbits | It’s 10 p.m. Do you know what your crypto is doing? |
+| [2026-12-23](2026-12-23.md) | Selezionata | malware | bleeping_mobile | InfraTrust warns of exploited network device flaws, AI-powered attacks |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | bleeping_gnews | InfraTrust warns of exploited network device flaws, AI-powered attacks |
 | [2026-12-23](2026-12-23.md) | Selezionata | breach | thecyberexpress | IKEA Data Breach: Customer Review Data Copied in Third-Party Cyberattack |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | cybersecurity360 | IIS2Bleed, oltre la patch: anatomia dell’exploit e strategie di difesa per i server IIS |
@@ -464,6 +466,7 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | securityweek_gnews | Critical Trellix Vulnerabilities Linked to Zero-Day Attacks |
 | [2026-12-23](2026-12-23.md) | Selezionata | identita | thn | Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | record | City of Omaha confirms ransomware attack as states declare cyber emergencies |
+| [2026-12-23](2026-12-23.md) | Selezionata | altro | darkreading | Carnegie Mellon, Duke Face AI-Assisted Cyberattacks |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | CVE-2026-156463: Apache APISIX Ingress Controller: Secret disclosure via Ingress and Gateway API resources |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | CVE-2026-156462: Apache APISIX Ingress Controller: Unauthenticated access to admission webhook validation |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | infosecuritymag | CISA Sets Christmas Day Deadline For ServiceNow Zero-Day Fix |
@@ -477,9 +480,11 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | helpnet | Blame for AI agent misbehavior falls on vendors and staff almost equally |
 | [2026-12-23](2026-12-23.md) | Scartata | cloud | cloudflareblog | Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | certagid | BTMob RAT diffuso via SMS attraverso un falso sito della Regione Toscana |
+| [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | bleeping_gnews | Australian agencies pause online services over holidays to thwart hackers |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | securityaffairs | Attackers Exploit Critical Trellix HX Vulnerabilities Before Patches |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | thn | Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware |
 | [2026-12-23](2026-12-23.md) | Selezionata | mobile | malwarebytes | Apple fixes exploited iPhone flaw in latest security update |
+| [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | thn | Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner |
 | [2026-12-23](2026-12-23.md) | Selezionata | breach | helpnet | Alleged ShinyHunters members accused of hacking over 60 companies, founding BreachForums |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | helpnet | AI-driven attack forces Ivanti to shut down its cloud ITSM platform |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | securityweek_gnews | AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe |
@@ -625,6 +630,7 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | helpnet | Approving AI requests all day? The fix is fewer approvals, not more attention |
 | [2026-12-22](2026-12-22.md) | Selezionata | mobile | theregister | Apple wraps up another iPhone zero-day just in time for Christmas |
 | [2026-12-22](2026-12-22.md) | Selezionata | mobile | cyberscoop | Apple patches iPhone flaws, including one suspected in targeted attacks |
+| [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | bleeping_gnews | Apple patches MobileBackup zero-day flaw exploited in attacks |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | bleeping_mobile | Apple patches MobileBackup zero-day flaw exploited in attacks |
 | [2026-12-22](2026-12-22.md) | Selezionata | mobile | securityweek_gnews | Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack |
 | [2026-12-22](2026-12-22.md) | Selezionata | mobile | thn | Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks |
