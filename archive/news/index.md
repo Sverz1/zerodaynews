@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-23T09:10:50.888229Z
-- Notizie: 1650 · selezionate: 1554 · scartate: 96
+- Snapshot: 2026-12-23T09:39:29.054606Z
+- Notizie: 1653 · selezionate: 1555 · scartate: 98
 - Notizie con PoC: 128 · link PoC archiviati: 4426
 - PoC locali: 1137
 
 ## Giorni
 
-- [2026-12-23](2026-12-23.md) — 25 notizie
+- [2026-12-23](2026-12-23.md) — 28 notizie
 - [2026-12-22](2026-12-22.md) — 166 notizie
 - [2026-12-21](2026-12-21.md) — 124 notizie
 - [2026-12-20](2026-12-20.md) — 18 notizie
@@ -66,24 +66,24 @@
 
 ## Categorie
 
-- **ai** — 391 notizie
+- **ai** — 393 notizie
 - **altro** — 40 notizie
 - **analisi** — 2 notizie
 - **breach** — 313 notizie
-- **cloud** — 163 notizie
+- **cloud** — 164 notizie
 - **crypto** — 93 notizie
-- **difesa** — 314 notizie
+- **difesa** — 315 notizie
 - **identita** — 123 notizie
-- **malware** — 575 notizie
+- **malware** — 577 notizie
 - **mobile** — 71 notizie
 - **network** — 154 notizie
 - **ot** — 46 notizie
 - **policy** — 127 notizie
-- **redteam** — 514 notizie
+- **redteam** — 515 notizie
 - **ricerca** — 222 notizie
 - **supply** — 50 notizie
 - **threatintel** — 5 notizie
-- **vulnerabilita** — 718 notizie
+- **vulnerabilita** — 719 notizie
 - **webapp** — 240 notizie
 
 ## Fonti
@@ -100,7 +100,7 @@
 - **cloudflareblog** — 14 notizie
 - **crowdstrike** — 10 notizie
 - **cyberscoop** — 17 notizie
-- **cybersecurity360** — 25 notizie
+- **cybersecurity360** — 26 notizie
 - **darkreading** — 59 notizie
 - **exploitdb** — 13 notizie
 - **fulldisclosure** — 27 notizie
@@ -108,9 +108,9 @@
 - **hackernews** — 30 notizie
 - **hackread** — 24 notizie
 - **hackthebox** — 10 notizie
-- **helpnet** — 43 notizie
+- **helpnet** — 44 notizie
 - **helpnet_mobile** — 5 notizie
-- **infosecuritymag** — 246 notizie
+- **infosecuritymag** — 247 notizie
 - **intruder** — 5 notizie
 - **jfrog** — 10 notizie
 - **kev** — 77 notizie
@@ -409,15 +409,18 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | breach | thn | Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | helpnet | Google DeepMind adds security checks between AI agents and their actions |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | helpnet | GHOSTS: Free user simulation framework for cyber training and exercise |
+| [2026-12-23](2026-12-23.md) | Selezionata | malware | infosecuritymag | Duke University and CMU Restrict Online Access After AI Attacks |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | cybersecurity360 | DevSecOps e AI: come ridurre i falsi positivi nell’analisi di sicurezza del codice |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | helpnet | Defending against agentic attacks without replacing your security stack |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | microsoft_security | Defending against a critical JSON.parse vulnerability in Node.js |
+| [2026-12-23](2026-12-23.md) | Scartata | difesa | cybersecurity360 | Cyber Resilience Act e Cyber Solidarity Act: i decreti italiani |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | CryptX versions before 0.092_001 for Perl (2 CVEs) |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | securityweek_gnews | Critical Trellix Vulnerabilities Linked to Zero-Day Attacks |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | CVE-2026-156463: Apache APISIX Ingress Controller: Secret disclosure via Ingress and Gateway API resources |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | CVE-2026-156462: Apache APISIX Ingress Controller: Unauthenticated access to admission webhook validation |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | CHI for Perl (5 CVEs) |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | helpnet | Blame for AI agent misbehavior falls on vendors and staff almost equally |
+| [2026-12-23](2026-12-23.md) | Selezionata | malware | helpnet | AI-driven attack forces Ivanti to shut down its cloud ITSM platform |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | helpnet | A 90-day plan for securing enterprise AI |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | snyk | pymilvus 3.0.6: How a Hijacked sre-ci-robot Account Shipped a Credential Stealer Through Trusted Publishing |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | osssec | hashcat 8.0.0: --restore quoting bypass in fish/PowerShell (incomplete CVE-2026-68766 fix), --debug-mode stack leak |
@@ -625,7 +628,7 @@
 | [2026-12-21](2026-12-21.md) | Scartata | altro | hackernews | OpenAI Voyager announced |
 | [2026-12-21](2026-12-21.md) | Selezionata | ricerca | securityweek_gnews | OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities |
 | [2026-12-21](2026-12-21.md) | Scartata | vulnerabilita | bleeping_gnews | Normally $540, lifetime access to GPT, Claude, and more is $65 today |
-| [2026-12-21](2026-12-21.md) | Selezionata | altro | hackernews | New York governor vetoes threat to the open web |
+| [2026-12-21](2026-12-21.md) | Scartata | altro | hackernews | New York governor vetoes threat to the open web |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | bleeping_gnews | Nestlé data breach exposed information of 1 million accounts |
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | thn | Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | helpnet | Native Instruments discloses customer data breach caused by an unrevoked credential |

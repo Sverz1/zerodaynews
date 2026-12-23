@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-23T09:13:28Z",
+  "generatedAt": "2026-12-23T09:41:22Z",
   "sources": {
     "agendadigitale": {
-      "avg_score": 30.9,
+      "avg_score": 30.8,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -71,10 +71,10 @@
       "kind": "aggregator",
       "name": "BleepingComputer",
       "poc_items": 0,
-      "primary_stories": 17,
+      "primary_stories": 18,
       "role": "discovery",
       "status": "discovery",
-      "stories": 20,
+      "stories": 21,
       "weight": 48
     },
     "bleeping_mobile": {
@@ -173,7 +173,7 @@
       "weight": 100
     },
     "citizenlab": {
-      "avg_score": 30.6,
+      "avg_score": 30.5,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -249,15 +249,15 @@
       "weight": 82
     },
     "cybersecurity360": {
-      "avg_score": 33.3,
+      "avg_score": 33.5,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
-      "discarded": 2,
+      "discarded": 3,
       "hot": 0,
-      "items": 25,
+      "items": 26,
       "kept": 23,
-      "kept_ratio": 0.92,
+      "kept_ratio": 0.885,
       "kind": "specialist_press",
       "name": "Cybersecurity360",
       "poc_items": 0,
@@ -325,7 +325,7 @@
       "weight": 62
     },
     "githubsecurity": {
-      "avg_score": 31.2,
+      "avg_score": 31.1,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -363,15 +363,15 @@
       "weight": 90
     },
     "hackernews": {
-      "avg_score": 15.0,
+      "avg_score": 14.1,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
-      "discarded": 15,
+      "discarded": 16,
       "hot": 0,
       "items": 30,
-      "kept": 15,
-      "kept_ratio": 0.5,
+      "kept": 14,
+      "kept_ratio": 0.467,
       "kind": "aggregator",
       "name": "Hacker News",
       "poc_items": 0,
@@ -420,22 +420,22 @@
       "weight": 72
     },
     "helpnet": {
-      "avg_score": 33.5,
+      "avg_score": 33.6,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
       "discarded": 3,
       "hot": 1,
-      "items": 43,
-      "kept": 40,
-      "kept_ratio": 0.93,
+      "items": 44,
+      "kept": 41,
+      "kept_ratio": 0.932,
       "kind": "specialist_press",
       "name": "Help Net Security",
       "poc_items": 1,
       "primary_stories": 0,
       "role": "reporting",
       "status": "supplemental",
-      "stories": 3,
+      "stories": 4,
       "weight": 78
     },
     "helpnet_mobile": {
@@ -464,8 +464,8 @@
       "cve_items": 2,
       "discarded": 2,
       "hot": 1,
-      "items": 246,
-      "kept": 244,
+      "items": 247,
+      "kept": 245,
       "kept_ratio": 0.992,
       "kind": "independent_press",
       "name": "Infosecurity Magazine",
@@ -553,7 +553,7 @@
       "weight": 78
     },
     "malwarebytes": {
-      "avg_score": 27.9,
+      "avg_score": 27.8,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -781,7 +781,7 @@
       "weight": 72
     },
     "record": {
-      "avg_score": 37.7,
+      "avg_score": 37.6,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
@@ -1009,7 +1009,7 @@
       "weight": 72
     },
     "thecyberexpress": {
-      "avg_score": 44.0,
+      "avg_score": 43.9,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 3,
