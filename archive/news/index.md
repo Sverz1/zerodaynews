@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-23T08:20:51.055720Z
-- Notizie: 1642 · selezionate: 1547 · scartate: 95
+- Snapshot: 2026-12-23T08:31:08.816645Z
+- Notizie: 1646 · selezionate: 1551 · scartate: 95
 - Notizie con PoC: 128 · link PoC archiviati: 4426
 - PoC locali: 1137
 
 ## Giorni
 
-- [2026-12-23](2026-12-23.md) — 17 notizie
+- [2026-12-23](2026-12-23.md) — 21 notizie
 - [2026-12-22](2026-12-22.md) — 166 notizie
 - [2026-12-21](2026-12-21.md) — 124 notizie
 - [2026-12-20](2026-12-20.md) — 18 notizie
@@ -66,25 +66,25 @@
 
 ## Categorie
 
-- **ai** — 388 notizie
+- **ai** — 389 notizie
 - **altro** — 40 notizie
 - **analisi** — 2 notizie
-- **breach** — 311 notizie
-- **cloud** — 163 notizie
-- **crypto** — 92 notizie
-- **difesa** — 311 notizie
-- **identita** — 122 notizie
-- **malware** — 573 notizie
-- **mobile** — 69 notizie
+- **breach** — 312 notizie
+- **cloud** — 164 notizie
+- **crypto** — 93 notizie
+- **difesa** — 312 notizie
+- **identita** — 123 notizie
+- **malware** — 574 notizie
+- **mobile** — 71 notizie
 - **network** — 155 notizie
 - **ot** — 46 notizie
 - **policy** — 126 notizie
-- **redteam** — 513 notizie
-- **ricerca** — 221 notizie
+- **redteam** — 514 notizie
+- **ricerca** — 222 notizie
 - **supply** — 50 notizie
 - **threatintel** — 5 notizie
-- **vulnerabilita** — 714 notizie
-- **webapp** — 239 notizie
+- **vulnerabilita** — 715 notizie
+- **webapp** — 240 notizie
 
 ## Fonti
 
@@ -127,9 +127,9 @@
 - **qualys** — 11 notizie
 - **rapid7** — 21 notizie
 - **record** — 19 notizie
-- **sansisc** — 8 notizie
+- **sansisc** — 9 notizie
 - **securelist** — 12 notizie
-- **securityaffairs** — 28 notizie
+- **securityaffairs** — 29 notizie
 - **securityweek_gnews** — 131 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 23 notizie
@@ -140,7 +140,7 @@
 - **thecyberexpress** — 14 notizie
 - **thedfirreport** — 1 notizie
 - **theregister** — 48 notizie
-- **thn** — 67 notizie
+- **thn** — 69 notizie
 - **trailofbits** — 8 notizie
 - **unit42** — 17 notizie
 - **watchtowr** — 1 notizie
@@ -271,7 +271,7 @@
 - **CVE-2026-136858** — 1 notizie
 - **CVE-2026-137843** — 1 notizie
 - **CVE-2026-137897** — 1 notizie
-- **CVE-2026-138442** — 3 notizie
+- **CVE-2026-138442** — 4 notizie
 - **CVE-2026-139934** — 2 notizie
 - **CVE-2026-140097** — 2 notizie
 - **CVE-2026-140125** — 1 notizie
@@ -287,7 +287,7 @@
 - **CVE-2026-143945** — 1 notizie
 - **CVE-2026-144285** — 1 notizie
 - **CVE-2026-144435** — 1 notizie
-- **CVE-2026-145459** — 4 notizie
+- **CVE-2026-145459** — 5 notizie
 - **CVE-2026-145693** — 2 notizie
 - **CVE-2026-145705** — 6 notizie
 - **CVE-2026-145717** — 1 notizie
@@ -394,12 +394,16 @@
 
 | Data | Stato | Categoria | Fonte | Titolo |
 | --- | --- | --- | --- | --- |
+| [2026-12-23](2026-12-23.md) | Selezionata | ricerca | sansisc | Wireshark's Process Metadata Capture, (Wed, Dec 23rd) |
+| [2026-12-23](2026-12-23.md) | Selezionata | mobile | thn | WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats |
+| [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | securityaffairs | U.S. CISA adds ServiceNow and Apple flaws to its Known Exploited Vulnerabilities catalog |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | helpnet | They had backups, but 54% got only part of their data back |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | microsoft_security | Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | helpnet | Someone pasted confidential data into a chatbot? Here’s what to ask first |
 | [2026-12-23](2026-12-23.md) | Selezionata | policy | agendadigitale | Se Claude ci denuncia all’FBI: ma quale privacy sui chatbot |
 | [2026-12-23](2026-12-23.md) | Selezionata | policy | wired | Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | Mail-Make versions before 0.24.0 for Perl (7 CVEs) |
+| [2026-12-23](2026-12-23.md) | Selezionata | breach | thn | Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | helpnet | GHOSTS: Free user simulation framework for cyber training and exercise |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | cybersecurity360 | DevSecOps e AI: come ridurre i falsi positivi nell’analisi di sicurezza del codice |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | helpnet | Defending against agentic attacks without replacing your security stack |
