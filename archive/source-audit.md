@@ -1,28 +1,28 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-23T13:53:06Z
+Generated: 2026-12-23T14:04:01Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 248 | 246 | 2 | 0 | 1 | 2 | 32.7 | 11 |
-| BleepingComputer (bleeping_gnews) | aggregator | discovery | 150 | 140 | 10 | 0 | 0 | 0 | 29.7 | 21 |
-| SecurityWeek (securityweek_gnews) | aggregator | discovery | 134 | 125 | 9 | 0 | 0 | 0 | 28.7 | 17 |
+| Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 249 | 247 | 2 | 0 | 1 | 2 | 32.8 | 12 |
+| BleepingComputer (bleeping_gnews) | aggregator | discovery | 150 | 140 | 10 | 0 | 0 | 0 | 29.6 | 21 |
+| SecurityWeek (securityweek_gnews) | aggregator | discovery | 134 | 125 | 9 | 0 | 0 | 0 | 28.7 | 18 |
 | CISA KEV (kev) | authority | core | 77 | 77 | 0 | 0 | 12 | 49 | 72.6 | 9 |
 | The Hacker News (thn) | specialist_press | supplemental | 75 | 74 | 1 | 0 | 6 | 10 | 43.4 | 18 |
-| Dark Reading (darkreading) | specialist_press | supplemental | 59 | 56 | 3 | 0 | 1 | 1 | 33.4 | 4 |
+| Dark Reading (darkreading) | specialist_press | supplemental | 60 | 56 | 4 | 0 | 1 | 1 | 32.9 | 4 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 59 | 52 | 7 | 0 | 0 | 1 | 27.3 | 6 |
 | oss-sec (osssec) | community | supplemental | 51 | 51 | 0 | 0 | 0 | 0 | 50.4 | 1 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 55 | 49 | 6 | 0 | 2 | 2 | 32.0 | 6 |
 | Wiz (wiz) | commercial_research | supplemental | 56 | 49 | 7 | 0 | 2 | 6 | 32.8 | 6 |
 | The Register (theregister) | independent_press | supplemental | 48 | 43 | 5 | 0 | 2 | 3 | 33.2 | 9 |
-| CISA (cisa) | authority | core | 30 | 30 | 0 | 1 | 6 | 7 | 64.1 | 4 |
-| Security Affairs (securityaffairs) | independent_press | supplemental | 30 | 28 | 2 | 1 | 7 | 6 | 46.0 | 8 |
+| CISA (cisa) | authority | core | 30 | 30 | 0 | 1 | 6 | 7 | 64.0 | 4 |
+| Security Affairs (securityaffairs) | independent_press | supplemental | 30 | 28 | 2 | 1 | 6 | 6 | 46.0 | 8 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 27 | 27 | 0 | 0 | 0 | 0 | 31.0 | 2 |
 | Sysdig (sysdig) | commercial_research | supplemental | 29 | 27 | 2 | 0 | 0 | 4 | 33.4 | 4 |
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 29 | 25 | 4 | 0 | 0 | 0 | 33.6 | 2 |
 | Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 28 | 25 | 3 | 0 | 0 | 0 | 28.7 | 6 |
 | Wired Security (wired) | independent_press | supplemental | 26 | 25 | 1 | 0 | 0 | 0 | 28.6 | 0 |
-| Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 23 | 23 | 0 | 0 | 0 | 0 | 30.6 | 2 |
+| Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 23 | 23 | 0 | 0 | 0 | 0 | 30.5 | 2 |
 | Hackread (hackread) | independent_press | supplemental | 24 | 20 | 4 | 0 | 0 | 0 | 28.2 | 2 |
 | The Record (record) | independent_press | supplemental | 19 | 19 | 0 | 0 | 0 | 1 | 37.3 | 5 |
 | Snyk (snyk) | commercial_research | supplemental | 23 | 19 | 4 | 0 | 0 | 1 | 27.7 | 1 |
@@ -32,7 +32,7 @@ Generated: 2026-12-23T13:53:06Z
 | Check Point Research (checkpoint) | commercial_research | supplemental | 16 | 16 | 0 | 0 | 0 | 1 | 31.8 | 1 |
 | Hacker News (hackernews) | aggregator | discovery | 31 | 15 | 16 | 0 | 0 | 0 | 14.3 | 1 |
 | Microsoft Security (microsoft_security) | official_vendor | core | 16 | 15 | 1 | 1 | 2 | 2 | 38.7 | 0 |
-| Cisco Talos (talos) | commercial_research | supplemental | 15 | 15 | 0 | 0 | 1 | 2 | 36.5 | 0 |
+| Cisco Talos (talos) | commercial_research | supplemental | 15 | 15 | 0 | 0 | 2 | 2 | 36.5 | 0 |
 | The Cyber Express (thecyberexpress) | independent_press | supplemental | 15 | 15 | 0 | 0 | 3 | 3 | 43.6 | 5 |
 | OffSec (offsec) | research | supplemental | 16 | 14 | 2 | 0 | 1 | 1 | 29.8 | 1 |
 | CERT-AGID (certagid) | authority | core | 13 | 13 | 0 | 0 | 0 | 0 | 35.9 | 0 |
@@ -47,9 +47,9 @@ Generated: 2026-12-23T13:53:06Z
 | CrowdStrike (crowdstrike) | commercial_research | supplemental | 10 | 10 | 0 | 0 | 2 | 2 | 39.9 | 0 |
 | JFrog (jfrog) | commercial_research | supplemental | 10 | 10 | 0 | 0 | 0 | 0 | 29.4 | 0 |
 | Qualys (qualys) | commercial_research | supplemental | 11 | 10 | 1 | 1 | 1 | 2 | 37.3 | 2 |
+| Tenable (tenable) | commercial_research | supplemental | 12 | 10 | 2 | 0 | 3 | 3 | 39.5 | 2 |
 | Hack The Box (hackthebox) | commercial_research | supplemental | 10 | 9 | 1 | 0 | 1 | 1 | 31.2 | 1 |
 | SANS ISC (sansisc) | research | supplemental | 9 | 9 | 0 | 0 | 0 | 0 | 25.7 | 0 |
-| Tenable (tenable) | commercial_research | supplemental | 11 | 9 | 2 | 0 | 3 | 3 | 39.3 | 2 |
 | Trail of Bits (trailofbits) | research | supplemental | 9 | 9 | 0 | 0 | 0 | 2 | 42.2 | 1 |
 | CISA News (cisanews) | authority | core | 6 | 6 | 0 | 0 | 0 | 0 | 34.1 | 2 |
 | Help Net Security Mobile (helpnet_mobile) | specialist_press | supplemental | 5 | 5 | 0 | 0 | 0 | 0 | 30.7 | 0 |

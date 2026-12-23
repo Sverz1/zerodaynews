@@ -1,14 +1,14 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-23T13:50:52.599366Z
-- Notizie: 1691 · selezionate: 1588 · scartate: 103
+- Snapshot: 2026-12-23T14:01:30.243863Z
+- Notizie: 1694 · selezionate: 1590 · scartate: 104
 - Notizie con PoC: 129 · link PoC archiviati: 4537
 - PoC locali: 1137
 
 ## Giorni
 
-- [2026-12-23](2026-12-23.md) — 54 notizie
-- [2026-12-22](2026-12-22.md) — 167 notizie
+- [2026-12-23](2026-12-23.md) — 56 notizie
+- [2026-12-22](2026-12-22.md) — 168 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
 - [2026-12-20](2026-12-20.md) — 18 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
@@ -66,25 +66,25 @@
 
 ## Categorie
 
-- **ai** — 408 notizie
+- **ai** — 409 notizie
 - **altro** — 42 notizie
 - **analisi** — 2 notizie
-- **breach** — 323 notizie
+- **breach** — 324 notizie
 - **cloud** — 169 notizie
 - **crypto** — 96 notizie
-- **difesa** — 325 notizie
-- **identita** — 126 notizie
-- **malware** — 588 notizie
+- **difesa** — 326 notizie
+- **identita** — 127 notizie
+- **malware** — 589 notizie
 - **mobile** — 74 notizie
 - **network** — 156 notizie
 - **ot** — 46 notizie
 - **policy** — 129 notizie
-- **redteam** — 521 notizie
+- **redteam** — 522 notizie
 - **ricerca** — 225 notizie
 - **supply** — 51 notizie
 - **threatintel** — 5 notizie
-- **vulnerabilita** — 730 notizie
-- **webapp** — 244 notizie
+- **vulnerabilita** — 732 notizie
+- **webapp** — 245 notizie
 
 ## Fonti
 
@@ -101,7 +101,7 @@
 - **crowdstrike** — 10 notizie
 - **cyberscoop** — 17 notizie
 - **cybersecurity360** — 29 notizie
-- **darkreading** — 59 notizie
+- **darkreading** — 60 notizie
 - **exploitdb** — 13 notizie
 - **fulldisclosure** — 27 notizie
 - **githubsecurity** — 4 notizie
@@ -110,7 +110,7 @@
 - **hackthebox** — 10 notizie
 - **helpnet** — 55 notizie
 - **helpnet_mobile** — 5 notizie
-- **infosecuritymag** — 248 notizie
+- **infosecuritymag** — 249 notizie
 - **intruder** — 5 notizie
 - **jfrog** — 10 notizie
 - **kev** — 77 notizie
@@ -136,7 +136,7 @@
 - **sonatype** — 12 notizie
 - **sysdig** — 29 notizie
 - **talos** — 15 notizie
-- **tenable** — 11 notizie
+- **tenable** — 12 notizie
 - **thecyberexpress** — 15 notizie
 - **thedfirreport** — 1 notizie
 - **theregister** — 48 notizie
@@ -413,6 +413,7 @@
 | [2026-12-23](2026-12-23.md) | Scartata | ricerca | wiz | Santa’s Second List: Which AI Agents Are Naughty or Nice? |
 | [2026-12-23](2026-12-23.md) | Selezionata | breach | thn | Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | cybersecurity360 | Quantum computing, la doppia agenda dei Ceo tra investimenti e sicurezza |
+| [2026-12-23](2026-12-23.md) | Selezionata | breach | tenable | Oh SnApigee! How a vulnerability chain left customer data exposed in Google Cloud’s API gateway |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | cybersecurity360 | NIS2 e misure rafforzate: vediamo se siamo giunti al traguardo |
 | [2026-12-23](2026-12-23.md) | Selezionata | policy | wired | Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | bleeping_gnews | Man pleads guilty to laundering crypto stolen in $190 million heist |
@@ -439,6 +440,7 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | securityweek_gnews | Critical Trellix Vulnerabilities Linked to Zero-Day Attacks |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | CVE-2026-156463: Apache APISIX Ingress Controller: Secret disclosure via Ingress and Gateway API resources |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | CVE-2026-156462: Apache APISIX Ingress Controller: Unauthenticated access to admission webhook validation |
+| [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | infosecuritymag | CISA Sets Christmas Day Deadline For ServiceNow Zero-Day Fix |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | securityweek_gnews | CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | CHI for Perl (5 CVEs) |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | helpnet | Blame for AI agent misbehavior falls on vendors and staff almost equally |
@@ -507,6 +509,7 @@
 | [2026-12-22](2026-12-22.md) | Scartata | malware | cloudflareblog | Introducing Autonomous WAF: The attack is in the pattern |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | bleeping_gnews | Insurance giant Sompo warns of breach exposing 27.6 million records |
 | [2026-12-22](2026-12-22.md) | Scartata | altro | theregister | If someone you love is freaking out about AI, have them read this article |
+| [2026-12-22](2026-12-22.md) | Scartata | identita | darkreading | Identity Security 2027: Four Predictions and Recommendations |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | infosecuritymag | ICO Reprimands HMRC for Six-Year-Old Unpatched Flaw |
 | [2026-12-22](2026-12-22.md) | Scartata | altro | hackernews | I'm canceling my Anthropic Max subscription |
 | [2026-12-22](2026-12-22.md) | Scartata | mobile | malwarebytes | How we learned to ship Android updates every two weeks |

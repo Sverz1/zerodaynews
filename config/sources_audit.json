@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-23T13:53:06Z",
+  "generatedAt": "2026-12-23T14:04:01Z",
   "sources": {
     "agendadigitale": {
-      "avg_score": 30.6,
+      "avg_score": 30.5,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -59,7 +59,7 @@
       "weight": 72
     },
     "bleeping_gnews": {
-      "avg_score": 29.7,
+      "avg_score": 29.6,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -135,7 +135,7 @@
       "weight": 72
     },
     "cisa": {
-      "avg_score": 64.1,
+      "avg_score": 64.0,
       "breaking": 1,
       "commercial_interest": false,
       "cve_items": 30,
@@ -268,15 +268,15 @@
       "weight": 78
     },
     "darkreading": {
-      "avg_score": 33.4,
+      "avg_score": 32.9,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
-      "discarded": 3,
+      "discarded": 4,
       "hot": 1,
-      "items": 59,
+      "items": 60,
       "kept": 56,
-      "kept_ratio": 0.949,
+      "kept_ratio": 0.933,
       "kind": "specialist_press",
       "name": "Dark Reading",
       "poc_items": 1,
@@ -458,14 +458,14 @@
       "weight": 78
     },
     "infosecuritymag": {
-      "avg_score": 32.7,
+      "avg_score": 32.8,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 2,
       "discarded": 2,
       "hot": 1,
-      "items": 248,
-      "kept": 246,
+      "items": 249,
+      "kept": 247,
       "kept_ratio": 0.992,
       "kind": "independent_press",
       "name": "Infosecurity Magazine",
@@ -473,7 +473,7 @@
       "primary_stories": 6,
       "role": "reporting",
       "status": "supplemental",
-      "stories": 11,
+      "stories": 12,
       "weight": 82
     },
     "intruder": {
@@ -862,7 +862,7 @@
       "commercial_interest": false,
       "cve_items": 8,
       "discarded": 2,
-      "hot": 7,
+      "hot": 6,
       "items": 30,
       "kept": 28,
       "kept_ratio": 0.933,
@@ -888,10 +888,10 @@
       "kind": "aggregator",
       "name": "SecurityWeek",
       "poc_items": 0,
-      "primary_stories": 9,
+      "primary_stories": 10,
       "role": "discovery",
       "status": "discovery",
-      "stories": 17,
+      "stories": 18,
       "weight": 48
     },
     "sentinellabs": {
@@ -976,7 +976,7 @@
       "commercial_interest": true,
       "cve_items": 2,
       "discarded": 0,
-      "hot": 1,
+      "hot": 2,
       "items": 15,
       "kept": 15,
       "kept_ratio": 1.0,
@@ -990,15 +990,15 @@
       "weight": 72
     },
     "tenable": {
-      "avg_score": 39.3,
+      "avg_score": 39.5,
       "breaking": 0,
       "commercial_interest": true,
       "cve_items": 3,
       "discarded": 2,
       "hot": 3,
-      "items": 11,
-      "kept": 9,
-      "kept_ratio": 0.818,
+      "items": 12,
+      "kept": 10,
+      "kept_ratio": 0.833,
       "kind": "commercial_research",
       "name": "Tenable",
       "poc_items": 3,
