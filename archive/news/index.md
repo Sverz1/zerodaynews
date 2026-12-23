@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-23T13:01:22.781354Z
-- Notizie: 1688 · selezionate: 1586 · scartate: 102
+- Snapshot: 2026-12-23T13:10:53.554538Z
+- Notizie: 1689 · selezionate: 1587 · scartate: 102
 - Notizie con PoC: 129 · link PoC archiviati: 4537
 - PoC locali: 1137
 
 ## Giorni
 
-- [2026-12-23](2026-12-23.md) — 51 notizie
+- [2026-12-23](2026-12-23.md) — 52 notizie
 - [2026-12-22](2026-12-22.md) — 167 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
 - [2026-12-20](2026-12-20.md) — 18 notizie
@@ -71,8 +71,8 @@
 - **analisi** — 2 notizie
 - **breach** — 323 notizie
 - **cloud** — 169 notizie
-- **crypto** — 95 notizie
-- **difesa** — 324 notizie
+- **crypto** — 96 notizie
+- **difesa** — 325 notizie
 - **identita** — 126 notizie
 - **malware** — 587 notizie
 - **mobile** — 73 notizie
@@ -100,7 +100,7 @@
 - **cloudflareblog** — 14 notizie
 - **crowdstrike** — 10 notizie
 - **cyberscoop** — 17 notizie
-- **cybersecurity360** — 28 notizie
+- **cybersecurity360** — 29 notizie
 - **darkreading** — 59 notizie
 - **exploitdb** — 13 notizie
 - **fulldisclosure** — 27 notizie
@@ -411,6 +411,7 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | policy | agendadigitale | Se Claude ci denuncia all’FBI: ma quale privacy sui chatbot |
 | [2026-12-23](2026-12-23.md) | Selezionata | identita | thn | Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins |
 | [2026-12-23](2026-12-23.md) | Selezionata | breach | thn | Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach |
+| [2026-12-23](2026-12-23.md) | Selezionata | difesa | cybersecurity360 | Quantum computing, la doppia agenda dei Ceo tra investimenti e sicurezza |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | cybersecurity360 | NIS2 e misure rafforzate: vediamo se siamo giunti al traguardo |
 | [2026-12-23](2026-12-23.md) | Selezionata | policy | wired | Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | bleeping_gnews | Man pleads guilty to laundering crypto stolen in $190 million heist |
