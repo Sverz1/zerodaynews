@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-23T11:50:51.612898Z
-- Notizie: 1666 · selezionate: 1567 · scartate: 99
+- Snapshot: 2026-12-23T12:01:24.659549Z
+- Notizie: 1669 · selezionate: 1570 · scartate: 99
 - Notizie con PoC: 128 · link PoC archiviati: 4426
 - PoC locali: 1137
 
 ## Giorni
 
-- [2026-12-23](2026-12-23.md) — 41 notizie
+- [2026-12-23](2026-12-23.md) — 44 notizie
 - [2026-12-22](2026-12-22.md) — 166 notizie
 - [2026-12-21](2026-12-21.md) — 124 notizie
 - [2026-12-20](2026-12-20.md) — 18 notizie
@@ -66,33 +66,33 @@
 
 ## Categorie
 
-- **ai** — 398 notizie
+- **ai** — 399 notizie
 - **altro** — 41 notizie
 - **analisi** — 2 notizie
-- **breach** — 316 notizie
+- **breach** — 317 notizie
 - **cloud** — 166 notizie
 - **crypto** — 94 notizie
 - **difesa** — 318 notizie
 - **identita** — 125 notizie
-- **malware** — 581 notizie
+- **malware** — 582 notizie
 - **mobile** — 71 notizie
 - **network** — 154 notizie
 - **ot** — 46 notizie
 - **policy** — 129 notizie
-- **redteam** — 516 notizie
+- **redteam** — 517 notizie
 - **ricerca** — 222 notizie
 - **supply** — 50 notizie
 - **threatintel** — 5 notizie
-- **vulnerabilita** — 721 notizie
+- **vulnerabilita** — 722 notizie
 - **webapp** — 240 notizie
 
 ## Fonti
 
 - **agendadigitale** — 23 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 148 notizie
+- **bleeping_gnews** — 149 notizie
 - **bleeping_mobile** — 11 notizie
-- **certagid** — 11 notizie
+- **certagid** — 12 notizie
 - **checkpoint** — 16 notizie
 - **cisa** — 30 notizie
 - **cisanews** — 6 notizie
@@ -130,7 +130,7 @@
 - **sansisc** — 9 notizie
 - **securelist** — 13 notizie
 - **securityaffairs** — 30 notizie
-- **securityweek_gnews** — 133 notizie
+- **securityweek_gnews** — 134 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 23 notizie
 - **sonatype** — 12 notizie
@@ -397,6 +397,7 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | ricerca | sansisc | Wireshark's Process Metadata Capture, (Wed, Dec 23rd) |
 | [2026-12-23](2026-12-23.md) | Selezionata | mobile | thn | WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats |
 | [2026-12-23](2026-12-23.md) | Selezionata | breach | securityweek_gnews | Voya Financial Discloses Data Breach Impacting Thousands |
+| [2026-12-23](2026-12-23.md) | Selezionata | breach | securityweek_gnews | Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | securityaffairs | U.S. CISA adds ServiceNow and Apple flaws to its Known Exploited Vulnerabilities catalog |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | helpnet | They had backups, but 54% got only part of their data back |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | securelist | The signed checkpoint that told two different stories: the Verus-Ethereum incident |
@@ -405,6 +406,7 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | microsoft_security | Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | helpnet | Someone pasted confidential data into a chatbot? Here’s what to ask first |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | cybersecurity360 | Shadow AI: il rischio più pericoloso legato all’AI è già in azienda |
+| [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | bleeping_gnews | ServiceNow warns of AI Platform zero-day exploited in attacks |
 | [2026-12-23](2026-12-23.md) | Selezionata | policy | agendadigitale | Se Claude ci denuncia all’FBI: ma quale privacy sui chatbot |
 | [2026-12-23](2026-12-23.md) | Selezionata | identita | thn | Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | cybersecurity360 | NIS2 e misure rafforzate: vediamo se siamo giunti al traguardo |
@@ -419,6 +421,7 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | helpnet | Google DeepMind adds security checks between AI agents and their actions |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | securityaffairs | German Police Investigate Teen Who Ran AI-Powered darknet drug market |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | helpnet | GHOSTS: Free user simulation framework for cyber training and exercise |
+| [2026-12-23](2026-12-23.md) | Selezionata | malware | certagid | Falso rimborso INPS: un operatore guida la vittima in tempo reale |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | infosecuritymag | Duke University and CMU Restrict Online Access After AI Attacks |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | cybersecurity360 | DevSecOps e AI: come ridurre i falsi positivi nell’analisi di sicurezza del codice |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | helpnet | Defending against agentic attacks without replacing your security stack |

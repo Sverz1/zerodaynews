@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T11:52:39Z",
+  "generatedAt": "2026-12-23T12:04:08Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 30.7,
@@ -59,15 +59,15 @@
       "weight": 72
     },
     "bleeping_gnews": {
-      "avg_score": 29.5,
+      "avg_score": 29.7,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
       "discarded": 10,
       "hot": 0,
-      "items": 148,
-      "kept": 138,
-      "kept_ratio": 0.932,
+      "items": 149,
+      "kept": 139,
+      "kept_ratio": 0.933,
       "kind": "aggregator",
       "name": "BleepingComputer",
       "poc_items": 0,
@@ -97,14 +97,14 @@
       "weight": 78
     },
     "certagid": {
-      "avg_score": 34.2,
+      "avg_score": 35.1,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
       "discarded": 0,
       "hot": 0,
-      "items": 11,
-      "kept": 11,
+      "items": 12,
+      "kept": 12,
       "kept_ratio": 1.0,
       "kind": "authority",
       "name": "CERT-AGID",
@@ -192,7 +192,7 @@
       "weight": 84
     },
     "cloudflareblog": {
-      "avg_score": 31.5,
+      "avg_score": 31.4,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -230,7 +230,7 @@
       "weight": 72
     },
     "cyberscoop": {
-      "avg_score": 34.5,
+      "avg_score": 34.4,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -306,7 +306,7 @@
       "weight": 68
     },
     "fulldisclosure": {
-      "avg_score": 31.1,
+      "avg_score": 31.0,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -363,7 +363,7 @@
       "weight": 90
     },
     "hackernews": {
-      "avg_score": 14.4,
+      "avg_score": 14.3,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -876,15 +876,15 @@
       "weight": 82
     },
     "securityweek_gnews": {
-      "avg_score": 28.7,
+      "avg_score": 28.8,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
       "discarded": 9,
       "hot": 0,
-      "items": 133,
-      "kept": 124,
-      "kept_ratio": 0.932,
+      "items": 134,
+      "kept": 125,
+      "kept_ratio": 0.933,
       "kind": "aggregator",
       "name": "SecurityWeek",
       "poc_items": 0,
@@ -1066,7 +1066,7 @@
       "weight": 82
     },
     "thn": {
-      "avg_score": 43.7,
+      "avg_score": 43.6,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 14,

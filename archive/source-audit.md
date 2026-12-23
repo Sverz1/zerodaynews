@@ -1,14 +1,14 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-23T11:52:39Z
+Generated: 2026-12-23T12:04:08Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 248 | 246 | 2 | 0 | 1 | 2 | 32.7 | 11 |
-| BleepingComputer (bleeping_gnews) | aggregator | discovery | 148 | 138 | 10 | 0 | 0 | 0 | 29.5 | 21 |
-| SecurityWeek (securityweek_gnews) | aggregator | discovery | 133 | 124 | 9 | 0 | 0 | 0 | 28.7 | 16 |
+| BleepingComputer (bleeping_gnews) | aggregator | discovery | 149 | 139 | 10 | 0 | 0 | 0 | 29.7 | 21 |
+| SecurityWeek (securityweek_gnews) | aggregator | discovery | 134 | 125 | 9 | 0 | 0 | 0 | 28.8 | 16 |
 | CISA KEV (kev) | authority | core | 77 | 77 | 0 | 0 | 12 | 49 | 72.6 | 9 |
-| The Hacker News (thn) | specialist_press | supplemental | 70 | 69 | 1 | 0 | 6 | 10 | 43.7 | 18 |
+| The Hacker News (thn) | specialist_press | supplemental | 70 | 69 | 1 | 0 | 6 | 10 | 43.6 | 18 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 59 | 56 | 3 | 0 | 1 | 1 | 33.4 | 4 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 59 | 52 | 7 | 0 | 0 | 1 | 27.4 | 6 |
 | oss-sec (osssec) | community | supplemental | 51 | 51 | 0 | 0 | 0 | 0 | 50.6 | 1 |
@@ -17,7 +17,7 @@ Generated: 2026-12-23T11:52:39Z
 | Help Net Security (helpnet) | specialist_press | supplemental | 45 | 42 | 3 | 0 | 1 | 1 | 33.6 | 5 |
 | CISA (cisa) | authority | core | 30 | 30 | 0 | 1 | 6 | 7 | 64.1 | 4 |
 | Security Affairs (securityaffairs) | independent_press | supplemental | 30 | 28 | 2 | 2 | 7 | 6 | 46.1 | 9 |
-| Full Disclosure (fulldisclosure) | community | supplemental | 27 | 27 | 0 | 0 | 0 | 0 | 31.1 | 2 |
+| Full Disclosure (fulldisclosure) | community | supplemental | 27 | 27 | 0 | 0 | 0 | 0 | 31.0 | 2 |
 | Sysdig (sysdig) | commercial_research | supplemental | 29 | 27 | 2 | 0 | 0 | 4 | 33.4 | 4 |
 | Wired Security (wired) | independent_press | supplemental | 26 | 25 | 1 | 0 | 0 | 0 | 28.6 | 0 |
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 28 | 24 | 4 | 0 | 0 | 0 | 33.7 | 2 |
@@ -27,20 +27,20 @@ Generated: 2026-12-23T11:52:39Z
 | The Record (record) | independent_press | supplemental | 19 | 19 | 0 | 0 | 0 | 1 | 37.4 | 5 |
 | Snyk (snyk) | commercial_research | supplemental | 23 | 19 | 4 | 0 | 0 | 1 | 27.7 | 1 |
 | Rapid7 (rapid7) | commercial_research | supplemental | 21 | 18 | 3 | 0 | 4 | 7 | 47.0 | 2 |
-| CyberScoop (cyberscoop) | independent_press | supplemental | 17 | 17 | 0 | 0 | 0 | 0 | 34.5 | 2 |
+| CyberScoop (cyberscoop) | independent_press | supplemental | 17 | 17 | 0 | 0 | 0 | 0 | 34.4 | 2 |
 | Unit 42 (unit42) | commercial_research | supplemental | 17 | 17 | 0 | 0 | 1 | 2 | 37.7 | 2 |
 | Check Point Research (checkpoint) | commercial_research | supplemental | 16 | 16 | 0 | 0 | 0 | 1 | 31.8 | 1 |
-| Hacker News (hackernews) | aggregator | discovery | 31 | 15 | 16 | 0 | 0 | 0 | 14.4 | 1 |
+| Hacker News (hackernews) | aggregator | discovery | 31 | 15 | 16 | 0 | 0 | 0 | 14.3 | 1 |
 | Microsoft Security (microsoft_security) | official_vendor | core | 16 | 15 | 1 | 1 | 2 | 2 | 38.7 | 0 |
 | Cisco Talos (talos) | commercial_research | supplemental | 15 | 15 | 0 | 0 | 2 | 2 | 36.5 | 0 |
 | The Cyber Express (thecyberexpress) | independent_press | supplemental | 15 | 15 | 0 | 0 | 3 | 3 | 43.6 | 5 |
 | OffSec (offsec) | research | supplemental | 16 | 14 | 2 | 0 | 1 | 1 | 29.8 | 1 |
 | Exploit-DB (exploitdb) | reference_archive | supplemental | 13 | 13 | 0 | 0 | 0 | 0 | 30.6 | 1 |
 | Securelist (securelist) | commercial_research | supplemental | 13 | 13 | 0 | 0 | 1 | 1 | 36.8 | 0 |
+| CERT-AGID (certagid) | authority | core | 12 | 12 | 0 | 0 | 0 | 0 | 35.1 | 0 |
 | Citizen Lab (citizenlab) | research | supplemental | 12 | 12 | 0 | 0 | 0 | 0 | 30.5 | 0 |
-| Cloudflare Blog (cloudflareblog) | official_vendor | core | 14 | 12 | 2 | 0 | 0 | 0 | 31.5 | 1 |
+| Cloudflare Blog (cloudflareblog) | official_vendor | core | 14 | 12 | 2 | 0 | 0 | 0 | 31.4 | 1 |
 | Sonatype (sonatype) | commercial_research | supplemental | 12 | 12 | 0 | 0 | 1 | 2 | 39.1 | 1 |
-| CERT-AGID (certagid) | authority | core | 11 | 11 | 0 | 0 | 0 | 0 | 34.2 | 0 |
 | KrebsOnSecurity (krebsonsecurity) | specialist_press | supplemental | 11 | 11 | 0 | 0 | 0 | 0 | 31.5 | 1 |
 | PortSwigger Research (portswiggerresearch) | research | supplemental | 11 | 11 | 0 | 0 | 0 | 0 | 33.4 | 0 |
 | BleepingComputer Mobile (bleeping_mobile) | specialist_press | supplemental | 11 | 10 | 1 | 0 | 0 | 0 | 32.5 | 8 |
