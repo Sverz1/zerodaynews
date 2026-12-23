@@ -1,12 +1,12 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-23T21:43:15Z
+Generated: 2026-12-23T21:53:52Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 250 | 248 | 2 | 0 | 1 | 2 | 32.8 | 12 |
 | BleepingComputer (bleeping_gnews) | aggregator | discovery | 156 | 146 | 10 | 0 | 0 | 0 | 29.8 | 22 |
-| SecurityWeek (securityweek_gnews) | aggregator | discovery | 135 | 126 | 9 | 0 | 0 | 0 | 28.6 | 18 |
+| SecurityWeek (securityweek_gnews) | aggregator | discovery | 136 | 127 | 9 | 0 | 0 | 0 | 28.6 | 18 |
 | CISA KEV (kev) | authority | core | 81 | 81 | 0 | 0 | 14 | 52 | 73.1 | 9 |
 | The Hacker News (thn) | specialist_press | supplemental | 80 | 79 | 1 | 0 | 6 | 10 | 43.3 | 17 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 62 | 58 | 4 | 0 | 1 | 1 | 33.0 | 4 |
@@ -16,7 +16,7 @@ Generated: 2026-12-23T21:43:15Z
 | Help Net Security (helpnet) | specialist_press | supplemental | 55 | 49 | 6 | 0 | 2 | 2 | 31.5 | 6 |
 | The Register (theregister) | independent_press | supplemental | 48 | 43 | 5 | 0 | 2 | 3 | 33.1 | 9 |
 | CISA (cisa) | authority | core | 31 | 31 | 0 | 2 | 6 | 8 | 65.1 | 4 |
-| Security Affairs (securityaffairs) | independent_press | supplemental | 31 | 29 | 2 | 1 | 6 | 6 | 46.0 | 8 |
+| Security Affairs (securityaffairs) | independent_press | supplemental | 31 | 29 | 2 | 1 | 6 | 6 | 45.9 | 8 |
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 31 | 27 | 4 | 0 | 0 | 0 | 33.4 | 2 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 27 | 27 | 0 | 0 | 0 | 0 | 30.6 | 2 |
 | Sysdig (sysdig) | commercial_research | supplemental | 29 | 27 | 2 | 0 | 0 | 4 | 33.3 | 4 |
@@ -30,7 +30,7 @@ Generated: 2026-12-23T21:43:15Z
 | Rapid7 (rapid7) | commercial_research | supplemental | 21 | 18 | 3 | 0 | 4 | 7 | 46.8 | 2 |
 | Unit 42 (unit42) | commercial_research | supplemental | 17 | 17 | 0 | 0 | 1 | 2 | 37.5 | 2 |
 | Check Point Research (checkpoint) | commercial_research | supplemental | 16 | 16 | 0 | 0 | 0 | 1 | 31.8 | 1 |
-| Hacker News (hackernews) | aggregator | discovery | 34 | 15 | 19 | 0 | 0 | 0 | 12.8 | 1 |
+| Hacker News (hackernews) | aggregator | discovery | 35 | 15 | 20 | 0 | 0 | 0 | 12.5 | 1 |
 | Microsoft Security (microsoft_security) | official_vendor | core | 16 | 15 | 1 | 1 | 2 | 2 | 38.5 | 1 |
 | Cisco Talos (talos) | commercial_research | supplemental | 15 | 15 | 0 | 0 | 1 | 2 | 36.5 | 0 |
 | The Cyber Express (thecyberexpress) | independent_press | supplemental | 15 | 15 | 0 | 0 | 2 | 3 | 43.3 | 5 |
@@ -41,7 +41,7 @@ Generated: 2026-12-23T21:43:15Z
 | Citizen Lab (citizenlab) | research | supplemental | 12 | 12 | 0 | 0 | 0 | 0 | 30.3 | 0 |
 | Cloudflare Blog (cloudflareblog) | official_vendor | core | 15 | 12 | 3 | 0 | 0 | 0 | 29.2 | 1 |
 | Sonatype (sonatype) | commercial_research | supplemental | 12 | 12 | 0 | 0 | 1 | 2 | 38.9 | 1 |
-| BleepingComputer Mobile (bleeping_mobile) | specialist_press | supplemental | 12 | 11 | 1 | 0 | 0 | 0 | 32.7 | 7 |
+| BleepingComputer Mobile (bleeping_mobile) | specialist_press | supplemental | 12 | 11 | 1 | 0 | 0 | 0 | 32.6 | 7 |
 | KrebsOnSecurity (krebsonsecurity) | specialist_press | supplemental | 11 | 11 | 0 | 0 | 0 | 0 | 31.4 | 1 |
 | PortSwigger Research (portswiggerresearch) | research | supplemental | 11 | 11 | 0 | 0 | 0 | 0 | 33.3 | 0 |
 | CrowdStrike (crowdstrike) | commercial_research | supplemental | 10 | 10 | 0 | 0 | 2 | 2 | 39.9 | 0 |

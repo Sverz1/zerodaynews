@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T21:43:15Z",
+  "generatedAt": "2026-12-23T21:53:52Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 30.1,
@@ -78,7 +78,7 @@
       "weight": 48
     },
     "bleeping_mobile": {
-      "avg_score": 32.7,
+      "avg_score": 32.6,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -363,15 +363,15 @@
       "weight": 90
     },
     "hackernews": {
-      "avg_score": 12.8,
+      "avg_score": 12.5,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
-      "discarded": 19,
+      "discarded": 20,
       "hot": 0,
-      "items": 34,
+      "items": 35,
       "kept": 15,
-      "kept_ratio": 0.441,
+      "kept_ratio": 0.429,
       "kind": "aggregator",
       "name": "Hacker News",
       "poc_items": 0,
@@ -857,7 +857,7 @@
       "weight": 72
     },
     "securityaffairs": {
-      "avg_score": 46.0,
+      "avg_score": 45.9,
       "breaking": 1,
       "commercial_interest": false,
       "cve_items": 8,
@@ -882,9 +882,9 @@
       "cve_items": 0,
       "discarded": 9,
       "hot": 0,
-      "items": 135,
-      "kept": 126,
-      "kept_ratio": 0.933,
+      "items": 136,
+      "kept": 127,
+      "kept_ratio": 0.934,
       "kind": "aggregator",
       "name": "SecurityWeek",
       "poc_items": 0,

@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-23T21:41:19.232705Z
-- Notizie: 1732 · selezionate: 1623 · scartate: 109
+- Snapshot: 2026-12-23T21:50:53.830925Z
+- Notizie: 1734 · selezionate: 1624 · scartate: 110
 - Notizie con PoC: 134 · link PoC archiviati: 4551
 - PoC locali: 1140
 
 ## Giorni
 
-- [2026-12-23](2026-12-23.md) — 93 notizie
+- [2026-12-23](2026-12-23.md) — 94 notizie
 - [2026-12-22](2026-12-22.md) — 170 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
 - [2026-12-20](2026-12-20.md) — 18 notizie
@@ -35,7 +35,7 @@
 - [2026-11-27](2026-11-27.md) — 10 notizie
 - [2026-11-26](2026-11-26.md) — 11 notizie
 - [2026-11-25](2026-11-25.md) — 29 notizie
-- [2026-11-24](2026-11-24.md) — 21 notizie
+- [2026-11-24](2026-11-24.md) — 22 notizie
 - [2026-11-23](2026-11-23.md) — 17 notizie
 - [2026-11-21](2026-11-21.md) — 1 notizie
 - [2026-11-20](2026-11-20.md) — 13 notizie
@@ -66,19 +66,19 @@
 
 ## Categorie
 
-- **ai** — 419 notizie
-- **altro** — 46 notizie
+- **ai** — 421 notizie
+- **altro** — 47 notizie
 - **analisi** — 2 notizie
 - **breach** — 334 notizie
 - **cloud** — 171 notizie
-- **crypto** — 97 notizie
+- **crypto** — 98 notizie
 - **difesa** — 332 notizie
 - **identita** — 131 notizie
-- **malware** — 604 notizie
+- **malware** — 606 notizie
 - **mobile** — 77 notizie
-- **network** — 159 notizie
+- **network** — 160 notizie
 - **ot** — 46 notizie
-- **policy** — 131 notizie
+- **policy** — 132 notizie
 - **redteam** — 534 notizie
 - **ricerca** — 228 notizie
 - **supply** — 52 notizie
@@ -105,7 +105,7 @@
 - **exploitdb** — 13 notizie
 - **fulldisclosure** — 27 notizie
 - **githubsecurity** — 4 notizie
-- **hackernews** — 34 notizie
+- **hackernews** — 35 notizie
 - **hackread** — 25 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 55 notizie
@@ -130,7 +130,7 @@
 - **sansisc** — 9 notizie
 - **securelist** — 13 notizie
 - **securityaffairs** — 31 notizie
-- **securityweek_gnews** — 135 notizie
+- **securityweek_gnews** — 136 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 24 notizie
 - **sonatype** — 12 notizie
@@ -411,6 +411,7 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | securelist | The signed checkpoint that told two different stories: the Verus-Ethereum incident |
 | [2026-12-23](2026-12-23.md) | Scartata | altro | hackernews | The PhD System in Mathematics |
 | [2026-12-23](2026-12-23.md) | Selezionata | policy | wired | The Internet Is Barreling Toward Cyber-Conflict ‘Hell’ |
+| [2026-12-23](2026-12-23.md) | Scartata | altro | hackernews | Tell HN: OpenAI is nerfing their models too, even with Daybreak |
 | [2026-12-23](2026-12-23.md) | Scartata | altro | hackernews | Tell HN: Claude Is Stopping My Everything |
 | [2026-12-23](2026-12-23.md) | Selezionata | breach | record | Suspected scam compound boss extradited to US from Japan |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | microsoft_security | Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access |
@@ -1822,6 +1823,7 @@
 | [2026-11-24](2026-11-24.md) | Scartata | ricerca | hackthebox | Hack The Box Wins Multiple 2026 Cybersecurity Industry Awards for Advancing Cybersecurity Workforce Readiness |
 | [2026-11-24](2026-11-24.md) | Scartata | ricerca | snyk | Evo Agentic Development Security and Evo Dependency Firewall Inside NVIDIA OpenShell |
 | [2026-11-24](2026-11-24.md) | Selezionata | vulnerabilita | infosecuritymag | Chinese Open-Weight AI Models Top Closed Ones at Vulnerability Discovery in New Test |
+| [2026-11-24](2026-11-24.md) | Selezionata | malware | securityweek_gnews | Check Point Security Management Servers Hacked in AI-Assisted Campaign |
 | [2026-11-24](2026-11-24.md) | Selezionata | vulnerabilita | kev | CISA KEV: Optimizely Web Experimentation - CVE-2026-132224 |
 | [2026-11-24](2026-11-24.md) | Selezionata | vulnerabilita | kev | CISA KEV: Idunno AntiCsrf - CVE-2026-131914 |
 | [2026-11-24](2026-11-24.md) | Selezionata | vulnerabilita | kev | CISA KEV: Drupal Core - CVE-2026-132165 |
