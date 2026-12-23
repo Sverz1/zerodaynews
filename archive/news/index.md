@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-23T23:41:00.110999Z
-- Notizie: 1736 · selezionate: 1625 · scartate: 111
+- Snapshot: 2026-12-23T23:50:48.783528Z
+- Notizie: 1737 · selezionate: 1626 · scartate: 111
 - Notizie con PoC: 134 · link PoC archiviati: 4551
 - PoC locali: 1140
 
 ## Giorni
 
-- [2026-12-23](2026-12-23.md) — 96 notizie
+- [2026-12-23](2026-12-23.md) — 97 notizie
 - [2026-12-22](2026-12-22.md) — 170 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
 - [2026-12-20](2026-12-20.md) — 18 notizie
@@ -66,7 +66,7 @@
 
 ## Categorie
 
-- **ai** — 422 notizie
+- **ai** — 423 notizie
 - **altro** — 47 notizie
 - **analisi** — 2 notizie
 - **breach** — 334 notizie
@@ -74,7 +74,7 @@
 - **crypto** — 98 notizie
 - **difesa** — 332 notizie
 - **identita** — 131 notizie
-- **malware** — 607 notizie
+- **malware** — 608 notizie
 - **mobile** — 77 notizie
 - **network** — 160 notizie
 - **ot** — 46 notizie
@@ -118,7 +118,7 @@
 - **malwarebytes** — 28 notizie
 - **metasploit** — 8 notizie
 - **metasploit_blog** — 5 notizie
-- **microsoft_security** — 16 notizie
+- **microsoft_security** — 17 notizie
 - **offsec** — 16 notizie
 - **osssec** — 51 notizie
 - **portswiggerresearch** — 11 notizie
@@ -481,6 +481,7 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | CHI for Perl (5 CVEs) |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | helpnet | Blame for AI agent misbehavior falls on vendors and staff almost equally |
 | [2026-12-23](2026-12-23.md) | Scartata | cloud | cloudflareblog | Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation |
+| [2026-12-23](2026-12-23.md) | Selezionata | malware | microsoft_security | Behind the prompts: What agentic attackers’ own conversations reveal |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | certagid | BTMob RAT diffuso via SMS attraverso un falso sito della Regione Toscana |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | bleeping_gnews | Australian agencies pause online services over holidays to thwart hackers |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | securityaffairs | Attackers Exploit Critical Trellix HX Vulnerabilities Before Patches |
