@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-23T06:31:15.325745Z
-- Notizie: 1633 · selezionate: 1538 · scartate: 95
+- Snapshot: 2026-12-23T06:40:54.657240Z
+- Notizie: 1634 · selezionate: 1539 · scartate: 95
 - Notizie con PoC: 128 · link PoC archiviati: 4382
 - PoC locali: 1132
 
 ## Giorni
 
-- [2026-12-23](2026-12-23.md) — 10 notizie
+- [2026-12-23](2026-12-23.md) — 11 notizie
 - [2026-12-22](2026-12-22.md) — 165 notizie
 - [2026-12-21](2026-12-21.md) — 123 notizie
 - [2026-12-20](2026-12-20.md) — 18 notizie
@@ -72,15 +72,15 @@
 - **breach** — 309 notizie
 - **cloud** — 163 notizie
 - **crypto** — 92 notizie
-- **difesa** — 306 notizie
+- **difesa** — 307 notizie
 - **identita** — 122 notizie
 - **malware** — 572 notizie
 - **mobile** — 69 notizie
-- **network** — 154 notizie
+- **network** — 155 notizie
 - **ot** — 46 notizie
 - **policy** — 123 notizie
 - **redteam** — 512 notizie
-- **ricerca** — 220 notizie
+- **ricerca** — 221 notizie
 - **supply** — 50 notizie
 - **threatintel** — 5 notizie
 - **vulnerabilita** — 711 notizie
@@ -108,7 +108,7 @@
 - **hackernews** — 30 notizie
 - **hackread** — 24 notizie
 - **hackthebox** — 10 notizie
-- **helpnet** — 39 notizie
+- **helpnet** — 40 notizie
 - **helpnet_mobile** — 5 notizie
 - **infosecuritymag** — 246 notizie
 - **intruder** — 5 notizie
@@ -397,6 +397,7 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | helpnet | They had backups, but 54% got only part of their data back |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | microsoft_security | Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | Mail-Make versions before 0.24.0 for Perl (7 CVEs) |
+| [2026-12-23](2026-12-23.md) | Selezionata | difesa | helpnet | GHOSTS: Free user simulation framework for cyber training and exercise |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | microsoft_security | Defending against a critical JSON.parse vulnerability in Node.js |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | CryptX versions before 0.092_001 for Perl (2 CVEs) |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | CVE-2026-156463: Apache APISIX Ingress Controller: Secret disclosure via Ingress and Gateway API resources |

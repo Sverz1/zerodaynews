@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T06:33:35Z",
+  "generatedAt": "2026-12-23T06:47:53Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 30.6,
@@ -363,7 +363,7 @@
       "weight": 90
     },
     "hackernews": {
-      "avg_score": 15.1,
+      "avg_score": 15.0,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -420,15 +420,15 @@
       "weight": 72
     },
     "helpnet": {
-      "avg_score": 33.3,
+      "avg_score": 33.4,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
       "discarded": 3,
       "hot": 1,
-      "items": 39,
-      "kept": 36,
-      "kept_ratio": 0.923,
+      "items": 40,
+      "kept": 37,
+      "kept_ratio": 0.925,
       "kind": "specialist_press",
       "name": "Help Net Security",
       "poc_items": 1,
@@ -857,7 +857,7 @@
       "weight": 72
     },
     "securityaffairs": {
-      "avg_score": 45.3,
+      "avg_score": 45.2,
       "breaking": 2,
       "commercial_interest": false,
       "cve_items": 7,
@@ -1066,7 +1066,7 @@
       "weight": 82
     },
     "thn": {
-      "avg_score": 44.0,
+      "avg_score": 43.9,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 14,
