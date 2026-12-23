@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-23T18:10:54.480802Z
-- Notizie: 1714 · selezionate: 1606 · scartate: 108
-- Notizie con PoC: 130 · link PoC archiviati: 4542
-- PoC locali: 1137
+- Snapshot: 2026-12-23T18:20:52.437907Z
+- Notizie: 1720 · selezionate: 1612 · scartate: 108
+- Notizie con PoC: 133 · link PoC archiviati: 4547
+- PoC locali: 1140
 
 ## Giorni
 
-- [2026-12-23](2026-12-23.md) — 76 notizie
+- [2026-12-23](2026-12-23.md) — 82 notizie
 - [2026-12-22](2026-12-22.md) — 169 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
 - [2026-12-20](2026-12-20.md) — 18 notizie
@@ -69,28 +69,28 @@
 - **ai** — 416 notizie
 - **altro** — 45 notizie
 - **analisi** — 2 notizie
-- **breach** — 329 notizie
+- **breach** — 330 notizie
 - **cloud** — 170 notizie
-- **crypto** — 96 notizie
-- **difesa** — 329 notizie
+- **crypto** — 97 notizie
+- **difesa** — 330 notizie
 - **identita** — 129 notizie
 - **malware** — 597 notizie
 - **mobile** — 76 notizie
 - **network** — 158 notizie
 - **ot** — 46 notizie
 - **policy** — 130 notizie
-- **redteam** — 527 notizie
+- **redteam** — 530 notizie
 - **ricerca** — 228 notizie
 - **supply** — 52 notizie
 - **threatintel** — 5 notizie
-- **vulnerabilita** — 739 notizie
+- **vulnerabilita** — 744 notizie
 - **webapp** — 248 notizie
 
 ## Fonti
 
 - **agendadigitale** — 23 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 152 notizie
+- **bleeping_gnews** — 153 notizie
 - **bleeping_mobile** — 11 notizie
 - **certagid** — 13 notizie
 - **checkpoint** — 16 notizie
@@ -99,7 +99,7 @@
 - **citizenlab** — 12 notizie
 - **cloudflareblog** — 14 notizie
 - **crowdstrike** — 10 notizie
-- **cyberscoop** — 18 notizie
+- **cyberscoop** — 19 notizie
 - **cybersecurity360** — 31 notizie
 - **darkreading** — 60 notizie
 - **exploitdb** — 13 notizie
@@ -113,7 +113,7 @@
 - **infosecuritymag** — 250 notizie
 - **intruder** — 5 notizie
 - **jfrog** — 10 notizie
-- **kev** — 77 notizie
+- **kev** — 81 notizie
 - **krebsonsecurity** — 11 notizie
 - **malwarebytes** — 28 notizie
 - **metasploit** — 8 notizie
@@ -229,6 +229,7 @@
 - **CVE-2026-125426** — 1 notizie
 - **CVE-2026-125427** — 1 notizie
 - **CVE-2026-125428** — 1 notizie
+- **CVE-2026-125615** — 1 notizie
 - **CVE-2026-125958** — 1 notizie
 - **CVE-2026-127148** — 1 notizie
 - **CVE-2026-127506** — 2 notizie
@@ -287,6 +288,7 @@
 - **CVE-2026-143945** — 2 notizie
 - **CVE-2026-144285** — 1 notizie
 - **CVE-2026-144435** — 1 notizie
+- **CVE-2026-144980** — 1 notizie
 - **CVE-2026-145459** — 5 notizie
 - **CVE-2026-145693** — 2 notizie
 - **CVE-2026-145705** — 6 notizie
@@ -343,6 +345,8 @@
 - **CVE-2026-155334** — 1 notizie
 - **CVE-2026-155801** — 1 notizie
 - **CVE-2026-155802** — 1 notizie
+- **CVE-2026-156441** — 1 notizie
+- **CVE-2026-156442** — 1 notizie
 - **CVE-2026-156462** — 1 notizie
 - **CVE-2026-156463** — 1 notizie
 - **CVE-2026-156512** — 1 notizie
@@ -434,6 +438,7 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | bleeping_gnews | InfraTrust warns of exploited network device flaws, AI-powered attacks |
 | [2026-12-23](2026-12-23.md) | Selezionata | breach | thecyberexpress | IKEA Data Breach: Customer Review Data Copied in Third-Party Cyberattack |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | cybersecurity360 | IIS2Bleed, oltre la patch: anatomia dell’exploit e strategie di difesa per i server IIS |
+| [2026-12-23](2026-12-23.md) | Selezionata | difesa | cyberscoop | House leaders press financial industry on quantum-era encryption |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | record | Hackers test bank accounts after cyberattack on French accounting software firm |
 | [2026-12-23](2026-12-23.md) | Selezionata | mobile | thn | Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets |
 | [2026-12-23](2026-12-23.md) | Selezionata | breach | thn | Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created |
@@ -447,6 +452,7 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | breach | record | Fidelity becomes latest UK investment platform to report data breach |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | certagid | Falso rimborso INPS: un operatore guida la vittima in tempo reale |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | infosecuritymag | Duke University and CMU Restrict Online Access After AI Attacks |
+| [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | bleeping_gnews | DigiCert, Barnes & Noble sites compromised to steal credit cards |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | cybersecurity360 | DevSecOps e AI: come ridurre i falsi positivi nell’analisi di sicurezza del codice |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | helpnet | Defending against agentic attacks without replacing your security stack |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | microsoft_security | Defending against a critical JSON.parse vulnerability in Node.js |
@@ -460,6 +466,10 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | CVE-2026-156463: Apache APISIX Ingress Controller: Secret disclosure via Ingress and Gateway API resources |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | CVE-2026-156462: Apache APISIX Ingress Controller: Unauthenticated access to admission webhook validation |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | infosecuritymag | CISA Sets Christmas Day Deadline For ServiceNow Zero-Day Fix |
+| [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | kev | CISA KEV: Six Apart Movable Type - CVE-2026-144980 |
+| [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | kev | CISA KEV: Six Apart Movable Type - CVE-2026-125615 |
+| [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | kev | CISA KEV: Quantum CatDV - CVE-2026-156442 |
+| [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | kev | CISA KEV: Quantum CatDV - CVE-2026-156441 |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | securityweek_gnews | CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | CHI for Perl (5 CVEs) |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | helpnet | Blame for AI agent misbehavior falls on vendors and staff almost equally |
