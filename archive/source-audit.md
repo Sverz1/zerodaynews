@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-23T19:23:00Z
+Generated: 2026-12-23T19:33:36Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -8,12 +8,12 @@ Generated: 2026-12-23T19:23:00Z
 | BleepingComputer (bleeping_gnews) | aggregator | discovery | 153 | 143 | 10 | 0 | 0 | 0 | 29.7 | 21 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 135 | 126 | 9 | 0 | 0 | 0 | 28.7 | 18 |
 | CISA KEV (kev) | authority | core | 81 | 81 | 0 | 0 | 14 | 52 | 73.1 | 9 |
-| The Hacker News (thn) | specialist_press | supplemental | 79 | 78 | 1 | 0 | 6 | 10 | 43.5 | 17 |
+| The Hacker News (thn) | specialist_press | supplemental | 79 | 78 | 1 | 0 | 6 | 10 | 43.4 | 17 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 61 | 57 | 4 | 0 | 1 | 1 | 33.0 | 4 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 59 | 52 | 7 | 0 | 0 | 1 | 27.3 | 6 |
 | oss-sec (osssec) | community | supplemental | 51 | 51 | 0 | 0 | 0 | 0 | 50.6 | 1 |
 | Wiz (wiz) | commercial_research | supplemental | 57 | 50 | 7 | 0 | 2 | 6 | 32.9 | 6 |
-| Help Net Security (helpnet) | specialist_press | supplemental | 55 | 49 | 6 | 0 | 2 | 2 | 31.7 | 6 |
+| Help Net Security (helpnet) | specialist_press | supplemental | 55 | 49 | 6 | 0 | 2 | 2 | 31.6 | 6 |
 | The Register (theregister) | independent_press | supplemental | 48 | 43 | 5 | 0 | 2 | 3 | 33.1 | 9 |
 | CISA (cisa) | authority | core | 31 | 31 | 0 | 2 | 6 | 8 | 65.1 | 4 |
 | Security Affairs (securityaffairs) | independent_press | supplemental | 30 | 28 | 2 | 1 | 6 | 6 | 45.7 | 8 |
@@ -35,7 +35,7 @@ Generated: 2026-12-23T19:23:00Z
 | Cisco Talos (talos) | commercial_research | supplemental | 15 | 15 | 0 | 0 | 1 | 2 | 36.5 | 0 |
 | The Cyber Express (thecyberexpress) | independent_press | supplemental | 15 | 15 | 0 | 0 | 2 | 3 | 43.4 | 5 |
 | OffSec (offsec) | research | supplemental | 16 | 14 | 2 | 0 | 0 | 1 | 29.8 | 1 |
-| CERT-AGID (certagid) | authority | core | 13 | 13 | 0 | 0 | 0 | 0 | 35.8 | 0 |
+| CERT-AGID (certagid) | authority | core | 13 | 13 | 0 | 0 | 0 | 0 | 35.7 | 0 |
 | Exploit-DB (exploitdb) | reference_archive | supplemental | 13 | 13 | 0 | 0 | 0 | 0 | 30.6 | 1 |
 | Securelist (securelist) | commercial_research | supplemental | 13 | 13 | 0 | 0 | 1 | 1 | 36.6 | 0 |
 | Citizen Lab (citizenlab) | research | supplemental | 12 | 12 | 0 | 0 | 0 | 0 | 30.4 | 0 |
