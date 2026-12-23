@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-23T16:40:57.066528Z
-- Notizie: 1707 · selezionate: 1599 · scartate: 108
+- Snapshot: 2026-12-23T16:50:54.111868Z
+- Notizie: 1708 · selezionate: 1600 · scartate: 108
 - Notizie con PoC: 129 · link PoC archiviati: 4537
 - PoC locali: 1137
 
 ## Giorni
 
-- [2026-12-23](2026-12-23.md) — 69 notizie
+- [2026-12-23](2026-12-23.md) — 70 notizie
 - [2026-12-22](2026-12-22.md) — 169 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
 - [2026-12-20](2026-12-20.md) — 18 notizie
@@ -69,7 +69,7 @@
 - **ai** — 413 notizie
 - **altro** — 45 notizie
 - **analisi** — 2 notizie
-- **breach** — 328 notizie
+- **breach** — 329 notizie
 - **cloud** — 169 notizie
 - **crypto** — 96 notizie
 - **difesa** — 329 notizie
@@ -126,7 +126,7 @@
 - **projectzero** — 5 notizie
 - **qualys** — 11 notizie
 - **rapid7** — 21 notizie
-- **record** — 21 notizie
+- **record** — 22 notizie
 - **sansisc** — 9 notizie
 - **securelist** — 13 notizie
 - **securityaffairs** — 30 notizie
@@ -439,6 +439,7 @@
 | [2026-12-23](2026-12-23.md) | Scartata | altro | hackernews | GLM-5.4 Weights Released |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | helpnet | GHOSTS: Free user simulation framework for cyber training and exercise |
 | [2026-12-23](2026-12-23.md) | Selezionata | breach | bleeping_gnews | Financial services giant Voya discloses data breach affecting advisors |
+| [2026-12-23](2026-12-23.md) | Selezionata | breach | record | Fidelity becomes latest UK investment platform to report data breach |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | certagid | Falso rimborso INPS: un operatore guida la vittima in tempo reale |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | infosecuritymag | Duke University and CMU Restrict Online Access After AI Attacks |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | cybersecurity360 | DevSecOps e AI: come ridurre i falsi positivi nell’analisi di sicurezza del codice |
