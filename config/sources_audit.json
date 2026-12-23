@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T02:34:33Z",
+  "generatedAt": "2026-12-23T02:46:59Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 30.8,
@@ -230,7 +230,7 @@
       "weight": 72
     },
     "cyberscoop": {
-      "avg_score": 35.1,
+      "avg_score": 35.0,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -667,7 +667,7 @@
       "weight": 84
     },
     "osssec": {
-      "avg_score": 50.9,
+      "avg_score": 50.8,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 37,
@@ -1142,15 +1142,15 @@
       "weight": 72
     },
     "welivesecurity": {
-      "avg_score": 27.8,
+      "avg_score": 27.4,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
-      "discarded": 6,
+      "discarded": 7,
       "hot": 0,
-      "items": 58,
+      "items": 59,
       "kept": 52,
-      "kept_ratio": 0.897,
+      "kept_ratio": 0.881,
       "kind": "specialist_press",
       "name": "ESET WeLiveSecurity",
       "poc_items": 1,

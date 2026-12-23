@@ -1,14 +1,14 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-23T02:31:09.214279Z
-- Notizie: 1625 · selezionate: 1530 · scartate: 95
+- Snapshot: 2026-12-23T02:40:59.508024Z
+- Notizie: 1626 · selezionate: 1530 · scartate: 96
 - Notizie con PoC: 127 · link PoC archiviati: 4377
 - PoC locali: 1128
 
 ## Giorni
 
 - [2026-12-23](2026-12-23.md) — 3 notizie
-- [2026-12-22](2026-12-22.md) — 164 notizie
+- [2026-12-22](2026-12-22.md) — 165 notizie
 - [2026-12-21](2026-12-21.md) — 123 notizie
 - [2026-12-20](2026-12-20.md) — 18 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
@@ -72,9 +72,9 @@
 - **breach** — 308 notizie
 - **cloud** — 163 notizie
 - **crypto** — 92 notizie
-- **difesa** — 301 notizie
+- **difesa** — 302 notizie
 - **identita** — 120 notizie
-- **malware** — 570 notizie
+- **malware** — 571 notizie
 - **mobile** — 69 notizie
 - **network** — 152 notizie
 - **ot** — 46 notizie
@@ -144,7 +144,7 @@
 - **trailofbits** — 8 notizie
 - **unit42** — 17 notizie
 - **watchtowr** — 1 notizie
-- **welivesecurity** — 58 notizie
+- **welivesecurity** — 59 notizie
 - **wired** — 24 notizie
 - **wiz** — 55 notizie
 
@@ -402,6 +402,7 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | securityaffairs | Yazio Data Breach Impacts 26.5 Million Users |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | portswiggerresearch | XSS golfing with AI |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | infosecuritymag | Windows Updates Left Unpatched Weeks After Release |
+| [2026-12-22](2026-12-22.md) | Scartata | malware | welivesecurity | What is attack surface management (ASM)? |
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | githubsecurity | What if your data analytics agent can learn in between requests? |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | bleeping_gnews | Vercel removes 9,100 malicious AI skills stealing Windows credentials |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | record | USPS says it contained cyberattack after finding suspicious activity on servers |
