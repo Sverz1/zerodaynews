@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-23T20:10:53.593073Z
-- Notizie: 1723 · selezionate: 1615 · scartate: 108
+- Snapshot: 2026-12-23T20:21:05.259200Z
+- Notizie: 1724 · selezionate: 1615 · scartate: 109
 - Notizie con PoC: 134 · link PoC archiviati: 4551
 - PoC locali: 1140
 
 ## Giorni
 
-- [2026-12-23](2026-12-23.md) — 85 notizie
+- [2026-12-23](2026-12-23.md) — 86 notizie
 - [2026-12-22](2026-12-22.md) — 169 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
 - [2026-12-20](2026-12-20.md) — 18 notizie
@@ -70,7 +70,7 @@
 - **altro** — 45 notizie
 - **analisi** — 2 notizie
 - **breach** — 332 notizie
-- **cloud** — 170 notizie
+- **cloud** — 171 notizie
 - **crypto** — 97 notizie
 - **difesa** — 331 notizie
 - **identita** — 130 notizie
@@ -97,7 +97,7 @@
 - **cisa** — 31 notizie
 - **cisanews** — 6 notizie
 - **citizenlab** — 12 notizie
-- **cloudflareblog** — 14 notizie
+- **cloudflareblog** — 15 notizie
 - **crowdstrike** — 10 notizie
 - **cyberscoop** — 19 notizie
 - **cybersecurity360** — 31 notizie
@@ -475,6 +475,7 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | cisa | CISA Adds Four Known Exploited Vulnerabilities to Catalog |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | CHI for Perl (5 CVEs) |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | helpnet | Blame for AI agent misbehavior falls on vendors and staff almost equally |
+| [2026-12-23](2026-12-23.md) | Scartata | cloud | cloudflareblog | Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | certagid | BTMob RAT diffuso via SMS attraverso un falso sito della Regione Toscana |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | thn | Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware |
 | [2026-12-23](2026-12-23.md) | Selezionata | mobile | malwarebytes | Apple fixes exploited iPhone flaw in latest security update |
