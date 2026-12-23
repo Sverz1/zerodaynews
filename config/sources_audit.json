@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T01:42:53Z",
+  "generatedAt": "2026-12-23T01:54:48Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 30.9,
@@ -857,7 +857,7 @@
       "weight": 72
     },
     "securityaffairs": {
-      "avg_score": 45.6,
+      "avg_score": 45.5,
       "breaking": 2,
       "commercial_interest": false,
       "cve_items": 7,
@@ -914,7 +914,7 @@
       "weight": 72
     },
     "snyk": {
-      "avg_score": 27.9,
+      "avg_score": 27.8,
       "breaking": 0,
       "commercial_interest": true,
       "cve_items": 1,
@@ -1085,7 +1085,7 @@
       "weight": 78
     },
     "trailofbits": {
-      "avg_score": 42.6,
+      "avg_score": 42.5,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 2,
