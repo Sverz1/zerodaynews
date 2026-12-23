@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-23T10:20:55.445839Z
-- Notizie: 1658 · selezionate: 1561 · scartate: 97
+- Snapshot: 2026-12-23T10:31:10.655749Z
+- Notizie: 1660 · selezionate: 1562 · scartate: 98
 - Notizie con PoC: 128 · link PoC archiviati: 4426
 - PoC locali: 1137
 
 ## Giorni
 
-- [2026-12-23](2026-12-23.md) — 33 notizie
+- [2026-12-23](2026-12-23.md) — 35 notizie
 - [2026-12-22](2026-12-22.md) — 166 notizie
 - [2026-12-21](2026-12-21.md) — 124 notizie
 - [2026-12-20](2026-12-20.md) — 18 notizie
@@ -66,8 +66,8 @@
 
 ## Categorie
 
-- **ai** — 394 notizie
-- **altro** — 40 notizie
+- **ai** — 396 notizie
+- **altro** — 41 notizie
 - **analisi** — 2 notizie
 - **breach** — 315 notizie
 - **cloud** — 164 notizie
@@ -83,7 +83,7 @@
 - **ricerca** — 222 notizie
 - **supply** — 50 notizie
 - **threatintel** — 5 notizie
-- **vulnerabilita** — 720 notizie
+- **vulnerabilita** — 721 notizie
 - **webapp** — 240 notizie
 
 ## Fonti
@@ -105,7 +105,7 @@
 - **exploitdb** — 13 notizie
 - **fulldisclosure** — 27 notizie
 - **githubsecurity** — 4 notizie
-- **hackernews** — 30 notizie
+- **hackernews** — 31 notizie
 - **hackread** — 24 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 45 notizie
@@ -129,7 +129,7 @@
 - **record** — 19 notizie
 - **sansisc** — 9 notizie
 - **securelist** — 13 notizie
-- **securityaffairs** — 29 notizie
+- **securityaffairs** — 30 notizie
 - **securityweek_gnews** — 133 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 23 notizie
@@ -400,6 +400,7 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | securityaffairs | U.S. CISA adds ServiceNow and Apple flaws to its Known Exploited Vulnerabilities catalog |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | helpnet | They had backups, but 54% got only part of their data back |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | securelist | The signed checkpoint that told two different stories: the Verus-Ethereum incident |
+| [2026-12-23](2026-12-23.md) | Scartata | altro | hackernews | Tell HN: Claude Is Stopping My Everything |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | microsoft_security | Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | helpnet | Someone pasted confidential data into a chatbot? Here’s what to ask first |
 | [2026-12-23](2026-12-23.md) | Selezionata | policy | agendadigitale | Se Claude ci denuncia all’FBI: ma quale privacy sui chatbot |
@@ -411,6 +412,7 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | infosecuritymag | Ivanti Takes ITSM Service Offline After ARTEX Attack |
 | [2026-12-23](2026-12-23.md) | Selezionata | breach | thn | Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | helpnet | Google DeepMind adds security checks between AI agents and their actions |
+| [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | securityaffairs | German Police Investigate Teen Who Ran AI-Powered darknet drug market |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | helpnet | GHOSTS: Free user simulation framework for cyber training and exercise |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | infosecuritymag | Duke University and CMU Restrict Online Access After AI Attacks |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | cybersecurity360 | DevSecOps e AI: come ridurre i falsi positivi nell’analisi di sicurezza del codice |
