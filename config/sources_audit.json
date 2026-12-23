@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T12:53:22Z",
+  "generatedAt": "2026-12-23T13:03:50Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 30.6,
@@ -59,14 +59,14 @@
       "weight": 72
     },
     "bleeping_gnews": {
-      "avg_score": 29.6,
+      "avg_score": 29.7,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
       "discarded": 10,
       "hot": 0,
-      "items": 149,
-      "kept": 139,
+      "items": 150,
+      "kept": 140,
       "kept_ratio": 0.933,
       "kind": "aggregator",
       "name": "BleepingComputer",
@@ -781,7 +781,7 @@
       "weight": 72
     },
     "record": {
-      "avg_score": 37.4,
+      "avg_score": 37.3,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
@@ -858,7 +858,7 @@
     },
     "securityaffairs": {
       "avg_score": 46.1,
-      "breaking": 2,
+      "breaking": 1,
       "commercial_interest": false,
       "cve_items": 8,
       "discarded": 2,
@@ -1066,15 +1066,15 @@
       "weight": 82
     },
     "thn": {
-      "avg_score": 43.5,
+      "avg_score": 43.4,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 14,
       "discarded": 1,
       "hot": 6,
-      "items": 72,
-      "kept": 71,
-      "kept_ratio": 0.986,
+      "items": 75,
+      "kept": 74,
+      "kept_ratio": 0.987,
       "kind": "specialist_press",
       "name": "The Hacker News",
       "poc_items": 10,

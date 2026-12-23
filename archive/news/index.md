@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-23T12:50:50.459142Z
-- Notizie: 1684 · selezionate: 1582 · scartate: 102
+- Snapshot: 2026-12-23T13:01:22.781354Z
+- Notizie: 1688 · selezionate: 1586 · scartate: 102
 - Notizie con PoC: 129 · link PoC archiviati: 4537
 - PoC locali: 1137
 
 ## Giorni
 
-- [2026-12-23](2026-12-23.md) — 47 notizie
+- [2026-12-23](2026-12-23.md) — 51 notizie
 - [2026-12-22](2026-12-22.md) — 167 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
 - [2026-12-20](2026-12-20.md) — 18 notizie
@@ -69,28 +69,28 @@
 - **ai** — 407 notizie
 - **altro** — 42 notizie
 - **analisi** — 2 notizie
-- **breach** — 321 notizie
+- **breach** — 323 notizie
 - **cloud** — 169 notizie
 - **crypto** — 95 notizie
 - **difesa** — 324 notizie
-- **identita** — 125 notizie
+- **identita** — 126 notizie
 - **malware** — 587 notizie
 - **mobile** — 73 notizie
-- **network** — 154 notizie
+- **network** — 156 notizie
 - **ot** — 46 notizie
 - **policy** — 129 notizie
 - **redteam** — 521 notizie
 - **ricerca** — 224 notizie
 - **supply** — 51 notizie
 - **threatintel** — 5 notizie
-- **vulnerabilita** — 728 notizie
+- **vulnerabilita** — 730 notizie
 - **webapp** — 244 notizie
 
 ## Fonti
 
 - **agendadigitale** — 23 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 149 notizie
+- **bleeping_gnews** — 150 notizie
 - **bleeping_mobile** — 11 notizie
 - **certagid** — 12 notizie
 - **checkpoint** — 16 notizie
@@ -140,7 +140,7 @@
 - **thecyberexpress** — 15 notizie
 - **thedfirreport** — 1 notizie
 - **theregister** — 48 notizie
-- **thn** — 72 notizie
+- **thn** — 75 notizie
 - **trailofbits** — 9 notizie
 - **unit42** — 17 notizie
 - **watchtowr** — 1 notizie
@@ -410,6 +410,7 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | bleeping_gnews | ServiceNow warns of AI Platform zero-day exploited in attacks |
 | [2026-12-23](2026-12-23.md) | Selezionata | policy | agendadigitale | Se Claude ci denuncia all’FBI: ma quale privacy sui chatbot |
 | [2026-12-23](2026-12-23.md) | Selezionata | identita | thn | Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins |
+| [2026-12-23](2026-12-23.md) | Selezionata | breach | thn | Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | cybersecurity360 | NIS2 e misure rafforzate: vediamo se siamo giunti al traguardo |
 | [2026-12-23](2026-12-23.md) | Selezionata | policy | wired | Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | bleeping_gnews | Man pleads guilty to laundering crypto stolen in $190 million heist |
@@ -423,12 +424,14 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | helpnet | Google DeepMind adds security checks between AI agents and their actions |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | securityaffairs | German Police Investigate Teen Who Ran AI-Powered darknet drug market |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | helpnet | GHOSTS: Free user simulation framework for cyber training and exercise |
+| [2026-12-23](2026-12-23.md) | Selezionata | breach | bleeping_gnews | Financial services giant Voya discloses data breach affecting advisors |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | certagid | Falso rimborso INPS: un operatore guida la vittima in tempo reale |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | infosecuritymag | Duke University and CMU Restrict Online Access After AI Attacks |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | cybersecurity360 | DevSecOps e AI: come ridurre i falsi positivi nell’analisi di sicurezza del codice |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | helpnet | Defending against agentic attacks without replacing your security stack |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | microsoft_security | Defending against a critical JSON.parse vulnerability in Node.js |
 | [2026-12-23](2026-12-23.md) | Scartata | difesa | cybersecurity360 | Decreto Cyber Resilience Act: responsabilità dei fabbricanti e multe |
+| [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | thn | DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers |
 | [2026-12-23](2026-12-23.md) | Scartata | difesa | cybersecurity360 | Cyber Resilience Act e Cyber Solidarity Act: i decreti italiani |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | CryptX versions before 0.092_001 for Perl (2 CVEs) |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | securityweek_gnews | Critical Trellix Vulnerabilities Linked to Zero-Day Attacks |
@@ -441,6 +444,7 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | breach | helpnet | Alleged ShinyHunters members accused of hacking over 60 companies, founding BreachForums |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | helpnet | AI-driven attack forces Ivanti to shut down its cloud ITSM platform |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | helpnet | A 90-day plan for securing enterprise AI |
+| [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | thn | 548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | snyk | pymilvus 3.0.6: How a Hijacked sre-ci-robot Account Shipped a Credential Stealer Through Trusted Publishing |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | osssec | hashcat 8.0.0: --restore quoting bypass in fish/PowerShell (incomplete CVE-2026-68766 fix), --debug-mode stack leak |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | darkreading | Zero-Click RCE Chain Opens Devices to Takeover via Google Messages |

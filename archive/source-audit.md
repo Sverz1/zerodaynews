@@ -1,14 +1,14 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-23T12:53:22Z
+Generated: 2026-12-23T13:03:50Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 248 | 246 | 2 | 0 | 1 | 2 | 32.7 | 11 |
-| BleepingComputer (bleeping_gnews) | aggregator | discovery | 149 | 139 | 10 | 0 | 0 | 0 | 29.6 | 21 |
+| BleepingComputer (bleeping_gnews) | aggregator | discovery | 150 | 140 | 10 | 0 | 0 | 0 | 29.7 | 21 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 134 | 125 | 9 | 0 | 0 | 0 | 28.8 | 17 |
 | CISA KEV (kev) | authority | core | 77 | 77 | 0 | 0 | 12 | 49 | 72.6 | 9 |
-| The Hacker News (thn) | specialist_press | supplemental | 72 | 71 | 1 | 0 | 6 | 10 | 43.5 | 18 |
+| The Hacker News (thn) | specialist_press | supplemental | 75 | 74 | 1 | 0 | 6 | 10 | 43.4 | 18 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 59 | 56 | 3 | 0 | 1 | 1 | 33.4 | 4 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 59 | 52 | 7 | 0 | 0 | 1 | 27.3 | 6 |
 | oss-sec (osssec) | community | supplemental | 51 | 51 | 0 | 0 | 0 | 0 | 50.5 | 1 |
@@ -16,7 +16,7 @@ Generated: 2026-12-23T12:53:22Z
 | Wiz (wiz) | commercial_research | supplemental | 55 | 49 | 6 | 0 | 2 | 6 | 33.4 | 6 |
 | The Register (theregister) | independent_press | supplemental | 48 | 43 | 5 | 0 | 2 | 3 | 33.2 | 9 |
 | CISA (cisa) | authority | core | 30 | 30 | 0 | 1 | 6 | 7 | 64.1 | 4 |
-| Security Affairs (securityaffairs) | independent_press | supplemental | 30 | 28 | 2 | 2 | 7 | 6 | 46.1 | 8 |
+| Security Affairs (securityaffairs) | independent_press | supplemental | 30 | 28 | 2 | 1 | 7 | 6 | 46.1 | 8 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 27 | 27 | 0 | 0 | 0 | 0 | 31.0 | 2 |
 | Sysdig (sysdig) | commercial_research | supplemental | 29 | 27 | 2 | 0 | 0 | 4 | 33.4 | 4 |
 | Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 28 | 25 | 3 | 0 | 0 | 0 | 28.7 | 6 |
@@ -24,7 +24,7 @@ Generated: 2026-12-23T12:53:22Z
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 28 | 24 | 4 | 0 | 0 | 0 | 33.6 | 2 |
 | Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 23 | 23 | 0 | 0 | 0 | 0 | 30.6 | 2 |
 | Hackread (hackread) | independent_press | supplemental | 24 | 20 | 4 | 0 | 0 | 0 | 28.3 | 2 |
-| The Record (record) | independent_press | supplemental | 19 | 19 | 0 | 0 | 0 | 1 | 37.4 | 5 |
+| The Record (record) | independent_press | supplemental | 19 | 19 | 0 | 0 | 0 | 1 | 37.3 | 5 |
 | Snyk (snyk) | commercial_research | supplemental | 23 | 19 | 4 | 0 | 0 | 1 | 27.7 | 1 |
 | Rapid7 (rapid7) | commercial_research | supplemental | 21 | 18 | 3 | 0 | 4 | 7 | 47.0 | 2 |
 | CyberScoop (cyberscoop) | independent_press | supplemental | 17 | 17 | 0 | 0 | 0 | 0 | 34.4 | 2 |
