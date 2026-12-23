@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-23T18:31:16.569714Z
-- Notizie: 1720 · selezionate: 1612 · scartate: 108
-- Notizie con PoC: 133 · link PoC archiviati: 4547
+- Snapshot: 2026-12-23T18:40:51.279989Z
+- Notizie: 1721 · selezionate: 1613 · scartate: 108
+- Notizie con PoC: 134 · link PoC archiviati: 4551
 - PoC locali: 1140
 
 ## Giorni
 
-- [2026-12-23](2026-12-23.md) — 82 notizie
+- [2026-12-23](2026-12-23.md) — 83 notizie
 - [2026-12-22](2026-12-22.md) — 169 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
 - [2026-12-20](2026-12-20.md) — 18 notizie
@@ -69,21 +69,21 @@
 - **ai** — 416 notizie
 - **altro** — 45 notizie
 - **analisi** — 2 notizie
-- **breach** — 330 notizie
+- **breach** — 331 notizie
 - **cloud** — 170 notizie
 - **crypto** — 97 notizie
-- **difesa** — 330 notizie
+- **difesa** — 331 notizie
 - **identita** — 129 notizie
-- **malware** — 597 notizie
+- **malware** — 598 notizie
 - **mobile** — 76 notizie
 - **network** — 158 notizie
 - **ot** — 46 notizie
 - **policy** — 130 notizie
-- **redteam** — 530 notizie
+- **redteam** — 531 notizie
 - **ricerca** — 228 notizie
 - **supply** — 52 notizie
 - **threatintel** — 5 notizie
-- **vulnerabilita** — 744 notizie
+- **vulnerabilita** — 745 notizie
 - **webapp** — 248 notizie
 
 ## Fonti
@@ -94,7 +94,7 @@
 - **bleeping_mobile** — 11 notizie
 - **certagid** — 13 notizie
 - **checkpoint** — 16 notizie
-- **cisa** — 30 notizie
+- **cisa** — 31 notizie
 - **cisanews** — 6 notizie
 - **citizenlab** — 12 notizie
 - **cloudflareblog** — 14 notizie
@@ -229,7 +229,7 @@
 - **CVE-2026-125426** — 1 notizie
 - **CVE-2026-125427** — 1 notizie
 - **CVE-2026-125428** — 1 notizie
-- **CVE-2026-125615** — 1 notizie
+- **CVE-2026-125615** — 2 notizie
 - **CVE-2026-125958** — 1 notizie
 - **CVE-2026-127148** — 1 notizie
 - **CVE-2026-127506** — 2 notizie
@@ -288,7 +288,7 @@
 - **CVE-2026-143945** — 2 notizie
 - **CVE-2026-144285** — 1 notizie
 - **CVE-2026-144435** — 1 notizie
-- **CVE-2026-144980** — 1 notizie
+- **CVE-2026-144980** — 2 notizie
 - **CVE-2026-145459** — 5 notizie
 - **CVE-2026-145693** — 2 notizie
 - **CVE-2026-145705** — 6 notizie
@@ -345,8 +345,8 @@
 - **CVE-2026-155334** — 1 notizie
 - **CVE-2026-155801** — 1 notizie
 - **CVE-2026-155802** — 1 notizie
-- **CVE-2026-156441** — 1 notizie
-- **CVE-2026-156442** — 1 notizie
+- **CVE-2026-156441** — 2 notizie
+- **CVE-2026-156442** — 2 notizie
 - **CVE-2026-156462** — 1 notizie
 - **CVE-2026-156463** — 1 notizie
 - **CVE-2026-156512** — 1 notizie
@@ -471,6 +471,7 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | kev | CISA KEV: Quantum CatDV - CVE-2026-156442 |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | kev | CISA KEV: Quantum CatDV - CVE-2026-156441 |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | securityweek_gnews | CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day |
+| [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | cisa | CISA Adds Four Known Exploited Vulnerabilities to Catalog |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | CHI for Perl (5 CVEs) |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | helpnet | Blame for AI agent misbehavior falls on vendors and staff almost equally |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | certagid | BTMob RAT diffuso via SMS attraverso un falso sito della Regione Toscana |

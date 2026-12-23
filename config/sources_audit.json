@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T18:33:51Z",
+  "generatedAt": "2026-12-23T18:43:34Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 30.3,
@@ -135,18 +135,18 @@
       "weight": 72
     },
     "cisa": {
-      "avg_score": 64.0,
-      "breaking": 1,
+      "avg_score": 65.1,
+      "breaking": 2,
       "commercial_interest": false,
-      "cve_items": 30,
+      "cve_items": 31,
       "discarded": 0,
       "hot": 6,
-      "items": 30,
-      "kept": 30,
+      "items": 31,
+      "kept": 31,
       "kept_ratio": 1.0,
       "kind": "authority",
       "name": "CISA",
-      "poc_items": 7,
+      "poc_items": 8,
       "primary_stories": 3,
       "role": "primary_evidence",
       "status": "core",
@@ -1081,7 +1081,7 @@
       "primary_stories": 9,
       "role": "reporting",
       "status": "supplemental",
-      "stories": 18,
+      "stories": 17,
       "weight": 78
     },
     "trailofbits": {
