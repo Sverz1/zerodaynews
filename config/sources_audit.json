@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T12:04:08Z",
+  "generatedAt": "2026-12-23T12:17:19Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 30.7,
@@ -78,7 +78,7 @@
       "weight": 48
     },
     "bleeping_mobile": {
-      "avg_score": 32.5,
+      "avg_score": 32.1,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -93,7 +93,7 @@
       "primary_stories": 0,
       "role": "reporting",
       "status": "supplemental",
-      "stories": 8,
+      "stories": 7,
       "weight": 78
     },
     "certagid": {
@@ -420,7 +420,7 @@
       "weight": 72
     },
     "helpnet": {
-      "avg_score": 33.6,
+      "avg_score": 33.5,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
@@ -667,7 +667,7 @@
       "weight": 84
     },
     "osssec": {
-      "avg_score": 50.6,
+      "avg_score": 50.5,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 39,
@@ -1066,14 +1066,14 @@
       "weight": 82
     },
     "thn": {
-      "avg_score": 43.6,
+      "avg_score": 43.5,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 14,
       "discarded": 1,
       "hot": 6,
-      "items": 70,
-      "kept": 69,
+      "items": 72,
+      "kept": 71,
       "kept_ratio": 0.986,
       "kind": "specialist_press",
       "name": "The Hacker News",
@@ -1085,14 +1085,14 @@
       "weight": 78
     },
     "trailofbits": {
-      "avg_score": 42.4,
+      "avg_score": 42.2,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 2,
       "discarded": 0,
       "hot": 0,
-      "items": 8,
-      "kept": 8,
+      "items": 9,
+      "kept": 9,
       "kept_ratio": 1.0,
       "kind": "research",
       "name": "Trail of Bits",

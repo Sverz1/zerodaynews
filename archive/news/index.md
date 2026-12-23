@@ -1,14 +1,14 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-23T12:01:24.659549Z
-- Notizie: 1669 · selezionate: 1570 · scartate: 99
+- Snapshot: 2026-12-23T12:10:57.440074Z
+- Notizie: 1672 · selezionate: 1573 · scartate: 99
 - Notizie con PoC: 128 · link PoC archiviati: 4426
 - PoC locali: 1137
 
 ## Giorni
 
-- [2026-12-23](2026-12-23.md) — 44 notizie
-- [2026-12-22](2026-12-22.md) — 166 notizie
+- [2026-12-23](2026-12-23.md) — 46 notizie
+- [2026-12-22](2026-12-22.md) — 167 notizie
 - [2026-12-21](2026-12-21.md) — 124 notizie
 - [2026-12-20](2026-12-20.md) — 18 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
@@ -67,24 +67,24 @@
 ## Categorie
 
 - **ai** — 399 notizie
-- **altro** — 41 notizie
+- **altro** — 42 notizie
 - **analisi** — 2 notizie
-- **breach** — 317 notizie
+- **breach** — 318 notizie
 - **cloud** — 166 notizie
-- **crypto** — 94 notizie
-- **difesa** — 318 notizie
+- **crypto** — 95 notizie
+- **difesa** — 319 notizie
 - **identita** — 125 notizie
-- **malware** — 582 notizie
-- **mobile** — 71 notizie
+- **malware** — 583 notizie
+- **mobile** — 72 notizie
 - **network** — 154 notizie
 - **ot** — 46 notizie
 - **policy** — 129 notizie
-- **redteam** — 517 notizie
-- **ricerca** — 222 notizie
+- **redteam** — 518 notizie
+- **ricerca** — 223 notizie
 - **supply** — 50 notizie
 - **threatintel** — 5 notizie
-- **vulnerabilita** — 722 notizie
-- **webapp** — 240 notizie
+- **vulnerabilita** — 724 notizie
+- **webapp** — 241 notizie
 
 ## Fonti
 
@@ -140,8 +140,8 @@
 - **thecyberexpress** — 15 notizie
 - **thedfirreport** — 1 notizie
 - **theregister** — 48 notizie
-- **thn** — 70 notizie
-- **trailofbits** — 8 notizie
+- **thn** — 72 notizie
+- **trailofbits** — 9 notizie
 - **unit42** — 17 notizie
 - **watchtowr** — 1 notizie
 - **welivesecurity** — 59 notizie
@@ -395,6 +395,7 @@
 | Data | Stato | Categoria | Fonte | Titolo |
 | --- | --- | --- | --- | --- |
 | [2026-12-23](2026-12-23.md) | Selezionata | ricerca | sansisc | Wireshark's Process Metadata Capture, (Wed, Dec 23rd) |
+| [2026-12-23](2026-12-23.md) | Selezionata | altro | thn | Why Helpdesk Verification Has to Work Both Ways |
 | [2026-12-23](2026-12-23.md) | Selezionata | mobile | thn | WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats |
 | [2026-12-23](2026-12-23.md) | Selezionata | breach | securityweek_gnews | Voya Financial Discloses Data Breach Impacting Thousands |
 | [2026-12-23](2026-12-23.md) | Selezionata | breach | securityweek_gnews | Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk |
@@ -413,10 +414,11 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | policy | wired | Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | bleeping_gnews | Man pleads guilty to laundering crypto stolen in $190 million heist |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | Mail-Make versions before 0.24.0 for Perl (7 CVEs) |
-| [2026-12-23](2026-12-23.md) | Selezionata | cloud | bleeping_mobile | Ivanti shuts down ITSM cloud services after AI-driven cyberattack |
 | [2026-12-23](2026-12-23.md) | Selezionata | cloud | bleeping_gnews | Ivanti shuts down ITSM cloud services after AI-driven cyberattack |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | infosecuritymag | Ivanti Takes ITSM Service Offline After ARTEX Attack |
+| [2026-12-23](2026-12-23.md) | Selezionata | ricerca | trailofbits | It’s 10 p.m. Do you know what your crypto is doing? |
 | [2026-12-23](2026-12-23.md) | Selezionata | breach | thecyberexpress | IKEA Data Breach: Customer Review Data Copied in Third-Party Cyberattack |
+| [2026-12-23](2026-12-23.md) | Selezionata | mobile | thn | Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets |
 | [2026-12-23](2026-12-23.md) | Selezionata | breach | thn | Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | helpnet | Google DeepMind adds security checks between AI agents and their actions |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | securityaffairs | German Police Investigate Teen Who Ran AI-Powered darknet drug market |
@@ -491,6 +493,7 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | cybersecurity360 | La FRIA: che cos’è, chi la deve fare e che cosa aggiunge alla DPIA |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | securityaffairs | Konami Warns of Data Breach Affecting Up to 2.24 Million Customers |
 | [2026-12-22](2026-12-22.md) | Selezionata | cloud | cyberscoop | Ivanti takes ITSM cloud offline after automated attack using AI tools |
+| [2026-12-22](2026-12-22.md) | Selezionata | cloud | bleeping_mobile | Ivanti shuts down ITSM cloud services after AI-driven cyberattack |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | theregister | Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack |
 | [2026-12-22](2026-12-22.md) | Selezionata | cloud | securityweek_gnews | Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack |
 | [2026-12-22](2026-12-22.md) | Scartata | malware | cloudflareblog | Introducing Autonomous WAF: The attack is in the pattern |
