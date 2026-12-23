@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-23T04:43:18Z
+Generated: 2026-12-23T04:53:21Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -30,7 +30,7 @@ Generated: 2026-12-23T04:43:18Z
 | CyberScoop (cyberscoop) | independent_press | supplemental | 17 | 17 | 0 | 0 | 0 | 0 | 34.9 | 2 |
 | Unit 42 (unit42) | commercial_research | supplemental | 17 | 17 | 0 | 0 | 1 | 2 | 37.8 | 2 |
 | Check Point Research (checkpoint) | commercial_research | supplemental | 16 | 16 | 0 | 0 | 0 | 1 | 31.9 | 1 |
-| Hacker News (hackernews) | aggregator | discovery | 30 | 15 | 15 | 0 | 0 | 0 | 15.2 | 1 |
+| Hacker News (hackernews) | aggregator | discovery | 30 | 15 | 15 | 0 | 0 | 0 | 15.1 | 1 |
 | Microsoft Security (microsoft_security) | official_vendor | core | 16 | 15 | 1 | 1 | 2 | 2 | 38.9 | 0 |
 | Cisco Talos (talos) | commercial_research | supplemental | 15 | 15 | 0 | 0 | 2 | 2 | 36.5 | 0 |
 | OffSec (offsec) | research | supplemental | 16 | 14 | 2 | 0 | 1 | 1 | 29.8 | 1 |

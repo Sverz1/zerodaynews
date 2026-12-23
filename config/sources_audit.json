@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T04:43:18Z",
+  "generatedAt": "2026-12-23T04:53:21Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 30.7,
@@ -363,7 +363,7 @@
       "weight": 90
     },
     "hackernews": {
-      "avg_score": 15.2,
+      "avg_score": 15.1,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
