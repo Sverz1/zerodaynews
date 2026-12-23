@@ -1,7 +1,7 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-23T12:31:10.697067Z
-- Notizie: 1683 · selezionate: 1581 · scartate: 102
+- Snapshot: 2026-12-23T12:40:53.932910Z
+- Notizie: 1684 · selezionate: 1582 · scartate: 102
 - Notizie con PoC: 129 · link PoC archiviati: 4537
 - PoC locali: 1137
 
@@ -9,7 +9,7 @@
 
 - [2026-12-23](2026-12-23.md) — 47 notizie
 - [2026-12-22](2026-12-22.md) — 167 notizie
-- [2026-12-21](2026-12-21.md) — 124 notizie
+- [2026-12-21](2026-12-21.md) — 125 notizie
 - [2026-12-20](2026-12-20.md) — 18 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
 - [2026-12-18](2026-12-18.md) — 125 notizie
@@ -69,7 +69,7 @@
 - **ai** — 407 notizie
 - **altro** — 42 notizie
 - **analisi** — 2 notizie
-- **breach** — 320 notizie
+- **breach** — 321 notizie
 - **cloud** — 169 notizie
 - **crypto** — 95 notizie
 - **difesa** — 324 notizie
@@ -115,7 +115,7 @@
 - **jfrog** — 10 notizie
 - **kev** — 77 notizie
 - **krebsonsecurity** — 11 notizie
-- **malwarebytes** — 27 notizie
+- **malwarebytes** — 28 notizie
 - **metasploit** — 8 notizie
 - **metasploit_blog** — 5 notizie
 - **microsoft_security** — 16 notizie
@@ -638,6 +638,7 @@
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | record | Rail operator Eurostar discloses data breach involving third-party software provider |
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | record | Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | malwarebytes | Quest Diagnostics reveals scale of breach as 2.45 million patients are notified |
+| [2026-12-21](2026-12-21.md) | Selezionata | breach | malwarebytes | Quest Diagnostics breach: 2.45 million patients notified |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | securityweek_gnews | Quest Diagnostics Data Breach Impacts 2.45 Million People |
 | [2026-12-21](2026-12-21.md) | Selezionata | mobile | darkreading | Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | agendadigitale | Perché l’Aeronautica lancia l’allarme sugli attacchi con agenti AI |

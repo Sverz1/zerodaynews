@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T12:33:40Z",
+  "generatedAt": "2026-12-23T12:43:39Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 30.6,
@@ -249,7 +249,7 @@
       "weight": 82
     },
     "cybersecurity360": {
-      "avg_score": 33.7,
+      "avg_score": 33.6,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -553,22 +553,22 @@
       "weight": 78
     },
     "malwarebytes": {
-      "avg_score": 28.4,
+      "avg_score": 28.7,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
       "discarded": 3,
       "hot": 0,
-      "items": 27,
-      "kept": 24,
-      "kept_ratio": 0.889,
+      "items": 28,
+      "kept": 25,
+      "kept_ratio": 0.893,
       "kind": "specialist_press",
       "name": "Malwarebytes Labs",
       "poc_items": 0,
       "primary_stories": 0,
       "role": "reporting",
       "status": "supplemental",
-      "stories": 5,
+      "stories": 6,
       "weight": 78
     },
     "metasploit": {
@@ -819,7 +819,7 @@
       "weight": 84
     },
     "sansisc": {
-      "avg_score": 25.8,
+      "avg_score": 25.7,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -888,10 +888,10 @@
       "kind": "aggregator",
       "name": "SecurityWeek",
       "poc_items": 0,
-      "primary_stories": 8,
+      "primary_stories": 9,
       "role": "discovery",
       "status": "discovery",
-      "stories": 16,
+      "stories": 17,
       "weight": 48
     },
     "sentinellabs": {
