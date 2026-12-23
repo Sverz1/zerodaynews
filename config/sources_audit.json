@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T19:03:44Z",
+  "generatedAt": "2026-12-23T19:13:02Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 30.2,
@@ -268,15 +268,15 @@
       "weight": 78
     },
     "darkreading": {
-      "avg_score": 32.8,
+      "avg_score": 33.0,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
       "discarded": 4,
       "hot": 1,
-      "items": 60,
-      "kept": 56,
-      "kept_ratio": 0.933,
+      "items": 61,
+      "kept": 57,
+      "kept_ratio": 0.934,
       "kind": "specialist_press",
       "name": "Dark Reading",
       "poc_items": 1,
@@ -553,7 +553,7 @@
       "weight": 78
     },
     "malwarebytes": {
-      "avg_score": 28.6,
+      "avg_score": 28.5,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -781,7 +781,7 @@
       "weight": 72
     },
     "record": {
-      "avg_score": 37.2,
+      "avg_score": 37.1,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,

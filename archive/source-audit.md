@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-23T19:03:44Z
+Generated: 2026-12-23T19:13:02Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -9,7 +9,7 @@ Generated: 2026-12-23T19:03:44Z
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 135 | 126 | 9 | 0 | 0 | 0 | 28.7 | 18 |
 | CISA KEV (kev) | authority | core | 81 | 81 | 0 | 0 | 14 | 52 | 73.1 | 9 |
 | The Hacker News (thn) | specialist_press | supplemental | 79 | 78 | 1 | 0 | 6 | 10 | 43.5 | 17 |
-| Dark Reading (darkreading) | specialist_press | supplemental | 60 | 56 | 4 | 0 | 1 | 1 | 32.8 | 4 |
+| Dark Reading (darkreading) | specialist_press | supplemental | 61 | 57 | 4 | 0 | 1 | 1 | 33.0 | 4 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 59 | 52 | 7 | 0 | 0 | 1 | 27.3 | 6 |
 | oss-sec (osssec) | community | supplemental | 51 | 51 | 0 | 0 | 0 | 0 | 50.6 | 1 |
 | Wiz (wiz) | commercial_research | supplemental | 57 | 50 | 7 | 0 | 2 | 6 | 32.9 | 6 |
@@ -20,10 +20,10 @@ Generated: 2026-12-23T19:03:44Z
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 31 | 27 | 4 | 0 | 0 | 0 | 33.6 | 2 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 27 | 27 | 0 | 0 | 0 | 0 | 30.7 | 2 |
 | Sysdig (sysdig) | commercial_research | supplemental | 29 | 27 | 2 | 0 | 0 | 4 | 33.3 | 4 |
-| Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 28 | 25 | 3 | 0 | 0 | 0 | 28.6 | 6 |
+| Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 28 | 25 | 3 | 0 | 0 | 0 | 28.5 | 6 |
 | Wired Security (wired) | independent_press | supplemental | 26 | 25 | 1 | 0 | 0 | 0 | 28.5 | 0 |
 | Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 23 | 23 | 0 | 0 | 0 | 0 | 30.2 | 2 |
-| The Record (record) | independent_press | supplemental | 22 | 22 | 0 | 0 | 0 | 1 | 37.2 | 5 |
+| The Record (record) | independent_press | supplemental | 22 | 22 | 0 | 0 | 0 | 1 | 37.1 | 5 |
 | Hackread (hackread) | independent_press | supplemental | 25 | 21 | 4 | 1 | 1 | 1 | 30.4 | 3 |
 | CyberScoop (cyberscoop) | independent_press | supplemental | 19 | 19 | 0 | 0 | 0 | 0 | 34.2 | 2 |
 | Snyk (snyk) | commercial_research | supplemental | 24 | 19 | 5 | 0 | 0 | 1 | 26.5 | 1 |

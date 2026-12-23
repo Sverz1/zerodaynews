@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-23T19:01:22.376897Z
-- Notizie: 1721 · selezionate: 1613 · scartate: 108
+- Snapshot: 2026-12-23T19:10:57.320932Z
+- Notizie: 1722 · selezionate: 1614 · scartate: 108
 - Notizie con PoC: 134 · link PoC archiviati: 4551
 - PoC locali: 1140
 
 ## Giorni
 
-- [2026-12-23](2026-12-23.md) — 83 notizie
+- [2026-12-23](2026-12-23.md) — 84 notizie
 - [2026-12-22](2026-12-22.md) — 169 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
 - [2026-12-20](2026-12-20.md) — 18 notizie
@@ -69,12 +69,12 @@
 - **ai** — 416 notizie
 - **altro** — 45 notizie
 - **analisi** — 2 notizie
-- **breach** — 331 notizie
+- **breach** — 332 notizie
 - **cloud** — 170 notizie
 - **crypto** — 97 notizie
 - **difesa** — 331 notizie
-- **identita** — 129 notizie
-- **malware** — 598 notizie
+- **identita** — 130 notizie
+- **malware** — 599 notizie
 - **mobile** — 76 notizie
 - **network** — 158 notizie
 - **ot** — 46 notizie
@@ -84,7 +84,7 @@
 - **supply** — 52 notizie
 - **threatintel** — 5 notizie
 - **vulnerabilita** — 745 notizie
-- **webapp** — 248 notizie
+- **webapp** — 249 notizie
 
 ## Fonti
 
@@ -101,7 +101,7 @@
 - **crowdstrike** — 10 notizie
 - **cyberscoop** — 19 notizie
 - **cybersecurity360** — 31 notizie
-- **darkreading** — 60 notizie
+- **darkreading** — 61 notizie
 - **exploitdb** — 13 notizie
 - **fulldisclosure** — 27 notizie
 - **githubsecurity** — 4 notizie
@@ -482,6 +482,7 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | securityweek_gnews | AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | helpnet | A 90-day plan for securing enterprise AI |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | thn | 548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability |
+| [2026-12-23](2026-12-23.md) | Selezionata | malware | darkreading | 'SyncPress' Campaign Kicks Off WordPress Attackapalooza |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | snyk | pymilvus 3.0.6: How a Hijacked sre-ci-robot Account Shipped a Credential Stealer Through Trusted Publishing |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | osssec | hashcat 8.0.0: --restore quoting bypass in fish/PowerShell (incomplete CVE-2026-68766 fix), --debug-mode stack leak |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | darkreading | Zero-Click RCE Chain Opens Devices to Takeover via Google Messages |
