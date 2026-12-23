@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T14:53:23Z",
+  "generatedAt": "2026-12-23T15:03:55Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 30.5,
@@ -363,15 +363,15 @@
       "weight": 90
     },
     "hackernews": {
-      "avg_score": 13.8,
+      "avg_score": 13.4,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
-      "discarded": 17,
+      "discarded": 18,
       "hot": 0,
-      "items": 32,
+      "items": 33,
       "kept": 15,
-      "kept_ratio": 0.469,
+      "kept_ratio": 0.455,
       "kind": "aggregator",
       "name": "Hacker News",
       "poc_items": 0,
@@ -420,7 +420,7 @@
       "weight": 72
     },
     "helpnet": {
-      "avg_score": 32.0,
+      "avg_score": 31.9,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 2,
@@ -464,8 +464,8 @@
       "cve_items": 2,
       "discarded": 2,
       "hot": 1,
-      "items": 249,
-      "kept": 247,
+      "items": 250,
+      "kept": 248,
       "kept_ratio": 0.992,
       "kind": "independent_press",
       "name": "Infosecurity Magazine",
@@ -553,7 +553,7 @@
       "weight": 78
     },
     "malwarebytes": {
-      "avg_score": 28.7,
+      "avg_score": 28.6,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,

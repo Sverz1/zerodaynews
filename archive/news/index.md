@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-23T14:50:55.550368Z
-- Notizie: 1699 · selezionate: 1593 · scartate: 106
+- Snapshot: 2026-12-23T15:01:33.267155Z
+- Notizie: 1701 · selezionate: 1594 · scartate: 107
 - Notizie con PoC: 129 · link PoC archiviati: 4537
 - PoC locali: 1137
 
 ## Giorni
 
-- [2026-12-23](2026-12-23.md) — 61 notizie
+- [2026-12-23](2026-12-23.md) — 63 notizie
 - [2026-12-22](2026-12-22.md) — 168 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
 - [2026-12-20](2026-12-20.md) — 18 notizie
@@ -67,15 +67,15 @@
 ## Categorie
 
 - **ai** — 411 notizie
-- **altro** — 43 notizie
+- **altro** — 44 notizie
 - **analisi** — 2 notizie
-- **breach** — 324 notizie
+- **breach** — 325 notizie
 - **cloud** — 169 notizie
 - **crypto** — 96 notizie
 - **difesa** — 328 notizie
 - **identita** — 127 notizie
-- **malware** — 591 notizie
-- **mobile** — 74 notizie
+- **malware** — 592 notizie
+- **mobile** — 75 notizie
 - **network** — 156 notizie
 - **ot** — 46 notizie
 - **policy** — 129 notizie
@@ -105,12 +105,12 @@
 - **exploitdb** — 13 notizie
 - **fulldisclosure** — 27 notizie
 - **githubsecurity** — 4 notizie
-- **hackernews** — 32 notizie
+- **hackernews** — 33 notizie
 - **hackread** — 24 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 55 notizie
 - **helpnet_mobile** — 5 notizie
-- **infosecuritymag** — 249 notizie
+- **infosecuritymag** — 250 notizie
 - **intruder** — 5 notizie
 - **jfrog** — 10 notizie
 - **kev** — 77 notizie
@@ -403,6 +403,7 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | securityaffairs | U.S. CISA adds ServiceNow and Apple flaws to its Known Exploited Vulnerabilities catalog |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | helpnet | They had backups, but 54% got only part of their data back |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | securelist | The signed checkpoint that told two different stories: the Verus-Ethereum incident |
+| [2026-12-23](2026-12-23.md) | Scartata | altro | hackernews | The PhD System in Mathematics |
 | [2026-12-23](2026-12-23.md) | Selezionata | policy | wired | The Internet Is Barreling Toward Cyber-Conflict ‘Hell’ |
 | [2026-12-23](2026-12-23.md) | Scartata | altro | hackernews | Tell HN: Claude Is Stopping My Everything |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | microsoft_security | Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access |
@@ -420,6 +421,7 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | bleeping_gnews | Man pleads guilty to laundering crypto stolen in $190 million heist |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | Mail-Make versions before 0.24.0 for Perl (7 CVEs) |
 | [2026-12-23](2026-12-23.md) | Scartata | difesa | snyk | Machine-Speed Attacks Need Machine-Speed Defense: Snyk Partners with CMU CyLab |
+| [2026-12-23](2026-12-23.md) | Selezionata | mobile | infosecuritymag | MOTT Botnet Targets Exposed Android Devices in 83 Countries |
 | [2026-12-23](2026-12-23.md) | Selezionata | cloud | bleeping_gnews | Ivanti shuts down ITSM cloud services after AI-driven cyberattack |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | infosecuritymag | Ivanti Takes ITSM Service Offline After ARTEX Attack |
 | [2026-12-23](2026-12-23.md) | Selezionata | ricerca | trailofbits | It’s 10 p.m. Do you know what your crypto is doing? |
