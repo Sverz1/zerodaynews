@@ -1,14 +1,14 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-23T08:40:51.873793Z
-- Notizie: 1646 · selezionate: 1551 · scartate: 95
+- Snapshot: 2026-12-23T08:51:21.174614Z
+- Notizie: 1647 · selezionate: 1551 · scartate: 96
 - Notizie con PoC: 128 · link PoC archiviati: 4426
 - PoC locali: 1137
 
 ## Giorni
 
 - [2026-12-23](2026-12-23.md) — 21 notizie
-- [2026-12-22](2026-12-22.md) — 166 notizie
+- [2026-12-22](2026-12-22.md) — 167 notizie
 - [2026-12-21](2026-12-21.md) — 124 notizie
 - [2026-12-20](2026-12-20.md) — 18 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
@@ -66,7 +66,7 @@
 
 ## Categorie
 
-- **ai** — 389 notizie
+- **ai** — 390 notizie
 - **altro** — 40 notizie
 - **analisi** — 2 notizie
 - **breach** — 313 notizie
@@ -83,14 +83,14 @@
 - **ricerca** — 222 notizie
 - **supply** — 50 notizie
 - **threatintel** — 5 notizie
-- **vulnerabilita** — 715 notizie
+- **vulnerabilita** — 716 notizie
 - **webapp** — 240 notizie
 
 ## Fonti
 
 - **agendadigitale** — 23 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 146 notizie
+- **bleeping_gnews** — 147 notizie
 - **bleeping_mobile** — 10 notizie
 - **certagid** — 11 notizie
 - **checkpoint** — 16 notizie
@@ -463,6 +463,7 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | securityweek_gnews | Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense |
 | [2026-12-22](2026-12-22.md) | Scartata | difesa | microsoft_security | Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | cloudflareblog | Lessons from the front lines: Defending against AI-powered cyber attacks |
+| [2026-12-22](2026-12-22.md) | Scartata | vulnerabilita | bleeping_gnews | Learn ChatGPT, Claude, and AI agents in 25 courses for $15 |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | snyk | LeaderboardCoup on skills.sh: what Snyk's scans of the malicious skills show |
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | cybersecurity360 | La FRIA: che cos’è, chi la deve fare e che cosa aggiunge alla DPIA |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | securityaffairs | Konami Warns of Data Breach Affecting Up to 2.24 Million Customers |
