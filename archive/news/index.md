@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-23T21:31:09.681272Z
-- Notizie: 1731 · selezionate: 1622 · scartate: 109
+- Snapshot: 2026-12-23T21:41:19.232705Z
+- Notizie: 1732 · selezionate: 1623 · scartate: 109
 - Notizie con PoC: 134 · link PoC archiviati: 4551
 - PoC locali: 1140
 
 ## Giorni
 
-- [2026-12-23](2026-12-23.md) — 92 notizie
+- [2026-12-23](2026-12-23.md) — 93 notizie
 - [2026-12-22](2026-12-22.md) — 170 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
 - [2026-12-20](2026-12-20.md) — 18 notizie
@@ -78,7 +78,7 @@
 - **mobile** — 77 notizie
 - **network** — 159 notizie
 - **ot** — 46 notizie
-- **policy** — 130 notizie
+- **policy** — 131 notizie
 - **redteam** — 534 notizie
 - **ricerca** — 228 notizie
 - **supply** — 52 notizie
@@ -126,7 +126,7 @@
 - **projectzero** — 5 notizie
 - **qualys** — 11 notizie
 - **rapid7** — 21 notizie
-- **record** — 23 notizie
+- **record** — 24 notizie
 - **sansisc** — 9 notizie
 - **securelist** — 13 notizie
 - **securityaffairs** — 31 notizie
@@ -428,6 +428,7 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | hackread | Node.js RCE Exploit Found Just Three Days After Flaw Disclosure |
 | [2026-12-23](2026-12-23.md) | Selezionata | mobile | thn | New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | cybersecurity360 | NIS2 e misure rafforzate: vediamo se siamo giunti al traguardo |
+| [2026-12-23](2026-12-23.md) | Selezionata | policy | record | MoneyGram agrees to $5 million settlement after 2024 cyberattack |
 | [2026-12-23](2026-12-23.md) | Selezionata | policy | wired | Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | bleeping_gnews | Man pleads guilty to laundering crypto stolen in $190 million heist |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | Mail-Make versions before 0.24.0 for Perl (7 CVEs) |

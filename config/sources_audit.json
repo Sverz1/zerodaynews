@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T21:33:04Z",
+  "generatedAt": "2026-12-23T21:43:15Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 30.1,
@@ -534,7 +534,7 @@
       "weight": 100
     },
     "krebsonsecurity": {
-      "avg_score": 31.5,
+      "avg_score": 31.4,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -787,8 +787,8 @@
       "cve_items": 1,
       "discarded": 0,
       "hot": 0,
-      "items": 23,
-      "kept": 23,
+      "items": 24,
+      "kept": 24,
       "kept_ratio": 1.0,
       "kind": "independent_press",
       "name": "The Record",
