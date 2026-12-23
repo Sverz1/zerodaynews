@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T13:12:38Z",
+  "generatedAt": "2026-12-23T13:23:06Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 30.6,
@@ -97,14 +97,14 @@
       "weight": 78
     },
     "certagid": {
-      "avg_score": 35.1,
+      "avg_score": 35.9,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
       "discarded": 0,
       "hot": 0,
-      "items": 12,
-      "kept": 12,
+      "items": 13,
+      "kept": 13,
       "kept_ratio": 1.0,
       "kind": "authority",
       "name": "CERT-AGID",
@@ -382,7 +382,7 @@
       "weight": 48
     },
     "hackread": {
-      "avg_score": 28.3,
+      "avg_score": 28.2,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,

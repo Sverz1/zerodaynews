@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-23T13:10:53.554538Z
-- Notizie: 1689 · selezionate: 1587 · scartate: 102
+- Snapshot: 2026-12-23T13:20:52.859807Z
+- Notizie: 1690 · selezionate: 1588 · scartate: 102
 - Notizie con PoC: 129 · link PoC archiviati: 4537
 - PoC locali: 1137
 
 ## Giorni
 
-- [2026-12-23](2026-12-23.md) — 52 notizie
+- [2026-12-23](2026-12-23.md) — 53 notizie
 - [2026-12-22](2026-12-22.md) — 167 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
 - [2026-12-20](2026-12-20.md) — 18 notizie
@@ -74,8 +74,8 @@
 - **crypto** — 96 notizie
 - **difesa** — 325 notizie
 - **identita** — 126 notizie
-- **malware** — 587 notizie
-- **mobile** — 73 notizie
+- **malware** — 588 notizie
+- **mobile** — 74 notizie
 - **network** — 156 notizie
 - **ot** — 46 notizie
 - **policy** — 129 notizie
@@ -92,7 +92,7 @@
 - **amnesty** — 3 notizie
 - **bleeping_gnews** — 150 notizie
 - **bleeping_mobile** — 11 notizie
-- **certagid** — 12 notizie
+- **certagid** — 13 notizie
 - **checkpoint** — 16 notizie
 - **cisa** — 30 notizie
 - **cisanews** — 6 notizie
@@ -441,6 +441,7 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | securityweek_gnews | CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | CHI for Perl (5 CVEs) |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | helpnet | Blame for AI agent misbehavior falls on vendors and staff almost equally |
+| [2026-12-23](2026-12-23.md) | Selezionata | malware | certagid | BTMob RAT diffuso via SMS attraverso un falso sito della Regione Toscana |
 | [2026-12-23](2026-12-23.md) | Selezionata | mobile | malwarebytes | Apple fixes exploited iPhone flaw in latest security update |
 | [2026-12-23](2026-12-23.md) | Selezionata | breach | helpnet | Alleged ShinyHunters members accused of hacking over 60 companies, founding BreachForums |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | helpnet | AI-driven attack forces Ivanti to shut down its cloud ITSM platform |
