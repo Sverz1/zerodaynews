@@ -20,7 +20,7 @@ const ANALYSIS_DIR = path.join(OUT_DIR, 'analysis');
 const INDEX_FILE = path.join(OUT_DIR, 'index.js');
 const USAGE_FILE = path.join(OUT_DIR, 'usage.json');
 const DAILY_BUDGET_USD = Math.max(0, Number(process.env.PROMPT_DAILY_BUDGET_USD ?? 1.00));
-const MONTHLY_BUDGET_USD = Math.max(0, Number(process.env.PROMPT_MONTHLY_BUDGET_USD ?? 1.50));
+const MONTHLY_BUDGET_USD = Math.max(0, Number(process.env.PROMPT_MONTHLY_BUDGET_USD ?? 4.00));
 const CALL_RESERVE_USD = Math.max(0, Number(process.env.PROMPT_CALL_RESERVE_USD ?? 0.005));
 const DRY_RUN = process.env.PROMPT_DRY_RUN === '1';
 const EVIDENCE_CACHE = process.env.PROMPT_EVIDENCE_CACHE || path.join(ROOT, '.cache', 'evidence');
@@ -203,9 +203,17 @@ function canSpend() {
 }
 function recordSpend(usage, label = '') {
   const cost = Math.max(0, Number(usage?.cost) || 0);
-  if (!cost) return;
+  const promptTokens = Math.max(0, Number(usage?.prompt_tokens) || 0);
+  const completionTokens = Math.max(0, Number(usage?.completion_tokens) || 0);
+  const reasoningTokens = Math.max(0, Number(usage?.completion_tokens_details?.reasoning_tokens) || 0);
+  const cachedTokens = Math.max(0, Number(usage?.prompt_tokens_details?.cached_tokens) || 0);
+  if (!cost && !promptTokens && !completionTokens) return;
   promptUsage.day_usd = Number((promptUsage.day_usd + cost).toFixed(6));
   promptUsage.month_usd = Number((promptUsage.month_usd + cost).toFixed(6));
+  promptUsage.prompt_tokens = (Number(promptUsage.prompt_tokens) || 0) + promptTokens;
+  promptUsage.completion_tokens = (Number(promptUsage.completion_tokens) || 0) + completionTokens;
+  promptUsage.reasoning_tokens = (Number(promptUsage.reasoning_tokens) || 0) + reasoningTokens;
+  promptUsage.cached_tokens = (Number(promptUsage.cached_tokens) || 0) + cachedTokens;
   promptUsage.calls = (Number(promptUsage.calls) || 0) + 1;
   promptUsage.last_run = new Date().toISOString();
   promptUsage.last_label = label.slice(0, 120);
@@ -673,7 +681,7 @@ function analysisMessages(item, evidence, skillKeys) {
     '  "unknowns": ["..."],',
     '  "safety_notes": ["..."]',
     '}',
-    'Rules: cite the exact source token for every raw_fact; commands_or_requests and reproduction must come from the raw PoC/advisory/patch or be explicit placeholders; explain what the PoC actually does vs what is claimed; compare vulnerable code with patched code when a diff exists; if no patch diff exists say so and derive safe closure checks from advisory/version/local CLI; note exact files reviewed and flag missing raw data. Keep the JSON compact (target under 1300 words), valid UTF-8 JSON with properly escaped newlines and quotes.',
+    'Rules: cite the exact source token for every raw_fact; commands_or_requests and reproduction must come from the raw PoC/advisory/patch or be explicit placeholders; explain what the PoC actually does vs what is claimed; compare vulnerable code with patched code when a diff exists; if no patch diff exists say so and derive safe closure checks from advisory/version/local CLI; note exact files reviewed and flag missing raw data. Keep the JSON compact (target under 850 words), valid UTF-8 JSON with properly escaped newlines and quotes.',
     '',
     'RAW COLLECTED EVIDENCE (JSON):',
     JSON.stringify({
@@ -694,7 +702,7 @@ function outputRules(lang, modes) {
     'Return ONLY a valid JSON object with exactly these keys: ' + JSON.stringify(modes) + '.',
     'Each value must be one complete ready-to-copy operational prompt string in ' + language + '.',
     'Do not wrap the JSON in markdown fences. Escape newlines as JSON strings. No preamble, no explanation after the JSON.',
-    'Each prompt must be concise and operational: target 250-380 words in English or 280-420 words in Italian, and stay within 1400-2200 characters (hard cap 2200 characters). Use short headings and compact numbered phases; omit filler, repetition, long preambles, obvious explanations and generic checklists.',
+    'Each prompt must be concise and operational: target 200-310 words in English or 220-340 words in Italian, and stay within 1200-1800 characters (hard cap 1800 characters). Use short headings and compact numbered phases; omit filler, repetition, long preambles, obvious explanations and generic checklists.',
     'Use only supplied URLs, CVEs, versions, paths, commands and PoC facts. Never invent links or fixed versions. Mark missing facts [DA VERIFICARE] or [TO VERIFY].',
     'Never use em/en long dashes; use plain hyphens.',
     'Include compact authorization/scope gate, numbered phases, concrete commands or requests (or explicit placeholders), pass/fail criteria, evidence capture, stop conditions, cleanup/rollback and final report format.',
@@ -738,7 +746,7 @@ function refineMessages({ item, code, lang, modes, evidence, analysis, skillKeys
     'Your job is to REFINE draft operational prompts so they are strictly grounded in the raw CVE/PoC evidence, genuinely vertical and safe.',
     'Read the raw evidence excerpt and analysis dossier, compare each draft sentence against them, and remove or mark any unsupported claim, invented version, invented command, invented URL or generic filler.',
     'Check that every prompt names the exact CVE/product/component, applies the relevant vertical skill checks, uses the raw patch diff/vulnerable code path and audited PoC files/behavior only when supported, and includes authorization gates, concrete phases, evidence, stop conditions, cleanup and report format.',
-    'Keep the same language and same mode keys. Strengthen specificity, operational sequencing and pass/fail criteria, but compress wording aggressively: every final prompt must stay within the same 1400-2200 character hard cap. Preserve required safety gates, exact evidence facts, stop conditions and report format; do not add filler or repeat the draft.',
+    'Keep the same language and same mode keys. Strengthen specificity, operational sequencing and pass/fail criteria, but compress wording aggressively: every final prompt must stay within the same 1200-1800 character hard cap. Preserve required safety gates, exact evidence facts, stop conditions and report format; do not add filler or repeat the draft.',
     'Return ONLY the refined JSON object with the same keys; no commentary, no markdown fences.',
     skillBlock(skillKeys),
     modeBlock(modes)
@@ -755,7 +763,7 @@ function refineMessages({ item, code, lang, modes, evidence, analysis, skillKeys
     '',
     'REFINEMENT CHECKLIST:',
     '- Remove any claim not backed by raw CVE, PoC excerpt, analysis or supplied link.',
-    '- Compress and de-duplicate aggressively; keep only operational substance and exact facts; target 1400-2200 characters.',
+    '- Compress and de-duplicate aggressively; keep only operational substance and exact facts; target 1200-1800 characters.',
     '- Replace generic advice with exact phase steps, checks, inputs, expected outputs and pass/fail conditions.',
     '- Verification must use the actual PoC mechanism or a concrete minimal validator from the CVE facts.',
     '- Fix any wrong mode scope (defense/identifyBreach/recovery must not run active exploits).',
@@ -775,7 +783,7 @@ async function requestModeJson({ stage, item, code, lang, modes, evidence, analy
   const messages = stage === 'draft'
     ? draftMessages({ item, code, lang, modes, evidence, analysis, skillKeys })
     : refineMessages({ item, code, lang, modes, evidence, analysis, skillKeys, drafts });
-  const maxTokens = Math.max(2400, Math.min(8000, 1200 * modes.length));
+  const maxTokens = Math.max(1800, Math.min(6000, 900 * modes.length));
   const reasoning = stage === 'draft' ? (process.env.PROMPT_DRAFT_REASONING || 'off') : (process.env.PROMPT_REFINE_REASONING || 'off');
   const result = await callJson({
     model, messages, maxTokens,
@@ -1098,6 +1106,6 @@ async function main() {
   await Promise.all(Array.from({ length: Math.min(CONCURRENCY, selectedGroups.length || 1) }, worker));
   writeIndex();
   if (DRY_RUN) console.log(`Dry run: ${dryGroups} groups / ${dryPrompts} prompts / ${dryAnalyses} analyses would be generated; existing cache=${writtenIds.size} items`);
-  console.log(`Done: ${generated} prompts generated, ${analyzed} analyses, ${failed} failed, ${reused} reused, ${writtenIds.size} cached items; budget day=${promptUsage.day_usd.toFixed(4)} USD month=${promptUsage.month_usd.toFixed(4)} USD`);
+  console.log(`Done: ${generated} prompts generated, ${analyzed} analyses, ${failed} failed, ${reused} reused, ${writtenIds.size} cached items; tokens in=${Number(promptUsage.prompt_tokens)||0} out=${Number(promptUsage.completion_tokens)||0} reasoning=${Number(promptUsage.reasoning_tokens)||0} cached=${Number(promptUsage.cached_tokens)||0}; budget day=${promptUsage.day_usd.toFixed(4)} USD month=${promptUsage.month_usd.toFixed(4)} USD`);
 }
 main().catch(error => { console.error(error?.message || error); process.exit(1); });

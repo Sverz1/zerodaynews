@@ -29,14 +29,14 @@ jobs:
         env:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTERAPI }}
           OPENROUTER_MODEL: deepseek/deepseek-v4.1-flash-1214
-          PROMPT_CONCURRENCY: "16"
+          PROMPT_CONCURRENCY: "8"
           PROMPT_BATCH_SIZE: "4"
           PROMPT_REFINE_MODES: "red,purple"
           PROMPT_DRAFT_REASONING: "off"
           PROMPT_REFINE_REASONING: "off"
           PROMPT_ANALYSIS_REASONING: "low"
           PROMPT_DAILY_BUDGET_USD: "1.00"
-          PROMPT_MONTHLY_BUDGET_USD: "1.50"
+          PROMPT_MONTHLY_BUDGET_USD: "4.00"
         run: node scripts/generate_prompts.mjs
 
       - name: Commit prompt cache

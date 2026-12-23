@@ -27,7 +27,7 @@ assert.match(gen, /raw patch diff/i);
 assert.match(gen, /adversarially refine/i);
 assert.match(gen, /patchDiffs/);
 assert.match(gen, /reasoningParam/);
-assert.match(gen, /1400-2200 character/);
+assert.match(gen, /1200-1800 character/);
 assert.match(gen, /PROMPT_REFINE_MODES/);
 assert.match(gen, /reusedFrom/);
 assert.match(gen, /refineApplied/);
