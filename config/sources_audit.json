@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T11:04:02Z",
+  "generatedAt": "2026-12-23T11:12:58Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 30.7,
@@ -1161,15 +1161,15 @@
       "weight": 78
     },
     "wired": {
-      "avg_score": 28.4,
+      "avg_score": 28.6,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
       "discarded": 1,
       "hot": 0,
-      "items": 25,
-      "kept": 24,
-      "kept_ratio": 0.96,
+      "items": 26,
+      "kept": 25,
+      "kept_ratio": 0.962,
       "kind": "independent_press",
       "name": "Wired Security",
       "poc_items": 0,

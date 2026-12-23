@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-23T11:01:25.614400Z
-- Notizie: 1664 · selezionate: 1565 · scartate: 99
+- Snapshot: 2026-12-23T11:10:57.480950Z
+- Notizie: 1665 · selezionate: 1566 · scartate: 99
 - Notizie con PoC: 128 · link PoC archiviati: 4426
 - PoC locali: 1137
 
 ## Giorni
 
-- [2026-12-23](2026-12-23.md) — 39 notizie
+- [2026-12-23](2026-12-23.md) — 40 notizie
 - [2026-12-22](2026-12-22.md) — 166 notizie
 - [2026-12-21](2026-12-21.md) — 124 notizie
 - [2026-12-20](2026-12-20.md) — 18 notizie
@@ -78,7 +78,7 @@
 - **mobile** — 71 notizie
 - **network** — 154 notizie
 - **ot** — 46 notizie
-- **policy** — 128 notizie
+- **policy** — 129 notizie
 - **redteam** — 516 notizie
 - **ricerca** — 222 notizie
 - **supply** — 50 notizie
@@ -145,7 +145,7 @@
 - **unit42** — 17 notizie
 - **watchtowr** — 1 notizie
 - **welivesecurity** — 59 notizie
-- **wired** — 25 notizie
+- **wired** — 26 notizie
 - **wiz** — 55 notizie
 
 ## CVE
@@ -400,6 +400,7 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | securityaffairs | U.S. CISA adds ServiceNow and Apple flaws to its Known Exploited Vulnerabilities catalog |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | helpnet | They had backups, but 54% got only part of their data back |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | securelist | The signed checkpoint that told two different stories: the Verus-Ethereum incident |
+| [2026-12-23](2026-12-23.md) | Selezionata | policy | wired | The Internet Is Barreling Toward Cyber-Conflict ‘Hell’ |
 | [2026-12-23](2026-12-23.md) | Scartata | altro | hackernews | Tell HN: Claude Is Stopping My Everything |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | microsoft_security | Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | helpnet | Someone pasted confidential data into a chatbot? Here’s what to ask first |
