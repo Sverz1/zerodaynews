@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T05:52:38Z",
+  "generatedAt": "2026-12-23T06:08:40Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 30.6,
@@ -306,7 +306,7 @@
       "weight": 68
     },
     "fulldisclosure": {
-      "avg_score": 31.4,
+      "avg_score": 31.3,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -420,7 +420,7 @@
       "weight": 72
     },
     "helpnet": {
-      "avg_score": 33.4,
+      "avg_score": 33.3,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
