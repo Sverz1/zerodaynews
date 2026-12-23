@@ -1,15 +1,15 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-23T08:01:24.447135Z
-- Notizie: 1639 · selezionate: 1544 · scartate: 95
+- Snapshot: 2026-12-23T08:10:49.719011Z
+- Notizie: 1641 · selezionate: 1546 · scartate: 95
 - Notizie con PoC: 128 · link PoC archiviati: 4426
 - PoC locali: 1137
 
 ## Giorni
 
-- [2026-12-23](2026-12-23.md) — 15 notizie
+- [2026-12-23](2026-12-23.md) — 16 notizie
 - [2026-12-22](2026-12-22.md) — 166 notizie
-- [2026-12-21](2026-12-21.md) — 123 notizie
+- [2026-12-21](2026-12-21.md) — 124 notizie
 - [2026-12-20](2026-12-20.md) — 18 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
 - [2026-12-18](2026-12-18.md) — 125 notizie
@@ -66,10 +66,10 @@
 
 ## Categorie
 
-- **ai** — 386 notizie
+- **ai** — 387 notizie
 - **altro** — 40 notizie
 - **analisi** — 2 notizie
-- **breach** — 310 notizie
+- **breach** — 311 notizie
 - **cloud** — 163 notizie
 - **crypto** — 92 notizie
 - **difesa** — 310 notizie
@@ -83,7 +83,7 @@
 - **ricerca** — 221 notizie
 - **supply** — 50 notizie
 - **threatintel** — 5 notizie
-- **vulnerabilita** — 712 notizie
+- **vulnerabilita** — 713 notizie
 - **webapp** — 239 notizie
 
 ## Fonti
@@ -91,7 +91,7 @@
 - **agendadigitale** — 23 notizie
 - **amnesty** — 3 notizie
 - **bleeping_gnews** — 146 notizie
-- **bleeping_mobile** — 9 notizie
+- **bleeping_mobile** — 10 notizie
 - **certagid** — 11 notizie
 - **checkpoint** — 16 notizie
 - **cisa** — 30 notizie
@@ -100,7 +100,7 @@
 - **cloudflareblog** — 14 notizie
 - **crowdstrike** — 10 notizie
 - **cyberscoop** — 17 notizie
-- **cybersecurity360** — 23 notizie
+- **cybersecurity360** — 24 notizie
 - **darkreading** — 59 notizie
 - **exploitdb** — 13 notizie
 - **fulldisclosure** — 27 notizie
@@ -401,6 +401,7 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | policy | wired | Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | Mail-Make versions before 0.24.0 for Perl (7 CVEs) |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | helpnet | GHOSTS: Free user simulation framework for cyber training and exercise |
+| [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | cybersecurity360 | DevSecOps e AI: come ridurre i falsi positivi nell’analisi di sicurezza del codice |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | microsoft_security | Defending against a critical JSON.parse vulnerability in Node.js |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | CryptX versions before 0.092_001 for Perl (2 CVEs) |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | securityweek_gnews | Critical Trellix Vulnerabilities Linked to Zero-Day Attacks |
@@ -581,6 +582,7 @@
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | helpnet | Your browser tabs can spy on each other through the GPU |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | thn | Your Post-Quantum Migration Needs Five Deadlines |
 | [2026-12-21](2026-12-21.md) | Selezionata | ricerca | sysdig | Your AI agents are grading their own homework |
+| [2026-12-21](2026-12-21.md) | Selezionata | breach | bleeping_mobile | Yazio data breach exposes personal data of 26.5 million users |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | bleeping_gnews | Yazio data breach exposes personal data of 26.5 million users |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | helpnet | Why fake a customer when you can hijack a real one? |
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | bleeping_gnews | Why Infostealer-Stolen Passwords Outlive the Infection |
@@ -809,8 +811,8 @@
 | [2026-12-18](2026-12-18.md) | Selezionata | malware | thn | Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs |
 | [2026-12-18](2026-12-18.md) | Selezionata | policy | securityaffairs | Google Faces Record $1 Billion Penalty Over Gemini and Children’s Privacy |
 | [2026-12-18](2026-12-18.md) | Selezionata | cloud | helpnet | GitLab 19.7 adds safeguards for agent-driven software development |
-| [2026-12-18](2026-12-18.md) | Selezionata | mobile | bleeping_mobile | FreshBooks takes accounting platform offline after security threat |
 | [2026-12-18](2026-12-18.md) | Selezionata | vulnerabilita | bleeping_gnews | FreshBooks takes accounting platform offline after security threat |
+| [2026-12-18](2026-12-18.md) | Selezionata | mobile | bleeping_mobile | FreshBooks takes accounting platform offline after security threat |
 | [2026-12-18](2026-12-18.md) | Selezionata | altro | theregister | Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop |
 | [2026-12-18](2026-12-18.md) | Selezionata | malware | helpnet | Fiorano AI Shield detects malicious requests before they reach critical business systems |
 | [2026-12-18](2026-12-18.md) | Selezionata | breach | securityweek_gnews | Fake Job Interview Led to 1Password Data Breach |
