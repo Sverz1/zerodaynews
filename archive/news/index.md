@@ -1,12 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-23T02:20:48.802162Z
-- Notizie: 1622 · selezionate: 1528 · scartate: 94
+- Snapshot: 2026-12-23T02:31:09.214279Z
+- Notizie: 1625 · selezionate: 1530 · scartate: 95
 - Notizie con PoC: 127 · link PoC archiviati: 4377
 - PoC locali: 1128
 
 ## Giorni
 
+- [2026-12-23](2026-12-23.md) — 3 notizie
 - [2026-12-22](2026-12-22.md) — 164 notizie
 - [2026-12-21](2026-12-21.md) — 123 notizie
 - [2026-12-20](2026-12-20.md) — 18 notizie
@@ -70,7 +71,7 @@
 - **analisi** — 2 notizie
 - **breach** — 308 notizie
 - **cloud** — 163 notizie
-- **crypto** — 91 notizie
+- **crypto** — 92 notizie
 - **difesa** — 301 notizie
 - **identita** — 120 notizie
 - **malware** — 570 notizie
@@ -78,11 +79,11 @@
 - **network** — 152 notizie
 - **ot** — 46 notizie
 - **policy** — 122 notizie
-- **redteam** — 506 notizie
+- **redteam** — 509 notizie
 - **ricerca** — 220 notizie
 - **supply** — 50 notizie
 - **threatintel** — 5 notizie
-- **vulnerabilita** — 704 notizie
+- **vulnerabilita** — 707 notizie
 - **webapp** — 235 notizie
 
 ## Fonti
@@ -119,7 +120,7 @@
 - **metasploit_blog** — 5 notizie
 - **microsoft_security** — 14 notizie
 - **offsec** — 16 notizie
-- **osssec** — 46 notizie
+- **osssec** — 49 notizie
 - **portswiggerresearch** — 11 notizie
 - **projectdiscovery** — 1 notizie
 - **projectzero** — 5 notizie
@@ -274,6 +275,9 @@
 - **CVE-2026-139934** — 2 notizie
 - **CVE-2026-140097** — 2 notizie
 - **CVE-2026-140125** — 1 notizie
+- **CVE-2026-140322** — 1 notizie
+- **CVE-2026-140323** — 1 notizie
+- **CVE-2026-140324** — 1 notizie
 - **CVE-2026-140328** — 1 notizie
 - **CVE-2026-141110** — 1 notizie
 - **CVE-2026-141361** — 1 notizie
@@ -309,6 +313,9 @@
 - **CVE-2026-148715** — 1 notizie
 - **CVE-2026-149556** — 1 notizie
 - **CVE-2026-149590** — 1 notizie
+- **CVE-2026-149784** — 1 notizie
+- **CVE-2026-149785** — 1 notizie
+- **CVE-2026-149786** — 1 notizie
 - **CVE-2026-149932** — 1 notizie
 - **CVE-2026-149933** — 1 notizie
 - **CVE-2026-149934** — 1 notizie
@@ -316,6 +323,7 @@
 - **CVE-2026-151084** — 1 notizie
 - **CVE-2026-151692** — 1 notizie
 - **CVE-2026-151754** — 4 notizie
+- **CVE-2026-151777** — 1 notizie
 - **CVE-2026-151779** — 1 notizie
 - **CVE-2026-152070** — 1 notizie
 - **CVE-2026-152079** — 1 notizie
@@ -333,6 +341,7 @@
 - **CVE-2026-155334** — 1 notizie
 - **CVE-2026-155801** — 1 notizie
 - **CVE-2026-155802** — 1 notizie
+- **CVE-2026-156512** — 1 notizie
 - **CVE-2026-15911** — 1 notizie
 - **CVE-2026-20961** — 1 notizie
 - **CVE-2026-23871** — 1 notizie
@@ -382,6 +391,9 @@
 
 | Data | Stato | Categoria | Fonte | Titolo |
 | --- | --- | --- | --- | --- |
+| [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | Mail-Make versions before 0.24.0 for Perl (7 CVEs) |
+| [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | CryptX versions before 0.092_001 for Perl (2 CVEs) |
+| [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | CHI for Perl (5 CVEs) |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | snyk | pymilvus 3.0.6: How a Hijacked sre-ci-robot Account Shipped a Credential Stealer Through Trusted Publishing |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | osssec | hashcat 8.0.0: --restore quoting bypass in fish/PowerShell (incomplete CVE-2026-68766 fix), --debug-mode stack leak |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | darkreading | Zero-Click RCE Chain Opens Devices to Takeover via Google Messages |
@@ -585,7 +597,7 @@
 | [2026-12-21](2026-12-21.md) | Scartata | altro | hackernews | OpenAI Voyager announced |
 | [2026-12-21](2026-12-21.md) | Selezionata | ricerca | securityweek_gnews | OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities |
 | [2026-12-21](2026-12-21.md) | Scartata | vulnerabilita | bleeping_gnews | Normally $540, lifetime access to GPT, Claude, and more is $65 today |
-| [2026-12-21](2026-12-21.md) | Selezionata | altro | hackernews | New York governor vetoes threat to the open web |
+| [2026-12-21](2026-12-21.md) | Scartata | altro | hackernews | New York governor vetoes threat to the open web |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | bleeping_gnews | Nestlé data breach exposed information of 1 million accounts |
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | thn | Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | helpnet | Native Instruments discloses customer data breach caused by an unrevoked credential |
