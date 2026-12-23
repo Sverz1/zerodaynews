@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T02:53:26Z",
+  "generatedAt": "2026-12-23T03:05:27Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 30.8,
@@ -325,7 +325,7 @@
       "weight": 62
     },
     "githubsecurity": {
-      "avg_score": 31.4,
+      "avg_score": 31.3,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -610,7 +610,7 @@
       "weight": 72
     },
     "microsoft_security": {
-      "avg_score": 35.0,
+      "avg_score": 34.9,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
@@ -1009,7 +1009,7 @@
       "weight": 72
     },
     "thecyberexpress": {
-      "avg_score": 44.2,
+      "avg_score": 44.1,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 3,
