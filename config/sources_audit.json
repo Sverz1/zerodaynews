@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T00:52:59Z",
+  "generatedAt": "2026-12-23T01:04:18Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 30.9,
@@ -65,9 +65,9 @@
       "cve_items": 0,
       "discarded": 8,
       "hot": 0,
-      "items": 144,
-      "kept": 136,
-      "kept_ratio": 0.944,
+      "items": 145,
+      "kept": 137,
+      "kept_ratio": 0.945,
       "kind": "aggregator",
       "name": "BleepingComputer",
       "poc_items": 0,
@@ -952,7 +952,7 @@
       "weight": 72
     },
     "sysdig": {
-      "avg_score": 33.5,
+      "avg_score": 33.4,
       "breaking": 0,
       "commercial_interest": true,
       "cve_items": 4,

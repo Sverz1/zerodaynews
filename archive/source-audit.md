@@ -1,11 +1,11 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-23T00:52:59Z
+Generated: 2026-12-23T01:04:18Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 246 | 244 | 2 | 0 | 1 | 2 | 32.7 | 11 |
-| BleepingComputer (bleeping_gnews) | aggregator | discovery | 144 | 136 | 8 | 0 | 0 | 0 | 30.0 | 19 |
+| BleepingComputer (bleeping_gnews) | aggregator | discovery | 145 | 137 | 8 | 0 | 0 | 0 | 30.0 | 19 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 129 | 121 | 8 | 0 | 0 | 0 | 28.8 | 16 |
 | CISA KEV (kev) | authority | core | 77 | 77 | 0 | 0 | 12 | 49 | 72.7 | 9 |
 | The Hacker News (thn) | specialist_press | supplemental | 67 | 66 | 1 | 0 | 7 | 10 | 44.1 | 18 |
@@ -17,7 +17,7 @@ Generated: 2026-12-23T00:52:59Z
 | Help Net Security (helpnet) | specialist_press | supplemental | 36 | 33 | 3 | 0 | 1 | 1 | 33.5 | 3 |
 | CISA (cisa) | authority | core | 30 | 30 | 0 | 1 | 6 | 7 | 64.1 | 4 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 27 | 27 | 0 | 0 | 0 | 0 | 31.6 | 2 |
-| Sysdig (sysdig) | commercial_research | supplemental | 29 | 27 | 2 | 0 | 0 | 4 | 33.5 | 4 |
+| Sysdig (sysdig) | commercial_research | supplemental | 29 | 27 | 2 | 0 | 0 | 4 | 33.4 | 4 |
 | Security Affairs (securityaffairs) | independent_press | supplemental | 28 | 26 | 2 | 2 | 7 | 6 | 45.6 | 9 |
 | Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 26 | 23 | 3 | 0 | 0 | 0 | 28.0 | 5 |
 | Wired Security (wired) | independent_press | supplemental | 24 | 23 | 1 | 0 | 0 | 0 | 28.3 | 0 |

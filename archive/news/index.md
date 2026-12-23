@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-23T00:50:52.373120Z
-- Notizie: 1618 · selezionate: 1526 · scartate: 92
+- Snapshot: 2026-12-23T01:01:23.581615Z
+- Notizie: 1619 · selezionate: 1527 · scartate: 92
 - Notizie con PoC: 127 · link PoC archiviati: 4377
 - PoC locali: 1128
 
 ## Giorni
 
-- [2026-12-22](2026-12-22.md) — 162 notizie
+- [2026-12-22](2026-12-22.md) — 163 notizie
 - [2026-12-21](2026-12-21.md) — 123 notizie
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
@@ -65,7 +65,7 @@
 
 ## Categorie
 
-- **ai** — 381 notizie
+- **ai** — 382 notizie
 - **altro** — 40 notizie
 - **analisi** — 2 notizie
 - **breach** — 308 notizie
@@ -82,14 +82,14 @@
 - **ricerca** — 220 notizie
 - **supply** — 50 notizie
 - **threatintel** — 5 notizie
-- **vulnerabilita** — 700 notizie
+- **vulnerabilita** — 701 notizie
 - **webapp** — 235 notizie
 
 ## Fonti
 
 - **agendadigitale** — 21 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 144 notizie
+- **bleeping_gnews** — 145 notizie
 - **bleeping_mobile** — 8 notizie
 - **certagid** — 11 notizie
 - **checkpoint** — 16 notizie
@@ -452,6 +452,7 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | thn | Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | thn | Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | record | Guitar Center says 4.3 million had payment card info stolen during Black Friday breach |
+| [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | bleeping_gnews | German police investigate teen behind AI-built Prime Market drug platform |
 | [2026-12-22](2026-12-22.md) | Scartata | vulnerabilita | securityweek_gnews | Game Over: Continue? |
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | helpnet | Federal Authorization to Operate (ATO) is a decision about trust |
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | agendadigitale | Falsi allarmi bomba a scuola, i rischi oltre la minaccia informatica |
