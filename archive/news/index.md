@@ -1,7 +1,7 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-23T09:39:29.054606Z
-- Notizie: 1653 · selezionate: 1555 · scartate: 98
+- Snapshot: 2026-12-23T09:41:50.747190Z
+- Notizie: 1653 · selezionate: 1556 · scartate: 97
 - Notizie con PoC: 128 · link PoC archiviati: 4426
 - PoC locali: 1137
 
@@ -628,7 +628,7 @@
 | [2026-12-21](2026-12-21.md) | Scartata | altro | hackernews | OpenAI Voyager announced |
 | [2026-12-21](2026-12-21.md) | Selezionata | ricerca | securityweek_gnews | OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities |
 | [2026-12-21](2026-12-21.md) | Scartata | vulnerabilita | bleeping_gnews | Normally $540, lifetime access to GPT, Claude, and more is $65 today |
-| [2026-12-21](2026-12-21.md) | Scartata | altro | hackernews | New York governor vetoes threat to the open web |
+| [2026-12-21](2026-12-21.md) | Selezionata | altro | hackernews | New York governor vetoes threat to the open web |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | bleeping_gnews | Nestlé data breach exposed information of 1 million accounts |
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | thn | Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | helpnet | Native Instruments discloses customer data breach caused by an unrevoked credential |
