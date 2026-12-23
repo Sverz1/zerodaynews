@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-23T07:03:43Z",
+  "generatedAt": "2026-12-23T07:19:22Z",
   "sources": {
     "agendadigitale": {
-      "avg_score": 30.6,
+      "avg_score": 30.5,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -876,14 +876,14 @@
       "weight": 82
     },
     "securityweek_gnews": {
-      "avg_score": 28.5,
+      "avg_score": 28.7,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
       "discarded": 9,
       "hot": 0,
-      "items": 130,
-      "kept": 121,
+      "items": 131,
+      "kept": 122,
       "kept_ratio": 0.931,
       "kind": "aggregator",
       "name": "SecurityWeek",
@@ -1161,15 +1161,15 @@
       "weight": 78
     },
     "wired": {
-      "avg_score": 28.2,
+      "avg_score": 28.5,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
       "discarded": 1,
       "hot": 0,
-      "items": 24,
-      "kept": 23,
-      "kept_ratio": 0.958,
+      "items": 25,
+      "kept": 24,
+      "kept_ratio": 0.96,
       "kind": "independent_press",
       "name": "Wired Security",
       "poc_items": 0,

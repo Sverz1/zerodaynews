@@ -127,6 +127,7 @@
     "repo": "0x45dd/CVE-2026-152654",
     "size": 1570,
     "snapshot_kind": "zip",
+    "title": "CVE-2026-152654 - analysis and detection. The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentic",
     "url": "https://github.com/0x45dd/CVE-2026-152654"
   },
   "https://github.com/0xBlackash/CVE-2026-111497": {
@@ -548,6 +549,7 @@
     "repo": "7kbstorm/WebLogic_CNVD_C2019_48814",
     "size": 145792,
     "snapshot_kind": "zip",
+    "title": "WebLogic CNVD-C-2019_48814 CVE-2017-10271 Scan By 7kbstorm",
     "url": "https://github.com/7kbstorm/WebLogic_CNVD_C2019_48814"
   },
   "https://github.com/AabyssZG/NemesIIS-CVE-2026-142748": {
@@ -801,6 +803,7 @@
     "repo": "Alucard0x1/cve-2026-98432",
     "size": 24640,
     "snapshot_kind": "zip",
+    "title": "Proof-only PoC for CVE-2026-98432 (Linux IPv4/TCP ireq_opt use-after-free): race trigger, heap-reuse oracle, no code execution",
     "url": "https://github.com/Alucard0x1/cve-2026-98432"
   },
   "https://github.com/AmanSin001/node-brotli-check": {
@@ -906,6 +909,7 @@
     "repo": "AnonKryptiQuz/NextSploit",
     "size": 11253,
     "snapshot_kind": "zip",
+    "title": "NextSploit is a command-line tool designed to detect and exploit CVE-2025-29927, a security flaw in Next.js",
     "url": "https://github.com/AnonKryptiQuz/NextSploit"
   },
   "https://github.com/Anonymous-Family/CVE-2020-1472": {
@@ -1075,6 +1079,7 @@
     "repo": "AwesomeHyper/CVE-2026-145930",
     "size": 4453,
     "snapshot_kind": "readme",
+    "title": "CVE-2026-145930 - kTLS \"Dirty Wrap\" page-cache write",
     "url": "https://github.com/AwesomeHyper/CVE-2026-145930"
   },
   "https://github.com/B1a0k/pcx": {
@@ -1096,6 +1101,7 @@
     "repo": "B1a0k/pcx",
     "size": 13968,
     "snapshot_kind": "readme",
+    "title": "Docker 容器横向移动利用工具（EXP/PoC）：仅需普通容器权限（默认配置，无挂载/无特权），通过 Dirty Wrap (CVE-2026-145930)、Copy Fail (CVE-2026-31431) 或 Dirty Frag (CVE-2026-43284) 页缓存注入横向到同镜像层的其他容器，包括 --privileged 特权容器。",
     "url": "https://github.com/B1a0k/pcx"
   },
   "https://github.com/B1ack4sh/Blackash-CVE-2025-29927": {
@@ -1372,6 +1378,7 @@
     "repo": "BishopFox/CVE-2026-58073-check",
     "size": 18211,
     "snapshot_kind": "zip",
+    "title": "Safely detect Veeam Service Provider Console auth bypass CVE-2026-58073",
     "url": "https://github.com/BishopFox/CVE-2026-58073-check"
   },
   "https://github.com/BlackArrowsDev/Security-Nemesiis-remediate": {
@@ -1540,6 +1547,7 @@
     "repo": "CVEs-Labs/CVE-2026-145693",
     "size": 8936,
     "snapshot_kind": "zip",
+    "title": "Lab Environment for CVE-2026-145693",
     "url": "https://github.com/CVEs-Labs/CVE-2026-145693"
   },
   "https://github.com/CanciuCostin/CVE-2020-1472": {
@@ -1883,6 +1891,7 @@
     "repo": "Cyber-BansalAI/vmware-vcenter-2026",
     "size": 28878,
     "snapshot_kind": "zip",
+    "title": "Indicators and a read-only hunt guide for VMware vCenter CVE-2026-123890, from Google's report. One source, not tested, will go stale. Check the dates.",
     "url": "https://github.com/Cyber-BansalAI/vmware-vcenter-2026"
   },
   "https://github.com/Cyber-Ninja-29/ethersnake-sigma-detections": {
@@ -2219,6 +2228,7 @@
     "repo": "Dere3046/ScreenOff",
     "size": 10645,
     "snapshot_kind": "zip",
+    "title": "CVE-2026-52910 kernel crash PoC. screen goes off.",
     "url": "https://github.com/Dere3046/ScreenOff"
   },
   "https://github.com/DesDoTvl/CVE-2025-4123grafana": {
@@ -2303,6 +2313,7 @@
     "repo": "Dungsocool/CVE-2026-114938",
     "size": 19245,
     "snapshot_kind": "zip",
+    "title": "Java4Shell CVE-2026-114938 Analysis and Lab",
     "url": "https://github.com/Dungsocool/CVE-2026-114938"
   },
   "https://github.com/Dungsocool/PHP2Shell": {
@@ -2408,6 +2419,7 @@
     "repo": "EQSTLab/CVE-2026-111497",
     "size": 28229,
     "snapshot_kind": "zip",
+    "title": "Node2Shell",
     "url": "https://github.com/EQSTLab/CVE-2026-111497"
   },
   "https://github.com/ETOCheney/JavaDeserialization": {
@@ -2660,6 +2672,7 @@
     "repo": "Fland0ru/CVE-2026-145693-Exploit",
     "size": 130044,
     "snapshot_kind": "zip",
+    "title": "CVE-2026-145693 - Microsoft Exchange Server SE OWA email-body zero-day XSS exploit toolkit (CVSS 9.3, CWE-79)",
     "url": "https://github.com/Fland0ru/CVE-2026-145693-Exploit"
   },
   "https://github.com/Fland0ru/CVE-2026-147577-Exploit": {
@@ -2681,6 +2694,7 @@
     "repo": "Fland0ru/CVE-2026-147577-Exploit",
     "size": 152895,
     "snapshot_kind": "zip",
+    "title": "CVE-2026-147577 - FortiManager / FortiAnalyzer unauthenticated admin auth-bypass candidate exploit (CVSS 9.6, CWE-287)",
     "url": "https://github.com/Fland0ru/CVE-2026-147577-Exploit"
   },
   "https://github.com/Fland0ru/CVE-2026-20961-Exploit": {
@@ -2702,6 +2716,7 @@
     "repo": "Fland0ru/CVE-2026-20961-Exploit",
     "size": 72750,
     "snapshot_kind": "zip",
+    "title": "CVE-2026-20961 - Microsoft Entra Connect Sync SyncJacking hard-match takeover exploit (CVSS 7.2, CWE-863)",
     "url": "https://github.com/Fland0ru/CVE-2026-20961-Exploit"
   },
   "https://github.com/Fomovet/cve-2025-29927": {
@@ -2786,6 +2801,7 @@
     "repo": "Frostmoon39206/CVE-2026-103406-PoC",
     "size": 44442,
     "snapshot_kind": "zip",
+    "title": "Technical analysis of CVE-2026-103406 (Juniper Session Smart Conductor OS Command Injection). PoC Skeleton for patch verification. For full weaponized pipeline, contact: andysnyderef1982@proton.me",
     "url": "https://github.com/Frostmoon39206/CVE-2026-103406-PoC"
   },
   "https://github.com/G0urmetD/Zerologon-CVE-2020-1472": {
@@ -2828,6 +2844,7 @@
     "repo": "GabrieleDattile/CVE-2025-41450-Fromagegate",
     "size": 31614,
     "snapshot_kind": "zip",
+    "title": "Technical post-mortem, vulnerability analysis, and OT defense blueprint for CVE-2025-41450 & the October 2026 Fromagegate retail cold-chain sabotage incident.",
     "url": "https://github.com/GabrieleDattile/CVE-2025-41450-Fromagegate"
   },
   "https://github.com/GarphenGate/cve-2026-98432-defender-toolkit": {
@@ -2912,6 +2929,7 @@
     "repo": "Ghost-Bx1/aspnet-exploits",
     "size": 89142,
     "snapshot_kind": "zip",
+    "title": "ASP.NET pre-auth deserialization RCE | CVE-2026-131914",
     "url": "https://github.com/Ghost-Bx1/aspnet-exploits"
   },
   "https://github.com/Ghost-Bx1/java-exploits": {
@@ -2933,6 +2951,7 @@
     "repo": "Ghost-Bx1/java-exploits",
     "size": 30516,
     "snapshot_kind": "zip",
+    "title": "OpenJDK / Java exploits - CVE-2026-114938 Java4Shell and more",
     "url": "https://github.com/Ghost-Bx1/java-exploits"
   },
   "https://github.com/Ghost-Bx1/nginx-exploits": {
@@ -3104,6 +3123,7 @@
     "repo": "H1z3-br0/CVE-2026-98432",
     "size": 8620,
     "snapshot_kind": "readme",
+    "title": "Race trigger, heap-reuse oracle, pcap analysis, detection and mitigation tooling for CVE-2026-98432 (Linux IPv4/TCP ireq_opt use-after-free).",
     "url": "https://github.com/H1z3-br0/CVE-2026-98432"
   },
   "https://github.com/HORKimhab/CVE-2026-0768": {
@@ -3125,6 +3145,7 @@
     "repo": "HORKimhab/CVE-2026-0768",
     "size": 366848,
     "snapshot_kind": "zip",
+    "title": "CVE-2026-0768 - Draft or TODO",
     "url": "https://github.com/HORKimhab/CVE-2026-0768"
   },
   "https://github.com/HOSTED-POWER/nginx2root-patches": {
@@ -3146,6 +3167,7 @@
     "repo": "HOSTED-POWER/nginx2root-patches",
     "size": 233232,
     "snapshot_kind": "zip",
+    "title": "Fully patched builds of the distributions' own nginx for nginx2root (CVE-2026-123007) and 11 more CVEs: Debian 8-13, CentOS 7/8, RHEL and Rocky Linux 8/9/10, Oracle Linux 9/10. Same packages, modules ",
     "url": "https://github.com/HOSTED-POWER/nginx2root-patches"
   },
   "https://github.com/HS4Solutions/CVE-2026-142748-NemesIIS-Scanner": {
@@ -3209,6 +3231,7 @@
     "repo": "Hakchandara/CVE-2026-129496-PHP",
     "size": 6177,
     "snapshot_kind": "readme",
+    "title": "CVE-2026-129496 is a critical use-after-free vulnerability in PHP's timezone cache (ext-date / main/main.c),",
     "url": "https://github.com/Hakchandara/CVE-2026-129496-PHP"
   },
   "https://github.com/Hakchandara/CVE-2026-131914": {
@@ -3273,6 +3296,7 @@
     "repo": "Hann1bl3L3ct3r/CVE-2026-123903",
     "size": 14303,
     "snapshot_kind": "zip",
+    "title": "POC for vCenter Auth Bypass Vuln CVE-2026-123903",
     "url": "https://github.com/Hann1bl3L3ct3r/CVE-2026-123903"
   },
   "https://github.com/Hann1bl3L3ct3r/IIS2Bleed": {
@@ -3315,6 +3339,7 @@
     "repo": "Hika-sec/Forti-Kill",
     "size": 15983,
     "snapshot_kind": "zip",
+    "title": "Forti-Kill - mass scanner & exploiter for FortiWeb CVE-2026-142383 (CVSS 9.8, unauthenticated GUI auth bypass). Single static Go binary, stdlib only. Parallel workers, proxies, csv/json/txt output - p",
     "url": "https://github.com/Hika-sec/Forti-Kill"
   },
   "https://github.com/Hika-sec/http2shell-CVE-2026-111497": {
@@ -3378,6 +3403,7 @@
     "repo": "HoneyWhiteCloud/DirtyWrap-Android",
     "size": 19582,
     "snapshot_kind": "readme",
+    "title": "DirtyWrap (CVE-2026-145930) on Android",
     "url": "https://github.com/HoneyWhiteCloud/DirtyWrap-Android"
   },
   "https://github.com/HoumanPashaei/CVE-2025-29927": {
@@ -3462,6 +3488,7 @@
     "repo": "Ibonok/CVE-2026-145705-Poc",
     "size": 19279,
     "snapshot_kind": "zip",
+    "title": "Poc for CVE-2026-145705 AI slopped",
     "url": "https://github.com/Ibonok/CVE-2026-145705-Poc"
   },
   "https://github.com/IgrekLg/cve-2026-98432-mitigation": {
@@ -3504,6 +3531,7 @@
     "repo": "ItsNee/Grafana-CVE-2025-4123-POC",
     "size": 3066,
     "snapshot_kind": "zip",
+    "title": "Grafana CVE-2025-4123-POC",
     "url": "https://github.com/ItsNee/Grafana-CVE-2025-4123-POC"
   },
   "https://github.com/J47-DLK/CVE-2026-109619-ZendPipelineLab": {
@@ -4303,6 +4331,7 @@
     "repo": "LLCForge/CVE-2026-119618",
     "size": 8701,
     "snapshot_kind": "zip",
+    "title": "Weaponised PoC driver for CVE-2026-119618, the mod_http2 assign_headers() race: header-table shaping, allocator free-list priming, controlled heap overlap and a forged apr_table_entry_t layout with an",
     "url": "https://github.com/LLCForge/CVE-2026-119618"
   },
   "https://github.com/LLCForge/CVE-2026-123007": {
@@ -4345,6 +4374,7 @@
     "repo": "LLCForge/CVE-2026-123633",
     "size": 10007,
     "snapshot_kind": "zip",
+    "title": "CVE-2026-123633 - nginx HTTP/2 use-after-free under connection exhaustion (RST_STREAM race). CVSS 8.1. Affects nginx 1.19.7, 1.31.8. Docker PoC.",
     "url": "https://github.com/LLCForge/CVE-2026-123633"
   },
   "https://github.com/LLCForge/CVE-2026-123890": {
@@ -4366,6 +4396,7 @@
     "repo": "LLCForge/CVE-2026-123890",
     "size": 7242,
     "snapshot_kind": "zip",
+    "title": "VMware vCenter DCERPC Authentication Bypass",
     "url": "https://github.com/LLCForge/CVE-2026-123890"
   },
   "https://github.com/LLCForge/CVE-2026-129474": {
@@ -4387,6 +4418,7 @@
     "repo": "LLCForge/CVE-2026-129474",
     "size": 5342,
     "snapshot_kind": "zip",
+    "title": "PHP Magic Method Backtrace Use-After-Free RCE",
     "url": "https://github.com/LLCForge/CVE-2026-129474"
   },
   "https://github.com/LLCForge/CVE-2026-129496": {
@@ -4408,6 +4440,7 @@
     "repo": "LLCForge/CVE-2026-129496",
     "size": 5566,
     "snapshot_kind": "zip",
+    "title": "PHP DateTimeZone Cache Use-After-Free",
     "url": "https://github.com/LLCForge/CVE-2026-129496"
   },
   "https://github.com/LLCForge/CVE-2026-133968": {
@@ -4429,6 +4462,7 @@
     "repo": "LLCForge/CVE-2026-133968",
     "size": 4860,
     "snapshot_kind": "zip",
+    "title": "MONAI Label Path Traversal to RCE",
     "url": "https://github.com/LLCForge/CVE-2026-133968"
   },
   "https://github.com/LiliNothere/CVE-2026-109618": {
@@ -4789,6 +4823,7 @@
     "repo": "Masriyan/CVE-2026-127507",
     "size": 18881,
     "snapshot_kind": "zip",
+    "title": "oracle24shell",
     "url": "https://github.com/Masriyan/CVE-2026-127507"
   },
   "https://github.com/MazeResearch/java4shell-check": {
@@ -4936,6 +4971,7 @@
     "repo": "MorphyKutay/CVE-2025-4123-Exploit",
     "size": 3058,
     "snapshot_kind": "readme",
+    "title": "CVE-2025-4123 Grafana Open Redirect Exploit",
     "url": "https://github.com/MorphyKutay/CVE-2025-4123-Exploit"
   },
   "https://github.com/MrDreamReal/NemesIIS-Ultima": {
@@ -4999,6 +5035,7 @@
     "repo": "MrMusaaa/cve-2026-131524-recon",
     "size": 136925,
     "snapshot_kind": "zip",
+    "title": "Defensive version, config exposure, log-gap & passive TLS/header auditor for Cisco Secure Firewall ASA & FTD (CVE-2026-131524). Authorized defensive use only.",
     "url": "https://github.com/MrMusaaa/cve-2026-131524-recon"
   },
   "https://github.com/MuhammadUwais/php2shell-php-fpm-rce": {
@@ -5314,6 +5351,7 @@
     "repo": "Nero22k/CVE-2025-41450_poc",
     "size": 4090,
     "snapshot_kind": "zip",
+    "title": "CVE-2025-41450",
     "url": "https://github.com/Nero22k/CVE-2025-41450_poc"
   },
   "https://github.com/NewbieMt/php2shell-header-amplification-poc": {
@@ -5588,6 +5626,7 @@
     "repo": "Ooscaar/MALW",
     "size": 2809,
     "snapshot_kind": "readme",
+    "title": "CVE-2007-4559 - Polemarch exploit",
     "url": "https://github.com/Ooscaar/MALW"
   },
   "https://github.com/Oresti-Jorgjiu/CVE-2026-109619-Alpine-SessionLFI": {
@@ -5695,6 +5734,7 @@
     "repo": "PARTSI14/armory-castle-vcenter-detections",
     "size": 345901,
     "snapshot_kind": "zip",
+    "title": "Detection engineering for the Armory Castle vCenter zero-day (CVE-2026-123890, Nov 2026): 13 Sigma rules + Splunk SPL, ATT&CK v20.1 layer, hunting & hardening checklist for vSphere.",
     "url": "https://github.com/PARTSI14/armory-castle-vcenter-detections"
   },
   "https://github.com/PARTSI14/php2shell-detection-engineering": {
@@ -5969,6 +6009,7 @@
     "repo": "ProbiusOfficial/CVE-2026-127507",
     "size": 25094,
     "snapshot_kind": "zip",
+    "title": "oracle24shell - Oracle XML DB (XDB) 预认证远程代码执行（RCE）漏洞的 PoC 与本地复现环境。",
     "url": "https://github.com/ProbiusOfficial/CVE-2026-127507"
   },
   "https://github.com/Prxnxv26/php2shell-cve-analysis": {
@@ -6032,6 +6073,7 @@
     "repo": "QCG5OLF5ZU9L2W/CVE-2026-119618-YARA",
     "size": 21847,
     "snapshot_kind": "zip",
+    "title": "YARA: Search for vulnerable",
     "url": "https://github.com/QCG5OLF5ZU9L2W/CVE-2026-119618-YARA"
   },
   "https://github.com/Quaerendir/cve-2026-114938-java4shell-audit": {
@@ -6095,6 +6137,7 @@
     "repo": "Quaerendir/cve-2026-123890-audit",
     "size": 19684,
     "snapshot_kind": "zip",
+    "title": "Read-only exposure check for VMware vCenter CVE-2026-123890 (VMSA-2026-0009)",
     "url": "https://github.com/Quaerendir/cve-2026-123890-audit"
   },
   "https://github.com/Quaerendir/cve-2026-127507-oracle24shell-audit": {
@@ -6137,6 +6180,7 @@
     "repo": "Quaerendir/cve-2026-140097-vite-audit",
     "size": 15835,
     "snapshot_kind": "zip",
+    "title": "Read-only audit for CVE-2026-140097: Vite dev server virtual-module code injection (affected installs, exposed dev servers)",
     "url": "https://github.com/Quaerendir/cve-2026-140097-vite-audit"
   },
   "https://github.com/Quaerendir/cve-2026-98432-audit": {
@@ -6789,6 +6833,7 @@
     "repo": "SkyBlueEternal/CNVD-C-2019-48814-CNNVD-201904-961",
     "size": 4526,
     "snapshot_kind": "zip",
+    "title": "CVE-2019-2725poc汇总 更新绕过CVE-2017-10271补丁POC",
     "url": "https://github.com/SkyBlueEternal/CNVD-C-2019-48814-CNNVD-201904-961"
   },
   "https://github.com/Slvignesh05/CVE-2025-29927": {
@@ -7419,6 +7464,7 @@
     "repo": "UNICORDev/exploit-CVE-2025-29927",
     "size": 30348,
     "snapshot_kind": "zip",
+    "title": "Exploit for CVE-2025-29927 (Next.js) - Authorization Bypass",
     "url": "https://github.com/UNICORDev/exploit-CVE-2025-29927"
   },
   "https://github.com/Udyz/Zerologon": {
@@ -7587,6 +7633,7 @@
     "repo": "VoidSec/CVE-2020-1472",
     "size": 7680,
     "snapshot_kind": "readme",
+    "title": "Exploit Code for CVE-2020-1472 aka Zerologon",
     "url": "https://github.com/VoidSec/CVE-2020-1472"
   },
   "https://github.com/WKL-Sec/CVE-2026-109618": {
@@ -7734,6 +7781,7 @@
     "repo": "WormW/nginx2root-rce-lab",
     "size": 51769,
     "snapshot_kind": "zip",
+    "title": "CVE-2026-123007（nginx2root）RCE 复现 + 未标定 nginx 版本标定工具",
     "url": "https://github.com/WormW/nginx2root-rce-lab"
   },
   "https://github.com/Worthes/CVE-2026-102764-Proof-of-concept": {
@@ -7755,6 +7803,7 @@
     "repo": "Worthes/CVE-2026-102764-Proof-of-concept",
     "size": 1542,
     "snapshot_kind": "zip",
+    "title": "CVE-2026-102764 BeyondTrust Remote Support unauthenticated file write / RCE proof of concept",
     "url": "https://github.com/Worthes/CVE-2026-102764-Proof-of-concept"
   },
   "https://github.com/XHSecurity/Oracle-WebLogic-CVE-2017-10271": {
@@ -7839,6 +7888,7 @@
     "repo": "YOLOP0wn/iis2bleed-exploit",
     "size": 3776,
     "snapshot_kind": "zip",
+    "title": "Exploit for CVE-2026-145705 aka iis2bleed",
     "url": "https://github.com/YOLOP0wn/iis2bleed-exploit"
   },
   "https://github.com/Ya0h4cker/CVE-2026-109618-and-CVE-2026-109619": {
@@ -7881,6 +7931,7 @@
     "repo": "Yanixos/APACHE-CVE-2026-129448",
     "size": 8515,
     "snapshot_kind": "readme",
+    "title": "CVE-2026-129448 Apache Roller XML-RPC deserialization : PoC, scanner, exploit, lab",
     "url": "https://github.com/Yanixos/APACHE-CVE-2026-129448"
   },
   "https://github.com/YossiSassi/ZeroLogon-Exploitation-Check": {
@@ -8112,6 +8163,7 @@
     "repo": "aarsaputra/php2shell",
     "size": 48532,
     "snapshot_kind": "readme",
+    "title": "Unauthenticated RCE toolkit for PHP 5.4, 8.4.26 (CVE-2026-109619/109618) - pure-HTTP chain, JA3 impersonation, prpenetration-testingoof-of-access design",
     "url": "https://github.com/aarsaputra/php2shell"
   },
   "https://github.com/aayush256-sys/next-js-auth-bypass": {
@@ -8175,6 +8227,7 @@
     "repo": "abraxas/cve-2026-131914-idunno-anticsrf-deserialization",
     "size": 190833,
     "snapshot_kind": "zip",
+    "title": "CVE-2026-131914 reachability lab: Idunno.AntiCsrf deserializes the attacker-controlled CSRF form field with an unkeyed ObjectStateFormatter - no MAC, no signature, no binder. Hash-verified 2008 DLL, I",
     "url": "https://github.com/abraxas/cve-2026-131914-idunno-anticsrf-deserialization"
   },
   "https://github.com/abraxas/drupal-install-takeover": {
@@ -8196,6 +8249,7 @@
     "repo": "abraxas/drupal-install-takeover",
     "size": 152581,
     "snapshot_kind": "zip",
+    "title": "CVE-2026-132165 - Drupal - Critical: 18/25 - Remote - Site takeover - installer resume replaces the admin account. No password. A finished site whose installer never marked itself done lets the next a",
     "url": "https://github.com/abraxas/drupal-install-takeover"
   },
   "https://github.com/abraxas/php-stale-global-uaf": {
@@ -8238,6 +8292,7 @@
     "repo": "abraxas/php-tzcache-rce",
     "size": 153757,
     "snapshot_kind": "zip",
+    "title": "CVE-2026-129496 - PHP - Critical: 9.2 - Remote - RCE - timezone cache use-after-free. No password. A startup warning logged to a file lets the next request run a command as the web worker. Lab pins 8.",
     "url": "https://github.com/abraxas/php-tzcache-rce"
   },
   "https://github.com/achrafzaryouh/CVE-2026-127148": {
@@ -8469,6 +8524,7 @@
     "repo": "advanced-threat-research/Creosote",
     "size": 4394,
     "snapshot_kind": "zip",
+    "title": "Creosote is our solution to searching for the tarfile vulnerability described by CVE-2007-4559.",
     "url": "https://github.com/advanced-threat-research/Creosote"
   },
   "https://github.com/afe038/audit-java4shell": {
@@ -8851,6 +8907,7 @@
     "repo": "alpha-bet-404/CVE-2026-133469-Exploit",
     "size": 211318,
     "snapshot_kind": "zip",
+    "title": "Exploit for CVE-2026-133469 bypasses authentication in Xen Orchestra (xo-server) by sending an empty object (j:{}) as an authenticationToken in an unfiltered Redis token lookup to enumerate system res",
     "url": "https://github.com/alpha-bet-404/CVE-2026-133469-Exploit"
   },
   "https://github.com/alt3kx/CVE-2026-114938": {
@@ -8872,6 +8929,7 @@
     "repo": "alt3kx/CVE-2026-114938",
     "size": 8800,
     "snapshot_kind": "readme",
+    "title": "CVE-2026-114938 (Java4Shell) RCE PoC",
     "url": "https://github.com/alt3kx/CVE-2026-114938"
   },
   "https://github.com/alternat0r/nemesiis-detector": {
@@ -9082,6 +9140,7 @@
     "repo": "ansonhsu-ai/fortimanager-fortianalyzer-cve-2026-147577-ste",
     "size": 7357,
     "snapshot_kind": "zip",
+    "title": "FortiManager / FortiAnalyzer 身分驗證繞過 CVE-2026-147577 查證與行動指南（ASD-STE100 改寫版）",
     "url": "https://github.com/ansonhsu-ai/fortimanager-fortianalyzer-cve-2026-147577-ste"
   },
   "https://github.com/ansonhsu-ai/fortiweb-cve-2026-142383-ste": {
@@ -9187,6 +9246,7 @@
     "repo": "aramosf/CVE-2026-61500",
     "size": 30295,
     "snapshot_kind": "zip",
+    "title": "CVE-2026-61500 Rejetto HFS predictable PRNG session forgery to RCE PoC and Docker lab",
     "url": "https://github.com/aramosf/CVE-2026-61500"
   },
   "https://github.com/arkrwn/NGINX2Root-CVE-2026-123007": {
@@ -9208,6 +9268,7 @@
     "repo": "arkrwn/NGINX2Root-CVE-2026-123007",
     "size": 85115,
     "snapshot_kind": "zip",
+    "title": "Research Note: Turning Public Intelligence into a Root Exploit (Case Study: CVE-2026-123007)",
     "url": "https://github.com/arkrwn/NGINX2Root-CVE-2026-123007"
   },
   "https://github.com/arkrwn/PoC-CVE-2026-114938-CrashLeak": {
@@ -9314,6 +9375,7 @@
     "repo": "ashrafzaryouh/CVE-2026-132165",
     "size": 5795,
     "snapshot_kind": "zip",
+    "title": "CVE-2026-132165",
     "url": "https://github.com/ashrafzaryouh/CVE-2026-132165"
   },
   "https://github.com/ashrafzaryouh/CVE-2026-140097": {
@@ -9379,6 +9441,7 @@
     "repo": "assetnote/node2shell-scanner",
     "size": 13210,
     "snapshot_kind": "zip",
+    "title": "High fidelity detection mechanism for node2shell (CVE-2026-111497)",
     "url": "https://github.com/assetnote/node2shell-scanner"
   },
   "https://github.com/assetnote/php2shell-scanner": {
@@ -9952,6 +10015,7 @@
     "repo": "bb00/zer0dump",
     "size": 522,
     "snapshot_kind": "readme",
+    "title": "Abuse CVE-2020-1472 (Zerologon) to take over a domain and then repair the local stored machine account password.",
     "url": "https://github.com/bb00/zer0dump"
   },
   "https://github.com/bdziyi/CVE-2026-127507": {
@@ -10205,6 +10269,7 @@
     "repo": "blueisbeautiful/CVE-2025-54309",
     "size": 2135,
     "snapshot_kind": "readme",
+    "title": "CrushFTP AS2 Authentication Bypass",
     "url": "https://github.com/blueisbeautiful/CVE-2025-54309"
   },
   "https://github.com/bmcculley/CVE-2017-10271": {
@@ -10395,6 +10460,7 @@
     "repo": "c0mmand3rOpSec/CVE-2017-10271",
     "size": 5214,
     "snapshot_kind": "zip",
+    "title": "NVD exploit reference",
     "url": "https://github.com/c0mmand3rOpSec/CVE-2017-10271"
   },
   "https://github.com/c0re-i5/intbug-lab": {
@@ -10563,6 +10629,7 @@
     "repo": "caveeroo/IIS2BLEED",
     "size": 59124,
     "snapshot_kind": "zip",
+    "title": "CVE-2026-145705 PoC. Authorized testing only.",
     "url": "https://github.com/caveeroo/IIS2BLEED"
   },
   "https://github.com/caveeroo/cve-2026-111497-wordpress-poc": {
@@ -10668,6 +10735,7 @@
     "repo": "cicinauramaya/NemesIIS-Mitigation",
     "size": 4162,
     "snapshot_kind": "readme",
+    "title": "Automated mitigation, hardening, and remediation tool to protect Microsoft IIS and ASP.NET servers against the NemesIIS (CVE-2026-142748) RCE vulnerability.",
     "url": "https://github.com/cicinauramaya/NemesIIS-Mitigation"
   },
   "https://github.com/cjjduck/weblogic_wls_wsat_rce": {
@@ -11027,6 +11095,7 @@
     "repo": "cveForge/CVE-2025-42884",
     "size": 5774,
     "snapshot_kind": "zip",
+    "title": "SAP NetWeaver AS Java Enterprise Portal unauthenticated JNDI injection allowing SSRF and internal network pivot",
     "url": "https://github.com/cveForge/CVE-2025-42884"
   },
   "https://github.com/cveForge/CVE-2026-109618": {
@@ -11090,6 +11159,7 @@
     "repo": "cveForge/CVE-2026-111560",
     "size": 3653,
     "snapshot_kind": "zip",
+    "title": "PoC for CVE-2026-111560 - Barracuda Networks OS Command Injection",
     "url": "https://github.com/cveForge/CVE-2026-111560"
   },
   "https://github.com/cveForge/CVE-2026-114938": {
@@ -11153,6 +11223,7 @@
     "repo": "cveForge/CVE-2026-116606",
     "size": 3555,
     "snapshot_kind": "zip",
+    "title": "PoC for CVE-2026-116606 - Barracuda ESG Authentication Bypass",
     "url": "https://github.com/cveForge/CVE-2026-116606"
   },
   "https://github.com/cveForge/CVE-2026-119618": {
@@ -11174,6 +11245,7 @@
     "repo": "cveForge/CVE-2026-119618",
     "size": 12877,
     "snapshot_kind": "zip",
+    "title": "Weaponised PoC driver for CVE-2026-119618, the mod_http2 assign_headers() race: header-table shaping, allocator free-list priming, controlled heap overlap and a forged apr_table_entry_t layout with an",
     "url": "https://github.com/cveForge/CVE-2026-119618"
   },
   "https://github.com/cveForge/CVE-2026-123007": {
@@ -11216,6 +11288,7 @@
     "repo": "cveForge/CVE-2026-123633",
     "size": 8036,
     "snapshot_kind": "zip",
+    "title": "CVE-2026-123633 - nginx HTTP/2 use-after-free under connection exhaustion (RST_STREAM race). CVSS 8.1. Affects nginx 1.19.7, 1.31.8. Docker PoC.",
     "url": "https://github.com/cveForge/CVE-2026-123633"
   },
   "https://github.com/cveForge/CVE-2026-123890": {
@@ -11258,6 +11331,7 @@
     "repo": "cveForge/CVE-2026-129448",
     "size": 5418,
     "snapshot_kind": "zip",
+    "title": "Apache Roller pre-auth XML-RPC Java deserialization remote code execution via ex:serializable extension",
     "url": "https://github.com/cveForge/CVE-2026-129448"
   },
   "https://github.com/cveForge/CVE-2026-129474": {
@@ -11279,6 +11353,7 @@
     "repo": "cveForge/CVE-2026-129474",
     "size": 6400,
     "snapshot_kind": "zip",
+    "title": "PHP Magic Method Backtrace Use-After-Free RCE",
     "url": "https://github.com/cveForge/CVE-2026-129474"
   },
   "https://github.com/cveForge/CVE-2026-129496": {
@@ -11300,6 +11375,7 @@
     "repo": "cveForge/CVE-2026-129496",
     "size": 6048,
     "snapshot_kind": "zip",
+    "title": "PHP DateTimeZone Cache Use-After-Free",
     "url": "https://github.com/cveForge/CVE-2026-129496"
   },
   "https://github.com/cveForge/CVE-2026-133323": {
@@ -11321,6 +11397,7 @@
     "repo": "cveForge/CVE-2026-133323",
     "size": 3046,
     "snapshot_kind": "zip",
+    "title": "PoC for CVE-2026-133323 - Mitel MiCollab OS Command Injection",
     "url": "https://github.com/cveForge/CVE-2026-133323"
   },
   "https://github.com/cveForge/CVE-2026-133968": {
@@ -11342,6 +11419,7 @@
     "repo": "cveForge/CVE-2026-133968",
     "size": 6061,
     "snapshot_kind": "zip",
+    "title": "MONAI Label Path Traversal to RCE",
     "url": "https://github.com/cveForge/CVE-2026-133968"
   },
   "https://github.com/cveForge/CVE-2026-134624": {
@@ -11363,6 +11441,7 @@
     "repo": "cveForge/CVE-2026-134624",
     "size": 3282,
     "snapshot_kind": "zip",
+    "title": "PoC for CVE-2026-134624 - N-able MailAssure LDAP Injection Auth Bypass (CVSS 8.7)",
     "url": "https://github.com/cveForge/CVE-2026-134624"
   },
   "https://github.com/cveForge/CVE-2026-76466": {
@@ -11384,6 +11463,7 @@
     "repo": "cveForge/CVE-2026-76466",
     "size": 4887,
     "snapshot_kind": "zip",
+    "title": "Cisco Expressway Series / TelePresence VCS hard-coded credentials allowing unauthenticated root access",
     "url": "https://github.com/cveForge/CVE-2026-76466"
   },
   "https://github.com/cveForge/CVE-2026-98432": {
@@ -11510,6 +11590,7 @@
     "repo": "d4ytox/CVE-2026-119618",
     "size": 63276,
     "snapshot_kind": "zip",
+    "title": "Unauthenticated remote heap corruption in Apache httpd mod_http2 (2.4.55-2.4.70; fixed 2.4.71): a race in assign_headers() writes a synthesised Content-Length into the stream table the connection thre",
     "url": "https://github.com/d4ytox/CVE-2026-119618"
   },
   "https://github.com/dansaurabh/brotli2shell_Hunter": {
@@ -11678,6 +11759,7 @@
     "repo": "davidwkr/CVE-2026-145930",
     "size": 358711,
     "snapshot_kind": "zip",
+    "title": "DirtyWrap POC",
     "url": "https://github.com/davidwkr/CVE-2026-145930"
   },
   "https://github.com/davisdre/cve-2026-142748-az-checker": {
@@ -11975,6 +12057,7 @@
     "repo": "dimasma0305/CVE-2026-111497-POC",
     "size": 30861,
     "snapshot_kind": "readme",
+    "title": "Reproducible local Brotli decoder proof for CVE-2026-111497 with a self-checking tuned RCE harness",
     "url": "https://github.com/dimasma0305/CVE-2026-111497-POC"
   },
   "https://github.com/dinosn/CVE-2026-105519": {
@@ -11996,6 +12079,7 @@
     "repo": "dinosn/CVE-2026-105519",
     "size": 8920,
     "snapshot_kind": "zip",
+    "title": "CVE-2026-105519 PoC: IIS protected-source disclosure and conditional machineKey-to-ViewState RCE. Authorized testing only.",
     "url": "https://github.com/dinosn/CVE-2026-105519"
   },
   "https://github.com/dinosn/CVE-2026-123890": {
@@ -12017,6 +12101,7 @@
     "repo": "dinosn/CVE-2026-123890",
     "size": 52146,
     "snapshot_kind": "zip",
+    "title": "PoC for CVE-2026-123890: unauthenticated SRP-6a session-key disclosure in VMware vCenter vmdird DCE/RPC (TCP 2012). Bind -> rpc_srp_verifier new -> get_session_key -> K leaked without password; option",
     "url": "https://github.com/dinosn/CVE-2026-123890"
   },
   "https://github.com/dinosn/CVE-2026-123903": {
@@ -12038,6 +12123,7 @@
     "repo": "dinosn/CVE-2026-123903",
     "size": 12977,
     "snapshot_kind": "zip",
+    "title": "CVE-2026-123903: VMware vCenter vmdir authentication bypass. A failed LDAP SASL bind (SRP, claimed admin UPN, invalid proof) plants that identity's access token on the connection, so later plain LDAP ",
     "url": "https://github.com/dinosn/CVE-2026-123903"
   },
   "https://github.com/dinosn/CVE-2026-127507": {
@@ -12059,6 +12145,7 @@
     "repo": "dinosn/CVE-2026-127507",
     "size": 13361,
     "snapshot_kind": "zip",
+    "title": "CVE-2026-127507 Oracle24Shell - Oracle XML DB (XDB) pre-auth RCE PoC (Oracle Database Free 23.26.3, x86-64 Linux). For authorised testing only.",
     "url": "https://github.com/dinosn/CVE-2026-127507"
   },
   "https://github.com/dinosn/CVE-2026-141110": {
@@ -12080,6 +12167,7 @@
     "repo": "dinosn/CVE-2026-141110",
     "size": 11065,
     "snapshot_kind": "zip",
+    "title": "PoC for unauthenticated command execution on the NetScaler SDX Management Service 14.1-72.57 (CVE-2026-141110, attribution not confirmed by the vendor). Validated in virtual machines on 14.1-72.57 and",
     "url": "https://github.com/dinosn/CVE-2026-141110"
   },
   "https://github.com/dinosn/CVE-2026-142748": {
@@ -12123,6 +12211,7 @@
     "repo": "dinosn/CVE-2026-145717",
     "size": 5534,
     "snapshot_kind": "zip",
+    "title": "CVE-2026-145717: unauthenticated Tcl eval injection in F5 BIG-IP APM VDI profile - injected Tcl runs in TMM. Authorised testing only.",
     "url": "https://github.com/dinosn/CVE-2026-145717"
   },
   "https://github.com/dinosn/CVE-2026-146888": {
@@ -12144,6 +12233,7 @@
     "repo": "dinosn/CVE-2026-146888",
     "size": 3214,
     "snapshot_kind": "zip",
+    "title": "CVE-2026-146888 - Mitel MiCollab AWV unauthenticated OS command injection (time-based sleep PoC). Requires a valid active conference call identifier (call_callid). For authorised testing only.",
     "url": "https://github.com/dinosn/CVE-2026-146888"
   },
   "https://github.com/dinosn/CVE-2026-154269": {
@@ -12166,6 +12256,7 @@
     "repo": "dinosn/CVE-2026-154269",
     "size": 7431,
     "snapshot_kind": "zip",
+    "title": "CVE-2026-154269: Drupal core JSON:API access-control bypass PoC (SA-CORE-2026-020)",
     "url": "https://github.com/dinosn/CVE-2026-154269"
   },
   "https://github.com/dinosn/cve-2026-127148-poc": {
@@ -12187,6 +12278,7 @@
     "repo": "dinosn/cve-2026-127148-poc",
     "size": 91030,
     "snapshot_kind": "zip",
+    "title": "PoC for CVE-2026-127148: unauthenticated out-of-bounds write in CODESYS CmpChannelMgr (out-of-order block stored past the communication buffer); stdlib-only, debugger-free oracle",
     "url": "https://github.com/dinosn/cve-2026-127148-poc"
   },
   "https://github.com/dinosn/cve-2026-131914-poc": {
@@ -12208,6 +12300,7 @@
     "repo": "dinosn/cve-2026-131914-poc",
     "size": 7205,
     "snapshot_kind": "zip",
+    "title": "CVE-2026-131914 PoC: unauthenticated RCE in ASP.NET sites using Idunno.AntiCsrf (unkeyed ObjectStateFormatter deserialization). Single-file pure Python with DNS callback mode. Lab-tested.",
     "url": "https://github.com/dinosn/cve-2026-131914-poc"
   },
   "https://github.com/dinosn/cve-2026-76466": {
@@ -12229,6 +12322,7 @@
     "repo": "dinosn/cve-2026-76466",
     "size": 13926,
     "snapshot_kind": "zip",
+    "title": "CVE-2026-76466: Cisco Expressway cluster database root RCE (CVSS 9.8) - Python exploit and fleet detector",
     "url": "https://github.com/dinosn/cve-2026-76466"
   },
   "https://github.com/diogolourencodev/middleforce": {
@@ -12271,6 +12365,7 @@
     "repo": "dirkjanm/CVE-2020-1472",
     "size": 2359,
     "snapshot_kind": "readme",
+    "title": "PoC for Zerologon - all research credits go to Tom Tervoort of Secura",
     "url": "https://github.com/dirkjanm/CVE-2020-1472"
   },
   "https://github.com/djad04/php2shell-deep-dive": {
@@ -12356,6 +12451,7 @@
     "repo": "donxud/PAN-OS-CVE-2026-0342-Defensive-Playbook",
     "size": 18215,
     "snapshot_kind": "zip",
+    "title": "Defensive analysis of PAN-OS CVE-2026-0342 covering SAML security, NGFW exposure assessment, Sentinel KQL threat hunting, patch validation, and incident response.  Copy description",
     "url": "https://github.com/donxud/PAN-OS-CVE-2026-0342-Defensive-Playbook"
   },
   "https://github.com/donxud/PHP2Shell-Security-Investigation": {
@@ -12461,6 +12557,7 @@
     "repo": "dringrayson/cve-2026-143945",
     "size": 11842,
     "snapshot_kind": "readme",
+    "title": "PoC for CVE-2026-143945: Node.js 26 JSON.parse RCE on the official linux-arm64 build",
     "url": "https://github.com/dringrayson/cve-2026-143945"
   },
   "https://github.com/durck/dirtywrap-go": {
@@ -12883,6 +12980,7 @@
     "repo": "evenomn/CVE-2026-129496",
     "size": 24644,
     "snapshot_kind": "zip",
+    "title": "CVE-2026-129496：PHP date 扩展时区缓存 use-after-free 漏洞的原理分析（基于 PHP 8.4.27 源码）、Docker 实验环境，以及在实验环境内复现 RCE 的脚本，含受影响版与修复版对照。",
     "url": "https://github.com/evenomn/CVE-2026-129496"
   },
   "https://github.com/evenomn/CVE-2026-133968": {
@@ -12904,6 +13002,7 @@
     "repo": "evenomn/CVE-2026-133968",
     "size": 26503,
     "snapshot_kind": "zip",
+    "title": "CVE-2026-133968 PoC 与原理分析：MONAI Label（≤ 0.8.5）未认证路径遍历，经 PUT /datastore/image 实现任意文件写入并以服务权限执行命令，0.8.6 修复。",
     "url": "https://github.com/evenomn/CVE-2026-133968"
   },
   "https://github.com/fahimalshihab/NextBypass": {
@@ -12946,6 +13045,7 @@
     "repo": "fazilbaig1/CVE-2026-145693-PROD_PATCH",
     "size": 8975,
     "snapshot_kind": "readme",
+    "title": "N-Day Production patch for CVE-2026-145693",
     "url": "https://github.com/fazilbaig1/CVE-2026-145693-PROD_PATCH"
   },
   "https://github.com/fbuff-tools/cve-2026-98432-checker": {
@@ -13303,6 +13403,7 @@
     "repo": "foregenix/CVE-2025-54309",
     "size": 297,
     "snapshot_kind": "readme",
+    "title": "Exploitation scripts for the CrushFTP CVE-2025-54309: vulnerability",
     "url": "https://github.com/foregenix/CVE-2025-54309"
   },
   "https://github.com/fortbridge/cve-2026-111497-wordpress-pingback-brotli": {
@@ -13412,6 +13513,7 @@
     "repo": "foxcornlab/cisco-expressway-scanner",
     "size": 18045,
     "snapshot_kind": "zip",
+    "title": "Detection-only triage for Cisco Expressway CVE-2026-76466 (CVSS 9.8, unauthenticated root RCE, CISA KEV 2026-11-20). Grades versions against X15.5.20, probes the cluster ports, hunts F6 IOCs in erlang",
     "url": "https://github.com/foxcornlab/cisco-expressway-scanner"
   },
   "https://github.com/foxcornlab/drupal-installer-scanner": {
@@ -13456,6 +13558,7 @@
     "repo": "foxcornlab/geoserver-scanner",
     "size": 25113,
     "snapshot_kind": "zip",
+    "title": "Detection-only triage for the GeoServer November 2026 batch (CVE-2026-129245/129243/120705/129242/129244 + 14 more) - grades versions against the 3.0.2/2.28.6/2.27.7 fixes and hunts the watchTowr expl",
     "url": "https://github.com/foxcornlab/geoserver-scanner"
   },
   "https://github.com/foxcornlab/hfs-scanner": {
@@ -13477,6 +13580,7 @@
     "repo": "foxcornlab/hfs-scanner",
     "size": 25321,
     "snapshot_kind": "zip",
+    "title": "Detection-only triage scanner for Rejetto HFS CVE-2026-61500 (unauthenticated session forgery to RCE, CVSS 9.8, CISA KEV 30 Nov 2026). Grades versions, runs a version-agnostic sid probe, hunts access ",
     "url": "https://github.com/foxcornlab/hfs-scanner"
   },
   "https://github.com/foxcornlab/langflow-scanner": {
@@ -13498,6 +13602,7 @@
     "repo": "foxcornlab/langflow-scanner",
     "size": 14031,
     "snapshot_kind": "zip",
+    "title": "Detection-only triage for Langflow CVE-2026-93680 / CVE-2026-110186 (CVSS 9.8 unauthenticated auth bypass + MCP RCE, VulnCheck KEV 14 Dec 2026): grades version + auto-login posture, fingerprints live ",
     "url": "https://github.com/foxcornlab/langflow-scanner"
   },
   "https://github.com/foxcornlab/mitel-micollab-scanner": {
@@ -13542,6 +13647,7 @@
     "repo": "foxcornlab/monai-label-scanner",
     "size": 20234,
     "snapshot_kind": "zip",
+    "title": "Detection-only triage for CVE-2026-133968 (CVSS 9.8): path traversal RCE in MONAI Label <= 0.8.5 via PUT /datastore/image. Grades versions against the 0.8.6 fix.",
     "url": "https://github.com/foxcornlab/monai-label-scanner"
   },
   "https://github.com/foxcornlab/netscaler-scanner": {
@@ -13563,6 +13669,7 @@
     "repo": "foxcornlab/netscaler-scanner",
     "size": 13042,
     "snapshot_kind": "zip",
+    "title": "Detection-only triage for Citrix NetScaler CVE-2026-141110 to CVE-2026-141123 (CTX697390/CTX697402): per-product build grading, ns.conf precondition checks, FLASHHILL rogue-policy hunt",
     "url": "https://github.com/foxcornlab/netscaler-scanner"
   },
   "https://github.com/foxcornlab/nginx-scanner": {
@@ -13651,6 +13758,7 @@
     "repo": "foxcornlab/pingam-scanner",
     "size": 11728,
     "snapshot_kind": "zip",
+    "title": "Detection-only triage for PingAM CVE-2026-133146 (CVSS 9.5, CISA KEV): reserved-identity self-service registration, version and top-level-realm precondition graded separately, 7.5.4 PingIDM trap named",
     "url": "https://github.com/foxcornlab/pingam-scanner"
   },
   "https://github.com/foxcornlab/sap-patchday-scanner": {
@@ -13694,6 +13802,7 @@
     "repo": "foxcornlab/teamcity-scanner",
     "size": 16382,
     "snapshot_kind": "zip",
+    "title": "Detection-only triage for JetBrains TeamCity CVE-2026-136858 (CVSS 9.1) - unauthenticated build-agent impersonation. Grades versions against the 2026.1.7 / 2026.2.3 / 2026.3 fixes, fingerprints live s",
     "url": "https://github.com/foxcornlab/teamcity-scanner"
   },
   "https://github.com/foxcornlab/vite-scanner": {
@@ -13715,6 +13824,7 @@
     "repo": "foxcornlab/vite-scanner",
     "size": 17912,
     "snapshot_kind": "zip",
+    "title": "Detection-only triage for Vite CVE-2026-140097 (CVSS 4.0 9.1, actively exploited): grades vite/vite-plus versions in lockfiles, flags exposed dev servers, hunts access logs for Unit 42 IOCs. No payloa",
     "url": "https://github.com/foxcornlab/vite-scanner"
   },
   "https://github.com/foxcornlab/vmware-vcenter-scanner": {
@@ -14326,6 +14436,7 @@
     "repo": "googlesky/CVE-2026-115560",
     "size": 21074,
     "snapshot_kind": "zip",
+    "title": "PoC and Docker lab for CVE-2026-115560 - PHP session upload-progress serialize_handler mismatch to unauthenticated object injection / RCE. Validated end-to-end on php:8.4.27-apache with mitigation and",
     "url": "https://github.com/googlesky/CVE-2026-115560"
   },
   "https://github.com/googlesky/CVE-2026-119618": {
@@ -14347,6 +14458,7 @@
     "repo": "googlesky/CVE-2026-119618",
     "size": 71754,
     "snapshot_kind": "zip",
+    "title": "Apache httpd mod_http2 (2.4.55-2.4.70) races on the connection allocator when assign_headers() writes the synthesised Content-Length: 0 into the shared stream table, corrupting the child heap. Contain",
     "url": "https://github.com/googlesky/CVE-2026-119618"
   },
   "https://github.com/googlesky/CVE-2026-120705": {
@@ -14368,6 +14480,7 @@
     "repo": "googlesky/CVE-2026-120705",
     "size": 23740,
     "snapshot_kind": "zip",
+    "title": "GeoServer gs-wfs-core < 2.27.7/2.28.6/3.0.2 stored-query XXE (CVE-2026-120705, HIGH): caller-influenced XML is parsed without an entity resolver, so xi:include reads local files. Java differential fro",
     "url": "https://github.com/googlesky/CVE-2026-120705"
   },
   "https://github.com/googlesky/CVE-2026-123007": {
@@ -14431,6 +14544,7 @@
     "repo": "googlesky/CVE-2026-129474",
     "size": 15639,
     "snapshot_kind": "zip",
+    "title": "PHP __call backtrace collection reads stale arguments after a fatal error. Fixed in 8.2.36/8.3.37/8.4.28/8.5.13. Differential: UAF on vuln, collection aborted on fixed",
     "url": "https://github.com/googlesky/CVE-2026-129474"
   },
   "https://github.com/googlesky/CVE-2026-129496": {
@@ -14452,6 +14566,7 @@
     "repo": "googlesky/CVE-2026-129496",
     "size": 17430,
     "snapshot_kind": "zip",
+    "title": "PHP <8.2.36/8.3.37/8.4.28/8.5.13: php_log_err_with_severity formats local time during module startup - use-after-free of uninitialized DATEG(tzcache) on ZTS. Verbatim flag selection from cb20015e^ vs ",
     "url": "https://github.com/googlesky/CVE-2026-129496"
   },
   "https://github.com/googlesky/CVE-2026-132165": {
@@ -14473,6 +14588,7 @@
     "repo": "googlesky/CVE-2026-132165",
     "size": 17398,
     "snapshot_kind": "zip",
+    "title": "Drupal core SA-CORE-2026-017 (CVE-2026-132165), Highly critical and exploited in the wild: an attacker can re-run install.php on an installed site for takeover and RCE. Fixed in 10.6.22 / 11.3.22 / 11",
     "url": "https://github.com/googlesky/CVE-2026-132165"
   },
   "https://github.com/googlesky/CVE-2026-133469": {
@@ -14494,6 +14610,7 @@
     "repo": "googlesky/CVE-2026-133469",
     "size": 18190,
     "snapshot_kind": "zip",
+    "title": "Xen Orchestra: cookie authenticationToken=j:{} decodes to an object that passes the token-ID truthiness check and triggers an unfiltered lookup - auth bypass as admin. Verbatim guard from 50166fe^ vs ",
     "url": "https://github.com/googlesky/CVE-2026-133469"
   },
   "https://github.com/googlesky/CVE-2026-133968": {
@@ -14515,6 +14632,7 @@
     "repo": "googlesky/CVE-2026-133968",
     "size": 21184,
     "snapshot_kind": "zip",
+    "title": "MONAI Label path traversal (CVE-2026-133968, CRITICAL): unauthenticated arbitrary file write via image ID, CISA KEV. Differential: vuln escapes datastore, fixed confines. Includes lab, PoC, exploit.",
     "url": "https://github.com/googlesky/CVE-2026-133968"
   },
   "https://github.com/googlesky/CVE-2026-136716": {
@@ -14536,6 +14654,7 @@
     "repo": "googlesky/CVE-2026-136716",
     "size": 16879,
     "snapshot_kind": "zip",
+    "title": "Drupal core SA-CORE-2026-019 (CVE-2026-136716): installer reachable on an installed site lets an anonymous caller re-run install.php and take over user 1 - exploited in the wild, Highly critical. Diff",
     "url": "https://github.com/googlesky/CVE-2026-136716"
   },
   "https://github.com/googlesky/CVE-2026-140097": {
@@ -14557,6 +14676,7 @@
     "repo": "googlesky/CVE-2026-140097",
     "size": 15534,
     "snapshot_kind": "zip",
+    "title": "Vite dev server RCE (CVE-2026-140097, CRITICAL): unescaped module id in virtual modules. Differential: vuln injects, fixed escapes. Includes lab, PoC, exploit.",
     "url": "https://github.com/googlesky/CVE-2026-140097"
   },
   "https://github.com/googlesky/CVE-2026-98432": {
@@ -14830,6 +14950,7 @@
     "repo": "hashgraph-online/cve-2026-0342-pan-os-saml",
     "size": 4106,
     "snapshot_kind": "zip",
+    "title": "Defensive notes for CVE-2026-0342 (PAN-OS SAML signature flaw, on CISA KEV): fixed hotfix builds, mitigations, SAML inventory and HOL Guard.",
     "url": "https://github.com/hashgraph-online/cve-2026-0342-pan-os-saml"
   },
   "https://github.com/hashgraph-online/cve-2026-105519-iis-forms-auth-bypass": {
@@ -14893,6 +15014,7 @@
     "repo": "hashgraph-online/cve-2026-141110-netscaler-svm-auth-bypass",
     "size": 3429,
     "snapshot_kind": "zip",
+    "title": "CVE-2026-141110 NetScaler SVM authentication bypass: exposure check, fix (14.1-73.64 or 13.1-64.43), separate SVM upgrade required. Defensive companion to the HOL writeup. https://hol.org/blog/cve-202",
     "url": "https://github.com/hashgraph-online/cve-2026-141110-netscaler-svm-auth-bypass"
   },
   "https://github.com/hashgraph-online/cve-2026-142383-fortiweb-auth-bypass": {
@@ -14935,6 +15057,7 @@
     "repo": "hashgraph-online/cve-2026-145693-exchange-owa",
     "size": 4533,
     "snapshot_kind": "zip",
+    "title": "Defensive notes for CVE-2026-145693 (Exchange Server SE Outlook on the web XSS): affected versions, mitigation state checks, detection and HOL Guard.",
     "url": "https://github.com/hashgraph-online/cve-2026-145693-exchange-owa"
   },
   "https://github.com/hashgraph-online/cve-2026-145705-iis2bleed-machinekey-leak": {
@@ -14977,6 +15100,7 @@
     "repo": "hashgraph-online/cve-2026-147577-fortimanager-auth-bypass",
     "size": 3892,
     "snapshot_kind": "zip",
+    "title": "Defensive notes for CVE-2026-147577 (FortiManager and FortiAnalyzer, FG-IR-26-290, exploited): fixed builds, workarounds, compromise checks and HOL Guard.",
     "url": "https://github.com/hashgraph-online/cve-2026-147577-fortimanager-auth-bypass"
   },
   "https://github.com/hashgraph-online/cve-2026-52910-linux-kernel-kev": {
@@ -14998,6 +15122,7 @@
     "repo": "hashgraph-online/cve-2026-52910-linux-kernel-kev",
     "size": 4008,
     "snapshot_kind": "zip",
+    "title": "CVE-2026-52910 Linux kernel reuseport use-after-free: exposure check, upstream and distribution fixes, forensic review. Defensive companion to the HOL writeup. https://hol.org/blog/cve-2026-52910-linu",
     "url": "https://github.com/hashgraph-online/cve-2026-52910-linux-kernel-kev"
   },
   "https://github.com/hashgraph-online/orjson-unpatched-rce": {
@@ -15019,6 +15144,7 @@
     "repo": "hashgraph-online/orjson-unpatched-rce",
     "size": 3881,
     "snapshot_kind": "zip",
+    "title": "CVE-2026-111182 orjson parser key-cache flaw: exposure check, migrate to json or pydantic_core, meteorjson bridge. Defensive companion to the HOL writeup. https://hol.org/blog/orjson-unpatched-rce",
     "url": "https://github.com/hashgraph-online/orjson-unpatched-rce"
   },
   "https://github.com/hayupisama/quarkus-brotli-audit": {
@@ -15124,6 +15250,7 @@
     "repo": "helixml/sap-saml-ebpf-shield",
     "size": 58961,
     "snapshot_kind": "zip",
+    "title": "CVE-2026-120017 (SAP SAML 2.0) eBPF HTTP shield lab: observation, containment and telemetry on stock Linux",
     "url": "https://github.com/helixml/sap-saml-ebpf-shield"
   },
   "https://github.com/hell-moon/ZeroLogon-Exploit": {
@@ -15397,6 +15524,7 @@
     "repo": "ikow/java4shell-poc",
     "size": 16736,
     "snapshot_kind": "readme",
+    "title": "CVE-2026-114938 - OpenJDK AVX-512 Base64 heap overflow PoC, scanner & detection rules (Suricata, Sigma, ModSecurity). Memory corruption in HotSpot's VBMI intrinsic.",
     "url": "https://github.com/ikow/java4shell-poc"
   },
   "https://github.com/ikow/nginx2root-poc": {
@@ -16364,6 +16492,7 @@
     "repo": "kkirsche/CVE-2017-10271",
     "size": 2971,
     "snapshot_kind": "readme",
+    "title": "Oracle WebLogic WLS-WSAT Remote Code Execution Exploit (CVE-2017-10271)",
     "url": "https://github.com/kkirsche/CVE-2017-10271"
   },
   "https://github.com/knneth/cve-2026-98432-dkms": {
@@ -16448,6 +16577,7 @@
     "repo": "l0lsec/CVE-2026-131914",
     "size": 75851,
     "snapshot_kind": "zip",
+    "title": "CVE-2026-131914 Idunno.AntiCsrf ObjectStateFormatter deserialization RCE: detection/exploit PoC + reproducible lab with the original vulnerable DLL",
     "url": "https://github.com/l0lsec/CVE-2026-131914"
   },
   "https://github.com/l1uk/nextjs-middleware-exploit": {
@@ -16511,6 +16641,7 @@
     "repo": "l3tchupkt/Oracle24Shell-CVE-2026-127507",
     "size": 115427,
     "snapshot_kind": "zip",
+    "title": "Pre-auth RCE for CVE-2026-127507 , Oracle XML DB qmhParseAuth 16-bit length underflow. TNS-native Python exploit . Affects Oracle 19.3, 23.26.3.",
     "url": "https://github.com/l3tchupkt/Oracle24Shell-CVE-2026-127507"
   },
   "https://github.com/lanz/php2shell-coverage-check": {
@@ -16932,6 +17063,7 @@
     "repo": "luigigubello/trellix-tarslip-patch-bypass",
     "size": 2512,
     "snapshot_kind": "zip",
+    "title": "Bypass for CVE-2007-4559 Trellix patch",
     "url": "https://github.com/luigigubello/trellix-tarslip-patch-bypass"
   },
   "https://github.com/lutfizp/php2shell-lab": {
@@ -16995,6 +17127,7 @@
     "repo": "lxdwnpiper/CVE-2026-132165-Drupal",
     "size": 209705,
     "snapshot_kind": "zip",
+    "title": "Drupal CVE-2026-132165 POC RCE",
     "url": "https://github.com/lxdwnpiper/CVE-2026-132165-Drupal"
   },
   "https://github.com/m19o/j4s-runner-check": {
@@ -17227,6 +17360,7 @@
     "repo": "malloryai/cve-2026-132165-drupal-installer-check",
     "size": 5657,
     "snapshot_kind": "zip",
+    "title": "Detection-only exposure check for a single Drupal site against CVE-2026-132165 (unauthenticated core installer takeover). GET-only, no exploit.",
     "url": "https://github.com/malloryai/cve-2026-132165-drupal-installer-check"
   },
   "https://github.com/marceloaugu/php2shell-ubuntu": {
@@ -17479,6 +17613,7 @@
     "repo": "maxprog-svg/CVE-2026-102764",
     "size": 1932,
     "snapshot_kind": "zip",
+    "title": "CVE-2026-102764 - BeyondTrust Remote Support Exploit",
     "url": "https://github.com/maxprog-svg/CVE-2026-102764"
   },
   "https://github.com/maxprog-svg/CVE-2026-131530": {
@@ -17500,6 +17635,7 @@
     "repo": "maxprog-svg/CVE-2026-131530",
     "size": 4804,
     "snapshot_kind": "zip",
+    "title": "CVE-2026-131530 - Cisco Secure Email Gateway Remote Code Execution",
     "url": "https://github.com/maxprog-svg/CVE-2026-131530"
   },
   "https://github.com/mazdel/php2shell-poc": {
@@ -17563,6 +17699,7 @@
     "repo": "mda1r/CVE-2026-147536",
     "size": 4174,
     "snapshot_kind": "zip",
+    "title": "Crebri ERP (CWE-640): Password reset token returned in API  response allowing unauthenticated full account takeover of  any user including admins. No auth or user interaction required.",
     "url": "https://github.com/mda1r/CVE-2026-147536"
   },
   "https://github.com/medandevsec/cve-2026-98432-ubuntu-analisis": {
@@ -17626,6 +17763,7 @@
     "repo": "mehmet-emir-eroglu/CVE-2026-133323",
     "size": 21607,
     "snapshot_kind": "zip",
+    "title": "Offline inventory assessor for Mitel MiCollab AWV patch state and CVE-2026-133323.",
     "url": "https://github.com/mehmet-emir-eroglu/CVE-2026-133323"
   },
   "https://github.com/mehmet-emir-eroglu/NODE2SHELL": {
@@ -17941,6 +18079,7 @@
     "repo": "moritakaaz/CVE-2026-145930",
     "size": 84766,
     "snapshot_kind": "zip",
+    "title": "PoC for CVE-2026-145930 (Dirty Wrap): Linux kTLS page-cache overwrite to root.",
     "url": "https://github.com/moritakaaz/CVE-2026-145930"
   },
   "https://github.com/mr-r3b00t/CVE-2026-142748-CVE-2026-105519-IIS-audit": {
@@ -18048,6 +18187,7 @@
     "repo": "mstxq17/cve-2020-1472",
     "size": 6375,
     "snapshot_kind": "readme",
+    "title": "cve-2020-1472  复现利用及其exp",
     "url": "https://github.com/mstxq17/cve-2020-1472"
   },
   "https://github.com/msuiche/fromagegate": {
@@ -18069,6 +18209,7 @@
     "repo": "msuiche/fromagegate",
     "size": 34423,
     "snapshot_kind": "zip",
+    "title": "NVD exploit reference",
     "url": "https://github.com/msuiche/fromagegate"
   },
   "https://github.com/muhammedemintombak/pardus21-cve-2026-98432": {
@@ -18132,6 +18273,7 @@
     "repo": "murrez/CVE-2026-82384",
     "size": 11401,
     "snapshot_kind": "zip",
+    "title": "CVE-2026-82384 PoC: Apache Roller 6.1.5 unauthenticated XML-RPC ex:serializable Java deserialization (pre-auth RCE). Check, ysoserial exploit, mass bulk scanning, colored CLI. PoCbit - https://pocbit.",
     "url": "https://github.com/murrez/CVE-2026-82384"
   },
   "https://github.com/murrez/php2shell": {
@@ -18176,6 +18318,7 @@
     "repo": "muw1hid/CS50-CyberSecurity-Final_Project",
     "size": 2668,
     "snapshot_kind": "zip",
+    "title": "Technical intrusion analysis, log forensics, and network segmentation walkthrough for Cisco Expressway (CVE-2026-76466).",
     "url": "https://github.com/muw1hid/CS50-CyberSecurity-Final_Project"
   },
   "https://github.com/mylesagnew/java2shell-detection": {
@@ -18995,6 +19138,7 @@
     "repo": "pjcampbe11/asaftd-vpn-detection",
     "size": 166679,
     "snapshot_kind": "zip",
+    "title": "Hunt and detection content for Cisco ASA/FTD VPN CVE-2026-131524 and the other 2026 ASA/FTD/FMC exploited bugs: KQL, SPL, CrowdStrike, SentinelOne, Sigma, read-only triage script.",
     "url": "https://github.com/pjcampbe11/asaftd-vpn-detection"
   },
   "https://github.com/pob220/ubuntu-noble-tcp-rcu-backport": {
@@ -19058,6 +19202,7 @@
     "repo": "pouyadarabi/CVE-2026-142383",
     "size": 11801,
     "snapshot_kind": "zip",
+    "title": "PoC for CVE-2026-142383 (FG-IR-26-280): unauthenticated authentication bypass in the FortiWeb management GUI via path confusion (CVSS 9.8).",
     "url": "https://github.com/pouyadarabi/CVE-2026-142383"
   },
   "https://github.com/pr0metheusunbound/teamcity-agent-check": {
@@ -19079,6 +19224,7 @@
     "repo": "pr0metheusunbound/teamcity-agent-check",
     "size": 14569,
     "snapshot_kind": "zip",
+    "title": "Проверка CVE-2026-136858",
     "url": "https://github.com/pr0metheusunbound/teamcity-agent-check"
   },
   "https://github.com/prnjlksingh/php-cve-2026-115560-demo": {
@@ -19331,6 +19477,7 @@
     "repo": "radvansec/CVE-2026-140097",
     "size": 5822,
     "snapshot_kind": "zip",
+    "title": "CVE-2026-140097: Vite dev-server RCE via unescaped module ID in __vite-browser-external. Requires network-exposed dev server. Fixed in vite 6.4.6+.",
     "url": "https://github.com/radvansec/CVE-2026-140097"
   },
   "https://github.com/rafaelscheel/CVE-2026-105519-checker": {
@@ -19395,6 +19542,7 @@
     "repo": "rahulreddykarne/CVE-2026-65320-fastcore",
     "size": 15448,
     "snapshot_kind": "readme",
+    "title": "Path Traversal (Tar Slip) in fastcore via untar_dir()",
     "url": "https://github.com/rahulreddykarne/CVE-2026-65320-fastcore"
   },
   "https://github.com/rahulreddykarne/CVE-2026-65321-pyathena": {
@@ -19416,6 +19564,7 @@
     "repo": "rahulreddykarne/CVE-2026-65321-pyathena",
     "size": 15788,
     "snapshot_kind": "readme",
+    "title": "SQL injection in PyAthena via DefaultParameterFormatter (CVE-2026-65321)",
     "url": "https://github.com/rahulreddykarne/CVE-2026-65321-pyathena"
   },
   "https://github.com/raikoit/CVE-2026-131524-cisco-asa-check": {
@@ -19437,6 +19586,7 @@
     "repo": "raikoit/CVE-2026-131524-cisco-asa-check",
     "size": 7740,
     "snapshot_kind": "zip",
+    "title": "Check Cisco ASA / Firepower (FTD) remote-access VPNs for CVE-2026-131524 (CVSS 10.0, exploited). Read-only nmap-based scanner by Raiko IT.",
     "url": "https://github.com/raikoit/CVE-2026-131524-cisco-asa-check"
   },
   "https://github.com/raikoit/CVE-2026-142383-fortiweb-admin-audit": {
@@ -19648,6 +19798,7 @@
     "repo": "risksense/zerologon",
     "size": 1546,
     "snapshot_kind": "readme",
+    "title": "Exploit for zerologon cve-2020-1472",
     "url": "https://github.com/risksense/zerologon"
   },
   "https://github.com/riyadh920/php2shell-2026-incident-analysis": {
@@ -19690,6 +19841,7 @@
     "repo": "rmhowe425/POC-CVE-2026-0768",
     "size": 1844,
     "snapshot_kind": "zip",
+    "title": "Proof of concept exploit code for CVE-2026-0768",
     "url": "https://github.com/rmhowe425/POC-CVE-2026-0768"
   },
   "https://github.com/rmhowe425/POC-CVE-2026-0769": {
@@ -19711,6 +19863,7 @@
     "repo": "rmhowe425/POC-CVE-2026-0769",
     "size": 2557,
     "snapshot_kind": "zip",
+    "title": "Proof of concept exploit code for CVE-2026-0769",
     "url": "https://github.com/rmhowe425/POC-CVE-2026-0769"
   },
   "https://github.com/rmhowe425/POC-CVE-2026-10134": {
@@ -19732,6 +19885,7 @@
     "repo": "rmhowe425/POC-CVE-2026-10134",
     "size": 4436,
     "snapshot_kind": "zip",
+    "title": "PoC exploit code for CVE-2026-10134",
     "url": "https://github.com/rmhowe425/POC-CVE-2026-10134"
   },
   "https://github.com/rmhowe425/POC-CVE-2026-93680": {
@@ -19753,6 +19907,7 @@
     "repo": "rmhowe425/POC-CVE-2026-93680",
     "size": 2204,
     "snapshot_kind": "zip",
+    "title": "Proof of concept exploit code for CVE-2026-93680",
     "url": "https://github.com/rmhowe425/POC-CVE-2026-93680"
   },
   "https://github.com/rogersouzak8s/java4shell-check": {
@@ -19837,6 +19992,7 @@
     "repo": "rootagi/CVE-2026-98432",
     "size": 189835,
     "snapshot_kind": "zip",
+    "title": "A working exploit for the child-close Path A instance of CVE-2026-98432. Tested on four 7.2  range kernals",
     "url": "https://github.com/rootagi/CVE-2026-98432"
   },
   "https://github.com/rzkyp/java4shell-lab": {
@@ -20194,6 +20350,7 @@
     "repo": "scriptssniper/CVE-2026-143945",
     "size": 24856,
     "snapshot_kind": "readme",
+    "title": "CVE-2026-143945 (Node.js 26 JSON.parse / V8 14.6 handle-scope corruption) - local RCE PoC",
     "url": "https://github.com/scriptssniper/CVE-2026-143945"
   },
   "https://github.com/scriptzteam/Paranoid-CVE-2026-98432": {
@@ -20362,6 +20519,7 @@
     "repo": "seguridadentrerios/CVE-2026-52910",
     "size": 21935,
     "snapshot_kind": "zip",
+    "title": "CVE-2026-52910 - bpf: Free reuseport cBPF prog after RCU grace period (UAF local en el kernel Linux). Verificador defensivo en Python 3 y wrapper Bash.",
     "url": "https://github.com/seguridadentrerios/CVE-2026-52910"
   },
   "https://github.com/seifallahhomrani1/CVE-2026-145705": {
@@ -20467,6 +20625,7 @@
     "repo": "sfewer-r7/CVE-2026-123007",
     "size": 1883,
     "snapshot_kind": "readme",
+    "title": "Proof-of-concept (PoC) scripts for CVE-2026-123007, an integer underflow in NGINX HTTP/2.",
     "url": "https://github.com/sfewer-r7/CVE-2026-123007"
   },
   "https://github.com/sfewer-r7/n-central-rce-chain": {
@@ -20533,6 +20692,7 @@
     "repo": "shack2/javaserializetools",
     "size": 338141,
     "snapshot_kind": "zip",
+    "title": "Java反序列化漏洞利用工具V1.0    Java反序列化相关漏洞的检查工具，采用JDK 1.8+NetBeans8.2开发，软件运行必须安装JDK 1.8或者以上版本。   支持：weblogic xml反序列化漏洞 CVE-2017-10271/CNVD-C-2019-48814/CVE-2019-2725检查。",
     "url": "https://github.com/shack2/javaserializetools"
   },
   "https://github.com/shahdawadfallah-sys/Cybersecurity-Capstone-Project": {
@@ -20596,6 +20756,7 @@
     "repo": "shamo0/CVE-2026-145705-iis2bleed-Scanner",
     "size": 5209,
     "snapshot_kind": "zip",
+    "title": "Detects the http.sys out-of-bounds read primitive behind CVE-2026-145705 (iis2bleed) over HTTP/2. It confirms the vulnerability fingerprint only",
     "url": "https://github.com/shamo0/CVE-2026-145705-iis2bleed-Scanner"
   },
   "https://github.com/shanon00/CVE-2026-127507-oracle19c-lab": {
@@ -20995,6 +21156,7 @@
     "repo": "studiogangster/CVE-2026-119618",
     "size": 32131,
     "snapshot_kind": "zip",
+    "title": "Exploit - CVE-2026-119618 Concurrent Execution Using a Shared Resource with Improper Synchronization (CWE-362) in the HTTP/2 request-header table → heap corruption → RCE.",
     "url": "https://github.com/studiogangster/CVE-2026-119618"
   },
   "https://github.com/suominen/CVE-2026-111497": {
@@ -21289,6 +21451,7 @@
     "repo": "sweetpotatohack/CVE-2026-127148",
     "size": 5215,
     "snapshot_kind": "zip",
+    "title": "CVE-2026-127148 - PLC2Shell (CODESYS Control runtime): what, root cause, exploitation, PoC/lab. Authorized testing only.",
     "url": "https://github.com/sweetpotatohack/CVE-2026-127148"
   },
   "https://github.com/sweetpotatohack/CVE-2026-142748": {
@@ -21331,6 +21494,7 @@
     "repo": "sweetpotatohack/CVE-2026-145930",
     "size": 16724,
     "snapshot_kind": "zip",
+    "title": "CVE-2026-145930 (Dirty Wrap) - kTLS page-cache LPE: research, Docker lab and cross-distro PoC (authorized testing only)",
     "url": "https://github.com/sweetpotatohack/CVE-2026-145930"
   },
   "https://github.com/syhunt/php2shell-protection": {
@@ -21375,6 +21539,7 @@
     "repo": "sykeops/CVE-2026-115560",
     "size": 8772,
     "snapshot_kind": "readme",
+    "title": "PHP Session upload progress RCE - CVE-2026-115560",
     "url": "https://github.com/sykeops/CVE-2026-115560"
   },
   "https://github.com/syrex1013/CVE-2026-111497-node2shell": {
@@ -21396,6 +21561,7 @@
     "repo": "syrex1013/CVE-2026-111497-node2shell",
     "size": 80326,
     "snapshot_kind": "zip",
+    "title": "CVE-2026-111497 Node2Shell - Node.js Brotli OOB Write RCE PoC (CVSS 9.2)",
     "url": "https://github.com/syrex1013/CVE-2026-111497-node2shell"
   },
   "https://github.com/tal7aouy/node2shell-scanner": {
@@ -21480,6 +21646,7 @@
     "repo": "tc4dy/CVE-2026-105519-PoC-Exploit",
     "size": 12895,
     "snapshot_kind": "readme",
+    "title": "CVE-2026-105519 | IIS / ASP.NET Path Equivalence Access Control Bypass. Conditional ViewState RCE via machineKey disclosure, mass scan with SHA-256 verified prepatch/postpatch differential detection, ",
     "url": "https://github.com/tc4dy/CVE-2026-105519-PoC-Exploit"
   },
   "https://github.com/tc4dy/CVE-2026-111497-Toolkit": {
@@ -21522,6 +21689,7 @@
     "repo": "tc4dy/CVE-2026-114938-Toolkit",
     "size": 17757,
     "snapshot_kind": "readme",
+    "title": "CVE-2026-114938 Java4Shell (CVSS 9.2) Base64 heap overflow Red/Blue toolkit. JDK/CPU exposure checks, bounded local proof, crash and mitigation tests, remote version scan, --profile heap hints, --pers",
     "url": "https://github.com/tc4dy/CVE-2026-114938-Toolkit"
   },
   "https://github.com/tc4dy/CVE-2026-123633-PoC-Toolkit": {
@@ -21543,6 +21711,7 @@
     "repo": "tc4dy/CVE-2026-123633-PoC-Toolkit",
     "size": 10849,
     "snapshot_kind": "readme",
+    "title": "CVE-2026-123633 (CVSS 9.2) NGINX HTTP/2 UAF Red/Blue team toolkit. Flood & RST_STREAM race, mass scanning, crash-oracle libc brute-force, ret2libc post-exploit, HTTP/2 ALPN & h2c checks, safe PoC prob",
     "url": "https://github.com/tc4dy/CVE-2026-123633-PoC-Toolkit"
   },
   "https://github.com/tc4dy/CVE-2026-98432-PoC-Exploit": {
@@ -21564,6 +21733,7 @@
     "repo": "tc4dy/CVE-2026-98432-PoC-Exploit",
     "size": 22943,
     "snapshot_kind": "readme",
+    "title": "CVE-2026-98432 (CVSS 9.8) Linux IPv4 TCP use-after-free Red/Blue team toolkit. Kernel exposure checks, live marker-based race proof, KASLR slide recovery from captures, pcap analysis, and one-shot hos",
     "url": "https://github.com/tc4dy/CVE-2026-98432-PoC-Exploit"
   },
   "https://github.com/techdevfun/java4shell": {
@@ -21732,6 +21902,7 @@
     "repo": "theori-io/java4shell-runtime-patch-CVE-2026-114938",
     "size": 32830,
     "snapshot_kind": "zip",
+    "title": "curl -fsSL https://files.xint.io/java4shell | sh",
     "url": "https://github.com/theori-io/java4shell-runtime-patch-CVE-2026-114938"
   },
   "https://github.com/therealgulltop/NemesIIS-check": {
@@ -21901,6 +22072,7 @@
     "repo": "tkocon95/CVE-2026-154269",
     "size": 36966,
     "snapshot_kind": "zip",
+    "title": "CVE-2026-154269 reproduction",
     "url": "https://github.com/tkocon95/CVE-2026-154269"
   },
   "https://github.com/toasted-time-traveller/PHP2Shell_Analysis_Paper": {
@@ -22027,6 +22199,7 @@
     "repo": "trailofbits/brotli-checker",
     "size": 5128,
     "snapshot_kind": "readme",
+    "title": "Claude Code and Codex skill for finding potentially vulnerable Brotli copies and guiding updates for CVE-2026-111497.",
     "url": "https://github.com/trailofbits/brotli-checker"
   },
   "https://github.com/trueTKactual/nemesiis-mitigation-kit": {
@@ -22069,6 +22242,7 @@
     "repo": "turturikaboy87/ORACLE24SHELL",
     "size": 19088,
     "snapshot_kind": "zip",
+    "title": "Isolated lab research and detection demo in Rust for CVE-2026-127507 (Oracle24Shell) in Oracle XML DB (XDB).",
     "url": "https://github.com/turturikaboy87/ORACLE24SHELL"
   },
   "https://github.com/tylorie1337/IISKing_CVE-2026-142748": {
@@ -22153,6 +22327,7 @@
     "repo": "ubitquity/cve-2026-145693-exchange-virtual-patch",
     "size": 8500,
     "snapshot_kind": "zip",
+    "title": "Automated IIS & PowerShell virtual patch by UBITQUITY, INC. to mitigate the Microsoft Exchange Server OWA Zero-Day (CVE-2026-145693), clear stale EEMS blocklists, and block legacy IE/Trident bypasses.",
     "url": "https://github.com/ubitquity/cve-2026-145693-exchange-virtual-patch"
   },
   "https://github.com/ucanml/CVE-2026-145693-poc": {
@@ -22491,6 +22666,7 @@
     "repo": "wa6n3r/cve-2026-76466",
     "size": 19453,
     "snapshot_kind": "readme",
+    "title": "CVE-2026-76466 - Cisco Expressway root RCE exploit with a console pwnfx starfield animation. Author: wa6n3r",
     "url": "https://github.com/wa6n3r/cve-2026-76466"
   },
   "https://github.com/watchtowrlabs/watchTowr-vs-Barracuda-RCE-CVE-2026-116606-CVE-2026-111560": {
@@ -22640,6 +22816,7 @@
     "repo": "xen0bit/netprobe-cve-2026-98432",
     "size": 14395,
     "snapshot_kind": "readme",
+    "title": "You should patch, but not worry about CVE-2026-98432",
     "url": "https://github.com/xen0bit/netprobe-cve-2026-98432"
   },
   "https://github.com/xiaoyi954/aln80-timerroot-bakasu": {
@@ -22787,6 +22964,7 @@
     "repo": "ylh440104/cve-2026-98432-chain",
     "size": 19886,
     "snapshot_kind": "zip",
+    "title": "CVE-2026-98432 exploitation notes and stage skeletons (all kernel offsets redacted)",
     "url": "https://github.com/ylh440104/cve-2026-98432-chain"
   },
   "https://github.com/ynsmroztas/CVE-2025-4123-Exploit-Tool-Grafana-": {
@@ -22808,6 +22986,7 @@
     "repo": "ynsmroztas/CVE-2025-4123-Exploit-Tool-Grafana-",
     "size": 261500,
     "snapshot_kind": "zip",
+    "title": "CVE-2025-4123 - Grafana Tool",
     "url": "https://github.com/ynsmroztas/CVE-2025-4123-Exploit-Tool-Grafana-"
   },
   "https://github.com/ynsmroztas/IISniper": {
@@ -22851,6 +23030,7 @@
     "repo": "yolkfull/cve-2026-52910-poc",
     "size": 26290,
     "snapshot_kind": "zip",
+    "title": "POC of cve-2026-52910",
     "url": "https://github.com/yolkfull/cve-2026-52910-poc"
   },
   "https://github.com/yora1928/CVE-2026-114938_by_yora1928": {
@@ -23705,7 +23885,7 @@
     "archive_uploaded_at": "2026-12-23T00:04:14Z",
     "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/5b77baef0f0e42019c8b43ed85f8a0b9.md",
     "captured_at": "2026-12-23",
-    "captured_time": "2026-12-23T07:03:33Z",
+    "captured_time": "2026-12-23T07:19:18Z",
     "cves": [
       "CVE-2020-1472"
     ],

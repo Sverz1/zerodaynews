@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-23T07:01:26.341437Z
-- Notizie: 1635 · selezionate: 1540 · scartate: 95
+- Snapshot: 2026-12-23T07:11:13.950982Z
+- Notizie: 1637 · selezionate: 1542 · scartate: 95
 - Notizie con PoC: 128 · link PoC archiviati: 4382
 - PoC locali: 1132
 
 ## Giorni
 
-- [2026-12-23](2026-12-23.md) — 12 notizie
+- [2026-12-23](2026-12-23.md) — 14 notizie
 - [2026-12-22](2026-12-22.md) — 165 notizie
 - [2026-12-21](2026-12-21.md) — 123 notizie
 - [2026-12-20](2026-12-20.md) — 18 notizie
@@ -72,18 +72,18 @@
 - **breach** — 310 notizie
 - **cloud** — 163 notizie
 - **crypto** — 92 notizie
-- **difesa** — 308 notizie
+- **difesa** — 309 notizie
 - **identita** — 122 notizie
 - **malware** — 572 notizie
 - **mobile** — 69 notizie
 - **network** — 155 notizie
 - **ot** — 46 notizie
-- **policy** — 123 notizie
+- **policy** — 124 notizie
 - **redteam** — 512 notizie
 - **ricerca** — 221 notizie
 - **supply** — 50 notizie
 - **threatintel** — 5 notizie
-- **vulnerabilita** — 711 notizie
+- **vulnerabilita** — 712 notizie
 - **webapp** — 239 notizie
 
 ## Fonti
@@ -130,7 +130,7 @@
 - **sansisc** — 8 notizie
 - **securelist** — 12 notizie
 - **securityaffairs** — 28 notizie
-- **securityweek_gnews** — 130 notizie
+- **securityweek_gnews** — 131 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 23 notizie
 - **sonatype** — 12 notizie
@@ -145,7 +145,7 @@
 - **unit42** — 17 notizie
 - **watchtowr** — 1 notizie
 - **welivesecurity** — 59 notizie
-- **wired** — 24 notizie
+- **wired** — 25 notizie
 - **wiz** — 55 notizie
 
 ## CVE
@@ -397,10 +397,12 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | helpnet | They had backups, but 54% got only part of their data back |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | microsoft_security | Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | helpnet | Someone pasted confidential data into a chatbot? Here’s what to ask first |
+| [2026-12-23](2026-12-23.md) | Selezionata | policy | wired | Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | Mail-Make versions before 0.24.0 for Perl (7 CVEs) |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | helpnet | GHOSTS: Free user simulation framework for cyber training and exercise |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | microsoft_security | Defending against a critical JSON.parse vulnerability in Node.js |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | CryptX versions before 0.092_001 for Perl (2 CVEs) |
+| [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | securityweek_gnews | Critical Trellix Vulnerabilities Linked to Zero-Day Attacks |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | CVE-2026-156463: Apache APISIX Ingress Controller: Secret disclosure via Ingress and Gateway API resources |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | CVE-2026-156462: Apache APISIX Ingress Controller: Unauthenticated access to admission webhook validation |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | CHI for Perl (5 CVEs) |
