@@ -1,12 +1,12 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-23T04:38:15Z
+Generated: 2026-12-23T04:43:18Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 246 | 244 | 2 | 0 | 1 | 2 | 32.7 | 11 |
 | BleepingComputer (bleeping_gnews) | aggregator | discovery | 146 | 137 | 9 | 0 | 0 | 0 | 29.8 | 20 |
-| SecurityWeek (securityweek_gnews) | aggregator | discovery | 130 | 121 | 9 | 0 | 0 | 0 | 28.6 | 16 |
+| SecurityWeek (securityweek_gnews) | aggregator | discovery | 130 | 121 | 9 | 0 | 0 | 0 | 28.5 | 16 |
 | CISA KEV (kev) | authority | core | 77 | 77 | 0 | 0 | 12 | 49 | 72.7 | 9 |
 | The Hacker News (thn) | specialist_press | supplemental | 67 | 66 | 1 | 0 | 6 | 10 | 44.0 | 18 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 59 | 56 | 3 | 0 | 1 | 1 | 33.6 | 4 |
@@ -23,7 +23,7 @@ Generated: 2026-12-23T04:38:15Z
 | Wired Security (wired) | independent_press | supplemental | 24 | 23 | 1 | 0 | 0 | 0 | 28.2 | 0 |
 | Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 21 | 21 | 0 | 0 | 0 | 0 | 30.7 | 2 |
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 23 | 21 | 2 | 0 | 0 | 0 | 33.2 | 2 |
-| Hackread (hackread) | independent_press | supplemental | 24 | 20 | 4 | 0 | 0 | 0 | 28.7 | 2 |
+| Hackread (hackread) | independent_press | supplemental | 24 | 20 | 4 | 0 | 0 | 0 | 28.6 | 2 |
 | The Record (record) | independent_press | supplemental | 19 | 19 | 0 | 0 | 0 | 1 | 38.0 | 5 |
 | Snyk (snyk) | commercial_research | supplemental | 23 | 19 | 4 | 0 | 0 | 1 | 27.8 | 1 |
 | Rapid7 (rapid7) | commercial_research | supplemental | 21 | 18 | 3 | 0 | 4 | 7 | 47.1 | 2 |
@@ -38,7 +38,7 @@ Generated: 2026-12-23T04:38:15Z
 | Exploit-DB (exploitdb) | reference_archive | supplemental | 13 | 13 | 0 | 0 | 0 | 0 | 30.6 | 1 |
 | Citizen Lab (citizenlab) | research | supplemental | 12 | 12 | 0 | 0 | 0 | 0 | 30.6 | 0 |
 | Cloudflare Blog (cloudflareblog) | official_vendor | core | 14 | 12 | 2 | 0 | 0 | 0 | 31.7 | 1 |
-| Securelist (securelist) | commercial_research | supplemental | 12 | 12 | 0 | 0 | 1 | 1 | 36.8 | 0 |
+| Securelist (securelist) | commercial_research | supplemental | 12 | 12 | 0 | 0 | 1 | 1 | 36.7 | 0 |
 | Sonatype (sonatype) | commercial_research | supplemental | 12 | 12 | 0 | 0 | 1 | 2 | 39.2 | 1 |
 | CERT-AGID (certagid) | authority | core | 11 | 11 | 0 | 0 | 0 | 0 | 34.3 | 0 |
 | KrebsOnSecurity (krebsonsecurity) | specialist_press | supplemental | 11 | 11 | 0 | 0 | 0 | 0 | 31.6 | 1 |
