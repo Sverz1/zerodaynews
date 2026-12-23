@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T17:53:44Z",
+  "generatedAt": "2026-12-23T18:04:02Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 30.3,
@@ -382,22 +382,22 @@
       "weight": 48
     },
     "hackread": {
-      "avg_score": 28.0,
-      "breaking": 0,
+      "avg_score": 30.4,
+      "breaking": 1,
       "commercial_interest": false,
-      "cve_items": 0,
+      "cve_items": 1,
       "discarded": 4,
-      "hot": 0,
-      "items": 24,
-      "kept": 20,
-      "kept_ratio": 0.833,
+      "hot": 1,
+      "items": 25,
+      "kept": 21,
+      "kept_ratio": 0.84,
       "kind": "independent_press",
       "name": "Hackread",
-      "poc_items": 0,
-      "primary_stories": 0,
+      "poc_items": 1,
+      "primary_stories": 1,
       "role": "reporting",
       "status": "supplemental",
-      "stories": 2,
+      "stories": 3,
       "weight": 82
     },
     "hackthebox": {
@@ -420,7 +420,7 @@
       "weight": 72
     },
     "helpnet": {
-      "avg_score": 31.8,
+      "avg_score": 31.7,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 2,
@@ -625,7 +625,7 @@
       "primary_stories": 0,
       "role": "official_vendor",
       "status": "core",
-      "stories": 0,
+      "stories": 1,
       "weight": 90
     },
     "nuclei": {
@@ -976,7 +976,7 @@
       "commercial_interest": true,
       "cve_items": 2,
       "discarded": 0,
-      "hot": 2,
+      "hot": 1,
       "items": 15,
       "kept": 15,
       "kept_ratio": 1.0,

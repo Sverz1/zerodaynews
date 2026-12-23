@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-23T17:50:52.715872Z
-- Notizie: 1713 · selezionate: 1605 · scartate: 108
-- Notizie con PoC: 129 · link PoC archiviati: 4537
+- Snapshot: 2026-12-23T18:01:24.800638Z
+- Notizie: 1714 · selezionate: 1606 · scartate: 108
+- Notizie con PoC: 130 · link PoC archiviati: 4542
 - PoC locali: 1137
 
 ## Giorni
 
-- [2026-12-23](2026-12-23.md) — 75 notizie
+- [2026-12-23](2026-12-23.md) — 76 notizie
 - [2026-12-22](2026-12-22.md) — 169 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
 - [2026-12-20](2026-12-20.md) — 18 notizie
@@ -79,12 +79,12 @@
 - **network** — 158 notizie
 - **ot** — 46 notizie
 - **policy** — 130 notizie
-- **redteam** — 526 notizie
+- **redteam** — 527 notizie
 - **ricerca** — 228 notizie
 - **supply** — 52 notizie
 - **threatintel** — 5 notizie
-- **vulnerabilita** — 738 notizie
-- **webapp** — 247 notizie
+- **vulnerabilita** — 739 notizie
+- **webapp** — 248 notizie
 
 ## Fonti
 
@@ -106,7 +106,7 @@
 - **fulldisclosure** — 27 notizie
 - **githubsecurity** — 4 notizie
 - **hackernews** — 34 notizie
-- **hackread** — 24 notizie
+- **hackread** — 25 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 55 notizie
 - **helpnet_mobile** — 5 notizie
@@ -284,7 +284,7 @@
 - **CVE-2026-142119** — 1 notizie
 - **CVE-2026-142383** — 3 notizie
 - **CVE-2026-142748** — 19 notizie
-- **CVE-2026-143945** — 1 notizie
+- **CVE-2026-143945** — 2 notizie
 - **CVE-2026-144285** — 1 notizie
 - **CVE-2026-144435** — 1 notizie
 - **CVE-2026-145459** — 5 notizie
@@ -420,6 +420,7 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | cyberscoop | Palo Alto Networks to buy offensive AI security startup Terra Security |
 | [2026-12-23](2026-12-23.md) | Selezionata | breach | tenable | Oh SnApigee! How a vulnerability chain left customer data exposed in Google Cloud’s API gateway |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | cybersecurity360 | OSS Scanner, le patch di Claude aiutano l’open source a correggere i bug |
+| [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | hackread | Node.js RCE Exploit Found Just Three Days After Flaw Disclosure |
 | [2026-12-23](2026-12-23.md) | Selezionata | mobile | thn | New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | cybersecurity360 | NIS2 e misure rafforzate: vediamo se siamo giunti al traguardo |
 | [2026-12-23](2026-12-23.md) | Selezionata | policy | wired | Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place |
