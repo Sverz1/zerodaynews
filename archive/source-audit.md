@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-23T03:23:44Z
+Generated: 2026-12-23T03:33:14Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -18,7 +18,7 @@ Generated: 2026-12-23T03:23:44Z
 | CISA (cisa) | authority | core | 30 | 30 | 0 | 1 | 6 | 7 | 64.1 | 4 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 27 | 27 | 0 | 0 | 0 | 0 | 31.5 | 2 |
 | Sysdig (sysdig) | commercial_research | supplemental | 29 | 27 | 2 | 0 | 0 | 4 | 33.4 | 4 |
-| Security Affairs (securityaffairs) | independent_press | supplemental | 28 | 26 | 2 | 2 | 7 | 6 | 45.5 | 9 |
+| Security Affairs (securityaffairs) | independent_press | supplemental | 28 | 26 | 2 | 2 | 7 | 6 | 45.4 | 9 |
 | Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 26 | 23 | 3 | 0 | 0 | 0 | 28.0 | 5 |
 | Wired Security (wired) | independent_press | supplemental | 24 | 23 | 1 | 0 | 0 | 0 | 28.2 | 0 |
 | Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 21 | 21 | 0 | 0 | 0 | 0 | 30.8 | 2 |
