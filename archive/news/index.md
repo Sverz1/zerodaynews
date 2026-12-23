@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-23T11:10:57.480950Z
-- Notizie: 1665 · selezionate: 1566 · scartate: 99
+- Snapshot: 2026-12-23T11:21:18.230136Z
+- Notizie: 1666 · selezionate: 1567 · scartate: 99
 - Notizie con PoC: 128 · link PoC archiviati: 4426
 - PoC locali: 1137
 
 ## Giorni
 
-- [2026-12-23](2026-12-23.md) — 40 notizie
+- [2026-12-23](2026-12-23.md) — 41 notizie
 - [2026-12-22](2026-12-22.md) — 166 notizie
 - [2026-12-21](2026-12-21.md) — 124 notizie
 - [2026-12-20](2026-12-20.md) — 18 notizie
@@ -66,11 +66,11 @@
 
 ## Categorie
 
-- **ai** — 397 notizie
+- **ai** — 398 notizie
 - **altro** — 41 notizie
 - **analisi** — 2 notizie
 - **breach** — 316 notizie
-- **cloud** — 165 notizie
+- **cloud** — 166 notizie
 - **crypto** — 94 notizie
 - **difesa** — 318 notizie
 - **identita** — 125 notizie
@@ -91,7 +91,7 @@
 - **agendadigitale** — 23 notizie
 - **amnesty** — 3 notizie
 - **bleeping_gnews** — 148 notizie
-- **bleeping_mobile** — 10 notizie
+- **bleeping_mobile** — 11 notizie
 - **certagid** — 11 notizie
 - **checkpoint** — 16 notizie
 - **cisa** — 30 notizie
@@ -411,6 +411,7 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | policy | wired | Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | bleeping_gnews | Man pleads guilty to laundering crypto stolen in $190 million heist |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | Mail-Make versions before 0.24.0 for Perl (7 CVEs) |
+| [2026-12-23](2026-12-23.md) | Selezionata | cloud | bleeping_mobile | Ivanti shuts down ITSM cloud services after AI-driven cyberattack |
 | [2026-12-23](2026-12-23.md) | Selezionata | cloud | bleeping_gnews | Ivanti shuts down ITSM cloud services after AI-driven cyberattack |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | infosecuritymag | Ivanti Takes ITSM Service Offline After ARTEX Attack |
 | [2026-12-23](2026-12-23.md) | Selezionata | breach | thecyberexpress | IKEA Data Breach: Customer Review Data Copied in Third-Party Cyberattack |
@@ -606,8 +607,8 @@
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | helpnet | Your browser tabs can spy on each other through the GPU |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | thn | Your Post-Quantum Migration Needs Five Deadlines |
 | [2026-12-21](2026-12-21.md) | Selezionata | ricerca | sysdig | Your AI agents are grading their own homework |
-| [2026-12-21](2026-12-21.md) | Selezionata | breach | bleeping_mobile | Yazio data breach exposes personal data of 26.5 million users |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | bleeping_gnews | Yazio data breach exposes personal data of 26.5 million users |
+| [2026-12-21](2026-12-21.md) | Selezionata | breach | bleeping_mobile | Yazio data breach exposes personal data of 26.5 million users |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | helpnet | Why fake a customer when you can hijack a real one? |
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | bleeping_gnews | Why Infostealer-Stolen Passwords Outlive the Infection |
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | hackread | What Happens to Agentic AI Security When Nobody Owns the Agent? |

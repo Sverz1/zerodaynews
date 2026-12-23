@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T11:12:58Z",
+  "generatedAt": "2026-12-23T11:23:57Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 30.7,
@@ -78,22 +78,22 @@
       "weight": 48
     },
     "bleeping_mobile": {
-      "avg_score": 31.5,
+      "avg_score": 32.5,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
       "discarded": 1,
       "hot": 0,
-      "items": 10,
-      "kept": 9,
-      "kept_ratio": 0.9,
+      "items": 11,
+      "kept": 10,
+      "kept_ratio": 0.909,
       "kind": "specialist_press",
       "name": "BleepingComputer Mobile",
       "poc_items": 0,
       "primary_stories": 0,
       "role": "reporting",
       "status": "supplemental",
-      "stories": 7,
+      "stories": 8,
       "weight": 78
     },
     "certagid": {
@@ -249,7 +249,7 @@
       "weight": 82
     },
     "cybersecurity360": {
-      "avg_score": 33.8,
+      "avg_score": 33.7,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -268,7 +268,7 @@
       "weight": 78
     },
     "darkreading": {
-      "avg_score": 33.5,
+      "avg_score": 33.4,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,

@@ -3717,7 +3717,7 @@
     "last_checked": "2026-12-23",
     "local": "archive/pocs/JeNilSE/CVE-2020-1472-ZeroLogon-Analysis.md",
     "origin": "PoC-in-GitHub",
-    "remote_alive": true,
+    "remote_alive": false,
     "repo": "JeNilSE/CVE-2020-1472-ZeroLogon-Analysis",
     "size": 329,
     "snapshot_kind": "readme",
@@ -6555,7 +6555,7 @@
     "last_checked": "2026-12-23",
     "local": "archive/pocs/Sable-Research/CVE-2026-145717.md",
     "origin": "PoC-in-GitHub",
-    "remote_alive": true,
+    "remote_alive": false,
     "repo": "Sable-Research/CVE-2026-145717",
     "size": 309,
     "snapshot_kind": "readme",
@@ -23990,7 +23990,7 @@
     "archive_uploaded_at": "2026-12-23T00:04:14Z",
     "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/5b77baef0f0e42019c8b43ed85f8a0b9.md",
     "captured_at": "2026-12-23",
-    "captured_time": "2026-12-23T11:12:48Z",
+    "captured_time": "2026-12-23T11:23:11Z",
     "cves": [
       "CVE-2020-1472"
     ],
