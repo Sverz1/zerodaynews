@@ -1,17 +1,17 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-23T09:48:50Z
+Generated: 2026-12-23T09:53:15Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 247 | 245 | 2 | 0 | 1 | 2 | 32.7 | 11 |
 | BleepingComputer (bleeping_gnews) | aggregator | discovery | 148 | 138 | 10 | 0 | 0 | 0 | 29.5 | 21 |
-| SecurityWeek (securityweek_gnews) | aggregator | discovery | 131 | 122 | 9 | 0 | 0 | 0 | 28.6 | 16 |
+| SecurityWeek (securityweek_gnews) | aggregator | discovery | 133 | 124 | 9 | 0 | 0 | 0 | 28.8 | 16 |
 | CISA KEV (kev) | authority | core | 77 | 77 | 0 | 0 | 12 | 49 | 72.6 | 9 |
 | The Hacker News (thn) | specialist_press | supplemental | 69 | 68 | 1 | 0 | 6 | 10 | 43.8 | 18 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 59 | 56 | 3 | 0 | 1 | 1 | 33.5 | 4 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 59 | 52 | 7 | 0 | 0 | 1 | 27.4 | 6 |
-| oss-sec (osssec) | community | supplemental | 51 | 51 | 0 | 0 | 0 | 0 | 50.8 | 1 |
+| oss-sec (osssec) | community | supplemental | 51 | 51 | 0 | 0 | 0 | 0 | 50.7 | 1 |
 | Wiz (wiz) | commercial_research | supplemental | 55 | 49 | 6 | 0 | 2 | 6 | 33.4 | 6 |
 | The Register (theregister) | independent_press | supplemental | 48 | 43 | 5 | 0 | 2 | 3 | 33.3 | 9 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 44 | 41 | 3 | 0 | 1 | 1 | 33.6 | 4 |

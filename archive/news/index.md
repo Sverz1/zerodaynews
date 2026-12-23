@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-23T09:41:50.747190Z
-- Notizie: 1653 · selezionate: 1556 · scartate: 97
+- Snapshot: 2026-12-23T09:50:51.186006Z
+- Notizie: 1655 · selezionate: 1558 · scartate: 97
 - Notizie con PoC: 128 · link PoC archiviati: 4426
 - PoC locali: 1137
 
 ## Giorni
 
-- [2026-12-23](2026-12-23.md) — 28 notizie
+- [2026-12-23](2026-12-23.md) — 30 notizie
 - [2026-12-22](2026-12-22.md) — 166 notizie
 - [2026-12-21](2026-12-21.md) — 124 notizie
 - [2026-12-20](2026-12-20.md) — 18 notizie
@@ -69,7 +69,7 @@
 - **ai** — 393 notizie
 - **altro** — 40 notizie
 - **analisi** — 2 notizie
-- **breach** — 313 notizie
+- **breach** — 314 notizie
 - **cloud** — 164 notizie
 - **crypto** — 93 notizie
 - **difesa** — 315 notizie
@@ -79,11 +79,11 @@
 - **network** — 154 notizie
 - **ot** — 46 notizie
 - **policy** — 127 notizie
-- **redteam** — 515 notizie
+- **redteam** — 516 notizie
 - **ricerca** — 222 notizie
 - **supply** — 50 notizie
 - **threatintel** — 5 notizie
-- **vulnerabilita** — 719 notizie
+- **vulnerabilita** — 720 notizie
 - **webapp** — 240 notizie
 
 ## Fonti
@@ -130,7 +130,7 @@
 - **sansisc** — 9 notizie
 - **securelist** — 12 notizie
 - **securityaffairs** — 29 notizie
-- **securityweek_gnews** — 131 notizie
+- **securityweek_gnews** — 133 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 23 notizie
 - **sonatype** — 12 notizie
@@ -396,6 +396,7 @@
 | --- | --- | --- | --- | --- |
 | [2026-12-23](2026-12-23.md) | Selezionata | ricerca | sansisc | Wireshark's Process Metadata Capture, (Wed, Dec 23rd) |
 | [2026-12-23](2026-12-23.md) | Selezionata | mobile | thn | WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats |
+| [2026-12-23](2026-12-23.md) | Selezionata | breach | securityweek_gnews | Voya Financial Discloses Data Breach Impacting Thousands |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | securityaffairs | U.S. CISA adds ServiceNow and Apple flaws to its Known Exploited Vulnerabilities catalog |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | helpnet | They had backups, but 54% got only part of their data back |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | microsoft_security | Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access |
@@ -418,6 +419,7 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | securityweek_gnews | Critical Trellix Vulnerabilities Linked to Zero-Day Attacks |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | CVE-2026-156463: Apache APISIX Ingress Controller: Secret disclosure via Ingress and Gateway API resources |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | CVE-2026-156462: Apache APISIX Ingress Controller: Unauthenticated access to admission webhook validation |
+| [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | securityweek_gnews | CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | CHI for Perl (5 CVEs) |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | helpnet | Blame for AI agent misbehavior falls on vendors and staff almost equally |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | helpnet | AI-driven attack forces Ivanti to shut down its cloud ITSM platform |
