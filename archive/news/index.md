@@ -1,18 +1,18 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-23T15:20:53.678038Z
-- Notizie: 1702 · selezionate: 1595 · scartate: 107
+- Snapshot: 2026-12-23T15:56:59.616965Z
+- Notizie: 1707 · selezionate: 1599 · scartate: 108
 - Notizie con PoC: 129 · link PoC archiviati: 4537
 - PoC locali: 1137
 
 ## Giorni
 
-- [2026-12-23](2026-12-23.md) — 64 notizie
-- [2026-12-22](2026-12-22.md) — 168 notizie
+- [2026-12-23](2026-12-23.md) — 69 notizie
+- [2026-12-22](2026-12-22.md) — 169 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
 - [2026-12-20](2026-12-20.md) — 18 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
-- [2026-12-18](2026-12-18.md) — 125 notizie
+- [2026-12-18](2026-12-18.md) — 124 notizie
 - [2026-12-17](2026-12-17.md) — 133 notizie
 - [2026-12-16](2026-12-16.md) — 119 notizie
 - [2026-12-15](2026-12-15.md) — 81 notizie
@@ -66,31 +66,31 @@
 
 ## Categorie
 
-- **ai** — 411 notizie
-- **altro** — 44 notizie
+- **ai** — 413 notizie
+- **altro** — 45 notizie
 - **analisi** — 2 notizie
-- **breach** — 326 notizie
+- **breach** — 328 notizie
 - **cloud** — 169 notizie
 - **crypto** — 96 notizie
-- **difesa** — 328 notizie
+- **difesa** — 329 notizie
 - **identita** — 127 notizie
-- **malware** — 592 notizie
+- **malware** — 594 notizie
 - **mobile** — 75 notizie
-- **network** — 156 notizie
+- **network** — 157 notizie
 - **ot** — 46 notizie
-- **policy** — 129 notizie
-- **redteam** — 523 notizie
-- **ricerca** — 226 notizie
+- **policy** — 130 notizie
+- **redteam** — 525 notizie
+- **ricerca** — 227 notizie
 - **supply** — 52 notizie
 - **threatintel** — 5 notizie
-- **vulnerabilita** — 733 notizie
+- **vulnerabilita** — 735 notizie
 - **webapp** — 246 notizie
 
 ## Fonti
 
 - **agendadigitale** — 23 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 151 notizie
+- **bleeping_gnews** — 152 notizie
 - **bleeping_mobile** — 11 notizie
 - **certagid** — 13 notizie
 - **checkpoint** — 16 notizie
@@ -105,7 +105,7 @@
 - **exploitdb** — 13 notizie
 - **fulldisclosure** — 27 notizie
 - **githubsecurity** — 4 notizie
-- **hackernews** — 33 notizie
+- **hackernews** — 34 notizie
 - **hackread** — 24 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 55 notizie
@@ -126,7 +126,7 @@
 - **projectzero** — 5 notizie
 - **qualys** — 11 notizie
 - **rapid7** — 21 notizie
-- **record** — 20 notizie
+- **record** — 21 notizie
 - **sansisc** — 9 notizie
 - **securelist** — 13 notizie
 - **securityaffairs** — 30 notizie
@@ -140,7 +140,7 @@
 - **thecyberexpress** — 15 notizie
 - **thedfirreport** — 1 notizie
 - **theregister** — 48 notizie
-- **thn** — 75 notizie
+- **thn** — 77 notizie
 - **trailofbits** — 9 notizie
 - **unit42** — 17 notizie
 - **watchtowr** — 1 notizie
@@ -406,6 +406,7 @@
 | [2026-12-23](2026-12-23.md) | Scartata | altro | hackernews | The PhD System in Mathematics |
 | [2026-12-23](2026-12-23.md) | Selezionata | policy | wired | The Internet Is Barreling Toward Cyber-Conflict ‘Hell’ |
 | [2026-12-23](2026-12-23.md) | Scartata | altro | hackernews | Tell HN: Claude Is Stopping My Everything |
+| [2026-12-23](2026-12-23.md) | Selezionata | breach | record | Suspected scam compound boss extradited to US from Japan |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | microsoft_security | Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | helpnet | Someone pasted confidential data into a chatbot? Here’s what to ask first |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | cybersecurity360 | Shadow AI: il rischio più pericoloso legato all’AI è già in azienda |
@@ -425,14 +426,17 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | cloud | bleeping_gnews | Ivanti shuts down ITSM cloud services after AI-driven cyberattack |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | infosecuritymag | Ivanti Takes ITSM Service Offline After ARTEX Attack |
 | [2026-12-23](2026-12-23.md) | Selezionata | ricerca | trailofbits | It’s 10 p.m. Do you know what your crypto is doing? |
+| [2026-12-23](2026-12-23.md) | Selezionata | malware | bleeping_gnews | InfraTrust warns of exploited network device flaws, AI-powered attacks |
 | [2026-12-23](2026-12-23.md) | Selezionata | breach | thecyberexpress | IKEA Data Breach: Customer Review Data Copied in Third-Party Cyberattack |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | cybersecurity360 | IIS2Bleed, oltre la patch: anatomia dell’exploit e strategie di difesa per i server IIS |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | record | Hackers test bank accounts after cyberattack on French accounting software firm |
 | [2026-12-23](2026-12-23.md) | Selezionata | mobile | thn | Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets |
 | [2026-12-23](2026-12-23.md) | Selezionata | breach | thn | Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created |
+| [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | thn | Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | helpnet | Google DeepMind adds security checks between AI agents and their actions |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | securityaffairs | German Police Investigate Teen Who Ran AI-Powered darknet drug market |
 | [2026-12-23](2026-12-23.md) | Selezionata | breach | bleeping_gnews | Game marketplace itch.io discloses data breach affecting early users |
+| [2026-12-23](2026-12-23.md) | Scartata | altro | hackernews | GLM-5.4 Weights Released |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | helpnet | GHOSTS: Free user simulation framework for cyber training and exercise |
 | [2026-12-23](2026-12-23.md) | Selezionata | breach | bleeping_gnews | Financial services giant Voya discloses data breach affecting advisors |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | certagid | Falso rimborso INPS: un operatore guida la vittima in tempo reale |
@@ -452,6 +456,7 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | CHI for Perl (5 CVEs) |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | helpnet | Blame for AI agent misbehavior falls on vendors and staff almost equally |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | certagid | BTMob RAT diffuso via SMS attraverso un falso sito della Regione Toscana |
+| [2026-12-23](2026-12-23.md) | Selezionata | malware | thn | Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware |
 | [2026-12-23](2026-12-23.md) | Selezionata | mobile | malwarebytes | Apple fixes exploited iPhone flaw in latest security update |
 | [2026-12-23](2026-12-23.md) | Selezionata | breach | helpnet | Alleged ShinyHunters members accused of hacking over 60 companies, founding BreachForums |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | helpnet | AI-driven attack forces Ivanti to shut down its cloud ITSM platform |
@@ -468,6 +473,7 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | infosecuritymag | Windows Updates Left Unpatched Weeks After Release |
 | [2026-12-22](2026-12-22.md) | Scartata | malware | welivesecurity | What is attack surface management (ASM)? |
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | githubsecurity | What if your data analytics agent can learn in between requests? |
+| [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | intruder | We installed two popular AI tools and found 0-days in both |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | bleeping_gnews | Vercel removes 9,100 malicious AI skills stealing Windows credentials |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | record | USPS says it contained cyberattack after finding suspicious activity on servers |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | cyberscoop | USPS confirms cyberattack after extortion group claims theft of customer, employee data |
@@ -799,7 +805,6 @@
 | [2026-12-18](2026-12-18.md) | Selezionata | vulnerabilita | osssec | [Golang] crypto/tls: ECH HRR acceptance state not rolled back on final ServerHello rejection (RFC 9849 §6.1.5 MUST terminate) |
 | [2026-12-18](2026-12-18.md) | Selezionata | malware | sysdig | Why your coding agent looks like a C2 implant |
 | [2026-12-18](2026-12-18.md) | Selezionata | vulnerabilita | osssec | WebKitGTK and WPE WebKit Security Advisory WSA-2026-0008 |
-| [2026-12-18](2026-12-18.md) | Selezionata | vulnerabilita | intruder | We installed two popular AI tools and found 0-days in both |
 | [2026-12-18](2026-12-18.md) | Selezionata | difesa | snyk | We Ran Evo on 1,000+ of Our Own Repos: Our Post-Quantum Answers Got Faster, Cheaper, and More Complete |
 | [2026-12-18](2026-12-18.md) | Selezionata | malware | welivesecurity | Vibe coding: When AI code works but isn’t secure |
 | [2026-12-18](2026-12-18.md) | Selezionata | difesa | helpnet | Upwind positions itself for the next phase of AI security as the market consolidates |
