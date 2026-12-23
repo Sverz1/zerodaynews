@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-23T02:50:44Z
+Generated: 2026-12-23T02:53:26Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -22,7 +22,7 @@ Generated: 2026-12-23T02:50:44Z
 | Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 26 | 23 | 3 | 0 | 0 | 0 | 28.0 | 5 |
 | Wired Security (wired) | independent_press | supplemental | 24 | 23 | 1 | 0 | 0 | 0 | 28.3 | 0 |
 | Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 21 | 21 | 0 | 0 | 0 | 0 | 30.8 | 2 |
-| Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 23 | 21 | 2 | 0 | 0 | 0 | 33.4 | 2 |
+| Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 23 | 21 | 2 | 0 | 0 | 0 | 33.3 | 2 |
 | Hackread (hackread) | independent_press | supplemental | 24 | 20 | 4 | 0 | 0 | 0 | 28.7 | 2 |
 | The Record (record) | independent_press | supplemental | 19 | 19 | 0 | 0 | 0 | 1 | 38.2 | 5 |
 | Snyk (snyk) | commercial_research | supplemental | 23 | 19 | 4 | 0 | 0 | 1 | 27.8 | 1 |
