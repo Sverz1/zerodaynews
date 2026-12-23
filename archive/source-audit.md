@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-23T11:23:57Z
+Generated: 2026-12-23T11:33:27Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -33,7 +33,7 @@ Generated: 2026-12-23T11:23:57Z
 | Hacker News (hackernews) | aggregator | discovery | 31 | 15 | 16 | 0 | 0 | 0 | 14.4 | 1 |
 | Microsoft Security (microsoft_security) | official_vendor | core | 16 | 15 | 1 | 1 | 2 | 2 | 38.7 | 0 |
 | Cisco Talos (talos) | commercial_research | supplemental | 15 | 15 | 0 | 0 | 2 | 2 | 36.5 | 0 |
-| The Cyber Express (thecyberexpress) | independent_press | supplemental | 15 | 15 | 0 | 0 | 3 | 3 | 43.7 | 5 |
+| The Cyber Express (thecyberexpress) | independent_press | supplemental | 15 | 15 | 0 | 0 | 3 | 3 | 43.6 | 5 |
 | OffSec (offsec) | research | supplemental | 16 | 14 | 2 | 0 | 1 | 1 | 29.8 | 1 |
 | Exploit-DB (exploitdb) | reference_archive | supplemental | 13 | 13 | 0 | 0 | 0 | 0 | 30.6 | 1 |
 | Securelist (securelist) | commercial_research | supplemental | 13 | 13 | 0 | 0 | 1 | 1 | 36.8 | 0 |
