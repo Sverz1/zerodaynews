@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-23T10:40:54.035235Z
-- Notizie: 1662 · selezionate: 1563 · scartate: 99
+- Snapshot: 2026-12-23T10:50:49.701328Z
+- Notizie: 1664 · selezionate: 1565 · scartate: 99
 - Notizie con PoC: 128 · link PoC archiviati: 4426
 - PoC locali: 1137
 
 ## Giorni
 
-- [2026-12-23](2026-12-23.md) — 37 notizie
+- [2026-12-23](2026-12-23.md) — 39 notizie
 - [2026-12-22](2026-12-22.md) — 166 notizie
 - [2026-12-21](2026-12-21.md) — 124 notizie
 - [2026-12-20](2026-12-20.md) — 18 notizie
@@ -69,12 +69,12 @@
 - **ai** — 397 notizie
 - **altro** — 41 notizie
 - **analisi** — 2 notizie
-- **breach** — 315 notizie
-- **cloud** — 164 notizie
-- **crypto** — 93 notizie
-- **difesa** — 317 notizie
-- **identita** — 123 notizie
-- **malware** — 580 notizie
+- **breach** — 316 notizie
+- **cloud** — 165 notizie
+- **crypto** — 94 notizie
+- **difesa** — 318 notizie
+- **identita** — 125 notizie
+- **malware** — 581 notizie
 - **mobile** — 71 notizie
 - **network** — 154 notizie
 - **ot** — 46 notizie
@@ -137,10 +137,10 @@
 - **sysdig** — 29 notizie
 - **talos** — 15 notizie
 - **tenable** — 11 notizie
-- **thecyberexpress** — 14 notizie
+- **thecyberexpress** — 15 notizie
 - **thedfirreport** — 1 notizie
 - **theregister** — 48 notizie
-- **thn** — 69 notizie
+- **thn** — 70 notizie
 - **trailofbits** — 8 notizie
 - **unit42** — 17 notizie
 - **watchtowr** — 1 notizie
@@ -405,12 +405,14 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | helpnet | Someone pasted confidential data into a chatbot? Here’s what to ask first |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | cybersecurity360 | Shadow AI: il rischio più pericoloso legato all’AI è già in azienda |
 | [2026-12-23](2026-12-23.md) | Selezionata | policy | agendadigitale | Se Claude ci denuncia all’FBI: ma quale privacy sui chatbot |
+| [2026-12-23](2026-12-23.md) | Selezionata | identita | thn | Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | cybersecurity360 | NIS2 e misure rafforzate: vediamo se siamo giunti al traguardo |
 | [2026-12-23](2026-12-23.md) | Selezionata | policy | wired | Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | bleeping_gnews | Man pleads guilty to laundering crypto stolen in $190 million heist |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | Mail-Make versions before 0.24.0 for Perl (7 CVEs) |
 | [2026-12-23](2026-12-23.md) | Selezionata | cloud | bleeping_gnews | Ivanti shuts down ITSM cloud services after AI-driven cyberattack |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | infosecuritymag | Ivanti Takes ITSM Service Offline After ARTEX Attack |
+| [2026-12-23](2026-12-23.md) | Selezionata | breach | thecyberexpress | IKEA Data Breach: Customer Review Data Copied in Third-Party Cyberattack |
 | [2026-12-23](2026-12-23.md) | Selezionata | breach | thn | Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | helpnet | Google DeepMind adds security checks between AI agents and their actions |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | securityaffairs | German Police Investigate Teen Who Ran AI-Powered darknet drug market |

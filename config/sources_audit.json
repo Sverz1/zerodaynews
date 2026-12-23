@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T10:43:00Z",
+  "generatedAt": "2026-12-23T10:53:18Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 30.7,
@@ -1009,14 +1009,14 @@
       "weight": 72
     },
     "thecyberexpress": {
-      "avg_score": 43.9,
+      "avg_score": 43.7,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 3,
       "discarded": 0,
       "hot": 3,
-      "items": 14,
-      "kept": 14,
+      "items": 15,
+      "kept": 15,
       "kept_ratio": 1.0,
       "kind": "independent_press",
       "name": "The Cyber Express",
@@ -1072,8 +1072,8 @@
       "cve_items": 14,
       "discarded": 1,
       "hot": 6,
-      "items": 69,
-      "kept": 68,
+      "items": 70,
+      "kept": 69,
       "kept_ratio": 0.986,
       "kind": "specialist_press",
       "name": "The Hacker News",
