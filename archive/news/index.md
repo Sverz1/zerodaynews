@@ -1,14 +1,14 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-23T09:01:23.240921Z
-- Notizie: 1647 · selezionate: 1551 · scartate: 96
+- Snapshot: 2026-12-23T09:10:50.888229Z
+- Notizie: 1650 · selezionate: 1554 · scartate: 96
 - Notizie con PoC: 128 · link PoC archiviati: 4426
 - PoC locali: 1137
 
 ## Giorni
 
-- [2026-12-23](2026-12-23.md) — 21 notizie
-- [2026-12-22](2026-12-22.md) — 167 notizie
+- [2026-12-23](2026-12-23.md) — 25 notizie
+- [2026-12-22](2026-12-22.md) — 166 notizie
 - [2026-12-21](2026-12-21.md) — 124 notizie
 - [2026-12-20](2026-12-20.md) — 18 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
@@ -66,31 +66,31 @@
 
 ## Categorie
 
-- **ai** — 390 notizie
+- **ai** — 391 notizie
 - **altro** — 40 notizie
 - **analisi** — 2 notizie
 - **breach** — 313 notizie
 - **cloud** — 163 notizie
 - **crypto** — 93 notizie
-- **difesa** — 313 notizie
+- **difesa** — 314 notizie
 - **identita** — 123 notizie
-- **malware** — 574 notizie
+- **malware** — 575 notizie
 - **mobile** — 71 notizie
 - **network** — 154 notizie
 - **ot** — 46 notizie
-- **policy** — 126 notizie
+- **policy** — 127 notizie
 - **redteam** — 514 notizie
 - **ricerca** — 222 notizie
 - **supply** — 50 notizie
 - **threatintel** — 5 notizie
-- **vulnerabilita** — 716 notizie
+- **vulnerabilita** — 718 notizie
 - **webapp** — 240 notizie
 
 ## Fonti
 
 - **agendadigitale** — 23 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 147 notizie
+- **bleeping_gnews** — 148 notizie
 - **bleeping_mobile** — 10 notizie
 - **certagid** — 11 notizie
 - **checkpoint** — 16 notizie
@@ -100,7 +100,7 @@
 - **cloudflareblog** — 14 notizie
 - **crowdstrike** — 10 notizie
 - **cyberscoop** — 17 notizie
-- **cybersecurity360** — 24 notizie
+- **cybersecurity360** — 25 notizie
 - **darkreading** — 59 notizie
 - **exploitdb** — 13 notizie
 - **fulldisclosure** — 27 notizie
@@ -108,7 +108,7 @@
 - **hackernews** — 30 notizie
 - **hackread** — 24 notizie
 - **hackthebox** — 10 notizie
-- **helpnet** — 42 notizie
+- **helpnet** — 43 notizie
 - **helpnet_mobile** — 5 notizie
 - **infosecuritymag** — 246 notizie
 - **intruder** — 5 notizie
@@ -401,9 +401,13 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | microsoft_security | Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | helpnet | Someone pasted confidential data into a chatbot? Here’s what to ask first |
 | [2026-12-23](2026-12-23.md) | Selezionata | policy | agendadigitale | Se Claude ci denuncia all’FBI: ma quale privacy sui chatbot |
+| [2026-12-23](2026-12-23.md) | Selezionata | difesa | cybersecurity360 | NIS2 e misure rafforzate: vediamo se siamo giunti al traguardo |
 | [2026-12-23](2026-12-23.md) | Selezionata | policy | wired | Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place |
+| [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | bleeping_gnews | Man pleads guilty to laundering crypto stolen in $190 million heist |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | Mail-Make versions before 0.24.0 for Perl (7 CVEs) |
+| [2026-12-23](2026-12-23.md) | Selezionata | cloud | bleeping_gnews | Ivanti shuts down ITSM cloud services after AI-driven cyberattack |
 | [2026-12-23](2026-12-23.md) | Selezionata | breach | thn | Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created |
+| [2026-12-23](2026-12-23.md) | Selezionata | malware | helpnet | Google DeepMind adds security checks between AI agents and their actions |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | helpnet | GHOSTS: Free user simulation framework for cyber training and exercise |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | cybersecurity360 | DevSecOps e AI: come ridurre i falsi positivi nell’analisi di sicurezza del codice |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | helpnet | Defending against agentic attacks without replacing your security stack |
@@ -468,7 +472,6 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | cybersecurity360 | La FRIA: che cos’è, chi la deve fare e che cosa aggiunge alla DPIA |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | securityaffairs | Konami Warns of Data Breach Affecting Up to 2.24 Million Customers |
 | [2026-12-22](2026-12-22.md) | Selezionata | cloud | cyberscoop | Ivanti takes ITSM cloud offline after automated attack using AI tools |
-| [2026-12-22](2026-12-22.md) | Selezionata | cloud | bleeping_gnews | Ivanti shuts down ITSM cloud services after AI-driven cyberattack |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | theregister | Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack |
 | [2026-12-22](2026-12-22.md) | Selezionata | cloud | securityweek_gnews | Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack |
 | [2026-12-22](2026-12-22.md) | Scartata | malware | cloudflareblog | Introducing Autonomous WAF: The attack is in the pattern |

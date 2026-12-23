@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T09:03:36Z",
+  "generatedAt": "2026-12-23T09:13:28Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 30.9,
@@ -65,8 +65,8 @@
       "cve_items": 0,
       "discarded": 10,
       "hot": 0,
-      "items": 147,
-      "kept": 137,
+      "items": 148,
+      "kept": 138,
       "kept_ratio": 0.932,
       "kind": "aggregator",
       "name": "BleepingComputer",
@@ -249,15 +249,15 @@
       "weight": 82
     },
     "cybersecurity360": {
-      "avg_score": 33.1,
+      "avg_score": 33.3,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
       "discarded": 2,
       "hot": 0,
-      "items": 24,
-      "kept": 22,
-      "kept_ratio": 0.917,
+      "items": 25,
+      "kept": 23,
+      "kept_ratio": 0.92,
       "kind": "specialist_press",
       "name": "Cybersecurity360",
       "poc_items": 0,
@@ -382,7 +382,7 @@
       "weight": 48
     },
     "hackread": {
-      "avg_score": 28.5,
+      "avg_score": 28.4,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -420,15 +420,15 @@
       "weight": 72
     },
     "helpnet": {
-      "avg_score": 33.3,
+      "avg_score": 33.5,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
       "discarded": 3,
       "hot": 1,
-      "items": 42,
-      "kept": 39,
-      "kept_ratio": 0.929,
+      "items": 43,
+      "kept": 40,
+      "kept_ratio": 0.93,
       "kind": "specialist_press",
       "name": "Help Net Security",
       "poc_items": 1,
@@ -933,7 +933,7 @@
       "weight": 72
     },
     "sonatype": {
-      "avg_score": 39.2,
+      "avg_score": 39.1,
       "breaking": 0,
       "commercial_interest": true,
       "cve_items": 2,
