@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-23T20:22:59Z
+Generated: 2026-12-23T20:33:30Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -16,7 +16,7 @@ Generated: 2026-12-23T20:22:59Z
 | Help Net Security (helpnet) | specialist_press | supplemental | 55 | 49 | 6 | 0 | 2 | 2 | 31.6 | 6 |
 | The Register (theregister) | independent_press | supplemental | 48 | 43 | 5 | 0 | 2 | 3 | 33.1 | 9 |
 | CISA (cisa) | authority | core | 31 | 31 | 0 | 2 | 6 | 8 | 65.1 | 4 |
-| Security Affairs (securityaffairs) | independent_press | supplemental | 30 | 28 | 2 | 1 | 6 | 6 | 45.7 | 8 |
+| Security Affairs (securityaffairs) | independent_press | supplemental | 31 | 29 | 2 | 1 | 6 | 6 | 46.0 | 8 |
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 31 | 27 | 4 | 0 | 0 | 0 | 33.5 | 2 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 27 | 27 | 0 | 0 | 0 | 0 | 30.6 | 2 |
 | Sysdig (sysdig) | commercial_research | supplemental | 29 | 27 | 2 | 0 | 0 | 4 | 33.3 | 4 |
