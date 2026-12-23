@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T06:23:41Z",
+  "generatedAt": "2026-12-23T06:33:35Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 30.6,
@@ -59,7 +59,7 @@
       "weight": 72
     },
     "bleeping_gnews": {
-      "avg_score": 29.8,
+      "avg_score": 29.7,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -268,7 +268,7 @@
       "weight": 78
     },
     "darkreading": {
-      "avg_score": 33.6,
+      "avg_score": 33.5,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
@@ -363,7 +363,7 @@
       "weight": 90
     },
     "hackernews": {
-      "avg_score": 15.0,
+      "avg_score": 15.1,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,

@@ -1,15 +1,15 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-23T06:23:41Z
+Generated: 2026-12-23T06:33:35Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 246 | 244 | 2 | 0 | 1 | 2 | 32.7 | 11 |
-| BleepingComputer (bleeping_gnews) | aggregator | discovery | 146 | 137 | 9 | 0 | 0 | 0 | 29.8 | 20 |
+| BleepingComputer (bleeping_gnews) | aggregator | discovery | 146 | 137 | 9 | 0 | 0 | 0 | 29.7 | 20 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 130 | 121 | 9 | 0 | 0 | 0 | 28.5 | 16 |
 | CISA KEV (kev) | authority | core | 77 | 77 | 0 | 0 | 12 | 49 | 72.6 | 9 |
 | The Hacker News (thn) | specialist_press | supplemental | 67 | 66 | 1 | 0 | 6 | 10 | 44.0 | 18 |
-| Dark Reading (darkreading) | specialist_press | supplemental | 59 | 56 | 3 | 0 | 1 | 1 | 33.6 | 4 |
+| Dark Reading (darkreading) | specialist_press | supplemental | 59 | 56 | 3 | 0 | 1 | 1 | 33.5 | 4 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 59 | 52 | 7 | 0 | 0 | 1 | 27.4 | 6 |
 | oss-sec (osssec) | community | supplemental | 51 | 51 | 0 | 0 | 0 | 0 | 50.4 | 1 |
 | Wiz (wiz) | commercial_research | supplemental | 55 | 49 | 6 | 0 | 2 | 6 | 33.4 | 6 |
@@ -30,7 +30,7 @@ Generated: 2026-12-23T06:23:41Z
 | CyberScoop (cyberscoop) | independent_press | supplemental | 17 | 17 | 0 | 0 | 0 | 0 | 34.8 | 2 |
 | Unit 42 (unit42) | commercial_research | supplemental | 17 | 17 | 0 | 0 | 1 | 2 | 37.7 | 2 |
 | Check Point Research (checkpoint) | commercial_research | supplemental | 16 | 16 | 0 | 0 | 0 | 1 | 31.9 | 1 |
-| Hacker News (hackernews) | aggregator | discovery | 30 | 15 | 15 | 0 | 0 | 0 | 15.0 | 1 |
+| Hacker News (hackernews) | aggregator | discovery | 30 | 15 | 15 | 0 | 0 | 0 | 15.1 | 1 |
 | Microsoft Security (microsoft_security) | official_vendor | core | 16 | 15 | 1 | 1 | 2 | 2 | 38.9 | 0 |
 | Cisco Talos (talos) | commercial_research | supplemental | 15 | 15 | 0 | 0 | 2 | 2 | 36.5 | 0 |
 | OffSec (offsec) | research | supplemental | 16 | 14 | 2 | 0 | 1 | 1 | 29.8 | 1 |
