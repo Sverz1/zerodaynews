@@ -1,7 +1,7 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-23T01:31:31.055579Z
-- Notizie: 1619 · selezionate: 1527 · scartate: 92
+- Snapshot: 2026-12-23T01:40:48.618124Z
+- Notizie: 1620 · selezionate: 1528 · scartate: 92
 - Notizie con PoC: 127 · link PoC archiviati: 4377
 - PoC locali: 1128
 
@@ -12,7 +12,7 @@
 - [2026-12-20](2026-12-20.md) — 17 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
 - [2026-12-18](2026-12-18.md) — 125 notizie
-- [2026-12-17](2026-12-17.md) — 132 notizie
+- [2026-12-17](2026-12-17.md) — 133 notizie
 - [2026-12-16](2026-12-16.md) — 109 notizie
 - [2026-12-15](2026-12-15.md) — 81 notizie
 - [2026-12-14](2026-12-14.md) — 60 notizie
@@ -73,16 +73,16 @@
 - **crypto** — 91 notizie
 - **difesa** — 301 notizie
 - **identita** — 120 notizie
-- **malware** — 569 notizie
-- **mobile** — 68 notizie
+- **malware** — 570 notizie
+- **mobile** — 69 notizie
 - **network** — 152 notizie
 - **ot** — 46 notizie
 - **policy** — 122 notizie
-- **redteam** — 505 notizie
+- **redteam** — 506 notizie
 - **ricerca** — 220 notizie
 - **supply** — 50 notizie
 - **threatintel** — 5 notizie
-- **vulnerabilita** — 701 notizie
+- **vulnerabilita** — 702 notizie
 - **webapp** — 235 notizie
 
 ## Fonti
@@ -90,7 +90,7 @@
 - **agendadigitale** — 21 notizie
 - **amnesty** — 3 notizie
 - **bleeping_gnews** — 145 notizie
-- **bleeping_mobile** — 8 notizie
+- **bleeping_mobile** — 9 notizie
 - **certagid** — 11 notizie
 - **checkpoint** — 16 notizie
 - **cisa** — 30 notizie
@@ -895,6 +895,7 @@
 | [2026-12-17](2026-12-17.md) | Selezionata | mobile | theregister | OpenAI's GPT-6.3 Astra guesses iPhone PINs from videos of thumb movements |
 | [2026-12-17](2026-12-17.md) | Scartata | vulnerabilita | hackread | OffSec Offers Free Monthly Labs as Exploit Timelines Shrink Heading Into 2027 |
 | [2026-12-17](2026-12-17.md) | Selezionata | ot | cisa | OFFIS DCMTK |
+| [2026-12-17](2026-12-17.md) | Selezionata | mobile | bleeping_mobile | New GhostBroker Android malware uses 133 exploits to root devices |
 | [2026-12-17](2026-12-17.md) | Selezionata | mobile | bleeping_gnews | New GhostBroker Android malware uses 133 exploits to root devices |
 | [2026-12-17](2026-12-17.md) | Selezionata | ot | cisa | Netis Systems MW5360 |
 | [2026-12-17](2026-12-17.md) | Selezionata | vulnerabilita | offsec | NemesIIS: A Crafted Request Can Execute Code on IIS |
