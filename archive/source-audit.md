@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-23T21:08:41Z
+Generated: 2026-12-23T21:13:26Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -26,7 +26,7 @@ Generated: 2026-12-23T21:08:41Z
 | The Record (record) | independent_press | supplemental | 23 | 23 | 0 | 0 | 0 | 1 | 37.2 | 5 |
 | Hackread (hackread) | independent_press | supplemental | 25 | 21 | 4 | 1 | 1 | 1 | 30.3 | 3 |
 | CyberScoop (cyberscoop) | independent_press | supplemental | 19 | 19 | 0 | 0 | 0 | 0 | 34.0 | 2 |
-| Snyk (snyk) | commercial_research | supplemental | 24 | 19 | 5 | 0 | 0 | 1 | 26.5 | 1 |
+| Snyk (snyk) | commercial_research | supplemental | 24 | 19 | 5 | 0 | 0 | 1 | 26.4 | 1 |
 | Rapid7 (rapid7) | commercial_research | supplemental | 21 | 18 | 3 | 0 | 4 | 7 | 46.8 | 2 |
 | Unit 42 (unit42) | commercial_research | supplemental | 17 | 17 | 0 | 0 | 1 | 2 | 37.6 | 2 |
 | Check Point Research (checkpoint) | commercial_research | supplemental | 16 | 16 | 0 | 0 | 0 | 1 | 31.8 | 1 |
