@@ -1,18 +1,18 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-23T00:04:14Z
+Generated: 2026-12-23T00:12:49Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 246 | 244 | 2 | 0 | 1 | 2 | 32.7 | 11 |
 | BleepingComputer (bleeping_gnews) | aggregator | discovery | 144 | 136 | 8 | 0 | 0 | 0 | 30.1 | 19 |
-| SecurityWeek (securityweek_gnews) | aggregator | discovery | 129 | 121 | 8 | 0 | 0 | 0 | 28.9 | 16 |
+| SecurityWeek (securityweek_gnews) | aggregator | discovery | 129 | 121 | 8 | 0 | 0 | 0 | 28.8 | 16 |
 | CISA KEV (kev) | authority | core | 77 | 77 | 0 | 0 | 12 | 49 | 72.7 | 9 |
 | The Hacker News (thn) | specialist_press | supplemental | 67 | 66 | 1 | 0 | 7 | 10 | 44.2 | 18 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 59 | 56 | 3 | 0 | 1 | 1 | 33.7 | 4 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 58 | 52 | 6 | 0 | 0 | 1 | 27.8 | 6 |
 | Wiz (wiz) | commercial_research | supplemental | 55 | 49 | 6 | 0 | 2 | 6 | 33.4 | 6 |
-| oss-sec (osssec) | community | supplemental | 46 | 46 | 0 | 0 | 0 | 0 | 50.8 | 1 |
+| oss-sec (osssec) | community | supplemental | 46 | 46 | 0 | 0 | 0 | 0 | 50.7 | 1 |
 | The Register (theregister) | independent_press | supplemental | 48 | 43 | 5 | 0 | 2 | 3 | 33.3 | 9 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 36 | 33 | 3 | 0 | 1 | 1 | 33.6 | 3 |
 | CISA (cisa) | authority | core | 30 | 30 | 0 | 1 | 6 | 7 | 64.1 | 4 |
@@ -23,7 +23,7 @@ Generated: 2026-12-23T00:04:14Z
 | Wired Security (wired) | independent_press | supplemental | 24 | 23 | 1 | 0 | 0 | 0 | 28.3 | 0 |
 | Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 21 | 21 | 0 | 0 | 0 | 0 | 31.0 | 2 |
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 23 | 21 | 2 | 0 | 0 | 0 | 33.5 | 2 |
-| Hackread (hackread) | independent_press | supplemental | 24 | 20 | 4 | 0 | 0 | 0 | 28.9 | 2 |
+| Hackread (hackread) | independent_press | supplemental | 24 | 20 | 4 | 0 | 0 | 0 | 28.8 | 2 |
 | The Record (record) | independent_press | supplemental | 19 | 19 | 0 | 0 | 0 | 1 | 38.4 | 5 |
 | Snyk (snyk) | commercial_research | supplemental | 23 | 19 | 4 | 0 | 0 | 1 | 27.9 | 1 |
 | Rapid7 (rapid7) | commercial_research | supplemental | 21 | 18 | 3 | 0 | 4 | 7 | 47.1 | 2 |
