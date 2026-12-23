@@ -1,17 +1,17 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-23T17:13:53Z
+Generated: 2026-12-23T17:22:51Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 250 | 248 | 2 | 0 | 1 | 2 | 32.8 | 12 |
 | BleepingComputer (bleeping_gnews) | aggregator | discovery | 152 | 142 | 10 | 0 | 0 | 0 | 29.7 | 21 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 135 | 126 | 9 | 0 | 0 | 0 | 28.7 | 18 |
-| The Hacker News (thn) | specialist_press | supplemental | 79 | 78 | 1 | 0 | 6 | 10 | 43.6 | 18 |
+| The Hacker News (thn) | specialist_press | supplemental | 79 | 78 | 1 | 0 | 6 | 10 | 43.5 | 18 |
 | CISA KEV (kev) | authority | core | 77 | 77 | 0 | 0 | 12 | 49 | 72.6 | 9 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 60 | 56 | 4 | 0 | 1 | 1 | 32.8 | 4 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 59 | 52 | 7 | 0 | 0 | 1 | 27.3 | 6 |
-| oss-sec (osssec) | community | supplemental | 51 | 51 | 0 | 0 | 0 | 0 | 50.1 | 1 |
+| oss-sec (osssec) | community | supplemental | 51 | 51 | 0 | 0 | 0 | 0 | 50.6 | 1 |
 | Wiz (wiz) | commercial_research | supplemental | 57 | 50 | 7 | 0 | 2 | 6 | 32.9 | 6 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 55 | 49 | 6 | 0 | 2 | 2 | 31.8 | 6 |
 | The Register (theregister) | independent_press | supplemental | 48 | 43 | 5 | 0 | 2 | 3 | 33.1 | 9 |
@@ -26,7 +26,7 @@ Generated: 2026-12-23T17:13:53Z
 | The Record (record) | independent_press | supplemental | 22 | 22 | 0 | 0 | 0 | 1 | 37.3 | 5 |
 | Hackread (hackread) | independent_press | supplemental | 24 | 20 | 4 | 0 | 0 | 0 | 28.1 | 2 |
 | Snyk (snyk) | commercial_research | supplemental | 24 | 19 | 5 | 0 | 0 | 1 | 26.5 | 1 |
-| CyberScoop (cyberscoop) | independent_press | supplemental | 18 | 18 | 0 | 0 | 0 | 0 | 34.2 | 2 |
+| CyberScoop (cyberscoop) | independent_press | supplemental | 18 | 18 | 0 | 0 | 0 | 0 | 34.1 | 2 |
 | Rapid7 (rapid7) | commercial_research | supplemental | 21 | 18 | 3 | 0 | 4 | 7 | 46.8 | 2 |
 | Unit 42 (unit42) | commercial_research | supplemental | 17 | 17 | 0 | 0 | 1 | 2 | 37.6 | 2 |
 | Check Point Research (checkpoint) | commercial_research | supplemental | 16 | 16 | 0 | 0 | 0 | 1 | 31.8 | 1 |
