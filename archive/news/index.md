@@ -1,15 +1,15 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-23T02:10:52.047486Z
-- Notizie: 1620 · selezionate: 1528 · scartate: 92
+- Snapshot: 2026-12-23T02:20:48.802162Z
+- Notizie: 1622 · selezionate: 1528 · scartate: 94
 - Notizie con PoC: 127 · link PoC archiviati: 4377
 - PoC locali: 1128
 
 ## Giorni
 
-- [2026-12-22](2026-12-22.md) — 163 notizie
+- [2026-12-22](2026-12-22.md) — 164 notizie
 - [2026-12-21](2026-12-21.md) — 123 notizie
-- [2026-12-20](2026-12-20.md) — 17 notizie
+- [2026-12-20](2026-12-20.md) — 18 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
 - [2026-12-18](2026-12-18.md) — 125 notizie
 - [2026-12-17](2026-12-17.md) — 133 notizie
@@ -82,14 +82,14 @@
 - **ricerca** — 220 notizie
 - **supply** — 50 notizie
 - **threatintel** — 5 notizie
-- **vulnerabilita** — 702 notizie
+- **vulnerabilita** — 704 notizie
 - **webapp** — 235 notizie
 
 ## Fonti
 
 - **agendadigitale** — 21 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 145 notizie
+- **bleeping_gnews** — 146 notizie
 - **bleeping_mobile** — 9 notizie
 - **certagid** — 11 notizie
 - **checkpoint** — 16 notizie
@@ -129,7 +129,7 @@
 - **sansisc** — 8 notizie
 - **securelist** — 12 notizie
 - **securityaffairs** — 28 notizie
-- **securityweek_gnews** — 129 notizie
+- **securityweek_gnews** — 130 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 23 notizie
 - **sonatype** — 12 notizie
@@ -454,6 +454,7 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | record | Guitar Center says 4.3 million had payment card info stolen during Black Friday breach |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | bleeping_gnews | German police investigate teen behind AI-built Prime Market drug platform |
 | [2026-12-22](2026-12-22.md) | Scartata | vulnerabilita | securityweek_gnews | Game Over: Continue? |
+| [2026-12-22](2026-12-22.md) | Scartata | vulnerabilita | securityweek_gnews | GPT-6.2 Cyber Archives |
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | helpnet | Federal Authorization to Operate (ATO) is a decision about trust |
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | agendadigitale | Falsi allarmi bomba a scuola, i rischi oltre la minaccia informatica |
 | [2026-12-22](2026-12-22.md) | Selezionata | policy | record | FTC sues Roblox, alleging it failed to protect children from predators |
@@ -683,6 +684,7 @@
 | [2026-12-20](2026-12-20.md) | Scartata | altro | hackernews | Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash - 812 token/s |
 | [2026-12-20](2026-12-20.md) | Selezionata | vulnerabilita | osssec | CVE-2026-151779: Cache::FileCache versions before 2.00 for Perl allow local users to run shell commands as the cache's user via file names planted in the cache directory |
 | [2026-12-20](2026-12-20.md) | Selezionata | mobile | securityaffairs | Bot Farm Used US Residential IPs to Run 330,000 Fake iPhone Giveaway Scams |
+| [2026-12-20](2026-12-20.md) | Scartata | vulnerabilita | bleeping_gnews | Autodesk Revit drops to $279 for a full year of BIM design |
 | [2026-12-20](2026-12-20.md) | Selezionata | vulnerabilita | osssec | Apache Traffic Server: Multiple vulnerabilities fixed in 9.2.17 and 10.2.2 |
 | [2026-12-20](2026-12-20.md) | Selezionata | difesa | helpnet | Anthropic releases Rattle, a Rust-like language, for when AI writes most code |
 | [2026-12-19](2026-12-19.md) | Scartata | altro | hackernews | Wix refunded my com domain transfer, locked my account, and now claims ownership |
