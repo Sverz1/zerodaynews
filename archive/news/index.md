@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-23T10:01:29.412944Z
-- Notizie: 1657 · selezionate: 1560 · scartate: 97
+- Snapshot: 2026-12-23T10:11:07.146576Z
+- Notizie: 1658 · selezionate: 1561 · scartate: 97
 - Notizie con PoC: 128 · link PoC archiviati: 4426
 - PoC locali: 1137
 
 ## Giorni
 
-- [2026-12-23](2026-12-23.md) — 32 notizie
+- [2026-12-23](2026-12-23.md) — 33 notizie
 - [2026-12-22](2026-12-22.md) — 166 notizie
 - [2026-12-21](2026-12-21.md) — 124 notizie
 - [2026-12-20](2026-12-20.md) — 18 notizie
@@ -74,7 +74,7 @@
 - **crypto** — 93 notizie
 - **difesa** — 315 notizie
 - **identita** — 123 notizie
-- **malware** — 579 notizie
+- **malware** — 580 notizie
 - **mobile** — 71 notizie
 - **network** — 154 notizie
 - **ot** — 46 notizie
@@ -128,7 +128,7 @@
 - **rapid7** — 21 notizie
 - **record** — 19 notizie
 - **sansisc** — 9 notizie
-- **securelist** — 12 notizie
+- **securelist** — 13 notizie
 - **securityaffairs** — 29 notizie
 - **securityweek_gnews** — 133 notizie
 - **sentinellabs** — 3 notizie
@@ -399,6 +399,7 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | breach | securityweek_gnews | Voya Financial Discloses Data Breach Impacting Thousands |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | securityaffairs | U.S. CISA adds ServiceNow and Apple flaws to its Known Exploited Vulnerabilities catalog |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | helpnet | They had backups, but 54% got only part of their data back |
+| [2026-12-23](2026-12-23.md) | Selezionata | malware | securelist | The signed checkpoint that told two different stories: the Verus-Ethereum incident |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | microsoft_security | Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | helpnet | Someone pasted confidential data into a chatbot? Here’s what to ask first |
 | [2026-12-23](2026-12-23.md) | Selezionata | policy | agendadigitale | Se Claude ci denuncia all’FBI: ma quale privacy sui chatbot |
