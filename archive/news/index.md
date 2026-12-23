@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-23T20:01:27.426737Z
-- Notizie: 1722 · selezionate: 1614 · scartate: 108
+- Snapshot: 2026-12-23T20:10:53.593073Z
+- Notizie: 1723 · selezionate: 1615 · scartate: 108
 - Notizie con PoC: 134 · link PoC archiviati: 4551
 - PoC locali: 1140
 
 ## Giorni
 
-- [2026-12-23](2026-12-23.md) — 84 notizie
+- [2026-12-23](2026-12-23.md) — 85 notizie
 - [2026-12-22](2026-12-22.md) — 169 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
 - [2026-12-20](2026-12-20.md) — 18 notizie
@@ -74,7 +74,7 @@
 - **crypto** — 97 notizie
 - **difesa** — 331 notizie
 - **identita** — 130 notizie
-- **malware** — 599 notizie
+- **malware** — 600 notizie
 - **mobile** — 76 notizie
 - **network** — 158 notizie
 - **ot** — 46 notizie
@@ -126,7 +126,7 @@
 - **projectzero** — 5 notizie
 - **qualys** — 11 notizie
 - **rapid7** — 21 notizie
-- **record** — 22 notizie
+- **record** — 23 notizie
 - **sansisc** — 9 notizie
 - **securelist** — 13 notizie
 - **securityaffairs** — 30 notizie
@@ -463,6 +463,7 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | CryptX versions before 0.092_001 for Perl (2 CVEs) |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | securityweek_gnews | Critical Trellix Vulnerabilities Linked to Zero-Day Attacks |
 | [2026-12-23](2026-12-23.md) | Selezionata | identita | thn | Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords |
+| [2026-12-23](2026-12-23.md) | Selezionata | malware | record | City of Omaha confirms ransomware attack as states declare cyber emergencies |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | CVE-2026-156463: Apache APISIX Ingress Controller: Secret disclosure via Ingress and Gateway API resources |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | CVE-2026-156462: Apache APISIX Ingress Controller: Unauthenticated access to admission webhook validation |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | infosecuritymag | CISA Sets Christmas Day Deadline For ServiceNow Zero-Day Fix |
