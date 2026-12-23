@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-23T05:31:09.105996Z
-- Notizie: 1629 · selezionate: 1534 · scartate: 95
+- Snapshot: 2026-12-23T05:40:51.805155Z
+- Notizie: 1630 · selezionate: 1535 · scartate: 95
 - Notizie con PoC: 128 · link PoC archiviati: 4382
 - PoC locali: 1132
 
 ## Giorni
 
-- [2026-12-23](2026-12-23.md) — 6 notizie
+- [2026-12-23](2026-12-23.md) — 7 notizie
 - [2026-12-22](2026-12-22.md) — 165 notizie
 - [2026-12-21](2026-12-21.md) — 123 notizie
 - [2026-12-20](2026-12-20.md) — 18 notizie
@@ -66,25 +66,25 @@
 
 ## Categorie
 
-- **ai** — 382 notizie
+- **ai** — 383 notizie
 - **altro** — 40 notizie
 - **analisi** — 2 notizie
 - **breach** — 308 notizie
 - **cloud** — 163 notizie
 - **crypto** — 92 notizie
-- **difesa** — 305 notizie
+- **difesa** — 306 notizie
 - **identita** — 121 notizie
 - **malware** — 572 notizie
 - **mobile** — 69 notizie
 - **network** — 152 notizie
 - **ot** — 46 notizie
-- **policy** — 122 notizie
+- **policy** — 123 notizie
 - **redteam** — 510 notizie
 - **ricerca** — 220 notizie
 - **supply** — 50 notizie
 - **threatintel** — 5 notizie
 - **vulnerabilita** — 708 notizie
-- **webapp** — 236 notizie
+- **webapp** — 237 notizie
 
 ## Fonti
 
@@ -108,7 +108,7 @@
 - **hackernews** — 30 notizie
 - **hackread** — 24 notizie
 - **hackthebox** — 10 notizie
-- **helpnet** — 37 notizie
+- **helpnet** — 38 notizie
 - **helpnet_mobile** — 5 notizie
 - **infosecuritymag** — 246 notizie
 - **intruder** — 5 notizie
@@ -398,6 +398,7 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | microsoft_security | Defending against a critical JSON.parse vulnerability in Node.js |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | CryptX versions before 0.092_001 for Perl (2 CVEs) |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | CHI for Perl (5 CVEs) |
+| [2026-12-23](2026-12-23.md) | Selezionata | difesa | helpnet | Blame for AI agent misbehavior falls on vendors and staff almost equally |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | snyk | pymilvus 3.0.6: How a Hijacked sre-ci-robot Account Shipped a Credential Stealer Through Trusted Publishing |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | osssec | hashcat 8.0.0: --restore quoting bypass in fish/PowerShell (incomplete CVE-2026-68766 fix), --debug-mode stack leak |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | darkreading | Zero-Click RCE Chain Opens Devices to Takeover via Google Messages |
