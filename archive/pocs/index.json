@@ -1161,7 +1161,7 @@
     "last_checked": "2026-12-23",
     "local": "archive/pocs/B1ack4sh/Blackash-CVE-2025-29927.md",
     "origin": "PoC-in-GitHub",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "B1ack4sh/Blackash-CVE-2025-29927",
     "size": 313,
     "snapshot_kind": "readme",
@@ -20539,7 +20539,7 @@
     "last_checked": "2026-12-23",
     "local": "archive/pocs/scv-m/zabbix-template-CVE-2020-1472.md",
     "origin": "PoC-in-GitHub",
-    "remote_alive": true,
+    "remote_alive": false,
     "repo": "scv-m/zabbix-template-CVE-2020-1472",
     "size": 319,
     "snapshot_kind": "readme",
@@ -24056,7 +24056,7 @@
     "archive_uploaded_at": "2026-12-23T00:04:14Z",
     "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/5b77baef0f0e42019c8b43ed85f8a0b9.md",
     "captured_at": "2026-12-23",
-    "captured_time": "2026-12-23T22:12:43Z",
+    "captured_time": "2026-12-23T22:23:47Z",
     "cves": [
       "CVE-2020-1472"
     ],
