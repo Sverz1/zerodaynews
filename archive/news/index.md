@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-23T15:10:52.659057Z
-- Notizie: 1701 · selezionate: 1594 · scartate: 107
+- Snapshot: 2026-12-23T15:20:53.678038Z
+- Notizie: 1702 · selezionate: 1595 · scartate: 107
 - Notizie con PoC: 129 · link PoC archiviati: 4537
 - PoC locali: 1137
 
 ## Giorni
 
-- [2026-12-23](2026-12-23.md) — 63 notizie
+- [2026-12-23](2026-12-23.md) — 64 notizie
 - [2026-12-22](2026-12-22.md) — 168 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
 - [2026-12-20](2026-12-20.md) — 18 notizie
@@ -69,7 +69,7 @@
 - **ai** — 411 notizie
 - **altro** — 44 notizie
 - **analisi** — 2 notizie
-- **breach** — 325 notizie
+- **breach** — 326 notizie
 - **cloud** — 169 notizie
 - **crypto** — 96 notizie
 - **difesa** — 328 notizie
@@ -81,7 +81,7 @@
 - **policy** — 129 notizie
 - **redteam** — 523 notizie
 - **ricerca** — 226 notizie
-- **supply** — 51 notizie
+- **supply** — 52 notizie
 - **threatintel** — 5 notizie
 - **vulnerabilita** — 733 notizie
 - **webapp** — 246 notizie
@@ -90,7 +90,7 @@
 
 - **agendadigitale** — 23 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 150 notizie
+- **bleeping_gnews** — 151 notizie
 - **bleeping_mobile** — 11 notizie
 - **certagid** — 13 notizie
 - **checkpoint** — 16 notizie
@@ -432,6 +432,7 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | breach | thn | Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | helpnet | Google DeepMind adds security checks between AI agents and their actions |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | securityaffairs | German Police Investigate Teen Who Ran AI-Powered darknet drug market |
+| [2026-12-23](2026-12-23.md) | Selezionata | breach | bleeping_gnews | Game marketplace itch.io discloses data breach affecting early users |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | helpnet | GHOSTS: Free user simulation framework for cyber training and exercise |
 | [2026-12-23](2026-12-23.md) | Selezionata | breach | bleeping_gnews | Financial services giant Voya discloses data breach affecting advisors |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | certagid | Falso rimborso INPS: un operatore guida la vittima in tempo reale |
