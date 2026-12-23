@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-23T18:04:02Z
+Generated: 2026-12-23T18:14:18Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -43,14 +43,14 @@ Generated: 2026-12-23T18:04:02Z
 | Sonatype (sonatype) | commercial_research | supplemental | 12 | 12 | 0 | 0 | 1 | 2 | 39.0 | 1 |
 | KrebsOnSecurity (krebsonsecurity) | specialist_press | supplemental | 11 | 11 | 0 | 0 | 0 | 0 | 31.5 | 1 |
 | PortSwigger Research (portswiggerresearch) | research | supplemental | 11 | 11 | 0 | 0 | 0 | 0 | 33.3 | 0 |
-| BleepingComputer Mobile (bleeping_mobile) | specialist_press | supplemental | 11 | 10 | 1 | 0 | 0 | 0 | 32.0 | 7 |
+| BleepingComputer Mobile (bleeping_mobile) | specialist_press | supplemental | 11 | 10 | 1 | 0 | 0 | 0 | 31.9 | 7 |
 | CrowdStrike (crowdstrike) | commercial_research | supplemental | 10 | 10 | 0 | 0 | 2 | 2 | 39.9 | 0 |
 | JFrog (jfrog) | commercial_research | supplemental | 10 | 10 | 0 | 0 | 0 | 0 | 29.4 | 0 |
 | Qualys (qualys) | commercial_research | supplemental | 11 | 10 | 1 | 1 | 1 | 2 | 37.2 | 2 |
 | Tenable (tenable) | commercial_research | supplemental | 12 | 10 | 2 | 0 | 3 | 3 | 39.4 | 2 |
 | Hack The Box (hackthebox) | commercial_research | supplemental | 10 | 9 | 1 | 0 | 1 | 1 | 31.2 | 1 |
-| SANS ISC (sansisc) | research | supplemental | 9 | 9 | 0 | 0 | 0 | 0 | 25.6 | 0 |
-| Trail of Bits (trailofbits) | research | supplemental | 9 | 9 | 0 | 0 | 0 | 2 | 42.1 | 1 |
+| SANS ISC (sansisc) | research | supplemental | 9 | 9 | 0 | 0 | 0 | 0 | 25.5 | 0 |
+| Trail of Bits (trailofbits) | research | supplemental | 9 | 9 | 0 | 0 | 0 | 2 | 42.0 | 1 |
 | CISA News (cisanews) | authority | core | 6 | 6 | 0 | 0 | 0 | 0 | 34.1 | 2 |
 | Help Net Security Mobile (helpnet_mobile) | specialist_press | supplemental | 5 | 5 | 0 | 0 | 0 | 0 | 30.7 | 0 |
 | Intruder (intruder) | commercial_research | supplemental | 5 | 5 | 0 | 0 | 0 | 0 | 38.1 | 0 |
