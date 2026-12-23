@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T11:43:25Z",
+  "generatedAt": "2026-12-23T11:52:39Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 30.7,
@@ -781,7 +781,7 @@
       "weight": 72
     },
     "record": {
-      "avg_score": 37.5,
+      "avg_score": 37.4,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
@@ -858,7 +858,7 @@
     },
     "securityaffairs": {
       "avg_score": 46.1,
-      "breaking": 3,
+      "breaking": 2,
       "commercial_interest": false,
       "cve_items": 8,
       "discarded": 2,
@@ -869,7 +869,7 @@
       "kind": "independent_press",
       "name": "Security Affairs",
       "poc_items": 6,
-      "primary_stories": 3,
+      "primary_stories": 2,
       "role": "reporting",
       "status": "supplemental",
       "stories": 9,
@@ -1078,7 +1078,7 @@
       "kind": "specialist_press",
       "name": "The Hacker News",
       "poc_items": 10,
-      "primary_stories": 8,
+      "primary_stories": 9,
       "role": "reporting",
       "status": "supplemental",
       "stories": 18,
