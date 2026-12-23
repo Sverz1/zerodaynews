@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-23T06:10:51.779866Z
-- Notizie: 1631 · selezionate: 1536 · scartate: 95
+- Snapshot: 2026-12-23T06:20:56.258026Z
+- Notizie: 1633 · selezionate: 1538 · scartate: 95
 - Notizie con PoC: 128 · link PoC archiviati: 4382
 - PoC locali: 1132
 
 ## Giorni
 
-- [2026-12-23](2026-12-23.md) — 8 notizie
+- [2026-12-23](2026-12-23.md) — 10 notizie
 - [2026-12-22](2026-12-22.md) — 165 notizie
 - [2026-12-21](2026-12-21.md) — 123 notizie
 - [2026-12-20](2026-12-20.md) — 18 notizie
@@ -73,18 +73,18 @@
 - **cloud** — 163 notizie
 - **crypto** — 92 notizie
 - **difesa** — 306 notizie
-- **identita** — 121 notizie
+- **identita** — 122 notizie
 - **malware** — 572 notizie
 - **mobile** — 69 notizie
-- **network** — 152 notizie
+- **network** — 154 notizie
 - **ot** — 46 notizie
 - **policy** — 123 notizie
-- **redteam** — 510 notizie
+- **redteam** — 512 notizie
 - **ricerca** — 220 notizie
 - **supply** — 50 notizie
 - **threatintel** — 5 notizie
-- **vulnerabilita** — 709 notizie
-- **webapp** — 237 notizie
+- **vulnerabilita** — 711 notizie
+- **webapp** — 239 notizie
 
 ## Fonti
 
@@ -120,7 +120,7 @@
 - **metasploit_blog** — 5 notizie
 - **microsoft_security** — 16 notizie
 - **offsec** — 16 notizie
-- **osssec** — 49 notizie
+- **osssec** — 51 notizie
 - **portswiggerresearch** — 11 notizie
 - **projectdiscovery** — 1 notizie
 - **projectzero** — 5 notizie
@@ -342,6 +342,8 @@
 - **CVE-2026-155334** — 1 notizie
 - **CVE-2026-155801** — 1 notizie
 - **CVE-2026-155802** — 1 notizie
+- **CVE-2026-156462** — 1 notizie
+- **CVE-2026-156463** — 1 notizie
 - **CVE-2026-156512** — 1 notizie
 - **CVE-2026-15911** — 1 notizie
 - **CVE-2026-20961** — 1 notizie
@@ -397,6 +399,8 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | Mail-Make versions before 0.24.0 for Perl (7 CVEs) |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | microsoft_security | Defending against a critical JSON.parse vulnerability in Node.js |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | CryptX versions before 0.092_001 for Perl (2 CVEs) |
+| [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | CVE-2026-156463: Apache APISIX Ingress Controller: Secret disclosure via Ingress and Gateway API resources |
+| [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | CVE-2026-156462: Apache APISIX Ingress Controller: Unauthenticated access to admission webhook validation |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | CHI for Perl (5 CVEs) |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | helpnet | Blame for AI agent misbehavior falls on vendors and staff almost equally |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | helpnet | A 90-day plan for securing enterprise AI |
