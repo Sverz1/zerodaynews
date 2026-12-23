@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-23T04:20:52.083871Z
-- Notizie: 1627 · selezionate: 1532 · scartate: 95
+- Snapshot: 2026-12-23T04:31:28.271026Z
+- Notizie: 1628 · selezionate: 1533 · scartate: 95
 - Notizie con PoC: 128 · link PoC archiviati: 4382
 - PoC locali: 1132
 
 ## Giorni
 
-- [2026-12-23](2026-12-23.md) — 4 notizie
+- [2026-12-23](2026-12-23.md) — 5 notizie
 - [2026-12-22](2026-12-22.md) — 165 notizie
 - [2026-12-21](2026-12-21.md) — 123 notizie
 - [2026-12-20](2026-12-20.md) — 18 notizie
@@ -72,9 +72,9 @@
 - **breach** — 308 notizie
 - **cloud** — 163 notizie
 - **crypto** — 92 notizie
-- **difesa** — 303 notizie
-- **identita** — 120 notizie
-- **malware** — 571 notizie
+- **difesa** — 304 notizie
+- **identita** — 121 notizie
+- **malware** — 572 notizie
 - **mobile** — 69 notizie
 - **network** — 152 notizie
 - **ot** — 46 notizie
@@ -118,7 +118,7 @@
 - **malwarebytes** — 26 notizie
 - **metasploit** — 8 notizie
 - **metasploit_blog** — 5 notizie
-- **microsoft_security** — 15 notizie
+- **microsoft_security** — 16 notizie
 - **offsec** — 16 notizie
 - **osssec** — 49 notizie
 - **portswiggerresearch** — 11 notizie
@@ -392,6 +392,7 @@
 
 | Data | Stato | Categoria | Fonte | Titolo |
 | --- | --- | --- | --- | --- |
+| [2026-12-23](2026-12-23.md) | Selezionata | malware | microsoft_security | Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | Mail-Make versions before 0.24.0 for Perl (7 CVEs) |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | microsoft_security | Defending against a critical JSON.parse vulnerability in Node.js |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | CryptX versions before 0.092_001 for Perl (2 CVEs) |
