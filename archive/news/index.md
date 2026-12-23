@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-23T23:01:25.764509Z
-- Notizie: 1735 · selezionate: 1625 · scartate: 110
+- Snapshot: 2026-12-23T23:10:50.198905Z
+- Notizie: 1736 · selezionate: 1625 · scartate: 111
 - Notizie con PoC: 134 · link PoC archiviati: 4551
 - PoC locali: 1140
 
 ## Giorni
 
-- [2026-12-23](2026-12-23.md) — 95 notizie
+- [2026-12-23](2026-12-23.md) — 96 notizie
 - [2026-12-22](2026-12-22.md) — 170 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
 - [2026-12-20](2026-12-20.md) — 18 notizie
@@ -74,7 +74,7 @@
 - **crypto** — 98 notizie
 - **difesa** — 332 notizie
 - **identita** — 131 notizie
-- **malware** — 606 notizie
+- **malware** — 607 notizie
 - **mobile** — 77 notizie
 - **network** — 160 notizie
 - **ot** — 46 notizie
@@ -142,7 +142,7 @@
 - **theregister** — 48 notizie
 - **thn** — 80 notizie
 - **trailofbits** — 9 notizie
-- **unit42** — 17 notizie
+- **unit42** — 18 notizie
 - **watchtowr** — 1 notizie
 - **welivesecurity** — 59 notizie
 - **wired** — 26 notizie
@@ -493,6 +493,7 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | securityweek_gnews | AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | helpnet | A 90-day plan for securing enterprise AI |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | thn | 548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability |
+| [2026-12-23](2026-12-23.md) | Scartata | malware | unit42 | 2026 Wrapped: Unit 42 Insights Edition |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | darkreading | 'SyncPress' Campaign Kicks Off WordPress Attackapalooza |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | snyk | pymilvus 3.0.6: How a Hijacked sre-ci-robot Account Shipped a Credential Stealer Through Trusted Publishing |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | osssec | hashcat 8.0.0: --restore quoting bypass in fish/PowerShell (incomplete CVE-2026-68766 fix), --debug-mode stack leak |
