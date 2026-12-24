@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-24T13:01:41.011318Z
-- Notizie: 1777 · selezionate: 1663 · scartate: 114
+- Snapshot: 2026-12-24T13:11:21.337920Z
+- Notizie: 1779 · selezionate: 1665 · scartate: 114
 - Notizie con PoC: 142 · link PoC archiviati: 4683
 - PoC locali: 1150
 
 ## Giorni
 
-- [2026-12-24](2026-12-24.md) — 40 notizie
+- [2026-12-24](2026-12-24.md) — 42 notizie
 - [2026-12-23](2026-12-23.md) — 103 notizie
 - [2026-12-22](2026-12-22.md) — 170 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
@@ -69,9 +69,9 @@
 - **ai** — 428 notizie
 - **altro** — 48 notizie
 - **analisi** — 2 notizie
-- **breach** — 338 notizie
-- **cloud** — 177 notizie
-- **crypto** — 102 notizie
+- **breach** — 339 notizie
+- **cloud** — 178 notizie
+- **crypto** — 103 notizie
 - **difesa** — 337 notizie
 - **identita** — 135 notizie
 - **malware** — 615 notizie
@@ -83,7 +83,7 @@
 - **ricerca** — 231 notizie
 - **supply** — 52 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 776 notizie
+- **vulnerabilita** — 777 notizie
 - **webapp** — 255 notizie
 
 ## Fonti
@@ -130,7 +130,7 @@
 - **sansisc** — 9 notizie
 - **securelist** — 14 notizie
 - **securityaffairs** — 33 notizie
-- **securityweek_gnews** — 139 notizie
+- **securityweek_gnews** — 141 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 24 notizie
 - **sonatype** — 12 notizie
@@ -421,6 +421,7 @@
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | securityaffairs | U.S. CISA adds Quantum CatDV Server and Six Apart Movable Type flaws to its Known Exploited Vulnerabilities catalog |
 | [2026-12-24](2026-12-24.md) | Selezionata | breach | record | SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington |
 | [2026-12-24](2026-12-24.md) | Selezionata | malware | certagid | Sintesi riepilogativa delle campagne malevole nella settimana del 19 - 24 Dicembre |
+| [2026-12-24](2026-12-24.md) | Selezionata | breach | securityweek_gnews | ScyllaDB Cloud Breach Exposes Customer Data and Source Code |
 | [2026-12-24](2026-12-24.md) | Selezionata | cloud | thn | Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure |
 | [2026-12-24](2026-12-24.md) | Scartata | vulnerabilita | osssec | Re: CVE request for denial of service in intarweb (HTTP library for CHICKEN) |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | securityweek_gnews | Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal |
@@ -450,6 +451,7 @@
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | CVE-2026-149924: HTTP::Promise versions before 0.8.0 for Perl free the headers of a request still in use when cloning it to follow a redirect |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | CVE-2026-146782: Apache Beam ElasticsearchIO: Java SDK ElasticsearchIO bulk request injection |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | CVE-2026-130487: JSON::YY versions before 0.07 for Perl allow stack exhaustion via unbounded recursion when decoding deeply nested JSON |
+| [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | securityweek_gnews | CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | BenchProctor 2026.12.23: Scorer 3.0.0, broken-check vulnerable cases, and C/C++ sanitizer verification |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | thn | Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw |
 | [2026-12-24](2026-12-24.md) | Selezionata | cloud | osssec | Apache Artemis: 17 CVEs fixed in 2.58.0 |
