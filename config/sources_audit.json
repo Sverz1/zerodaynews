@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T11:03:30Z",
+  "generatedAt": "2026-12-24T11:13:54Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 29.7,
@@ -97,7 +97,7 @@
       "weight": 78
     },
     "certagid": {
-      "avg_score": 35.4,
+      "avg_score": 35.3,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -135,7 +135,7 @@
       "weight": 72
     },
     "cisa": {
-      "avg_score": 65.2,
+      "avg_score": 65.1,
       "breaking": 2,
       "commercial_interest": false,
       "cve_items": 31,
