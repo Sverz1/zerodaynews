@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-24T06:21:14.609672Z
-- Notizie: 1753 · selezionate: 1641 · scartate: 112
+- Snapshot: 2026-12-24T06:31:11.925612Z
+- Notizie: 1754 · selezionate: 1642 · scartate: 112
 - Notizie con PoC: 141 · link PoC archiviati: 4675
 - PoC locali: 1149
 
 ## Giorni
 
-- [2026-12-24](2026-12-24.md) — 18 notizie
+- [2026-12-24](2026-12-24.md) — 19 notizie
 - [2026-12-23](2026-12-23.md) — 102 notizie
 - [2026-12-22](2026-12-22.md) — 170 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
@@ -74,7 +74,7 @@
 - **crypto** — 101 notizie
 - **difesa** — 332 notizie
 - **identita** — 132 notizie
-- **malware** — 609 notizie
+- **malware** — 610 notizie
 - **mobile** — 79 notizie
 - **network** — 164 notizie
 - **ot** — 45 notizie
@@ -106,7 +106,7 @@
 - **fulldisclosure** — 27 notizie
 - **githubsecurity** — 4 notizie
 - **hackernews** — 36 notizie
-- **hackread** — 25 notizie
+- **hackread** — 26 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 57 notizie
 - **helpnet_mobile** — 6 notizie
@@ -431,6 +431,7 @@
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | CVE-2026-130487: JSON::YY versions before 0.07 for Perl allow stack exhaustion via unbounded recursion when decoding deeply nested JSON |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | BenchProctor 2026.12.23: Scorer 3.0.0, broken-check vulnerable cases, and C/C++ sanitizer verification |
 | [2026-12-24](2026-12-24.md) | Selezionata | cloud | osssec | Apache Artemis: 17 CVEs fixed in 2.58.0 |
+| [2026-12-24](2026-12-24.md) | Selezionata | malware | hackread | Akamai Mitigated Over 1,000 DDoS Attacks on Rockstar Games Since August |
 | [2026-12-23](2026-12-23.md) | Selezionata | ricerca | sansisc | Wireshark's Process Metadata Capture, (Wed, Dec 23rd) |
 | [2026-12-23](2026-12-23.md) | Selezionata | altro | thn | Why Helpdesk Verification Has to Work Both Ways |
 | [2026-12-23](2026-12-23.md) | Selezionata | mobile | thn | WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats |
