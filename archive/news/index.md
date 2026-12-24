@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-24T10:20:52.925524Z
-- Notizie: 1769 · selezionate: 1656 · scartate: 113
+- Snapshot: 2026-12-24T10:31:12.580726Z
+- Notizie: 1770 · selezionate: 1657 · scartate: 113
 - Notizie con PoC: 142 · link PoC archiviati: 4683
 - PoC locali: 1150
 
 ## Giorni
 
-- [2026-12-24](2026-12-24.md) — 33 notizie
+- [2026-12-24](2026-12-24.md) — 34 notizie
 - [2026-12-23](2026-12-23.md) — 102 notizie
 - [2026-12-22](2026-12-22.md) — 170 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
@@ -83,7 +83,7 @@
 - **ricerca** — 230 notizie
 - **supply** — 52 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 771 notizie
+- **vulnerabilita** — 772 notizie
 - **webapp** — 255 notizie
 
 ## Fonti
@@ -110,7 +110,7 @@
 - **hackthebox** — 10 notizie
 - **helpnet** — 57 notizie
 - **helpnet_mobile** — 6 notizie
-- **infosecuritymag** — 247 notizie
+- **infosecuritymag** — 248 notizie
 - **intruder** — 5 notizie
 - **jfrog** — 10 notizie
 - **kev** — 81 notizie
@@ -432,6 +432,7 @@
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | JSON-Schema-Validate versions before 0.9.3 for Perl (5 CVEs) |
 | [2026-12-24](2026-12-24.md) | Selezionata | identita | helpnet | Healthcare has the worst record on identity recovery testing |
 | [2026-12-24](2026-12-24.md) | Selezionata | malware | thn | Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files |
+| [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | infosecuritymag | HAECHI VII Operation Yields $142m in Seized Assets |
 | [2026-12-24](2026-12-24.md) | Selezionata | policy | thecyberexpress | European Logistics Firms Targeted in Multi-Stage Spyware and Phishing Campaign |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | securelist | Detecting OS vulnerabilities: the problems we faced and how we solved them in Kaspersky VM |
 | [2026-12-24](2026-12-24.md) | Selezionata | malware | infosecuritymag | Demon Cookies Kit Fakes Adobe Sign to Target Microsoft 365 |

@@ -1,11 +1,11 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-24T10:23:09Z
+Generated: 2026-12-24T10:34:20Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 247 | 245 | 2 | 0 | 1 | 2 | 32.7 | 13 |
-| BleepingComputer (bleeping_gnews) | aggregator | discovery | 158 | 148 | 10 | 0 | 0 | 0 | 29.6 | 22 |
+| Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 248 | 246 | 2 | 0 | 1 | 2 | 32.8 | 13 |
+| BleepingComputer (bleeping_gnews) | aggregator | discovery | 158 | 148 | 10 | 0 | 0 | 0 | 29.5 | 22 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 138 | 129 | 9 | 0 | 0 | 0 | 28.4 | 18 |
 | The Hacker News (thn) | specialist_press | supplemental | 84 | 83 | 1 | 3 | 9 | 12 | 43.9 | 21 |
 | CISA KEV (kev) | authority | core | 81 | 81 | 0 | 0 | 9 | 53 | 73.0 | 8 |
@@ -49,8 +49,8 @@ Generated: 2026-12-24T10:23:09Z
 | Qualys (qualys) | commercial_research | supplemental | 11 | 10 | 1 | 0 | 1 | 2 | 37.1 | 1 |
 | Tenable (tenable) | commercial_research | supplemental | 12 | 10 | 2 | 0 | 3 | 3 | 39.1 | 2 |
 | Hack The Box (hackthebox) | commercial_research | supplemental | 10 | 9 | 1 | 0 | 1 | 1 | 31.2 | 1 |
-| SANS ISC (sansisc) | research | supplemental | 9 | 9 | 0 | 0 | 0 | 0 | 25.0 | 0 |
-| Trail of Bits (trailofbits) | research | supplemental | 9 | 9 | 0 | 0 | 0 | 2 | 41.7 | 1 |
+| SANS ISC (sansisc) | research | supplemental | 9 | 9 | 0 | 0 | 0 | 0 | 24.9 | 0 |
+| Trail of Bits (trailofbits) | research | supplemental | 9 | 9 | 0 | 0 | 0 | 2 | 41.6 | 1 |
 | CISA News (cisanews) | authority | core | 6 | 6 | 0 | 0 | 0 | 0 | 34.1 | 2 |
 | Help Net Security Mobile (helpnet_mobile) | specialist_press | supplemental | 6 | 6 | 0 | 0 | 0 | 0 | 31.8 | 0 |
 | Intruder (intruder) | commercial_research | supplemental | 5 | 5 | 0 | 0 | 0 | 0 | 37.7 | 0 |

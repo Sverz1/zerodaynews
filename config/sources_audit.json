@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T10:23:09Z",
+  "generatedAt": "2026-12-24T10:34:20Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 29.7,
@@ -59,7 +59,7 @@
       "weight": 72
     },
     "bleeping_gnews": {
-      "avg_score": 29.6,
+      "avg_score": 29.5,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -458,14 +458,14 @@
       "weight": 78
     },
     "infosecuritymag": {
-      "avg_score": 32.7,
+      "avg_score": 32.8,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 2,
       "discarded": 2,
       "hot": 1,
-      "items": 247,
-      "kept": 245,
+      "items": 248,
+      "kept": 246,
       "kept_ratio": 0.992,
       "kind": "independent_press",
       "name": "Infosecurity Magazine",
@@ -819,7 +819,7 @@
       "weight": 84
     },
     "sansisc": {
-      "avg_score": 25.0,
+      "avg_score": 24.9,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -1085,7 +1085,7 @@
       "weight": 78
     },
     "trailofbits": {
-      "avg_score": 41.7,
+      "avg_score": 41.6,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 2,
