@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-24T13:51:13.080242Z
-- Notizie: 1781 · selezionate: 1667 · scartate: 114
+- Snapshot: 2026-12-24T14:01:30.141514Z
+- Notizie: 1782 · selezionate: 1668 · scartate: 114
 - Notizie con PoC: 142 · link PoC archiviati: 4686
 - PoC locali: 1152
 
 ## Giorni
 
-- [2026-12-24](2026-12-24.md) — 44 notizie
+- [2026-12-24](2026-12-24.md) — 45 notizie
 - [2026-12-23](2026-12-23.md) — 103 notizie
 - [2026-12-22](2026-12-22.md) — 170 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
@@ -66,10 +66,10 @@
 
 ## Categorie
 
-- **ai** — 429 notizie
+- **ai** — 430 notizie
 - **altro** — 49 notizie
 - **analisi** — 2 notizie
-- **breach** — 339 notizie
+- **breach** — 340 notizie
 - **cloud** — 178 notizie
 - **crypto** — 103 notizie
 - **difesa** — 337 notizie
@@ -83,7 +83,7 @@
 - **ricerca** — 231 notizie
 - **supply** — 52 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 778 notizie
+- **vulnerabilita** — 779 notizie
 - **webapp** — 255 notizie
 
 ## Fonti
@@ -101,7 +101,7 @@
 - **crowdstrike** — 11 notizie
 - **cyberscoop** — 19 notizie
 - **cybersecurity360** — 33 notizie
-- **darkreading** — 62 notizie
+- **darkreading** — 63 notizie
 - **exploitdb** — 13 notizie
 - **fulldisclosure** — 27 notizie
 - **githubsecurity** — 4 notizie
@@ -456,6 +456,7 @@
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | securityweek_gnews | CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | BenchProctor 2026.12.23: Scorer 3.0.0, broken-check vulnerable cases, and C/C++ sanitizer verification |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | thn | Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw |
+| [2026-12-24](2026-12-24.md) | Selezionata | breach | darkreading | As AI Finds More Flaws, Insurers Debate the Breach Risk |
 | [2026-12-24](2026-12-24.md) | Selezionata | cloud | osssec | Apache Artemis: 17 CVEs fixed in 2.58.0 |
 | [2026-12-24](2026-12-24.md) | Selezionata | malware | hackread | Akamai Mitigated Over 1,000 DDoS Attacks on Rockstar Games Since August |
 | [2026-12-23](2026-12-23.md) | Selezionata | ricerca | sansisc | Wireshark's Process Metadata Capture, (Wed, Dec 23rd) |

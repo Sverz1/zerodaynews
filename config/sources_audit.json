@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T13:53:13Z",
+  "generatedAt": "2026-12-24T14:03:46Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 29.5,
@@ -274,9 +274,9 @@
       "cve_items": 1,
       "discarded": 4,
       "hot": 1,
-      "items": 62,
-      "kept": 58,
-      "kept_ratio": 0.935,
+      "items": 63,
+      "kept": 59,
+      "kept_ratio": 0.937,
       "kind": "specialist_press",
       "name": "Dark Reading",
       "poc_items": 1,
@@ -477,7 +477,7 @@
       "weight": 82
     },
     "intruder": {
-      "avg_score": 37.7,
+      "avg_score": 37.6,
       "breaking": 0,
       "commercial_interest": true,
       "cve_items": 1,
@@ -781,7 +781,7 @@
       "weight": 72
     },
     "record": {
-      "avg_score": 35.8,
+      "avg_score": 35.7,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
