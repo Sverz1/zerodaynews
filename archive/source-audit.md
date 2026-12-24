@@ -1,22 +1,22 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-24T01:42:02Z
+Generated: 2026-12-24T01:44:56Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 246 | 244 | 2 | 0 | 1 | 2 | 32.8 | 12 |
 | BleepingComputer (bleeping_gnews) | aggregator | discovery | 157 | 147 | 10 | 0 | 0 | 0 | 29.8 | 22 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 136 | 127 | 9 | 0 | 0 | 0 | 28.6 | 18 |
-| CISA KEV (kev) | authority | core | 81 | 81 | 0 | 0 | 14 | 52 | 73.0 | 9 |
-| The Hacker News (thn) | specialist_press | supplemental | 80 | 79 | 1 | 0 | 6 | 10 | 43.1 | 19 |
+| CISA KEV (kev) | authority | core | 81 | 81 | 0 | 0 | 12 | 53 | 73.1 | 9 |
+| The Hacker News (thn) | specialist_press | supplemental | 80 | 79 | 1 | 1 | 7 | 11 | 43.2 | 20 |
 | oss-sec (osssec) | community | supplemental | 66 | 65 | 1 | 0 | 0 | 1 | 49.1 | 2 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 62 | 58 | 4 | 0 | 1 | 1 | 32.9 | 4 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 57 | 51 | 6 | 0 | 0 | 1 | 27.7 | 6 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 55 | 49 | 6 | 0 | 2 | 2 | 31.2 | 6 |
 | Wiz (wiz) | commercial_research | supplemental | 55 | 48 | 7 | 0 | 2 | 6 | 33.0 | 6 |
 | The Register (theregister) | independent_press | supplemental | 48 | 43 | 5 | 0 | 2 | 3 | 33.1 | 9 |
-| CISA (cisa) | authority | core | 31 | 31 | 0 | 2 | 6 | 8 | 65.0 | 4 |
-| Security Affairs (securityaffairs) | independent_press | supplemental | 32 | 30 | 2 | 1 | 6 | 6 | 45.5 | 9 |
+| CISA (cisa) | authority | core | 31 | 31 | 0 | 2 | 6 | 9 | 65.2 | 4 |
+| Security Affairs (securityaffairs) | independent_press | supplemental | 32 | 30 | 2 | 2 | 7 | 8 | 45.8 | 9 |
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 31 | 27 | 4 | 0 | 0 | 0 | 33.1 | 2 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 27 | 27 | 0 | 0 | 0 | 0 | 30.4 | 2 |
 | Sysdig (sysdig) | commercial_research | supplemental | 29 | 27 | 2 | 0 | 0 | 4 | 33.3 | 4 |
