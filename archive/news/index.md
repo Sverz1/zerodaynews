@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-24T15:31:11.873288Z
-- Notizie: 1789 · selezionate: 1675 · scartate: 114
+- Snapshot: 2026-12-24T15:41:14.451260Z
+- Notizie: 1790 · selezionate: 1676 · scartate: 114
 - Notizie con PoC: 142 · link PoC archiviati: 4686
 - PoC locali: 1152
 
 ## Giorni
 
-- [2026-12-24](2026-12-24.md) — 50 notizie
+- [2026-12-24](2026-12-24.md) — 51 notizie
 - [2026-12-23](2026-12-23.md) — 104 notizie
 - [2026-12-22](2026-12-22.md) — 170 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
@@ -69,7 +69,7 @@
 - **ai** — 432 notizie
 - **altro** — 52 notizie
 - **analisi** — 2 notizie
-- **breach** — 341 notizie
+- **breach** — 342 notizie
 - **cloud** — 178 notizie
 - **crypto** — 103 notizie
 - **difesa** — 337 notizie
@@ -129,7 +129,7 @@
 - **record** — 26 notizie
 - **sansisc** — 9 notizie
 - **securelist** — 14 notizie
-- **securityaffairs** — 33 notizie
+- **securityaffairs** — 34 notizie
 - **securityweek_gnews** — 143 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 24 notizie
@@ -451,6 +451,7 @@
 | [2026-12-24](2026-12-24.md) | Selezionata | malware | infosecuritymag | Demon Cookies Kit Fakes Adobe Sign to Target Microsoft 365 |
 | [2026-12-24](2026-12-24.md) | Selezionata | difesa | agendadigitale | Cybersecurity, come l’Italia affronta il 2027: la strategia e i decreti |
 | [2026-12-24](2026-12-24.md) | Selezionata | mobile | helpnet | Cybercriminals find new ways to weaponize AI in Android malware |
+| [2026-12-24](2026-12-24.md) | Selezionata | breach | securityaffairs | Cyberattack on France’s Interior Ministry Exposes Sensitive Police Data |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | cybersecurity360 | Cyber attacchi, è escalation e il 2027 si annuncia terribile: ecco perché |
 | [2026-12-24](2026-12-24.md) | Selezionata | ricerca | infosecuritymag | Com-Linked Murder Plot Not an Isolated Incident, Researcher Warns |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | CVE-2026-158693: URI::Template versions from 0.14_01 before 0.25 for Perl allow checks on template values to be bypassed via NFKC normalization before percent-encoding |
