@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-24T11:51:17.224558Z
-- Notizie: 1775 · selezionate: 1662 · scartate: 113
+- Snapshot: 2026-12-24T12:01:24.101308Z
+- Notizie: 1776 · selezionate: 1663 · scartate: 113
 - Notizie con PoC: 142 · link PoC archiviati: 4683
 - PoC locali: 1150
 
 ## Giorni
 
-- [2026-12-24](2026-12-24.md) — 39 notizie
+- [2026-12-24](2026-12-24.md) — 40 notizie
 - [2026-12-23](2026-12-23.md) — 102 notizie
 - [2026-12-22](2026-12-22.md) — 170 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
@@ -72,7 +72,7 @@
 - **breach** — 338 notizie
 - **cloud** — 177 notizie
 - **crypto** — 102 notizie
-- **difesa** — 336 notizie
+- **difesa** — 337 notizie
 - **identita** — 135 notizie
 - **malware** — 615 notizie
 - **mobile** — 79 notizie
@@ -115,7 +115,7 @@
 - **jfrog** — 10 notizie
 - **kev** — 81 notizie
 - **krebsonsecurity** — 11 notizie
-- **malwarebytes** — 29 notizie
+- **malwarebytes** — 30 notizie
 - **metasploit** — 8 notizie
 - **metasploit_blog** — 5 notizie
 - **microsoft_security** — 17 notizie
@@ -434,6 +434,7 @@
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | Lemonldap-NG-Portal for Perl (14 CVEs) |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | Lemonldap-NG-Common for Perl (2 CVEs) |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | JSON-Schema-Validate versions before 0.9.3 for Perl (5 CVEs) |
+| [2026-12-24](2026-12-24.md) | Selezionata | difesa | malwarebytes | How to set up your new phone safely this Christmas |
 | [2026-12-24](2026-12-24.md) | Selezionata | identita | helpnet | Healthcare has the worst record on identity recovery testing |
 | [2026-12-24](2026-12-24.md) | Selezionata | malware | thn | Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | infosecuritymag | HAECHI VII Operation Yields $142m in Seized Assets |
