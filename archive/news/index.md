@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-24T09:31:08.484519Z
-- Notizie: 1765 · selezionate: 1652 · scartate: 113
-- Notizie con PoC: 141 · link PoC archiviati: 4680
+- Snapshot: 2026-12-24T09:40:56.885227Z
+- Notizie: 1769 · selezionate: 1656 · scartate: 113
+- Notizie con PoC: 142 · link PoC archiviati: 4683
 - PoC locali: 1150
 
 ## Giorni
 
-- [2026-12-24](2026-12-24.md) — 29 notizie
+- [2026-12-24](2026-12-24.md) — 33 notizie
 - [2026-12-23](2026-12-23.md) — 102 notizie
 - [2026-12-22](2026-12-22.md) — 170 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
@@ -66,24 +66,24 @@
 
 ## Categorie
 
-- **ai** — 426 notizie
+- **ai** — 427 notizie
 - **altro** — 48 notizie
 - **analisi** — 2 notizie
-- **breach** — 337 notizie
-- **cloud** — 176 notizie
-- **crypto** — 101 notizie
+- **breach** — 338 notizie
+- **cloud** — 177 notizie
+- **crypto** — 102 notizie
 - **difesa** — 335 notizie
-- **identita** — 133 notizie
-- **malware** — 613 notizie
+- **identita** — 134 notizie
+- **malware** — 614 notizie
 - **mobile** — 79 notizie
 - **network** — 166 notizie
 - **ot** — 45 notizie
-- **policy** — 135 notizie
-- **redteam** — 551 notizie
-- **ricerca** — 229 notizie
+- **policy** — 136 notizie
+- **redteam** — 554 notizie
+- **ricerca** — 230 notizie
 - **supply** — 52 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 769 notizie
+- **vulnerabilita** — 771 notizie
 - **webapp** — 255 notizie
 
 ## Fonti
@@ -126,10 +126,10 @@
 - **projectzero** — 5 notizie
 - **qualys** — 11 notizie
 - **rapid7** — 21 notizie
-- **record** — 24 notizie
+- **record** — 25 notizie
 - **sansisc** — 9 notizie
 - **securelist** — 14 notizie
-- **securityaffairs** — 32 notizie
+- **securityaffairs** — 33 notizie
 - **securityweek_gnews** — 138 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 24 notizie
@@ -140,7 +140,7 @@
 - **thecyberexpress** — 17 notizie
 - **thedfirreport** — 1 notizie
 - **theregister** — 48 notizie
-- **thn** — 82 notizie
+- **thn** — 84 notizie
 - **trailofbits** — 9 notizie
 - **unit42** — 18 notizie
 - **watchtowr** — 1 notizie
@@ -185,6 +185,7 @@
 - **CVE-2026-103406** — 1 notizie
 - **CVE-2026-103861** — 1 notizie
 - **CVE-2026-105519** — 7 notizie
+- **CVE-2026-107101** — 1 notizie
 - **CVE-2026-107234** — 1 notizie
 - **CVE-2026-107235** — 1 notizie
 - **CVE-2026-107749** — 1 notizie
@@ -229,7 +230,7 @@
 - **CVE-2026-125426** — 1 notizie
 - **CVE-2026-125427** — 1 notizie
 - **CVE-2026-125428** — 1 notizie
-- **CVE-2026-125615** — 2 notizie
+- **CVE-2026-125615** — 3 notizie
 - **CVE-2026-125958** — 1 notizie
 - **CVE-2026-127148** — 1 notizie
 - **CVE-2026-127506** — 2 notizie
@@ -291,7 +292,7 @@
 - **CVE-2026-143945** — 2 notizie
 - **CVE-2026-144285** — 1 notizie
 - **CVE-2026-144435** — 1 notizie
-- **CVE-2026-144980** — 2 notizie
+- **CVE-2026-144980** — 3 notizie
 - **CVE-2026-145459** — 5 notizie
 - **CVE-2026-145693** — 2 notizie
 - **CVE-2026-145705** — 6 notizie
@@ -417,6 +418,9 @@
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | rsyslog: 4 security advisories published 2026-12-23 |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | librelp: librelp 2.0.0: a failed TLS handshake can crash an OpenSSL listener when DNS lookups are enabled (GHSA-cw63-pvgg-6rvr (CVE-2026-151663)) |
 | [2026-12-24](2026-12-24.md) | Selezionata | breach | thecyberexpress | Unsecured CheckerCCV Backend Exposes 7.7 Million Payment Cards |
+| [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | securityaffairs | U.S. CISA adds Quantum CatDV Server and Six Apart Movable Type flaws to its Known Exploited Vulnerabilities catalog |
+| [2026-12-24](2026-12-24.md) | Selezionata | breach | record | SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington |
+| [2026-12-24](2026-12-24.md) | Selezionata | cloud | thn | Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure |
 | [2026-12-24](2026-12-24.md) | Scartata | vulnerabilita | osssec | Re: CVE request for denial of service in intarweb (HTTP library for CHICKEN) |
 | [2026-12-24](2026-12-24.md) | Selezionata | difesa | securityweek_gnews | Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner |
 | [2026-12-24](2026-12-24.md) | Selezionata | malware | helpnet_mobile | Mobile phishing on employee devices is up 380% |
@@ -440,6 +444,7 @@
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | CVE-2026-146782: Apache Beam ElasticsearchIO: Java SDK ElasticsearchIO bulk request injection |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | CVE-2026-130487: JSON::YY versions before 0.07 for Perl allow stack exhaustion via unbounded recursion when decoding deeply nested JSON |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | BenchProctor 2026.12.23: Scorer 3.0.0, broken-check vulnerable cases, and C/C++ sanitizer verification |
+| [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | thn | Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw |
 | [2026-12-24](2026-12-24.md) | Selezionata | cloud | osssec | Apache Artemis: 17 CVEs fixed in 2.58.0 |
 | [2026-12-24](2026-12-24.md) | Selezionata | malware | hackread | Akamai Mitigated Over 1,000 DDoS Attacks on Rockstar Games Since August |
 | [2026-12-23](2026-12-23.md) | Selezionata | ricerca | sansisc | Wireshark's Process Metadata Capture, (Wed, Dec 23rd) |

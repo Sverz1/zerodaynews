@@ -1,14 +1,14 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-24T09:33:49Z
+Generated: 2026-12-24T09:48:07Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 247 | 245 | 2 | 0 | 1 | 2 | 32.7 | 13 |
 | BleepingComputer (bleeping_gnews) | aggregator | discovery | 158 | 148 | 10 | 0 | 0 | 0 | 29.6 | 22 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 138 | 129 | 9 | 0 | 0 | 0 | 28.5 | 18 |
-| CISA KEV (kev) | authority | core | 81 | 81 | 0 | 0 | 11 | 53 | 73.0 | 8 |
-| The Hacker News (thn) | specialist_press | supplemental | 82 | 81 | 1 | 2 | 8 | 12 | 43.4 | 21 |
+| The Hacker News (thn) | specialist_press | supplemental | 84 | 83 | 1 | 3 | 9 | 12 | 43.9 | 21 |
+| CISA KEV (kev) | authority | core | 81 | 81 | 0 | 0 | 9 | 53 | 73.0 | 8 |
 | oss-sec (osssec) | community | supplemental | 67 | 65 | 2 | 0 | 0 | 1 | 48.1 | 2 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 62 | 58 | 4 | 0 | 1 | 1 | 32.7 | 4 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 57 | 51 | 6 | 0 | 2 | 2 | 30.9 | 6 |
@@ -16,17 +16,17 @@ Generated: 2026-12-24T09:33:49Z
 | Wiz (wiz) | commercial_research | supplemental | 55 | 48 | 7 | 0 | 2 | 6 | 33.0 | 6 |
 | The Register (theregister) | independent_press | supplemental | 48 | 43 | 5 | 0 | 2 | 3 | 33.0 | 9 |
 | CISA (cisa) | authority | core | 31 | 31 | 0 | 2 | 6 | 9 | 65.2 | 4 |
-| Security Affairs (securityaffairs) | independent_press | supplemental | 32 | 30 | 2 | 2 | 7 | 8 | 45.4 | 9 |
+| Security Affairs (securityaffairs) | independent_press | supplemental | 33 | 31 | 2 | 3 | 8 | 9 | 46.7 | 10 |
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 33 | 29 | 4 | 0 | 0 | 0 | 31.8 | 2 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 27 | 27 | 0 | 0 | 0 | 0 | 30.0 | 2 |
 | Sysdig (sysdig) | commercial_research | supplemental | 29 | 27 | 2 | 0 | 0 | 4 | 33.2 | 4 |
 | Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 29 | 25 | 4 | 0 | 0 | 0 | 27.2 | 6 |
+| The Record (record) | independent_press | supplemental | 25 | 25 | 0 | 0 | 0 | 1 | 36.1 | 5 |
 | Wired Security (wired) | independent_press | supplemental | 26 | 25 | 1 | 0 | 0 | 0 | 28.2 | 0 |
 | Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 24 | 24 | 0 | 0 | 0 | 0 | 29.8 | 2 |
-| The Record (record) | independent_press | supplemental | 24 | 24 | 0 | 0 | 0 | 1 | 36.2 | 5 |
 | Hackread (hackread) | independent_press | supplemental | 26 | 22 | 4 | 1 | 1 | 1 | 30.0 | 3 |
 | CyberScoop (cyberscoop) | independent_press | supplemental | 19 | 19 | 0 | 0 | 0 | 0 | 33.2 | 2 |
-| Snyk (snyk) | commercial_research | supplemental | 24 | 19 | 5 | 0 | 0 | 1 | 26.3 | 1 |
+| Snyk (snyk) | commercial_research | supplemental | 24 | 19 | 5 | 0 | 0 | 1 | 26.2 | 1 |
 | Rapid7 (rapid7) | commercial_research | supplemental | 21 | 18 | 3 | 0 | 4 | 7 | 46.7 | 2 |
 | The Cyber Express (thecyberexpress) | independent_press | supplemental | 17 | 17 | 0 | 0 | 2 | 3 | 42.8 | 5 |
 | Unit 42 (unit42) | commercial_research | supplemental | 18 | 17 | 1 | 0 | 1 | 2 | 35.3 | 2 |
@@ -46,7 +46,7 @@ Generated: 2026-12-24T09:33:49Z
 | KrebsOnSecurity (krebsonsecurity) | specialist_press | supplemental | 11 | 11 | 0 | 0 | 0 | 0 | 31.3 | 1 |
 | PortSwigger Research (portswiggerresearch) | research | supplemental | 11 | 11 | 0 | 0 | 0 | 0 | 33.2 | 0 |
 | JFrog (jfrog) | commercial_research | supplemental | 10 | 10 | 0 | 0 | 0 | 0 | 29.4 | 0 |
-| Qualys (qualys) | commercial_research | supplemental | 11 | 10 | 1 | 1 | 1 | 2 | 37.1 | 2 |
+| Qualys (qualys) | commercial_research | supplemental | 11 | 10 | 1 | 0 | 1 | 2 | 37.1 | 1 |
 | Tenable (tenable) | commercial_research | supplemental | 12 | 10 | 2 | 0 | 3 | 3 | 39.1 | 2 |
 | Hack The Box (hackthebox) | commercial_research | supplemental | 10 | 9 | 1 | 0 | 1 | 1 | 31.2 | 1 |
 | SANS ISC (sansisc) | research | supplemental | 9 | 9 | 0 | 0 | 0 | 0 | 25.0 | 0 |
