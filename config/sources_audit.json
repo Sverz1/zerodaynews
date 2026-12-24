@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T16:23:09Z",
+  "generatedAt": "2026-12-24T16:33:52Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 29.3,
@@ -192,7 +192,7 @@
       "weight": 84
     },
     "cloudflareblog": {
-      "avg_score": 28.6,
+      "avg_score": 28.5,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -274,9 +274,9 @@
       "cve_items": 1,
       "discarded": 4,
       "hot": 1,
-      "items": 65,
-      "kept": 61,
-      "kept_ratio": 0.938,
+      "items": 66,
+      "kept": 62,
+      "kept_ratio": 0.939,
       "kind": "specialist_press",
       "name": "Dark Reading",
       "poc_items": 1,
@@ -382,15 +382,15 @@
       "weight": 48
     },
     "hackread": {
-      "avg_score": 29.6,
+      "avg_score": 28.7,
       "breaking": 1,
       "commercial_interest": false,
       "cve_items": 1,
-      "discarded": 4,
+      "discarded": 5,
       "hot": 1,
-      "items": 26,
+      "items": 27,
       "kept": 22,
-      "kept_ratio": 0.846,
+      "kept_ratio": 0.815,
       "kind": "independent_press",
       "name": "Hackread",
       "poc_items": 1,
@@ -610,7 +610,7 @@
       "weight": 72
     },
     "microsoft_security": {
-      "avg_score": 38.2,
+      "avg_score": 38.1,
       "breaking": 1,
       "commercial_interest": false,
       "cve_items": 2,
@@ -1072,8 +1072,8 @@
       "cve_items": 17,
       "discarded": 1,
       "hot": 8,
-      "items": 85,
-      "kept": 84,
+      "items": 86,
+      "kept": 85,
       "kept_ratio": 0.988,
       "kind": "specialist_press",
       "name": "The Hacker News",

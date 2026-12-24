@@ -1,14 +1,14 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-24T16:21:02.573160Z
-- Notizie: 1792 · selezionate: 1678 · scartate: 114
+- Snapshot: 2026-12-24T16:31:10.578099Z
+- Notizie: 1795 · selezionate: 1680 · scartate: 115
 - Notizie con PoC: 142 · link PoC archiviati: 4686
 - PoC locali: 1152
 
 ## Giorni
 
-- [2026-12-24](2026-12-24.md) — 53 notizie
-- [2026-12-23](2026-12-23.md) — 104 notizie
+- [2026-12-24](2026-12-24.md) — 55 notizie
+- [2026-12-23](2026-12-23.md) — 105 notizie
 - [2026-12-22](2026-12-22.md) — 170 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
 - [2026-12-20](2026-12-20.md) — 18 notizie
@@ -66,24 +66,24 @@
 
 ## Categorie
 
-- **ai** — 432 notizie
+- **ai** — 435 notizie
 - **altro** — 52 notizie
 - **analisi** — 2 notizie
-- **breach** — 343 notizie
+- **breach** — 344 notizie
 - **cloud** — 178 notizie
 - **crypto** — 103 notizie
-- **difesa** — 337 notizie
+- **difesa** — 339 notizie
 - **identita** — 135 notizie
-- **malware** — 617 notizie
+- **malware** — 618 notizie
 - **mobile** — 79 notizie
 - **network** — 169 notizie
 - **ot** — 45 notizie
 - **policy** — 138 notizie
-- **redteam** — 557 notizie
-- **ricerca** — 232 notizie
+- **redteam** — 558 notizie
+- **ricerca** — 233 notizie
 - **supply** — 52 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 781 notizie
+- **vulnerabilita** — 782 notizie
 - **webapp** — 256 notizie
 
 ## Fonti
@@ -101,12 +101,12 @@
 - **crowdstrike** — 11 notizie
 - **cyberscoop** — 20 notizie
 - **cybersecurity360** — 33 notizie
-- **darkreading** — 65 notizie
+- **darkreading** — 66 notizie
 - **exploitdb** — 13 notizie
 - **fulldisclosure** — 27 notizie
 - **githubsecurity** — 4 notizie
 - **hackernews** — 36 notizie
-- **hackread** — 26 notizie
+- **hackread** — 27 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 57 notizie
 - **helpnet_mobile** — 6 notizie
@@ -140,7 +140,7 @@
 - **thecyberexpress** — 17 notizie
 - **thedfirreport** — 1 notizie
 - **theregister** — 49 notizie
-- **thn** — 85 notizie
+- **thn** — 86 notizie
 - **trailofbits** — 9 notizie
 - **unit42** — 18 notizie
 - **watchtowr** — 1 notizie
@@ -429,6 +429,7 @@
 | [2026-12-24](2026-12-24.md) | Selezionata | cloud | thn | Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure |
 | [2026-12-24](2026-12-24.md) | Scartata | vulnerabilita | osssec | Re: CVE request for denial of service in intarweb (HTTP library for CHICKEN) |
 | [2026-12-24](2026-12-24.md) | Selezionata | breach | record | Pentagon turns to private sector to bolster offensive cyber capabilities |
+| [2026-12-24](2026-12-24.md) | Selezionata | malware | thn | PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | bleeping_gnews | PaperCut NG, MF servers targeted in AI-assisted zero-day attacks |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | securityweek_gnews | Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal |
 | [2026-12-24](2026-12-24.md) | Selezionata | difesa | securityweek_gnews | Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner |
@@ -467,6 +468,7 @@
 | [2026-12-24](2026-12-24.md) | Selezionata | breach | darkreading | As AI Finds More Flaws, Insurers Debate the Breach Risk |
 | [2026-12-24](2026-12-24.md) | Selezionata | cloud | osssec | Apache Artemis: 17 CVEs fixed in 2.58.0 |
 | [2026-12-24](2026-12-24.md) | Selezionata | malware | hackread | Akamai Mitigated Over 1,000 DDoS Attacks on Rockstar Games Since August |
+| [2026-12-24](2026-12-24.md) | Scartata | ricerca | hackread | 6 Best Shadow AI Detection Tools to Find Unapproved AI Agents and Tools |
 | [2026-12-23](2026-12-23.md) | Selezionata | ricerca | sansisc | Wireshark's Process Metadata Capture, (Wed, Dec 23rd) |
 | [2026-12-23](2026-12-23.md) | Selezionata | altro | thn | Why Helpdesk Verification Has to Work Both Ways |
 | [2026-12-23](2026-12-23.md) | Selezionata | mobile | thn | WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats |
@@ -513,6 +515,7 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | breach | thecyberexpress | IKEA Data Breach: Customer Review Data Copied in Third-Party Cyberattack |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | cybersecurity360 | IIS2Bleed, oltre la patch: anatomia dell’exploit e strategie di difesa per i server IIS |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | cyberscoop | House leaders press financial industry on quantum-era encryption |
+| [2026-12-23](2026-12-23.md) | Selezionata | difesa | darkreading | Healthcare Sector Gets New AI-Focused Playbooks |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | record | Hackers test bank accounts after cyberattack on French accounting software firm |
 | [2026-12-23](2026-12-23.md) | Selezionata | mobile | thn | Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets |
 | [2026-12-23](2026-12-23.md) | Selezionata | breach | thn | Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created |
