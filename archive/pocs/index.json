@@ -2888,6 +2888,27 @@
     "title": "Technical analysis of CVE-2026-103406 (Juniper Session Smart Conductor OS Command Injection). PoC Skeleton for patch verification. For full weaponized pipeline, contact: andysnyderef1982@proton.me",
     "url": "https://github.com/Frostmoon39206/CVE-2026-103406-PoC"
   },
+  "https://github.com/FuckYourAndroid/CVE-2026-52910": {
+    "archive_key": "p/3aaa908bffeaf1d0acea1cd2cbf0915e.md",
+    "archive_sha256": "a5a4328ab8db4a8df04507f46b17820b9a4fa5fdf859b7d951ea5e48786808cb",
+    "archive_size": 3104,
+    "archive_uid": "3aaa908bffeaf1d0acea1cd2cbf0915e",
+    "archive_uploaded_at": "2026-12-24T13:53:13Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/3aaa908bffeaf1d0acea1cd2cbf0915e.md",
+    "captured_at": "2026-12-24",
+    "captured_time": "2026-12-24T13:53:04Z",
+    "cves": [
+      "CVE-2026-52910"
+    ],
+    "last_checked": "2026-12-24",
+    "local": "archive/pocs/FuckYourAndroid/CVE-2026-52910.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "FuckYourAndroid/CVE-2026-52910",
+    "size": 3104,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/FuckYourAndroid/CVE-2026-52910"
+  },
   "https://github.com/G0urmetD/Zerologon-CVE-2020-1472": {
     "archive_key": "p/a534cd00bf5bb23a4e7417f654daadbb.md",
     "archive_sha256": "9caf9df4e1688338e4c4b9b58386db230b9d52510a1ce6b3b275049eea65992d",
@@ -6998,7 +7019,7 @@
     "last_checked": "2026-12-24",
     "local": "archive/pocs/Slvignesh05/CVE-2025-29927.md",
     "origin": "PoC-in-GitHub",
-    "remote_alive": true,
+    "remote_alive": false,
     "repo": "Slvignesh05/CVE-2025-29927",
     "size": 301,
     "snapshot_kind": "readme",
@@ -18654,7 +18675,7 @@
     "last_checked": "2026-12-24",
     "local": "archive/pocs/n3rada/zero-effort.md",
     "origin": "PoC-in-GitHub",
-    "remote_alive": true,
+    "remote_alive": false,
     "repo": "n3rada/zero-effort",
     "size": 285,
     "snapshot_kind": "readme",
@@ -24287,7 +24308,7 @@
     "archive_uploaded_at": "2026-12-24T00:03:34Z",
     "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/5b77baef0f0e42019c8b43ed85f8a0b9.md",
     "captured_at": "2026-12-24",
-    "captured_time": "2026-12-24T13:43:16Z",
+    "captured_time": "2026-12-24T13:53:04Z",
     "cves": [
       "CVE-2020-1472"
     ],

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T13:43:35Z",
+  "generatedAt": "2026-12-24T13:53:13Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 29.5,
@@ -59,14 +59,14 @@
       "weight": 72
     },
     "bleeping_gnews": {
-      "avg_score": 29.4,
+      "avg_score": 29.5,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
       "discarded": 11,
       "hot": 0,
-      "items": 161,
-      "kept": 150,
+      "items": 162,
+      "kept": 151,
       "kept_ratio": 0.932,
       "kind": "aggregator",
       "name": "BleepingComputer",
@@ -382,7 +382,7 @@
       "weight": 48
     },
     "hackread": {
-      "avg_score": 29.8,
+      "avg_score": 29.7,
       "breaking": 1,
       "commercial_interest": false,
       "cve_items": 1,

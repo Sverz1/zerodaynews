@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-24T13:40:53.290427Z
-- Notizie: 1780 · selezionate: 1666 · scartate: 114
-- Notizie con PoC: 142 · link PoC archiviati: 4685
-- PoC locali: 1151
+- Snapshot: 2026-12-24T13:51:13.080242Z
+- Notizie: 1781 · selezionate: 1667 · scartate: 114
+- Notizie con PoC: 142 · link PoC archiviati: 4686
+- PoC locali: 1152
 
 ## Giorni
 
-- [2026-12-24](2026-12-24.md) — 43 notizie
+- [2026-12-24](2026-12-24.md) — 44 notizie
 - [2026-12-23](2026-12-23.md) — 103 notizie
 - [2026-12-22](2026-12-22.md) — 170 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
@@ -66,7 +66,7 @@
 
 ## Categorie
 
-- **ai** — 428 notizie
+- **ai** — 429 notizie
 - **altro** — 49 notizie
 - **analisi** — 2 notizie
 - **breach** — 339 notizie
@@ -83,14 +83,14 @@
 - **ricerca** — 231 notizie
 - **supply** — 52 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 777 notizie
+- **vulnerabilita** — 778 notizie
 - **webapp** — 255 notizie
 
 ## Fonti
 
 - **agendadigitale** — 24 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 161 notizie
+- **bleeping_gnews** — 162 notizie
 - **bleeping_mobile** — 12 notizie
 - **certagid** — 14 notizie
 - **checkpoint** — 16 notizie
@@ -424,6 +424,7 @@
 | [2026-12-24](2026-12-24.md) | Selezionata | breach | securityweek_gnews | ScyllaDB Cloud Breach Exposes Customer Data and Source Code |
 | [2026-12-24](2026-12-24.md) | Selezionata | cloud | thn | Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure |
 | [2026-12-24](2026-12-24.md) | Scartata | vulnerabilita | osssec | Re: CVE request for denial of service in intarweb (HTTP library for CHICKEN) |
+| [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | bleeping_gnews | PaperCut NG, MF servers targeted in AI-assisted zero-day attacks |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | securityweek_gnews | Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal |
 | [2026-12-24](2026-12-24.md) | Selezionata | difesa | securityweek_gnews | Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner |
 | [2026-12-24](2026-12-24.md) | Selezionata | identita | bleeping_gnews | MongoDB warns of critical flaw enabling admin password resets |
