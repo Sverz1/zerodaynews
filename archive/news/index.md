@@ -1,6 +1,6 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-24T21:31:12.422396Z
+- Snapshot: 2026-12-24T21:40:51.170968Z
 - Notizie: 1815 · selezionate: 1699 · scartate: 116
 - Notizie con PoC: 144 · link PoC archiviati: 4691
 - PoC locali: 1157
