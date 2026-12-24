@@ -1,13 +1,13 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-24T19:33:52Z
+Generated: 2026-12-24T19:42:57Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 249 | 247 | 2 | 0 | 1 | 2 | 32.7 | 13 |
-| BleepingComputer (bleeping_gnews) | aggregator | discovery | 163 | 152 | 11 | 0 | 0 | 0 | 29.5 | 22 |
+| BleepingComputer (bleeping_gnews) | aggregator | discovery | 163 | 152 | 11 | 0 | 0 | 0 | 29.4 | 22 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 143 | 134 | 9 | 0 | 0 | 0 | 28.6 | 18 |
-| The Hacker News (thn) | specialist_press | supplemental | 86 | 85 | 1 | 3 | 8 | 12 | 43.4 | 21 |
+| The Hacker News (thn) | specialist_press | supplemental | 87 | 86 | 1 | 3 | 8 | 12 | 43.5 | 21 |
 | CISA KEV (kev) | authority | core | 81 | 81 | 0 | 0 | 11 | 53 | 72.9 | 8 |
 | oss-sec (osssec) | community | supplemental | 67 | 65 | 2 | 0 | 0 | 1 | 47.2 | 2 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 68 | 64 | 4 | 0 | 1 | 1 | 32.5 | 4 |
@@ -41,7 +41,7 @@ Generated: 2026-12-24T19:33:52Z
 | Citizen Lab (citizenlab) | research | supplemental | 12 | 12 | 0 | 0 | 0 | 0 | 29.9 | 0 |
 | Cloudflare Blog (cloudflareblog) | official_vendor | core | 15 | 12 | 3 | 0 | 0 | 0 | 28.4 | 1 |
 | Sonatype (sonatype) | commercial_research | supplemental | 12 | 12 | 0 | 0 | 1 | 2 | 38.5 | 1 |
-| BleepingComputer Mobile (bleeping_mobile) | specialist_press | supplemental | 12 | 11 | 1 | 0 | 0 | 0 | 31.9 | 7 |
+| BleepingComputer Mobile (bleeping_mobile) | specialist_press | supplemental | 12 | 11 | 1 | 0 | 0 | 0 | 31.8 | 7 |
 | CrowdStrike (crowdstrike) | commercial_research | supplemental | 11 | 11 | 0 | 0 | 2 | 2 | 39.2 | 0 |
 | KrebsOnSecurity (krebsonsecurity) | specialist_press | supplemental | 11 | 11 | 0 | 0 | 0 | 0 | 31.2 | 1 |
 | PortSwigger Research (portswiggerresearch) | research | supplemental | 11 | 11 | 0 | 0 | 0 | 0 | 33.1 | 0 |

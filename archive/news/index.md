@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-24T19:31:12.496206Z
-- Notizie: 1807 · selezionate: 1690 · scartate: 117
+- Snapshot: 2026-12-24T19:40:49.154206Z
+- Notizie: 1808 · selezionate: 1691 · scartate: 117
 - Notizie con PoC: 142 · link PoC archiviati: 4686
 - PoC locali: 1152
 
 ## Giorni
 
-- [2026-12-24](2026-12-24.md) — 64 notizie
+- [2026-12-24](2026-12-24.md) — 65 notizie
 - [2026-12-23](2026-12-23.md) — 108 notizie
 - [2026-12-22](2026-12-22.md) — 170 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
@@ -66,7 +66,7 @@
 
 ## Categorie
 
-- **ai** — 440 notizie
+- **ai** — 441 notizie
 - **altro** — 56 notizie
 - **analisi** — 2 notizie
 - **breach** — 347 notizie
@@ -74,16 +74,16 @@
 - **crypto** — 103 notizie
 - **difesa** — 344 notizie
 - **identita** — 135 notizie
-- **malware** — 619 notizie
+- **malware** — 620 notizie
 - **mobile** — 79 notizie
 - **network** — 172 notizie
 - **ot** — 45 notizie
 - **policy** — 141 notizie
-- **redteam** — 559 notizie
-- **ricerca** — 235 notizie
+- **redteam** — 560 notizie
+- **ricerca** — 236 notizie
 - **supply** — 52 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 785 notizie
+- **vulnerabilita** — 786 notizie
 - **webapp** — 258 notizie
 
 ## Fonti
@@ -140,7 +140,7 @@
 - **thecyberexpress** — 17 notizie
 - **thedfirreport** — 1 notizie
 - **theregister** — 51 notizie
-- **thn** — 86 notizie
+- **thn** — 87 notizie
 - **trailofbits** — 10 notizie
 - **unit42** — 18 notizie
 - **watchtowr** — 1 notizie
@@ -431,6 +431,7 @@
 | [2026-12-24](2026-12-24.md) | Scartata | vulnerabilita | osssec | Re: CVE request for denial of service in intarweb (HTTP library for CHICKEN) |
 | [2026-12-24](2026-12-24.md) | Selezionata | policy | cyberscoop | Pentagon unveils new cyber strategy that highlights AI threats and opportunities |
 | [2026-12-24](2026-12-24.md) | Selezionata | breach | record | Pentagon turns to private sector to bolster offensive cyber capabilities |
+| [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | thn | PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers |
 | [2026-12-24](2026-12-24.md) | Selezionata | malware | thn | PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | bleeping_gnews | PaperCut NG, MF servers targeted in AI-assisted zero-day attacks |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | securityweek_gnews | Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal |

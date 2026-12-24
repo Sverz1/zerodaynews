@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T19:33:52Z",
+  "generatedAt": "2026-12-24T19:42:57Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 29.1,
@@ -59,7 +59,7 @@
       "weight": 72
     },
     "bleeping_gnews": {
-      "avg_score": 29.5,
+      "avg_score": 29.4,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -78,7 +78,7 @@
       "weight": 48
     },
     "bleeping_mobile": {
-      "avg_score": 31.9,
+      "avg_score": 31.8,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -1066,15 +1066,15 @@
       "weight": 82
     },
     "thn": {
-      "avg_score": 43.4,
+      "avg_score": 43.5,
       "breaking": 3,
       "commercial_interest": false,
       "cve_items": 17,
       "discarded": 1,
       "hot": 8,
-      "items": 86,
-      "kept": 85,
-      "kept_ratio": 0.988,
+      "items": 87,
+      "kept": 86,
+      "kept_ratio": 0.989,
       "kind": "specialist_press",
       "name": "The Hacker News",
       "poc_items": 12,
