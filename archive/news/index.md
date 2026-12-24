@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-23T23:50:48.783528Z
-- Notizie: 1737 · selezionate: 1626 · scartate: 111
-- Notizie con PoC: 134 · link PoC archiviati: 4551
+- Snapshot: 2026-12-24T00:01:26.698536Z
+- Notizie: 1732 · selezionate: 1621 · scartate: 111
+- Notizie con PoC: 135 · link PoC archiviati: 4575
 - PoC locali: 1140
 
 ## Giorni
 
-- [2026-12-23](2026-12-23.md) — 97 notizie
+- [2026-12-23](2026-12-23.md) — 100 notizie
 - [2026-12-22](2026-12-22.md) — 170 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
 - [2026-12-20](2026-12-20.md) — 18 notizie
@@ -62,28 +62,27 @@
 - [2026-10-23](2026-10-23.md) — 4 notizie
 - [2026-10-22](2026-10-22.md) — 14 notizie
 - [2026-10-21](2026-10-21.md) — 24 notizie
-- [2026-10-20](2026-10-20.md) — 8 notizie
 
 ## Categorie
 
-- **ai** — 423 notizie
+- **ai** — 420 notizie
 - **altro** — 47 notizie
 - **analisi** — 2 notizie
 - **breach** — 334 notizie
-- **cloud** — 171 notizie
+- **cloud** — 169 notizie
 - **crypto** — 98 notizie
-- **difesa** — 332 notizie
-- **identita** — 131 notizie
-- **malware** — 608 notizie
+- **difesa** — 330 notizie
+- **identita** — 129 notizie
+- **malware** — 605 notizie
 - **mobile** — 77 notizie
 - **network** — 160 notizie
-- **ot** — 46 notizie
-- **policy** — 132 notizie
-- **redteam** — 534 notizie
-- **ricerca** — 228 notizie
+- **ot** — 45 notizie
+- **policy** — 133 notizie
+- **redteam** — 535 notizie
+- **ricerca** — 227 notizie
 - **supply** — 52 notizie
 - **threatintel** — 5 notizie
-- **vulnerabilita** — 751 notizie
+- **vulnerabilita** — 750 notizie
 - **webapp** — 249 notizie
 
 ## Fonti
@@ -110,7 +109,7 @@
 - **hackthebox** — 10 notizie
 - **helpnet** — 55 notizie
 - **helpnet_mobile** — 5 notizie
-- **infosecuritymag** — 250 notizie
+- **infosecuritymag** — 246 notizie
 - **intruder** — 5 notizie
 - **jfrog** — 10 notizie
 - **kev** — 81 notizie
@@ -120,7 +119,7 @@
 - **metasploit_blog** — 5 notizie
 - **microsoft_security** — 17 notizie
 - **offsec** — 16 notizie
-- **osssec** — 51 notizie
+- **osssec** — 54 notizie
 - **portswiggerresearch** — 11 notizie
 - **projectdiscovery** — 1 notizie
 - **projectzero** — 5 notizie
@@ -144,9 +143,9 @@
 - **trailofbits** — 9 notizie
 - **unit42** — 18 notizie
 - **watchtowr** — 1 notizie
-- **welivesecurity** — 59 notizie
+- **welivesecurity** — 57 notizie
 - **wired** — 26 notizie
-- **wiz** — 57 notizie
+- **wiz** — 55 notizie
 
 ## CVE
 
@@ -293,7 +292,7 @@
 - **CVE-2026-145693** — 2 notizie
 - **CVE-2026-145705** — 6 notizie
 - **CVE-2026-145717** — 1 notizie
-- **CVE-2026-145930** — 1 notizie
+- **CVE-2026-145930** — 2 notizie
 - **CVE-2026-146410** — 1 notizie
 - **CVE-2026-146700** — 1 notizie
 - **CVE-2026-146833** — 1 notizie
@@ -422,6 +421,9 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | identita | thn | Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins |
 | [2026-12-23](2026-12-23.md) | Scartata | ricerca | wiz | Santa’s Second List: Which AI Agents Are Naughty or Nice? |
 | [2026-12-23](2026-12-23.md) | Selezionata | breach | thn | Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach |
+| [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | Re: Two Emacs arbitrary code execution vulnerabilities |
+| [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | Re: CVE-2026-145930 "Dirty Wrap": Linux privilege escalation on every kernel from v4.20 (2018) to v7.4-rc6 |
+| [2026-12-23](2026-12-23.md) | Scartata | vulnerabilita | osssec | Re: CVE request for denial of service in intarweb (HTTP library for CHICKEN) |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | cybersecurity360 | Quantum computing, la doppia agenda dei Ceo tra investimenti e sicurezza |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | cyberscoop | Palo Alto Networks to buy offensive AI security startup Terra Security |
 | [2026-12-23](2026-12-23.md) | Selezionata | breach | tenable | Oh SnApigee! How a vulnerability chain left customer data exposed in Google Cloud’s API gateway |
@@ -2128,11 +2130,3 @@
 | [2026-10-21](2026-10-21.md) | Selezionata | malware | cisanews | CISA, FBI and Partners Warn Organizations of SafePay Ransomware Actors Targeting Multiple Critical Infrastructure Sectors |
 | [2026-10-21](2026-10-21.md) | Selezionata | difesa | snyk | AI Model Risk Depends on What the Model Can Reach |
 | [2026-10-21](2026-10-21.md) | Selezionata | difesa | snyk | AI Is Calling In Every Risk You've Accepted: Seven Insights From The AI Security Panel: Unfiltered |
-| [2026-10-20](2026-10-20.md) | Selezionata | difesa | wiz | Wiz Sensor on GKE. 1-Click Runtime Protection, Now Native. |
-| [2026-10-20](2026-10-20.md) | Selezionata | ot | infosecuritymag | Siemens Customers Targeted by ClickFix Attackers Exploiting DLL Side-Loading Flaw |
-| [2026-10-20](2026-10-20.md) | Selezionata | vulnerabilita | infosecuritymag | Researchers Warn OpenCode Quietly Patched Critical RCE Flaw, Leaving Users At Risk |
-| [2026-10-20](2026-10-20.md) | Scartata | difesa | welivesecurity | Is the ad a scam? How to tell before you click |
-| [2026-10-20](2026-10-20.md) | Selezionata | vulnerabilita | infosecuritymag | Head of AI Security Roles Surge in Large Organizations |
-| [2026-10-20](2026-10-20.md) | Selezionata | malware | wiz | From Phishing to LLMjacking: Threat Actors Targeting Cloud Billing Accounts for LLM Usage |
-| [2026-10-20](2026-10-20.md) | Selezionata | difesa | welivesecurity | Fake CAPTCHA scam: How to spot ClickFix and what to do next |
-| [2026-10-20](2026-10-20.md) | Selezionata | difesa | infosecuritymag | AI Agent Adoption Creates Risk as Oversight Struggles to Keep Pace, Splunk Finds |
