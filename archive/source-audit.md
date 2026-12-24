@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-24T02:13:30Z
+Generated: 2026-12-24T02:23:02Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -24,7 +24,7 @@ Generated: 2026-12-24T02:13:30Z
 | Wired Security (wired) | independent_press | supplemental | 26 | 25 | 1 | 0 | 0 | 0 | 28.3 | 0 |
 | The Record (record) | independent_press | supplemental | 24 | 24 | 0 | 0 | 0 | 1 | 36.8 | 5 |
 | Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 23 | 23 | 0 | 0 | 0 | 0 | 29.8 | 2 |
-| Hackread (hackread) | independent_press | supplemental | 25 | 21 | 4 | 1 | 1 | 1 | 30.1 | 3 |
+| Hackread (hackread) | independent_press | supplemental | 25 | 21 | 4 | 1 | 1 | 1 | 30.0 | 3 |
 | CyberScoop (cyberscoop) | independent_press | supplemental | 19 | 19 | 0 | 0 | 0 | 0 | 33.7 | 2 |
 | Snyk (snyk) | commercial_research | supplemental | 24 | 19 | 5 | 0 | 0 | 1 | 26.4 | 1 |
 | Rapid7 (rapid7) | commercial_research | supplemental | 21 | 18 | 3 | 0 | 4 | 7 | 46.7 | 2 |
@@ -49,8 +49,8 @@ Generated: 2026-12-24T02:13:30Z
 | Qualys (qualys) | commercial_research | supplemental | 11 | 10 | 1 | 1 | 1 | 2 | 37.1 | 2 |
 | Tenable (tenable) | commercial_research | supplemental | 12 | 10 | 2 | 0 | 3 | 3 | 39.2 | 2 |
 | Hack The Box (hackthebox) | commercial_research | supplemental | 10 | 9 | 1 | 0 | 1 | 1 | 31.2 | 1 |
-| SANS ISC (sansisc) | research | supplemental | 9 | 9 | 0 | 0 | 0 | 0 | 25.3 | 0 |
-| Trail of Bits (trailofbits) | research | supplemental | 9 | 9 | 0 | 0 | 0 | 2 | 41.9 | 1 |
+| SANS ISC (sansisc) | research | supplemental | 9 | 9 | 0 | 0 | 0 | 0 | 25.2 | 0 |
+| Trail of Bits (trailofbits) | research | supplemental | 9 | 9 | 0 | 0 | 0 | 2 | 41.8 | 1 |
 | CISA News (cisanews) | authority | core | 6 | 6 | 0 | 0 | 0 | 0 | 34.1 | 2 |
 | Help Net Security Mobile (helpnet_mobile) | specialist_press | supplemental | 5 | 5 | 0 | 0 | 0 | 0 | 30.7 | 0 |
 | Intruder (intruder) | commercial_research | supplemental | 5 | 5 | 0 | 0 | 0 | 0 | 37.9 | 0 |
