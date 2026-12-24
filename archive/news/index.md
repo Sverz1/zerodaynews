@@ -1,7 +1,7 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-24T04:10:52.351514Z
-- Notizie: 1748 · selezionate: 1636 · scartate: 112
+- Snapshot: 2026-12-24T04:21:19.671376Z
+- Notizie: 1749 · selezionate: 1637 · scartate: 112
 - Notizie con PoC: 140 · link PoC archiviati: 4674
 - PoC locali: 1149
 
@@ -14,7 +14,7 @@
 - [2026-12-20](2026-12-20.md) — 18 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
 - [2026-12-18](2026-12-18.md) — 124 notizie
-- [2026-12-17](2026-12-17.md) — 133 notizie
+- [2026-12-17](2026-12-17.md) — 134 notizie
 - [2026-12-16](2026-12-16.md) — 119 notizie
 - [2026-12-15](2026-12-15.md) — 81 notizie
 - [2026-12-14](2026-12-14.md) — 60 notizie
@@ -72,9 +72,9 @@
 - **breach** — 335 notizie
 - **cloud** — 174 notizie
 - **crypto** — 100 notizie
-- **difesa** — 330 notizie
+- **difesa** — 331 notizie
 - **identita** — 130 notizie
-- **malware** — 605 notizie
+- **malware** — 606 notizie
 - **mobile** — 77 notizie
 - **network** — 163 notizie
 - **ot** — 45 notizie
@@ -90,7 +90,7 @@
 
 - **agendadigitale** — 23 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 157 notizie
+- **bleeping_gnews** — 158 notizie
 - **bleeping_mobile** — 12 notizie
 - **certagid** — 13 notizie
 - **checkpoint** — 16 notizie
@@ -1054,6 +1054,7 @@
 | [2026-12-17](2026-12-17.md) | Selezionata | mobile | bleeping_mobile | New GhostBroker Android malware uses 133 exploits to root devices |
 | [2026-12-17](2026-12-17.md) | Selezionata | mobile | bleeping_gnews | New GhostBroker Android malware uses 133 exploits to root devices |
 | [2026-12-17](2026-12-17.md) | Selezionata | ot | cisa | Netis Systems MW5360 |
+| [2026-12-17](2026-12-17.md) | Selezionata | malware | bleeping_gnews | NemesIIS: From reconnaissance to ransomware. How to buy time. |
 | [2026-12-17](2026-12-17.md) | Selezionata | vulnerabilita | offsec | NemesIIS: A Crafted Request Can Execute Code on IIS |
 | [2026-12-17](2026-12-17.md) | Selezionata | malware | bleeping_gnews | NemesIIS exploitation: From reconnaissance to ransomware |
 | [2026-12-17](2026-12-17.md) | Selezionata | malware | infosecuritymag | N0n Group Makes Up Quarter of Ransomware Attacks in November |
