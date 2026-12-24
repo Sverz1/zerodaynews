@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T00:33:59Z",
+  "generatedAt": "2026-12-24T00:43:18Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 29.9,
@@ -78,7 +78,7 @@
       "weight": 48
     },
     "bleeping_mobile": {
-      "avg_score": 32.6,
+      "avg_score": 32.5,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -306,7 +306,7 @@
       "weight": 68
     },
     "fulldisclosure": {
-      "avg_score": 30.5,
+      "avg_score": 30.4,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -667,7 +667,7 @@
       "weight": 84
     },
     "osssec": {
-      "avg_score": 48.9,
+      "avg_score": 48.8,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 45,
