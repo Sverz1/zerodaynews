@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T06:54:06Z",
+  "generatedAt": "2026-12-24T07:03:53Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 29.5,
@@ -268,7 +268,7 @@
       "weight": 78
     },
     "darkreading": {
-      "avg_score": 32.8,
+      "avg_score": 32.7,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
@@ -882,8 +882,8 @@
       "cve_items": 0,
       "discarded": 9,
       "hot": 0,
-      "items": 136,
-      "kept": 127,
+      "items": 137,
+      "kept": 128,
       "kept_ratio": 0.934,
       "kind": "aggregator",
       "name": "SecurityWeek",
@@ -933,7 +933,7 @@
       "weight": 72
     },
     "sonatype": {
-      "avg_score": 38.8,
+      "avg_score": 38.7,
       "breaking": 0,
       "commercial_interest": true,
       "cve_items": 2,
@@ -1072,8 +1072,8 @@
       "cve_items": 16,
       "discarded": 1,
       "hot": 8,
-      "items": 81,
-      "kept": 80,
+      "items": 82,
+      "kept": 81,
       "kept_ratio": 0.988,
       "kind": "specialist_press",
       "name": "The Hacker News",

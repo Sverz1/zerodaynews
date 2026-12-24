@@ -1,16 +1,16 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-24T06:54:06Z
+Generated: 2026-12-24T07:03:53Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 246 | 244 | 2 | 0 | 1 | 2 | 32.7 | 12 |
 | BleepingComputer (bleeping_gnews) | aggregator | discovery | 158 | 148 | 10 | 0 | 0 | 0 | 29.6 | 22 |
-| SecurityWeek (securityweek_gnews) | aggregator | discovery | 136 | 127 | 9 | 0 | 0 | 0 | 28.5 | 18 |
+| SecurityWeek (securityweek_gnews) | aggregator | discovery | 137 | 128 | 9 | 0 | 0 | 0 | 28.5 | 18 |
 | CISA KEV (kev) | authority | core | 81 | 81 | 0 | 0 | 11 | 53 | 73.1 | 8 |
-| The Hacker News (thn) | specialist_press | supplemental | 81 | 80 | 1 | 2 | 8 | 12 | 43.6 | 20 |
+| The Hacker News (thn) | specialist_press | supplemental | 82 | 81 | 1 | 2 | 8 | 12 | 43.6 | 20 |
 | oss-sec (osssec) | community | supplemental | 67 | 65 | 2 | 0 | 0 | 1 | 48.3 | 2 |
-| Dark Reading (darkreading) | specialist_press | supplemental | 62 | 58 | 4 | 0 | 1 | 1 | 32.8 | 4 |
+| Dark Reading (darkreading) | specialist_press | supplemental | 62 | 58 | 4 | 0 | 1 | 1 | 32.7 | 4 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 57 | 51 | 6 | 0 | 2 | 2 | 31.1 | 6 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 57 | 51 | 6 | 0 | 0 | 1 | 27.7 | 6 |
 | Wiz (wiz) | commercial_research | supplemental | 55 | 48 | 7 | 0 | 2 | 6 | 33.0 | 6 |
@@ -40,7 +40,7 @@ Generated: 2026-12-24T06:54:06Z
 | Securelist (securelist) | commercial_research | supplemental | 13 | 13 | 0 | 0 | 1 | 1 | 36.3 | 0 |
 | Citizen Lab (citizenlab) | research | supplemental | 12 | 12 | 0 | 0 | 0 | 0 | 30.2 | 0 |
 | Cloudflare Blog (cloudflareblog) | official_vendor | core | 15 | 12 | 3 | 0 | 0 | 0 | 28.9 | 1 |
-| Sonatype (sonatype) | commercial_research | supplemental | 12 | 12 | 0 | 0 | 1 | 2 | 38.8 | 1 |
+| Sonatype (sonatype) | commercial_research | supplemental | 12 | 12 | 0 | 0 | 1 | 2 | 38.7 | 1 |
 | BleepingComputer Mobile (bleeping_mobile) | specialist_press | supplemental | 12 | 11 | 1 | 0 | 0 | 0 | 32.3 | 7 |
 | CrowdStrike (crowdstrike) | commercial_research | supplemental | 11 | 11 | 0 | 0 | 2 | 2 | 39.3 | 0 |
 | KrebsOnSecurity (krebsonsecurity) | specialist_press | supplemental | 11 | 11 | 0 | 0 | 0 | 0 | 31.4 | 1 |

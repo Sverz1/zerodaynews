@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-24T06:50:51.235261Z
-- Notizie: 1755 · selezionate: 1643 · scartate: 112
+- Snapshot: 2026-12-24T07:01:23.526852Z
+- Notizie: 1757 · selezionate: 1645 · scartate: 112
 - Notizie con PoC: 141 · link PoC archiviati: 4675
 - PoC locali: 1149
 
 ## Giorni
 
-- [2026-12-24](2026-12-24.md) — 20 notizie
+- [2026-12-24](2026-12-24.md) — 21 notizie
 - [2026-12-23](2026-12-23.md) — 102 notizie
 - [2026-12-22](2026-12-22.md) — 170 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
@@ -36,7 +36,7 @@
 - [2026-11-27](2026-11-27.md) — 10 notizie
 - [2026-11-26](2026-11-26.md) — 11 notizie
 - [2026-11-25](2026-11-25.md) — 29 notizie
-- [2026-11-24](2026-11-24.md) — 22 notizie
+- [2026-11-24](2026-11-24.md) — 23 notizie
 - [2026-11-23](2026-11-23.md) — 17 notizie
 - [2026-11-21](2026-11-21.md) — 1 notizie
 - [2026-11-20](2026-11-20.md) — 13 notizie
@@ -70,20 +70,20 @@
 - **altro** — 48 notizie
 - **analisi** — 2 notizie
 - **breach** — 336 notizie
-- **cloud** — 175 notizie
+- **cloud** — 176 notizie
 - **crypto** — 101 notizie
 - **difesa** — 332 notizie
 - **identita** — 133 notizie
 - **malware** — 610 notizie
 - **mobile** — 79 notizie
-- **network** — 165 notizie
+- **network** — 166 notizie
 - **ot** — 45 notizie
 - **policy** — 134 notizie
 - **redteam** — 550 notizie
 - **ricerca** — 229 notizie
 - **supply** — 52 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 765 notizie
+- **vulnerabilita** — 767 notizie
 - **webapp** — 254 notizie
 
 ## Fonti
@@ -130,7 +130,7 @@
 - **sansisc** — 9 notizie
 - **securelist** — 13 notizie
 - **securityaffairs** — 32 notizie
-- **securityweek_gnews** — 136 notizie
+- **securityweek_gnews** — 137 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 24 notizie
 - **sonatype** — 12 notizie
@@ -140,7 +140,7 @@
 - **thecyberexpress** — 16 notizie
 - **thedfirreport** — 1 notizie
 - **theregister** — 48 notizie
-- **thn** — 81 notizie
+- **thn** — 82 notizie
 - **trailofbits** — 9 notizie
 - **unit42** — 18 notizie
 - **watchtowr** — 1 notizie
@@ -419,6 +419,7 @@
 | [2026-12-24](2026-12-24.md) | Selezionata | breach | thecyberexpress | Unsecured CheckerCCV Backend Exposes 7.7 Million Payment Cards |
 | [2026-12-24](2026-12-24.md) | Scartata | vulnerabilita | osssec | Re: CVE request for denial of service in intarweb (HTTP library for CHICKEN) |
 | [2026-12-24](2026-12-24.md) | Selezionata | malware | helpnet_mobile | Mobile phishing on employee devices is up 380% |
+| [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | thn | Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | Lemonldap-NG-Portal for Perl (14 CVEs) |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | Lemonldap-NG-Common for Perl (2 CVEs) |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | JSON-Schema-Validate versions before 0.9.3 for Perl (5 CVEs) |
@@ -1852,6 +1853,7 @@
 | [2026-11-25](2026-11-25.md) | Selezionata | vulnerabilita | kev | CISA KEV: Danfoss AK-SM 800A Series - CVE-2023-25914 |
 | [2026-11-24](2026-11-24.md) | Selezionata | vulnerabilita | wiz | “Do Good Security” and Other Lessons from Wiz’s FedRAMP VDR & VER Event |
 | [2026-11-24](2026-11-24.md) | Selezionata | ricerca | checkpoint | Volant Manticore: Flying Under the Radar |
+| [2026-11-24](2026-11-24.md) | Selezionata | vulnerabilita | securityweek_gnews | VMware Updates Patch Critical ESX, vCenter Vulnerabilities |
 | [2026-11-24](2026-11-24.md) | Selezionata | ricerca | citizenlab | The Biometric Dragnet |
 | [2026-11-24](2026-11-24.md) | Selezionata | vulnerabilita | intruder | Sophos UTM: Remote root by sending an email (CVE-2026-118633) |
 | [2026-11-24](2026-11-24.md) | Selezionata | ricerca | intruder | Responsible disclosure is broken |
