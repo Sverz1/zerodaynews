@@ -1,11 +1,11 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-24T03:24:17Z
+Generated: 2026-12-24T03:38:05Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 246 | 244 | 2 | 0 | 1 | 2 | 32.8 | 12 |
-| BleepingComputer (bleeping_gnews) | aggregator | discovery | 157 | 147 | 10 | 0 | 0 | 0 | 29.8 | 22 |
+| BleepingComputer (bleeping_gnews) | aggregator | discovery | 157 | 147 | 10 | 0 | 0 | 0 | 29.7 | 22 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 136 | 127 | 9 | 0 | 0 | 0 | 28.5 | 18 |
 | CISA KEV (kev) | authority | core | 81 | 81 | 0 | 0 | 12 | 53 | 73.1 | 9 |
 | The Hacker News (thn) | specialist_press | supplemental | 80 | 79 | 1 | 1 | 7 | 11 | 43.1 | 20 |
@@ -19,7 +19,7 @@ Generated: 2026-12-24T03:24:17Z
 | Security Affairs (securityaffairs) | independent_press | supplemental | 32 | 30 | 2 | 2 | 7 | 8 | 45.7 | 9 |
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 31 | 27 | 4 | 0 | 0 | 0 | 33.0 | 2 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 27 | 27 | 0 | 0 | 0 | 0 | 30.3 | 2 |
-| Sysdig (sysdig) | commercial_research | supplemental | 29 | 27 | 2 | 0 | 0 | 4 | 33.3 | 4 |
+| Sysdig (sysdig) | commercial_research | supplemental | 29 | 27 | 2 | 0 | 0 | 4 | 33.2 | 4 |
 | Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 28 | 25 | 3 | 0 | 0 | 0 | 28.4 | 6 |
 | Wired Security (wired) | independent_press | supplemental | 26 | 25 | 1 | 0 | 0 | 0 | 28.3 | 0 |
 | The Record (record) | independent_press | supplemental | 24 | 24 | 0 | 0 | 0 | 1 | 36.7 | 5 |
@@ -35,7 +35,7 @@ Generated: 2026-12-24T03:24:17Z
 | Cisco Talos (talos) | commercial_research | supplemental | 15 | 15 | 0 | 0 | 1 | 2 | 36.5 | 0 |
 | The Cyber Express (thecyberexpress) | independent_press | supplemental | 15 | 15 | 0 | 0 | 2 | 3 | 43.1 | 5 |
 | OffSec (offsec) | research | supplemental | 16 | 14 | 2 | 0 | 0 | 1 | 29.8 | 1 |
-| CERT-AGID (certagid) | authority | core | 13 | 13 | 0 | 0 | 0 | 0 | 35.6 | 0 |
+| CERT-AGID (certagid) | authority | core | 13 | 13 | 0 | 0 | 0 | 0 | 35.5 | 0 |
 | Exploit-DB (exploitdb) | reference_archive | supplemental | 13 | 13 | 0 | 0 | 0 | 0 | 30.6 | 1 |
 | Securelist (securelist) | commercial_research | supplemental | 13 | 13 | 0 | 0 | 1 | 1 | 36.4 | 0 |
 | Citizen Lab (citizenlab) | research | supplemental | 12 | 12 | 0 | 0 | 0 | 0 | 30.2 | 0 |
@@ -58,7 +58,7 @@ Generated: 2026-12-24T03:24:17Z
 | Metasploit Blog (metasploit_blog) | commercial_research | supplemental | 5 | 5 | 0 | 0 | 0 | 2 | 48.9 | 0 |
 | Google Project Zero (projectzero) | research | supplemental | 5 | 5 | 0 | 0 | 0 | 1 | 39.8 | 1 |
 | Amnesty Security Lab (amnesty) | research | supplemental | 3 | 3 | 0 | 0 | 0 | 0 | 31.1 | 0 |
-| GitHub Security (githubsecurity) | official_vendor | core | 4 | 3 | 1 | 0 | 0 | 0 | 30.7 | 0 |
+| GitHub Security (githubsecurity) | official_vendor | core | 4 | 3 | 1 | 0 | 0 | 0 | 30.6 | 0 |
 | SentinelLabs (sentinellabs) | commercial_research | supplemental | 3 | 3 | 0 | 0 | 0 | 0 | 31.0 | 0 |
 | ProjectDiscovery (projectdiscovery) | commercial_research | supplemental | 1 | 1 | 0 | 0 | 0 | 0 | 28.8 | 0 |
 | The DFIR Report (thedfirreport) | specialist_press | core | 1 | 1 | 0 | 0 | 0 | 1 | 78.1 | 0 |
