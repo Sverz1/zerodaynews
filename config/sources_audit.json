@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T23:24:16Z",
+  "generatedAt": "2026-12-24T23:38:15Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.9,
@@ -173,7 +173,7 @@
       "weight": 100
     },
     "citizenlab": {
-      "avg_score": 29.9,
+      "avg_score": 29.8,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -249,7 +249,7 @@
       "weight": 82
     },
     "cybersecurity360": {
-      "avg_score": 30.7,
+      "avg_score": 30.6,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -667,7 +667,7 @@
       "weight": 84
     },
     "osssec": {
-      "avg_score": 46.5,
+      "avg_score": 46.4,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 54,
