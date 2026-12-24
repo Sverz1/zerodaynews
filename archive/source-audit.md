@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-24T02:04:11Z
+Generated: 2026-12-24T02:13:30Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -29,8 +29,8 @@ Generated: 2026-12-24T02:04:11Z
 | Snyk (snyk) | commercial_research | supplemental | 24 | 19 | 5 | 0 | 0 | 1 | 26.4 | 1 |
 | Rapid7 (rapid7) | commercial_research | supplemental | 21 | 18 | 3 | 0 | 4 | 7 | 46.7 | 2 |
 | Unit 42 (unit42) | commercial_research | supplemental | 18 | 17 | 1 | 0 | 1 | 2 | 35.4 | 2 |
-| Check Point Research (checkpoint) | commercial_research | supplemental | 16 | 16 | 0 | 0 | 0 | 1 | 31.8 | 1 |
-| Hacker News (hackernews) | aggregator | discovery | 36 | 16 | 20 | 0 | 0 | 0 | 12.9 | 1 |
+| Check Point Research (checkpoint) | commercial_research | supplemental | 16 | 16 | 0 | 0 | 0 | 1 | 31.7 | 1 |
+| Hacker News (hackernews) | aggregator | discovery | 36 | 16 | 20 | 0 | 0 | 0 | 12.8 | 1 |
 | Microsoft Security (microsoft_security) | official_vendor | core | 17 | 16 | 1 | 1 | 2 | 2 | 38.5 | 1 |
 | Cisco Talos (talos) | commercial_research | supplemental | 15 | 15 | 0 | 0 | 1 | 2 | 36.5 | 0 |
 | The Cyber Express (thecyberexpress) | independent_press | supplemental | 15 | 15 | 0 | 0 | 2 | 3 | 43.1 | 5 |
@@ -47,7 +47,7 @@ Generated: 2026-12-24T02:04:11Z
 | PortSwigger Research (portswiggerresearch) | research | supplemental | 11 | 11 | 0 | 0 | 0 | 0 | 33.3 | 0 |
 | JFrog (jfrog) | commercial_research | supplemental | 10 | 10 | 0 | 0 | 0 | 0 | 29.4 | 0 |
 | Qualys (qualys) | commercial_research | supplemental | 11 | 10 | 1 | 1 | 1 | 2 | 37.1 | 2 |
-| Tenable (tenable) | commercial_research | supplemental | 12 | 10 | 2 | 0 | 3 | 3 | 39.3 | 2 |
+| Tenable (tenable) | commercial_research | supplemental | 12 | 10 | 2 | 0 | 3 | 3 | 39.2 | 2 |
 | Hack The Box (hackthebox) | commercial_research | supplemental | 10 | 9 | 1 | 0 | 1 | 1 | 31.2 | 1 |
 | SANS ISC (sansisc) | research | supplemental | 9 | 9 | 0 | 0 | 0 | 0 | 25.3 | 0 |
 | Trail of Bits (trailofbits) | research | supplemental | 9 | 9 | 0 | 0 | 0 | 2 | 41.9 | 1 |
