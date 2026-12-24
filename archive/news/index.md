@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-24T14:50:50.256712Z
-- Notizie: 1787 · selezionate: 1673 · scartate: 114
+- Snapshot: 2026-12-24T15:01:47.529683Z
+- Notizie: 1789 · selezionate: 1675 · scartate: 114
 - Notizie con PoC: 142 · link PoC archiviati: 4686
 - PoC locali: 1152
 
 ## Giorni
 
-- [2026-12-24](2026-12-24.md) — 48 notizie
+- [2026-12-24](2026-12-24.md) — 50 notizie
 - [2026-12-23](2026-12-23.md) — 104 notizie
 - [2026-12-22](2026-12-22.md) — 170 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
@@ -66,10 +66,10 @@
 
 ## Categorie
 
-- **ai** — 431 notizie
+- **ai** — 432 notizie
 - **altro** — 52 notizie
 - **analisi** — 2 notizie
-- **breach** — 340 notizie
+- **breach** — 341 notizie
 - **cloud** — 178 notizie
 - **crypto** — 103 notizie
 - **difesa** — 337 notizie
@@ -78,8 +78,8 @@
 - **mobile** — 79 notizie
 - **network** — 169 notizie
 - **ot** — 45 notizie
-- **policy** — 136 notizie
-- **redteam** — 556 notizie
+- **policy** — 137 notizie
+- **redteam** — 557 notizie
 - **ricerca** — 231 notizie
 - **supply** — 52 notizie
 - **threatintel** — 6 notizie
@@ -99,7 +99,7 @@
 - **citizenlab** — 12 notizie
 - **cloudflareblog** — 15 notizie
 - **crowdstrike** — 11 notizie
-- **cyberscoop** — 19 notizie
+- **cyberscoop** — 20 notizie
 - **cybersecurity360** — 33 notizie
 - **darkreading** — 65 notizie
 - **exploitdb** — 13 notizie
@@ -126,7 +126,7 @@
 - **projectzero** — 5 notizie
 - **qualys** — 11 notizie
 - **rapid7** — 21 notizie
-- **record** — 25 notizie
+- **record** — 26 notizie
 - **sansisc** — 9 notizie
 - **securelist** — 14 notizie
 - **securityaffairs** — 33 notizie
@@ -419,6 +419,7 @@
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | librelp: librelp 2.0.0: a failed TLS handshake can crash an OpenSSL listener when DNS lookups are enabled (GHSA-cw63-pvgg-6rvr (CVE-2026-151663)) |
 | [2026-12-24](2026-12-24.md) | Selezionata | breach | thecyberexpress | Unsecured CheckerCCV Backend Exposes 7.7 Million Payment Cards |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | securityaffairs | U.S. CISA adds Quantum CatDV Server and Six Apart Movable Type flaws to its Known Exploited Vulnerabilities catalog |
+| [2026-12-24](2026-12-24.md) | Selezionata | policy | cyberscoop | Trump’s AI task force tells agencies to address risks with existing laws |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | securityweek_gnews | Three Movable Type Vulnerabilities Exploited in Attacks |
 | [2026-12-24](2026-12-24.md) | Selezionata | altro | darkreading | The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting |
 | [2026-12-24](2026-12-24.md) | Selezionata | breach | record | SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington |
@@ -426,6 +427,7 @@
 | [2026-12-24](2026-12-24.md) | Selezionata | breach | securityweek_gnews | ScyllaDB Cloud Breach Exposes Customer Data and Source Code |
 | [2026-12-24](2026-12-24.md) | Selezionata | cloud | thn | Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure |
 | [2026-12-24](2026-12-24.md) | Scartata | vulnerabilita | osssec | Re: CVE request for denial of service in intarweb (HTTP library for CHICKEN) |
+| [2026-12-24](2026-12-24.md) | Selezionata | breach | record | Pentagon turns to private sector to bolster offensive cyber capabilities |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | bleeping_gnews | PaperCut NG, MF servers targeted in AI-assisted zero-day attacks |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | securityweek_gnews | Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal |
 | [2026-12-24](2026-12-24.md) | Selezionata | difesa | securityweek_gnews | Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner |

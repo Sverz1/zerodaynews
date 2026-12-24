@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T14:53:03Z",
+  "generatedAt": "2026-12-24T15:04:11Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 29.4,
@@ -230,14 +230,14 @@
       "weight": 72
     },
     "cyberscoop": {
-      "avg_score": 32.8,
+      "avg_score": 33.0,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
       "discarded": 0,
       "hot": 0,
-      "items": 19,
-      "kept": 19,
+      "items": 20,
+      "kept": 20,
       "kept_ratio": 1.0,
       "kind": "independent_press",
       "name": "CyberScoop",
@@ -268,7 +268,7 @@
       "weight": 78
     },
     "darkreading": {
-      "avg_score": 32.7,
+      "avg_score": 32.6,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
@@ -787,8 +787,8 @@
       "cve_items": 1,
       "discarded": 0,
       "hot": 0,
-      "items": 25,
-      "kept": 25,
+      "items": 26,
+      "kept": 26,
       "kept_ratio": 1.0,
       "kind": "independent_press",
       "name": "The Record",
@@ -857,7 +857,7 @@
       "weight": 72
     },
     "securityaffairs": {
-      "avg_score": 46.5,
+      "avg_score": 46.4,
       "breaking": 3,
       "commercial_interest": false,
       "cve_items": 9,

@@ -6408,7 +6408,7 @@
     "last_checked": "2026-12-24",
     "local": "archive/pocs/R0B1NL1N/Oracle-WebLogic-WLS-WSAT.md",
     "origin": "PoC-in-GitHub",
-    "remote_alive": true,
+    "remote_alive": false,
     "repo": "R0B1NL1N/Oracle-WebLogic-WLS-WSAT",
     "size": 315,
     "snapshot_kind": "readme",
@@ -18675,7 +18675,7 @@
     "last_checked": "2026-12-24",
     "local": "archive/pocs/n3rada/zero-effort.md",
     "origin": "PoC-in-GitHub",
-    "remote_alive": true,
+    "remote_alive": false,
     "repo": "n3rada/zero-effort",
     "size": 285,
     "snapshot_kind": "readme",
@@ -24308,7 +24308,7 @@
     "archive_uploaded_at": "2026-12-24T00:03:34Z",
     "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/5b77baef0f0e42019c8b43ed85f8a0b9.md",
     "captured_at": "2026-12-24",
-    "captured_time": "2026-12-24T14:52:51Z",
+    "captured_time": "2026-12-24T15:04:02Z",
     "cves": [
       "CVE-2020-1472"
     ],
