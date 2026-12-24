@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T12:04:39Z",
+  "generatedAt": "2026-12-24T12:17:52Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 29.6,
@@ -781,7 +781,7 @@
       "weight": 72
     },
     "record": {
-      "avg_score": 35.9,
+      "avg_score": 35.8,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
@@ -1009,7 +1009,7 @@
       "weight": 72
     },
     "thecyberexpress": {
-      "avg_score": 42.7,
+      "avg_score": 42.6,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 3,
