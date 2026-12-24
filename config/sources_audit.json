@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T20:22:57Z",
+  "generatedAt": "2026-12-24T20:33:31Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 29.1,
@@ -230,7 +230,7 @@
       "weight": 72
     },
     "cyberscoop": {
-      "avg_score": 33.4,
+      "avg_score": 33.3,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -363,7 +363,7 @@
       "weight": 90
     },
     "hackernews": {
-      "avg_score": 12.3,
+      "avg_score": 12.2,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -420,7 +420,7 @@
       "weight": 72
     },
     "helpnet": {
-      "avg_score": 30.3,
+      "avg_score": 30.2,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 2,
@@ -667,7 +667,7 @@
       "weight": 84
     },
     "osssec": {
-      "avg_score": 46.9,
+      "avg_score": 46.8,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 53,
