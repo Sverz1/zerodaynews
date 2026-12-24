@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-24T16:40:49.748583Z
-- Notizie: 1797 · selezionate: 1682 · scartate: 115
+- Snapshot: 2026-12-24T16:50:54.757736Z
+- Notizie: 1798 · selezionate: 1683 · scartate: 115
 - Notizie con PoC: 142 · link PoC archiviati: 4686
 - PoC locali: 1152
 
 ## Giorni
 
-- [2026-12-24](2026-12-24.md) — 56 notizie
+- [2026-12-24](2026-12-24.md) — 57 notizie
 - [2026-12-23](2026-12-23.md) — 106 notizie
 - [2026-12-22](2026-12-22.md) — 170 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
@@ -72,18 +72,18 @@
 - **breach** — 344 notizie
 - **cloud** — 178 notizie
 - **crypto** — 103 notizie
-- **difesa** — 340 notizie
+- **difesa** — 341 notizie
 - **identita** — 135 notizie
 - **malware** — 618 notizie
 - **mobile** — 79 notizie
-- **network** — 169 notizie
+- **network** — 170 notizie
 - **ot** — 45 notizie
 - **policy** — 139 notizie
-- **redteam** — 558 notizie
+- **redteam** — 559 notizie
 - **ricerca** — 233 notizie
 - **supply** — 52 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 783 notizie
+- **vulnerabilita** — 784 notizie
 - **webapp** — 256 notizie
 
 ## Fonti
@@ -139,7 +139,7 @@
 - **tenable** — 12 notizie
 - **thecyberexpress** — 17 notizie
 - **thedfirreport** — 1 notizie
-- **theregister** — 49 notizie
+- **theregister** — 50 notizie
 - **thn** — 86 notizie
 - **trailofbits** — 9 notizie
 - **unit42** — 18 notizie
@@ -467,6 +467,7 @@
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | BenchProctor 2026.12.23: Scorer 3.0.0, broken-check vulnerable cases, and C/C++ sanitizer verification |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | thn | Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw |
 | [2026-12-24](2026-12-24.md) | Selezionata | breach | darkreading | As AI Finds More Flaws, Insurers Debate the Breach Risk |
+| [2026-12-24](2026-12-24.md) | Selezionata | difesa | theregister | Apply mitigations now for this unpatched Windows SMB bug |
 | [2026-12-24](2026-12-24.md) | Selezionata | cloud | osssec | Apache Artemis: 17 CVEs fixed in 2.58.0 |
 | [2026-12-24](2026-12-24.md) | Selezionata | malware | hackread | Akamai Mitigated Over 1,000 DDoS Attacks on Rockstar Games Since August |
 | [2026-12-24](2026-12-24.md) | Scartata | ricerca | hackread | 6 Best Shadow AI Detection Tools to Find Unapproved AI Agents and Tools |
