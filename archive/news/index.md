@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-24T08:50:51.752296Z
-- Notizie: 1762 · selezionate: 1650 · scartate: 112
+- Snapshot: 2026-12-24T09:01:25.775434Z
+- Notizie: 1763 · selezionate: 1651 · scartate: 112
 - Notizie con PoC: 141 · link PoC archiviati: 4680
 - PoC locali: 1150
 
 ## Giorni
 
-- [2026-12-24](2026-12-24.md) — 26 notizie
+- [2026-12-24](2026-12-24.md) — 27 notizie
 - [2026-12-23](2026-12-23.md) — 102 notizie
 - [2026-12-22](2026-12-22.md) — 170 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
@@ -74,7 +74,7 @@
 - **crypto** — 101 notizie
 - **difesa** — 334 notizie
 - **identita** — 133 notizie
-- **malware** — 611 notizie
+- **malware** — 612 notizie
 - **mobile** — 79 notizie
 - **network** — 166 notizie
 - **ot** — 45 notizie
@@ -110,7 +110,7 @@
 - **hackthebox** — 10 notizie
 - **helpnet** — 57 notizie
 - **helpnet_mobile** — 6 notizie
-- **infosecuritymag** — 246 notizie
+- **infosecuritymag** — 247 notizie
 - **intruder** — 5 notizie
 - **jfrog** — 10 notizie
 - **kev** — 81 notizie
@@ -428,6 +428,7 @@
 | [2026-12-24](2026-12-24.md) | Selezionata | malware | thn | Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files |
 | [2026-12-24](2026-12-24.md) | Selezionata | policy | thecyberexpress | European Logistics Firms Targeted in Multi-Stage Spyware and Phishing Campaign |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | securelist | Detecting OS vulnerabilities: the problems we faced and how we solved them in Kaspersky VM |
+| [2026-12-24](2026-12-24.md) | Selezionata | malware | infosecuritymag | Demon Cookies Kit Fakes Adobe Sign to Target Microsoft 365 |
 | [2026-12-24](2026-12-24.md) | Selezionata | difesa | agendadigitale | Cybersecurity, come l’Italia affronta il 2027: la strategia e i decreti |
 | [2026-12-24](2026-12-24.md) | Selezionata | mobile | helpnet | Cybercriminals find new ways to weaponize AI in Android malware |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | cybersecurity360 | Cyber attacchi, è escalation e il 2027 si annuncia terribile: ecco perché |

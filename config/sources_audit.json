@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T08:53:35Z",
+  "generatedAt": "2026-12-24T09:08:52Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 29.8,
@@ -458,14 +458,14 @@
       "weight": 78
     },
     "infosecuritymag": {
-      "avg_score": 32.7,
+      "avg_score": 32.8,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 2,
       "discarded": 2,
       "hot": 1,
-      "items": 246,
-      "kept": 244,
+      "items": 247,
+      "kept": 245,
       "kept_ratio": 0.992,
       "kind": "independent_press",
       "name": "Infosecurity Magazine",
@@ -473,7 +473,7 @@
       "primary_stories": 6,
       "role": "reporting",
       "status": "supplemental",
-      "stories": 12,
+      "stories": 13,
       "weight": 82
     },
     "intruder": {
@@ -1078,10 +1078,10 @@
       "kind": "specialist_press",
       "name": "The Hacker News",
       "poc_items": 12,
-      "primary_stories": 12,
+      "primary_stories": 13,
       "role": "reporting",
       "status": "supplemental",
-      "stories": 20,
+      "stories": 21,
       "weight": 78
     },
     "trailofbits": {
