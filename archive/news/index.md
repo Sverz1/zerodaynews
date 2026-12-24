@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-24T09:10:58.033683Z
-- Notizie: 1764 · selezionate: 1652 · scartate: 112
+- Snapshot: 2026-12-24T09:20:52.780231Z
+- Notizie: 1765 · selezionate: 1652 · scartate: 113
 - Notizie con PoC: 141 · link PoC archiviati: 4680
 - PoC locali: 1150
 
 ## Giorni
 
-- [2026-12-24](2026-12-24.md) — 28 notizie
+- [2026-12-24](2026-12-24.md) — 29 notizie
 - [2026-12-23](2026-12-23.md) — 102 notizie
 - [2026-12-22](2026-12-22.md) — 170 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
@@ -74,7 +74,7 @@
 - **crypto** — 101 notizie
 - **difesa** — 335 notizie
 - **identita** — 133 notizie
-- **malware** — 612 notizie
+- **malware** — 613 notizie
 - **mobile** — 79 notizie
 - **network** — 166 notizie
 - **ot** — 45 notizie
@@ -115,7 +115,7 @@
 - **jfrog** — 10 notizie
 - **kev** — 81 notizie
 - **krebsonsecurity** — 11 notizie
-- **malwarebytes** — 28 notizie
+- **malwarebytes** — 29 notizie
 - **metasploit** — 8 notizie
 - **metasploit_blog** — 5 notizie
 - **microsoft_security** — 17 notizie
@@ -422,6 +422,7 @@
 | [2026-12-24](2026-12-24.md) | Selezionata | malware | helpnet_mobile | Mobile phishing on employee devices is up 380% |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | thn | Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server |
 | [2026-12-24](2026-12-24.md) | Selezionata | difesa | cybersecurity360 | Mamma ho perso il controllo! |
+| [2026-12-24](2026-12-24.md) | Scartata | malware | malwarebytes | Malwarebytes earns top certification in all 6 MRG Effitas tests of 2026 |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | Lemonldap-NG-Portal for Perl (14 CVEs) |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | Lemonldap-NG-Common for Perl (2 CVEs) |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | JSON-Schema-Validate versions before 0.9.3 for Perl (5 CVEs) |

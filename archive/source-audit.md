@@ -1,14 +1,14 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-24T09:18:43Z
+Generated: 2026-12-24T09:25:10Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 247 | 245 | 2 | 0 | 1 | 2 | 32.8 | 13 |
+| Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 247 | 245 | 2 | 0 | 1 | 2 | 32.7 | 13 |
 | BleepingComputer (bleeping_gnews) | aggregator | discovery | 158 | 148 | 10 | 0 | 0 | 0 | 29.6 | 22 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 138 | 129 | 9 | 0 | 0 | 0 | 28.5 | 18 |
 | CISA KEV (kev) | authority | core | 81 | 81 | 0 | 0 | 11 | 53 | 73.0 | 8 |
-| The Hacker News (thn) | specialist_press | supplemental | 82 | 81 | 1 | 2 | 8 | 12 | 43.5 | 21 |
+| The Hacker News (thn) | specialist_press | supplemental | 82 | 81 | 1 | 2 | 8 | 12 | 43.4 | 21 |
 | oss-sec (osssec) | community | supplemental | 67 | 65 | 2 | 0 | 0 | 1 | 48.1 | 2 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 62 | 58 | 4 | 0 | 1 | 1 | 32.7 | 4 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 57 | 51 | 6 | 0 | 2 | 2 | 31.0 | 6 |
@@ -20,7 +20,7 @@ Generated: 2026-12-24T09:18:43Z
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 33 | 29 | 4 | 0 | 0 | 0 | 31.8 | 2 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 27 | 27 | 0 | 0 | 0 | 0 | 30.0 | 2 |
 | Sysdig (sysdig) | commercial_research | supplemental | 29 | 27 | 2 | 0 | 0 | 4 | 33.2 | 4 |
-| Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 28 | 25 | 3 | 0 | 0 | 0 | 28.2 | 6 |
+| Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 29 | 25 | 4 | 0 | 0 | 0 | 27.2 | 6 |
 | Wired Security (wired) | independent_press | supplemental | 26 | 25 | 1 | 0 | 0 | 0 | 28.2 | 0 |
 | Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 24 | 24 | 0 | 0 | 0 | 0 | 29.8 | 2 |
 | The Record (record) | independent_press | supplemental | 24 | 24 | 0 | 0 | 0 | 1 | 36.2 | 5 |
@@ -53,7 +53,7 @@ Generated: 2026-12-24T09:18:43Z
 | Trail of Bits (trailofbits) | research | supplemental | 9 | 9 | 0 | 0 | 0 | 2 | 41.7 | 1 |
 | CISA News (cisanews) | authority | core | 6 | 6 | 0 | 0 | 0 | 0 | 34.1 | 2 |
 | Help Net Security Mobile (helpnet_mobile) | specialist_press | supplemental | 6 | 6 | 0 | 0 | 0 | 0 | 31.8 | 0 |
-| Intruder (intruder) | commercial_research | supplemental | 5 | 5 | 0 | 0 | 0 | 0 | 37.8 | 0 |
+| Intruder (intruder) | commercial_research | supplemental | 5 | 5 | 0 | 0 | 0 | 0 | 37.7 | 0 |
 | Metasploit (metasploit) | commercial_research | supplemental | 8 | 5 | 3 | 0 | 0 | 0 | 15.6 | 0 |
 | Metasploit Blog (metasploit_blog) | commercial_research | supplemental | 5 | 5 | 0 | 0 | 0 | 2 | 48.9 | 0 |
 | Google Project Zero (projectzero) | research | supplemental | 5 | 5 | 0 | 0 | 0 | 1 | 39.8 | 1 |

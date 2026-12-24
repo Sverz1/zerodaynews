@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T09:18:43Z",
+  "generatedAt": "2026-12-24T09:25:10Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 29.8,
@@ -458,7 +458,7 @@
       "weight": 78
     },
     "infosecuritymag": {
-      "avg_score": 32.8,
+      "avg_score": 32.7,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 2,
@@ -477,7 +477,7 @@
       "weight": 82
     },
     "intruder": {
-      "avg_score": 37.8,
+      "avg_score": 37.7,
       "breaking": 0,
       "commercial_interest": true,
       "cve_items": 1,
@@ -553,15 +553,15 @@
       "weight": 78
     },
     "malwarebytes": {
-      "avg_score": 28.2,
+      "avg_score": 27.2,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
-      "discarded": 3,
+      "discarded": 4,
       "hot": 0,
-      "items": 28,
+      "items": 29,
       "kept": 25,
-      "kept_ratio": 0.893,
+      "kept_ratio": 0.862,
       "kind": "specialist_press",
       "name": "Malwarebytes Labs",
       "poc_items": 0,
@@ -1066,7 +1066,7 @@
       "weight": 82
     },
     "thn": {
-      "avg_score": 43.5,
+      "avg_score": 43.4,
       "breaking": 2,
       "commercial_interest": false,
       "cve_items": 16,
