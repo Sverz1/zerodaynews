@@ -1,6 +1,6 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-24T23:10:53.885621Z
+- Snapshot: 2026-12-24T23:20:51.689214Z
 - Notizie: 1819 · selezionate: 1701 · scartate: 118
 - Notizie con PoC: 144 · link PoC archiviati: 4691
 - PoC locali: 1157
@@ -72,7 +72,7 @@
 - **breach** — 348 notizie
 - **cloud** — 180 notizie
 - **crypto** — 104 notizie
-- **difesa** — 343 notizie
+- **difesa** — 344 notizie
 - **identita** — 135 notizie
 - **malware** — 624 notizie
 - **mobile** — 79 notizie
