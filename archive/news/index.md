@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-24T20:51:00.513094Z
-- Notizie: 1814 · selezionate: 1698 · scartate: 116
-- Notizie con PoC: 143 · link PoC archiviati: 4689
-- PoC locali: 1155
+- Snapshot: 2026-12-24T21:01:19.502419Z
+- Notizie: 1815 · selezionate: 1699 · scartate: 116
+- Notizie con PoC: 144 · link PoC archiviati: 4691
+- PoC locali: 1157
 
 ## Giorni
 
-- [2026-12-24](2026-12-24.md) — 72 notizie
+- [2026-12-24](2026-12-24.md) — 73 notizie
 - [2026-12-23](2026-12-23.md) — 107 notizie
 - [2026-12-22](2026-12-22.md) — 170 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
@@ -76,14 +76,14 @@
 - **identita** — 135 notizie
 - **malware** — 622 notizie
 - **mobile** — 79 notizie
-- **network** — 172 notizie
+- **network** — 173 notizie
 - **ot** — 45 notizie
 - **policy** — 141 notizie
-- **redteam** — 567 notizie
+- **redteam** — 568 notizie
 - **ricerca** — 237 notizie
 - **supply** — 52 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 791 notizie
+- **vulnerabilita** — 792 notizie
 - **webapp** — 261 notizie
 
 ## Fonti
@@ -120,7 +120,7 @@
 - **metasploit_blog** — 5 notizie
 - **microsoft_security** — 17 notizie
 - **offsec** — 16 notizie
-- **osssec** — 73 notizie
+- **osssec** — 74 notizie
 - **portswiggerresearch** — 11 notizie
 - **projectdiscovery** — 1 notizie
 - **projectzero** — 5 notizie
@@ -153,6 +153,7 @@
 - **CVE-2007-4559** — 1 notizie
 - **CVE-2017-10271** — 1 notizie
 - **CVE-2020-1472** — 1 notizie
+- **CVE-2021-4483** — 1 notizie
 - **CVE-2022-0342** — 3 notizie
 - **CVE-2022-26771** — 3 notizie
 - **CVE-2022-32793** — 3 notizie
@@ -362,6 +363,8 @@
 - **CVE-2026-156512** — 1 notizie
 - **CVE-2026-156973** — 1 notizie
 - **CVE-2026-156983** — 1 notizie
+- **CVE-2026-157853** — 1 notizie
+- **CVE-2026-157854** — 1 notizie
 - **CVE-2026-158426** — 1 notizie
 - **CVE-2026-158693** — 1 notizie
 - **CVE-2026-15911** — 1 notizie
@@ -443,6 +446,7 @@
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | bleeping_gnews | PaperCut NG, MF servers targeted in AI-assisted zero-day attacks |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | securityweek_gnews | Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal |
 | [2026-12-24](2026-12-24.md) | Selezionata | difesa | securityweek_gnews | Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner |
+| [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | Net-Netmask for Perl (13 CVEs) |
 | [2026-12-24](2026-12-24.md) | Selezionata | identita | bleeping_gnews | MongoDB warns of critical flaw enabling admin password resets |
 | [2026-12-24](2026-12-24.md) | Selezionata | malware | helpnet_mobile | Mobile phishing on employee devices is up 380% |
 | [2026-12-24](2026-12-24.md) | Selezionata | difesa | bleeping_gnews | Microsoft shares mitigations for unpatched Windows SMB flaw |
