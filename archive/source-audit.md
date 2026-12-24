@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-24T13:34:27Z
+Generated: 2026-12-24T13:43:35Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -21,7 +21,7 @@ Generated: 2026-12-24T13:34:27Z
 | Full Disclosure (fulldisclosure) | community | supplemental | 27 | 27 | 0 | 0 | 0 | 0 | 29.8 | 2 |
 | Sysdig (sysdig) | commercial_research | supplemental | 29 | 27 | 2 | 0 | 0 | 4 | 33.2 | 4 |
 | Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 30 | 26 | 4 | 0 | 0 | 0 | 27.3 | 6 |
-| The Record (record) | independent_press | supplemental | 25 | 25 | 0 | 0 | 0 | 1 | 35.7 | 5 |
+| The Record (record) | independent_press | supplemental | 25 | 25 | 0 | 0 | 0 | 1 | 35.8 | 5 |
 | Wired Security (wired) | independent_press | supplemental | 26 | 25 | 1 | 0 | 0 | 0 | 28.1 | 0 |
 | Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 24 | 24 | 0 | 0 | 0 | 0 | 29.5 | 2 |
 | Hackread (hackread) | independent_press | supplemental | 26 | 22 | 4 | 1 | 1 | 1 | 29.8 | 3 |
@@ -39,7 +39,7 @@ Generated: 2026-12-24T13:34:27Z
 | Securelist (securelist) | commercial_research | supplemental | 14 | 14 | 0 | 0 | 1 | 1 | 36.1 | 0 |
 | Exploit-DB (exploitdb) | reference_archive | supplemental | 13 | 13 | 0 | 0 | 0 | 0 | 30.6 | 1 |
 | Citizen Lab (citizenlab) | research | supplemental | 12 | 12 | 0 | 0 | 0 | 0 | 30.0 | 0 |
-| Cloudflare Blog (cloudflareblog) | official_vendor | core | 15 | 12 | 3 | 0 | 0 | 0 | 28.7 | 1 |
+| Cloudflare Blog (cloudflareblog) | official_vendor | core | 15 | 12 | 3 | 0 | 0 | 0 | 28.6 | 1 |
 | Sonatype (sonatype) | commercial_research | supplemental | 12 | 12 | 0 | 0 | 1 | 2 | 38.6 | 1 |
 | BleepingComputer Mobile (bleeping_mobile) | specialist_press | supplemental | 12 | 11 | 1 | 0 | 0 | 0 | 32.1 | 7 |
 | CrowdStrike (crowdstrike) | commercial_research | supplemental | 11 | 11 | 0 | 0 | 2 | 2 | 39.3 | 0 |
