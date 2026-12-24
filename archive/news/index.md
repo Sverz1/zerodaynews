@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-24T07:50:49.564680Z
-- Notizie: 1760 · selezionate: 1648 · scartate: 112
+- Snapshot: 2026-12-24T08:00:48.922309Z
+- Notizie: 1761 · selezionate: 1649 · scartate: 112
 - Notizie con PoC: 141 · link PoC archiviati: 4680
 - PoC locali: 1150
 
 ## Giorni
 
-- [2026-12-24](2026-12-24.md) — 24 notizie
+- [2026-12-24](2026-12-24.md) — 25 notizie
 - [2026-12-23](2026-12-23.md) — 102 notizie
 - [2026-12-22](2026-12-22.md) — 170 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
@@ -66,13 +66,13 @@
 
 ## Categorie
 
-- **ai** — 425 notizie
+- **ai** — 426 notizie
 - **altro** — 48 notizie
 - **analisi** — 2 notizie
 - **breach** — 337 notizie
 - **cloud** — 176 notizie
 - **crypto** — 101 notizie
-- **difesa** — 333 notizie
+- **difesa** — 334 notizie
 - **identita** — 133 notizie
 - **malware** — 611 notizie
 - **mobile** — 79 notizie
@@ -88,7 +88,7 @@
 
 ## Fonti
 
-- **agendadigitale** — 23 notizie
+- **agendadigitale** — 24 notizie
 - **amnesty** — 3 notizie
 - **bleeping_gnews** — 158 notizie
 - **bleeping_mobile** — 12 notizie
@@ -427,6 +427,7 @@
 | [2026-12-24](2026-12-24.md) | Selezionata | identita | helpnet | Healthcare has the worst record on identity recovery testing |
 | [2026-12-24](2026-12-24.md) | Selezionata | malware | thn | Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files |
 | [2026-12-24](2026-12-24.md) | Selezionata | policy | thecyberexpress | European Logistics Firms Targeted in Multi-Stage Spyware and Phishing Campaign |
+| [2026-12-24](2026-12-24.md) | Selezionata | difesa | agendadigitale | Cybersecurity, come l’Italia affronta il 2027: la strategia e i decreti |
 | [2026-12-24](2026-12-24.md) | Selezionata | mobile | helpnet | Cybercriminals find new ways to weaponize AI in Android malware |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | cybersecurity360 | Cyber attacchi, è escalation e il 2027 si annuncia terribile: ecco perché |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | CVE-2026-158693: URI::Template versions from 0.14_01 before 0.25 for Perl allow checks on template values to be bypassed via NFKC normalization before percent-encoding |
