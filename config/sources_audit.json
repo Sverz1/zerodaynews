@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T20:13:17Z",
+  "generatedAt": "2026-12-24T20:22:57Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 29.1,
@@ -667,14 +667,14 @@
       "weight": 84
     },
     "osssec": {
-      "avg_score": 46.8,
+      "avg_score": 46.9,
       "breaking": 0,
       "commercial_interest": false,
-      "cve_items": 52,
+      "cve_items": 53,
       "discarded": 1,
       "hot": 0,
-      "items": 72,
-      "kept": 71,
+      "items": 73,
+      "kept": 72,
       "kept_ratio": 0.986,
       "kind": "community",
       "name": "oss-sec",
@@ -876,7 +876,7 @@
       "weight": 82
     },
     "securityweek_gnews": {
-      "avg_score": 28.6,
+      "avg_score": 28.5,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -1047,7 +1047,7 @@
       "weight": 78
     },
     "theregister": {
-      "avg_score": 33.4,
+      "avg_score": 33.3,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 3,

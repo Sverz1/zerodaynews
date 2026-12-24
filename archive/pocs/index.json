@@ -7755,7 +7755,7 @@
     "last_checked": "2026-12-24",
     "local": "archive/pocs/Vajhra/npm-patcher.md",
     "origin": "PoC-in-GitHub",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "Vajhra/npm-patcher",
     "size": 285,
     "snapshot_kind": "readme",
@@ -12954,7 +12954,7 @@
     "last_checked": "2026-12-24",
     "local": "archive/pocs/elmatador27/cve-2025-29927-nextjs-check.md",
     "origin": "PoC-in-GitHub",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "elmatador27/cve-2025-29927-nextjs-check",
     "size": 327,
     "snapshot_kind": "readme",
@@ -24371,7 +24371,7 @@
     "archive_uploaded_at": "2026-12-24T00:03:34Z",
     "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/5b77baef0f0e42019c8b43ed85f8a0b9.md",
     "captured_at": "2026-12-24",
-    "captured_time": "2026-12-24T20:13:08Z",
+    "captured_time": "2026-12-24T20:22:51Z",
     "cves": [
       "CVE-2020-1472"
     ],

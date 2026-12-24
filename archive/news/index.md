@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-24T20:11:18.903411Z
-- Notizie: 1813 · selezionate: 1697 · scartate: 116
+- Snapshot: 2026-12-24T20:20:54.399868Z
+- Notizie: 1814 · selezionate: 1698 · scartate: 116
 - Notizie con PoC: 143 · link PoC archiviati: 4689
 - PoC locali: 1155
 
 ## Giorni
 
-- [2026-12-24](2026-12-24.md) — 71 notizie
+- [2026-12-24](2026-12-24.md) — 72 notizie
 - [2026-12-23](2026-12-23.md) — 107 notizie
 - [2026-12-22](2026-12-22.md) — 170 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
@@ -79,12 +79,12 @@
 - **network** — 172 notizie
 - **ot** — 45 notizie
 - **policy** — 141 notizie
-- **redteam** — 566 notizie
+- **redteam** — 567 notizie
 - **ricerca** — 237 notizie
 - **supply** — 52 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 790 notizie
-- **webapp** — 260 notizie
+- **vulnerabilita** — 791 notizie
+- **webapp** — 261 notizie
 
 ## Fonti
 
@@ -120,7 +120,7 @@
 - **metasploit_blog** — 5 notizie
 - **microsoft_security** — 17 notizie
 - **offsec** — 16 notizie
-- **osssec** — 72 notizie
+- **osssec** — 73 notizie
 - **portswiggerresearch** — 11 notizie
 - **projectdiscovery** — 1 notizie
 - **projectzero** — 5 notizie
@@ -367,6 +367,7 @@
 - **CVE-2026-15911** — 1 notizie
 - **CVE-2026-159123** — 1 notizie
 - **CVE-2026-159125** — 1 notizie
+- **CVE-2026-159126** — 1 notizie
 - **CVE-2026-20961** — 1 notizie
 - **CVE-2026-23871** — 1 notizie
 - **CVE-2026-33859** — 1 notizie
@@ -470,6 +471,7 @@
 | [2026-12-24](2026-12-24.md) | Selezionata | breach | securityaffairs | Cyberattack on France’s Interior Ministry Exposes Sensitive Police Data |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | cybersecurity360 | Cyber attacchi, è escalation e il 2027 si annuncia terribile: ecco perché |
 | [2026-12-24](2026-12-24.md) | Selezionata | ricerca | infosecuritymag | Com-Linked Murder Plot Not an Isolated Incident, Researcher Warns |
+| [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | CVE-2026-159126: Apache Commons Lang: ExceptionUtils.getRootCauseStackTrace injection |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | CVE-2026-159125: Apache Commons Lang: DurationFormatUtils.formatPeriod DoS |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | CVE-2026-159123: Apache Commons Lang: LocaleUtils DoS |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | CVE-2026-158693: URI::Template versions from 0.14_01 before 0.25 for Perl allow checks on template values to be bypassed via NFKC normalization before percent-encoding |
