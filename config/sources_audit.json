@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T01:24:38Z",
+  "generatedAt": "2026-12-24T01:33:54Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 29.8,
@@ -249,7 +249,7 @@
       "weight": 82
     },
     "cybersecurity360": {
-      "avg_score": 33.2,
+      "avg_score": 33.1,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -667,14 +667,14 @@
       "weight": 84
     },
     "osssec": {
-      "avg_score": 49.0,
+      "avg_score": 49.1,
       "breaking": 0,
       "commercial_interest": false,
-      "cve_items": 48,
+      "cve_items": 49,
       "discarded": 1,
       "hot": 0,
-      "items": 65,
-      "kept": 64,
+      "items": 66,
+      "kept": 65,
       "kept_ratio": 0.985,
       "kind": "community",
       "name": "oss-sec",
@@ -781,7 +781,7 @@
       "weight": 72
     },
     "record": {
-      "avg_score": 36.9,
+      "avg_score": 36.8,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
@@ -933,7 +933,7 @@
       "weight": 72
     },
     "sonatype": {
-      "avg_score": 38.9,
+      "avg_score": 38.8,
       "breaking": 0,
       "commercial_interest": true,
       "cve_items": 2,
@@ -1047,7 +1047,7 @@
       "weight": 78
     },
     "theregister": {
-      "avg_score": 33.1,
+      "avg_score": 33.0,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 3,

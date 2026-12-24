@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-24T01:20:54.250948Z
-- Notizie: 1746 · selezionate: 1635 · scartate: 111
+- Snapshot: 2026-12-24T01:31:35.167624Z
+- Notizie: 1747 · selezionate: 1636 · scartate: 111
 - Notizie con PoC: 135 · link PoC archiviati: 4575
 - PoC locali: 1140
 
 ## Giorni
 
-- [2026-12-24](2026-12-24.md) — 12 notizie
+- [2026-12-24](2026-12-24.md) — 13 notizie
 - [2026-12-23](2026-12-23.md) — 102 notizie
 - [2026-12-22](2026-12-22.md) — 170 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
@@ -79,11 +79,11 @@
 - **network** — 163 notizie
 - **ot** — 45 notizie
 - **policy** — 134 notizie
-- **redteam** — 546 notizie
+- **redteam** — 547 notizie
 - **ricerca** — 228 notizie
 - **supply** — 52 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 761 notizie
+- **vulnerabilita** — 762 notizie
 - **webapp** — 252 notizie
 
 ## Fonti
@@ -120,7 +120,7 @@
 - **metasploit_blog** — 5 notizie
 - **microsoft_security** — 17 notizie
 - **offsec** — 16 notizie
-- **osssec** — 65 notizie
+- **osssec** — 66 notizie
 - **portswiggerresearch** — 11 notizie
 - **projectdiscovery** — 1 notizie
 - **projectzero** — 5 notizie
@@ -318,6 +318,9 @@
 - **CVE-2026-147700** — 1 notizie
 - **CVE-2026-147761** — 1 notizie
 - **CVE-2026-148715** — 1 notizie
+- **CVE-2026-149376** — 1 notizie
+- **CVE-2026-149377** — 1 notizie
+- **CVE-2026-149378** — 1 notizie
 - **CVE-2026-149556** — 1 notizie
 - **CVE-2026-149590** — 1 notizie
 - **CVE-2026-149784** — 1 notizie
@@ -415,6 +418,7 @@
 | [2026-12-24](2026-12-24.md) | Scartata | vulnerabilita | osssec | Re: CVE request for denial of service in intarweb (HTTP library for CHICKEN) |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | Lemonldap-NG-Portal for Perl (14 CVEs) |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | Lemonldap-NG-Common for Perl (2 CVEs) |
+| [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | JSON-Schema-Validate versions before 0.9.3 for Perl (5 CVEs) |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | CVE-2026-158693: URI::Template versions from 0.14_01 before 0.25 for Perl allow checks on template values to be bypassed via NFKC normalization before percent-encoding |
 | [2026-12-24](2026-12-24.md) | Selezionata | policy | osssec | CVE-2026-158426: Dist::AutomationPolicy versions before 0.2.3 for Perl allow a policy file to set the path it is saved to via a filename key in from_json |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | CVE-2026-149924: HTTP::Promise versions before 0.8.0 for Perl free the headers of a request still in use when cloning it to follow a redirect |
