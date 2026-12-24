@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T01:13:17Z",
+  "generatedAt": "2026-12-24T01:24:38Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 29.8,
@@ -230,7 +230,7 @@
       "weight": 72
     },
     "cyberscoop": {
-      "avg_score": 33.8,
+      "avg_score": 33.7,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -420,7 +420,7 @@
       "weight": 72
     },
     "helpnet": {
-      "avg_score": 31.3,
+      "avg_score": 31.2,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 2,
@@ -667,15 +667,15 @@
       "weight": 84
     },
     "osssec": {
-      "avg_score": 48.8,
+      "avg_score": 49.0,
       "breaking": 0,
       "commercial_interest": false,
-      "cve_items": 45,
+      "cve_items": 48,
       "discarded": 1,
       "hot": 0,
-      "items": 62,
-      "kept": 61,
-      "kept_ratio": 0.984,
+      "items": 65,
+      "kept": 64,
+      "kept_ratio": 0.985,
       "kind": "community",
       "name": "oss-sec",
       "poc_items": 1,

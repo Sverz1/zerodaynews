@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-24T01:10:54.844191Z
-- Notizie: 1743 · selezionate: 1632 · scartate: 111
+- Snapshot: 2026-12-24T01:20:54.250948Z
+- Notizie: 1746 · selezionate: 1635 · scartate: 111
 - Notizie con PoC: 135 · link PoC archiviati: 4575
 - PoC locali: 1140
 
 ## Giorni
 
-- [2026-12-24](2026-12-24.md) — 9 notizie
+- [2026-12-24](2026-12-24.md) — 12 notizie
 - [2026-12-23](2026-12-23.md) — 102 notizie
 - [2026-12-22](2026-12-22.md) — 170 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
@@ -79,11 +79,11 @@
 - **network** — 163 notizie
 - **ot** — 45 notizie
 - **policy** — 134 notizie
-- **redteam** — 543 notizie
+- **redteam** — 546 notizie
 - **ricerca** — 228 notizie
 - **supply** — 52 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 758 notizie
+- **vulnerabilita** — 761 notizie
 - **webapp** — 252 notizie
 
 ## Fonti
@@ -120,7 +120,7 @@
 - **metasploit_blog** — 5 notizie
 - **microsoft_security** — 17 notizie
 - **offsec** — 16 notizie
-- **osssec** — 62 notizie
+- **osssec** — 65 notizie
 - **portswiggerresearch** — 11 notizie
 - **projectdiscovery** — 1 notizie
 - **projectzero** — 5 notizie
@@ -245,6 +245,7 @@
 - **CVE-2026-129496** — 1 notizie
 - **CVE-2026-129497** — 1 notizie
 - **CVE-2026-129498** — 1 notizie
+- **CVE-2026-130487** — 1 notizie
 - **CVE-2026-131524** — 6 notizie
 - **CVE-2026-131525** — 2 notizie
 - **CVE-2026-131526** — 2 notizie
@@ -322,6 +323,7 @@
 - **CVE-2026-149784** — 1 notizie
 - **CVE-2026-149785** — 1 notizie
 - **CVE-2026-149786** — 1 notizie
+- **CVE-2026-149924** — 1 notizie
 - **CVE-2026-149932** — 1 notizie
 - **CVE-2026-149933** — 1 notizie
 - **CVE-2026-149934** — 1 notizie
@@ -357,6 +359,7 @@
 - **CVE-2026-156973** — 1 notizie
 - **CVE-2026-156983** — 1 notizie
 - **CVE-2026-158426** — 1 notizie
+- **CVE-2026-158693** — 1 notizie
 - **CVE-2026-15911** — 1 notizie
 - **CVE-2026-20961** — 1 notizie
 - **CVE-2026-23871** — 1 notizie
@@ -412,8 +415,11 @@
 | [2026-12-24](2026-12-24.md) | Scartata | vulnerabilita | osssec | Re: CVE request for denial of service in intarweb (HTTP library for CHICKEN) |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | Lemonldap-NG-Portal for Perl (14 CVEs) |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | Lemonldap-NG-Common for Perl (2 CVEs) |
+| [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | CVE-2026-158693: URI::Template versions from 0.14_01 before 0.25 for Perl allow checks on template values to be bypassed via NFKC normalization before percent-encoding |
 | [2026-12-24](2026-12-24.md) | Selezionata | policy | osssec | CVE-2026-158426: Dist::AutomationPolicy versions before 0.2.3 for Perl allow a policy file to set the path it is saved to via a filename key in from_json |
+| [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | CVE-2026-149924: HTTP::Promise versions before 0.8.0 for Perl free the headers of a request still in use when cloning it to follow a redirect |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | CVE-2026-146782: Apache Beam ElasticsearchIO: Java SDK ElasticsearchIO bulk request injection |
+| [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | CVE-2026-130487: JSON::YY versions before 0.07 for Perl allow stack exhaustion via unbounded recursion when decoding deeply nested JSON |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | BenchProctor 2026.12.23: Scorer 3.0.0, broken-check vulnerable cases, and C/C++ sanitizer verification |
 | [2026-12-23](2026-12-23.md) | Selezionata | ricerca | sansisc | Wireshark's Process Metadata Capture, (Wed, Dec 23rd) |
 | [2026-12-23](2026-12-23.md) | Selezionata | altro | thn | Why Helpdesk Verification Has to Work Both Ways |
