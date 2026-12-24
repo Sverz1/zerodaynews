@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T17:33:26Z",
+  "generatedAt": "2026-12-24T17:43:18Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 29.2,
@@ -230,14 +230,14 @@
       "weight": 72
     },
     "cyberscoop": {
-      "avg_score": 32.8,
+      "avg_score": 33.1,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
       "discarded": 0,
       "hot": 0,
-      "items": 20,
-      "kept": 20,
+      "items": 21,
+      "kept": 21,
       "kept_ratio": 1.0,
       "kind": "independent_press",
       "name": "CyberScoop",
@@ -363,15 +363,15 @@
       "weight": 90
     },
     "hackernews": {
-      "avg_score": 12.1,
+      "avg_score": 12.6,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
       "discarded": 21,
       "hot": 0,
-      "items": 37,
-      "kept": 16,
-      "kept_ratio": 0.432,
+      "items": 38,
+      "kept": 17,
+      "kept_ratio": 0.447,
       "kind": "aggregator",
       "name": "Hacker News",
       "poc_items": 0,
@@ -534,7 +534,7 @@
       "weight": 100
     },
     "krebsonsecurity": {
-      "avg_score": 31.3,
+      "avg_score": 31.2,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,

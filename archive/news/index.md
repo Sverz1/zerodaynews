@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-24T17:31:13.008806Z
-- Notizie: 1800 · selezionate: 1684 · scartate: 116
+- Snapshot: 2026-12-24T17:40:48.116053Z
+- Notizie: 1802 · selezionate: 1686 · scartate: 116
 - Notizie con PoC: 142 · link PoC archiviati: 4686
 - PoC locali: 1152
 
 ## Giorni
 
-- [2026-12-24](2026-12-24.md) — 58 notizie
+- [2026-12-24](2026-12-24.md) — 60 notizie
 - [2026-12-23](2026-12-23.md) — 107 notizie
 - [2026-12-22](2026-12-22.md) — 170 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
@@ -66,19 +66,19 @@
 
 ## Categorie
 
-- **ai** — 437 notizie
+- **ai** — 438 notizie
 - **altro** — 54 notizie
 - **analisi** — 2 notizie
 - **breach** — 344 notizie
 - **cloud** — 178 notizie
 - **crypto** — 103 notizie
-- **difesa** — 341 notizie
+- **difesa** — 342 notizie
 - **identita** — 135 notizie
 - **malware** — 618 notizie
 - **mobile** — 79 notizie
-- **network** — 171 notizie
+- **network** — 172 notizie
 - **ot** — 45 notizie
-- **policy** — 139 notizie
+- **policy** — 141 notizie
 - **redteam** — 559 notizie
 - **ricerca** — 233 notizie
 - **supply** — 52 notizie
@@ -99,13 +99,13 @@
 - **citizenlab** — 12 notizie
 - **cloudflareblog** — 15 notizie
 - **crowdstrike** — 11 notizie
-- **cyberscoop** — 20 notizie
+- **cyberscoop** — 21 notizie
 - **cybersecurity360** — 33 notizie
 - **darkreading** — 68 notizie
 - **exploitdb** — 13 notizie
 - **fulldisclosure** — 27 notizie
 - **githubsecurity** — 4 notizie
-- **hackernews** — 37 notizie
+- **hackernews** — 38 notizie
 - **hackread** — 27 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 57 notizie
@@ -429,6 +429,7 @@
 | [2026-12-24](2026-12-24.md) | Selezionata | breach | securityweek_gnews | ScyllaDB Cloud Breach Exposes Customer Data and Source Code |
 | [2026-12-24](2026-12-24.md) | Selezionata | cloud | thn | Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure |
 | [2026-12-24](2026-12-24.md) | Scartata | vulnerabilita | osssec | Re: CVE request for denial of service in intarweb (HTTP library for CHICKEN) |
+| [2026-12-24](2026-12-24.md) | Selezionata | policy | cyberscoop | Pentagon unveils new cyber strategy that highlights AI threats and opportunities |
 | [2026-12-24](2026-12-24.md) | Selezionata | breach | record | Pentagon turns to private sector to bolster offensive cyber capabilities |
 | [2026-12-24](2026-12-24.md) | Selezionata | malware | thn | PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | bleeping_gnews | PaperCut NG, MF servers targeted in AI-assisted zero-day attacks |
@@ -452,6 +453,7 @@
 | [2026-12-24](2026-12-24.md) | Selezionata | altro | theregister | Hacker couple stole CEO's business phone number by sweet-talking the carrier's customer service agent |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | infosecuritymag | HAECHI VII Operation Yields $142m in Seized Assets |
 | [2026-12-24](2026-12-24.md) | Selezionata | policy | thecyberexpress | European Logistics Firms Targeted in Multi-Stage Spyware and Phishing Campaign |
+| [2026-12-24](2026-12-24.md) | Selezionata | policy | hackernews | Dutch court orders Meta to halt sales of smart glasses in the Netherlands |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | securelist | Detecting OS vulnerabilities: the problems we faced and how we solved them in Kaspersky VM |
 | [2026-12-24](2026-12-24.md) | Selezionata | malware | infosecuritymag | Demon Cookies Kit Fakes Adobe Sign to Target Microsoft 365 |
 | [2026-12-24](2026-12-24.md) | Selezionata | difesa | agendadigitale | Cybersecurity, come l’Italia affronta il 2027: la strategia e i decreti |
