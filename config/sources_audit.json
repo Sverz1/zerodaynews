@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T05:22:53Z",
+  "generatedAt": "2026-12-24T05:40:31Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 29.6,
@@ -192,7 +192,7 @@
       "weight": 84
     },
     "cloudflareblog": {
-      "avg_score": 29.0,
+      "avg_score": 28.9,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -838,7 +838,7 @@
       "weight": 84
     },
     "securelist": {
-      "avg_score": 36.4,
+      "avg_score": 36.3,
       "breaking": 0,
       "commercial_interest": true,
       "cve_items": 1,
