@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T12:58:08Z",
+  "generatedAt": "2026-12-24T13:03:53Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 29.5,
@@ -230,7 +230,7 @@
       "weight": 72
     },
     "cyberscoop": {
-      "avg_score": 33.0,
+      "avg_score": 32.9,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -553,7 +553,7 @@
       "weight": 78
     },
     "malwarebytes": {
-      "avg_score": 27.4,
+      "avg_score": 27.3,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -857,7 +857,7 @@
       "weight": 72
     },
     "securityaffairs": {
-      "avg_score": 46.6,
+      "avg_score": 46.5,
       "breaking": 3,
       "commercial_interest": false,
       "cve_items": 9,
@@ -990,7 +990,7 @@
       "weight": 72
     },
     "tenable": {
-      "avg_score": 39.1,
+      "avg_score": 39.0,
       "breaking": 0,
       "commercial_interest": true,
       "cve_items": 3,
