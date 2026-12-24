@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-24T09:52:44Z
+Generated: 2026-12-24T10:08:31Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -13,7 +13,7 @@ Generated: 2026-12-24T09:52:44Z
 | Dark Reading (darkreading) | specialist_press | supplemental | 62 | 58 | 4 | 0 | 1 | 1 | 32.7 | 4 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 57 | 51 | 6 | 0 | 2 | 2 | 30.9 | 6 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 57 | 51 | 6 | 0 | 0 | 1 | 27.6 | 6 |
-| Wiz (wiz) | commercial_research | supplemental | 55 | 48 | 7 | 0 | 2 | 6 | 33.0 | 6 |
+| Wiz (wiz) | commercial_research | supplemental | 55 | 48 | 7 | 0 | 2 | 6 | 32.9 | 6 |
 | The Register (theregister) | independent_press | supplemental | 48 | 43 | 5 | 0 | 2 | 3 | 33.0 | 9 |
 | CISA (cisa) | authority | core | 31 | 31 | 0 | 2 | 6 | 9 | 65.2 | 4 |
 | Security Affairs (securityaffairs) | independent_press | supplemental | 33 | 31 | 2 | 3 | 8 | 9 | 46.7 | 10 |
