@@ -1,14 +1,14 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-24T14:31:13.590967Z
-- Notizie: 1784 · selezionate: 1670 · scartate: 114
+- Snapshot: 2026-12-24T14:40:50.896085Z
+- Notizie: 1787 · selezionate: 1673 · scartate: 114
 - Notizie con PoC: 142 · link PoC archiviati: 4686
 - PoC locali: 1152
 
 ## Giorni
 
-- [2026-12-24](2026-12-24.md) — 47 notizie
-- [2026-12-23](2026-12-23.md) — 103 notizie
+- [2026-12-24](2026-12-24.md) — 48 notizie
+- [2026-12-23](2026-12-23.md) — 104 notizie
 - [2026-12-22](2026-12-22.md) — 170 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
 - [2026-12-20](2026-12-20.md) — 18 notizie
@@ -35,7 +35,7 @@
 - [2026-11-29](2026-11-29.md) — 1 notizie
 - [2026-11-27](2026-11-27.md) — 10 notizie
 - [2026-11-26](2026-11-26.md) — 11 notizie
-- [2026-11-25](2026-11-25.md) — 29 notizie
+- [2026-11-25](2026-11-25.md) — 30 notizie
 - [2026-11-24](2026-11-24.md) — 23 notizie
 - [2026-11-23](2026-11-23.md) — 17 notizie
 - [2026-11-21](2026-11-21.md) — 1 notizie
@@ -66,25 +66,25 @@
 
 ## Categorie
 
-- **ai** — 430 notizie
-- **altro** — 51 notizie
+- **ai** — 431 notizie
+- **altro** — 52 notizie
 - **analisi** — 2 notizie
 - **breach** — 340 notizie
 - **cloud** — 178 notizie
 - **crypto** — 103 notizie
 - **difesa** — 337 notizie
 - **identita** — 135 notizie
-- **malware** — 616 notizie
+- **malware** — 617 notizie
 - **mobile** — 79 notizie
-- **network** — 168 notizie
+- **network** — 169 notizie
 - **ot** — 45 notizie
 - **policy** — 136 notizie
-- **redteam** — 554 notizie
+- **redteam** — 556 notizie
 - **ricerca** — 231 notizie
 - **supply** — 52 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 779 notizie
-- **webapp** — 255 notizie
+- **vulnerabilita** — 781 notizie
+- **webapp** — 256 notizie
 
 ## Fonti
 
@@ -101,7 +101,7 @@
 - **crowdstrike** — 11 notizie
 - **cyberscoop** — 19 notizie
 - **cybersecurity360** — 33 notizie
-- **darkreading** — 64 notizie
+- **darkreading** — 65 notizie
 - **exploitdb** — 13 notizie
 - **fulldisclosure** — 27 notizie
 - **githubsecurity** — 4 notizie
@@ -130,7 +130,7 @@
 - **sansisc** — 9 notizie
 - **securelist** — 14 notizie
 - **securityaffairs** — 33 notizie
-- **securityweek_gnews** — 141 notizie
+- **securityweek_gnews** — 143 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 24 notizie
 - **sonatype** — 12 notizie
@@ -419,6 +419,7 @@
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | librelp: librelp 2.0.0: a failed TLS handshake can crash an OpenSSL listener when DNS lookups are enabled (GHSA-cw63-pvgg-6rvr (CVE-2026-151663)) |
 | [2026-12-24](2026-12-24.md) | Selezionata | breach | thecyberexpress | Unsecured CheckerCCV Backend Exposes 7.7 Million Payment Cards |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | securityaffairs | U.S. CISA adds Quantum CatDV Server and Six Apart Movable Type flaws to its Known Exploited Vulnerabilities catalog |
+| [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | securityweek_gnews | Three Movable Type Vulnerabilities Exploited in Attacks |
 | [2026-12-24](2026-12-24.md) | Selezionata | altro | darkreading | The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting |
 | [2026-12-24](2026-12-24.md) | Selezionata | breach | record | SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington |
 | [2026-12-24](2026-12-24.md) | Selezionata | malware | certagid | Sintesi riepilogativa delle campagne malevole nella settimana del 19 - 24 Dicembre |
@@ -520,6 +521,7 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | breach | bleeping_gnews | Financial services giant Voya discloses data breach affecting advisors |
 | [2026-12-23](2026-12-23.md) | Selezionata | breach | record | Fidelity becomes latest UK investment platform to report data breach |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | certagid | Falso rimborso INPS: un operatore guida la vittima in tempo reale |
+| [2026-12-23](2026-12-23.md) | Selezionata | altro | darkreading | F5 Bets Agent Intent will Become a Critical Security Control |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | infosecuritymag | Duke University and CMU Restrict Online Access After AI Attacks |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | bleeping_gnews | DigiCert, Barnes & Noble sites compromised to steal credit cards |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | cybersecurity360 | DevSecOps e AI: come ridurre i falsi positivi nell’analisi di sicurezza del codice |
@@ -1867,6 +1869,7 @@
 | [2026-11-25](2026-11-25.md) | Selezionata | policy | citizenlab | Kate Robertson Delivers Testimony to the Senate Committee on National Security, Defence and Veterans Affairs |
 | [2026-11-25](2026-11-25.md) | Selezionata | difesa | wiz | Inside Agentic Offensive Frameworks: Intent IDs |
 | [2026-11-25](2026-11-25.md) | Selezionata | cloud | sysdig | How “don’t ask again” in Claude Code leaks secrets on GitHub: The click that keeps on giving |
+| [2026-11-25](2026-11-25.md) | Selezionata | malware | securityweek_gnews | Hackers Exploit Unpatched Flaw in Defunct Idunno AntiCsrf Library |
 | [2026-11-25](2026-11-25.md) | Selezionata | difesa | welivesecurity | Do you need a SIEM? How to evaluate it for your organization |
 | [2026-11-25](2026-11-25.md) | Selezionata | policy | citizenlab | Chilling Effects: A Special Issue of the Virginia Journal of Law and Technology |
 | [2026-11-25](2026-11-25.md) | Selezionata | vulnerabilita | kev | CISA KEV: Vates Xen Orchestra - CVE-2026-133469 |
