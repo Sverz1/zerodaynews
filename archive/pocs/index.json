@@ -1613,6 +1613,27 @@
     "snapshot_kind": "readme",
     "url": "https://github.com/CanciuCostin/CVE-2020-1472"
   },
+  "https://github.com/CaptainAI-Labs/BIG-IP-F5-CVE-2026-145717": {
+    "archive_key": "p/f871b275ae24db2247cfba57060c0b12.md",
+    "archive_sha256": "24784f5dd9e4557a2298af1ebb714c0085c4695273ea8a355488374535e43fda",
+    "archive_size": 4646,
+    "archive_uid": "f871b275ae24db2247cfba57060c0b12",
+    "archive_uploaded_at": "2026-12-24T19:52:36Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/f871b275ae24db2247cfba57060c0b12.md",
+    "captured_at": "2026-12-24",
+    "captured_time": "2026-12-24T19:52:30Z",
+    "cves": [
+      "CVE-2026-145717"
+    ],
+    "last_checked": "2026-12-24",
+    "local": "archive/pocs/CaptainAI-Labs/BIG-IP-F5-CVE-2026-145717.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "CaptainAI-Labs/BIG-IP-F5-CVE-2026-145717",
+    "size": 4646,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/CaptainAI-Labs/BIG-IP-F5-CVE-2026-145717"
+  },
   "https://github.com/CaterMaoZi/CVE-2026-111497-POC": {
     "archive_key": "p/692fe346b4e72daefffa50da09a8e87d.zip",
     "archive_sha256": "39f3061544af77e226cbad8ecb623d97d0b91f7185b5b1b3b6d7da3eadd15f27",
@@ -1740,6 +1761,27 @@
     "snapshot_kind": "zip",
     "title": "Local privilege escalation PoCs for the Acronis Backup plugin for cPanel & WHM (CVE-2026-152070, CVE-2026-152079)",
     "url": "https://github.com/Christbowel/CVE-2026-152070-152079-POC"
+  },
+  "https://github.com/Christbowel/CVE-2026-155101-POC": {
+    "archive_key": "p/de2cc3ffae49c6d9abfda2db48f15736.md",
+    "archive_sha256": "1d6a6a47c69235901540e71aa73e21798c4cc31684ef060e2f86c926f7bb0f5f",
+    "archive_size": 3879,
+    "archive_uid": "de2cc3ffae49c6d9abfda2db48f15736",
+    "archive_uploaded_at": "2026-12-24T19:52:35Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/de2cc3ffae49c6d9abfda2db48f15736.md",
+    "captured_at": "2026-12-24",
+    "captured_time": "2026-12-24T19:52:30Z",
+    "cves": [
+      "CVE-2026-155101"
+    ],
+    "last_checked": "2026-12-24",
+    "local": "archive/pocs/Christbowel/CVE-2026-155101-POC.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "Christbowel/CVE-2026-155101-POC",
+    "size": 3879,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/Christbowel/CVE-2026-155101-POC"
   },
   "https://github.com/ClaudeStabile/nemesiis_ip": {
     "archive_key": "p/f06bb8f13125e0016dbdbd899e746012.zip",
@@ -19650,6 +19692,27 @@
     "snapshot_kind": "zip",
     "url": "https://github.com/pseudosu/nemesiis-iocs"
   },
+  "https://github.com/psikoma/CVE-2026-129448-RCE-apache-xmlrpc": {
+    "archive_key": "p/eab5d0702022db36638771749cd7884a.md",
+    "archive_sha256": "ee53ff0d0287271546e2b856553047479cc8bd27cf483178ccd3e9e2313ac241",
+    "archive_size": 8058,
+    "archive_uid": "eab5d0702022db36638771749cd7884a",
+    "archive_uploaded_at": "2026-12-24T19:52:36Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/eab5d0702022db36638771749cd7884a.md",
+    "captured_at": "2026-12-24",
+    "captured_time": "2026-12-24T19:52:30Z",
+    "cves": [
+      "CVE-2026-129448"
+    ],
+    "last_checked": "2026-12-24",
+    "local": "archive/pocs/psikoma/CVE-2026-129448-RCE-apache-xmlrpc.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "psikoma/CVE-2026-129448-RCE-apache-xmlrpc",
+    "size": 8058,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/psikoma/CVE-2026-129448-RCE-apache-xmlrpc"
+  },
   "https://github.com/psikoma/php2shell-CVE-2026-109618-109619": {
     "archive_key": "p/2578674794d78d9b702976985403a660.zip",
     "archive_sha256": "83e6740650bd8e0142926728af4873e2c238ec22ec55135b257510575b6caac9",
@@ -24308,7 +24371,7 @@
     "archive_uploaded_at": "2026-12-24T00:03:34Z",
     "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/5b77baef0f0e42019c8b43ed85f8a0b9.md",
     "captured_at": "2026-12-24",
-    "captured_time": "2026-12-24T19:42:46Z",
+    "captured_time": "2026-12-24T19:52:30Z",
     "cves": [
       "CVE-2020-1472"
     ],
