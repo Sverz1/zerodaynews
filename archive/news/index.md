@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-24T11:11:03.275575Z
-- Notizie: 1770 · selezionate: 1657 · scartate: 113
+- Snapshot: 2026-12-24T11:20:51.998288Z
+- Notizie: 1774 · selezionate: 1661 · scartate: 113
 - Notizie con PoC: 142 · link PoC archiviati: 4683
 - PoC locali: 1150
 
 ## Giorni
 
-- [2026-12-24](2026-12-24.md) — 34 notizie
+- [2026-12-24](2026-12-24.md) — 38 notizie
 - [2026-12-23](2026-12-23.md) — 102 notizie
 - [2026-12-22](2026-12-22.md) — 170 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
@@ -73,26 +73,26 @@
 - **cloud** — 177 notizie
 - **crypto** — 102 notizie
 - **difesa** — 335 notizie
-- **identita** — 134 notizie
-- **malware** — 614 notizie
+- **identita** — 135 notizie
+- **malware** — 615 notizie
 - **mobile** — 79 notizie
-- **network** — 166 notizie
+- **network** — 167 notizie
 - **ot** — 45 notizie
 - **policy** — 136 notizie
 - **redteam** — 554 notizie
-- **ricerca** — 230 notizie
+- **ricerca** — 231 notizie
 - **supply** — 52 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 772 notizie
+- **vulnerabilita** — 774 notizie
 - **webapp** — 255 notizie
 
 ## Fonti
 
 - **agendadigitale** — 24 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 158 notizie
+- **bleeping_gnews** — 159 notizie
 - **bleeping_mobile** — 12 notizie
-- **certagid** — 13 notizie
+- **certagid** — 14 notizie
 - **checkpoint** — 16 notizie
 - **cisa** — 31 notizie
 - **cisanews** — 6 notizie
@@ -110,7 +110,7 @@
 - **hackthebox** — 10 notizie
 - **helpnet** — 57 notizie
 - **helpnet_mobile** — 6 notizie
-- **infosecuritymag** — 248 notizie
+- **infosecuritymag** — 249 notizie
 - **intruder** — 5 notizie
 - **jfrog** — 10 notizie
 - **kev** — 81 notizie
@@ -130,7 +130,7 @@
 - **sansisc** — 9 notizie
 - **securelist** — 14 notizie
 - **securityaffairs** — 33 notizie
-- **securityweek_gnews** — 138 notizie
+- **securityweek_gnews** — 139 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 24 notizie
 - **sonatype** — 12 notizie
@@ -420,9 +420,12 @@
 | [2026-12-24](2026-12-24.md) | Selezionata | breach | thecyberexpress | Unsecured CheckerCCV Backend Exposes 7.7 Million Payment Cards |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | securityaffairs | U.S. CISA adds Quantum CatDV Server and Six Apart Movable Type flaws to its Known Exploited Vulnerabilities catalog |
 | [2026-12-24](2026-12-24.md) | Selezionata | breach | record | SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington |
+| [2026-12-24](2026-12-24.md) | Selezionata | malware | certagid | Sintesi riepilogativa delle campagne malevole nella settimana del 19 - 24 Dicembre |
 | [2026-12-24](2026-12-24.md) | Selezionata | cloud | thn | Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure |
 | [2026-12-24](2026-12-24.md) | Scartata | vulnerabilita | osssec | Re: CVE request for denial of service in intarweb (HTTP library for CHICKEN) |
+| [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | securityweek_gnews | Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal |
 | [2026-12-24](2026-12-24.md) | Selezionata | difesa | securityweek_gnews | Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner |
+| [2026-12-24](2026-12-24.md) | Selezionata | identita | bleeping_gnews | MongoDB warns of critical flaw enabling admin password resets |
 | [2026-12-24](2026-12-24.md) | Selezionata | malware | helpnet_mobile | Mobile phishing on employee devices is up 380% |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | thn | Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server |
 | [2026-12-24](2026-12-24.md) | Selezionata | difesa | cybersecurity360 | Mamma ho perso il controllo! |
@@ -439,6 +442,7 @@
 | [2026-12-24](2026-12-24.md) | Selezionata | difesa | agendadigitale | Cybersecurity, come l’Italia affronta il 2027: la strategia e i decreti |
 | [2026-12-24](2026-12-24.md) | Selezionata | mobile | helpnet | Cybercriminals find new ways to weaponize AI in Android malware |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | cybersecurity360 | Cyber attacchi, è escalation e il 2027 si annuncia terribile: ecco perché |
+| [2026-12-24](2026-12-24.md) | Selezionata | ricerca | infosecuritymag | Com-Linked Murder Plot Not an Isolated Incident, Researcher Warns |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | CVE-2026-158693: URI::Template versions from 0.14_01 before 0.25 for Perl allow checks on template values to be bypassed via NFKC normalization before percent-encoding |
 | [2026-12-24](2026-12-24.md) | Selezionata | policy | osssec | CVE-2026-158426: Dist::AutomationPolicy versions before 0.2.3 for Perl allow a policy file to set the path it is saved to via a filename key in from_json |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | CVE-2026-149924: HTTP::Promise versions before 0.8.0 for Perl free the headers of a request still in use when cloning it to follow a redirect |
