@@ -1,14 +1,14 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-24T12:40:48.419509Z
-- Notizie: 1776 · selezionate: 1663 · scartate: 113
+- Snapshot: 2026-12-24T12:50:58.516281Z
+- Notizie: 1777 · selezionate: 1663 · scartate: 114
 - Notizie con PoC: 142 · link PoC archiviati: 4683
 - PoC locali: 1150
 
 ## Giorni
 
 - [2026-12-24](2026-12-24.md) — 40 notizie
-- [2026-12-23](2026-12-23.md) — 102 notizie
+- [2026-12-23](2026-12-23.md) — 103 notizie
 - [2026-12-22](2026-12-22.md) — 170 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
 - [2026-12-20](2026-12-20.md) — 18 notizie
@@ -66,7 +66,7 @@
 
 ## Categorie
 
-- **ai** — 427 notizie
+- **ai** — 428 notizie
 - **altro** — 48 notizie
 - **analisi** — 2 notizie
 - **breach** — 338 notizie
@@ -83,14 +83,14 @@
 - **ricerca** — 231 notizie
 - **supply** — 52 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 775 notizie
+- **vulnerabilita** — 776 notizie
 - **webapp** — 255 notizie
 
 ## Fonti
 
 - **agendadigitale** — 24 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 160 notizie
+- **bleeping_gnews** — 161 notizie
 - **bleeping_mobile** — 12 notizie
 - **certagid** — 14 notizie
 - **checkpoint** — 16 notizie
@@ -549,6 +549,7 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | thn | Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | securityaffairs | Anthropic Says Its OSS Scanner Helped Fix More Than 21,000 Vulnerabilities |
 | [2026-12-23](2026-12-23.md) | Selezionata | breach | helpnet | Alleged ShinyHunters members accused of hacking over 60 companies, founding BreachForums |
+| [2026-12-23](2026-12-23.md) | Scartata | vulnerabilita | bleeping_gnews | Access 320+ AI models with one $60 EveryAI Box payment |
 | [2026-12-23](2026-12-23.md) | Selezionata | threatintel | crowdstrike | ARTEX Has Called In Your Access Debt |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | helpnet | AI-driven attack forces Ivanti to shut down its cloud ITSM platform |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | securityweek_gnews | AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe |
