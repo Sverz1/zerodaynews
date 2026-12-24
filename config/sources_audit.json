@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T00:23:21Z",
+  "generatedAt": "2026-12-24T00:33:59Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 29.9,
@@ -211,14 +211,14 @@
       "weight": 90
     },
     "crowdstrike": {
-      "avg_score": 39.9,
+      "avg_score": 39.4,
       "breaking": 0,
       "commercial_interest": true,
       "cve_items": 2,
       "discarded": 0,
       "hot": 2,
-      "items": 10,
-      "kept": 10,
+      "items": 11,
+      "kept": 11,
       "kept_ratio": 1.0,
       "kind": "commercial_research",
       "name": "CrowdStrike",
@@ -363,15 +363,15 @@
       "weight": 90
     },
     "hackernews": {
-      "avg_score": 12.4,
+      "avg_score": 12.9,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
       "discarded": 20,
       "hot": 0,
-      "items": 35,
-      "kept": 15,
-      "kept_ratio": 0.429,
+      "items": 36,
+      "kept": 16,
+      "kept_ratio": 0.444,
       "kind": "aggregator",
       "name": "Hacker News",
       "poc_items": 0,
@@ -667,15 +667,15 @@
       "weight": 84
     },
     "osssec": {
-      "avg_score": 49.0,
+      "avg_score": 48.9,
       "breaking": 0,
       "commercial_interest": false,
-      "cve_items": 43,
+      "cve_items": 45,
       "discarded": 1,
       "hot": 0,
-      "items": 59,
-      "kept": 58,
-      "kept_ratio": 0.983,
+      "items": 62,
+      "kept": 61,
+      "kept_ratio": 0.984,
       "kind": "community",
       "name": "oss-sec",
       "poc_items": 1,

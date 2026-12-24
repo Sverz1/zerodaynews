@@ -1,14 +1,14 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-24T00:20:53.649242Z
-- Notizie: 1737 · selezionate: 1626 · scartate: 111
+- Snapshot: 2026-12-24T00:31:09.881158Z
+- Notizie: 1742 · selezionate: 1631 · scartate: 111
 - Notizie con PoC: 135 · link PoC archiviati: 4575
 - PoC locali: 1140
 
 ## Giorni
 
-- [2026-12-24](2026-12-24.md) — 6 notizie
-- [2026-12-23](2026-12-23.md) — 99 notizie
+- [2026-12-24](2026-12-24.md) — 9 notizie
+- [2026-12-23](2026-12-23.md) — 101 notizie
 - [2026-12-22](2026-12-22.md) — 170 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
 - [2026-12-20](2026-12-20.md) — 18 notizie
@@ -66,25 +66,25 @@
 
 ## Categorie
 
-- **ai** — 420 notizie
-- **altro** — 47 notizie
+- **ai** — 421 notizie
+- **altro** — 48 notizie
 - **analisi** — 2 notizie
 - **breach** — 334 notizie
-- **cloud** — 172 notizie
+- **cloud** — 173 notizie
 - **crypto** — 100 notizie
 - **difesa** — 330 notizie
-- **identita** — 129 notizie
+- **identita** — 130 notizie
 - **malware** — 605 notizie
 - **mobile** — 77 notizie
 - **network** — 163 notizie
 - **ot** — 45 notizie
 - **policy** — 134 notizie
-- **redteam** — 540 notizie
-- **ricerca** — 227 notizie
+- **redteam** — 543 notizie
+- **ricerca** — 228 notizie
 - **supply** — 52 notizie
-- **threatintel** — 5 notizie
-- **vulnerabilita** — 755 notizie
-- **webapp** — 250 notizie
+- **threatintel** — 6 notizie
+- **vulnerabilita** — 758 notizie
+- **webapp** — 252 notizie
 
 ## Fonti
 
@@ -98,14 +98,14 @@
 - **cisanews** — 6 notizie
 - **citizenlab** — 12 notizie
 - **cloudflareblog** — 15 notizie
-- **crowdstrike** — 10 notizie
+- **crowdstrike** — 11 notizie
 - **cyberscoop** — 19 notizie
 - **cybersecurity360** — 31 notizie
 - **darkreading** — 62 notizie
 - **exploitdb** — 13 notizie
 - **fulldisclosure** — 27 notizie
 - **githubsecurity** — 4 notizie
-- **hackernews** — 35 notizie
+- **hackernews** — 36 notizie
 - **hackread** — 25 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 55 notizie
@@ -120,7 +120,7 @@
 - **metasploit_blog** — 5 notizie
 - **microsoft_security** — 17 notizie
 - **offsec** — 16 notizie
-- **osssec** — 59 notizie
+- **osssec** — 62 notizie
 - **portswiggerresearch** — 11 notizie
 - **projectdiscovery** — 1 notizie
 - **projectzero** — 5 notizie
@@ -243,6 +243,8 @@
 - **CVE-2026-129448** — 1 notizie
 - **CVE-2026-129474** — 1 notizie
 - **CVE-2026-129496** — 1 notizie
+- **CVE-2026-129497** — 1 notizie
+- **CVE-2026-129498** — 1 notizie
 - **CVE-2026-131524** — 6 notizie
 - **CVE-2026-131525** — 2 notizie
 - **CVE-2026-131526** — 2 notizie
@@ -352,6 +354,8 @@
 - **CVE-2026-156462** — 1 notizie
 - **CVE-2026-156463** — 1 notizie
 - **CVE-2026-156512** — 1 notizie
+- **CVE-2026-156973** — 1 notizie
+- **CVE-2026-156983** — 1 notizie
 - **CVE-2026-158426** — 1 notizie
 - **CVE-2026-15911** — 1 notizie
 - **CVE-2026-20961** — 1 notizie
@@ -406,8 +410,11 @@
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | rsyslog: 4 security advisories published 2026-12-23 |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | librelp: librelp 2.0.0: a failed TLS handshake can crash an OpenSSL listener when DNS lookups are enabled (GHSA-cw63-pvgg-6rvr (CVE-2026-151663)) |
 | [2026-12-24](2026-12-24.md) | Scartata | vulnerabilita | osssec | Re: CVE request for denial of service in intarweb (HTTP library for CHICKEN) |
+| [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | Lemonldap-NG-Portal for Perl (14 CVEs) |
+| [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | Lemonldap-NG-Common for Perl (2 CVEs) |
 | [2026-12-24](2026-12-24.md) | Selezionata | policy | osssec | CVE-2026-158426: Dist::AutomationPolicy versions before 0.2.3 for Perl allow a policy file to set the path it is saved to via a filename key in from_json |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | CVE-2026-146782: Apache Beam ElasticsearchIO: Java SDK ElasticsearchIO bulk request injection |
+| [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | BenchProctor 2026.12.23: Scorer 3.0.0, broken-check vulnerable cases, and C/C++ sanitizer verification |
 | [2026-12-23](2026-12-23.md) | Selezionata | ricerca | sansisc | Wireshark's Process Metadata Capture, (Wed, Dec 23rd) |
 | [2026-12-23](2026-12-23.md) | Selezionata | altro | thn | Why Helpdesk Verification Has to Work Both Ways |
 | [2026-12-23](2026-12-23.md) | Selezionata | mobile | thn | WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats |
@@ -463,6 +470,7 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | breach | bleeping_gnews | Game marketplace itch.io discloses data breach affecting early users |
 | [2026-12-23](2026-12-23.md) | Scartata | altro | hackernews | GLM-5.4 Weights Released |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | helpnet | GHOSTS: Free user simulation framework for cyber training and exercise |
+| [2026-12-23](2026-12-23.md) | Selezionata | altro | hackernews | Firecracker vs. GVisor for AI Agent Sandboxes |
 | [2026-12-23](2026-12-23.md) | Selezionata | breach | bleeping_gnews | Financial services giant Voya discloses data breach affecting advisors |
 | [2026-12-23](2026-12-23.md) | Selezionata | breach | record | Fidelity becomes latest UK investment platform to report data breach |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | certagid | Falso rimborso INPS: un operatore guida la vittima in tempo reale |
@@ -501,6 +509,7 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | thn | Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | securityaffairs | Anthropic Says Its OSS Scanner Helped Fix More Than 21,000 Vulnerabilities |
 | [2026-12-23](2026-12-23.md) | Selezionata | breach | helpnet | Alleged ShinyHunters members accused of hacking over 60 companies, founding BreachForums |
+| [2026-12-23](2026-12-23.md) | Selezionata | threatintel | crowdstrike | ARTEX Has Called In Your Access Debt |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | helpnet | AI-driven attack forces Ivanti to shut down its cloud ITSM platform |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | securityweek_gnews | AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | helpnet | A 90-day plan for securing enterprise AI |
