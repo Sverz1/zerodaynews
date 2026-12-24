@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T01:33:54Z",
+  "generatedAt": "2026-12-24T01:42:02Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 29.8,
@@ -173,7 +173,7 @@
       "weight": 100
     },
     "citizenlab": {
-      "avg_score": 30.3,
+      "avg_score": 30.2,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -838,7 +838,7 @@
       "weight": 84
     },
     "securelist": {
-      "avg_score": 36.5,
+      "avg_score": 36.4,
       "breaking": 0,
       "commercial_interest": true,
       "cve_items": 1,
@@ -1047,7 +1047,7 @@
       "weight": 78
     },
     "theregister": {
-      "avg_score": 33.0,
+      "avg_score": 33.1,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 3,
