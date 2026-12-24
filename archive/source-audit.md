@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-24T04:33:14Z
+Generated: 2026-12-24T04:47:48Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -8,7 +8,7 @@ Generated: 2026-12-24T04:33:14Z
 | BleepingComputer (bleeping_gnews) | aggregator | discovery | 158 | 148 | 10 | 0 | 0 | 0 | 29.7 | 22 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 136 | 127 | 9 | 0 | 0 | 0 | 28.5 | 18 |
 | CISA KEV (kev) | authority | core | 81 | 81 | 0 | 0 | 12 | 53 | 73.1 | 9 |
-| The Hacker News (thn) | specialist_press | supplemental | 80 | 79 | 1 | 1 | 7 | 11 | 43.1 | 20 |
+| The Hacker News (thn) | specialist_press | supplemental | 80 | 79 | 1 | 1 | 7 | 11 | 43.0 | 20 |
 | oss-sec (osssec) | community | supplemental | 67 | 65 | 2 | 0 | 0 | 1 | 48.5 | 2 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 62 | 58 | 4 | 0 | 1 | 1 | 32.8 | 4 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 57 | 51 | 6 | 0 | 0 | 1 | 27.7 | 6 |
@@ -42,7 +42,7 @@ Generated: 2026-12-24T04:33:14Z
 | Cloudflare Blog (cloudflareblog) | official_vendor | core | 15 | 12 | 3 | 0 | 0 | 0 | 29.0 | 1 |
 | Sonatype (sonatype) | commercial_research | supplemental | 12 | 12 | 0 | 0 | 1 | 2 | 38.8 | 1 |
 | BleepingComputer Mobile (bleeping_mobile) | specialist_press | supplemental | 12 | 11 | 1 | 0 | 0 | 0 | 32.4 | 7 |
-| CrowdStrike (crowdstrike) | commercial_research | supplemental | 11 | 11 | 0 | 0 | 2 | 2 | 39.4 | 0 |
+| CrowdStrike (crowdstrike) | commercial_research | supplemental | 11 | 11 | 0 | 0 | 2 | 2 | 39.3 | 0 |
 | KrebsOnSecurity (krebsonsecurity) | specialist_press | supplemental | 11 | 11 | 0 | 0 | 0 | 0 | 31.4 | 1 |
 | PortSwigger Research (portswiggerresearch) | research | supplemental | 11 | 11 | 0 | 0 | 0 | 0 | 33.2 | 0 |
 | JFrog (jfrog) | commercial_research | supplemental | 10 | 10 | 0 | 0 | 0 | 0 | 29.4 | 0 |
