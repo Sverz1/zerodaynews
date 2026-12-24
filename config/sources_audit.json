@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T03:04:01Z",
+  "generatedAt": "2026-12-24T03:17:49Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 29.7,
@@ -857,7 +857,7 @@
       "weight": 72
     },
     "securityaffairs": {
-      "avg_score": 45.8,
+      "avg_score": 45.7,
       "breaking": 2,
       "commercial_interest": false,
       "cve_items": 8,
