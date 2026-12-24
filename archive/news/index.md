@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-24T16:01:23.641217Z
-- Notizie: 1790 · selezionate: 1676 · scartate: 114
+- Snapshot: 2026-12-24T16:11:12.142143Z
+- Notizie: 1791 · selezionate: 1677 · scartate: 114
 - Notizie con PoC: 142 · link PoC archiviati: 4686
 - PoC locali: 1152
 
 ## Giorni
 
-- [2026-12-24](2026-12-24.md) — 51 notizie
+- [2026-12-24](2026-12-24.md) — 52 notizie
 - [2026-12-23](2026-12-23.md) — 104 notizie
 - [2026-12-22](2026-12-22.md) — 170 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
@@ -78,9 +78,9 @@
 - **mobile** — 79 notizie
 - **network** — 169 notizie
 - **ot** — 45 notizie
-- **policy** — 137 notizie
+- **policy** — 138 notizie
 - **redteam** — 557 notizie
-- **ricerca** — 231 notizie
+- **ricerca** — 232 notizie
 - **supply** — 52 notizie
 - **threatintel** — 6 notizie
 - **vulnerabilita** — 781 notizie
@@ -124,7 +124,7 @@
 - **portswiggerresearch** — 11 notizie
 - **projectdiscovery** — 1 notizie
 - **projectzero** — 5 notizie
-- **qualys** — 11 notizie
+- **qualys** — 12 notizie
 - **rapid7** — 21 notizie
 - **record** — 26 notizie
 - **sansisc** — 9 notizie
@@ -422,6 +422,7 @@
 | [2026-12-24](2026-12-24.md) | Selezionata | policy | cyberscoop | Trump’s AI task force tells agencies to address risks with existing laws |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | securityweek_gnews | Three Movable Type Vulnerabilities Exploited in Attacks |
 | [2026-12-24](2026-12-24.md) | Selezionata | altro | darkreading | The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting |
+| [2026-12-24](2026-12-24.md) | Selezionata | policy | qualys | Strengthening UK Telecommunications Security Compliance with Qualys Policy Audit |
 | [2026-12-24](2026-12-24.md) | Selezionata | breach | record | SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington |
 | [2026-12-24](2026-12-24.md) | Selezionata | malware | certagid | Sintesi riepilogativa delle campagne malevole nella settimana del 19 - 24 Dicembre |
 | [2026-12-24](2026-12-24.md) | Selezionata | breach | securityweek_gnews | ScyllaDB Cloud Breach Exposes Customer Data and Source Code |
