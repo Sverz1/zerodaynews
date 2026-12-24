@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T05:52:59Z",
+  "generatedAt": "2026-12-24T06:04:36Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 29.6,
@@ -59,7 +59,7 @@
       "weight": 72
     },
     "bleeping_gnews": {
-      "avg_score": 29.7,
+      "avg_score": 29.6,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -78,7 +78,7 @@
       "weight": 48
     },
     "bleeping_mobile": {
-      "avg_score": 32.4,
+      "avg_score": 32.3,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -420,7 +420,7 @@
       "weight": 72
     },
     "helpnet": {
-      "avg_score": 31.1,
+      "avg_score": 31.0,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 2,
