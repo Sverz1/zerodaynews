@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T18:34:13Z",
+  "generatedAt": "2026-12-24T18:42:52Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 29.2,
@@ -363,7 +363,7 @@
       "weight": 90
     },
     "hackernews": {
-      "avg_score": 12.3,
+      "avg_score": 12.2,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -819,7 +819,7 @@
       "weight": 84
     },
     "sansisc": {
-      "avg_score": 24.7,
+      "avg_score": 24.6,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -857,15 +857,15 @@
       "weight": 72
     },
     "securityaffairs": {
-      "avg_score": 45.9,
+      "avg_score": 45.8,
       "breaking": 3,
       "commercial_interest": false,
       "cve_items": 9,
       "discarded": 2,
       "hot": 8,
-      "items": 35,
-      "kept": 33,
-      "kept_ratio": 0.943,
+      "items": 36,
+      "kept": 34,
+      "kept_ratio": 0.944,
       "kind": "independent_press",
       "name": "Security Affairs",
       "poc_items": 9,
@@ -1009,7 +1009,7 @@
       "weight": 72
     },
     "thecyberexpress": {
-      "avg_score": 42.4,
+      "avg_score": 42.3,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 3,
@@ -1085,7 +1085,7 @@
       "weight": 78
     },
     "trailofbits": {
-      "avg_score": 41.5,
+      "avg_score": 41.4,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 2,

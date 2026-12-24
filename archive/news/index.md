@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-24T18:31:11.025083Z
-- Notizie: 1803 · selezionate: 1686 · scartate: 117
+- Snapshot: 2026-12-24T18:40:56.008167Z
+- Notizie: 1804 · selezionate: 1687 · scartate: 117
 - Notizie con PoC: 142 · link PoC archiviati: 4686
 - PoC locali: 1152
 
 ## Giorni
 
-- [2026-12-24](2026-12-24.md) — 61 notizie
+- [2026-12-24](2026-12-24.md) — 62 notizie
 - [2026-12-23](2026-12-23.md) — 107 notizie
 - [2026-12-22](2026-12-22.md) — 170 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
@@ -69,8 +69,8 @@
 - **ai** — 438 notizie
 - **altro** — 55 notizie
 - **analisi** — 2 notizie
-- **breach** — 344 notizie
-- **cloud** — 178 notizie
+- **breach** — 345 notizie
+- **cloud** — 179 notizie
 - **crypto** — 103 notizie
 - **difesa** — 342 notizie
 - **identita** — 135 notizie
@@ -129,7 +129,7 @@
 - **record** — 26 notizie
 - **sansisc** — 9 notizie
 - **securelist** — 14 notizie
-- **securityaffairs** — 35 notizie
+- **securityaffairs** — 36 notizie
 - **securityweek_gnews** — 143 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 24 notizie
@@ -445,6 +445,7 @@
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | Lemonldap-NG-Portal for Perl (14 CVEs) |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | Lemonldap-NG-Common for Perl (2 CVEs) |
 | [2026-12-24](2026-12-24.md) | Selezionata | breach | bleeping_gnews | KFC Japan warns of data breach affecting up to 17.45 million customers |
+| [2026-12-24](2026-12-24.md) | Selezionata | breach | securityaffairs | KFC Japan Data Breach May Expose Personal Information of 17.45 Million Users |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | JSON-Schema-Validate versions before 0.9.3 for Perl (5 CVEs) |
 | [2026-12-24](2026-12-24.md) | Selezionata | difesa | malwarebytes | How to set up your new phone safely this Christmas |
 | [2026-12-24](2026-12-24.md) | Selezionata | identita | helpnet | Healthcare has the worst record on identity recovery testing |
