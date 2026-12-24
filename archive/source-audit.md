@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-24T02:33:39Z
+Generated: 2026-12-24T02:43:47Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -17,16 +17,16 @@ Generated: 2026-12-24T02:33:39Z
 | The Register (theregister) | independent_press | supplemental | 48 | 43 | 5 | 0 | 2 | 3 | 33.0 | 9 |
 | CISA (cisa) | authority | core | 31 | 31 | 0 | 2 | 6 | 9 | 65.2 | 4 |
 | Security Affairs (securityaffairs) | independent_press | supplemental | 32 | 30 | 2 | 2 | 7 | 8 | 45.8 | 9 |
-| Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 31 | 27 | 4 | 0 | 0 | 0 | 33.1 | 2 |
-| Full Disclosure (fulldisclosure) | community | supplemental | 27 | 27 | 0 | 0 | 0 | 0 | 30.4 | 2 |
+| Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 31 | 27 | 4 | 0 | 0 | 0 | 33.0 | 2 |
+| Full Disclosure (fulldisclosure) | community | supplemental | 27 | 27 | 0 | 0 | 0 | 0 | 30.3 | 2 |
 | Sysdig (sysdig) | commercial_research | supplemental | 29 | 27 | 2 | 0 | 0 | 4 | 33.3 | 4 |
 | Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 28 | 25 | 3 | 0 | 0 | 0 | 28.4 | 6 |
 | Wired Security (wired) | independent_press | supplemental | 26 | 25 | 1 | 0 | 0 | 0 | 28.3 | 0 |
-| The Record (record) | independent_press | supplemental | 24 | 24 | 0 | 0 | 0 | 1 | 36.8 | 5 |
+| The Record (record) | independent_press | supplemental | 24 | 24 | 0 | 0 | 0 | 1 | 36.7 | 5 |
 | Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 23 | 23 | 0 | 0 | 0 | 0 | 29.8 | 2 |
 | Hackread (hackread) | independent_press | supplemental | 25 | 21 | 4 | 1 | 1 | 1 | 30.0 | 3 |
 | CyberScoop (cyberscoop) | independent_press | supplemental | 19 | 19 | 0 | 0 | 0 | 0 | 33.7 | 2 |
-| Snyk (snyk) | commercial_research | supplemental | 24 | 19 | 5 | 0 | 0 | 1 | 26.4 | 1 |
+| Snyk (snyk) | commercial_research | supplemental | 24 | 19 | 5 | 0 | 0 | 1 | 26.3 | 1 |
 | Rapid7 (rapid7) | commercial_research | supplemental | 21 | 18 | 3 | 0 | 4 | 7 | 46.7 | 2 |
 | Unit 42 (unit42) | commercial_research | supplemental | 18 | 17 | 1 | 0 | 1 | 2 | 35.4 | 2 |
 | Check Point Research (checkpoint) | commercial_research | supplemental | 16 | 16 | 0 | 0 | 0 | 1 | 31.7 | 1 |
