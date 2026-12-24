@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T11:22:57Z",
+  "generatedAt": "2026-12-24T11:38:48Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 29.6,
@@ -65,9 +65,9 @@
       "cve_items": 0,
       "discarded": 10,
       "hot": 0,
-      "items": 159,
-      "kept": 149,
-      "kept_ratio": 0.937,
+      "items": 160,
+      "kept": 150,
+      "kept_ratio": 0.938,
       "kind": "aggregator",
       "name": "BleepingComputer",
       "poc_items": 0,
@@ -78,7 +78,7 @@
       "weight": 48
     },
     "bleeping_mobile": {
-      "avg_score": 32.2,
+      "avg_score": 32.1,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -230,7 +230,7 @@
       "weight": 72
     },
     "cyberscoop": {
-      "avg_score": 33.1,
+      "avg_score": 33.0,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -1047,7 +1047,7 @@
       "weight": 78
     },
     "theregister": {
-      "avg_score": 33.0,
+      "avg_score": 32.9,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 3,

@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-24T11:20:51.998288Z
-- Notizie: 1774 · selezionate: 1661 · scartate: 113
+- Snapshot: 2026-12-24T11:31:17.320914Z
+- Notizie: 1775 · selezionate: 1662 · scartate: 113
 - Notizie con PoC: 142 · link PoC archiviati: 4683
 - PoC locali: 1150
 
 ## Giorni
 
-- [2026-12-24](2026-12-24.md) — 38 notizie
+- [2026-12-24](2026-12-24.md) — 39 notizie
 - [2026-12-23](2026-12-23.md) — 102 notizie
 - [2026-12-22](2026-12-22.md) — 170 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
@@ -72,25 +72,25 @@
 - **breach** — 338 notizie
 - **cloud** — 177 notizie
 - **crypto** — 102 notizie
-- **difesa** — 335 notizie
+- **difesa** — 336 notizie
 - **identita** — 135 notizie
 - **malware** — 615 notizie
 - **mobile** — 79 notizie
-- **network** — 167 notizie
+- **network** — 168 notizie
 - **ot** — 45 notizie
 - **policy** — 136 notizie
 - **redteam** — 554 notizie
 - **ricerca** — 231 notizie
 - **supply** — 52 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 774 notizie
+- **vulnerabilita** — 775 notizie
 - **webapp** — 255 notizie
 
 ## Fonti
 
 - **agendadigitale** — 24 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 159 notizie
+- **bleeping_gnews** — 160 notizie
 - **bleeping_mobile** — 12 notizie
 - **certagid** — 14 notizie
 - **checkpoint** — 16 notizie
@@ -427,6 +427,7 @@
 | [2026-12-24](2026-12-24.md) | Selezionata | difesa | securityweek_gnews | Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner |
 | [2026-12-24](2026-12-24.md) | Selezionata | identita | bleeping_gnews | MongoDB warns of critical flaw enabling admin password resets |
 | [2026-12-24](2026-12-24.md) | Selezionata | malware | helpnet_mobile | Mobile phishing on employee devices is up 380% |
+| [2026-12-24](2026-12-24.md) | Selezionata | difesa | bleeping_gnews | Microsoft shares mitigations for unpatched Windows SMB flaw |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | thn | Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server |
 | [2026-12-24](2026-12-24.md) | Selezionata | difesa | cybersecurity360 | Mamma ho perso il controllo! |
 | [2026-12-24](2026-12-24.md) | Scartata | malware | malwarebytes | Malwarebytes earns top certification in all 6 MRG Effitas tests of 2026 |
