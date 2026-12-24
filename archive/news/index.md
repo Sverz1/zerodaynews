@@ -1,14 +1,14 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-24T19:51:01.099429Z
-- Notizie: 1808 · selezionate: 1691 · scartate: 117
+- Snapshot: 2026-12-24T20:01:25.917342Z
+- Notizie: 1813 · selezionate: 1697 · scartate: 116
 - Notizie con PoC: 143 · link PoC archiviati: 4689
 - PoC locali: 1155
 
 ## Giorni
 
-- [2026-12-24](2026-12-24.md) — 65 notizie
-- [2026-12-23](2026-12-23.md) — 108 notizie
+- [2026-12-24](2026-12-24.md) — 71 notizie
+- [2026-12-23](2026-12-23.md) — 107 notizie
 - [2026-12-22](2026-12-22.md) — 170 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
 - [2026-12-20](2026-12-20.md) — 18 notizie
@@ -70,21 +70,21 @@
 - **altro** — 56 notizie
 - **analisi** — 2 notizie
 - **breach** — 347 notizie
-- **cloud** — 179 notizie
-- **crypto** — 103 notizie
-- **difesa** — 344 notizie
+- **cloud** — 180 notizie
+- **crypto** — 104 notizie
+- **difesa** — 343 notizie
 - **identita** — 135 notizie
-- **malware** — 620 notizie
+- **malware** — 622 notizie
 - **mobile** — 79 notizie
 - **network** — 172 notizie
 - **ot** — 45 notizie
 - **policy** — 141 notizie
-- **redteam** — 561 notizie
-- **ricerca** — 236 notizie
+- **redteam** — 566 notizie
+- **ricerca** — 237 notizie
 - **supply** — 52 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 786 notizie
-- **webapp** — 258 notizie
+- **vulnerabilita** — 790 notizie
+- **webapp** — 260 notizie
 
 ## Fonti
 
@@ -120,7 +120,7 @@
 - **metasploit_blog** — 5 notizie
 - **microsoft_security** — 17 notizie
 - **offsec** — 16 notizie
-- **osssec** — 67 notizie
+- **osssec** — 72 notizie
 - **portswiggerresearch** — 11 notizie
 - **projectdiscovery** — 1 notizie
 - **projectzero** — 5 notizie
@@ -365,6 +365,8 @@
 - **CVE-2026-158426** — 1 notizie
 - **CVE-2026-158693** — 1 notizie
 - **CVE-2026-15911** — 1 notizie
+- **CVE-2026-159123** — 1 notizie
+- **CVE-2026-159125** — 1 notizie
 - **CVE-2026-20961** — 1 notizie
 - **CVE-2026-23871** — 1 notizie
 - **CVE-2026-33859** — 1 notizie
@@ -417,6 +419,8 @@
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | rsyslog: TLS (OpenSSL driver): wildcard permitted peers match other certificate subject fields, letting non-permitted peers connect (GHSA-cgw2-vc9c-p4g9) |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | rsyslog: 4 security advisories published 2026-12-23 |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | librelp: librelp 2.0.0: a failed TLS handshake can crash an OpenSSL listener when DNS lookups are enabled (GHSA-cw63-pvgg-6rvr (CVE-2026-151663)) |
+| [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | figlet 2.2.5: heap out-of-bounds read in addchar() via crafted FIGfont (.flf) [CVE request] |
+| [2026-12-24](2026-12-24.md) | Selezionata | malware | osssec | backdoor in upstream anacron since Dec 2025 |
 | [2026-12-24](2026-12-24.md) | Selezionata | breach | thecyberexpress | Unsecured CheckerCCV Backend Exposes 7.7 Million Payment Cards |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | securityaffairs | U.S. CISA adds Quantum CatDV Server and Six Apart Movable Type flaws to its Known Exploited Vulnerabilities catalog |
 | [2026-12-24](2026-12-24.md) | Selezionata | policy | cyberscoop | Trump’s AI task force tells agencies to address risks with existing laws |
@@ -428,6 +432,8 @@
 | [2026-12-24](2026-12-24.md) | Selezionata | malware | certagid | Sintesi riepilogativa delle campagne malevole nella settimana del 19 - 24 Dicembre |
 | [2026-12-24](2026-12-24.md) | Selezionata | breach | securityweek_gnews | ScyllaDB Cloud Breach Exposes Customer Data and Source Code |
 | [2026-12-24](2026-12-24.md) | Selezionata | cloud | thn | Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure |
+| [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | Re: figlet 2.2.5: heap out-of-bounds read in addchar() via crafted FIGfont (.flf) [CVE request] |
+| [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | Re: Two Emacs arbitrary code execution vulnerabilities |
 | [2026-12-24](2026-12-24.md) | Scartata | vulnerabilita | osssec | Re: CVE request for denial of service in intarweb (HTTP library for CHICKEN) |
 | [2026-12-24](2026-12-24.md) | Selezionata | policy | cyberscoop | Pentagon unveils new cyber strategy that highlights AI threats and opportunities |
 | [2026-12-24](2026-12-24.md) | Selezionata | breach | record | Pentagon turns to private sector to bolster offensive cyber capabilities |
@@ -464,6 +470,8 @@
 | [2026-12-24](2026-12-24.md) | Selezionata | breach | securityaffairs | Cyberattack on France’s Interior Ministry Exposes Sensitive Police Data |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | cybersecurity360 | Cyber attacchi, è escalation e il 2027 si annuncia terribile: ecco perché |
 | [2026-12-24](2026-12-24.md) | Selezionata | ricerca | infosecuritymag | Com-Linked Murder Plot Not an Isolated Incident, Researcher Warns |
+| [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | CVE-2026-159125: Apache Commons Lang: DurationFormatUtils.formatPeriod DoS |
+| [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | CVE-2026-159123: Apache Commons Lang: LocaleUtils DoS |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | CVE-2026-158693: URI::Template versions from 0.14_01 before 0.25 for Perl allow checks on template values to be bypassed via NFKC normalization before percent-encoding |
 | [2026-12-24](2026-12-24.md) | Selezionata | policy | osssec | CVE-2026-158426: Dist::AutomationPolicy versions before 0.2.3 for Perl allow a policy file to set the path it is saved to via a filename key in from_json |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | CVE-2026-149924: HTTP::Promise versions before 0.8.0 for Perl free the headers of a request still in use when cloning it to follow a redirect |
@@ -502,7 +510,6 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | identita | thn | Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins |
 | [2026-12-23](2026-12-23.md) | Scartata | ricerca | wiz | Santa’s Second List: Which AI Agents Are Naughty or Nice? |
 | [2026-12-23](2026-12-23.md) | Selezionata | breach | thn | Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach |
-| [2026-12-23](2026-12-23.md) | Scartata | vulnerabilita | osssec | Re: Two Emacs arbitrary code execution vulnerabilities |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | Re: CVE-2026-145930 "Dirty Wrap": Linux privilege escalation on every kernel from v4.20 (2018) to v7.4-rc6 |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | cybersecurity360 | Quantum computing, la doppia agenda dei Ceo tra investimenti e sicurezza |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | cyberscoop | Palo Alto Networks to buy offensive AI security startup Terra Security |
