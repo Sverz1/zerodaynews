@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T04:53:22Z",
+  "generatedAt": "2026-12-24T05:03:40Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 29.6,
@@ -439,14 +439,14 @@
       "weight": 78
     },
     "helpnet_mobile": {
-      "avg_score": 30.7,
+      "avg_score": 31.9,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
       "discarded": 0,
       "hot": 0,
-      "items": 5,
-      "kept": 5,
+      "items": 6,
+      "kept": 6,
       "kept_ratio": 1.0,
       "kind": "specialist_press",
       "name": "Help Net Security Mobile",
@@ -781,7 +781,7 @@
       "weight": 72
     },
     "record": {
-      "avg_score": 36.6,
+      "avg_score": 36.5,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
@@ -819,7 +819,7 @@
       "weight": 84
     },
     "sansisc": {
-      "avg_score": 25.2,
+      "avg_score": 25.1,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -857,7 +857,7 @@
       "weight": 72
     },
     "securityaffairs": {
-      "avg_score": 45.7,
+      "avg_score": 45.6,
       "breaking": 2,
       "commercial_interest": false,
       "cve_items": 8,

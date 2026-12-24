@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-24T04:50:55.820768Z
-- Notizie: 1749 · selezionate: 1637 · scartate: 112
+- Snapshot: 2026-12-24T05:01:31.480441Z
+- Notizie: 1750 · selezionate: 1638 · scartate: 112
 - Notizie con PoC: 140 · link PoC archiviati: 4674
 - PoC locali: 1149
 
 ## Giorni
 
-- [2026-12-24](2026-12-24.md) — 14 notizie
+- [2026-12-24](2026-12-24.md) — 15 notizie
 - [2026-12-23](2026-12-23.md) — 102 notizie
 - [2026-12-22](2026-12-22.md) — 170 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
@@ -74,8 +74,8 @@
 - **crypto** — 100 notizie
 - **difesa** — 331 notizie
 - **identita** — 130 notizie
-- **malware** — 606 notizie
-- **mobile** — 77 notizie
+- **malware** — 607 notizie
+- **mobile** — 78 notizie
 - **network** — 163 notizie
 - **ot** — 45 notizie
 - **policy** — 134 notizie
@@ -109,7 +109,7 @@
 - **hackread** — 25 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 55 notizie
-- **helpnet_mobile** — 5 notizie
+- **helpnet_mobile** — 6 notizie
 - **infosecuritymag** — 246 notizie
 - **intruder** — 5 notizie
 - **jfrog** — 10 notizie
@@ -417,6 +417,7 @@
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | rsyslog: 4 security advisories published 2026-12-23 |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | librelp: librelp 2.0.0: a failed TLS handshake can crash an OpenSSL listener when DNS lookups are enabled (GHSA-cw63-pvgg-6rvr (CVE-2026-151663)) |
 | [2026-12-24](2026-12-24.md) | Scartata | vulnerabilita | osssec | Re: CVE request for denial of service in intarweb (HTTP library for CHICKEN) |
+| [2026-12-24](2026-12-24.md) | Selezionata | malware | helpnet_mobile | Mobile phishing on employee devices is up 380% |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | Lemonldap-NG-Portal for Perl (14 CVEs) |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | Lemonldap-NG-Common for Perl (2 CVEs) |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | JSON-Schema-Validate versions before 0.9.3 for Perl (5 CVEs) |
