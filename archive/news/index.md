@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-24T08:04:35.659191Z
-- Notizie: 1761 · selezionate: 1649 · scartate: 112
+- Snapshot: 2026-12-24T08:16:41.374238Z
+- Notizie: 1762 · selezionate: 1650 · scartate: 112
 - Notizie con PoC: 141 · link PoC archiviati: 4680
 - PoC locali: 1150
 
 ## Giorni
 
-- [2026-12-24](2026-12-24.md) — 25 notizie
+- [2026-12-24](2026-12-24.md) — 26 notizie
 - [2026-12-23](2026-12-23.md) — 102 notizie
 - [2026-12-22](2026-12-22.md) — 170 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
@@ -83,7 +83,7 @@
 - **ricerca** — 229 notizie
 - **supply** — 52 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 768 notizie
+- **vulnerabilita** — 769 notizie
 - **webapp** — 255 notizie
 
 ## Fonti
@@ -128,7 +128,7 @@
 - **rapid7** — 21 notizie
 - **record** — 24 notizie
 - **sansisc** — 9 notizie
-- **securelist** — 13 notizie
+- **securelist** — 14 notizie
 - **securityaffairs** — 32 notizie
 - **securityweek_gnews** — 138 notizie
 - **sentinellabs** — 3 notizie
@@ -427,6 +427,7 @@
 | [2026-12-24](2026-12-24.md) | Selezionata | identita | helpnet | Healthcare has the worst record on identity recovery testing |
 | [2026-12-24](2026-12-24.md) | Selezionata | malware | thn | Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files |
 | [2026-12-24](2026-12-24.md) | Selezionata | policy | thecyberexpress | European Logistics Firms Targeted in Multi-Stage Spyware and Phishing Campaign |
+| [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | securelist | Detecting OS vulnerabilities: the problems we faced and how we solved them in Kaspersky VM |
 | [2026-12-24](2026-12-24.md) | Selezionata | difesa | agendadigitale | Cybersecurity, come l’Italia affronta il 2027: la strategia e i decreti |
 | [2026-12-24](2026-12-24.md) | Selezionata | mobile | helpnet | Cybercriminals find new ways to weaponize AI in Android malware |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | cybersecurity360 | Cyber attacchi, è escalation e il 2027 si annuncia terribile: ecco perché |
