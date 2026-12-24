@@ -10477,7 +10477,7 @@
     "last_checked": "2026-12-24",
     "local": "archive/pocs/bmcculley/CVE-2017-10271.md",
     "origin": "PoC-in-GitHub",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "bmcculley/CVE-2017-10271",
     "size": 297,
     "snapshot_kind": "readme",
@@ -24308,7 +24308,7 @@
     "archive_uploaded_at": "2026-12-24T00:03:34Z",
     "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/5b77baef0f0e42019c8b43ed85f8a0b9.md",
     "captured_at": "2026-12-24",
-    "captured_time": "2026-12-24T14:23:49Z",
+    "captured_time": "2026-12-24T14:32:57Z",
     "cves": [
       "CVE-2020-1472"
     ],

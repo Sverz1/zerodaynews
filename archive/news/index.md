@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-24T14:20:56.838665Z
-- Notizie: 1782 · selezionate: 1668 · scartate: 114
+- Snapshot: 2026-12-24T14:31:13.590967Z
+- Notizie: 1784 · selezionate: 1670 · scartate: 114
 - Notizie con PoC: 142 · link PoC archiviati: 4686
 - PoC locali: 1152
 
 ## Giorni
 
-- [2026-12-24](2026-12-24.md) — 45 notizie
+- [2026-12-24](2026-12-24.md) — 47 notizie
 - [2026-12-23](2026-12-23.md) — 103 notizie
 - [2026-12-22](2026-12-22.md) — 170 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
@@ -67,14 +67,14 @@
 ## Categorie
 
 - **ai** — 430 notizie
-- **altro** — 49 notizie
+- **altro** — 51 notizie
 - **analisi** — 2 notizie
 - **breach** — 340 notizie
 - **cloud** — 178 notizie
 - **crypto** — 103 notizie
 - **difesa** — 337 notizie
 - **identita** — 135 notizie
-- **malware** — 615 notizie
+- **malware** — 616 notizie
 - **mobile** — 79 notizie
 - **network** — 168 notizie
 - **ot** — 45 notizie
@@ -101,7 +101,7 @@
 - **crowdstrike** — 11 notizie
 - **cyberscoop** — 19 notizie
 - **cybersecurity360** — 33 notizie
-- **darkreading** — 63 notizie
+- **darkreading** — 64 notizie
 - **exploitdb** — 13 notizie
 - **fulldisclosure** — 27 notizie
 - **githubsecurity** — 4 notizie
@@ -140,7 +140,7 @@
 - **thecyberexpress** — 17 notizie
 - **thedfirreport** — 1 notizie
 - **theregister** — 49 notizie
-- **thn** — 84 notizie
+- **thn** — 85 notizie
 - **trailofbits** — 9 notizie
 - **unit42** — 18 notizie
 - **watchtowr** — 1 notizie
@@ -419,6 +419,7 @@
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | librelp: librelp 2.0.0: a failed TLS handshake can crash an OpenSSL listener when DNS lookups are enabled (GHSA-cw63-pvgg-6rvr (CVE-2026-151663)) |
 | [2026-12-24](2026-12-24.md) | Selezionata | breach | thecyberexpress | Unsecured CheckerCCV Backend Exposes 7.7 Million Payment Cards |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | securityaffairs | U.S. CISA adds Quantum CatDV Server and Six Apart Movable Type flaws to its Known Exploited Vulnerabilities catalog |
+| [2026-12-24](2026-12-24.md) | Selezionata | altro | darkreading | The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting |
 | [2026-12-24](2026-12-24.md) | Selezionata | breach | record | SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington |
 | [2026-12-24](2026-12-24.md) | Selezionata | malware | certagid | Sintesi riepilogativa delle campagne malevole nella settimana del 19 - 24 Dicembre |
 | [2026-12-24](2026-12-24.md) | Selezionata | breach | securityweek_gnews | ScyllaDB Cloud Breach Exposes Customer Data and Source Code |
@@ -438,6 +439,7 @@
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | JSON-Schema-Validate versions before 0.9.3 for Perl (5 CVEs) |
 | [2026-12-24](2026-12-24.md) | Selezionata | difesa | malwarebytes | How to set up your new phone safely this Christmas |
 | [2026-12-24](2026-12-24.md) | Selezionata | identita | helpnet | Healthcare has the worst record on identity recovery testing |
+| [2026-12-24](2026-12-24.md) | Selezionata | altro | thn | Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals |
 | [2026-12-24](2026-12-24.md) | Selezionata | malware | thn | Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files |
 | [2026-12-24](2026-12-24.md) | Selezionata | altro | theregister | Hacker couple stole CEO's business phone number by sweet-talking the carrier's customer service agent |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | infosecuritymag | HAECHI VII Operation Yields $142m in Seized Assets |

@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-24T14:24:20Z",
+  "generatedAt": "2026-12-24T14:33:15Z",
   "sources": {
     "agendadigitale": {
-      "avg_score": 29.5,
+      "avg_score": 29.4,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -268,15 +268,15 @@
       "weight": 78
     },
     "darkreading": {
-      "avg_score": 32.6,
+      "avg_score": 32.7,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
       "discarded": 4,
       "hot": 1,
-      "items": 63,
-      "kept": 59,
-      "kept_ratio": 0.937,
+      "items": 64,
+      "kept": 60,
+      "kept_ratio": 0.938,
       "kind": "specialist_press",
       "name": "Dark Reading",
       "poc_items": 1,
@@ -838,7 +838,7 @@
       "weight": 84
     },
     "securelist": {
-      "avg_score": 36.1,
+      "avg_score": 36.0,
       "breaking": 0,
       "commercial_interest": true,
       "cve_items": 1,
@@ -1066,14 +1066,14 @@
       "weight": 82
     },
     "thn": {
-      "avg_score": 43.7,
+      "avg_score": 43.6,
       "breaking": 3,
       "commercial_interest": false,
       "cve_items": 17,
       "discarded": 1,
       "hot": 9,
-      "items": 84,
-      "kept": 83,
+      "items": 85,
+      "kept": 84,
       "kept_ratio": 0.988,
       "kind": "specialist_press",
       "name": "The Hacker News",
