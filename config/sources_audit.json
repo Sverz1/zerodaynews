@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T18:22:45Z",
+  "generatedAt": "2026-12-24T18:34:13Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 29.2,
@@ -249,7 +249,7 @@
       "weight": 82
     },
     "cybersecurity360": {
-      "avg_score": 31.1,
+      "avg_score": 31.0,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -477,7 +477,7 @@
       "weight": 82
     },
     "intruder": {
-      "avg_score": 37.6,
+      "avg_score": 37.5,
       "breaking": 0,
       "commercial_interest": true,
       "cve_items": 1,
@@ -990,7 +990,7 @@
       "weight": 72
     },
     "tenable": {
-      "avg_score": 39.0,
+      "avg_score": 38.9,
       "breaking": 0,
       "commercial_interest": true,
       "cve_items": 3,
