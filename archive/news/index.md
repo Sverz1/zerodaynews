@@ -1,13 +1,14 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-24T00:11:00.912408Z
-- Notizie: 1732 · selezionate: 1621 · scartate: 111
+- Snapshot: 2026-12-24T00:20:53.649242Z
+- Notizie: 1737 · selezionate: 1626 · scartate: 111
 - Notizie con PoC: 135 · link PoC archiviati: 4575
 - PoC locali: 1140
 
 ## Giorni
 
-- [2026-12-23](2026-12-23.md) — 100 notizie
+- [2026-12-24](2026-12-24.md) — 6 notizie
+- [2026-12-23](2026-12-23.md) — 99 notizie
 - [2026-12-22](2026-12-22.md) — 170 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
 - [2026-12-20](2026-12-20.md) — 18 notizie
@@ -69,21 +70,21 @@
 - **altro** — 47 notizie
 - **analisi** — 2 notizie
 - **breach** — 334 notizie
-- **cloud** — 169 notizie
-- **crypto** — 98 notizie
+- **cloud** — 172 notizie
+- **crypto** — 100 notizie
 - **difesa** — 330 notizie
 - **identita** — 129 notizie
 - **malware** — 605 notizie
 - **mobile** — 77 notizie
-- **network** — 160 notizie
+- **network** — 163 notizie
 - **ot** — 45 notizie
-- **policy** — 133 notizie
-- **redteam** — 535 notizie
+- **policy** — 134 notizie
+- **redteam** — 540 notizie
 - **ricerca** — 227 notizie
 - **supply** — 52 notizie
 - **threatintel** — 5 notizie
-- **vulnerabilita** — 750 notizie
-- **webapp** — 249 notizie
+- **vulnerabilita** — 755 notizie
+- **webapp** — 250 notizie
 
 ## Fonti
 
@@ -119,7 +120,7 @@
 - **metasploit_blog** — 5 notizie
 - **microsoft_security** — 17 notizie
 - **offsec** — 16 notizie
-- **osssec** — 54 notizie
+- **osssec** — 59 notizie
 - **portswiggerresearch** — 11 notizie
 - **projectdiscovery** — 1 notizie
 - **projectzero** — 5 notizie
@@ -295,6 +296,7 @@
 - **CVE-2026-145930** — 2 notizie
 - **CVE-2026-146410** — 1 notizie
 - **CVE-2026-146700** — 1 notizie
+- **CVE-2026-146782** — 1 notizie
 - **CVE-2026-146833** — 1 notizie
 - **CVE-2026-146857** — 3 notizie
 - **CVE-2026-146859** — 3 notizie
@@ -323,6 +325,7 @@
 - **CVE-2026-149934** — 1 notizie
 - **CVE-2026-149935** — 1 notizie
 - **CVE-2026-151084** — 1 notizie
+- **CVE-2026-151663** — 1 notizie
 - **CVE-2026-151692** — 1 notizie
 - **CVE-2026-151754** — 4 notizie
 - **CVE-2026-151777** — 1 notizie
@@ -349,6 +352,7 @@
 - **CVE-2026-156462** — 1 notizie
 - **CVE-2026-156463** — 1 notizie
 - **CVE-2026-156512** — 1 notizie
+- **CVE-2026-158426** — 1 notizie
 - **CVE-2026-15911** — 1 notizie
 - **CVE-2026-20961** — 1 notizie
 - **CVE-2026-23871** — 1 notizie
@@ -398,6 +402,12 @@
 
 | Data | Stato | Categoria | Fonte | Titolo |
 | --- | --- | --- | --- | --- |
+| [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | rsyslog: TLS (OpenSSL driver): wildcard permitted peers match other certificate subject fields, letting non-permitted peers connect (GHSA-cgw2-vc9c-p4g9) |
+| [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | rsyslog: 4 security advisories published 2026-12-23 |
+| [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | librelp: librelp 2.0.0: a failed TLS handshake can crash an OpenSSL listener when DNS lookups are enabled (GHSA-cw63-pvgg-6rvr (CVE-2026-151663)) |
+| [2026-12-24](2026-12-24.md) | Scartata | vulnerabilita | osssec | Re: CVE request for denial of service in intarweb (HTTP library for CHICKEN) |
+| [2026-12-24](2026-12-24.md) | Selezionata | policy | osssec | CVE-2026-158426: Dist::AutomationPolicy versions before 0.2.3 for Perl allow a policy file to set the path it is saved to via a filename key in from_json |
+| [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | CVE-2026-146782: Apache Beam ElasticsearchIO: Java SDK ElasticsearchIO bulk request injection |
 | [2026-12-23](2026-12-23.md) | Selezionata | ricerca | sansisc | Wireshark's Process Metadata Capture, (Wed, Dec 23rd) |
 | [2026-12-23](2026-12-23.md) | Selezionata | altro | thn | Why Helpdesk Verification Has to Work Both Ways |
 | [2026-12-23](2026-12-23.md) | Selezionata | mobile | thn | WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats |
@@ -423,7 +433,6 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | breach | thn | Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | Re: Two Emacs arbitrary code execution vulnerabilities |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | Re: CVE-2026-145930 "Dirty Wrap": Linux privilege escalation on every kernel from v4.20 (2018) to v7.4-rc6 |
-| [2026-12-23](2026-12-23.md) | Scartata | vulnerabilita | osssec | Re: CVE request for denial of service in intarweb (HTTP library for CHICKEN) |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | cybersecurity360 | Quantum computing, la doppia agenda dei Ceo tra investimenti e sicurezza |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | cyberscoop | Palo Alto Networks to buy offensive AI security startup Terra Security |
 | [2026-12-23](2026-12-23.md) | Selezionata | breach | tenable | Oh SnApigee! How a vulnerability chain left customer data exposed in Google Cloud’s API gateway |

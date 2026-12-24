@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-24T00:14:20Z
+Generated: 2026-12-24T00:23:21Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -10,7 +10,7 @@ Generated: 2026-12-24T00:14:20Z
 | CISA KEV (kev) | authority | core | 81 | 81 | 0 | 0 | 14 | 52 | 73.0 | 9 |
 | The Hacker News (thn) | specialist_press | supplemental | 80 | 79 | 1 | 0 | 6 | 10 | 43.2 | 19 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 62 | 58 | 4 | 0 | 1 | 1 | 32.9 | 4 |
-| oss-sec (osssec) | community | supplemental | 54 | 53 | 1 | 0 | 0 | 1 | 49.3 | 2 |
+| oss-sec (osssec) | community | supplemental | 59 | 58 | 1 | 0 | 0 | 1 | 49.0 | 2 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 57 | 51 | 6 | 0 | 0 | 1 | 27.7 | 6 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 55 | 49 | 6 | 0 | 2 | 2 | 31.3 | 6 |
 | Wiz (wiz) | commercial_research | supplemental | 55 | 48 | 7 | 0 | 2 | 6 | 33.0 | 6 |
@@ -22,7 +22,7 @@ Generated: 2026-12-24T00:14:20Z
 | Sysdig (sysdig) | commercial_research | supplemental | 29 | 27 | 2 | 0 | 0 | 4 | 33.3 | 4 |
 | Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 28 | 25 | 3 | 0 | 0 | 0 | 28.4 | 6 |
 | Wired Security (wired) | independent_press | supplemental | 26 | 25 | 1 | 0 | 0 | 0 | 28.4 | 0 |
-| The Record (record) | independent_press | supplemental | 24 | 24 | 0 | 0 | 0 | 1 | 37.0 | 5 |
+| The Record (record) | independent_press | supplemental | 24 | 24 | 0 | 0 | 0 | 1 | 36.9 | 5 |
 | Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 23 | 23 | 0 | 0 | 0 | 0 | 29.9 | 2 |
 | Hackread (hackread) | independent_press | supplemental | 25 | 21 | 4 | 1 | 1 | 1 | 30.1 | 3 |
 | CyberScoop (cyberscoop) | independent_press | supplemental | 19 | 19 | 0 | 0 | 0 | 0 | 33.8 | 2 |
@@ -53,7 +53,7 @@ Generated: 2026-12-24T00:14:20Z
 | Trail of Bits (trailofbits) | research | supplemental | 9 | 9 | 0 | 0 | 0 | 2 | 41.9 | 1 |
 | CISA News (cisanews) | authority | core | 6 | 6 | 0 | 0 | 0 | 0 | 34.1 | 2 |
 | Help Net Security Mobile (helpnet_mobile) | specialist_press | supplemental | 5 | 5 | 0 | 0 | 0 | 0 | 30.7 | 0 |
-| Intruder (intruder) | commercial_research | supplemental | 5 | 5 | 0 | 0 | 0 | 0 | 38.0 | 0 |
+| Intruder (intruder) | commercial_research | supplemental | 5 | 5 | 0 | 0 | 0 | 0 | 37.9 | 0 |
 | Metasploit (metasploit) | commercial_research | supplemental | 8 | 5 | 3 | 0 | 0 | 0 | 15.6 | 0 |
 | Metasploit Blog (metasploit_blog) | commercial_research | supplemental | 5 | 5 | 0 | 0 | 0 | 2 | 48.9 | 0 |
 | Google Project Zero (projectzero) | research | supplemental | 5 | 5 | 0 | 0 | 0 | 1 | 39.8 | 1 |
