@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-24T09:01:25.775434Z
-- Notizie: 1763 · selezionate: 1651 · scartate: 112
+- Snapshot: 2026-12-24T09:10:58.033683Z
+- Notizie: 1764 · selezionate: 1652 · scartate: 112
 - Notizie con PoC: 141 · link PoC archiviati: 4680
 - PoC locali: 1150
 
 ## Giorni
 
-- [2026-12-24](2026-12-24.md) — 27 notizie
+- [2026-12-24](2026-12-24.md) — 28 notizie
 - [2026-12-23](2026-12-23.md) — 102 notizie
 - [2026-12-22](2026-12-22.md) — 170 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
@@ -72,7 +72,7 @@
 - **breach** — 337 notizie
 - **cloud** — 176 notizie
 - **crypto** — 101 notizie
-- **difesa** — 334 notizie
+- **difesa** — 335 notizie
 - **identita** — 133 notizie
 - **malware** — 612 notizie
 - **mobile** — 79 notizie
@@ -100,7 +100,7 @@
 - **cloudflareblog** — 15 notizie
 - **crowdstrike** — 11 notizie
 - **cyberscoop** — 19 notizie
-- **cybersecurity360** — 32 notizie
+- **cybersecurity360** — 33 notizie
 - **darkreading** — 62 notizie
 - **exploitdb** — 13 notizie
 - **fulldisclosure** — 27 notizie
@@ -421,6 +421,7 @@
 | [2026-12-24](2026-12-24.md) | Selezionata | difesa | securityweek_gnews | Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner |
 | [2026-12-24](2026-12-24.md) | Selezionata | malware | helpnet_mobile | Mobile phishing on employee devices is up 380% |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | thn | Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server |
+| [2026-12-24](2026-12-24.md) | Selezionata | difesa | cybersecurity360 | Mamma ho perso il controllo! |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | Lemonldap-NG-Portal for Perl (14 CVEs) |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | Lemonldap-NG-Common for Perl (2 CVEs) |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | JSON-Schema-Validate versions before 0.9.3 for Perl (5 CVEs) |
