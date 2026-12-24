@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T07:14:07Z",
+  "generatedAt": "2026-12-24T07:26:38Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 29.5,
@@ -97,7 +97,7 @@
       "weight": 78
     },
     "certagid": {
-      "avg_score": 35.5,
+      "avg_score": 35.4,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -249,15 +249,15 @@
       "weight": 82
     },
     "cybersecurity360": {
-      "avg_score": 32.7,
+      "avg_score": 31.9,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
       "discarded": 4,
       "hot": 0,
-      "items": 31,
-      "kept": 27,
-      "kept_ratio": 0.871,
+      "items": 32,
+      "kept": 28,
+      "kept_ratio": 0.875,
       "kind": "specialist_press",
       "name": "Cybersecurity360",
       "poc_items": 0,
@@ -439,7 +439,7 @@
       "weight": 78
     },
     "helpnet_mobile": {
-      "avg_score": 31.9,
+      "avg_score": 31.8,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -882,9 +882,9 @@
       "cve_items": 0,
       "discarded": 9,
       "hot": 0,
-      "items": 137,
-      "kept": 128,
-      "kept_ratio": 0.934,
+      "items": 138,
+      "kept": 129,
+      "kept_ratio": 0.935,
       "kind": "aggregator",
       "name": "SecurityWeek",
       "poc_items": 0,
@@ -1009,14 +1009,14 @@
       "weight": 72
     },
     "thecyberexpress": {
-      "avg_score": 42.8,
+      "avg_score": 42.9,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 3,
       "discarded": 0,
       "hot": 2,
-      "items": 16,
-      "kept": 16,
+      "items": 17,
+      "kept": 17,
       "kept_ratio": 1.0,
       "kind": "independent_press",
       "name": "The Cyber Express",
@@ -1066,7 +1066,7 @@
       "weight": 82
     },
     "thn": {
-      "avg_score": 43.6,
+      "avg_score": 43.5,
       "breaking": 2,
       "commercial_interest": false,
       "cve_items": 16,

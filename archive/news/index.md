@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-24T07:10:51.132761Z
-- Notizie: 1757 · selezionate: 1645 · scartate: 112
+- Snapshot: 2026-12-24T07:21:08.381695Z
+- Notizie: 1760 · selezionate: 1648 · scartate: 112
 - Notizie con PoC: 141 · link PoC archiviati: 4675
 - PoC locali: 1149
 
 ## Giorni
 
-- [2026-12-24](2026-12-24.md) — 21 notizie
+- [2026-12-24](2026-12-24.md) — 24 notizie
 - [2026-12-23](2026-12-23.md) — 102 notizie
 - [2026-12-22](2026-12-22.md) — 170 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
@@ -66,25 +66,25 @@
 
 ## Categorie
 
-- **ai** — 423 notizie
+- **ai** — 425 notizie
 - **altro** — 48 notizie
 - **analisi** — 2 notizie
-- **breach** — 336 notizie
+- **breach** — 337 notizie
 - **cloud** — 176 notizie
 - **crypto** — 101 notizie
-- **difesa** — 332 notizie
+- **difesa** — 333 notizie
 - **identita** — 133 notizie
-- **malware** — 610 notizie
+- **malware** — 611 notizie
 - **mobile** — 79 notizie
 - **network** — 166 notizie
 - **ot** — 45 notizie
-- **policy** — 134 notizie
-- **redteam** — 550 notizie
+- **policy** — 135 notizie
+- **redteam** — 551 notizie
 - **ricerca** — 229 notizie
 - **supply** — 52 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 767 notizie
-- **webapp** — 254 notizie
+- **vulnerabilita** — 768 notizie
+- **webapp** — 255 notizie
 
 ## Fonti
 
@@ -100,7 +100,7 @@
 - **cloudflareblog** — 15 notizie
 - **crowdstrike** — 11 notizie
 - **cyberscoop** — 19 notizie
-- **cybersecurity360** — 31 notizie
+- **cybersecurity360** — 32 notizie
 - **darkreading** — 62 notizie
 - **exploitdb** — 13 notizie
 - **fulldisclosure** — 27 notizie
@@ -130,14 +130,14 @@
 - **sansisc** — 9 notizie
 - **securelist** — 13 notizie
 - **securityaffairs** — 32 notizie
-- **securityweek_gnews** — 137 notizie
+- **securityweek_gnews** — 138 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 24 notizie
 - **sonatype** — 12 notizie
 - **sysdig** — 29 notizie
 - **talos** — 15 notizie
 - **tenable** — 12 notizie
-- **thecyberexpress** — 16 notizie
+- **thecyberexpress** — 17 notizie
 - **thedfirreport** — 1 notizie
 - **theregister** — 48 notizie
 - **thn** — 82 notizie
@@ -418,6 +418,7 @@
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | librelp: librelp 2.0.0: a failed TLS handshake can crash an OpenSSL listener when DNS lookups are enabled (GHSA-cw63-pvgg-6rvr (CVE-2026-151663)) |
 | [2026-12-24](2026-12-24.md) | Selezionata | breach | thecyberexpress | Unsecured CheckerCCV Backend Exposes 7.7 Million Payment Cards |
 | [2026-12-24](2026-12-24.md) | Scartata | vulnerabilita | osssec | Re: CVE request for denial of service in intarweb (HTTP library for CHICKEN) |
+| [2026-12-24](2026-12-24.md) | Selezionata | difesa | securityweek_gnews | Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner |
 | [2026-12-24](2026-12-24.md) | Selezionata | malware | helpnet_mobile | Mobile phishing on employee devices is up 380% |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | thn | Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | Lemonldap-NG-Portal for Perl (14 CVEs) |
@@ -425,7 +426,9 @@
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | JSON-Schema-Validate versions before 0.9.3 for Perl (5 CVEs) |
 | [2026-12-24](2026-12-24.md) | Selezionata | identita | helpnet | Healthcare has the worst record on identity recovery testing |
 | [2026-12-24](2026-12-24.md) | Selezionata | malware | thn | Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files |
+| [2026-12-24](2026-12-24.md) | Selezionata | policy | thecyberexpress | European Logistics Firms Targeted in Multi-Stage Spyware and Phishing Campaign |
 | [2026-12-24](2026-12-24.md) | Selezionata | mobile | helpnet | Cybercriminals find new ways to weaponize AI in Android malware |
+| [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | cybersecurity360 | Cyber attacchi, è escalation e il 2027 si annuncia terribile: ecco perché |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | CVE-2026-158693: URI::Template versions from 0.14_01 before 0.25 for Perl allow checks on template values to be bypassed via NFKC normalization before percent-encoding |
 | [2026-12-24](2026-12-24.md) | Selezionata | policy | osssec | CVE-2026-158426: Dist::AutomationPolicy versions before 0.2.3 for Perl allow a policy file to set the path it is saved to via a filename key in from_json |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | CVE-2026-149924: HTTP::Promise versions before 0.8.0 for Perl free the headers of a request still in use when cloning it to follow a redirect |
