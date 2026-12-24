@@ -1,21 +1,21 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-24T22:21:14.867152Z
-- Notizie: 1817 · selezionate: 1700 · scartate: 117
+- Snapshot: 2026-12-24T22:31:33.327046Z
+- Notizie: 1819 · selezionate: 1701 · scartate: 118
 - Notizie con PoC: 144 · link PoC archiviati: 4691
 - PoC locali: 1157
 
 ## Giorni
 
-- [2026-12-24](2026-12-24.md) — 74 notizie
+- [2026-12-24](2026-12-24.md) — 76 notizie
 - [2026-12-23](2026-12-23.md) — 107 notizie
 - [2026-12-22](2026-12-22.md) — 170 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
 - [2026-12-20](2026-12-20.md) — 18 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
 - [2026-12-18](2026-12-18.md) — 124 notizie
-- [2026-12-17](2026-12-17.md) — 134 notizie
-- [2026-12-16](2026-12-16.md) — 119 notizie
+- [2026-12-17](2026-12-17.md) — 133 notizie
+- [2026-12-16](2026-12-16.md) — 120 notizie
 - [2026-12-15](2026-12-15.md) — 81 notizie
 - [2026-12-14](2026-12-14.md) — 60 notizie
 - [2026-12-13](2026-12-13.md) — 1 notizie
@@ -69,12 +69,12 @@
 - **ai** — 441 notizie
 - **altro** — 56 notizie
 - **analisi** — 2 notizie
-- **breach** — 348 notizie
+- **breach** — 349 notizie
 - **cloud** — 180 notizie
 - **crypto** — 104 notizie
 - **difesa** — 343 notizie
 - **identita** — 135 notizie
-- **malware** — 623 notizie
+- **malware** — 624 notizie
 - **mobile** — 79 notizie
 - **network** — 173 notizie
 - **ot** — 45 notizie
@@ -83,14 +83,14 @@
 - **ricerca** — 237 notizie
 - **supply** — 52 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 792 notizie
+- **vulnerabilita** — 794 notizie
 - **webapp** — 261 notizie
 
 ## Fonti
 
 - **agendadigitale** — 24 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 164 notizie
+- **bleeping_gnews** — 165 notizie
 - **bleeping_mobile** — 12 notizie
 - **certagid** — 14 notizie
 - **checkpoint** — 16 notizie
@@ -105,7 +105,7 @@
 - **exploitdb** — 13 notizie
 - **fulldisclosure** — 27 notizie
 - **githubsecurity** — 4 notizie
-- **hackernews** — 39 notizie
+- **hackernews** — 40 notizie
 - **hackread** — 27 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 57 notizie
@@ -476,6 +476,7 @@
 | [2026-12-24](2026-12-24.md) | Selezionata | breach | securityaffairs | Cyberattack on France’s Interior Ministry Exposes Sensitive Police Data |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | cybersecurity360 | Cyber attacchi, è escalation e il 2027 si annuncia terribile: ecco perché |
 | [2026-12-24](2026-12-24.md) | Selezionata | ricerca | infosecuritymag | Com-Linked Murder Plot Not an Isolated Incident, Researcher Warns |
+| [2026-12-24](2026-12-24.md) | Scartata | vulnerabilita | bleeping_gnews | Cancel your subscription and get this PDF editor for life for $80 (reg. $139.99) |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | CVE-2026-159126: Apache Commons Lang: ExceptionUtils.getRootCauseStackTrace injection |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | CVE-2026-159125: Apache Commons Lang: DurationFormatUtils.formatPeriod DoS |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | CVE-2026-159123: Apache Commons Lang: LocaleUtils DoS |
@@ -486,6 +487,7 @@
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | CVE-2026-130487: JSON::YY versions before 0.07 for Perl allow stack exhaustion via unbounded recursion when decoding deeply nested JSON |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | securityweek_gnews | CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | BenchProctor 2026.12.23: Scorer 3.0.0, broken-check vulnerable cases, and C/C++ sanitizer verification |
+| [2026-12-24](2026-12-24.md) | Selezionata | malware | hackernews | Backdoor in upstream anacron since Dec 2025 |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | thn | Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw |
 | [2026-12-24](2026-12-24.md) | Selezionata | breach | darkreading | As AI Finds More Flaws, Insurers Debate the Breach Risk |
 | [2026-12-24](2026-12-24.md) | Selezionata | difesa | theregister | Apply mitigations now for this unpatched Windows SMB bug |
@@ -1080,7 +1082,6 @@
 | [2026-12-17](2026-12-17.md) | Selezionata | malware | malwarebytes | Warning: Scammers plan a wave of fake bank calls this Christmas |
 | [2026-12-17](2026-12-17.md) | Selezionata | vulnerabilita | cybersecurity360 | Vulnerabilità IIS2Bleed sotto attacco: a rischio le chiavi dei server Windows |
 | [2026-12-17](2026-12-17.md) | Selezionata | malware | malwarebytes | US states sue AI giants to force stronger safety measures |
-| [2026-12-17](2026-12-17.md) | Selezionata | malware | bleeping_gnews | US Justice Department confirms cyberattack amid AI hacking wave |
 | [2026-12-17](2026-12-17.md) | Selezionata | malware | theregister | US Justice Department caught up in AI-powered NemesIIS hacking spree |
 | [2026-12-17](2026-12-17.md) | Selezionata | vulnerabilita | securityweek_gnews | US Justice Department Reportedly Hacked via NemesIIS Vulnerability |
 | [2026-12-17](2026-12-17.md) | Selezionata | altro | darkreading | UAE, Saudi Institutions Targeted by Hackers for Hire |
@@ -1203,6 +1204,7 @@
 | [2026-12-16](2026-12-16.md) | Selezionata | cloud | wiz | What NSPM-19 Means for Securing Federal and Critical Infrastructure |
 | [2026-12-16](2026-12-16.md) | Scartata | ricerca | snyk | What Building the Snyk Software Factory Taught Us |
 | [2026-12-16](2026-12-16.md) | Selezionata | mobile | malwarebytes | Unpatched iPhone flaw “Hotd0g” lets apps spy on other apps |
+| [2026-12-16](2026-12-16.md) | Selezionata | malware | bleeping_gnews | US Justice Department confirms cyberattack amid AI hacking wave |
 | [2026-12-16](2026-12-16.md) | Selezionata | vulnerabilita | infosecuritymag | UK Retailers Hit by Wave of Cyber Incidents Ahead of Christmas |
 | [2026-12-16](2026-12-16.md) | Selezionata | vulnerabilita | helpnet | Two more Acronis Backup plugin vulnerabilities exploited in targeted attacks |
 | [2026-12-16](2026-12-16.md) | Selezionata | malware | thn | Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key |
