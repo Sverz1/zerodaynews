@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-24T21:40:51.170968Z
-- Notizie: 1815 · selezionate: 1699 · scartate: 116
+- Snapshot: 2026-12-24T21:50:51.450162Z
+- Notizie: 1817 · selezionate: 1700 · scartate: 117
 - Notizie con PoC: 144 · link PoC archiviati: 4691
 - PoC locali: 1157
 
 ## Giorni
 
-- [2026-12-24](2026-12-24.md) — 73 notizie
+- [2026-12-24](2026-12-24.md) — 74 notizie
 - [2026-12-23](2026-12-23.md) — 107 notizie
 - [2026-12-22](2026-12-22.md) — 170 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
@@ -22,7 +22,7 @@
 - [2026-12-12](2026-12-12.md) — 5 notizie
 - [2026-12-11](2026-12-11.md) — 50 notizie
 - [2026-12-10](2026-12-10.md) — 54 notizie
-- [2026-12-09](2026-12-09.md) — 51 notizie
+- [2026-12-09](2026-12-09.md) — 52 notizie
 - [2026-12-08](2026-12-08.md) — 43 notizie
 - [2026-12-07](2026-12-07.md) — 35 notizie
 - [2026-12-06](2026-12-06.md) — 5 notizie
@@ -69,17 +69,17 @@
 - **ai** — 441 notizie
 - **altro** — 56 notizie
 - **analisi** — 2 notizie
-- **breach** — 347 notizie
+- **breach** — 348 notizie
 - **cloud** — 180 notizie
 - **crypto** — 104 notizie
 - **difesa** — 343 notizie
 - **identita** — 135 notizie
-- **malware** — 622 notizie
+- **malware** — 623 notizie
 - **mobile** — 79 notizie
 - **network** — 173 notizie
 - **ot** — 45 notizie
 - **policy** — 141 notizie
-- **redteam** — 568 notizie
+- **redteam** — 569 notizie
 - **ricerca** — 237 notizie
 - **supply** — 52 notizie
 - **threatintel** — 6 notizie
@@ -90,7 +90,7 @@
 
 - **agendadigitale** — 24 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 163 notizie
+- **bleeping_gnews** — 164 notizie
 - **bleeping_mobile** — 12 notizie
 - **certagid** — 14 notizie
 - **checkpoint** — 16 notizie
@@ -120,7 +120,7 @@
 - **metasploit_blog** — 5 notizie
 - **microsoft_security** — 17 notizie
 - **offsec** — 16 notizie
-- **osssec** — 74 notizie
+- **osssec** — 75 notizie
 - **portswiggerresearch** — 11 notizie
 - **projectdiscovery** — 1 notizie
 - **projectzero** — 5 notizie
@@ -437,6 +437,7 @@
 | [2026-12-24](2026-12-24.md) | Selezionata | breach | securityweek_gnews | ScyllaDB Cloud Breach Exposes Customer Data and Source Code |
 | [2026-12-24](2026-12-24.md) | Selezionata | cloud | thn | Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | Re: figlet 2.2.5: heap out-of-bounds read in addchar() via crafted FIGfont (.flf) [CVE request] |
+| [2026-12-24](2026-12-24.md) | Selezionata | malware | osssec | Re: backdoor in upstream anacron since Dec 2025 |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | Re: Two Emacs arbitrary code execution vulnerabilities |
 | [2026-12-24](2026-12-24.md) | Scartata | vulnerabilita | osssec | Re: CVE request for denial of service in intarweb (HTTP library for CHICKEN) |
 | [2026-12-24](2026-12-24.md) | Selezionata | policy | cyberscoop | Pentagon unveils new cyber strategy that highlights AI threats and opportunities |
@@ -1614,6 +1615,7 @@
 | [2026-12-09](2026-12-09.md) | Selezionata | vulnerabilita | kev | CISA KEV: F5 BIG-IP APM - CVE-2026-145717 |
 | [2026-12-09](2026-12-09.md) | Selezionata | vulnerabilita | kev | CISA KEV: F5 AI Guardrails and Red Team - CVE-2026-144435 |
 | [2026-12-09](2026-12-09.md) | Selezionata | vulnerabilita | kev | CISA KEV: Cisco Secure Email Gateway - CVE-2026-131530 |
+| [2026-12-09](2026-12-09.md) | Scartata | breach | bleeping_gnews | Bare metal host Latitude.sh breach led to customer server hacks |
 | [2026-12-09](2026-12-09.md) | Selezionata | ricerca | hackthebox | A new way to put OSINT skills into practice: Introducing SilentEcho |
 | [2026-12-09](2026-12-09.md) | Scartata | difesa | githubsecurity | 12 years of the GitHub Security Bug Bounty program |
 | [2026-12-09](2026-12-09.md) | Selezionata | malware | darkreading | 'Dolos' AI Attack Hides Malicious Instructions Inside Images |

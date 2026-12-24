@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T21:42:47Z",
+  "generatedAt": "2026-12-24T21:53:24Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 29.0,
@@ -63,11 +63,11 @@
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
-      "discarded": 11,
+      "discarded": 12,
       "hot": 0,
-      "items": 163,
+      "items": 164,
       "kept": 152,
-      "kept_ratio": 0.933,
+      "kept_ratio": 0.927,
       "kind": "aggregator",
       "name": "BleepingComputer",
       "poc_items": 0,
@@ -667,22 +667,22 @@
       "weight": 84
     },
     "osssec": {
-      "avg_score": 47.0,
+      "avg_score": 46.9,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 54,
       "discarded": 1,
       "hot": 0,
-      "items": 74,
-      "kept": 73,
-      "kept_ratio": 0.986,
+      "items": 75,
+      "kept": 74,
+      "kept_ratio": 0.987,
       "kind": "community",
       "name": "oss-sec",
       "poc_items": 2,
-      "primary_stories": 1,
+      "primary_stories": 2,
       "role": "community",
       "status": "supplemental",
-      "stories": 2,
+      "stories": 3,
       "weight": 62
     },
     "portswiggerresearch": {
@@ -1066,7 +1066,7 @@
       "weight": 82
     },
     "thn": {
-      "avg_score": 43.6,
+      "avg_score": 43.5,
       "breaking": 3,
       "commercial_interest": false,
       "cve_items": 17,
