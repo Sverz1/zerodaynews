@@ -1,14 +1,14 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-24T01:01:16.037251Z
-- Notizie: 1742 · selezionate: 1631 · scartate: 111
+- Snapshot: 2026-12-24T01:10:54.844191Z
+- Notizie: 1743 · selezionate: 1632 · scartate: 111
 - Notizie con PoC: 135 · link PoC archiviati: 4575
 - PoC locali: 1140
 
 ## Giorni
 
 - [2026-12-24](2026-12-24.md) — 9 notizie
-- [2026-12-23](2026-12-23.md) — 101 notizie
+- [2026-12-23](2026-12-23.md) — 102 notizie
 - [2026-12-22](2026-12-22.md) — 170 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
 - [2026-12-20](2026-12-20.md) — 18 notizie
@@ -69,7 +69,7 @@
 - **ai** — 421 notizie
 - **altro** — 48 notizie
 - **analisi** — 2 notizie
-- **breach** — 334 notizie
+- **breach** — 335 notizie
 - **cloud** — 173 notizie
 - **crypto** — 100 notizie
 - **difesa** — 330 notizie
@@ -90,7 +90,7 @@
 
 - **agendadigitale** — 23 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 156 notizie
+- **bleeping_gnews** — 157 notizie
 - **bleeping_mobile** — 12 notizie
 - **certagid** — 13 notizie
 - **checkpoint** — 16 notizie
@@ -487,6 +487,7 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | securityweek_gnews | Critical Trellix Vulnerabilities Linked to Zero-Day Attacks |
 | [2026-12-23](2026-12-23.md) | Selezionata | identita | thn | Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | record | City of Omaha confirms ransomware attack as states declare cyber emergencies |
+| [2026-12-23](2026-12-23.md) | Selezionata | breach | bleeping_gnews | Casio says Yotpo breach exposed 1.35 million customer records |
 | [2026-12-23](2026-12-23.md) | Selezionata | altro | darkreading | Carnegie Mellon, Duke Face AI-Assisted Cyberattacks |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | CVE-2026-156463: Apache APISIX Ingress Controller: Secret disclosure via Ingress and Gateway API resources |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | CVE-2026-156462: Apache APISIX Ingress Controller: Unauthenticated access to admission webhook validation |
