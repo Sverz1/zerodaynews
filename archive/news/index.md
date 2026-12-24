@@ -1,14 +1,14 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-24T16:50:54.757736Z
-- Notizie: 1798 · selezionate: 1683 · scartate: 115
+- Snapshot: 2026-12-24T17:01:30.474108Z
+- Notizie: 1800 · selezionate: 1684 · scartate: 116
 - Notizie con PoC: 142 · link PoC archiviati: 4686
 - PoC locali: 1152
 
 ## Giorni
 
-- [2026-12-24](2026-12-24.md) — 57 notizie
-- [2026-12-23](2026-12-23.md) — 106 notizie
+- [2026-12-24](2026-12-24.md) — 58 notizie
+- [2026-12-23](2026-12-23.md) — 107 notizie
 - [2026-12-22](2026-12-22.md) — 170 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
 - [2026-12-20](2026-12-20.md) — 18 notizie
@@ -66,8 +66,8 @@
 
 ## Categorie
 
-- **ai** — 436 notizie
-- **altro** — 52 notizie
+- **ai** — 437 notizie
+- **altro** — 54 notizie
 - **analisi** — 2 notizie
 - **breach** — 344 notizie
 - **cloud** — 178 notizie
@@ -76,7 +76,7 @@
 - **identita** — 135 notizie
 - **malware** — 618 notizie
 - **mobile** — 79 notizie
-- **network** — 170 notizie
+- **network** — 171 notizie
 - **ot** — 45 notizie
 - **policy** — 139 notizie
 - **redteam** — 559 notizie
@@ -84,7 +84,7 @@
 - **supply** — 52 notizie
 - **threatintel** — 6 notizie
 - **vulnerabilita** — 784 notizie
-- **webapp** — 256 notizie
+- **webapp** — 257 notizie
 
 ## Fonti
 
@@ -101,11 +101,11 @@
 - **crowdstrike** — 11 notizie
 - **cyberscoop** — 20 notizie
 - **cybersecurity360** — 33 notizie
-- **darkreading** — 67 notizie
+- **darkreading** — 68 notizie
 - **exploitdb** — 13 notizie
 - **fulldisclosure** — 27 notizie
 - **githubsecurity** — 4 notizie
-- **hackernews** — 36 notizie
+- **hackernews** — 37 notizie
 - **hackread** — 27 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 57 notizie
@@ -421,6 +421,7 @@
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | securityaffairs | U.S. CISA adds Quantum CatDV Server and Six Apart Movable Type flaws to its Known Exploited Vulnerabilities catalog |
 | [2026-12-24](2026-12-24.md) | Selezionata | policy | cyberscoop | Trump’s AI task force tells agencies to address risks with existing laws |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | securityweek_gnews | Three Movable Type Vulnerabilities Exploited in Attacks |
+| [2026-12-24](2026-12-24.md) | Scartata | altro | hackernews | The Hackintosh Is Back |
 | [2026-12-24](2026-12-24.md) | Selezionata | altro | darkreading | The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting |
 | [2026-12-24](2026-12-24.md) | Selezionata | policy | qualys | Strengthening UK Telecommunications Security Compliance with Qualys Policy Audit |
 | [2026-12-24](2026-12-24.md) | Selezionata | breach | record | SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington |
@@ -533,6 +534,7 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | breach | record | Fidelity becomes latest UK investment platform to report data breach |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | certagid | Falso rimborso INPS: un operatore guida la vittima in tempo reale |
 | [2026-12-23](2026-12-23.md) | Selezionata | altro | darkreading | F5 Bets Agent Intent will Become a Critical Security Control |
+| [2026-12-23](2026-12-23.md) | Selezionata | altro | darkreading | F5 Bets Agent Intent Will Become a Critical Security Control |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | infosecuritymag | Duke University and CMU Restrict Online Access After AI Attacks |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | bleeping_gnews | DigiCert, Barnes & Noble sites compromised to steal credit cards |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | cybersecurity360 | DevSecOps e AI: come ridurre i falsi positivi nell’analisi di sicurezza del codice |
