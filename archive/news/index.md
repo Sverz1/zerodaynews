@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-24T02:50:47.011071Z
-- Notizie: 1747 · selezionate: 1636 · scartate: 111
+- Snapshot: 2026-12-24T03:01:22.034475Z
+- Notizie: 1748 · selezionate: 1636 · scartate: 112
 - Notizie con PoC: 140 · link PoC archiviati: 4674
 - PoC locali: 1149
 
 ## Giorni
 
-- [2026-12-24](2026-12-24.md) — 13 notizie
+- [2026-12-24](2026-12-24.md) — 14 notizie
 - [2026-12-23](2026-12-23.md) — 102 notizie
 - [2026-12-22](2026-12-22.md) — 170 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
@@ -70,7 +70,7 @@
 - **altro** — 48 notizie
 - **analisi** — 2 notizie
 - **breach** — 335 notizie
-- **cloud** — 173 notizie
+- **cloud** — 174 notizie
 - **crypto** — 100 notizie
 - **difesa** — 330 notizie
 - **identita** — 130 notizie
@@ -79,12 +79,12 @@
 - **network** — 163 notizie
 - **ot** — 45 notizie
 - **policy** — 134 notizie
-- **redteam** — 548 notizie
+- **redteam** — 549 notizie
 - **ricerca** — 228 notizie
 - **supply** — 52 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 762 notizie
-- **webapp** — 252 notizie
+- **vulnerabilita** — 763 notizie
+- **webapp** — 253 notizie
 
 ## Fonti
 
@@ -120,7 +120,7 @@
 - **metasploit_blog** — 5 notizie
 - **microsoft_security** — 17 notizie
 - **offsec** — 16 notizie
-- **osssec** — 66 notizie
+- **osssec** — 67 notizie
 - **portswiggerresearch** — 11 notizie
 - **projectdiscovery** — 1 notizie
 - **projectzero** — 5 notizie
@@ -395,6 +395,7 @@
 - **CVE-2026-86934** — 1 notizie
 - **CVE-2026-87887** — 1 notizie
 - **CVE-2026-92292** — 1 notizie
+- **CVE-2026-93392** — 1 notizie
 - **CVE-2026-93627** — 1 notizie
 - **CVE-2026-93628** — 1 notizie
 - **CVE-2026-93632** — 1 notizie
@@ -425,6 +426,7 @@
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | CVE-2026-146782: Apache Beam ElasticsearchIO: Java SDK ElasticsearchIO bulk request injection |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | CVE-2026-130487: JSON::YY versions before 0.07 for Perl allow stack exhaustion via unbounded recursion when decoding deeply nested JSON |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | BenchProctor 2026.12.23: Scorer 3.0.0, broken-check vulnerable cases, and C/C++ sanitizer verification |
+| [2026-12-24](2026-12-24.md) | Selezionata | cloud | osssec | Apache Artemis: 17 CVEs fixed in 2.58.0 |
 | [2026-12-23](2026-12-23.md) | Selezionata | ricerca | sansisc | Wireshark's Process Metadata Capture, (Wed, Dec 23rd) |
 | [2026-12-23](2026-12-23.md) | Selezionata | altro | thn | Why Helpdesk Verification Has to Work Both Ways |
 | [2026-12-23](2026-12-23.md) | Selezionata | mobile | thn | WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats |
@@ -448,7 +450,7 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | identita | thn | Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins |
 | [2026-12-23](2026-12-23.md) | Scartata | ricerca | wiz | Santa’s Second List: Which AI Agents Are Naughty or Nice? |
 | [2026-12-23](2026-12-23.md) | Selezionata | breach | thn | Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach |
-| [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | Re: Two Emacs arbitrary code execution vulnerabilities |
+| [2026-12-23](2026-12-23.md) | Scartata | vulnerabilita | osssec | Re: Two Emacs arbitrary code execution vulnerabilities |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | Re: CVE-2026-145930 "Dirty Wrap": Linux privilege escalation on every kernel from v4.20 (2018) to v7.4-rc6 |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | cybersecurity360 | Quantum computing, la doppia agenda dei Ceo tra investimenti e sicurezza |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | cyberscoop | Palo Alto Networks to buy offensive AI security startup Terra Security |

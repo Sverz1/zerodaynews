@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T02:52:47Z",
+  "generatedAt": "2026-12-24T03:04:01Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 29.7,
@@ -230,7 +230,7 @@
       "weight": 72
     },
     "cyberscoop": {
-      "avg_score": 33.7,
+      "avg_score": 33.6,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -268,7 +268,7 @@
       "weight": 78
     },
     "darkreading": {
-      "avg_score": 32.9,
+      "avg_score": 32.8,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
@@ -667,15 +667,15 @@
       "weight": 84
     },
     "osssec": {
-      "avg_score": 49.0,
+      "avg_score": 48.6,
       "breaking": 0,
       "commercial_interest": false,
-      "cve_items": 49,
-      "discarded": 1,
+      "cve_items": 50,
+      "discarded": 2,
       "hot": 0,
-      "items": 66,
+      "items": 67,
       "kept": 65,
-      "kept_ratio": 0.985,
+      "kept_ratio": 0.97,
       "kind": "community",
       "name": "oss-sec",
       "poc_items": 1,
