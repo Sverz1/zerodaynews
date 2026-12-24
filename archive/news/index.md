@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-24T13:21:13.816913Z
-- Notizie: 1779 · selezionate: 1665 · scartate: 114
+- Snapshot: 2026-12-24T13:31:17.625244Z
+- Notizie: 1780 · selezionate: 1666 · scartate: 114
 - Notizie con PoC: 142 · link PoC archiviati: 4683
 - PoC locali: 1150
 
 ## Giorni
 
-- [2026-12-24](2026-12-24.md) — 42 notizie
+- [2026-12-24](2026-12-24.md) — 43 notizie
 - [2026-12-23](2026-12-23.md) — 103 notizie
 - [2026-12-22](2026-12-22.md) — 170 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
@@ -67,7 +67,7 @@
 ## Categorie
 
 - **ai** — 428 notizie
-- **altro** — 48 notizie
+- **altro** — 49 notizie
 - **analisi** — 2 notizie
 - **breach** — 339 notizie
 - **cloud** — 178 notizie
@@ -139,7 +139,7 @@
 - **tenable** — 12 notizie
 - **thecyberexpress** — 17 notizie
 - **thedfirreport** — 1 notizie
-- **theregister** — 48 notizie
+- **theregister** — 49 notizie
 - **thn** — 84 notizie
 - **trailofbits** — 9 notizie
 - **unit42** — 18 notizie
@@ -438,6 +438,7 @@
 | [2026-12-24](2026-12-24.md) | Selezionata | difesa | malwarebytes | How to set up your new phone safely this Christmas |
 | [2026-12-24](2026-12-24.md) | Selezionata | identita | helpnet | Healthcare has the worst record on identity recovery testing |
 | [2026-12-24](2026-12-24.md) | Selezionata | malware | thn | Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files |
+| [2026-12-24](2026-12-24.md) | Selezionata | altro | theregister | Hacker couple stole CEO's business phone number by sweet-talking the carrier's customer service agent |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | infosecuritymag | HAECHI VII Operation Yields $142m in Seized Assets |
 | [2026-12-24](2026-12-24.md) | Selezionata | policy | thecyberexpress | European Logistics Firms Targeted in Multi-Stage Spyware and Phishing Campaign |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | securelist | Detecting OS vulnerabilities: the problems we faced and how we solved them in Kaspersky VM |
