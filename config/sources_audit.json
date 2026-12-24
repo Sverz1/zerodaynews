@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-24T09:48:07Z",
+  "generatedAt": "2026-12-24T09:52:44Z",
   "sources": {
     "agendadigitale": {
-      "avg_score": 29.8,
+      "avg_score": 29.7,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -249,7 +249,7 @@
       "weight": 82
     },
     "cybersecurity360": {
-      "avg_score": 31.8,
+      "avg_score": 31.7,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -382,7 +382,7 @@
       "weight": 48
     },
     "hackread": {
-      "avg_score": 30.0,
+      "avg_score": 29.9,
       "breaking": 1,
       "commercial_interest": false,
       "cve_items": 1,
@@ -667,7 +667,7 @@
       "weight": 84
     },
     "osssec": {
-      "avg_score": 48.1,
+      "avg_score": 48.0,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 50,
@@ -781,7 +781,7 @@
       "weight": 72
     },
     "record": {
-      "avg_score": 36.1,
+      "avg_score": 36.0,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
@@ -1009,7 +1009,7 @@
       "weight": 72
     },
     "thecyberexpress": {
-      "avg_score": 42.8,
+      "avg_score": 42.7,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 3,
