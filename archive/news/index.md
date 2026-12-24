@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-24T18:50:51.790458Z
-- Notizie: 1804 · selezionate: 1687 · scartate: 117
+- Snapshot: 2026-12-24T19:01:22.376860Z
+- Notizie: 1805 · selezionate: 1688 · scartate: 117
 - Notizie con PoC: 142 · link PoC archiviati: 4686
 - PoC locali: 1152
 
 ## Giorni
 
-- [2026-12-24](2026-12-24.md) — 62 notizie
+- [2026-12-24](2026-12-24.md) — 63 notizie
 - [2026-12-23](2026-12-23.md) — 107 notizie
 - [2026-12-22](2026-12-22.md) — 170 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
@@ -66,21 +66,21 @@
 
 ## Categorie
 
-- **ai** — 438 notizie
+- **ai** — 439 notizie
 - **altro** — 55 notizie
 - **analisi** — 2 notizie
-- **breach** — 345 notizie
+- **breach** — 346 notizie
 - **cloud** — 179 notizie
 - **crypto** — 103 notizie
-- **difesa** — 342 notizie
+- **difesa** — 343 notizie
 - **identita** — 135 notizie
-- **malware** — 618 notizie
+- **malware** — 619 notizie
 - **mobile** — 79 notizie
 - **network** — 172 notizie
 - **ot** — 45 notizie
 - **policy** — 141 notizie
 - **redteam** — 559 notizie
-- **ricerca** — 233 notizie
+- **ricerca** — 234 notizie
 - **supply** — 52 notizie
 - **threatintel** — 6 notizie
 - **vulnerabilita** — 784 notizie
@@ -99,7 +99,7 @@
 - **citizenlab** — 12 notizie
 - **cloudflareblog** — 15 notizie
 - **crowdstrike** — 11 notizie
-- **cyberscoop** — 21 notizie
+- **cyberscoop** — 22 notizie
 - **cybersecurity360** — 33 notizie
 - **darkreading** — 68 notizie
 - **exploitdb** — 13 notizie
@@ -453,6 +453,7 @@
 | [2026-12-24](2026-12-24.md) | Selezionata | malware | thn | Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files |
 | [2026-12-24](2026-12-24.md) | Selezionata | altro | theregister | Hacker couple stole CEO's business phone number by sweet-talking the carrier's customer service agent |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | infosecuritymag | HAECHI VII Operation Yields $142m in Seized Assets |
+| [2026-12-24](2026-12-24.md) | Selezionata | breach | cyberscoop | Exposed servers reveal how AI agents are going after the US government |
 | [2026-12-24](2026-12-24.md) | Selezionata | policy | thecyberexpress | European Logistics Firms Targeted in Multi-Stage Spyware and Phishing Campaign |
 | [2026-12-24](2026-12-24.md) | Selezionata | policy | hackernews | Dutch court orders Meta to halt sales of smart glasses in the Netherlands |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | securelist | Detecting OS vulnerabilities: the problems we faced and how we solved them in Kaspersky VM |
