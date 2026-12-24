@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-24T08:23:31Z
+Generated: 2026-12-24T08:34:11Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -23,16 +23,16 @@ Generated: 2026-12-24T08:23:31Z
 | Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 28 | 25 | 3 | 0 | 0 | 0 | 28.2 | 6 |
 | Wired Security (wired) | independent_press | supplemental | 26 | 25 | 1 | 0 | 0 | 0 | 28.2 | 0 |
 | Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 24 | 24 | 0 | 0 | 0 | 0 | 29.8 | 2 |
-| The Record (record) | independent_press | supplemental | 24 | 24 | 0 | 0 | 0 | 1 | 36.3 | 5 |
+| The Record (record) | independent_press | supplemental | 24 | 24 | 0 | 0 | 0 | 1 | 36.2 | 5 |
 | Hackread (hackread) | independent_press | supplemental | 26 | 22 | 4 | 1 | 1 | 1 | 30.0 | 3 |
-| CyberScoop (cyberscoop) | independent_press | supplemental | 19 | 19 | 0 | 0 | 0 | 0 | 33.3 | 2 |
+| CyberScoop (cyberscoop) | independent_press | supplemental | 19 | 19 | 0 | 0 | 0 | 0 | 33.2 | 2 |
 | Snyk (snyk) | commercial_research | supplemental | 24 | 19 | 5 | 0 | 0 | 1 | 26.3 | 1 |
 | Rapid7 (rapid7) | commercial_research | supplemental | 21 | 18 | 3 | 0 | 4 | 7 | 46.7 | 2 |
 | The Cyber Express (thecyberexpress) | independent_press | supplemental | 17 | 17 | 0 | 0 | 2 | 3 | 42.8 | 5 |
 | Unit 42 (unit42) | commercial_research | supplemental | 18 | 17 | 1 | 0 | 1 | 2 | 35.3 | 2 |
 | Check Point Research (checkpoint) | commercial_research | supplemental | 16 | 16 | 0 | 0 | 0 | 1 | 31.7 | 1 |
 | Hacker News (hackernews) | aggregator | discovery | 36 | 16 | 20 | 0 | 0 | 0 | 12.7 | 1 |
-| Microsoft Security (microsoft_security) | official_vendor | core | 17 | 16 | 1 | 1 | 2 | 2 | 38.4 | 1 |
+| Microsoft Security (microsoft_security) | official_vendor | core | 17 | 16 | 1 | 1 | 2 | 2 | 38.3 | 1 |
 | Cisco Talos (talos) | commercial_research | supplemental | 15 | 15 | 0 | 0 | 1 | 2 | 36.5 | 0 |
 | OffSec (offsec) | research | supplemental | 16 | 14 | 2 | 0 | 0 | 1 | 29.8 | 1 |
 | Securelist (securelist) | commercial_research | supplemental | 14 | 14 | 0 | 0 | 1 | 1 | 36.2 | 0 |
