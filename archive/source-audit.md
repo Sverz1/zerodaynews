@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-24T10:08:31Z
+Generated: 2026-12-24T10:13:01Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -25,7 +25,7 @@ Generated: 2026-12-24T10:08:31Z
 | Wired Security (wired) | independent_press | supplemental | 26 | 25 | 1 | 0 | 0 | 0 | 28.2 | 0 |
 | Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 24 | 24 | 0 | 0 | 0 | 0 | 29.7 | 2 |
 | Hackread (hackread) | independent_press | supplemental | 26 | 22 | 4 | 1 | 1 | 1 | 29.9 | 3 |
-| CyberScoop (cyberscoop) | independent_press | supplemental | 19 | 19 | 0 | 0 | 0 | 0 | 33.2 | 2 |
+| CyberScoop (cyberscoop) | independent_press | supplemental | 19 | 19 | 0 | 0 | 0 | 0 | 33.1 | 2 |
 | Snyk (snyk) | commercial_research | supplemental | 24 | 19 | 5 | 0 | 0 | 1 | 26.2 | 1 |
 | Rapid7 (rapid7) | commercial_research | supplemental | 21 | 18 | 3 | 0 | 4 | 7 | 46.7 | 2 |
 | The Cyber Express (thecyberexpress) | independent_press | supplemental | 17 | 17 | 0 | 0 | 2 | 3 | 42.7 | 5 |

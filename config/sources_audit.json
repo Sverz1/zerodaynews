@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T10:08:31Z",
+  "generatedAt": "2026-12-24T10:13:01Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 29.7,
@@ -230,7 +230,7 @@
       "weight": 72
     },
     "cyberscoop": {
-      "avg_score": 33.2,
+      "avg_score": 33.1,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
