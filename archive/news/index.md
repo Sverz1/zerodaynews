@@ -1,14 +1,14 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-24T16:31:10.578099Z
-- Notizie: 1795 · selezionate: 1680 · scartate: 115
+- Snapshot: 2026-12-24T16:40:49.748583Z
+- Notizie: 1797 · selezionate: 1682 · scartate: 115
 - Notizie con PoC: 142 · link PoC archiviati: 4686
 - PoC locali: 1152
 
 ## Giorni
 
-- [2026-12-24](2026-12-24.md) — 55 notizie
-- [2026-12-23](2026-12-23.md) — 105 notizie
+- [2026-12-24](2026-12-24.md) — 56 notizie
+- [2026-12-23](2026-12-23.md) — 106 notizie
 - [2026-12-22](2026-12-22.md) — 170 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
 - [2026-12-20](2026-12-20.md) — 18 notizie
@@ -66,24 +66,24 @@
 
 ## Categorie
 
-- **ai** — 435 notizie
+- **ai** — 436 notizie
 - **altro** — 52 notizie
 - **analisi** — 2 notizie
 - **breach** — 344 notizie
 - **cloud** — 178 notizie
 - **crypto** — 103 notizie
-- **difesa** — 339 notizie
+- **difesa** — 340 notizie
 - **identita** — 135 notizie
 - **malware** — 618 notizie
 - **mobile** — 79 notizie
 - **network** — 169 notizie
 - **ot** — 45 notizie
-- **policy** — 138 notizie
+- **policy** — 139 notizie
 - **redteam** — 558 notizie
 - **ricerca** — 233 notizie
 - **supply** — 52 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 782 notizie
+- **vulnerabilita** — 783 notizie
 - **webapp** — 256 notizie
 
 ## Fonti
@@ -101,7 +101,7 @@
 - **crowdstrike** — 11 notizie
 - **cyberscoop** — 20 notizie
 - **cybersecurity360** — 33 notizie
-- **darkreading** — 66 notizie
+- **darkreading** — 67 notizie
 - **exploitdb** — 13 notizie
 - **fulldisclosure** — 27 notizie
 - **githubsecurity** — 4 notizie
@@ -129,7 +129,7 @@
 - **record** — 26 notizie
 - **sansisc** — 9 notizie
 - **securelist** — 14 notizie
-- **securityaffairs** — 34 notizie
+- **securityaffairs** — 35 notizie
 - **securityweek_gnews** — 143 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 24 notizie
@@ -437,6 +437,7 @@
 | [2026-12-24](2026-12-24.md) | Selezionata | malware | helpnet_mobile | Mobile phishing on employee devices is up 380% |
 | [2026-12-24](2026-12-24.md) | Selezionata | difesa | bleeping_gnews | Microsoft shares mitigations for unpatched Windows SMB flaw |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | thn | Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server |
+| [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | securityaffairs | Meta Ray-Ban Glasses Face Sales Ban in the Netherlands |
 | [2026-12-24](2026-12-24.md) | Selezionata | difesa | cybersecurity360 | Mamma ho perso il controllo! |
 | [2026-12-24](2026-12-24.md) | Scartata | malware | malwarebytes | Malwarebytes earns top certification in all 6 MRG Effitas tests of 2026 |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | Lemonldap-NG-Portal for Perl (14 CVEs) |
@@ -516,6 +517,7 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | cybersecurity360 | IIS2Bleed, oltre la patch: anatomia dell’exploit e strategie di difesa per i server IIS |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | cyberscoop | House leaders press financial industry on quantum-era encryption |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | darkreading | Healthcare Sector Gets New AI-Focused Playbooks |
+| [2026-12-23](2026-12-23.md) | Selezionata | difesa | darkreading | Healthcare Gets New AI-Focused Playbooks |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | record | Hackers test bank accounts after cyberattack on French accounting software firm |
 | [2026-12-23](2026-12-23.md) | Selezionata | mobile | thn | Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets |
 | [2026-12-23](2026-12-23.md) | Selezionata | breach | thn | Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created |
