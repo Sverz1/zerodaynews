@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-24T12:22:59Z
+Generated: 2026-12-24T12:33:36Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -11,7 +11,7 @@ Generated: 2026-12-24T12:22:59Z
 | CISA KEV (kev) | authority | core | 81 | 81 | 0 | 0 | 9 | 53 | 73.0 | 8 |
 | oss-sec (osssec) | community | supplemental | 67 | 65 | 2 | 0 | 0 | 1 | 47.8 | 2 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 62 | 58 | 4 | 0 | 1 | 1 | 32.6 | 4 |
-| Help Net Security (helpnet) | specialist_press | supplemental | 57 | 51 | 6 | 0 | 2 | 2 | 30.8 | 6 |
+| Help Net Security (helpnet) | specialist_press | supplemental | 57 | 51 | 6 | 0 | 2 | 2 | 30.7 | 6 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 57 | 51 | 6 | 0 | 0 | 1 | 27.6 | 6 |
 | Wiz (wiz) | commercial_research | supplemental | 55 | 48 | 7 | 0 | 2 | 6 | 32.9 | 6 |
 | The Register (theregister) | independent_press | supplemental | 48 | 43 | 5 | 0 | 2 | 3 | 33.0 | 9 |
@@ -38,9 +38,9 @@ Generated: 2026-12-24T12:22:59Z
 | OffSec (offsec) | research | supplemental | 16 | 14 | 2 | 0 | 0 | 1 | 29.8 | 1 |
 | Securelist (securelist) | commercial_research | supplemental | 14 | 14 | 0 | 0 | 1 | 1 | 36.1 | 0 |
 | Exploit-DB (exploitdb) | reference_archive | supplemental | 13 | 13 | 0 | 0 | 0 | 0 | 30.6 | 1 |
-| Citizen Lab (citizenlab) | research | supplemental | 12 | 12 | 0 | 0 | 0 | 0 | 30.1 | 0 |
+| Citizen Lab (citizenlab) | research | supplemental | 12 | 12 | 0 | 0 | 0 | 0 | 30.0 | 0 |
 | Cloudflare Blog (cloudflareblog) | official_vendor | core | 15 | 12 | 3 | 0 | 0 | 0 | 28.7 | 1 |
-| Sonatype (sonatype) | commercial_research | supplemental | 12 | 12 | 0 | 0 | 1 | 2 | 38.7 | 1 |
+| Sonatype (sonatype) | commercial_research | supplemental | 12 | 12 | 0 | 0 | 1 | 2 | 38.6 | 1 |
 | BleepingComputer Mobile (bleeping_mobile) | specialist_press | supplemental | 12 | 11 | 1 | 0 | 0 | 0 | 32.1 | 7 |
 | CrowdStrike (crowdstrike) | commercial_research | supplemental | 11 | 11 | 0 | 0 | 2 | 2 | 39.3 | 0 |
 | KrebsOnSecurity (krebsonsecurity) | specialist_press | supplemental | 11 | 11 | 0 | 0 | 0 | 0 | 31.3 | 1 |
