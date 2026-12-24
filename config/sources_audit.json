@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T19:23:16Z",
+  "generatedAt": "2026-12-24T19:33:52Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 29.1,
@@ -268,7 +268,7 @@
       "weight": 78
     },
     "darkreading": {
-      "avg_score": 32.6,
+      "avg_score": 32.5,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
@@ -363,7 +363,7 @@
       "weight": 90
     },
     "hackernews": {
-      "avg_score": 12.3,
+      "avg_score": 12.2,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -515,7 +515,7 @@
       "weight": 72
     },
     "kev": {
-      "avg_score": 73.0,
+      "avg_score": 72.9,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 81,
@@ -667,7 +667,7 @@
       "weight": 84
     },
     "osssec": {
-      "avg_score": 47.3,
+      "avg_score": 47.2,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 50,
@@ -1047,15 +1047,15 @@
       "weight": 78
     },
     "theregister": {
-      "avg_score": 33.2,
+      "avg_score": 33.4,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 3,
       "discarded": 5,
       "hot": 2,
-      "items": 50,
-      "kept": 45,
-      "kept_ratio": 0.9,
+      "items": 51,
+      "kept": 46,
+      "kept_ratio": 0.902,
       "kind": "independent_press",
       "name": "The Register",
       "poc_items": 3,

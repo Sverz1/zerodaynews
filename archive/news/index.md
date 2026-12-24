@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-24T19:20:56.075321Z
-- Notizie: 1806 · selezionate: 1689 · scartate: 117
+- Snapshot: 2026-12-24T19:31:12.496206Z
+- Notizie: 1807 · selezionate: 1690 · scartate: 117
 - Notizie con PoC: 142 · link PoC archiviati: 4686
 - PoC locali: 1152
 
 ## Giorni
 
-- [2026-12-24](2026-12-24.md) — 63 notizie
+- [2026-12-24](2026-12-24.md) — 64 notizie
 - [2026-12-23](2026-12-23.md) — 108 notizie
 - [2026-12-22](2026-12-22.md) — 170 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
@@ -66,8 +66,8 @@
 
 ## Categorie
 
-- **ai** — 439 notizie
-- **altro** — 55 notizie
+- **ai** — 440 notizie
+- **altro** — 56 notizie
 - **analisi** — 2 notizie
 - **breach** — 347 notizie
 - **cloud** — 179 notizie
@@ -139,7 +139,7 @@
 - **tenable** — 12 notizie
 - **thecyberexpress** — 17 notizie
 - **thedfirreport** — 1 notizie
-- **theregister** — 50 notizie
+- **theregister** — 51 notizie
 - **thn** — 86 notizie
 - **trailofbits** — 10 notizie
 - **unit42** — 18 notizie
@@ -476,6 +476,7 @@
 | [2026-12-24](2026-12-24.md) | Selezionata | cloud | osssec | Apache Artemis: 17 CVEs fixed in 2.58.0 |
 | [2026-12-24](2026-12-24.md) | Scartata | altro | hackernews | An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs |
 | [2026-12-24](2026-12-24.md) | Selezionata | malware | hackread | Akamai Mitigated Over 1,000 DDoS Attacks on Rockstar Games Since August |
+| [2026-12-24](2026-12-24.md) | Selezionata | altro | theregister | ARTEX agents posed as an Air Force colonel to self-register on a DoD platform |
 | [2026-12-24](2026-12-24.md) | Scartata | ricerca | hackread | 6 Best Shadow AI Detection Tools to Find Unapproved AI Agents and Tools |
 | [2026-12-23](2026-12-23.md) | Selezionata | ricerca | sansisc | Wireshark's Process Metadata Capture, (Wed, Dec 23rd) |
 | [2026-12-23](2026-12-23.md) | Selezionata | altro | thn | Why Helpdesk Verification Has to Work Both Ways |
