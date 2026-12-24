@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-24T18:01:23.340297Z
-- Notizie: 1802 · selezionate: 1686 · scartate: 116
+- Snapshot: 2026-12-24T18:10:51.485376Z
+- Notizie: 1803 · selezionate: 1686 · scartate: 117
 - Notizie con PoC: 142 · link PoC archiviati: 4686
 - PoC locali: 1152
 
 ## Giorni
 
-- [2026-12-24](2026-12-24.md) — 60 notizie
+- [2026-12-24](2026-12-24.md) — 61 notizie
 - [2026-12-23](2026-12-23.md) — 107 notizie
 - [2026-12-22](2026-12-22.md) — 170 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
@@ -67,7 +67,7 @@
 ## Categorie
 
 - **ai** — 438 notizie
-- **altro** — 54 notizie
+- **altro** — 55 notizie
 - **analisi** — 2 notizie
 - **breach** — 344 notizie
 - **cloud** — 178 notizie
@@ -105,7 +105,7 @@
 - **exploitdb** — 13 notizie
 - **fulldisclosure** — 27 notizie
 - **githubsecurity** — 4 notizie
-- **hackernews** — 38 notizie
+- **hackernews** — 39 notizie
 - **hackread** — 27 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 57 notizie
@@ -472,6 +472,7 @@
 | [2026-12-24](2026-12-24.md) | Selezionata | breach | darkreading | As AI Finds More Flaws, Insurers Debate the Breach Risk |
 | [2026-12-24](2026-12-24.md) | Selezionata | difesa | theregister | Apply mitigations now for this unpatched Windows SMB bug |
 | [2026-12-24](2026-12-24.md) | Selezionata | cloud | osssec | Apache Artemis: 17 CVEs fixed in 2.58.0 |
+| [2026-12-24](2026-12-24.md) | Scartata | altro | hackernews | An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs |
 | [2026-12-24](2026-12-24.md) | Selezionata | malware | hackread | Akamai Mitigated Over 1,000 DDoS Attacks on Rockstar Games Since August |
 | [2026-12-24](2026-12-24.md) | Scartata | ricerca | hackread | 6 Best Shadow AI Detection Tools to Find Unapproved AI Agents and Tools |
 | [2026-12-23](2026-12-23.md) | Selezionata | ricerca | sansisc | Wireshark's Process Metadata Capture, (Wed, Dec 23rd) |
