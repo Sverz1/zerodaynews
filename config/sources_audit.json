@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T10:43:29Z",
+  "generatedAt": "2026-12-24T10:53:03Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 29.7,
@@ -306,7 +306,7 @@
       "weight": 68
     },
     "fulldisclosure": {
-      "avg_score": 30.0,
+      "avg_score": 29.9,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -325,7 +325,7 @@
       "weight": 62
     },
     "githubsecurity": {
-      "avg_score": 30.5,
+      "avg_score": 30.4,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -762,7 +762,7 @@
       "weight": 72
     },
     "rapid7": {
-      "avg_score": 46.7,
+      "avg_score": 46.6,
       "breaking": 0,
       "commercial_interest": true,
       "cve_items": 9,
@@ -857,7 +857,7 @@
       "weight": 72
     },
     "securityaffairs": {
-      "avg_score": 46.7,
+      "avg_score": 46.6,
       "breaking": 3,
       "commercial_interest": false,
       "cve_items": 9,
