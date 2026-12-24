@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-24T16:11:12.142143Z
-- Notizie: 1791 · selezionate: 1677 · scartate: 114
+- Snapshot: 2026-12-24T16:21:02.573160Z
+- Notizie: 1792 · selezionate: 1678 · scartate: 114
 - Notizie con PoC: 142 · link PoC archiviati: 4686
 - PoC locali: 1152
 
 ## Giorni
 
-- [2026-12-24](2026-12-24.md) — 52 notizie
+- [2026-12-24](2026-12-24.md) — 53 notizie
 - [2026-12-23](2026-12-23.md) — 104 notizie
 - [2026-12-22](2026-12-22.md) — 170 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
@@ -69,7 +69,7 @@
 - **ai** — 432 notizie
 - **altro** — 52 notizie
 - **analisi** — 2 notizie
-- **breach** — 342 notizie
+- **breach** — 343 notizie
 - **cloud** — 178 notizie
 - **crypto** — 103 notizie
 - **difesa** — 337 notizie
@@ -90,7 +90,7 @@
 
 - **agendadigitale** — 24 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 162 notizie
+- **bleeping_gnews** — 163 notizie
 - **bleeping_mobile** — 12 notizie
 - **certagid** — 14 notizie
 - **checkpoint** — 16 notizie
@@ -440,6 +440,7 @@
 | [2026-12-24](2026-12-24.md) | Scartata | malware | malwarebytes | Malwarebytes earns top certification in all 6 MRG Effitas tests of 2026 |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | Lemonldap-NG-Portal for Perl (14 CVEs) |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | Lemonldap-NG-Common for Perl (2 CVEs) |
+| [2026-12-24](2026-12-24.md) | Selezionata | breach | bleeping_gnews | KFC Japan warns of data breach affecting up to 17.45 million customers |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | JSON-Schema-Validate versions before 0.9.3 for Perl (5 CVEs) |
 | [2026-12-24](2026-12-24.md) | Selezionata | difesa | malwarebytes | How to set up your new phone safely this Christmas |
 | [2026-12-24](2026-12-24.md) | Selezionata | identita | helpnet | Healthcare has the worst record on identity recovery testing |
