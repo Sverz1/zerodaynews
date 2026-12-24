@@ -1,10 +1,10 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-24T03:43:54Z
+Generated: 2026-12-24T03:53:08Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 246 | 244 | 2 | 0 | 1 | 2 | 32.8 | 12 |
+| Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 246 | 244 | 2 | 0 | 1 | 2 | 32.7 | 12 |
 | BleepingComputer (bleeping_gnews) | aggregator | discovery | 157 | 147 | 10 | 0 | 0 | 0 | 29.7 | 22 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 136 | 127 | 9 | 0 | 0 | 0 | 28.5 | 18 |
 | CISA KEV (kev) | authority | core | 81 | 81 | 0 | 0 | 12 | 53 | 73.1 | 9 |
@@ -22,7 +22,7 @@ Generated: 2026-12-24T03:43:54Z
 | Sysdig (sysdig) | commercial_research | supplemental | 29 | 27 | 2 | 0 | 0 | 4 | 33.2 | 4 |
 | Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 28 | 25 | 3 | 0 | 0 | 0 | 28.3 | 6 |
 | Wired Security (wired) | independent_press | supplemental | 26 | 25 | 1 | 0 | 0 | 0 | 28.3 | 0 |
-| The Record (record) | independent_press | supplemental | 24 | 24 | 0 | 0 | 0 | 1 | 36.7 | 5 |
+| The Record (record) | independent_press | supplemental | 24 | 24 | 0 | 0 | 0 | 1 | 36.6 | 5 |
 | Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 23 | 23 | 0 | 0 | 0 | 0 | 29.7 | 2 |
 | Hackread (hackread) | independent_press | supplemental | 25 | 21 | 4 | 1 | 1 | 1 | 30.0 | 3 |
 | CyberScoop (cyberscoop) | independent_press | supplemental | 19 | 19 | 0 | 0 | 0 | 0 | 33.6 | 2 |
