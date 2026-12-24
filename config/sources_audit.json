@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T05:40:31Z",
+  "generatedAt": "2026-12-24T05:47:30Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 29.6,
@@ -230,7 +230,7 @@
       "weight": 72
     },
     "cyberscoop": {
-      "avg_score": 33.5,
+      "avg_score": 33.4,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -420,15 +420,15 @@
       "weight": 72
     },
     "helpnet": {
-      "avg_score": 31.0,
+      "avg_score": 31.1,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 2,
       "discarded": 6,
       "hot": 2,
-      "items": 55,
-      "kept": 49,
-      "kept_ratio": 0.891,
+      "items": 56,
+      "kept": 50,
+      "kept_ratio": 0.893,
       "kind": "specialist_press",
       "name": "Help Net Security",
       "poc_items": 2,
@@ -1161,7 +1161,7 @@
       "weight": 78
     },
     "wired": {
-      "avg_score": 28.3,
+      "avg_score": 28.2,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,

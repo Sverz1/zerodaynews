@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-24T05:31:07.802961Z
-- Notizie: 1750 · selezionate: 1638 · scartate: 112
+- Snapshot: 2026-12-24T05:44:55.167143Z
+- Notizie: 1751 · selezionate: 1639 · scartate: 112
 - Notizie con PoC: 140 · link PoC archiviati: 4674
 - PoC locali: 1149
 
 ## Giorni
 
-- [2026-12-24](2026-12-24.md) — 15 notizie
+- [2026-12-24](2026-12-24.md) — 16 notizie
 - [2026-12-23](2026-12-23.md) — 102 notizie
 - [2026-12-22](2026-12-22.md) — 170 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
@@ -66,17 +66,17 @@
 
 ## Categorie
 
-- **ai** — 421 notizie
+- **ai** — 422 notizie
 - **altro** — 48 notizie
 - **analisi** — 2 notizie
 - **breach** — 335 notizie
 - **cloud** — 174 notizie
 - **crypto** — 100 notizie
 - **difesa** — 331 notizie
-- **identita** — 130 notizie
+- **identita** — 131 notizie
 - **malware** — 607 notizie
 - **mobile** — 78 notizie
-- **network** — 163 notizie
+- **network** — 164 notizie
 - **ot** — 45 notizie
 - **policy** — 134 notizie
 - **redteam** — 549 notizie
@@ -84,7 +84,7 @@
 - **supply** — 52 notizie
 - **threatintel** — 6 notizie
 - **vulnerabilita** — 763 notizie
-- **webapp** — 253 notizie
+- **webapp** — 254 notizie
 
 ## Fonti
 
@@ -108,7 +108,7 @@
 - **hackernews** — 36 notizie
 - **hackread** — 25 notizie
 - **hackthebox** — 10 notizie
-- **helpnet** — 55 notizie
+- **helpnet** — 56 notizie
 - **helpnet_mobile** — 6 notizie
 - **infosecuritymag** — 246 notizie
 - **intruder** — 5 notizie
@@ -421,6 +421,7 @@
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | Lemonldap-NG-Portal for Perl (14 CVEs) |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | Lemonldap-NG-Common for Perl (2 CVEs) |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | JSON-Schema-Validate versions before 0.9.3 for Perl (5 CVEs) |
+| [2026-12-24](2026-12-24.md) | Selezionata | identita | helpnet | Healthcare has the worst record on identity recovery testing |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | CVE-2026-158693: URI::Template versions from 0.14_01 before 0.25 for Perl allow checks on template values to be bypassed via NFKC normalization before percent-encoding |
 | [2026-12-24](2026-12-24.md) | Selezionata | policy | osssec | CVE-2026-158426: Dist::AutomationPolicy versions before 0.2.3 for Perl allow a policy file to set the path it is saved to via a filename key in from_json |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | CVE-2026-149924: HTTP::Promise versions before 0.8.0 for Perl free the headers of a request still in use when cloning it to follow a redirect |
