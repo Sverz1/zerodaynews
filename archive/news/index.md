@@ -1,14 +1,14 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-24T19:10:49.957129Z
-- Notizie: 1805 · selezionate: 1688 · scartate: 117
+- Snapshot: 2026-12-24T19:20:56.075321Z
+- Notizie: 1806 · selezionate: 1689 · scartate: 117
 - Notizie con PoC: 142 · link PoC archiviati: 4686
 - PoC locali: 1152
 
 ## Giorni
 
 - [2026-12-24](2026-12-24.md) — 63 notizie
-- [2026-12-23](2026-12-23.md) — 107 notizie
+- [2026-12-23](2026-12-23.md) — 108 notizie
 - [2026-12-22](2026-12-22.md) — 170 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
 - [2026-12-20](2026-12-20.md) — 18 notizie
@@ -69,10 +69,10 @@
 - **ai** — 439 notizie
 - **altro** — 55 notizie
 - **analisi** — 2 notizie
-- **breach** — 346 notizie
+- **breach** — 347 notizie
 - **cloud** — 179 notizie
 - **crypto** — 103 notizie
-- **difesa** — 343 notizie
+- **difesa** — 344 notizie
 - **identita** — 135 notizie
 - **malware** — 619 notizie
 - **mobile** — 79 notizie
@@ -80,11 +80,11 @@
 - **ot** — 45 notizie
 - **policy** — 141 notizie
 - **redteam** — 559 notizie
-- **ricerca** — 234 notizie
+- **ricerca** — 235 notizie
 - **supply** — 52 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 784 notizie
-- **webapp** — 257 notizie
+- **vulnerabilita** — 785 notizie
+- **webapp** — 258 notizie
 
 ## Fonti
 
@@ -141,7 +141,7 @@
 - **thedfirreport** — 1 notizie
 - **theregister** — 50 notizie
 - **thn** — 86 notizie
-- **trailofbits** — 9 notizie
+- **trailofbits** — 10 notizie
 - **unit42** — 18 notizie
 - **watchtowr** — 1 notizie
 - **welivesecurity** — 57 notizie
@@ -565,6 +565,7 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | securityweek_gnews | CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | cisa | CISA Adds Four Known Exploited Vulnerabilities to Catalog |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | CHI for Perl (5 CVEs) |
+| [2026-12-23](2026-12-23.md) | Selezionata | ricerca | trailofbits | Build a cryptographic inventory with Cryptogrep |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | helpnet | Blame for AI agent misbehavior falls on vendors and staff almost equally |
 | [2026-12-23](2026-12-23.md) | Scartata | cloud | cloudflareblog | Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | microsoft_security | Behind the prompts: What agentic attackers’ own conversations reveal |
