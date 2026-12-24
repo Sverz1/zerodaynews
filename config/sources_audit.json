@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T01:44:56Z",
+  "generatedAt": "2026-12-24T01:54:23Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 29.8,
@@ -743,7 +743,7 @@
       "weight": 84
     },
     "qualys": {
-      "avg_score": 37.2,
+      "avg_score": 37.1,
       "breaking": 1,
       "commercial_interest": true,
       "cve_items": 2,
