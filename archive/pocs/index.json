@@ -8646,7 +8646,7 @@
     "last_checked": "2026-12-24",
     "local": "archive/pocs/aduli198/CVE-2026-123007_nginx2root.md",
     "origin": "PoC-in-GitHub",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "aduli198/CVE-2026-123007_nginx2root",
     "size": 319,
     "snapshot_kind": "readme",
@@ -9009,7 +9009,7 @@
     "last_checked": "2026-12-24",
     "local": "archive/pocs/alinaclark672377250/CVE-2025-29927-POC.md",
     "origin": "PoC-in-GitHub",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "alinaclark672377250/CVE-2025-29927-POC",
     "size": 325,
     "snapshot_kind": "readme",
@@ -24245,7 +24245,7 @@
     "archive_uploaded_at": "2026-12-24T00:03:34Z",
     "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/5b77baef0f0e42019c8b43ed85f8a0b9.md",
     "captured_at": "2026-12-24",
-    "captured_time": "2026-12-24T06:32:59Z",
+    "captured_time": "2026-12-24T06:44:03Z",
     "cves": [
       "CVE-2020-1472"
     ],

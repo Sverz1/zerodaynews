@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-24T06:31:11.925612Z
-- Notizie: 1754 · selezionate: 1642 · scartate: 112
+- Snapshot: 2026-12-24T06:40:52.394422Z
+- Notizie: 1755 · selezionate: 1643 · scartate: 112
 - Notizie con PoC: 141 · link PoC archiviati: 4675
 - PoC locali: 1149
 
 ## Giorni
 
-- [2026-12-24](2026-12-24.md) — 19 notizie
+- [2026-12-24](2026-12-24.md) — 20 notizie
 - [2026-12-23](2026-12-23.md) — 102 notizie
 - [2026-12-22](2026-12-22.md) — 170 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
@@ -69,21 +69,21 @@
 - **ai** — 423 notizie
 - **altro** — 48 notizie
 - **analisi** — 2 notizie
-- **breach** — 335 notizie
+- **breach** — 336 notizie
 - **cloud** — 175 notizie
 - **crypto** — 101 notizie
 - **difesa** — 332 notizie
-- **identita** — 132 notizie
+- **identita** — 133 notizie
 - **malware** — 610 notizie
 - **mobile** — 79 notizie
-- **network** — 164 notizie
+- **network** — 165 notizie
 - **ot** — 45 notizie
 - **policy** — 134 notizie
 - **redteam** — 550 notizie
-- **ricerca** — 228 notizie
+- **ricerca** — 229 notizie
 - **supply** — 52 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 764 notizie
+- **vulnerabilita** — 765 notizie
 - **webapp** — 254 notizie
 
 ## Fonti
@@ -137,7 +137,7 @@
 - **sysdig** — 29 notizie
 - **talos** — 15 notizie
 - **tenable** — 12 notizie
-- **thecyberexpress** — 15 notizie
+- **thecyberexpress** — 16 notizie
 - **thedfirreport** — 1 notizie
 - **theregister** — 48 notizie
 - **thn** — 81 notizie
@@ -416,6 +416,7 @@
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | rsyslog: TLS (OpenSSL driver): wildcard permitted peers match other certificate subject fields, letting non-permitted peers connect (GHSA-cgw2-vc9c-p4g9) |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | rsyslog: 4 security advisories published 2026-12-23 |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | librelp: librelp 2.0.0: a failed TLS handshake can crash an OpenSSL listener when DNS lookups are enabled (GHSA-cw63-pvgg-6rvr (CVE-2026-151663)) |
+| [2026-12-24](2026-12-24.md) | Selezionata | breach | thecyberexpress | Unsecured CheckerCCV Backend Exposes 7.7 Million Payment Cards |
 | [2026-12-24](2026-12-24.md) | Scartata | vulnerabilita | osssec | Re: CVE request for denial of service in intarweb (HTTP library for CHICKEN) |
 | [2026-12-24](2026-12-24.md) | Selezionata | malware | helpnet_mobile | Mobile phishing on employee devices is up 380% |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | Lemonldap-NG-Portal for Perl (14 CVEs) |
