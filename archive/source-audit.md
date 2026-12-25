@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-25T20:43:12Z
+Generated: 2026-12-25T20:53:13Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -9,7 +9,7 @@ Generated: 2026-12-25T20:43:12Z
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 144 | 135 | 9 | 0 | 0 | 0 | 28.2 | 18 |
 | The Hacker News (thn) | specialist_press | supplemental | 95 | 94 | 1 | 2 | 9 | 15 | 42.9 | 22 |
 | CISA KEV (kev) | authority | core | 81 | 81 | 0 | 0 | 8 | 54 | 72.8 | 8 |
-| oss-sec (osssec) | community | supplemental | 77 | 75 | 2 | 0 | 0 | 3 | 44.5 | 4 |
+| oss-sec (osssec) | community | supplemental | 77 | 75 | 2 | 0 | 0 | 3 | 44.5 | 5 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 68 | 64 | 4 | 0 | 1 | 1 | 31.9 | 4 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 57 | 51 | 6 | 0 | 2 | 2 | 29.1 | 6 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 56 | 50 | 6 | 0 | 0 | 1 | 28.0 | 6 |
@@ -24,7 +24,7 @@ Generated: 2026-12-25T20:43:12Z
 | The Record (record) | independent_press | supplemental | 26 | 26 | 0 | 0 | 0 | 1 | 33.5 | 5 |
 | Wired Security (wired) | independent_press | supplemental | 26 | 25 | 1 | 0 | 0 | 0 | 27.5 | 0 |
 | Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 24 | 24 | 0 | 0 | 0 | 0 | 28.0 | 2 |
-| Hacker News (hackernews) | aggregator | discovery | 47 | 24 | 23 | 0 | 0 | 0 | 13.3 | 2 |
+| Hacker News (hackernews) | aggregator | discovery | 47 | 24 | 23 | 0 | 0 | 0 | 13.4 | 3 |
 | CyberScoop (cyberscoop) | independent_press | supplemental | 22 | 22 | 0 | 0 | 0 | 0 | 31.8 | 2 |
 | Hackread (hackread) | independent_press | supplemental | 27 | 22 | 5 | 1 | 1 | 1 | 27.5 | 3 |
 | Rapid7 (rapid7) | commercial_research | supplemental | 21 | 18 | 3 | 0 | 4 | 7 | 46.3 | 2 |

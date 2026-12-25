@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T20:43:12Z",
+  "generatedAt": "2026-12-25T20:53:13Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.0,
@@ -363,7 +363,7 @@
       "weight": 90
     },
     "hackernews": {
-      "avg_score": 13.3,
+      "avg_score": 13.4,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -378,7 +378,7 @@
       "primary_stories": 0,
       "role": "discovery",
       "status": "discovery",
-      "stories": 2,
+      "stories": 3,
       "weight": 48
     },
     "hackread": {
@@ -679,10 +679,10 @@
       "kind": "community",
       "name": "oss-sec",
       "poc_items": 3,
-      "primary_stories": 2,
+      "primary_stories": 3,
       "role": "community",
       "status": "supplemental",
-      "stories": 4,
+      "stories": 5,
       "weight": 62
     },
     "portswiggerresearch": {
