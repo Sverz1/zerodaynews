@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-25T02:31:31.998333Z
-- Notizie: 1797 · selezionate: 1679 · scartate: 118
+- Snapshot: 2026-12-25T02:40:51.613753Z
+- Notizie: 1798 · selezionate: 1680 · scartate: 118
 - Notizie con PoC: 144 · link PoC archiviati: 4691
 - PoC locali: 1157
 
 ## Giorni
 
-- [2026-12-25](2026-12-25.md) — 1 notizie
+- [2026-12-25](2026-12-25.md) — 2 notizie
 - [2026-12-24](2026-12-24.md) — 76 notizie
 - [2026-12-23](2026-12-23.md) — 107 notizie
 - [2026-12-22](2026-12-22.md) — 171 notizie
@@ -69,8 +69,8 @@
 - **ai** — 436 notizie
 - **altro** — 56 notizie
 - **analisi** — 2 notizie
-- **breach** — 344 notizie
-- **cloud** — 179 notizie
+- **breach** — 345 notizie
+- **cloud** — 180 notizie
 - **crypto** — 104 notizie
 - **difesa** — 339 notizie
 - **identita** — 131 notizie
@@ -129,7 +129,7 @@
 - **record** — 26 notizie
 - **sansisc** — 9 notizie
 - **securelist** — 14 notizie
-- **securityaffairs** — 36 notizie
+- **securityaffairs** — 37 notizie
 - **securityweek_gnews** — 143 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 22 notizie
@@ -420,6 +420,7 @@
 
 | Data | Stato | Categoria | Fonte | Titolo |
 | --- | --- | --- | --- | --- |
+| [2026-12-25](2026-12-25.md) | Selezionata | breach | securityaffairs | Singapore Healthcare Breach: Attackers Accessed Data of 1.1 Million People |
 | [2026-12-25](2026-12-25.md) | Selezionata | malware | osssec | Re: backdoor in upstream anacron since Dec 2025 |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | rsyslog: TLS (OpenSSL driver): wildcard permitted peers match other certificate subject fields, letting non-permitted peers connect (GHSA-cgw2-vc9c-p4g9) |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | rsyslog: 4 security advisories published 2026-12-23 |
