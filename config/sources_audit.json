@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T19:03:25Z",
+  "generatedAt": "2026-12-25T19:13:01Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.1,
@@ -230,7 +230,7 @@
       "weight": 72
     },
     "cyberscoop": {
-      "avg_score": 31.9,
+      "avg_score": 31.8,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -249,7 +249,7 @@
       "weight": 82
     },
     "cybersecurity360": {
-      "avg_score": 28.6,
+      "avg_score": 28.5,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -458,7 +458,7 @@
       "weight": 78
     },
     "infosecuritymag": {
-      "avg_score": 32.6,
+      "avg_score": 32.5,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 2,
@@ -819,7 +819,7 @@
       "weight": 84
     },
     "sansisc": {
-      "avg_score": 25.0,
+      "avg_score": 24.9,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
