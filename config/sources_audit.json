@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T00:33:26Z",
+  "generatedAt": "2026-12-25T00:48:01Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.8,
@@ -59,7 +59,7 @@
       "weight": 72
     },
     "bleeping_gnews": {
-      "avg_score": 29.2,
+      "avg_score": 29.1,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -211,7 +211,7 @@
       "weight": 90
     },
     "crowdstrike": {
-      "avg_score": 39.2,
+      "avg_score": 39.1,
       "breaking": 0,
       "commercial_interest": true,
       "cve_items": 2,
@@ -249,7 +249,7 @@
       "weight": 82
     },
     "cybersecurity360": {
-      "avg_score": 30.6,
+      "avg_score": 30.5,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -382,7 +382,7 @@
       "weight": 48
     },
     "hackread": {
-      "avg_score": 28.3,
+      "avg_score": 28.2,
       "breaking": 1,
       "commercial_interest": false,
       "cve_items": 1,
@@ -553,7 +553,7 @@
       "weight": 78
     },
     "malwarebytes": {
-      "avg_score": 27.1,
+      "avg_score": 27.0,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -667,7 +667,7 @@
       "weight": 84
     },
     "osssec": {
-      "avg_score": 46.4,
+      "avg_score": 46.3,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 54,
@@ -1161,7 +1161,7 @@
       "weight": 78
     },
     "wired": {
-      "avg_score": 27.9,
+      "avg_score": 27.8,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
