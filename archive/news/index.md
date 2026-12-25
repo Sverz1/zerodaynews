@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-25T14:32:51.963902Z
-- Notizie: 1816 · selezionate: 1695 · scartate: 121
+- Snapshot: 2026-12-25T14:40:52.728416Z
+- Notizie: 1817 · selezionate: 1696 · scartate: 121
 - Notizie con PoC: 151 · link PoC archiviati: 4920
 - PoC locali: 1265
 
 ## Giorni
 
-- [2026-12-25](2026-12-25.md) — 19 notizie
+- [2026-12-25](2026-12-25.md) — 20 notizie
 - [2026-12-24](2026-12-24.md) — 76 notizie
 - [2026-12-23](2026-12-23.md) — 107 notizie
 - [2026-12-22](2026-12-22.md) — 171 notizie
@@ -66,10 +66,10 @@
 
 ## Categorie
 
-- **ai** — 436 notizie
+- **ai** — 437 notizie
 - **altro** — 57 notizie
 - **analisi** — 2 notizie
-- **breach** — 351 notizie
+- **breach** — 352 notizie
 - **cloud** — 182 notizie
 - **crypto** — 109 notizie
 - **difesa** — 339 notizie
@@ -79,11 +79,11 @@
 - **network** — 178 notizie
 - **ot** — 45 notizie
 - **policy** — 142 notizie
-- **redteam** — 565 notizie
-- **ricerca** — 241 notizie
+- **redteam** — 566 notizie
+- **ricerca** — 242 notizie
 - **supply** — 53 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 788 notizie
+- **vulnerabilita** — 789 notizie
 - **webapp** — 257 notizie
 
 ## Fonti
@@ -129,7 +129,7 @@
 - **record** — 26 notizie
 - **sansisc** — 10 notizie
 - **securelist** — 14 notizie
-- **securityaffairs** — 37 notizie
+- **securityaffairs** — 38 notizie
 - **securityweek_gnews** — 144 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 22 notizie
@@ -438,6 +438,7 @@
 | [2026-12-25](2026-12-25.md) | Selezionata | vulnerabilita | thn | Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track |
 | [2026-12-25](2026-12-25.md) | Selezionata | vulnerabilita | osssec | Re: figlet 2.2.5: heap out-of-bounds read in addchar() via crafted FIGfont (.flf) [CVE request] |
 | [2026-12-25](2026-12-25.md) | Selezionata | malware | osssec | Re: backdoor in upstream anacron since Dec 2025 |
+| [2026-12-25](2026-12-25.md) | Selezionata | breach | securityaffairs | PaperCut Warns of Exploit Chains Targeting Internet-Exposed Servers |
 | [2026-12-25](2026-12-25.md) | Selezionata | breach | thn | Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL |
 | [2026-12-25](2026-12-25.md) | Selezionata | identita | thn | Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords |
 | [2026-12-25](2026-12-25.md) | Selezionata | vulnerabilita | securityweek_gnews | In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw |
