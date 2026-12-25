@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-25T22:50:56.358797Z
-- Notizie: 1831 · selezionate: 1706 · scartate: 125
+- Snapshot: 2026-12-25T23:01:31.403836Z
+- Notizie: 1832 · selezionate: 1707 · scartate: 125
 - Notizie con PoC: 151 · link PoC archiviati: 4925
 - PoC locali: 1270
 
 ## Giorni
 
-- [2026-12-25](2026-12-25.md) — 33 notizie
+- [2026-12-25](2026-12-25.md) — 34 notizie
 - [2026-12-24](2026-12-24.md) — 76 notizie
 - [2026-12-23](2026-12-23.md) — 107 notizie
 - [2026-12-22](2026-12-22.md) — 172 notizie
@@ -74,11 +74,11 @@
 - **crypto** — 110 notizie
 - **difesa** — 340 notizie
 - **identita** — 136 notizie
-- **malware** — 631 notizie
+- **malware** — 632 notizie
 - **mobile** — 82 notizie
 - **network** — 180 notizie
 - **ot** — 45 notizie
-- **policy** — 142 notizie
+- **policy** — 143 notizie
 - **redteam** — 567 notizie
 - **ricerca** — 243 notizie
 - **supply** — 53 notizie
@@ -140,7 +140,7 @@
 - **thecyberexpress** — 18 notizie
 - **thedfirreport** — 1 notizie
 - **theregister** — 51 notizie
-- **thn** — 95 notizie
+- **thn** — 96 notizie
 - **trailofbits** — 9 notizie
 - **unit42** — 18 notizie
 - **watchtowr** — 1 notizie
@@ -446,6 +446,7 @@
 | [2026-12-25](2026-12-25.md) | Scartata | identita | hackernews | Ladybird 2026.52.0 (alpha); password manager improvements, among others |
 | [2026-12-25](2026-12-25.md) | Selezionata | breach | hackernews | KFC Japan breach exposes up to 17.45M app accounts |
 | [2026-12-25](2026-12-25.md) | Selezionata | vulnerabilita | securityweek_gnews | In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw |
+| [2026-12-25](2026-12-25.md) | Selezionata | malware | thn | INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects |
 | [2026-12-25](2026-12-25.md) | Selezionata | malware | thn | Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds |
 | [2026-12-25](2026-12-25.md) | Selezionata | malware | bleeping_gnews | Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux |
 | [2026-12-25](2026-12-25.md) | Selezionata | malware | thn | Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian |
