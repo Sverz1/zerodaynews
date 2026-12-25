@@ -1,14 +1,14 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-25T05:13:05Z
+Generated: 2026-12-25T05:23:26Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 243 | 241 | 2 | 0 | 1 | 2 | 32.6 | 12 |
-| BleepingComputer (bleeping_gnews) | aggregator | discovery | 166 | 153 | 13 | 0 | 0 | 0 | 29.1 | 23 |
+| BleepingComputer (bleeping_gnews) | aggregator | discovery | 166 | 153 | 13 | 0 | 0 | 0 | 29.1 | 24 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 143 | 134 | 9 | 0 | 0 | 0 | 28.4 | 18 |
 | The Hacker News (thn) | specialist_press | supplemental | 87 | 86 | 1 | 2 | 8 | 13 | 43.2 | 21 |
-| CISA KEV (kev) | authority | core | 81 | 81 | 0 | 0 | 11 | 53 | 72.9 | 8 |
+| CISA KEV (kev) | authority | core | 81 | 81 | 0 | 0 | 10 | 53 | 72.9 | 8 |
 | oss-sec (osssec) | community | supplemental | 75 | 74 | 1 | 0 | 0 | 2 | 46.0 | 3 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 68 | 64 | 4 | 0 | 1 | 1 | 32.2 | 4 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 57 | 51 | 6 | 0 | 2 | 2 | 29.8 | 6 |
@@ -21,8 +21,8 @@ Generated: 2026-12-25T05:13:05Z
 | Full Disclosure (fulldisclosure) | community | supplemental | 27 | 27 | 0 | 0 | 0 | 0 | 29.0 | 2 |
 | Sysdig (sysdig) | commercial_research | supplemental | 29 | 27 | 2 | 0 | 0 | 4 | 33.1 | 4 |
 | Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 30 | 26 | 4 | 0 | 0 | 0 | 26.9 | 6 |
-| The Record (record) | independent_press | supplemental | 26 | 26 | 0 | 0 | 0 | 1 | 34.6 | 5 |
-| Wired Security (wired) | independent_press | supplemental | 26 | 25 | 1 | 0 | 0 | 0 | 27.8 | 0 |
+| The Record (record) | independent_press | supplemental | 26 | 26 | 0 | 0 | 0 | 1 | 34.5 | 5 |
+| Wired Security (wired) | independent_press | supplemental | 26 | 25 | 1 | 0 | 0 | 0 | 27.7 | 0 |
 | Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 24 | 24 | 0 | 0 | 0 | 0 | 28.5 | 2 |
 | CyberScoop (cyberscoop) | independent_press | supplemental | 22 | 22 | 0 | 0 | 0 | 0 | 32.7 | 2 |
 | Hackread (hackread) | independent_press | supplemental | 27 | 22 | 5 | 1 | 1 | 1 | 28.0 | 3 |
@@ -45,8 +45,8 @@ Generated: 2026-12-25T05:13:05Z
 | KrebsOnSecurity (krebsonsecurity) | specialist_press | supplemental | 11 | 11 | 0 | 0 | 0 | 0 | 31.1 | 1 |
 | PortSwigger Research (portswiggerresearch) | research | supplemental | 11 | 11 | 0 | 0 | 0 | 0 | 33.0 | 0 |
 | Qualys (qualys) | commercial_research | supplemental | 12 | 11 | 1 | 0 | 0 | 2 | 34.1 | 1 |
+| Tenable (tenable) | commercial_research | supplemental | 13 | 11 | 2 | 1 | 4 | 4 | 42.8 | 3 |
 | JFrog (jfrog) | commercial_research | supplemental | 10 | 10 | 0 | 0 | 0 | 0 | 29.4 | 0 |
-| Tenable (tenable) | commercial_research | supplemental | 12 | 10 | 2 | 0 | 3 | 3 | 38.8 | 2 |
 | Hack The Box (hackthebox) | commercial_research | supplemental | 10 | 9 | 1 | 0 | 1 | 1 | 31.2 | 1 |
 | SANS ISC (sansisc) | research | supplemental | 9 | 9 | 0 | 0 | 0 | 0 | 24.3 | 0 |
 | Trail of Bits (trailofbits) | research | supplemental | 9 | 9 | 0 | 0 | 0 | 2 | 41.6 | 2 |

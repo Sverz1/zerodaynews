@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-25T05:10:51.026237Z
-- Notizie: 1798 · selezionate: 1680 · scartate: 118
-- Notizie con PoC: 144 · link PoC archiviati: 4691
-- PoC locali: 1157
+- Snapshot: 2026-12-25T05:20:55.267920Z
+- Notizie: 1799 · selezionate: 1681 · scartate: 118
+- Notizie con PoC: 145 · link PoC archiviati: 4696
+- PoC locali: 1162
 
 ## Giorni
 
-- [2026-12-25](2026-12-25.md) — 2 notizie
+- [2026-12-25](2026-12-25.md) — 3 notizie
 - [2026-12-24](2026-12-24.md) — 76 notizie
 - [2026-12-23](2026-12-23.md) — 107 notizie
 - [2026-12-22](2026-12-22.md) — 171 notizie
@@ -69,22 +69,22 @@
 - **ai** — 436 notizie
 - **altro** — 56 notizie
 - **analisi** — 2 notizie
-- **breach** — 345 notizie
+- **breach** — 346 notizie
 - **cloud** — 180 notizie
 - **crypto** — 104 notizie
 - **difesa** — 339 notizie
 - **identita** — 131 notizie
-- **malware** — 618 notizie
+- **malware** — 619 notizie
 - **mobile** — 80 notizie
 - **network** — 173 notizie
 - **ot** — 45 notizie
 - **policy** — 141 notizie
-- **redteam** — 556 notizie
+- **redteam** — 557 notizie
 - **ricerca** — 234 notizie
 - **supply** — 52 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 779 notizie
-- **webapp** — 253 notizie
+- **vulnerabilita** — 780 notizie
+- **webapp** — 254 notizie
 
 ## Fonti
 
@@ -136,7 +136,7 @@
 - **sonatype** — 12 notizie
 - **sysdig** — 29 notizie
 - **talos** — 15 notizie
-- **tenable** — 12 notizie
+- **tenable** — 13 notizie
 - **thecyberexpress** — 17 notizie
 - **thedfirreport** — 1 notizie
 - **theregister** — 51 notizie
@@ -157,8 +157,10 @@
 - **CVE-2022-0342** — 3 notizie
 - **CVE-2022-26771** — 3 notizie
 - **CVE-2022-32793** — 3 notizie
+- **CVE-2023-2533** — 1 notizie
 - **CVE-2023-25914** — 1 notizie
 - **CVE-2023-25915** — 1 notizie
+- **CVE-2023-27351** — 1 notizie
 - **CVE-2023-45648** — 2 notizie
 - **CVE-2024-25420** — 1 notizie
 - **CVE-2024-25608** — 1 notizie
@@ -396,6 +398,8 @@
 - **CVE-2026-81573** — 1 notizie
 - **CVE-2026-81574** — 1 notizie
 - **CVE-2026-81575** — 1 notizie
+- **CVE-2026-81578** — 1 notizie
+- **CVE-2026-82078** — 1 notizie
 - **CVE-2026-82384** — 1 notizie
 - **CVE-2026-86206** — 1 notizie
 - **CVE-2026-86207** — 1 notizie
@@ -422,6 +426,7 @@
 | --- | --- | --- | --- | --- |
 | [2026-12-25](2026-12-25.md) | Selezionata | breach | securityaffairs | Singapore Healthcare Breach: Attackers Accessed Data of 1.1 Million People |
 | [2026-12-25](2026-12-25.md) | Selezionata | malware | osssec | Re: backdoor in upstream anacron since Dec 2025 |
+| [2026-12-25](2026-12-25.md) | Selezionata | vulnerabilita | tenable | Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | rsyslog: TLS (OpenSSL driver): wildcard permitted peers match other certificate subject fields, letting non-permitted peers connect (GHSA-cgw2-vc9c-p4g9) |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | rsyslog: 4 security advisories published 2026-12-23 |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | librelp: librelp 2.0.0: a failed TLS handshake can crash an OpenSSL listener when DNS lookups are enabled (GHSA-cw63-pvgg-6rvr (CVE-2026-151663)) |
