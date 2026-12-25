@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-25T10:10:51.187218Z
-- Notizie: 1808 · selezionate: 1687 · scartate: 121
+- Snapshot: 2026-12-25T10:20:54.723294Z
+- Notizie: 1809 · selezionate: 1688 · scartate: 121
 - Notizie con PoC: 147 · link PoC archiviati: 4793
 - PoC locali: 1259
 
 ## Giorni
 
-- [2026-12-25](2026-12-25.md) — 11 notizie
+- [2026-12-25](2026-12-25.md) — 12 notizie
 - [2026-12-24](2026-12-24.md) — 77 notizie
 - [2026-12-23](2026-12-23.md) — 107 notizie
 - [2026-12-22](2026-12-22.md) — 171 notizie
@@ -80,7 +80,7 @@
 - **ot** — 45 notizie
 - **policy** — 142 notizie
 - **redteam** — 562 notizie
-- **ricerca** — 237 notizie
+- **ricerca** — 238 notizie
 - **supply** — 53 notizie
 - **threatintel** — 6 notizie
 - **vulnerabilita** — 784 notizie
@@ -127,7 +127,7 @@
 - **qualys** — 12 notizie
 - **rapid7** — 21 notizie
 - **record** — 26 notizie
-- **sansisc** — 9 notizie
+- **sansisc** — 10 notizie
 - **securelist** — 14 notizie
 - **securityaffairs** — 37 notizie
 - **securityweek_gnews** — 143 notizie
@@ -431,6 +431,7 @@
 | [2026-12-25](2026-12-25.md) | Selezionata | mobile | thn | iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap |
 | [2026-12-25](2026-12-25.md) | Selezionata | vulnerabilita | osssec | [No CVE] VotingWorks VxSuite: missing authorization, sync event forgery and unsigned configuration in VxPollbook; script execution in VxDesign |
 | [2026-12-25](2026-12-25.md) | Selezionata | altro | hackernews | Zerotier Data Security Incident |
+| [2026-12-25](2026-12-25.md) | Selezionata | ricerca | sansisc | Wireshark's Distribution Feature, (Fri, Dec 25th) |
 | [2026-12-25](2026-12-25.md) | Selezionata | breach | securityaffairs | Singapore Healthcare Breach: Attackers Accessed Data of 1.1 Million People |
 | [2026-12-25](2026-12-25.md) | Selezionata | malware | osssec | Re: backdoor in upstream anacron since Dec 2025 |
 | [2026-12-25](2026-12-25.md) | Selezionata | breach | thn | Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL |

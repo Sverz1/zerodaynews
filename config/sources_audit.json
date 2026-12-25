@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T10:12:51Z",
+  "generatedAt": "2026-12-25T10:24:39Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.4,
@@ -173,7 +173,7 @@
       "weight": 100
     },
     "citizenlab": {
-      "avg_score": 29.7,
+      "avg_score": 29.6,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -819,14 +819,14 @@
       "weight": 84
     },
     "sansisc": {
-      "avg_score": 24.1,
+      "avg_score": 25.2,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
       "discarded": 0,
       "hot": 0,
-      "items": 9,
-      "kept": 9,
+      "items": 10,
+      "kept": 10,
       "kept_ratio": 1.0,
       "kind": "research",
       "name": "SANS ISC",
