@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T13:45:58Z",
+  "generatedAt": "2026-12-25T13:53:15Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.2,
@@ -230,7 +230,7 @@
       "weight": 72
     },
     "cyberscoop": {
-      "avg_score": 32.2,
+      "avg_score": 32.1,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -515,22 +515,22 @@
       "weight": 72
     },
     "kev": {
-      "avg_score": 72.8,
+      "avg_score": 72.9,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 81,
       "discarded": 0,
-      "hot": 9,
+      "hot": 8,
       "items": 81,
       "kept": 81,
       "kept_ratio": 1.0,
       "kind": "authority",
       "name": "CISA KEV",
-      "poc_items": 53,
+      "poc_items": 54,
       "primary_stories": 1,
       "role": "primary_evidence",
       "status": "core",
-      "stories": 9,
+      "stories": 8,
       "weight": 100
     },
     "krebsonsecurity": {
@@ -667,7 +667,7 @@
       "weight": 84
     },
     "osssec": {
-      "avg_score": 44.9,
+      "avg_score": 45.1,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 54,
@@ -678,7 +678,7 @@
       "kept_ratio": 0.974,
       "kind": "community",
       "name": "oss-sec",
-      "poc_items": 2,
+      "poc_items": 3,
       "primary_stories": 2,
       "role": "community",
       "status": "supplemental",
@@ -990,7 +990,7 @@
       "weight": 72
     },
     "tenable": {
-      "avg_score": 45.9,
+      "avg_score": 45.8,
       "breaking": 2,
       "commercial_interest": true,
       "cve_items": 5,
@@ -1009,7 +1009,7 @@
       "weight": 72
     },
     "thecyberexpress": {
-      "avg_score": 41.6,
+      "avg_score": 41.5,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 3,
@@ -1066,18 +1066,18 @@
       "weight": 82
     },
     "thn": {
-      "avg_score": 43.2,
+      "avg_score": 43.3,
       "breaking": 2,
       "commercial_interest": false,
       "cve_items": 18,
       "discarded": 1,
-      "hot": 8,
+      "hot": 9,
       "items": 92,
       "kept": 91,
       "kept_ratio": 0.989,
       "kind": "specialist_press",
       "name": "The Hacker News",
-      "poc_items": 14,
+      "poc_items": 15,
       "primary_stories": 15,
       "role": "reporting",
       "status": "supplemental",
@@ -1085,7 +1085,7 @@
       "weight": 78
     },
     "trailofbits": {
-      "avg_score": 41.3,
+      "avg_score": 41.2,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 2,

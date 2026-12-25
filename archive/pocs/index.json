@@ -488,6 +488,27 @@
     "snapshot_kind": "readme",
     "url": "https://github.com/100HnoMeuNome/ZeroLogon-CVE-2020-1472-lab"
   },
+  "https://github.com/123xiao/cve-2026-114015-hotspot": {
+    "archive_key": "p/f06bff55844db7d4b46d8be419683f48.md",
+    "archive_sha256": "bb095948f227cd4beb049496400447a7317b14e1a0b931377c91cc13130a3f3e",
+    "archive_size": 11869,
+    "archive_uid": "f06bff55844db7d4b46d8be419683f48",
+    "archive_uploaded_at": "2026-12-25T13:53:15Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/f06bff55844db7d4b46d8be419683f48.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T13:52:49Z",
+    "cves": [
+      "CVE-2026-114015"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/123xiao/cve-2026-114015-hotspot.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "123xiao/cve-2026-114015-hotspot",
+    "size": 11869,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/123xiao/cve-2026-114015-hotspot"
+  },
   "https://github.com/1337g/CVE-2017-10271": {
     "archive_key": "p/def1da3155c3416baf57e8bfcf6e46b0.zip",
     "archive_sha256": "f654be54c5c816c5d5505917636eb097f88b665db973f0483c7fd862fcc0be7d",
@@ -2120,6 +2141,27 @@
     "snapshot_kind": "readme",
     "title": "Offline BeyondTrust Remote Support evidence checker for CVE-2026-102764. Remote Support version and configuration evidence. Standalone Python; JSON/CSV/HTML reports; no exploit payloads.",
     "url": "https://github.com/CompleteTech-Security/beyondtrust-remote-support-cve-2026-102764-check"
+  },
+  "https://github.com/Conan924/BoringLoc": {
+    "archive_key": "p/5999f9d2a3fd557f0203ef7a26ccb836.md",
+    "archive_sha256": "589c0f5b2413002a9023072f752ea5bc3209a6f1e5c6d15e73e07238e267c662",
+    "archive_size": 6797,
+    "archive_uid": "5999f9d2a3fd557f0203ef7a26ccb836",
+    "archive_uploaded_at": "2026-12-25T13:53:14Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/5999f9d2a3fd557f0203ef7a26ccb836.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T13:52:49Z",
+    "cves": [
+      "CVE-2026-114015"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/Conan924/BoringLoc.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "Conan924/BoringLoc",
+    "size": 6797,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/Conan924/BoringLoc"
   },
   "https://github.com/Continuum-AI-Corp/NemesIIS-CVE-2026-142748-Technical-White-Paper": {
     "archive_key": "p/732e59c5163a4a74f500332f65909279.zip",
@@ -8407,7 +8449,7 @@
     "last_checked": "2026-12-25",
     "local": "archive/pocs/TimmyTurner51/brotli-lab.md",
     "origin": "PoC-in-GitHub",
-    "remote_alive": true,
+    "remote_alive": false,
     "repo": "TimmyTurner51/brotli-lab",
     "size": 297,
     "snapshot_kind": "readme",
@@ -8576,7 +8618,7 @@
     "last_checked": "2026-12-25",
     "local": "archive/pocs/VKKKV/php2shell-exp.md",
     "origin": "PoC-in-GitHub",
-    "remote_alive": true,
+    "remote_alive": false,
     "repo": "VKKKV/php2shell-exp",
     "size": 287,
     "snapshot_kind": "readme",
@@ -8597,7 +8639,7 @@
     "last_checked": "2026-12-25",
     "local": "archive/pocs/Vajhra/npm-patcher.md",
     "origin": "PoC-in-GitHub",
-    "remote_alive": true,
+    "remote_alive": false,
     "repo": "Vajhra/npm-patcher",
     "size": 285,
     "snapshot_kind": "readme",
@@ -8915,7 +8957,7 @@
     "last_checked": "2026-12-25",
     "local": "archive/pocs/XiaomingX/cve-2024-3094-xz-backdoor-exploit.md",
     "origin": "PoC-in-GitHub",
-    "remote_alive": true,
+    "remote_alive": false,
     "repo": "XiaomingX/cve-2024-3094-xz-backdoor-exploit",
     "size": 335,
     "snapshot_kind": "readme",
@@ -9106,7 +9148,7 @@
     "last_checked": "2026-12-25",
     "local": "archive/pocs/ZafranYusof/nemes-iis-toolkit.zip",
     "origin": "PoC-in-GitHub",
-    "remote_alive": true,
+    "remote_alive": false,
     "repo": "ZafranYusof/nemes-iis-toolkit",
     "size": 15133,
     "snapshot_kind": "zip",
@@ -9148,7 +9190,7 @@
     "last_checked": "2026-12-25",
     "local": "archive/pocs/ZeroHackOrg/barracuda-esg-zeroday-cve-2026-116606-analysis.md",
     "origin": "PoC-in-GitHub",
-    "remote_alive": true,
+    "remote_alive": false,
     "repo": "ZeroHackOrg/barracuda-esg-zeroday-cve-2026-116606-analysis",
     "size": 365,
     "snapshot_kind": "readme",
@@ -9169,7 +9211,7 @@
     "last_checked": "2026-12-25",
     "local": "archive/pocs/ZeroHackOrg/node2shell-poc.md",
     "origin": "PoC-in-GitHub",
-    "remote_alive": true,
+    "remote_alive": false,
     "repo": "ZeroHackOrg/node2shell-poc",
     "size": 301,
     "snapshot_kind": "readme",
@@ -9232,7 +9274,7 @@
     "last_checked": "2026-12-25",
     "local": "archive/pocs/a9v8i/CVE-2025-29927.md",
     "origin": "PoC-in-GitHub",
-    "remote_alive": true,
+    "remote_alive": false,
     "repo": "a9v8i/CVE-2025-29927",
     "size": 289,
     "snapshot_kind": "readme",
@@ -9635,7 +9677,7 @@
     "last_checked": "2026-12-25",
     "local": "archive/pocs/aduli198/CVE-2026-123007_nginx2root.md",
     "origin": "PoC-in-GitHub",
-    "remote_alive": true,
+    "remote_alive": false,
     "repo": "aduli198/CVE-2026-123007_nginx2root",
     "size": 319,
     "snapshot_kind": "readme",
@@ -9998,7 +10040,7 @@
     "last_checked": "2026-12-25",
     "local": "archive/pocs/alinaclark672377250/CVE-2025-29927-POC.md",
     "origin": "PoC-in-GitHub",
-    "remote_alive": true,
+    "remote_alive": false,
     "repo": "alinaclark672377250/CVE-2025-29927-POC",
     "size": 325,
     "snapshot_kind": "readme",
@@ -11111,6 +11153,27 @@
     "size": 2082,
     "snapshot_kind": "readme",
     "url": "https://github.com/badsectorlabs/ludus_xz_backdoor"
+  },
+  "https://github.com/banshpalharsh/emacs-ses-etags-rce-poc": {
+    "archive_key": "p/c5feaa286815bb1db852be500512edbb.md",
+    "archive_sha256": "6fa46815717885f1dcaaefbc3ca4788080fb0ac472315cc1276b7c05bfe569cd",
+    "archive_size": 4881,
+    "archive_uid": "c5feaa286815bb1db852be500512edbb",
+    "archive_uploaded_at": "2026-12-25T13:53:14Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/c5feaa286815bb1db852be500512edbb.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T13:52:49Z",
+    "cves": [
+      "CVE-2026-155801"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/banshpalharsh/emacs-ses-etags-rce-poc.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "banshpalharsh/emacs-ses-etags-rce-poc",
+    "size": 4881,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/banshpalharsh/emacs-ses-etags-rce-poc"
   },
   "https://github.com/basesixtythree/B63-POC-CVE-2026-105519": {
     "archive_key": "p/e0fa968b68edc198a0e9c0942be7e20c.zip",
@@ -15258,6 +15321,27 @@
     "title": "Detection-only triage for the SAP November 2026 Patch Day batch: CVE-2026-76964, CVE-2026-89126, CVE-2026-89103, CVE-2026-120017 (all CVSS 10.0, ICM2SHELL and PROXYGATE)",
     "url": "https://github.com/foxcornlab/sap-patchday-scanner"
   },
+  "https://github.com/foxcornlab/servicenow-scanner": {
+    "archive_key": "p/a19058701ccd09213d863b42dc20d47e.md",
+    "archive_sha256": "e00833c3dc28b52fc641e9c8423b076746b80168f48081a1cb456ccb2d7af595",
+    "archive_size": 6382,
+    "archive_uid": "a19058701ccd09213d863b42dc20d47e",
+    "archive_uploaded_at": "2026-12-25T13:53:14Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/a19058701ccd09213d863b42dc20d47e.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T13:52:49Z",
+    "cves": [
+      "CVE-2026-138442"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/foxcornlab/servicenow-scanner.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "foxcornlab/servicenow-scanner",
+    "size": 6382,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/foxcornlab/servicenow-scanner"
+  },
   "https://github.com/foxcornlab/teamcity-scanner": {
     "archive_key": "p/440cfcbf9c5eb2713feb376e3f89c9fc.zip",
     "archive_sha256": "a0e942f842bd930194404cee02908d4b737777179c08b8412396f5043fcae2ed",
@@ -16384,6 +16468,27 @@
     "size": 6657,
     "snapshot_kind": "readme",
     "url": "https://github.com/h3raklez/CVE-2024-3094"
+  },
+  "https://github.com/hackersden09/CVE-2026-114015-openwrt-mitmcap": {
+    "archive_key": "p/1b5fa39eb238711fe13af2629ed6b38f.md",
+    "archive_sha256": "0b569e20242286a491152b2aa142b33cda9f95b566b8a3359f662bc232405e8a",
+    "archive_size": 813,
+    "archive_uid": "1b5fa39eb238711fe13af2629ed6b38f",
+    "archive_uploaded_at": "2026-12-25T13:53:15Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/1b5fa39eb238711fe13af2629ed6b38f.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T13:52:49Z",
+    "cves": [
+      "CVE-2026-114015"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/hackersden09/CVE-2026-114015-openwrt-mitmcap.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "hackersden09/CVE-2026-114015-openwrt-mitmcap",
+    "size": 813,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/hackersden09/CVE-2026-114015-openwrt-mitmcap"
   },
   "https://github.com/hackingetico21/revisaxzutils": {
     "archive_key": "p/356c725598c67496aaabc24e4cfb4944.md",
@@ -17611,6 +17716,27 @@
     "size": 6043,
     "snapshot_kind": "readme",
     "url": "https://github.com/jaikishantulswani/CVE-2026-114015-Burp-Bridge"
+  },
+  "https://github.com/jakeloai/jlf-php2shell": {
+    "archive_key": "p/bcffe4252867d6ac78e512c98fb428a9.md",
+    "archive_sha256": "9482ebe074e5f688f8a37d4d983dfc7749d60861dd72f15f37561309660dffb8",
+    "archive_size": 45334,
+    "archive_uid": "bcffe4252867d6ac78e512c98fb428a9",
+    "archive_uploaded_at": "2026-12-25T13:53:15Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/bcffe4252867d6ac78e512c98fb428a9.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T13:52:49Z",
+    "cves": [
+      "CVE-2026-109618"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/jakeloai/jlf-php2shell.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "jakeloai/jlf-php2shell",
+    "size": 45334,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/jakeloai/jlf-php2shell"
   },
   "https://github.com/jakewarren/nemesiis-tracker": {
     "archive_key": "p/a8359af5569c934db2178e9a1cba4a4b.zip",
@@ -24746,7 +24872,7 @@
     ],
     "last_checked": "2026-12-25",
     "local": "archive/pocs/ul0gic/anacron-check.md",
-    "origin": "GitHub Search",
+    "origin": "PoC-in-GitHub",
     "remote_alive": true,
     "repo": "ul0gic/anacron-check",
     "size": 6746,
@@ -25645,7 +25771,7 @@
     "last_checked": "2026-12-25",
     "local": "archive/pocs/yq93dskimzm2/CVE-2024-3094.md",
     "origin": "PoC-in-GitHub",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "yq93dskimzm2/CVE-2024-3094",
     "size": 301,
     "snapshot_kind": "readme",
@@ -25834,7 +25960,7 @@
     "last_checked": "2026-12-25",
     "local": "archive/pocs/zaryouhashraf/CVE-2024-3094.md",
     "origin": "PoC-in-GitHub",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "zaryouhashraf/CVE-2024-3094",
     "size": 303,
     "snapshot_kind": "readme",
@@ -26568,7 +26694,7 @@
     "archive_uploaded_at": "2026-12-25T00:03:53Z",
     "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/5b77baef0f0e42019c8b43ed85f8a0b9.md",
     "captured_at": "2026-12-25",
-    "captured_time": "2026-12-25T13:42:30Z",
+    "captured_time": "2026-12-25T13:52:49Z",
     "cves": [
       "CVE-2020-1472"
     ],
