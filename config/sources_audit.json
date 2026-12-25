@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T07:04:11Z",
+  "generatedAt": "2026-12-25T07:13:05Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.5,
@@ -306,7 +306,7 @@
       "weight": 68
     },
     "fulldisclosure": {
-      "avg_score": 29.0,
+      "avg_score": 28.9,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -520,7 +520,7 @@
       "commercial_interest": false,
       "cve_items": 81,
       "discarded": 0,
-      "hot": 11,
+      "hot": 10,
       "items": 81,
       "kept": 81,
       "kept_ratio": 1.0,
@@ -667,7 +667,7 @@
       "weight": 84
     },
     "osssec": {
-      "avg_score": 45.2,
+      "avg_score": 45.1,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 54,
@@ -990,7 +990,7 @@
       "weight": 72
     },
     "tenable": {
-      "avg_score": 42.8,
+      "avg_score": 42.7,
       "breaking": 1,
       "commercial_interest": true,
       "cve_items": 4,
@@ -1066,18 +1066,18 @@
       "weight": 82
     },
     "thn": {
-      "avg_score": 43.1,
+      "avg_score": 43.5,
       "breaking": 2,
       "commercial_interest": false,
-      "cve_items": 17,
+      "cve_items": 18,
       "discarded": 1,
-      "hot": 8,
-      "items": 89,
-      "kept": 88,
+      "hot": 9,
+      "items": 90,
+      "kept": 89,
       "kept_ratio": 0.989,
       "kind": "specialist_press",
       "name": "The Hacker News",
-      "poc_items": 13,
+      "poc_items": 14,
       "primary_stories": 15,
       "role": "reporting",
       "status": "supplemental",

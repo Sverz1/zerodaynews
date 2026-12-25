@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-25T07:01:23.447255Z
-- Notizie: 1803 · selezionate: 1683 · scartate: 120
-- Notizie con PoC: 145 · link PoC archiviati: 4697
-- PoC locali: 1163
+- Snapshot: 2026-12-25T07:10:55.829030Z
+- Notizie: 1804 · selezionate: 1684 · scartate: 120
+- Notizie con PoC: 146 · link PoC archiviati: 4709
+- PoC locali: 1175
 
 ## Giorni
 
-- [2026-12-25](2026-12-25.md) — 7 notizie
+- [2026-12-25](2026-12-25.md) — 8 notizie
 - [2026-12-24](2026-12-24.md) — 76 notizie
 - [2026-12-23](2026-12-23.md) — 107 notizie
 - [2026-12-22](2026-12-22.md) — 171 notizie
@@ -71,19 +71,19 @@
 - **analisi** — 2 notizie
 - **breach** — 347 notizie
 - **cloud** — 181 notizie
-- **crypto** — 105 notizie
+- **crypto** — 106 notizie
 - **difesa** — 339 notizie
 - **identita** — 133 notizie
 - **malware** — 620 notizie
-- **mobile** — 80 notizie
+- **mobile** — 81 notizie
 - **network** — 174 notizie
 - **ot** — 45 notizie
 - **policy** — 141 notizie
-- **redteam** — 560 notizie
-- **ricerca** — 236 notizie
+- **redteam** — 561 notizie
+- **ricerca** — 237 notizie
 - **supply** — 53 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 782 notizie
+- **vulnerabilita** — 783 notizie
 - **webapp** — 254 notizie
 
 ## Fonti
@@ -140,7 +140,7 @@
 - **thecyberexpress** — 17 notizie
 - **thedfirreport** — 1 notizie
 - **theregister** — 51 notizie
-- **thn** — 89 notizie
+- **thn** — 90 notizie
 - **trailofbits** — 9 notizie
 - **unit42** — 18 notizie
 - **watchtowr** — 1 notizie
@@ -204,6 +204,7 @@
 - **CVE-2026-113805** — 1 notizie
 - **CVE-2026-113806** — 1 notizie
 - **CVE-2026-113807** — 1 notizie
+- **CVE-2026-114015** — 1 notizie
 - **CVE-2026-114938** — 3 notizie
 - **CVE-2026-115560** — 3 notizie
 - **CVE-2026-116606** — 1 notizie
@@ -425,6 +426,7 @@
 | Data | Stato | Categoria | Fonte | Titolo |
 | --- | --- | --- | --- | --- |
 | [2026-12-25](2026-12-25.md) | Selezionata | vulnerabilita | osssec | wolfSSL <= 5.9.4: client certificate authentication bypasses and out-of-bounds writes fixed without CVE; wolfCrypt FIPS 140-3 conformance |
+| [2026-12-25](2026-12-25.md) | Selezionata | mobile | thn | iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap |
 | [2026-12-25](2026-12-25.md) | Selezionata | vulnerabilita | osssec | [No CVE] VotingWorks VxSuite: missing authorization, sync event forgery and unsigned configuration in VxPollbook; script execution in VxDesign |
 | [2026-12-25](2026-12-25.md) | Selezionata | breach | securityaffairs | Singapore Healthcare Breach: Attackers Accessed Data of 1.1 Million People |
 | [2026-12-25](2026-12-25.md) | Selezionata | malware | osssec | Re: backdoor in upstream anacron since Dec 2025 |
