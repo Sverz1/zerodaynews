@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-25T10:04:36Z
+Generated: 2026-12-25T10:12:51Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -11,7 +11,7 @@ Generated: 2026-12-25T10:04:36Z
 | CISA KEV (kev) | authority | core | 81 | 81 | 0 | 0 | 9 | 53 | 72.8 | 9 |
 | oss-sec (osssec) | community | supplemental | 77 | 74 | 3 | 0 | 0 | 2 | 44.9 | 3 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 68 | 64 | 4 | 0 | 1 | 1 | 32.1 | 4 |
-| Help Net Security (helpnet) | specialist_press | supplemental | 57 | 51 | 6 | 0 | 2 | 2 | 29.6 | 6 |
+| Help Net Security (helpnet) | specialist_press | supplemental | 57 | 51 | 6 | 0 | 2 | 2 | 29.5 | 6 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 56 | 50 | 6 | 0 | 0 | 1 | 28.0 | 6 |
 | The Register (theregister) | independent_press | supplemental | 51 | 46 | 5 | 0 | 2 | 3 | 33.2 | 9 |
 | Wiz (wiz) | commercial_research | supplemental | 53 | 46 | 7 | 0 | 2 | 6 | 32.9 | 5 |
@@ -40,7 +40,7 @@ Generated: 2026-12-25T10:04:36Z
 | BleepingComputer Mobile (bleeping_mobile) | specialist_press | supplemental | 14 | 13 | 1 | 0 | 0 | 0 | 31.9 | 9 |
 | Citizen Lab (citizenlab) | research | supplemental | 12 | 12 | 0 | 0 | 0 | 0 | 29.7 | 0 |
 | Cloudflare Blog (cloudflareblog) | official_vendor | core | 15 | 12 | 3 | 0 | 0 | 0 | 28.1 | 1 |
-| Sonatype (sonatype) | commercial_research | supplemental | 12 | 12 | 0 | 0 | 1 | 2 | 38.3 | 1 |
+| Sonatype (sonatype) | commercial_research | supplemental | 12 | 12 | 0 | 0 | 1 | 2 | 38.2 | 1 |
 | Tenable (tenable) | commercial_research | supplemental | 14 | 12 | 2 | 2 | 5 | 5 | 46.0 | 3 |
 | CrowdStrike (crowdstrike) | commercial_research | supplemental | 11 | 11 | 0 | 0 | 2 | 2 | 39.1 | 0 |
 | KrebsOnSecurity (krebsonsecurity) | specialist_press | supplemental | 11 | 11 | 0 | 0 | 0 | 0 | 31.1 | 1 |
