@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-25T02:44:11Z
+Generated: 2026-12-25T02:55:03Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -15,7 +15,7 @@ Generated: 2026-12-25T02:44:11Z
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 56 | 50 | 6 | 0 | 0 | 1 | 27.6 | 6 |
 | The Register (theregister) | independent_press | supplemental | 51 | 46 | 5 | 0 | 2 | 3 | 33.3 | 9 |
 | Wiz (wiz) | commercial_research | supplemental | 53 | 46 | 7 | 0 | 2 | 6 | 32.9 | 5 |
-| Security Affairs (securityaffairs) | independent_press | supplemental | 37 | 35 | 2 | 3 | 8 | 9 | 45.4 | 10 |
+| Security Affairs (securityaffairs) | independent_press | supplemental | 37 | 35 | 2 | 3 | 8 | 9 | 45.3 | 10 |
 | CISA (cisa) | authority | core | 31 | 31 | 0 | 2 | 6 | 9 | 65.0 | 4 |
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 33 | 29 | 4 | 0 | 0 | 0 | 30.4 | 2 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 27 | 27 | 0 | 0 | 0 | 0 | 29.2 | 2 |
@@ -23,12 +23,12 @@ Generated: 2026-12-25T02:44:11Z
 | Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 30 | 26 | 4 | 0 | 0 | 0 | 27.0 | 6 |
 | The Record (record) | independent_press | supplemental | 26 | 26 | 0 | 0 | 0 | 1 | 34.8 | 5 |
 | Wired Security (wired) | independent_press | supplemental | 26 | 25 | 1 | 0 | 0 | 0 | 27.8 | 0 |
-| Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 24 | 24 | 0 | 0 | 0 | 0 | 28.7 | 2 |
+| Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 24 | 24 | 0 | 0 | 0 | 0 | 28.6 | 2 |
 | CyberScoop (cyberscoop) | independent_press | supplemental | 22 | 22 | 0 | 0 | 0 | 0 | 32.9 | 2 |
 | Hackread (hackread) | independent_press | supplemental | 27 | 22 | 5 | 1 | 1 | 1 | 28.1 | 3 |
 | Hacker News (hackernews) | aggregator | discovery | 40 | 18 | 22 | 0 | 0 | 0 | 11.9 | 2 |
 | Rapid7 (rapid7) | commercial_research | supplemental | 21 | 18 | 3 | 0 | 4 | 7 | 46.5 | 2 |
-| Snyk (snyk) | commercial_research | supplemental | 22 | 17 | 5 | 0 | 0 | 1 | 25.7 | 1 |
+| Snyk (snyk) | commercial_research | supplemental | 22 | 17 | 5 | 0 | 0 | 1 | 25.6 | 1 |
 | The Cyber Express (thecyberexpress) | independent_press | supplemental | 17 | 17 | 0 | 0 | 2 | 3 | 42.0 | 5 |
 | Unit 42 (unit42) | commercial_research | supplemental | 18 | 17 | 1 | 0 | 1 | 2 | 35.1 | 2 |
 | Check Point Research (checkpoint) | commercial_research | supplemental | 16 | 16 | 0 | 0 | 0 | 1 | 31.6 | 1 |
@@ -48,8 +48,8 @@ Generated: 2026-12-25T02:44:11Z
 | JFrog (jfrog) | commercial_research | supplemental | 10 | 10 | 0 | 0 | 0 | 0 | 29.4 | 0 |
 | Tenable (tenable) | commercial_research | supplemental | 12 | 10 | 2 | 0 | 3 | 3 | 38.8 | 2 |
 | Hack The Box (hackthebox) | commercial_research | supplemental | 10 | 9 | 1 | 0 | 1 | 1 | 31.2 | 1 |
-| SANS ISC (sansisc) | research | supplemental | 9 | 9 | 0 | 0 | 0 | 0 | 24.4 | 0 |
-| Trail of Bits (trailofbits) | research | supplemental | 9 | 9 | 0 | 0 | 0 | 2 | 41.7 | 2 |
+| SANS ISC (sansisc) | research | supplemental | 9 | 9 | 0 | 0 | 0 | 0 | 24.3 | 0 |
+| Trail of Bits (trailofbits) | research | supplemental | 9 | 9 | 0 | 0 | 0 | 2 | 41.6 | 2 |
 | Help Net Security Mobile (helpnet_mobile) | specialist_press | supplemental | 6 | 6 | 0 | 0 | 0 | 0 | 31.5 | 0 |
 | CISA News (cisanews) | authority | core | 5 | 5 | 0 | 0 | 0 | 0 | 33.4 | 1 |
 | Intruder (intruder) | commercial_research | supplemental | 5 | 5 | 0 | 0 | 0 | 0 | 37.4 | 0 |
