@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-25T19:43:44Z
+Generated: 2026-12-25T19:54:32Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -17,14 +17,14 @@ Generated: 2026-12-25T19:43:44Z
 | Wiz (wiz) | commercial_research | supplemental | 53 | 46 | 7 | 0 | 2 | 6 | 32.9 | 5 |
 | Security Affairs (securityaffairs) | independent_press | supplemental | 40 | 38 | 2 | 2 | 7 | 9 | 44.3 | 11 |
 | CISA (cisa) | authority | core | 31 | 31 | 0 | 2 | 6 | 9 | 64.9 | 4 |
-| Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 35 | 30 | 5 | 0 | 0 | 0 | 28.8 | 2 |
+| Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 36 | 31 | 5 | 0 | 0 | 0 | 29.1 | 2 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 27 | 27 | 0 | 0 | 0 | 0 | 28.3 | 2 |
 | Sysdig (sysdig) | commercial_research | supplemental | 29 | 27 | 2 | 0 | 0 | 4 | 33.1 | 4 |
 | Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 30 | 26 | 4 | 0 | 0 | 0 | 26.7 | 6 |
 | The Record (record) | independent_press | supplemental | 26 | 26 | 0 | 0 | 0 | 1 | 33.5 | 5 |
 | Wired Security (wired) | independent_press | supplemental | 26 | 25 | 1 | 0 | 0 | 0 | 27.5 | 0 |
-| Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 24 | 24 | 0 | 0 | 0 | 0 | 28.1 | 2 |
-| Hacker News (hackernews) | aggregator | discovery | 47 | 24 | 23 | 0 | 0 | 0 | 13.4 | 2 |
+| Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 24 | 24 | 0 | 0 | 0 | 0 | 28.0 | 2 |
+| Hacker News (hackernews) | aggregator | discovery | 47 | 24 | 23 | 0 | 0 | 0 | 13.3 | 2 |
 | CyberScoop (cyberscoop) | independent_press | supplemental | 22 | 22 | 0 | 0 | 0 | 0 | 31.8 | 2 |
 | Hackread (hackread) | independent_press | supplemental | 27 | 22 | 5 | 1 | 1 | 1 | 27.5 | 3 |
 | Rapid7 (rapid7) | commercial_research | supplemental | 21 | 18 | 3 | 0 | 4 | 7 | 46.4 | 2 |

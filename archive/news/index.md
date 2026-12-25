@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-25T19:40:50.616334Z
-- Notizie: 1828 · selezionate: 1706 · scartate: 122
-- Notizie con PoC: 151 · link PoC archiviati: 4920
-- PoC locali: 1265
+- Snapshot: 2026-12-25T19:52:29.772491Z
+- Notizie: 1829 · selezionate: 1707 · scartate: 122
+- Notizie con PoC: 151 · link PoC archiviati: 4925
+- PoC locali: 1270
 
 ## Giorni
 
-- [2026-12-25](2026-12-25.md) — 31 notizie
+- [2026-12-25](2026-12-25.md) — 32 notizie
 - [2026-12-24](2026-12-24.md) — 76 notizie
 - [2026-12-23](2026-12-23.md) — 107 notizie
 - [2026-12-22](2026-12-22.md) — 171 notizie
@@ -72,7 +72,7 @@
 - **breach** — 354 notizie
 - **cloud** — 183 notizie
 - **crypto** — 110 notizie
-- **difesa** — 339 notizie
+- **difesa** — 340 notizie
 - **identita** — 135 notizie
 - **malware** — 631 notizie
 - **mobile** — 82 notizie
@@ -100,7 +100,7 @@
 - **cloudflareblog** — 15 notizie
 - **crowdstrike** — 11 notizie
 - **cyberscoop** — 22 notizie
-- **cybersecurity360** — 35 notizie
+- **cybersecurity360** — 36 notizie
 - **darkreading** — 68 notizie
 - **exploitdb** — 2 notizie
 - **fulldisclosure** — 27 notizie
@@ -451,6 +451,7 @@
 | [2026-12-25](2026-12-25.md) | Selezionata | malware | securityaffairs | From the Russian Business Network to Modern Cybercrime Empires |
 | [2026-12-25](2026-12-25.md) | Selezionata | vulnerabilita | tenable | Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities |
 | [2026-12-25](2026-12-25.md) | Selezionata | malware | hackernews | Found a backdoor on my NixOS laptop |
+| [2026-12-25](2026-12-25.md) | Selezionata | difesa | cybersecurity360 | Dora, incidenti informatici: come segnalarli alla Banca d’Italia |
 | [2026-12-25](2026-12-25.md) | Selezionata | altro | hackernews | Coinbase Hack - $80M+ Stolen |
 | [2026-12-25](2026-12-25.md) | Selezionata | malware | tenable | CVE-2026-159651: Frequently asked questions about the anacron supply chain backdoor |
 | [2026-12-25](2026-12-25.md) | Scartata | malware | cybersecurity360 | Avast antivirus, sconti fino al 60% sul primo anno: protezione per 10 dispositivi contro malware, ransomware e phishing |
