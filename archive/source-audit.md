@@ -1,12 +1,12 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-25T21:23:28Z
+Generated: 2026-12-25T21:38:44Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 243 | 241 | 2 | 0 | 1 | 2 | 32.5 | 12 |
 | BleepingComputer (bleeping_gnews) | aggregator | discovery | 168 | 154 | 14 | 0 | 0 | 0 | 28.7 | 25 |
-| SecurityWeek (securityweek_gnews) | aggregator | discovery | 144 | 135 | 9 | 0 | 0 | 0 | 28.2 | 18 |
+| SecurityWeek (securityweek_gnews) | aggregator | discovery | 144 | 135 | 9 | 0 | 0 | 0 | 28.1 | 18 |
 | The Hacker News (thn) | specialist_press | supplemental | 95 | 94 | 1 | 2 | 9 | 15 | 42.9 | 22 |
 | CISA KEV (kev) | authority | core | 81 | 81 | 0 | 0 | 8 | 54 | 72.8 | 8 |
 | oss-sec (osssec) | community | supplemental | 77 | 75 | 2 | 0 | 0 | 3 | 44.5 | 5 |
@@ -50,7 +50,7 @@ Generated: 2026-12-25T21:23:28Z
 | SANS ISC (sansisc) | research | supplemental | 10 | 10 | 0 | 0 | 0 | 0 | 24.9 | 0 |
 | Hack The Box (hackthebox) | commercial_research | supplemental | 10 | 9 | 1 | 0 | 1 | 1 | 31.2 | 1 |
 | Trail of Bits (trailofbits) | research | supplemental | 9 | 9 | 0 | 0 | 0 | 2 | 41.0 | 2 |
-| Help Net Security Mobile (helpnet_mobile) | specialist_press | supplemental | 6 | 6 | 0 | 0 | 0 | 0 | 31.2 | 0 |
+| Help Net Security Mobile (helpnet_mobile) | specialist_press | supplemental | 6 | 6 | 0 | 0 | 0 | 0 | 31.1 | 0 |
 | CISA News (cisanews) | authority | core | 5 | 5 | 0 | 0 | 0 | 0 | 33.4 | 1 |
 | Intruder (intruder) | commercial_research | supplemental | 5 | 5 | 0 | 0 | 0 | 0 | 37.0 | 0 |
 | Metasploit (metasploit) | commercial_research | supplemental | 8 | 5 | 3 | 0 | 0 | 0 | 15.6 | 0 |

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T21:23:28Z",
+  "generatedAt": "2026-12-25T21:38:44Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.0,
@@ -439,7 +439,7 @@
       "weight": 78
     },
     "helpnet_mobile": {
-      "avg_score": 31.2,
+      "avg_score": 31.1,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -876,7 +876,7 @@
       "weight": 82
     },
     "securityweek_gnews": {
-      "avg_score": 28.2,
+      "avg_score": 28.1,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
