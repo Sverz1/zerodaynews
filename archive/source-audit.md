@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-25T12:13:06Z
+Generated: 2026-12-25T12:22:54Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -10,7 +10,7 @@ Generated: 2026-12-25T12:13:06Z
 | The Hacker News (thn) | specialist_press | supplemental | 92 | 91 | 1 | 2 | 8 | 14 | 43.3 | 22 |
 | CISA KEV (kev) | authority | core | 81 | 81 | 0 | 0 | 10 | 53 | 72.8 | 9 |
 | oss-sec (osssec) | community | supplemental | 77 | 74 | 3 | 0 | 0 | 2 | 44.7 | 3 |
-| Dark Reading (darkreading) | specialist_press | supplemental | 68 | 64 | 4 | 0 | 1 | 1 | 32.1 | 4 |
+| Dark Reading (darkreading) | specialist_press | supplemental | 68 | 64 | 4 | 0 | 1 | 1 | 32.0 | 4 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 57 | 51 | 6 | 0 | 2 | 2 | 29.5 | 6 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 56 | 50 | 6 | 0 | 0 | 1 | 28.0 | 6 |
 | The Register (theregister) | independent_press | supplemental | 51 | 46 | 5 | 0 | 2 | 3 | 33.1 | 9 |
