@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-25T17:22:55Z
+Generated: 2026-12-25T17:34:10Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -18,7 +18,7 @@ Generated: 2026-12-25T17:22:55Z
 | Security Affairs (securityaffairs) | independent_press | supplemental | 38 | 36 | 2 | 2 | 7 | 9 | 44.6 | 11 |
 | CISA (cisa) | authority | core | 31 | 31 | 0 | 2 | 6 | 9 | 64.9 | 4 |
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 34 | 29 | 5 | 0 | 0 | 0 | 28.6 | 2 |
-| Full Disclosure (fulldisclosure) | community | supplemental | 27 | 27 | 0 | 0 | 0 | 0 | 28.5 | 2 |
+| Full Disclosure (fulldisclosure) | community | supplemental | 27 | 27 | 0 | 0 | 0 | 0 | 28.4 | 2 |
 | Sysdig (sysdig) | commercial_research | supplemental | 29 | 27 | 2 | 0 | 0 | 4 | 33.1 | 4 |
 | Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 30 | 26 | 4 | 0 | 0 | 0 | 26.7 | 6 |
 | The Record (record) | independent_press | supplemental | 26 | 26 | 0 | 0 | 0 | 1 | 33.7 | 5 |
