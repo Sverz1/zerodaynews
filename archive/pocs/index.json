@@ -58,7 +58,7 @@
     "last_checked": "2026-12-25",
     "local": "archive/pocs/0x0Luk/0xMiddleware.md",
     "origin": "PoC-in-GitHub",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "0x0Luk/0xMiddleware",
     "size": 287,
     "snapshot_kind": "readme",
@@ -21346,7 +21346,7 @@
     "last_checked": "2026-12-25",
     "local": "archive/pocs/piecar21/CVE-2026-111497.md",
     "origin": "PoC-in-GitHub",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "piecar21/CVE-2026-111497",
     "size": 297,
     "snapshot_kind": "readme",
@@ -26799,7 +26799,7 @@
     "archive_uploaded_at": "2026-12-25T00:03:53Z",
     "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/5b77baef0f0e42019c8b43ed85f8a0b9.md",
     "captured_at": "2026-12-25",
-    "captured_time": "2026-12-25T23:43:08Z",
+    "captured_time": "2026-12-25T23:51:23Z",
     "cves": [
       "CVE-2020-1472"
     ],
