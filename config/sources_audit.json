@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T10:42:52Z",
+  "generatedAt": "2026-12-25T10:52:48Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.3,
@@ -230,7 +230,7 @@
       "weight": 72
     },
     "cyberscoop": {
-      "avg_score": 32.4,
+      "avg_score": 32.3,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -990,7 +990,7 @@
       "weight": 72
     },
     "tenable": {
-      "avg_score": 46.0,
+      "avg_score": 45.9,
       "breaking": 2,
       "commercial_interest": true,
       "cve_items": 5,
@@ -1047,7 +1047,7 @@
       "weight": 78
     },
     "theregister": {
-      "avg_score": 33.2,
+      "avg_score": 33.1,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 3,
@@ -1072,8 +1072,8 @@
       "cve_items": 18,
       "discarded": 1,
       "hot": 9,
-      "items": 90,
-      "kept": 89,
+      "items": 92,
+      "kept": 91,
       "kept_ratio": 0.989,
       "kind": "specialist_press",
       "name": "The Hacker News",
@@ -1161,7 +1161,7 @@
       "weight": 78
     },
     "wired": {
-      "avg_score": 27.7,
+      "avg_score": 27.6,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,

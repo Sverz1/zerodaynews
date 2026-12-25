@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-25T10:41:03.989466Z
-- Notizie: 1809 · selezionate: 1688 · scartate: 121
+- Snapshot: 2026-12-25T10:50:49.334052Z
+- Notizie: 1811 · selezionate: 1690 · scartate: 121
 - Notizie con PoC: 147 · link PoC archiviati: 4793
 - PoC locali: 1259
 
 ## Giorni
 
-- [2026-12-25](2026-12-25.md) — 12 notizie
+- [2026-12-25](2026-12-25.md) — 14 notizie
 - [2026-12-24](2026-12-24.md) — 77 notizie
 - [2026-12-23](2026-12-23.md) — 107 notizie
 - [2026-12-22](2026-12-22.md) — 171 notizie
@@ -71,20 +71,20 @@
 - **analisi** — 2 notizie
 - **breach** — 349 notizie
 - **cloud** — 182 notizie
-- **crypto** — 106 notizie
+- **crypto** — 108 notizie
 - **difesa** — 339 notizie
-- **identita** — 133 notizie
-- **malware** — 622 notizie
+- **identita** — 135 notizie
+- **malware** — 623 notizie
 - **mobile** — 81 notizie
-- **network** — 175 notizie
+- **network** — 176 notizie
 - **ot** — 45 notizie
 - **policy** — 142 notizie
 - **redteam** — 562 notizie
-- **ricerca** — 238 notizie
+- **ricerca** — 239 notizie
 - **supply** — 53 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 784 notizie
-- **webapp** — 254 notizie
+- **vulnerabilita** — 785 notizie
+- **webapp** — 256 notizie
 
 ## Fonti
 
@@ -140,7 +140,7 @@
 - **thecyberexpress** — 17 notizie
 - **thedfirreport** — 1 notizie
 - **theregister** — 51 notizie
-- **thn** — 90 notizie
+- **thn** — 92 notizie
 - **trailofbits** — 9 notizie
 - **unit42** — 18 notizie
 - **watchtowr** — 1 notizie
@@ -433,8 +433,10 @@
 | [2026-12-25](2026-12-25.md) | Selezionata | altro | hackernews | Zerotier Data Security Incident |
 | [2026-12-25](2026-12-25.md) | Selezionata | ricerca | sansisc | Wireshark's Distribution Feature, (Fri, Dec 25th) |
 | [2026-12-25](2026-12-25.md) | Selezionata | breach | securityaffairs | Singapore Healthcare Breach: Attackers Accessed Data of 1.1 Million People |
+| [2026-12-25](2026-12-25.md) | Selezionata | vulnerabilita | thn | Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track |
 | [2026-12-25](2026-12-25.md) | Selezionata | malware | osssec | Re: backdoor in upstream anacron since Dec 2025 |
 | [2026-12-25](2026-12-25.md) | Selezionata | breach | thn | Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL |
+| [2026-12-25](2026-12-25.md) | Selezionata | identita | thn | Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords |
 | [2026-12-25](2026-12-25.md) | Selezionata | malware | thn | Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian |
 | [2026-12-25](2026-12-25.md) | Selezionata | vulnerabilita | tenable | Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities |
 | [2026-12-25](2026-12-25.md) | Selezionata | malware | tenable | CVE-2026-159651: Frequently asked questions about the anacron supply chain backdoor |
