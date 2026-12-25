@@ -1,8 +1,8 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-25T13:21:00.306611Z
-- Notizie: 1814 · selezionate: 1694 · scartate: 120
-- Notizie con PoC: 147 · link PoC archiviati: 4793
+- Snapshot: 2026-12-25T13:31:08.995721Z
+- Notizie: 1815 · selezionate: 1695 · scartate: 120
+- Notizie con PoC: 148 · link PoC archiviati: 4908
 - PoC locali: 1259
 
 ## Giorni
@@ -16,7 +16,7 @@
 - [2026-12-19](2026-12-19.md) — 25 notizie
 - [2026-12-18](2026-12-18.md) — 124 notizie
 - [2026-12-17](2026-12-17.md) — 133 notizie
-- [2026-12-16](2026-12-16.md) — 120 notizie
+- [2026-12-16](2026-12-16.md) — 121 notizie
 - [2026-12-15](2026-12-15.md) — 81 notizie
 - [2026-12-14](2026-12-14.md) — 60 notizie
 - [2026-12-13](2026-12-13.md) — 1 notizie
@@ -76,15 +76,15 @@
 - **identita** — 135 notizie
 - **malware** — 624 notizie
 - **mobile** — 81 notizie
-- **network** — 177 notizie
+- **network** — 178 notizie
 - **ot** — 45 notizie
 - **policy** — 142 notizie
-- **redteam** — 562 notizie
-- **ricerca** — 240 notizie
+- **redteam** — 563 notizie
+- **ricerca** — 241 notizie
 - **supply** — 53 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 786 notizie
-- **webapp** — 256 notizie
+- **vulnerabilita** — 787 notizie
+- **webapp** — 257 notizie
 
 ## Fonti
 
@@ -93,7 +93,7 @@
 - **bleeping_gnews** — 166 notizie
 - **bleeping_mobile** — 14 notizie
 - **certagid** — 14 notizie
-- **checkpoint** — 16 notizie
+- **checkpoint** — 17 notizie
 - **cisa** — 31 notizie
 - **cisanews** — 5 notizie
 - **citizenlab** — 12 notizie
@@ -293,7 +293,7 @@
 - **CVE-2026-141361** — 1 notizie
 - **CVE-2026-142119** — 1 notizie
 - **CVE-2026-142383** — 3 notizie
-- **CVE-2026-142748** — 19 notizie
+- **CVE-2026-142748** — 20 notizie
 - **CVE-2026-143945** — 2 notizie
 - **CVE-2026-144285** — 1 notizie
 - **CVE-2026-144435** — 1 notizie
@@ -1258,6 +1258,7 @@
 | [2026-12-16](2026-12-16.md) | Selezionata | vulnerabilita | qualys | Oracle Critical Security Patch Update, December 2026 Review |
 | [2026-12-16](2026-12-16.md) | Selezionata | vulnerabilita | theregister | OpenAI floats a technique that makes exploits become more effective as they run |
 | [2026-12-16](2026-12-16.md) | Selezionata | difesa | helpnet | One in ten chats with Google’s AI is about work, and your security team may not know |
+| [2026-12-16](2026-12-16.md) | Selezionata | vulnerabilita | checkpoint | One Exploit, Many Actors: Inside the First 34 Hours of CVE-2026-142748 Attacks on IIS |
 | [2026-12-16](2026-12-16.md) | Selezionata | vulnerabilita | infosecuritymag | Nine in 10 Companies Report a Printer Compromise |
 | [2026-12-16](2026-12-16.md) | Selezionata | difesa | thn | New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data |
 | [2026-12-16](2026-12-16.md) | Selezionata | malware | thn | New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection |

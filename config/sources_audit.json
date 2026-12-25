@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-25T13:22:51Z",
+  "generatedAt": "2026-12-25T13:33:38Z",
   "sources": {
     "agendadigitale": {
-      "avg_score": 28.3,
+      "avg_score": 28.2,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -116,18 +116,18 @@
       "weight": 100
     },
     "checkpoint": {
-      "avg_score": 31.5,
+      "avg_score": 33.1,
       "breaking": 0,
       "commercial_interest": true,
-      "cve_items": 1,
+      "cve_items": 2,
       "discarded": 0,
-      "hot": 0,
-      "items": 16,
-      "kept": 16,
+      "hot": 1,
+      "items": 17,
+      "kept": 17,
       "kept_ratio": 1.0,
       "kind": "commercial_research",
       "name": "Check Point Research",
-      "poc_items": 1,
+      "poc_items": 2,
       "primary_stories": 0,
       "role": "research",
       "status": "supplemental",
@@ -249,7 +249,7 @@
       "weight": 82
     },
     "cybersecurity360": {
-      "avg_score": 28.9,
+      "avg_score": 28.8,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -520,7 +520,7 @@
       "commercial_interest": false,
       "cve_items": 81,
       "discarded": 0,
-      "hot": 10,
+      "hot": 9,
       "items": 81,
       "kept": 81,
       "kept_ratio": 1.0,
@@ -781,7 +781,7 @@
       "weight": 72
     },
     "record": {
-      "avg_score": 34.0,
+      "avg_score": 33.9,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
