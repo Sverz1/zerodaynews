@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T04:54:04Z",
+  "generatedAt": "2026-12-25T05:03:44Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.5,
@@ -78,7 +78,7 @@
       "weight": 48
     },
     "bleeping_mobile": {
-      "avg_score": 31.5,
+      "avg_score": 31.4,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -173,7 +173,7 @@
       "weight": 100
     },
     "citizenlab": {
-      "avg_score": 29.8,
+      "avg_score": 29.7,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -230,7 +230,7 @@
       "weight": 72
     },
     "cyberscoop": {
-      "avg_score": 32.8,
+      "avg_score": 32.7,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -306,7 +306,7 @@
       "weight": 68
     },
     "fulldisclosure": {
-      "avg_score": 29.1,
+      "avg_score": 29.0,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -325,7 +325,7 @@
       "weight": 62
     },
     "githubsecurity": {
-      "avg_score": 30.0,
+      "avg_score": 29.9,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -363,7 +363,7 @@
       "weight": 90
     },
     "hackernews": {
-      "avg_score": 11.9,
+      "avg_score": 11.8,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
