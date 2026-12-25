@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T08:13:29Z",
+  "generatedAt": "2026-12-25T08:23:43Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.4,
@@ -382,7 +382,7 @@
       "weight": 48
     },
     "hackread": {
-      "avg_score": 27.9,
+      "avg_score": 27.8,
       "breaking": 1,
       "commercial_interest": false,
       "cve_items": 1,
@@ -667,7 +667,7 @@
       "weight": 84
     },
     "osssec": {
-      "avg_score": 45.1,
+      "avg_score": 45.0,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 54,
@@ -1085,7 +1085,7 @@
       "weight": 78
     },
     "trailofbits": {
-      "avg_score": 41.5,
+      "avg_score": 41.4,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 2,
