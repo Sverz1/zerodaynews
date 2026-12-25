@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-25T03:24:11Z
+Generated: 2026-12-25T03:36:07Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -11,7 +11,7 @@ Generated: 2026-12-25T03:24:11Z
 | CISA KEV (kev) | authority | core | 81 | 81 | 0 | 0 | 11 | 53 | 72.9 | 8 |
 | oss-sec (osssec) | community | supplemental | 75 | 74 | 1 | 0 | 0 | 2 | 46.2 | 3 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 68 | 64 | 4 | 0 | 1 | 1 | 32.3 | 4 |
-| Help Net Security (helpnet) | specialist_press | supplemental | 57 | 51 | 6 | 0 | 2 | 2 | 29.9 | 6 |
+| Help Net Security (helpnet) | specialist_press | supplemental | 57 | 51 | 6 | 0 | 2 | 2 | 29.8 | 6 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 56 | 50 | 6 | 0 | 0 | 1 | 27.6 | 6 |
 | The Register (theregister) | independent_press | supplemental | 51 | 46 | 5 | 0 | 2 | 3 | 33.3 | 9 |
 | Wiz (wiz) | commercial_research | supplemental | 53 | 46 | 7 | 0 | 2 | 6 | 32.9 | 5 |
@@ -29,12 +29,12 @@ Generated: 2026-12-25T03:24:11Z
 | Hacker News (hackernews) | aggregator | discovery | 40 | 18 | 22 | 0 | 0 | 0 | 11.9 | 2 |
 | Rapid7 (rapid7) | commercial_research | supplemental | 21 | 18 | 3 | 0 | 4 | 7 | 46.5 | 2 |
 | Snyk (snyk) | commercial_research | supplemental | 22 | 17 | 5 | 0 | 0 | 1 | 25.6 | 1 |
-| The Cyber Express (thecyberexpress) | independent_press | supplemental | 17 | 17 | 0 | 0 | 2 | 3 | 42.0 | 5 |
+| The Cyber Express (thecyberexpress) | independent_press | supplemental | 17 | 17 | 0 | 0 | 2 | 3 | 41.9 | 5 |
 | Unit 42 (unit42) | commercial_research | supplemental | 18 | 17 | 1 | 0 | 1 | 2 | 35.1 | 2 |
 | Check Point Research (checkpoint) | commercial_research | supplemental | 16 | 16 | 0 | 0 | 0 | 1 | 31.6 | 1 |
 | Microsoft Security (microsoft_security) | official_vendor | core | 17 | 16 | 1 | 1 | 2 | 2 | 37.9 | 1 |
 | Cisco Talos (talos) | commercial_research | supplemental | 15 | 15 | 0 | 0 | 1 | 2 | 36.5 | 0 |
-| CERT-AGID (certagid) | authority | core | 14 | 14 | 0 | 0 | 0 | 0 | 35.7 | 0 |
+| CERT-AGID (certagid) | authority | core | 14 | 14 | 0 | 0 | 0 | 0 | 35.6 | 0 |
 | OffSec (offsec) | research | supplemental | 16 | 14 | 2 | 0 | 0 | 1 | 29.8 | 1 |
 | Securelist (securelist) | commercial_research | supplemental | 14 | 14 | 0 | 0 | 1 | 1 | 35.6 | 0 |
 | BleepingComputer Mobile (bleeping_mobile) | specialist_press | supplemental | 13 | 12 | 1 | 0 | 0 | 0 | 31.5 | 8 |
@@ -52,7 +52,7 @@ Generated: 2026-12-25T03:24:11Z
 | Trail of Bits (trailofbits) | research | supplemental | 9 | 9 | 0 | 0 | 0 | 2 | 41.6 | 2 |
 | Help Net Security Mobile (helpnet_mobile) | specialist_press | supplemental | 6 | 6 | 0 | 0 | 0 | 0 | 31.5 | 0 |
 | CISA News (cisanews) | authority | core | 5 | 5 | 0 | 0 | 0 | 0 | 33.4 | 1 |
-| Intruder (intruder) | commercial_research | supplemental | 5 | 5 | 0 | 0 | 0 | 0 | 37.4 | 0 |
+| Intruder (intruder) | commercial_research | supplemental | 5 | 5 | 0 | 0 | 0 | 0 | 37.3 | 0 |
 | Metasploit (metasploit) | commercial_research | supplemental | 8 | 5 | 3 | 0 | 0 | 0 | 15.6 | 0 |
 | Metasploit Blog (metasploit_blog) | commercial_research | supplemental | 5 | 5 | 0 | 0 | 0 | 2 | 48.9 | 0 |
 | Google Project Zero (projectzero) | research | supplemental | 5 | 5 | 0 | 0 | 0 | 1 | 39.8 | 1 |
