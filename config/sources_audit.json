@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T17:03:53Z",
+  "generatedAt": "2026-12-25T17:12:56Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.1,
@@ -230,7 +230,7 @@
       "weight": 72
     },
     "cyberscoop": {
-      "avg_score": 32.0,
+      "avg_score": 31.9,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -249,7 +249,7 @@
       "weight": 82
     },
     "cybersecurity360": {
-      "avg_score": 28.7,
+      "avg_score": 28.6,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -420,7 +420,7 @@
       "weight": 72
     },
     "helpnet": {
-      "avg_score": 29.3,
+      "avg_score": 29.2,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 2,
@@ -477,7 +477,7 @@
       "weight": 82
     },
     "intruder": {
-      "avg_score": 37.1,
+      "avg_score": 37.0,
       "breaking": 0,
       "commercial_interest": true,
       "cve_items": 1,
@@ -1009,7 +1009,7 @@
       "weight": 72
     },
     "thecyberexpress": {
-      "avg_score": 39.4,
+      "avg_score": 39.3,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 3,
