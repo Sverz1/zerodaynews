@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-25T00:40:55.998848Z
-- Notizie: 1795 · selezionate: 1677 · scartate: 118
+- Snapshot: 2026-12-25T00:48:32.472720Z
+- Notizie: 1796 · selezionate: 1678 · scartate: 118
 - Notizie con PoC: 144 · link PoC archiviati: 4691
 - PoC locali: 1157
 
 ## Giorni
 
-- [2026-12-24](2026-12-24.md) — 76 notizie
+- [2026-12-24](2026-12-24.md) — 77 notizie
 - [2026-12-23](2026-12-23.md) — 107 notizie
 - [2026-12-22](2026-12-22.md) — 170 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
@@ -68,7 +68,7 @@
 - **ai** — 436 notizie
 - **altro** — 56 notizie
 - **analisi** — 2 notizie
-- **breach** — 343 notizie
+- **breach** — 344 notizie
 - **cloud** — 179 notizie
 - **crypto** — 104 notizie
 - **difesa** — 340 notizie
@@ -89,7 +89,7 @@
 
 - **agendadigitale** — 24 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 165 notizie
+- **bleeping_gnews** — 166 notizie
 - **bleeping_mobile** — 12 notizie
 - **certagid** — 14 notizie
 - **checkpoint** — 16 notizie
@@ -433,6 +433,7 @@
 | [2026-12-24](2026-12-24.md) | Selezionata | policy | qualys | Strengthening UK Telecommunications Security Compliance with Qualys Policy Audit |
 | [2026-12-24](2026-12-24.md) | Selezionata | breach | record | SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington |
 | [2026-12-24](2026-12-24.md) | Selezionata | malware | certagid | Sintesi riepilogativa delle campagne malevole nella settimana del 19 - 24 Dicembre |
+| [2026-12-24](2026-12-24.md) | Selezionata | breach | bleeping_gnews | Singapore healthcare data breach impacts 1.1 million people |
 | [2026-12-24](2026-12-24.md) | Selezionata | breach | securityweek_gnews | ScyllaDB Cloud Breach Exposes Customer Data and Source Code |
 | [2026-12-24](2026-12-24.md) | Selezionata | cloud | thn | Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | Re: figlet 2.2.5: heap out-of-bounds read in addchar() via crafted FIGfont (.flf) [CVE request] |

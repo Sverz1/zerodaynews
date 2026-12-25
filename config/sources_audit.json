@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T00:48:01Z",
+  "generatedAt": "2026-12-25T00:51:16Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.8,
@@ -59,15 +59,15 @@
       "weight": 72
     },
     "bleeping_gnews": {
-      "avg_score": 29.1,
+      "avg_score": 29.2,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
       "discarded": 13,
       "hot": 0,
-      "items": 165,
-      "kept": 152,
-      "kept_ratio": 0.921,
+      "items": 166,
+      "kept": 153,
+      "kept_ratio": 0.922,
       "kind": "aggregator",
       "name": "BleepingComputer",
       "poc_items": 0,
@@ -230,7 +230,7 @@
       "weight": 72
     },
     "cyberscoop": {
-      "avg_score": 33.1,
+      "avg_score": 33.0,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
