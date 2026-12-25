@@ -1,7 +1,7 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-25T20:00:22.082932Z
-- Notizie: 1829 · selezionate: 1707 · scartate: 122
+- Snapshot: 2026-12-25T20:03:52.960422Z
+- Notizie: 1830 · selezionate: 1707 · scartate: 123
 - Notizie con PoC: 151 · link PoC archiviati: 4925
 - PoC locali: 1270
 
@@ -10,7 +10,7 @@
 - [2026-12-25](2026-12-25.md) — 32 notizie
 - [2026-12-24](2026-12-24.md) — 76 notizie
 - [2026-12-23](2026-12-23.md) — 107 notizie
-- [2026-12-22](2026-12-22.md) — 171 notizie
+- [2026-12-22](2026-12-22.md) — 172 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
 - [2026-12-20](2026-12-20.md) — 18 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
@@ -70,7 +70,7 @@
 - **altro** — 59 notizie
 - **analisi** — 2 notizie
 - **breach** — 354 notizie
-- **cloud** — 183 notizie
+- **cloud** — 184 notizie
 - **crypto** — 110 notizie
 - **difesa** — 340 notizie
 - **identita** — 135 notizie
@@ -90,7 +90,7 @@
 
 - **agendadigitale** — 24 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 167 notizie
+- **bleeping_gnews** — 168 notizie
 - **bleeping_mobile** — 14 notizie
 - **certagid** — 14 notizie
 - **checkpoint** — 17 notizie
@@ -717,6 +717,7 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | thn | Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | thn | Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | record | Guitar Center says 4.3 million had payment card info stolen during Black Friday breach |
+| [2026-12-22](2026-12-22.md) | Scartata | cloud | bleeping_gnews | Get 2TB of encrypted cloud storage for life at $54.97 |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | bleeping_gnews | German police investigate teen behind AI-built Prime Market drug platform |
 | [2026-12-22](2026-12-22.md) | Scartata | vulnerabilita | securityweek_gnews | Game Over: Continue? |
 | [2026-12-22](2026-12-22.md) | Scartata | vulnerabilita | securityweek_gnews | GPT-6.2 Cyber Archives |
