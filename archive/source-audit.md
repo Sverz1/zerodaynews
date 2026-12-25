@@ -1,21 +1,21 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-25T23:33:29Z
+Generated: 2026-12-25T23:43:17Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 243 | 241 | 2 | 0 | 1 | 2 | 32.5 | 12 |
 | BleepingComputer (bleeping_gnews) | aggregator | discovery | 168 | 154 | 14 | 0 | 0 | 0 | 28.6 | 25 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 144 | 135 | 9 | 0 | 0 | 0 | 28.1 | 18 |
-| The Hacker News (thn) | specialist_press | supplemental | 96 | 95 | 1 | 2 | 8 | 15 | 42.7 | 22 |
+| The Hacker News (thn) | specialist_press | supplemental | 96 | 95 | 1 | 2 | 8 | 15 | 42.7 | 23 |
 | CISA KEV (kev) | authority | core | 81 | 81 | 0 | 0 | 9 | 54 | 72.8 | 8 |
 | oss-sec (osssec) | community | supplemental | 77 | 75 | 2 | 0 | 0 | 3 | 44.2 | 5 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 68 | 64 | 4 | 0 | 1 | 1 | 31.8 | 4 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 57 | 51 | 6 | 0 | 2 | 2 | 29.0 | 6 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 56 | 50 | 6 | 0 | 0 | 1 | 28.0 | 6 |
-| The Register (theregister) | independent_press | supplemental | 51 | 46 | 5 | 0 | 2 | 3 | 33.0 | 9 |
+| The Register (theregister) | independent_press | supplemental | 51 | 46 | 5 | 0 | 2 | 3 | 32.9 | 9 |
 | Wiz (wiz) | commercial_research | supplemental | 53 | 46 | 7 | 0 | 2 | 6 | 32.9 | 5 |
-| Security Affairs (securityaffairs) | independent_press | supplemental | 40 | 38 | 2 | 2 | 7 | 9 | 44.1 | 11 |
+| Security Affairs (securityaffairs) | independent_press | supplemental | 41 | 39 | 2 | 2 | 7 | 9 | 44.1 | 12 |
 | CISA (cisa) | authority | core | 31 | 31 | 0 | 2 | 6 | 9 | 64.9 | 4 |
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 36 | 31 | 5 | 0 | 0 | 0 | 28.9 | 2 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 27 | 27 | 0 | 0 | 0 | 0 | 28.1 | 2 |

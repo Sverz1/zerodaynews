@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-25T23:31:28.934810Z
-- Notizie: 1832 · selezionate: 1708 · scartate: 124
+- Snapshot: 2026-12-25T23:41:15.626779Z
+- Notizie: 1833 · selezionate: 1709 · scartate: 124
 - Notizie con PoC: 151 · link PoC archiviati: 4925
 - PoC locali: 1270
 
 ## Giorni
 
-- [2026-12-25](2026-12-25.md) — 34 notizie
+- [2026-12-25](2026-12-25.md) — 35 notizie
 - [2026-12-24](2026-12-24.md) — 76 notizie
 - [2026-12-23](2026-12-23.md) — 107 notizie
 - [2026-12-22](2026-12-22.md) — 172 notizie
@@ -79,12 +79,12 @@
 - **network** — 180 notizie
 - **ot** — 45 notizie
 - **policy** — 143 notizie
-- **redteam** — 567 notizie
+- **redteam** — 568 notizie
 - **ricerca** — 243 notizie
 - **supply** — 53 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 791 notizie
-- **webapp** — 260 notizie
+- **vulnerabilita** — 792 notizie
+- **webapp** — 261 notizie
 
 ## Fonti
 
@@ -129,7 +129,7 @@
 - **record** — 26 notizie
 - **sansisc** — 10 notizie
 - **securelist** — 14 notizie
-- **securityaffairs** — 40 notizie
+- **securityaffairs** — 41 notizie
 - **securityweek_gnews** — 144 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 22 notizie
@@ -457,6 +457,7 @@
 | [2026-12-25](2026-12-25.md) | Selezionata | altro | hackernews | Coinbase Hack - $80M+ Stolen |
 | [2026-12-25](2026-12-25.md) | Selezionata | malware | tenable | CVE-2026-159651: Frequently asked questions about the anacron supply chain backdoor |
 | [2026-12-25](2026-12-25.md) | Scartata | malware | cybersecurity360 | Avast antivirus, sconti fino al 60% sul primo anno: protezione per 10 dispositivi contro malware, ransomware e phishing |
+| [2026-12-25](2026-12-25.md) | Selezionata | vulnerabilita | securityaffairs | Attackers Exploit Coinbase Software Flaw to Steal $85 million |
 | [2026-12-25](2026-12-25.md) | Selezionata | malware | thn | Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites |
 | [2026-12-25](2026-12-25.md) | Selezionata | malware | cybersecurity360 | Attacco ad A2A a Natale: chiariamo le conseguenze |
 | [2026-12-25](2026-12-25.md) | Selezionata | malware | hackernews | Anacron was backdoored, what now |
