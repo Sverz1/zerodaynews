@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-25T09:47:15Z
+Generated: 2026-12-25T09:53:20Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -17,7 +17,7 @@ Generated: 2026-12-25T09:47:15Z
 | Wiz (wiz) | commercial_research | supplemental | 53 | 46 | 7 | 0 | 2 | 6 | 32.9 | 5 |
 | Security Affairs (securityaffairs) | independent_press | supplemental | 37 | 35 | 2 | 2 | 7 | 9 | 45.0 | 11 |
 | CISA (cisa) | authority | core | 31 | 31 | 0 | 2 | 6 | 9 | 65.0 | 4 |
-| Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 33 | 29 | 4 | 0 | 0 | 0 | 29.9 | 2 |
+| Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 34 | 29 | 5 | 0 | 0 | 0 | 29.0 | 2 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 27 | 27 | 0 | 0 | 0 | 0 | 28.8 | 2 |
 | Sysdig (sysdig) | commercial_research | supplemental | 29 | 27 | 2 | 0 | 0 | 4 | 33.1 | 4 |
 | Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 30 | 26 | 4 | 0 | 0 | 0 | 26.8 | 6 |
@@ -34,7 +34,7 @@ Generated: 2026-12-25T09:47:15Z
 | Check Point Research (checkpoint) | commercial_research | supplemental | 16 | 16 | 0 | 0 | 0 | 1 | 31.5 | 1 |
 | Microsoft Security (microsoft_security) | official_vendor | core | 17 | 16 | 1 | 1 | 2 | 2 | 37.7 | 1 |
 | Cisco Talos (talos) | commercial_research | supplemental | 15 | 15 | 0 | 0 | 1 | 2 | 36.5 | 0 |
-| CERT-AGID (certagid) | authority | core | 14 | 14 | 0 | 0 | 0 | 0 | 35.5 | 0 |
+| CERT-AGID (certagid) | authority | core | 14 | 14 | 0 | 0 | 0 | 0 | 35.4 | 0 |
 | OffSec (offsec) | research | supplemental | 16 | 14 | 2 | 0 | 0 | 1 | 29.8 | 1 |
 | Securelist (securelist) | commercial_research | supplemental | 14 | 14 | 0 | 0 | 1 | 1 | 35.5 | 0 |
 | BleepingComputer Mobile (bleeping_mobile) | specialist_press | supplemental | 14 | 13 | 1 | 0 | 0 | 0 | 31.9 | 9 |

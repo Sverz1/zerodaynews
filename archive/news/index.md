@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-25T09:44:19.011646Z
-- Notizie: 1807 · selezionate: 1687 · scartate: 120
+- Snapshot: 2026-12-25T09:50:49.914160Z
+- Notizie: 1808 · selezionate: 1687 · scartate: 121
 - Notizie con PoC: 147 · link PoC archiviati: 4793
 - PoC locali: 1259
 
 ## Giorni
 
-- [2026-12-25](2026-12-25.md) — 10 notizie
+- [2026-12-25](2026-12-25.md) — 11 notizie
 - [2026-12-24](2026-12-24.md) — 77 notizie
 - [2026-12-23](2026-12-23.md) — 107 notizie
 - [2026-12-22](2026-12-22.md) — 171 notizie
@@ -74,11 +74,11 @@
 - **crypto** — 106 notizie
 - **difesa** — 339 notizie
 - **identita** — 133 notizie
-- **malware** — 621 notizie
+- **malware** — 622 notizie
 - **mobile** — 81 notizie
-- **network** — 174 notizie
+- **network** — 175 notizie
 - **ot** — 45 notizie
-- **policy** — 141 notizie
+- **policy** — 142 notizie
 - **redteam** — 562 notizie
 - **ricerca** — 237 notizie
 - **supply** — 53 notizie
@@ -100,7 +100,7 @@
 - **cloudflareblog** — 15 notizie
 - **crowdstrike** — 11 notizie
 - **cyberscoop** — 22 notizie
-- **cybersecurity360** — 33 notizie
+- **cybersecurity360** — 34 notizie
 - **darkreading** — 68 notizie
 - **exploitdb** — 2 notizie
 - **fulldisclosure** — 27 notizie
@@ -437,6 +437,7 @@
 | [2026-12-25](2026-12-25.md) | Selezionata | malware | thn | Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian |
 | [2026-12-25](2026-12-25.md) | Selezionata | vulnerabilita | tenable | Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities |
 | [2026-12-25](2026-12-25.md) | Selezionata | malware | tenable | CVE-2026-159651: Frequently asked questions about the anacron supply chain backdoor |
+| [2026-12-25](2026-12-25.md) | Scartata | malware | cybersecurity360 | Avast antivirus, sconti fino al 60% sul primo anno: protezione per 10 dispositivi contro malware, ransomware e phishing |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | rsyslog: TLS (OpenSSL driver): wildcard permitted peers match other certificate subject fields, letting non-permitted peers connect (GHSA-cgw2-vc9c-p4g9) |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | rsyslog: 4 security advisories published 2026-12-23 |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | librelp: librelp 2.0.0: a failed TLS handshake can crash an OpenSSL listener when DNS lookups are enabled (GHSA-cw63-pvgg-6rvr (CVE-2026-151663)) |
