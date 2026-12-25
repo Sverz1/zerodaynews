@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T19:34:10Z",
+  "generatedAt": "2026-12-25T19:43:44Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.1,
@@ -249,7 +249,7 @@
       "weight": 82
     },
     "cybersecurity360": {
-      "avg_score": 28.9,
+      "avg_score": 28.8,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -838,7 +838,7 @@
       "weight": 84
     },
     "securelist": {
-      "avg_score": 35.3,
+      "avg_score": 35.2,
       "breaking": 0,
       "commercial_interest": true,
       "cve_items": 1,
@@ -857,15 +857,15 @@
       "weight": 72
     },
     "securityaffairs": {
-      "avg_score": 44.5,
+      "avg_score": 44.3,
       "breaking": 2,
       "commercial_interest": false,
       "cve_items": 9,
       "discarded": 2,
       "hot": 7,
-      "items": 39,
-      "kept": 37,
-      "kept_ratio": 0.949,
+      "items": 40,
+      "kept": 38,
+      "kept_ratio": 0.95,
       "kind": "independent_press",
       "name": "Security Affairs",
       "poc_items": 9,

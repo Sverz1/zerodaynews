@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-25T19:31:09.133273Z
-- Notizie: 1827 · selezionate: 1705 · scartate: 122
+- Snapshot: 2026-12-25T19:40:50.616334Z
+- Notizie: 1828 · selezionate: 1706 · scartate: 122
 - Notizie con PoC: 151 · link PoC archiviati: 4920
 - PoC locali: 1265
 
 ## Giorni
 
-- [2026-12-25](2026-12-25.md) — 30 notizie
+- [2026-12-25](2026-12-25.md) — 31 notizie
 - [2026-12-24](2026-12-24.md) — 76 notizie
 - [2026-12-23](2026-12-23.md) — 107 notizie
 - [2026-12-22](2026-12-22.md) — 171 notizie
@@ -74,9 +74,9 @@
 - **crypto** — 110 notizie
 - **difesa** — 339 notizie
 - **identita** — 135 notizie
-- **malware** — 630 notizie
+- **malware** — 631 notizie
 - **mobile** — 82 notizie
-- **network** — 179 notizie
+- **network** — 180 notizie
 - **ot** — 45 notizie
 - **policy** — 142 notizie
 - **redteam** — 567 notizie
@@ -129,7 +129,7 @@
 - **record** — 26 notizie
 - **sansisc** — 10 notizie
 - **securelist** — 14 notizie
-- **securityaffairs** — 39 notizie
+- **securityaffairs** — 40 notizie
 - **securityweek_gnews** — 144 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 22 notizie
@@ -448,6 +448,7 @@
 | [2026-12-25](2026-12-25.md) | Selezionata | malware | thn | Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds |
 | [2026-12-25](2026-12-25.md) | Selezionata | malware | bleeping_gnews | Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux |
 | [2026-12-25](2026-12-25.md) | Selezionata | malware | thn | Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian |
+| [2026-12-25](2026-12-25.md) | Selezionata | malware | securityaffairs | From the Russian Business Network to Modern Cybercrime Empires |
 | [2026-12-25](2026-12-25.md) | Selezionata | vulnerabilita | tenable | Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities |
 | [2026-12-25](2026-12-25.md) | Selezionata | malware | hackernews | Found a backdoor on my NixOS laptop |
 | [2026-12-25](2026-12-25.md) | Selezionata | altro | hackernews | Coinbase Hack - $80M+ Stolen |
