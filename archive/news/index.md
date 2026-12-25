@@ -1,6 +1,6 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-25T08:20:58.415772Z
+- Snapshot: 2026-12-25T08:31:13.424965Z
 - Notizie: 1804 · selezionate: 1684 · scartate: 120
 - Notizie con PoC: 146 · link PoC archiviati: 4709
 - PoC locali: 1175
@@ -670,8 +670,8 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | cybersecurity360 | La FRIA: che cos’è, chi la deve fare e che cosa aggiunge alla DPIA |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | securityaffairs | Konami Warns of Data Breach Affecting Up to 2.24 Million Customers |
 | [2026-12-22](2026-12-22.md) | Selezionata | cloud | cyberscoop | Ivanti takes ITSM cloud offline after automated attack using AI tools |
-| [2026-12-22](2026-12-22.md) | Selezionata | cloud | bleeping_gnews | Ivanti shuts down ITSM cloud services after AI-driven cyberattack |
 | [2026-12-22](2026-12-22.md) | Selezionata | cloud | bleeping_mobile | Ivanti shuts down ITSM cloud services after AI-driven cyberattack |
+| [2026-12-22](2026-12-22.md) | Selezionata | cloud | bleeping_gnews | Ivanti shuts down ITSM cloud services after AI-driven cyberattack |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | theregister | Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack |
 | [2026-12-22](2026-12-22.md) | Selezionata | cloud | securityweek_gnews | Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack |
 | [2026-12-22](2026-12-22.md) | Scartata | malware | cloudflareblog | Introducing Autonomous WAF: The attack is in the pattern |
@@ -756,8 +756,8 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | helpnet | Approving AI requests all day? The fix is fewer approvals, not more attention |
 | [2026-12-22](2026-12-22.md) | Selezionata | mobile | theregister | Apple wraps up another iPhone zero-day just in time for Christmas |
 | [2026-12-22](2026-12-22.md) | Selezionata | mobile | cyberscoop | Apple patches iPhone flaws, including one suspected in targeted attacks |
-| [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | bleeping_gnews | Apple patches MobileBackup zero-day flaw exploited in attacks |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | bleeping_mobile | Apple patches MobileBackup zero-day flaw exploited in attacks |
+| [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | bleeping_gnews | Apple patches MobileBackup zero-day flaw exploited in attacks |
 | [2026-12-22](2026-12-22.md) | Selezionata | mobile | securityweek_gnews | Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack |
 | [2026-12-22](2026-12-22.md) | Selezionata | mobile | thn | Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks |
 | [2026-12-22](2026-12-22.md) | Selezionata | mobile | securityaffairs | Apple Fixes Exploited iPhone Zero-Day and Serious TLS Security Flaw |
@@ -793,8 +793,8 @@
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | helpnet | Your browser tabs can spy on each other through the GPU |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | thn | Your Post-Quantum Migration Needs Five Deadlines |
 | [2026-12-21](2026-12-21.md) | Selezionata | ricerca | sysdig | Your AI agents are grading their own homework |
-| [2026-12-21](2026-12-21.md) | Selezionata | breach | bleeping_gnews | Yazio data breach exposes personal data of 26.5 million users |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | bleeping_mobile | Yazio data breach exposes personal data of 26.5 million users |
+| [2026-12-21](2026-12-21.md) | Selezionata | breach | bleeping_gnews | Yazio data breach exposes personal data of 26.5 million users |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | helpnet | Why fake a customer when you can hijack a real one? |
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | bleeping_gnews | Why Infostealer-Stolen Passwords Outlive the Infection |
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | hackread | What Happens to Agentic AI Security When Nobody Owns the Agent? |
@@ -1022,8 +1022,8 @@
 | [2026-12-18](2026-12-18.md) | Selezionata | malware | thn | Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs |
 | [2026-12-18](2026-12-18.md) | Selezionata | policy | securityaffairs | Google Faces Record $1 Billion Penalty Over Gemini and Children’s Privacy |
 | [2026-12-18](2026-12-18.md) | Selezionata | cloud | helpnet | GitLab 19.7 adds safeguards for agent-driven software development |
-| [2026-12-18](2026-12-18.md) | Selezionata | vulnerabilita | bleeping_gnews | FreshBooks takes accounting platform offline after security threat |
 | [2026-12-18](2026-12-18.md) | Selezionata | mobile | bleeping_mobile | FreshBooks takes accounting platform offline after security threat |
+| [2026-12-18](2026-12-18.md) | Selezionata | vulnerabilita | bleeping_gnews | FreshBooks takes accounting platform offline after security threat |
 | [2026-12-18](2026-12-18.md) | Selezionata | altro | theregister | Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop |
 | [2026-12-18](2026-12-18.md) | Selezionata | malware | helpnet | Fiorano AI Shield detects malicious requests before they reach critical business systems |
 | [2026-12-18](2026-12-18.md) | Selezionata | breach | securityweek_gnews | Fake Job Interview Led to 1Password Data Breach |
@@ -1319,8 +1319,8 @@
 | [2026-12-16](2026-12-16.md) | Selezionata | vulnerabilita | securityaffairs | Attackers exploit max-severity SAP NetWeaver flaw to forge administrator logins |
 | [2026-12-16](2026-12-16.md) | Selezionata | cloud | infosecuritymag | Attacker Rigged Bex Log Redactor to Leak Cloud Secrets |
 | [2026-12-16](2026-12-16.md) | Scartata | difesa | helpnet | Askeal Starter brings AI and curated OSINT to security teams |
-| [2026-12-16](2026-12-16.md) | Selezionata | malware | bleeping_gnews | Allstate blames service disruptions on AI-driven cyberattacks |
 | [2026-12-16](2026-12-16.md) | Selezionata | malware | bleeping_mobile | Allstate blames service disruptions on AI-driven cyberattacks |
+| [2026-12-16](2026-12-16.md) | Selezionata | malware | bleeping_gnews | Allstate blames service disruptions on AI-driven cyberattacks |
 | [2026-12-16](2026-12-16.md) | Selezionata | malware | helpnet | Allstate blames AI-driven cyberattacks for widespread system outages |
 | [2026-12-16](2026-12-16.md) | Scartata | difesa | helpnet | Airia automates routine AI assessments and flags overdue reviews |
 | [2026-12-16](2026-12-16.md) | Selezionata | vulnerabilita | theregister | Airbus's all-hands bug alarms go off 65 times as AI flaw finding goes into overdrive |
