@@ -194,6 +194,27 @@
     "title": "CVE-2026-152654 - analysis and detection. The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentic",
     "url": "https://github.com/0x45dd/CVE-2026-152654"
   },
+  "https://github.com/0xBlackash/CVE-2024-3094": {
+    "archive_key": "p/b748be7d16bdf31c79e54f3d97875f99.md",
+    "archive_sha256": "61735f2910d3e61f7595b00b63fb0c867f0f9a0cd9908f7f50c698c913339764",
+    "archive_size": 3224,
+    "archive_uid": "b748be7d16bdf31c79e54f3d97875f99",
+    "archive_uploaded_at": "2026-12-25T09:23:24Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/b748be7d16bdf31c79e54f3d97875f99.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/0xBlackash/CVE-2024-3094.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "0xBlackash/CVE-2024-3094",
+    "size": 3224,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/0xBlackash/CVE-2024-3094"
+  },
   "https://github.com/0xBlackash/CVE-2026-111497": {
     "archive_key": "p/e56f4742ad2d2ddd2cfec2bcb40a7a55.zip",
     "archive_sha256": "c0e6de3470692ffd35698fcf7e1fc8545a6e783061d5c3c05f136ebfdaa24088",
@@ -362,6 +383,27 @@
     "snapshot_kind": "readme",
     "url": "https://github.com/0xkami/CVE-2020-1472"
   },
+  "https://github.com/0xlane/xz-cve-2024-3094": {
+    "archive_key": "p/0dd37c4bcde5f4d060b9a6afaf458866.md",
+    "archive_sha256": "5ac7b1ddf88d280f775950019daa18a0afb00d19dd335d8764456051aaf04b8c",
+    "archive_size": 295,
+    "archive_uid": "0dd37c4bcde5f4d060b9a6afaf458866",
+    "archive_uploaded_at": "2026-12-25T09:23:24Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/0dd37c4bcde5f4d060b9a6afaf458866.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/0xlane/xz-cve-2024-3094.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "0xlane/xz-cve-2024-3094",
+    "size": 295,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/0xlane/xz-cve-2024-3094"
+  },
   "https://github.com/0xnoobsec/PHP2SHELL": {
     "archive_key": "p/3518386dd14acd892f30041a239db50d.zip",
     "archive_sha256": "22022c619c3d287d64ad40dbae36c9006a1349f56d42affc852a5de1a8589287",
@@ -508,6 +550,27 @@
     "size": 15381,
     "snapshot_kind": "zip",
     "url": "https://github.com/1m1ssher/NemesIIS-CVE-2026-142748"
+  },
+  "https://github.com/24Owais/threat-intel-cve-2024-3094": {
+    "archive_key": "p/875dfa0bc01e2811688ed0de38b663c6.md",
+    "archive_sha256": "ba8a9be0f8916f665462687585bfebaa4a6dd39b4a30a3b4f7aa83510d071cf2",
+    "archive_size": 1478,
+    "archive_uid": "875dfa0bc01e2811688ed0de38b663c6",
+    "archive_uploaded_at": "2026-12-25T09:23:24Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/875dfa0bc01e2811688ed0de38b663c6.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/24Owais/threat-intel-cve-2024-3094.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "24Owais/threat-intel-cve-2024-3094",
+    "size": 1478,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/24Owais/threat-intel-cve-2024-3094"
   },
   "https://github.com/34zY/DirtyWrap": {
     "archive_key": "p/0cc3cc71c5e37823d5eb6c7cfde197b2.zip",
@@ -933,6 +996,27 @@
     "snapshot_kind": "readme",
     "url": "https://github.com/AmesianX/CVE-2026-145693-poc"
   },
+  "https://github.com/AndreaCicca/Sicurezza-Informatica-Presentazione": {
+    "archive_key": "p/77f94bab389beec92d97028509b8d44e.md",
+    "archive_sha256": "90a924d5fa09f8265e2d5814d2d43fef700ff5512aef93d221dcb4a62e2d6a80",
+    "archive_size": 1029,
+    "archive_uid": "77f94bab389beec92d97028509b8d44e",
+    "archive_uploaded_at": "2026-12-25T09:23:24Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/77f94bab389beec92d97028509b8d44e.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/AndreaCicca/Sicurezza-Informatica-Presentazione.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "AndreaCicca/Sicurezza-Informatica-Presentazione",
+    "size": 1029,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/AndreaCicca/Sicurezza-Informatica-Presentazione"
+  },
   "https://github.com/AngelicIndustries/Java4ShellFix": {
     "archive_key": "p/34117cfa174dab52fb58b536d494af0f.zip",
     "archive_sha256": "fef1de3f869383c8e351ae1b25096834d7619f2a4a6884894bc7d4f2d269fff6",
@@ -1166,6 +1250,27 @@
     "snapshot_kind": "readme",
     "url": "https://github.com/Augmaster/POC-CVE-2026-125615"
   },
+  "https://github.com/Ava-Vispilio/CVE-2024-3094": {
+    "archive_key": "p/f1b2ff4bd468ca1e0cc741d5589f1d77.md",
+    "archive_sha256": "202e077d41943bdbfddae96eaec63b70e07b68bcb4eb145b9115381d5ba88510",
+    "archive_size": 10960,
+    "archive_uid": "f1b2ff4bd468ca1e0cc741d5589f1d77",
+    "archive_uploaded_at": "2026-12-25T09:23:24Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/f1b2ff4bd468ca1e0cc741d5589f1d77.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/Ava-Vispilio/CVE-2024-3094.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "Ava-Vispilio/CVE-2024-3094",
+    "size": 10960,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/Ava-Vispilio/CVE-2024-3094"
+  },
   "https://github.com/AwesomeHyper/CVE-2026-145930": {
     "archive_key": "p/c176f8f5921d8aaaeb4aa689030fb41b.md",
     "archive_sha256": "6d29059334e72fdcba3288ba031b8ab97168124acf86ce305022372878479046",
@@ -1209,6 +1314,27 @@
     "snapshot_kind": "readme",
     "title": "Docker 容器横向移动利用工具（EXP/PoC）：仅需普通容器权限（默认配置，无挂载/无特权），通过 Dirty Wrap (CVE-2026-145930)、Copy Fail (CVE-2026-31431) 或 Dirty Frag (CVE-2026-43284) 页缓存注入横向到同镜像层的其他容器，包括 --privileged 特权容器。",
     "url": "https://github.com/B1a0k/pcx"
+  },
+  "https://github.com/B1ack4sh/Blackash-CVE-2024-3094": {
+    "archive_key": "p/110365aa148ca307b61f03b69c0dd307.md",
+    "archive_sha256": "c67f89210e1eb894f459f59d053aac2cc20d97bd76cbbf59b9ffcb49f11e921e",
+    "archive_size": 311,
+    "archive_uid": "110365aa148ca307b61f03b69c0dd307",
+    "archive_uploaded_at": "2026-12-25T09:23:24Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/110365aa148ca307b61f03b69c0dd307.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/B1ack4sh/Blackash-CVE-2024-3094.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "B1ack4sh/Blackash-CVE-2024-3094",
+    "size": 311,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/B1ack4sh/Blackash-CVE-2024-3094"
   },
   "https://github.com/B1ack4sh/Blackash-CVE-2025-29927": {
     "archive_key": "p/c48dffb5c5215f4ac8d31b9887c83b0b.md",
@@ -1423,6 +1549,27 @@
     "snapshot_kind": "readme",
     "url": "https://github.com/BegdeBekir/ZeroLogonCheck"
   },
+  "https://github.com/Bella-Bc/xz-backdoor-CVE-2024-3094-Check": {
+    "archive_key": "p/d583ae9573bbb7adc79e31f5117e9dea.md",
+    "archive_sha256": "651fea42ff1e2784dcafa8e0375861799227b85661315d35b002228de06edfdd",
+    "archive_size": 1157,
+    "archive_uid": "d583ae9573bbb7adc79e31f5117e9dea",
+    "archive_uploaded_at": "2026-12-25T09:23:23Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/d583ae9573bbb7adc79e31f5117e9dea.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/Bella-Bc/xz-backdoor-CVE-2024-3094-Check.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "Bella-Bc/xz-backdoor-CVE-2024-3094-Check",
+    "size": 1157,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/Bella-Bc/xz-backdoor-CVE-2024-3094-Check"
+  },
   "https://github.com/BigBIueWhale/cve-2026-98432-kernel-upgrade": {
     "archive_key": "p/d2c22568505d9c0d4b86455907a9407b.zip",
     "archive_sha256": "8d2b382a52ef5724697b6845c7cf0f7b2a770928b9b2f86bfcd1ea47121ece7c",
@@ -1570,6 +1717,27 @@
     "size": 2794,
     "snapshot_kind": "readme",
     "url": "https://github.com/Bongni/CVE-2025-29927"
+  },
+  "https://github.com/Bryn018/Semantic-Backdoor-Detector": {
+    "archive_key": "p/79c5737826ee05dd19ddae9e8bf65a60.md",
+    "archive_sha256": "d41648ef772d657d3a707f124e8192fbd101dad3609d2c8f7ced7ba852e96932",
+    "archive_size": 317,
+    "archive_uid": "79c5737826ee05dd19ddae9e8bf65a60",
+    "archive_uploaded_at": "2026-12-25T09:23:24Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/79c5737826ee05dd19ddae9e8bf65a60.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/Bryn018/Semantic-Backdoor-Detector.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "Bryn018/Semantic-Backdoor-Detector",
+    "size": 317,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/Bryn018/Semantic-Backdoor-Detector"
   },
   "https://github.com/BusyBox13/CVE-2026-145930": {
     "archive_key": "p/744e42f37fd6f00dd5a58557d919b546.zip",
@@ -1974,6 +2142,27 @@
     "snapshot_kind": "zip",
     "url": "https://github.com/Continuum-AI-Corp/NemesIIS-CVE-2026-142748-Technical-White-Paper"
   },
+  "https://github.com/Cruxia-Labs/campanile": {
+    "archive_key": "p/5751cc32567ae3cb4919b47f5d97ec93.md",
+    "archive_sha256": "b26d4f29baaf0d7ea607d83edfdc0acd5c1e5024995b46152c6c3ffaa6c9326f",
+    "archive_size": 8562,
+    "archive_uid": "5751cc32567ae3cb4919b47f5d97ec93",
+    "archive_uploaded_at": "2026-12-25T09:23:24Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/5751cc32567ae3cb4919b47f5d97ec93.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/Cruxia-Labs/campanile.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "Cruxia-Labs/campanile",
+    "size": 8562,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/Cruxia-Labs/campanile"
+  },
   "https://github.com/Crypto-Cat/geoserver-unauth-rce-poc": {
     "archive_key": "p/897fa9bff51e0846148d88049bd1b721.zip",
     "archive_sha256": "aac9741f9510d5c13855cbba5ede2462d521e836d3dc0ad01f446492bcbb79cf",
@@ -2126,6 +2315,27 @@
     "snapshot_kind": "zip",
     "url": "https://github.com/CyberCTF/vulhub-weblogic-cve-2017-10271"
   },
+  "https://github.com/CyberGuard-Foundation/CVE-2024-3094": {
+    "archive_key": "p/a2105f7e7070b84d0527b495d9d5f46e.md",
+    "archive_sha256": "976dbe23281fa7c2e21307012d1ed521326d9f9c3211d2d0aaea3924a985c739",
+    "archive_size": 319,
+    "archive_uid": "a2105f7e7070b84d0527b495d9d5f46e",
+    "archive_uploaded_at": "2026-12-25T09:23:24Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/a2105f7e7070b84d0527b495d9d5f46e.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/CyberGuard-Foundation/CVE-2024-3094.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "CyberGuard-Foundation/CVE-2024-3094",
+    "size": 319,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/CyberGuard-Foundation/CVE-2024-3094"
+  },
   "https://github.com/Cybersecly-LLC/PHP2SHELL": {
     "archive_key": "p/941764b0147970162fbd5fbb709e8bf4.zip",
     "archive_sha256": "b831804d386a37ae890885993f387038d5d2286cc8f8b58fa3395f6f767df489",
@@ -2230,6 +2440,27 @@
     "size": 13527,
     "snapshot_kind": "zip",
     "url": "https://github.com/D-1P1X/php2shell-web"
+  },
+  "https://github.com/DANO-AMP/CVE-2024-3094": {
+    "archive_key": "p/2f6cc7856862bbe7ceee9f0b2558661e.md",
+    "archive_sha256": "21280aee256a14f2ca9a2c0f5b3725d427f1544640ff0df02f59ce60c424e874",
+    "archive_size": 293,
+    "archive_uid": "2f6cc7856862bbe7ceee9f0b2558661e",
+    "archive_uploaded_at": "2026-12-25T09:23:24Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/2f6cc7856862bbe7ceee9f0b2558661e.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/DANO-AMP/CVE-2024-3094.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "DANO-AMP/CVE-2024-3094",
+    "size": 293,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/DANO-AMP/CVE-2024-3094"
   },
   "https://github.com/DDITTech/Writeup-CVE-2026-142748": {
     "archive_key": "p/92dff95ac44763d7a7beb7944b808803.zip",
@@ -2399,6 +2630,27 @@
     "snapshot_kind": "zip",
     "title": "CVE-2026-52910 kernel crash PoC. screen goes off.",
     "url": "https://github.com/Dere3046/ScreenOff"
+  },
+  "https://github.com/Dermot-lab/TryHack": {
+    "archive_key": "p/2ee153c31732146b0eee9fd7491843e7.md",
+    "archive_sha256": "0fe6d1fcbcbf6acc25d0ea826c12906eef7dc9856cb895acf3dd71ce673bab1e",
+    "archive_size": 285,
+    "archive_uid": "2ee153c31732146b0eee9fd7491843e7",
+    "archive_uploaded_at": "2026-12-25T09:23:25Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/2ee153c31732146b0eee9fd7491843e7.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/Dermot-lab/TryHack.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "Dermot-lab/TryHack",
+    "size": 285,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/Dermot-lab/TryHack"
   },
   "https://github.com/DesDoTvl/CVE-2025-4123grafana": {
     "archive_key": "p/3d74a3f30a2d272d6ed39483797b6d1a.md",
@@ -2737,6 +2989,27 @@
     "size": 2375,
     "snapshot_kind": "readme",
     "url": "https://github.com/F1cus2/-11.-Python-10-Fakhretdinov-D-HW10"
+  },
+  "https://github.com/FabioBaroni/CVE-2024-3094-checker": {
+    "archive_key": "p/9d99796718ca2a6a497ed4e519a90820.md",
+    "archive_sha256": "01e08962c92ec0863a0c501730207cb8ed204aa4d84d769ff35dc2b0e22b3be0",
+    "archive_size": 1820,
+    "archive_uid": "9d99796718ca2a6a497ed4e519a90820",
+    "archive_uploaded_at": "2026-12-25T09:23:24Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/9d99796718ca2a6a497ed4e519a90820.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/FabioBaroni/CVE-2024-3094-checker.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "FabioBaroni/CVE-2024-3094-checker",
+    "size": 1820,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/FabioBaroni/CVE-2024-3094-checker"
   },
   "https://github.com/FarhadHosen101/PHP2Shell-CVE-2026-109619": {
     "archive_key": "p/a48c482c7c96ec42f402d2681d3a90b7.zip",
@@ -3466,6 +3739,27 @@
     "snapshot_kind": "zip",
     "url": "https://github.com/Hacck3y/CVE-2025-29927-POC"
   },
+  "https://github.com/Hacker-Hermanos/CVE-2024-3094_xz_check": {
+    "archive_key": "p/fde495fbdb767895f925fbe06f32b624.md",
+    "archive_sha256": "790aa2481a6577b913ba812580add18134bd7e89ec59e32cfc203fb4b9e725e7",
+    "archive_size": 4612,
+    "archive_uid": "fde495fbdb767895f925fbe06f32b624",
+    "archive_uploaded_at": "2026-12-25T09:23:25Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/fde495fbdb767895f925fbe06f32b624.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/Hacker-Hermanos/CVE-2024-3094_xz_check.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "Hacker-Hermanos/CVE-2024-3094_xz_check",
+    "size": 4612,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/Hacker-Hermanos/CVE-2024-3094_xz_check"
+  },
   "https://github.com/Hakchandara/CVE-2026-129496-PHP": {
     "archive_key": "p/0c07b1ef162c2134855219702fcecc78.md",
     "archive_sha256": "e9cfee6c854cdf1b0a064802113cceea1e2b9d40961215758f9f03be7bdc8b36",
@@ -3765,6 +4059,27 @@
     "size": 16533,
     "snapshot_kind": "zip",
     "url": "https://github.com/IgrekLg/cve-2026-98432-mitigation"
+  },
+  "https://github.com/Ikram124/CVE-2024-3094-analysis": {
+    "archive_key": "p/960774c71c843e0b9b0a586c1ffb5ad0.md",
+    "archive_sha256": "523f4cb2ade174ebca2129957940a1b80f6a9ad5924c6bcf1e90bd66fcd78242",
+    "archive_size": 3688,
+    "archive_uid": "960774c71c843e0b9b0a586c1ffb5ad0",
+    "archive_uploaded_at": "2026-12-25T09:23:24Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/960774c71c843e0b9b0a586c1ffb5ad0.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/Ikram124/CVE-2024-3094-analysis.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "Ikram124/CVE-2024-3094-analysis",
+    "size": 3688,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/Ikram124/CVE-2024-3094-analysis"
   },
   "https://github.com/ItsNee/Grafana-CVE-2025-4123-POC": {
     "archive_key": "p/07cba9de53dd5dd2deea4008adf4ab00.zip",
@@ -4314,6 +4629,27 @@
     "snapshot_kind": "readme",
     "url": "https://github.com/Jonathan1010/CVE-2026-86207"
   },
+  "https://github.com/Jooose001/CVE-2024-3094-EXPLOIT": {
+    "archive_key": "p/43db90aeb7bb1492c25f10e558906188.md",
+    "archive_sha256": "887edb1baf141afab1b80546c6aa738c28388403735c8e4f742b746cfbca9f53",
+    "archive_size": 311,
+    "archive_uid": "43db90aeb7bb1492c25f10e558906188",
+    "archive_uploaded_at": "2026-12-25T09:23:23Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/43db90aeb7bb1492c25f10e558906188.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/Jooose001/CVE-2024-3094-EXPLOIT.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "Jooose001/CVE-2024-3094-EXPLOIT",
+    "size": 311,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/Jooose001/CVE-2024-3094-EXPLOIT"
+  },
   "https://github.com/JustDanz/CVE-2026-142748": {
     "archive_key": "p/b85e5b3ff38be6f8ff10519602e2013b.zip",
     "archive_sha256": "9374d59c7929b58388ed79350ffd8a06be36c35ee3fc86362d052a58ced81018",
@@ -4334,6 +4670,27 @@
     "size": 25376,
     "snapshot_kind": "zip",
     "url": "https://github.com/JustDanz/CVE-2026-142748"
+  },
+  "https://github.com/Juul/xz-backdoor-scan": {
+    "archive_key": "p/3a6e4a7a86ebd87b818da8281e982cfa.md",
+    "archive_sha256": "21b5734b4f70969b43d15ccf33d0cd57a8c44828a53083728e0045647350fbbd",
+    "archive_size": 2118,
+    "archive_uid": "3a6e4a7a86ebd87b818da8281e982cfa",
+    "archive_uploaded_at": "2026-12-25T09:23:25Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/3a6e4a7a86ebd87b818da8281e982cfa.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/Juul/xz-backdoor-scan.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "Juul/xz-backdoor-scan",
+    "size": 2118,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/Juul/xz-backdoor-scan"
   },
   "https://github.com/K3ysTr0K3R/CVE-2026-142748": {
     "archive_key": "p/a0e3f73e509a1f2350c47ce0dc3b62e3.zip",
@@ -4929,6 +5286,48 @@
     "snapshot_kind": "zip",
     "url": "https://github.com/Lydia-King-K/ddld36-solar-aegis"
   },
+  "https://github.com/M1lo25/CS50Cybersecurity": {
+    "archive_key": "p/663c55b4e2faac8236435d7c1400780a.md",
+    "archive_sha256": "3c00e6241eef8a6a8d32b18e579d89a00c7cde5d7257626f2ecb2e346cc87f01",
+    "archive_size": 297,
+    "archive_uid": "663c55b4e2faac8236435d7c1400780a",
+    "archive_uploaded_at": "2026-12-25T09:23:25Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/663c55b4e2faac8236435d7c1400780a.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/M1lo25/CS50Cybersecurity.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "M1lo25/CS50Cybersecurity",
+    "size": 297,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/M1lo25/CS50Cybersecurity"
+  },
+  "https://github.com/M1lo25/CS50FinalProject": {
+    "archive_key": "p/0bcdaa78c6fa3fdefa0bce8c3c83ac5c.md",
+    "archive_sha256": "382ee60e73d74534caacfd324f7ce9bb36df468d6a9ebaa7145e2e2ad8ea5752",
+    "archive_size": 1438,
+    "archive_uid": "0bcdaa78c6fa3fdefa0bce8c3c83ac5c",
+    "archive_uploaded_at": "2026-12-25T09:23:25Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/0bcdaa78c6fa3fdefa0bce8c3c83ac5c.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/M1lo25/CS50FinalProject.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "M1lo25/CS50FinalProject",
+    "size": 1438,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/M1lo25/CS50FinalProject"
+  },
   "https://github.com/MKIRAHMET/CVE-2025-29927-PoC": {
     "archive_key": "p/15a534fad057eedd20a37d7adb73b19d.zip",
     "archive_sha256": "610dd17d72e86426911cf72610c1701f5c8f44af2756e145de74a5940c7cc43a",
@@ -4970,6 +5369,27 @@
     "size": 4586,
     "snapshot_kind": "zip",
     "url": "https://github.com/MachoDrone/nosana-disable-ktls"
+  },
+  "https://github.com/MagpieRYL/CVE-2024-3094-backdoor-env-container": {
+    "archive_key": "p/9bda7e4555cb3713c1a2d1259b7acfa3.md",
+    "archive_sha256": "2ea73c14857988680d384d0b447e9c8be5384cff0df6168e16889abc3de897ed",
+    "archive_size": 2704,
+    "archive_uid": "9bda7e4555cb3713c1a2d1259b7acfa3",
+    "archive_uploaded_at": "2026-12-25T09:23:25Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/9bda7e4555cb3713c1a2d1259b7acfa3.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/MagpieRYL/CVE-2024-3094-backdoor-env-container.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "MagpieRYL/CVE-2024-3094-backdoor-env-container",
+    "size": 2704,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/MagpieRYL/CVE-2024-3094-backdoor-env-container"
   },
   "https://github.com/Mahgal/java4shell-check": {
     "archive_key": "p/be7a3d98027285d00b3c8d25a87df179.zip",
@@ -5206,6 +5626,27 @@
     "snapshot_kind": "zip",
     "url": "https://github.com/MelissaSkywalkz/broccoli2shell-gis"
   },
+  "https://github.com/Michel-DV/xz-utils-backdoor-case-study": {
+    "archive_key": "p/856dd1cae81c93175a34f0930fdb394b.md",
+    "archive_sha256": "d2cb928c8d345994dc1d56bf13bab2f6924b4d275abfe27e7af4581e2d3e2e4c",
+    "archive_size": 8983,
+    "archive_uid": "856dd1cae81c93175a34f0930fdb394b",
+    "archive_uploaded_at": "2026-12-25T09:23:25Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/856dd1cae81c93175a34f0930fdb394b.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/Michel-DV/xz-utils-backdoor-case-study.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "Michel-DV/xz-utils-backdoor-case-study",
+    "size": 8983,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/Michel-DV/xz-utils-backdoor-case-study"
+  },
   "https://github.com/MikkoAbudo/CVE-2026-98432-POC": {
     "archive_key": "p/70c8f1b37e7b7284432becfc0eb4bb87.zip",
     "archive_sha256": "f66149b717f72b05ab038373e92dc23731d4215b5f5fc9fe5ab8dd1e0497056b",
@@ -5290,6 +5731,27 @@
     "size": 26719,
     "snapshot_kind": "readme",
     "url": "https://github.com/Mr-xn/mitmcap-CVE-2026-114015"
+  },
+  "https://github.com/MrBUGLF/XZ-Utils_CVE-2024-3094": {
+    "archive_key": "p/dcba481529ef476bc50ac38c85d01728.md",
+    "archive_sha256": "6a33d16d5d2b86c72f049ad84a6771c62417c05f803f8c2472221d8790209c8b",
+    "archive_size": 1740,
+    "archive_uid": "dcba481529ef476bc50ac38c85d01728",
+    "archive_uploaded_at": "2026-12-25T09:23:25Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/dcba481529ef476bc50ac38c85d01728.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/MrBUGLF/XZ-Utils_CVE-2024-3094.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "MrBUGLF/XZ-Utils_CVE-2024-3094",
+    "size": 1740,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/MrBUGLF/XZ-Utils_CVE-2024-3094"
   },
   "https://github.com/MrDreamReal/NemesIIS-Ultima": {
     "archive_key": "p/4e3643810276e17f58c3e9bdb4d01cdd.zip",
@@ -6328,6 +6790,27 @@
     "snapshot_kind": "zip",
     "url": "https://github.com/PrasanthNarava/zero-day-php-rce-mitigation"
   },
+  "https://github.com/Preacher98/Report-XZ-Utils-CVE-2024-3094": {
+    "archive_key": "p/7c4664c3083bf8f062db72f4180985d3.md",
+    "archive_sha256": "31e45106c7e8fc8c053a7b6ea51a170771cfd1e47d542cf11e541289f1212ce5",
+    "archive_size": 602,
+    "archive_uid": "7c4664c3083bf8f062db72f4180985d3",
+    "archive_uploaded_at": "2026-12-25T09:23:25Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/7c4664c3083bf8f062db72f4180985d3.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/Preacher98/Report-XZ-Utils-CVE-2024-3094.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "Preacher98/Report-XZ-Utils-CVE-2024-3094",
+    "size": 602,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/Preacher98/Report-XZ-Utils-CVE-2024-3094"
+  },
   "https://github.com/Privia-Security/ADZero": {
     "archive_key": "p/de4b5ab62e1ee4220bb332c3ec068280.md",
     "archive_sha256": "0df228fcec9f90f830b08c3f0b164bc29446dcd20eaf6c57817711147753087f",
@@ -7047,6 +7530,27 @@
     "snapshot_kind": "zip",
     "url": "https://github.com/SamsonCyber/nemesiis-ir-suite"
   },
+  "https://github.com/ScrimForever/CVE-2024-3094": {
+    "archive_key": "p/5a0faeb4378eddcb48041eec48d6ac26.md",
+    "archive_sha256": "0b9116e4ad79e73178dd3b6dd0d01bd06dd6fc74f696e4c0a9650fd4869d4b41",
+    "archive_size": 256,
+    "archive_uid": "5a0faeb4378eddcb48041eec48d6ac26",
+    "archive_uploaded_at": "2026-12-25T09:23:23Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/5a0faeb4378eddcb48041eec48d6ac26.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/ScrimForever/CVE-2024-3094.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "ScrimForever/CVE-2024-3094",
+    "size": 256,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/ScrimForever/CVE-2024-3094"
+  },
   "https://github.com/ScudraServicos/cve-2026-98432-mitigation": {
     "archive_key": "p/53f855dc6f986b801621544974ba67ff.zip",
     "archive_sha256": "5333b2cc953ac1afae9efb7294f89f9513c716fb6f9ea89224d4fc879bb97c4c",
@@ -7173,6 +7677,27 @@
     "snapshot_kind": "readme",
     "url": "https://github.com/SecuritahGuy/IIS-Sentinel-CVE-2026-142748"
   },
+  "https://github.com/Security-Phoenix-demo/CVE-2024-3094-fix-exploits": {
+    "archive_key": "p/67c13bc4151194e61cad1d6f6d8dd769.md",
+    "archive_sha256": "0f5cb81093a2d82e82f07011606fe8bfdad01b96dd73575fda26fcaf51007878",
+    "archive_size": 345,
+    "archive_uid": "67c13bc4151194e61cad1d6f6d8dd769",
+    "archive_uploaded_at": "2026-12-25T09:23:25Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/67c13bc4151194e61cad1d6f6d8dd769.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/Security-Phoenix-demo/CVE-2024-3094-fix-exploits.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "Security-Phoenix-demo/CVE-2024-3094-fix-exploits",
+    "size": 345,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/Security-Phoenix-demo/CVE-2024-3094-fix-exploits"
+  },
   "https://github.com/Seif-Abdelhamid/nextjs-middleware-bypass-lab": {
     "archive_key": "p/4da18b649d8536a667a2668dd37d6e00.zip",
     "archive_sha256": "07e2759c63ce261eff8d3f28313345dd10d86f5fdd138ced1bba5edcf22b2089",
@@ -7193,6 +7718,27 @@
     "size": 56503,
     "snapshot_kind": "zip",
     "url": "https://github.com/Seif-Abdelhamid/nextjs-middleware-bypass-lab"
+  },
+  "https://github.com/Seif-Abdelhamid/tarball-tag-audit": {
+    "archive_key": "p/661ed00b0cda585a96e0f001cab2f7a0.md",
+    "archive_sha256": "4f5d938f712e014f9e61ce40c32a61152cd8a8a87ad4c09f371facd53fc846ae",
+    "archive_size": 16576,
+    "archive_uid": "661ed00b0cda585a96e0f001cab2f7a0",
+    "archive_uploaded_at": "2026-12-25T09:23:25Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/661ed00b0cda585a96e0f001cab2f7a0.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/Seif-Abdelhamid/tarball-tag-audit.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "Seif-Abdelhamid/tarball-tag-audit",
+    "size": 16576,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/Seif-Abdelhamid/tarball-tag-audit"
   },
   "https://github.com/Si-Ni/CVE-2025-29927-Proof-of-Concept": {
     "archive_key": "p/6a6ecf4aca64bc7c2bba2cca35bcb225.zip",
@@ -7215,6 +7761,27 @@
     "snapshot_kind": "zip",
     "url": "https://github.com/Si-Ni/CVE-2025-29927-Proof-of-Concept"
   },
+  "https://github.com/Simplifi-ED/CVE-2024-3094-patcher": {
+    "archive_key": "p/2852f5f5381e08b0bc6c760c6a90df41.md",
+    "archive_sha256": "33cf614c8358ecb48d342665a9612a376b388a094ba5857e7834a5a7d22fd5a8",
+    "archive_size": 3644,
+    "archive_uid": "2852f5f5381e08b0bc6c760c6a90df41",
+    "archive_uploaded_at": "2026-12-25T09:23:26Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/2852f5f5381e08b0bc6c760c6a90df41.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/Simplifi-ED/CVE-2024-3094-patcher.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "Simplifi-ED/CVE-2024-3094-patcher",
+    "size": 3644,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/Simplifi-ED/CVE-2024-3094-patcher"
+  },
   "https://github.com/SkyBlueEternal/CNVD-C-2019-48814-CNNVD-201904-961": {
     "archive_key": "p/967ac0f4ef95375cae2065d53377b186.zip",
     "archive_sha256": "d467cefbcf65e9fcdc967a300ce00692e5d76c18c5e27a442d86c1602a581442",
@@ -7236,6 +7803,27 @@
     "snapshot_kind": "zip",
     "title": "CVE-2019-2725poc汇总 更新绕过CVE-2017-10271补丁POC",
     "url": "https://github.com/SkyBlueEternal/CNVD-C-2019-48814-CNNVD-201904-961"
+  },
+  "https://github.com/Skytheguy7/xz-utils-case-study": {
+    "archive_key": "p/b06e2153d0c7d2be6ed23ad1eb86c6f1.md",
+    "archive_sha256": "9115a588af20717d68a9d05d1e16db71e07257099b1429ff893a34b274a206b7",
+    "archive_size": 1133,
+    "archive_uid": "b06e2153d0c7d2be6ed23ad1eb86c6f1",
+    "archive_uploaded_at": "2026-12-25T09:23:26Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/b06e2153d0c7d2be6ed23ad1eb86c6f1.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/Skytheguy7/xz-utils-case-study.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "Skytheguy7/xz-utils-case-study",
+    "size": 1133,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/Skytheguy7/xz-utils-case-study"
   },
   "https://github.com/Slvignesh05/CVE-2025-29927": {
     "archive_key": "p/6085f44950e90c975a260eef2f709205.md",
@@ -7678,6 +8266,27 @@
     "snapshot_kind": "zip",
     "url": "https://github.com/TheFool-TAROT/CVE-2026-111497-brotli-pwn"
   },
+  "https://github.com/TheTorjanCaptain/CVE-2024-3094-Checker": {
+    "archive_key": "p/33170691fd0bbcc544eebe629633cf77.md",
+    "archive_sha256": "3da0a7561a59a93b1f63577b91813fd73bc9b8cddc7fff035e254822d9df5344",
+    "archive_size": 1179,
+    "archive_uid": "33170691fd0bbcc544eebe629633cf77",
+    "archive_uploaded_at": "2026-12-25T09:23:26Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/33170691fd0bbcc544eebe629633cf77.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/TheTorjanCaptain/CVE-2024-3094-Checker.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "TheTorjanCaptain/CVE-2024-3094-Checker",
+    "size": 1179,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/TheTorjanCaptain/CVE-2024-3094-Checker"
+  },
   "https://github.com/TheWaterbug/alpr-dashboard-patches": {
     "archive_key": "p/939e0e8686e7a3cd5be5c8c947675581.md",
     "archive_sha256": "bc71e5d51f576127d462129873161d49a2059bafe1c5ea2b3f7284e1f0163434",
@@ -7719,6 +8328,27 @@
     "size": 109287,
     "snapshot_kind": "zip",
     "url": "https://github.com/TheresAFewConors/CVE-2025-29927-Testing"
+  },
+  "https://github.com/ThomRgn/xzutils_backdoor_obfuscation": {
+    "archive_key": "p/c1c6aecb8281b4eea3904d0cc9bdb15a.md",
+    "archive_sha256": "218f13ef19c02ef87e2cbdd6363596c95f35e1b4d0e0d73eb3ecf0b2bd2af232",
+    "archive_size": 4610,
+    "archive_uid": "c1c6aecb8281b4eea3904d0cc9bdb15a",
+    "archive_uploaded_at": "2026-12-25T09:23:26Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/c1c6aecb8281b4eea3904d0cc9bdb15a.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/ThomRgn/xzutils_backdoor_obfuscation.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "ThomRgn/xzutils_backdoor_obfuscation",
+    "size": 4610,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/ThomRgn/xzutils_backdoor_obfuscation"
   },
   "https://github.com/Thorarin/RotateMachineKeys": {
     "archive_key": "p/565a0e160fcf3f51e89a5e7829199b1c.zip",
@@ -7782,6 +8412,27 @@
     "size": 297,
     "snapshot_kind": "readme",
     "url": "https://github.com/TimmyTurner51/brotli-lab"
+  },
+  "https://github.com/Titus-soc/-CVE-2024-3094-Vulnerability-Checker-Fixer-Public": {
+    "archive_key": "p/4abe380b29e88bb0c10c4fd497d35a13.md",
+    "archive_sha256": "1e64178ef2a6faada0b3ff17cd614adad3ff9b343edbf9733a9923777f435303",
+    "archive_size": 7386,
+    "archive_uid": "4abe380b29e88bb0c10c4fd497d35a13",
+    "archive_uploaded_at": "2026-12-25T09:23:26Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/4abe380b29e88bb0c10c4fd497d35a13.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/Titus-soc/-CVE-2024-3094-Vulnerability-Checker-Fixer-Public.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "Titus-soc/-CVE-2024-3094-Vulnerability-Checker-Fixer-Public",
+    "size": 7386,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/Titus-soc/-CVE-2024-3094-Vulnerability-Checker-Fixer-Public"
   },
   "https://github.com/Tokami05/NemesIIS-CVE-2026-142748": {
     "archive_key": "p/4345243cba890bde4a8f563db0819ba3.zip",
@@ -8249,6 +8900,27 @@
     "snapshot_kind": "zip",
     "url": "https://github.com/XanDuri/java4shell-check"
   },
+  "https://github.com/XiaomingX/cve-2024-3094-xz-backdoor-exploit": {
+    "archive_key": "p/782baefabe19e8631f16b458f42a543b.md",
+    "archive_sha256": "b061ec094b6e26f213122e0878629e6c7136ebd3daa45d19c519098e9c73432f",
+    "archive_size": 335,
+    "archive_uid": "782baefabe19e8631f16b458f42a543b",
+    "archive_uploaded_at": "2026-12-25T09:23:26Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/782baefabe19e8631f16b458f42a543b.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/XiaomingX/cve-2024-3094-xz-backdoor-exploit.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "XiaomingX/cve-2024-3094-xz-backdoor-exploit",
+    "size": 335,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/XiaomingX/cve-2024-3094-xz-backdoor-exploit"
+  },
   "https://github.com/YEONDG/nextjs-cve-2025-29927": {
     "archive_key": "p/5e9abc677e1c6d737364cae799324c47.md",
     "archive_sha256": "95e0d10700134b4141abdf82a4981d92c2934115f74a319b168cc5fc162bc3e2",
@@ -8355,6 +9027,27 @@
     "size": 1107,
     "snapshot_kind": "readme",
     "url": "https://github.com/YossiSassi/ZeroLogon-Exploitation-Check"
+  },
+  "https://github.com/Yuma-Tsushima07/CVE-2024-3094": {
+    "archive_key": "p/42948c0a5d2519526dbed03fbe978f5a.md",
+    "archive_sha256": "2dc411c891a11925d36a87c4844d16ded4f06c46e89b68d6007c6a90b29542e1",
+    "archive_size": 782,
+    "archive_uid": "42948c0a5d2519526dbed03fbe978f5a",
+    "archive_uploaded_at": "2026-12-25T09:23:26Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/42948c0a5d2519526dbed03fbe978f5a.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/Yuma-Tsushima07/CVE-2024-3094.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "Yuma-Tsushima07/CVE-2024-3094",
+    "size": 782,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/Yuma-Tsushima07/CVE-2024-3094"
   },
   "https://github.com/Yuusuke4/WebLogic_CNVD_C_2019_48814": {
     "archive_key": "p/3975f6243268356956abb12d79683c05.zip",
@@ -9311,6 +10004,27 @@
     "snapshot_kind": "readme",
     "url": "https://github.com/alinaclark672377250/CVE-2025-29927-POC"
   },
+  "https://github.com/alokemajumder/CVE-2024-3094-Vulnerability-Checker-Fixer": {
+    "archive_key": "p/4f2acbc4b73c74fe876f9d9ffad6e779.md",
+    "archive_sha256": "50b8c9e4b5188325c9590c3fadf823a43538c6cf5a63ad4767b95ad4ba85eba8",
+    "archive_size": 9216,
+    "archive_uid": "4f2acbc4b73c74fe876f9d9ffad6e779",
+    "archive_uploaded_at": "2026-12-25T09:23:23Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/4f2acbc4b73c74fe876f9d9ffad6e779.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/alokemajumder/CVE-2024-3094-Vulnerability-Checker-Fixer.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "alokemajumder/CVE-2024-3094-Vulnerability-Checker-Fixer",
+    "size": 9216,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/alokemajumder/CVE-2024-3094-Vulnerability-Checker-Fixer"
+  },
   "https://github.com/alperenkesk/CVE-2026-105519-CVE-2026-142748-Vulnerability-Check": {
     "archive_key": "p/90ba0fd5efc3bd8488784646c98e6cbf.zip",
     "archive_sha256": "c072577dda973fde390c9d8082fdbcdac65a2eda9ca714758c4f5bac2a0660e1",
@@ -9501,6 +10215,27 @@
     "size": 7958,
     "snapshot_kind": "zip",
     "url": "https://github.com/amier-ge/node2shell-checker"
+  },
+  "https://github.com/amlweems/xzbot": {
+    "archive_key": "p/facd05009a01951478bede7db8e30648.md",
+    "archive_sha256": "2b4f4dc8a97b949f13ae20ab99e551a5d39d3e93da88792b20869baa675408d5",
+    "archive_size": 8479,
+    "archive_uid": "facd05009a01951478bede7db8e30648",
+    "archive_uploaded_at": "2026-12-25T09:23:23Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/facd05009a01951478bede7db8e30648.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/amlweems/xzbot.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "amlweems/xzbot",
+    "size": 8479,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/amlweems/xzbot"
   },
   "https://github.com/amuting/f-2026121011204945898": {
     "archive_key": "p/c70a19dd4c40a80c2858920cd542e871.zip",
@@ -10058,6 +10793,27 @@
     "snapshot_kind": "zip",
     "url": "https://github.com/avrevic/php2shell-plain"
   },
+  "https://github.com/axisops/CVE-2024-3094": {
+    "archive_key": "p/0114bb86f9be44f6a90293dda38652bb.md",
+    "archive_sha256": "6312c9069e6952859ad4c1cf20b5c9f15c4f4e4f6bb5c642fcc3678b58db4505",
+    "archive_size": 11783,
+    "archive_uid": "0114bb86f9be44f6a90293dda38652bb",
+    "archive_uploaded_at": "2026-12-25T09:23:26Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/0114bb86f9be44f6a90293dda38652bb.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/axisops/CVE-2024-3094.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "axisops/CVE-2024-3094",
+    "size": 11783,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/axisops/CVE-2024-3094"
+  },
   "https://github.com/axisops/CVE-2025-29927": {
     "archive_key": "p/2de4f667fdf5f3e155b05f0d62d904e2.zip",
     "archive_sha256": "b7b277ba645bca700d075ce9f3eb4ced271e6ee4f76b7fedffd6993d25b1f78c",
@@ -10335,6 +11091,27 @@
     "snapshot_kind": "readme",
     "url": "https://github.com/badrelhouari/cve-2026-143945"
   },
+  "https://github.com/badsectorlabs/ludus_xz_backdoor": {
+    "archive_key": "p/2697a23fb5a01590f14f38d872f4bfda.md",
+    "archive_sha256": "80cdcffd5e68abf991cff33cea0963e43468157279aeec6520eb1a007fc1154d",
+    "archive_size": 2082,
+    "archive_uid": "2697a23fb5a01590f14f38d872f4bfda",
+    "archive_uploaded_at": "2026-12-25T09:23:26Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/2697a23fb5a01590f14f38d872f4bfda.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/badsectorlabs/ludus_xz_backdoor.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "badsectorlabs/ludus_xz_backdoor",
+    "size": 2082,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/badsectorlabs/ludus_xz_backdoor"
+  },
   "https://github.com/basesixtythree/B63-POC-CVE-2026-105519": {
     "archive_key": "p/e0fa968b68edc198a0e9c0942be7e20c.zip",
     "archive_sha256": "ecf5e572cd992df35a0772dce414d84a71acf9e4c5387e34efb67df75058a429",
@@ -10505,6 +11282,27 @@
     "title": "CVE-2026-142748 (NemesIIS) 单文件利用工具：35 条 WinSxS 载体路径、检测/命令执行/反弹 shell，仅标准库",
     "url": "https://github.com/bdziyi/CVE-2026-142748"
   },
+  "https://github.com/been22426/CVE-2024-3094": {
+    "archive_key": "p/cca20a5f53b22fc8703635ed4791681b.md",
+    "archive_sha256": "f16a34e9deacd1e653096c2e975095e68e7aff008211d8bb01a915841eed5bd9",
+    "archive_size": 2862,
+    "archive_uid": "cca20a5f53b22fc8703635ed4791681b",
+    "archive_uploaded_at": "2026-12-25T09:23:26Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/cca20a5f53b22fc8703635ed4791681b.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/been22426/CVE-2024-3094.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "been22426/CVE-2024-3094",
+    "size": 2862,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/been22426/CVE-2024-3094"
+  },
   "https://github.com/berraesen/nextjs-middleware-auth-bypass-lab": {
     "archive_key": "p/a9c4b2494d354ac0bcb34bc6434e30d7.zip",
     "archive_sha256": "ba12d966d7443962356c34b06784a76eb4a9e0a714c8e70920539987d11e92e3",
@@ -10567,6 +11365,27 @@
     "size": 289,
     "snapshot_kind": "readme",
     "url": "https://github.com/bigb0x/php2shell-poc"
+  },
+  "https://github.com/bioless/xz_cve-2024-3094_detection": {
+    "archive_key": "p/86d62e346258e76d7a20f79d4ac99ebd.md",
+    "archive_sha256": "706f457a93460021ac8fca58394194598cc2c3e6b1e95fa4eb26ece796a100df",
+    "archive_size": 390,
+    "archive_uid": "86d62e346258e76d7a20f79d4ac99ebd",
+    "archive_uploaded_at": "2026-12-25T09:23:26Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/86d62e346258e76d7a20f79d4ac99ebd.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/bioless/xz_cve-2024-3094_detection.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "bioless/xz_cve-2024-3094_detection",
+    "size": 390,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/bioless/xz_cve-2024-3094_detection"
   },
   "https://github.com/bitwire-it/Probe-CVE-2026-98432": {
     "archive_key": "p/f85bd5f48a21c4c9dd1cfda1804e758b.zip",
@@ -10842,6 +11661,27 @@
     "snapshot_kind": "zip",
     "title": "Test tool for CVE-2020-1472",
     "url": "https://github.com/bvcyber/CVE-2020-1472"
+  },
+  "https://github.com/byinarie/CVE-2024-3094-info": {
+    "archive_key": "p/8e73eaf8c3c3d7b529692fecd82c3280.md",
+    "archive_sha256": "2c2cb140b523a68c70f3927104e89eeeed8bfeaf253e53920d887aa78fbcceee",
+    "archive_size": 3841,
+    "archive_uid": "8e73eaf8c3c3d7b529692fecd82c3280",
+    "archive_uploaded_at": "2026-12-25T09:23:26Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/8e73eaf8c3c3d7b529692fecd82c3280.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/byinarie/CVE-2024-3094-info.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "byinarie/CVE-2024-3094-info",
+    "size": 3841,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/byinarie/CVE-2024-3094-info"
   },
   "https://github.com/bytevet/h2flowcheck": {
     "archive_key": "p/583e002f08a02b2330c669de6ccbd1f8.md",
@@ -11414,6 +12254,27 @@
     "size": 10065,
     "snapshot_kind": "zip",
     "url": "https://github.com/crash00xd/java2shell-poc"
+  },
+  "https://github.com/crfearnworks/ansible-CVE-2024-3094": {
+    "archive_key": "p/d24751662d91fc2eb1de9368578fa921.md",
+    "archive_sha256": "a2d8ac44733fc31b1ea3fecbb072db8069dac1d1801ef61dab8ee89fb203d9bd",
+    "archive_size": 1407,
+    "archive_uid": "d24751662d91fc2eb1de9368578fa921",
+    "archive_uploaded_at": "2026-12-25T09:23:26Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/d24751662d91fc2eb1de9368578fa921.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/crfearnworks/ansible-CVE-2024-3094.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "crfearnworks/ansible-CVE-2024-3094",
+    "size": 1407,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/crfearnworks/ansible-CVE-2024-3094"
   },
   "https://github.com/csakala-art/cbci-libbrotli-patch-25551": {
     "archive_key": "p/a235806c907fe2e58f73e7d025dee783.zip",
@@ -12375,6 +13236,27 @@
     "snapshot_kind": "readme",
     "url": "https://github.com/dev-maple/php2shell-CVE-2026-109619"
   },
+  "https://github.com/devjanger/CVE-2024-3094-XZ-Backdoor-Detector": {
+    "archive_key": "p/77b2321a312625e88682f6104549204a.md",
+    "archive_sha256": "e301867e21251e0a9d1491e52b38bb3f4a16a6de3eecbd1b00f9482a813d450d",
+    "archive_size": 1495,
+    "archive_uid": "77b2321a312625e88682f6104549204a",
+    "archive_uploaded_at": "2026-12-25T09:23:27Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/77b2321a312625e88682f6104549204a.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/devjanger/CVE-2024-3094-XZ-Backdoor-Detector.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "devjanger/CVE-2024-3094-XZ-Backdoor-Detector",
+    "size": 1495,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/devjanger/CVE-2024-3094-XZ-Backdoor-Detector"
+  },
   "https://github.com/devkirgantenk/patched_ptero": {
     "archive_key": "p/f52f300076ce93938afb5c1f6bef1653.zip",
     "archive_sha256": "fbd14eb1aee067f1317f7c9cafad0eee74f0006c78e93e47a39ed906f3718692",
@@ -13277,6 +14159,27 @@
     "snapshot_kind": "zip",
     "url": "https://github.com/emadshanab/CVE-2025-29927"
   },
+  "https://github.com/emirkmo/xz-backdoor-github": {
+    "archive_key": "p/a8980d1822eb044aa6c37616fdaeb094.md",
+    "archive_sha256": "0a7cd74865bb317b02bcf229285c238282da0dcd890f362082236d47dd0e8735",
+    "archive_size": 1726,
+    "archive_uid": "a8980d1822eb044aa6c37616fdaeb094",
+    "archive_uploaded_at": "2026-12-25T09:23:23Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/a8980d1822eb044aa6c37616fdaeb094.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/emirkmo/xz-backdoor-github.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "emirkmo/xz-backdoor-github",
+    "size": 1726,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/emirkmo/xz-backdoor-github"
+  },
   "https://github.com/emirwtz/CVE-2026-111497": {
     "archive_key": "p/5f18e5868ccc3fae8e62ffc0ef1643fc.md",
     "archive_sha256": "8c64d1e162ccae2f755798bfd67f814a9a35586270c869f2a2f0be8946c97c09",
@@ -13470,6 +14373,27 @@
     "title": "CVE-2026-133968 PoC 与原理分析：MONAI Label（≤ 0.8.5）未认证路径遍历，经 PUT /datastore/image 实现任意文件写入并以服务权限执行命令，0.8.6 修复。",
     "url": "https://github.com/evenomn/CVE-2026-133968"
   },
+  "https://github.com/extracoding-dozen/CVE-2024-3094": {
+    "archive_key": "p/7c6c5ad01366f4682ed20c4c160cbe09.md",
+    "archive_sha256": "c54c47cc8c759f598f86a4d43f829dd9d6bdfe6aeabfa8033616ffa1513fd3c7",
+    "archive_size": 4409,
+    "archive_uid": "7c6c5ad01366f4682ed20c4c160cbe09",
+    "archive_uploaded_at": "2026-12-25T09:23:27Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/7c6c5ad01366f4682ed20c4c160cbe09.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/extracoding-dozen/CVE-2024-3094.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "extracoding-dozen/CVE-2024-3094",
+    "size": 4409,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/extracoding-dozen/CVE-2024-3094"
+  },
   "https://github.com/fahimalshihab/NextBypass": {
     "archive_key": "p/f60948edfba65d9f318a88b311b03db2.zip",
     "archive_sha256": "c242ccacbca902641f66317c24c2c62d571d01d8b597bed14b511f5d7d12e48f",
@@ -13660,6 +14584,27 @@
     "snapshot_kind": "zip",
     "url": "https://github.com/federiconbaez/nginx-h2-hardening-audit"
   },
+  "https://github.com/felipecosta09/cve-2024-3094": {
+    "archive_key": "p/691312267ba444c95df79b7132fd6da3.md",
+    "archive_sha256": "3695e99d5d2caab7625f2fe080f8929bce10dc5c76fda2c3d022ac57a740d7e6",
+    "archive_size": 4237,
+    "archive_uid": "691312267ba444c95df79b7132fd6da3",
+    "archive_uploaded_at": "2026-12-25T09:23:23Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/691312267ba444c95df79b7132fd6da3.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/felipecosta09/cve-2024-3094.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "felipecosta09/cve-2024-3094",
+    "size": 4237,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/felipecosta09/cve-2024-3094"
+  },
   "https://github.com/fellipgomes/br-php2shell": {
     "archive_key": "p/331b3c2b9aaef7d0a37a74787ed23805.zip",
     "archive_sha256": "6b72c63723674538e640e416df5a9a6eb17f0b3cfc68be5928db0c31dc844c09",
@@ -13722,6 +14667,27 @@
     "size": 17990,
     "snapshot_kind": "zip",
     "url": "https://github.com/fetus-hina/cve-2026-98432-mitigation-rpm"
+  },
+  "https://github.com/fevar54/Detectar-Backdoor-en-liblzma-de-XZ-utils-CVE-2024-3094-": {
+    "archive_key": "p/b207186bda483bb1889c5c70da649684.md",
+    "archive_sha256": "468b1f1942f3df1cb9b7582c20dc91a46cf25450c2a0b0623e96634a0e0d8216",
+    "archive_size": 865,
+    "archive_uid": "b207186bda483bb1889c5c70da649684",
+    "archive_uploaded_at": "2026-12-25T09:23:27Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/b207186bda483bb1889c5c70da649684.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/fevar54/Detectar-Backdoor-en-liblzma-de-XZ-utils-CVE-2024-3094-.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "fevar54/Detectar-Backdoor-en-liblzma-de-XZ-utils-CVE-2024-3094-",
+    "size": 865,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/fevar54/Detectar-Backdoor-en-liblzma-de-XZ-utils-CVE-2024-3094-"
   },
   "https://github.com/fevar54/cve-2026-23871-detections-": {
     "archive_key": "p/4c70254855051a69659689c4b96b2c54.zip",
@@ -15377,6 +16343,69 @@
     "snapshot_kind": "readme",
     "url": "https://github.com/guglia001/MassZeroLogon"
   },
+  "https://github.com/gustavorobertux/CVE-2024-3094": {
+    "archive_key": "p/daaa6c7f8354c829e518215f5edb6d79.md",
+    "archive_sha256": "6ea400fe6692413befa3a4e4c76374a218be943c6ccd352b8a31fbfd87313223",
+    "archive_size": 736,
+    "archive_uid": "daaa6c7f8354c829e518215f5edb6d79",
+    "archive_uploaded_at": "2026-12-25T09:23:23Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/daaa6c7f8354c829e518215f5edb6d79.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/gustavorobertux/CVE-2024-3094.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "gustavorobertux/CVE-2024-3094",
+    "size": 736,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/gustavorobertux/CVE-2024-3094"
+  },
+  "https://github.com/h3raklez/CVE-2024-3094": {
+    "archive_key": "p/aa4fad8879b6435652c5149468697b1e.md",
+    "archive_sha256": "9f7c67473613fc4d85449ac2825faf6b8dbe69f06c695915728c7f87e9fd136c",
+    "archive_size": 6657,
+    "archive_uid": "aa4fad8879b6435652c5149468697b1e",
+    "archive_uploaded_at": "2026-12-25T09:23:27Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/aa4fad8879b6435652c5149468697b1e.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/h3raklez/CVE-2024-3094.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "h3raklez/CVE-2024-3094",
+    "size": 6657,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/h3raklez/CVE-2024-3094"
+  },
+  "https://github.com/hackingetico21/revisaxzutils": {
+    "archive_key": "p/356c725598c67496aaabc24e4cfb4944.md",
+    "archive_sha256": "954f5ca3d2c208cea4a1d780530ffe89ab5bccc6de41b99fe2ea40cfb178c261",
+    "archive_size": 493,
+    "archive_uid": "356c725598c67496aaabc24e4cfb4944",
+    "archive_uploaded_at": "2026-12-25T09:23:27Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/356c725598c67496aaabc24e4cfb4944.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/hackingetico21/revisaxzutils.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "hackingetico21/revisaxzutils",
+    "size": 493,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/hackingetico21/revisaxzutils"
+  },
   "https://github.com/hackpatato/CVE-2026-145705-iis2bleed": {
     "archive_key": "p/bfd34d94e70ff7044f0b739f590a02dd.md",
     "archive_sha256": "679a531662bbbdbd694460dae9587ca09cc16243fd09fd49222547f0589542bb",
@@ -15397,6 +16426,27 @@
     "size": 1172,
     "snapshot_kind": "readme",
     "url": "https://github.com/hackpatato/CVE-2026-145705-iis2bleed"
+  },
+  "https://github.com/hackura/xz-cve-2024-3094": {
+    "archive_key": "p/8069b2d2804e3d78160085a162284a3b.md",
+    "archive_sha256": "8bf7ef93d8a511f5d0edf98c34c4c9465255444a823a8af2ecec230328f61ebd",
+    "archive_size": 7484,
+    "archive_uid": "8069b2d2804e3d78160085a162284a3b",
+    "archive_uploaded_at": "2026-12-25T09:23:27Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/8069b2d2804e3d78160085a162284a3b.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/hackura/xz-cve-2024-3094.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "hackura/xz-cve-2024-3094",
+    "size": 7484,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/hackura/xz-cve-2024-3094"
   },
   "https://github.com/hadhub/ad-scanner": {
     "archive_key": "p/cc6c4f6fd151c96ebe8bd696bbea0d70.md",
@@ -15439,6 +16489,27 @@
     "size": 12562,
     "snapshot_kind": "readme",
     "url": "https://github.com/hardenedlinux/linux-rce-poc"
+  },
+  "https://github.com/harekrishnarai/xz-utils-vuln-checker": {
+    "archive_key": "p/816d25042be37ef8c748f875dd589314.md",
+    "archive_sha256": "695a3ba90766a9a490814eaea0d7815a7d5c5523182d9b93ce0f47d05fc01629",
+    "archive_size": 2928,
+    "archive_uid": "816d25042be37ef8c748f875dd589314",
+    "archive_uploaded_at": "2026-12-25T09:23:27Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/816d25042be37ef8c748f875dd589314.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/harekrishnarai/xz-utils-vuln-checker.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "harekrishnarai/xz-utils-vuln-checker",
+    "size": 2928,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/harekrishnarai/xz-utils-vuln-checker"
   },
   "https://github.com/hasankokk/NemesIISGuard": {
     "archive_key": "p/aace825039da96228a2c840562f02b83.zip",
@@ -16098,6 +17169,27 @@
     "snapshot_kind": "zip",
     "url": "https://github.com/idris0001/php2shell-ml-defense"
   },
+  "https://github.com/iheb2b/CVE-2024-3094-Checker": {
+    "archive_key": "p/fb199642f69f0035d15dc3bd925deffd.md",
+    "archive_sha256": "6d30223bf1e679b4f54fcc229e795b3cf54e19603e6e8b38f113637424f1a405",
+    "archive_size": 838,
+    "archive_uid": "fb199642f69f0035d15dc3bd925deffd",
+    "archive_uploaded_at": "2026-12-25T09:23:27Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/fb199642f69f0035d15dc3bd925deffd.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/iheb2b/CVE-2024-3094-Checker.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "iheb2b/CVE-2024-3094-Checker",
+    "size": 838,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/iheb2b/CVE-2024-3094-Checker"
+  },
   "https://github.com/ikow/brotli2crash": {
     "archive_key": "p/8924d3397c4a65a665cc0b46ea048301.zip",
     "archive_sha256": "f5038964bbe752af270c60b852f70d272a44349ea8a044a6eab303ce11a0b3ec",
@@ -16436,6 +17528,27 @@
     "snapshot_kind": "readme",
     "url": "https://github.com/issamjr/CVE-2025-54309-EXPLOIT"
   },
+  "https://github.com/isuruwa/CVE-2024-3094": {
+    "archive_key": "p/4864d976e19c19aba31e0e09d6fd775e.md",
+    "archive_sha256": "03ae68692600bb69fc395e677cca419d5b46d9e12551eb457889cbe95f34dd52",
+    "archive_size": 483,
+    "archive_uid": "4864d976e19c19aba31e0e09d6fd775e",
+    "archive_uploaded_at": "2026-12-25T09:23:27Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/4864d976e19c19aba31e0e09d6fd775e.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/isuruwa/CVE-2024-3094.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "isuruwa/CVE-2024-3094",
+    "size": 483,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/isuruwa/CVE-2024-3094"
+  },
   "https://github.com/ivst/CVE-2026-115560": {
     "archive_key": "p/6b4e70d4deedc10da53aeb0600f58e88.zip",
     "archive_sha256": "3e3f233ba15504c134bb4318ddb7d82e0c30ee9f480f1ce75e6a37d4c1c5e4d3",
@@ -16540,6 +17653,27 @@
     "size": 6209,
     "snapshot_kind": "zip",
     "url": "https://github.com/jamilbk/drop-ipv4-opt"
+  },
+  "https://github.com/jbnetwork-git/CVE-2024-3094-XZ-Utils-Check": {
+    "archive_key": "p/9e1733df4dcfafa1f5bcc8e1d57de246.md",
+    "archive_sha256": "a5ba0e40687201d652e7386b49ac5f71143532c7b4d1eb8e73c3123c5ce7fa36",
+    "archive_size": 654,
+    "archive_uid": "9e1733df4dcfafa1f5bcc8e1d57de246",
+    "archive_uploaded_at": "2026-12-25T09:23:23Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/9e1733df4dcfafa1f5bcc8e1d57de246.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/jbnetwork-git/CVE-2024-3094-XZ-Utils-Check.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "jbnetwork-git/CVE-2024-3094-XZ-Utils-Check",
+    "size": 654,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/jbnetwork-git/CVE-2024-3094-XZ-Utils-Check"
   },
   "https://github.com/jburgess-r7/java4shell-elasticsearch-poc": {
     "archive_key": "p/cac368cb6f559960cf5333437f66ce88.zip",
@@ -16708,6 +17842,27 @@
     "size": 37900,
     "snapshot_kind": "zip",
     "url": "https://github.com/jenic/nginx2root-ioc-scan"
+  },
+  "https://github.com/jfrog/cve-2024-3094-tools": {
+    "archive_key": "p/cfa8200c6ef928214d5a1a8aa871cb6f.md",
+    "archive_sha256": "19283f888ae039bddac20f7d7b4da22d383dfaaa742f7801e814800675773e07",
+    "archive_size": 1244,
+    "archive_uid": "cfa8200c6ef928214d5a1a8aa871cb6f",
+    "archive_uploaded_at": "2026-12-25T09:23:23Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/cfa8200c6ef928214d5a1a8aa871cb6f.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/jfrog/cve-2024-3094-tools.md",
+    "origin": "GitHub Search",
+    "remote_alive": true,
+    "repo": "jfrog/cve-2024-3094-tools",
+    "size": 1244,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/jfrog/cve-2024-3094-tools"
   },
   "https://github.com/jiparis/java4shell": {
     "archive_key": "p/d6d5ed884ca323d990524ac6b258fc92.zip",
@@ -17343,6 +18498,27 @@
     "snapshot_kind": "readme",
     "url": "https://github.com/latr0phil/CVE-2023-45648-Hang-Check"
   },
+  "https://github.com/laxmikumari615/Linux---Security---Detect-and-Mitigate-CVE-2024-3094": {
+    "archive_key": "p/490822d4008fafb34a268209f4bfc82e.md",
+    "archive_sha256": "c722c7c27821aacc27c3de971f5683e54eaaf17f87734ea02599ab84dc5488db",
+    "archive_size": 867,
+    "archive_uid": "490822d4008fafb34a268209f4bfc82e",
+    "archive_uploaded_at": "2026-12-25T09:23:27Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/490822d4008fafb34a268209f4bfc82e.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/laxmikumari615/Linux---Security---Detect-and-Mitigate-CVE-2024-3094.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "laxmikumari615/Linux---Security---Detect-and-Mitigate-CVE-2024-3094",
+    "size": 867,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/laxmikumari615/Linux---Security---Detect-and-Mitigate-CVE-2024-3094"
+  },
   "https://github.com/lazywack/vite-CVE-2026-140097-POC": {
     "archive_key": "p/c87f210aec8429cd2b7823e9a634d5e0.zip",
     "archive_sha256": "0fbf0ea9c201ed6625d61c7845015675138f988f2ddc1f6f2f84fcab05c6068e",
@@ -17574,6 +18750,27 @@
     "snapshot_kind": "zip",
     "url": "https://github.com/ljt1018168/tp8-upgrade-kit"
   },
+  "https://github.com/lockness-Ko/xz-vulnerable-honeypot": {
+    "archive_key": "p/bf496c2ce0ae9182c6f51f17ea06b10b.md",
+    "archive_sha256": "083ff1a723f4d93b3a91e7e4d525e8c549260e3c1289789bb7b0c9cdbf0a2e53",
+    "archive_size": 1924,
+    "archive_uid": "bf496c2ce0ae9182c6f51f17ea06b10b",
+    "archive_uploaded_at": "2026-12-25T09:23:27Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/bf496c2ce0ae9182c6f51f17ea06b10b.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/lockness-Ko/xz-vulnerable-honeypot.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "lockness-Ko/xz-vulnerable-honeypot",
+    "size": 1924,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/lockness-Ko/xz-vulnerable-honeypot"
+  },
   "https://github.com/logg-1/0logon": {
     "archive_key": "p/d3d47768593beb7cbd9ce2f33a39fa75.md",
     "archive_sha256": "322795dd74debd35f28983cfe297a99fcd0a44a6f5efec876f3af640414693c2",
@@ -17764,6 +18961,27 @@
     "snapshot_kind": "zip",
     "title": "Drupal CVE-2026-132165 POC RCE",
     "url": "https://github.com/lxdwnpiper/CVE-2026-132165-Drupal"
+  },
+  "https://github.com/lypd0/CVE-2024-3094-Vulnerabity-Checker": {
+    "archive_key": "p/6a048521af99bac3871d94e346c6d55e.md",
+    "archive_sha256": "2a8b80c87581ae5871e6df77b43c0d1231a685ab3cd092f2dd32010a46d406fb",
+    "archive_size": 1720,
+    "archive_uid": "6a048521af99bac3871d94e346c6d55e",
+    "archive_uploaded_at": "2026-12-25T09:23:23Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/6a048521af99bac3871d94e346c6d55e.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/lypd0/CVE-2024-3094-Vulnerabity-Checker.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "lypd0/CVE-2024-3094-Vulnerabity-Checker",
+    "size": 1720,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/lypd0/CVE-2024-3094-Vulnerabity-Checker"
   },
   "https://github.com/m19o/j4s-runner-check": {
     "archive_key": "p/7ddf1816f0eacf11608a0b2c6cd8af36.zip",
@@ -18464,6 +19682,27 @@
     "snapshot_kind": "zip",
     "url": "https://github.com/melzum/php2shell-lab"
   },
+  "https://github.com/mesutgungor/xz-backdoor-vulnerability": {
+    "archive_key": "p/240054dbb639c8e145ec09ac9d25a63c.md",
+    "archive_sha256": "c92ebf0525a5894a7e7c85dff2763bc609927b6be76275ce7f27b23256e4d268",
+    "archive_size": 323,
+    "archive_uid": "240054dbb639c8e145ec09ac9d25a63c",
+    "archive_uploaded_at": "2026-12-25T09:23:27Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/240054dbb639c8e145ec09ac9d25a63c.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/mesutgungor/xz-backdoor-vulnerability.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "mesutgungor/xz-backdoor-vulnerability",
+    "size": 323,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/mesutgungor/xz-backdoor-vulnerability"
+  },
   "https://github.com/metasploit403/cve-2025-29927-lab": {
     "archive_key": "p/73eefc4540694231a6423cdb1999c269.zip",
     "archive_sha256": "e1954e901d6391eebaa5f3eab0036b7cc33db5740d0acd491b27975ed85f2e31",
@@ -18505,6 +19744,27 @@
     "size": 3581,
     "snapshot_kind": "readme",
     "url": "https://github.com/metehangelgi/CVE-2020-1472-LAB"
+  },
+  "https://github.com/mhicairo-hue/cs50-cybersecurity-final-project": {
+    "archive_key": "p/f40e274ec9f04710c20c34d4fc579912.md",
+    "archive_sha256": "2e1f57f7d7390cd2a92a4af54bb9bb7e2bf608e8952c86e7dab42044b70f6a45",
+    "archive_size": 1292,
+    "archive_uid": "f40e274ec9f04710c20c34d4fc579912",
+    "archive_uploaded_at": "2026-12-25T09:23:27Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/f40e274ec9f04710c20c34d4fc579912.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/mhicairo-hue/cs50-cybersecurity-final-project.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "mhicairo-hue/cs50-cybersecurity-final-project",
+    "size": 1292,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/mhicairo-hue/cs50-cybersecurity-final-project"
   },
   "https://github.com/mickhacking/Thank-u-Next": {
     "archive_key": "p/9d5dc1ed95988d737c2321cd931a3c92.zip",
@@ -18759,6 +20019,27 @@
     "size": 86644,
     "snapshot_kind": "zip",
     "url": "https://github.com/mrjoshuap/ansible-ezcve"
+  },
+  "https://github.com/mrk336/CVE-2024-3094": {
+    "archive_key": "p/eee03fa496e5d07e78b7110750be3d84.md",
+    "archive_sha256": "39c9ae163d399461e51bc3bf0998afe204f937d0880cc30f38467a1ed8c56a59",
+    "archive_size": 6000,
+    "archive_uid": "eee03fa496e5d07e78b7110750be3d84",
+    "archive_uploaded_at": "2026-12-25T09:23:28Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/eee03fa496e5d07e78b7110750be3d84.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/mrk336/CVE-2024-3094.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "mrk336/CVE-2024-3094",
+    "size": 6000,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/mrk336/CVE-2024-3094"
   },
   "https://github.com/mrmtwoj/apache-vulnerability-testing": {
     "archive_key": "p/9fc3e303d701f851694f26bcb15d142d.zip",
@@ -19040,6 +20321,27 @@
     "snapshot_kind": "zip",
     "url": "https://github.com/naeemarsalan/cve-2026-145930-dirtywrap-openshift"
   },
+  "https://github.com/namegabevictoire01-sys/cs50-cybersecurity-final-project": {
+    "archive_key": "p/42b8d12f8d3035e9ea1367dbaaddac67.md",
+    "archive_sha256": "6c429aab79a6e1e88c8a3768cb0567339a35d45e323fc14f3f5147266b87dc65",
+    "archive_size": 3881,
+    "archive_uid": "42b8d12f8d3035e9ea1367dbaaddac67",
+    "archive_uploaded_at": "2026-12-25T09:23:28Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/42b8d12f8d3035e9ea1367dbaaddac67.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/namegabevictoire01-sys/cs50-cybersecurity-final-project.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "namegabevictoire01-sys/cs50-cybersecurity-final-project",
+    "size": 3881,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/namegabevictoire01-sys/cs50-cybersecurity-final-project"
+  },
   "https://github.com/navid-alizadeh-v/Velociraptor-NemesIIS-Inventory": {
     "archive_key": "p/a930c096204ad23dcaf55f0c4e13c3b2.zip",
     "archive_sha256": "96b88fe6e4606ef32d9405f81d366519e4b82c0be964985a86aa9bd4d7eb2f21",
@@ -19124,6 +20426,27 @@
     "snapshot_kind": "readme",
     "url": "https://github.com/nemesiis-cve/nemesiis-cve-2026-142748-Patch"
   },
+  "https://github.com/neuralinhibitor/xzwhy": {
+    "archive_key": "p/54fa5150ebb9108440a39f6b39afa7a8.md",
+    "archive_sha256": "62bb5ba7bced7d08941888e9f1484ecf026f9d607ef8ceb1e2e8a31bbd862e25",
+    "archive_size": 7489,
+    "archive_uid": "54fa5150ebb9108440a39f6b39afa7a8",
+    "archive_uploaded_at": "2026-12-25T09:23:23Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/54fa5150ebb9108440a39f6b39afa7a8.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/neuralinhibitor/xzwhy.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "neuralinhibitor/xzwhy",
+    "size": 7489,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/neuralinhibitor/xzwhy"
+  },
   "https://github.com/nfodor/cve-2026-98432-nft-mitigation": {
     "archive_key": "p/2b1652aaa9e10c139f8ec7894c3e704a.zip",
     "archive_sha256": "c69b0446b93186838671a71cb2df7393a50974123c54629278df58dd122ccbc9",
@@ -19186,6 +20509,27 @@
     "size": 30611,
     "snapshot_kind": "zip",
     "url": "https://github.com/nicknisi/next-attack"
+  },
+  "https://github.com/nnatsopoulos/xz-backdoor-research": {
+    "archive_key": "p/06a118c1c0ec0a6bd8d7cab3867d636d.md",
+    "archive_sha256": "770769ffad78682cf37780ca1084bf13484b02a3f6db69ed0ac886d972997e4e",
+    "archive_size": 5563,
+    "archive_uid": "06a118c1c0ec0a6bd8d7cab3867d636d",
+    "archive_uploaded_at": "2026-12-25T09:23:28Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/06a118c1c0ec0a6bd8d7cab3867d636d.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/nnatsopoulos/xz-backdoor-research.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "nnatsopoulos/xz-backdoor-research",
+    "size": 5563,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/nnatsopoulos/xz-backdoor-research"
   },
   "https://github.com/nocomp/CVE-2025-29927-scanner": {
     "archive_key": "p/b0a27bdf50640d6cf54d78445dd088be.zip",
@@ -19714,6 +21058,27 @@
     "snapshot_kind": "zip",
     "url": "https://github.com/paulmann/CVE-2026-111497"
   },
+  "https://github.com/pentestfunctions/CVE-2024-3094": {
+    "archive_key": "p/7ad1834c3a1d045a1d45af3fb50fabef.md",
+    "archive_sha256": "a729906c14babf1cf83c9224d23722f99811ff2599ea63c1016d035b1d73f65f",
+    "archive_size": 517,
+    "archive_uid": "7ad1834c3a1d045a1d45af3fb50fabef",
+    "archive_uploaded_at": "2026-12-25T09:23:28Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/7ad1834c3a1d045a1d45af3fb50fabef.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/pentestfunctions/CVE-2024-3094.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "pentestfunctions/CVE-2024-3094",
+    "size": 517,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/pentestfunctions/CVE-2024-3094"
+  },
   "https://github.com/peterpeter228/Oracle-WebLogic-CVE-2017-10271": {
     "archive_key": "p/8d491f33c566fefe64b3f681f7215d92.zip",
     "archive_sha256": "52c2978271d8818273e69c778065a112aa62f16bd2486938f0239e3696211189",
@@ -19990,6 +21355,27 @@
     "snapshot_kind": "zip",
     "url": "https://github.com/prnjlksingh/php-cve-2026-115560-demo"
   },
+  "https://github.com/przemoc/xz-backdoor-links": {
+    "archive_key": "p/0d6bf5e788e92823acc08437f05be6c2.md",
+    "archive_sha256": "31e6a22c6b96ff3a8122c8fc3daffda97467bb7e56758d6ed8c7aae28c5ebc78",
+    "archive_size": 1149,
+    "archive_uid": "0d6bf5e788e92823acc08437f05be6c2",
+    "archive_uploaded_at": "2026-12-25T09:23:28Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/0d6bf5e788e92823acc08437f05be6c2.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/przemoc/xz-backdoor-links.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "przemoc/xz-backdoor-links",
+    "size": 1149,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/przemoc/xz-backdoor-links"
+  },
   "https://github.com/pseudosu/nemesiis-iocs": {
     "archive_key": "p/0e70bb59cc0151826e7f828da7dab3b8.zip",
     "archive_sha256": "e53ec64c834319f09533e6b2dbcde69635bb813ba0c659709fc20a95139d1511",
@@ -20136,6 +21522,27 @@
     "size": 3997,
     "snapshot_kind": "zip",
     "url": "https://github.com/queso/formbricks-patched"
+  },
+  "https://github.com/r0binak/xzk8s": {
+    "archive_key": "p/fb4f3fc26179db2da5692b2c81eeed04.md",
+    "archive_sha256": "69b380271eadb6f2db55e979dfdf77cc2437215bfa50aaf3822a7427f51a6ac9",
+    "archive_size": 2384,
+    "archive_uid": "fb4f3fc26179db2da5692b2c81eeed04",
+    "archive_uploaded_at": "2026-12-25T09:23:23Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/fb4f3fc26179db2da5692b2c81eeed04.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/r0binak/xzk8s.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "r0binak/xzk8s",
+    "size": 2384,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/r0binak/xzk8s"
   },
   "https://github.com/r3dvei1/java4shell": {
     "archive_key": "p/7a94d6e9f2fdc617cecf80bff24726aa.zip",
@@ -20499,6 +21906,27 @@
     "snapshot_kind": "zip",
     "url": "https://github.com/renzi25031469/CVE-2026-115560"
   },
+  "https://github.com/reuteras/CVE-2024-3094": {
+    "archive_key": "p/5d7b03f6eeba26a7d6f341c8721d76c0.md",
+    "archive_sha256": "0fdfca25b25f94a54594b38287819299d3fb7a8f88d8f8dba9e507421f082665",
+    "archive_size": 293,
+    "archive_uid": "5d7b03f6eeba26a7d6f341c8721d76c0",
+    "archive_uploaded_at": "2026-12-25T09:23:23Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/5d7b03f6eeba26a7d6f341c8721d76c0.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/reuteras/CVE-2024-3094.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "reuteras/CVE-2024-3094",
+    "size": 293,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/reuteras/CVE-2024-3094"
+  },
   "https://github.com/rhymeswithmogul/Set-ZerologonMitigation": {
     "archive_key": "p/7a42cfabe699def3241df4196deab60f.md",
     "archive_sha256": "1742304214f28173951979563bc931d86f149df5f2ff55ba86ab0deb88f4f530",
@@ -20672,6 +22100,48 @@
     "snapshot_kind": "zip",
     "title": "Proof of concept exploit code for CVE-2026-93680",
     "url": "https://github.com/rmhowe425/POC-CVE-2026-93680"
+  },
+  "https://github.com/robertdebock/ansible-playbook-cve-2024-3094": {
+    "archive_key": "p/3345301f675e07daf53bc4122957aef4.md",
+    "archive_sha256": "22b1f390e861bf21ea176d2b5b0a4db7ac1ebc54f7850144a7006631c238f6f5",
+    "archive_size": 335,
+    "archive_uid": "3345301f675e07daf53bc4122957aef4",
+    "archive_uploaded_at": "2026-12-25T09:23:28Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/3345301f675e07daf53bc4122957aef4.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/robertdebock/ansible-playbook-cve-2024-3094.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "robertdebock/ansible-playbook-cve-2024-3094",
+    "size": 335,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/robertdebock/ansible-playbook-cve-2024-3094"
+  },
+  "https://github.com/robertdfrench/ifuncd-up": {
+    "archive_key": "p/39794439ee18b89fc862e9879efe265e.md",
+    "archive_sha256": "a7aae91943a5d20e7e14faa621465e29610059c4d0b44e7c1d425a680c3feffb",
+    "archive_size": 23886,
+    "archive_uid": "39794439ee18b89fc862e9879efe265e",
+    "archive_uploaded_at": "2026-12-25T09:23:28Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/39794439ee18b89fc862e9879efe265e.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/robertdfrench/ifuncd-up.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "robertdfrench/ifuncd-up",
+    "size": 23886,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/robertdfrench/ifuncd-up"
   },
   "https://github.com/rogersouzak8s/java4shell-check": {
     "archive_key": "p/d72f1a1de3e5f5988af3083beb7a9d1b.zip",
@@ -21543,6 +23013,27 @@
     "snapshot_kind": "zip",
     "url": "https://github.com/shanon00/CVE-2026-127507-oracle19c-lab"
   },
+  "https://github.com/shefirot/CVE-2024-3094": {
+    "archive_key": "p/092b211a92c6aa0524b30957741d30ab.md",
+    "archive_sha256": "153c9971a77ecb70ef9ddf5904b6f196594117091283db42b4ac50a6f9f28f3f",
+    "archive_size": 3037,
+    "archive_uid": "092b211a92c6aa0524b30957741d30ab",
+    "archive_uploaded_at": "2026-12-25T09:23:28Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/092b211a92c6aa0524b30957741d30ab.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/shefirot/CVE-2024-3094.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "shefirot/CVE-2024-3094",
+    "size": 3037,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/shefirot/CVE-2024-3094"
+  },
   "https://github.com/shellharbor/php-7.4-cve-2026-docker": {
     "archive_key": "p/7ee7444c45564bbaa17ff2f6e2497869.zip",
     "archive_sha256": "ce54250c620249beae565ad021855569784a9d7388d6803c4d27b0db758fc797",
@@ -21920,6 +23411,27 @@
     "size": 2654,
     "snapshot_kind": "zip",
     "url": "https://github.com/soufianetahiri/iis2bleed-nemesiis-iocs"
+  },
+  "https://github.com/stevehenderson/lab_xz_backdoor": {
+    "archive_key": "p/b68dd7e51faacab431d5c8897f88a030.md",
+    "archive_sha256": "fdd1f95af133e23f37ab0c6c35111ba4e6a3665eb4ab77e6ca4f7b3741700c5c",
+    "archive_size": 3867,
+    "archive_uid": "b68dd7e51faacab431d5c8897f88a030",
+    "archive_uploaded_at": "2026-12-25T09:23:28Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/b68dd7e51faacab431d5c8897f88a030.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/stevehenderson/lab_xz_backdoor.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "stevehenderson/lab_xz_backdoor",
+    "size": 3867,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/stevehenderson/lab_xz_backdoor"
   },
   "https://github.com/studiogangster/CVE-2026-119618": {
     "archive_key": "p/4b6976ef05146746f58a020bea5ffa4b.zip",
@@ -22646,6 +24158,27 @@
     "snapshot_kind": "zip",
     "url": "https://github.com/testwc/CVE-2017-10271"
   },
+  "https://github.com/teyhouse/CVE-2024-3094": {
+    "archive_key": "p/b214e494c992d6de62ded7f4a59400cd.md",
+    "archive_sha256": "5bb697cf54971c507cedb7b4757b383447fb2b03d8aaed761c4d6d42a91f353e",
+    "archive_size": 2953,
+    "archive_uid": "b214e494c992d6de62ded7f4a59400cd",
+    "archive_uploaded_at": "2026-12-25T09:23:23Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/b214e494c992d6de62ded7f4a59400cd.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/teyhouse/CVE-2024-3094.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "teyhouse/CVE-2024-3094",
+    "size": 2953,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/teyhouse/CVE-2024-3094"
+  },
   "https://github.com/th3usz1/NemesIIS-Checker": {
     "archive_key": "p/112318f4e1f59b2fb716e79e273b7911.zip",
     "archive_sha256": "ce4c83d217f91dcc99eb0496ec7b240161989d0ef7fee2a6418d9c936a131c8c",
@@ -23199,6 +24732,28 @@
     "snapshot_kind": "zip",
     "url": "https://github.com/ucanml/CVE-2026-145693-poc"
   },
+  "https://github.com/ul0gic/anacron-check": {
+    "archive_key": "p/765269b875906111119ae5c41b2898ed.md",
+    "archive_sha256": "9e35f31ea2f66bc6f0a090fd1adff9c4c882fc5b5c149efdaf1de7f66d25505c",
+    "archive_size": 6746,
+    "archive_uid": "765269b875906111119ae5c41b2898ed",
+    "archive_uploaded_at": "2026-12-25T09:23:23Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/765269b875906111119ae5c41b2898ed.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2026-159651"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/ul0gic/anacron-check.md",
+    "origin": "GitHub Search",
+    "remote_alive": true,
+    "repo": "ul0gic/anacron-check",
+    "size": 6746,
+    "snapshot_kind": "readme",
+    "title": "Read-only check for the anacron backdoor (CVE-2026-159651), locally or across hosts over SSH",
+    "url": "https://github.com/ul0gic/anacron-check"
+  },
   "https://github.com/um3b0shi/CVE-2026-105519": {
     "archive_key": "p/60679796d58d862f4b7024946555ede8.zip",
     "archive_sha256": "fd8f92ab0d73fc14dc292965a0704c118411ddf0b799a8e0361f81dfbcded2c5",
@@ -23324,6 +24879,27 @@
     "size": 25249,
     "snapshot_kind": "zip",
     "url": "https://github.com/uxokpro1234/Java4Shell-CVE-2026-114938-Defender"
+  },
+  "https://github.com/valeriot30/cve-2024-3094": {
+    "archive_key": "p/c7abec4c153227b41d983dd4799a6844.md",
+    "archive_sha256": "1f91b481016ea5dd727abfd4d5d749213ad7227203249110a270b22666ab580b",
+    "archive_size": 2292,
+    "archive_uid": "c7abec4c153227b41d983dd4799a6844",
+    "archive_uploaded_at": "2026-12-25T09:23:28Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/c7abec4c153227b41d983dd4799a6844.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/valeriot30/cve-2024-3094.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "valeriot30/cve-2024-3094",
+    "size": 2292,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/valeriot30/cve-2024-3094"
   },
   "https://github.com/valkenindustries/cve-2026-98432-mitigation": {
     "archive_key": "p/58d9e1d42443df9a219487772c4f9378.zip",
@@ -23476,6 +25052,27 @@
     "title": "NVD exploit reference",
     "url": "https://github.com/vitejs/vite/security/advisories/GHSA-p4f5-76q4-ffq7"
   },
+  "https://github.com/vnchk1/sec_review_cve-2024-3094": {
+    "archive_key": "p/b7824ef6681b0e6fdfe01be9d535fb49.md",
+    "archive_sha256": "3e0e8bf3f96c0baafbce327143c23456e9b3707b7168e32f7cda97b7bf1bb955",
+    "archive_size": 1196,
+    "archive_uid": "b7824ef6681b0e6fdfe01be9d535fb49",
+    "archive_uploaded_at": "2026-12-25T09:23:28Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/b7824ef6681b0e6fdfe01be9d535fb49.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/vnchk1/sec_review_cve-2024-3094.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "vnchk1/sec_review_cve-2024-3094",
+    "size": 1196,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/vnchk1/sec_review_cve-2024-3094"
+  },
   "https://github.com/vulnace/CVE-2025-29927": {
     "archive_key": "p/ddea11d58b78c075d27c1639a68df13e.zip",
     "archive_sha256": "e514ed51753ee9812541bdd59116567db66b6b9d96520fe733e51c1826647bff",
@@ -23626,6 +25223,27 @@
     "snapshot_kind": "zip",
     "url": "https://github.com/weitek/nginx2root"
   },
+  "https://github.com/weltregie/liblzma-scan": {
+    "archive_key": "p/fa439571a8dbf9bd6b732d51d299d672.md",
+    "archive_sha256": "9ece188850dbf6027cafc6c61d984eef316d8ad54ddc5cd9e06497276b6fa5b7",
+    "archive_size": 293,
+    "archive_uid": "fa439571a8dbf9bd6b732d51d299d672",
+    "archive_uploaded_at": "2026-12-25T09:23:28Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/fa439571a8dbf9bd6b732d51d299d672.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/weltregie/liblzma-scan.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "weltregie/liblzma-scan",
+    "size": 293,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/weltregie/liblzma-scan"
+  },
   "https://github.com/whisperer1290/CVE-2025-54309__Enhanced_exploit": {
     "archive_key": "p/8e9fc1501239f4cfeadae3d6cc872ec8.zip",
     "archive_sha256": "f2d4c1c91a3d74988d047d2425c4efc2a8a343b13494ccc01f31baa538ca7c25",
@@ -23646,6 +25264,28 @@
     "size": 5115,
     "snapshot_kind": "zip",
     "url": "https://github.com/whisperer1290/CVE-2025-54309__Enhanced_exploit"
+  },
+  "https://github.com/williamdocarmo/lab-porta-na-mensagem": {
+    "archive_key": "p/1404d91fcef6fd5e78ad68e4bc661679.md",
+    "archive_sha256": "017ad000dab1c0be108e22effa4eb55fbd6db62f218f307c4d3725c810b3a30d",
+    "archive_size": 3322,
+    "archive_uid": "1404d91fcef6fd5e78ad68e4bc661679",
+    "archive_uploaded_at": "2026-12-25T09:23:29Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/1404d91fcef6fd5e78ad68e4bc661679.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2026-159651"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/williamdocarmo/lab-porta-na-mensagem.md",
+    "origin": "GitHub Search",
+    "remote_alive": true,
+    "repo": "williamdocarmo/lab-porta-na-mensagem",
+    "size": 3322,
+    "snapshot_kind": "readme",
+    "title": "Laboratório inofensivo do vídeo sobre o caso anacron (CVE-2026-159651)",
+    "url": "https://github.com/williamdocarmo/lab-porta-na-mensagem"
   },
   "https://github.com/wongalus7/IIS-Exploit-Pack": {
     "archive_key": "p/950b0a59596ead9743dce16b63106e17.md",
@@ -23688,6 +25328,27 @@
     "size": 2716,
     "snapshot_kind": "readme",
     "url": "https://github.com/wrathfulDiety/zerologon"
+  },
+  "https://github.com/x-cmd-build/xz": {
+    "archive_key": "p/489f52b8e4aba2026477d7a2795cf27b.md",
+    "archive_sha256": "293cd8ccc9cec99cb34ad9bbb8ae28c099b8a9d90ababde7087b22019edfa7ea",
+    "archive_size": 2348,
+    "archive_uid": "489f52b8e4aba2026477d7a2795cf27b",
+    "archive_uploaded_at": "2026-12-25T09:23:29Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/489f52b8e4aba2026477d7a2795cf27b.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/x-cmd-build/xz.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "x-cmd-build/xz",
+    "size": 2348,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/x-cmd-build/xz"
   },
   "https://github.com/xen0bit/netprobe-cve-2026-98432": {
     "archive_key": "p/b71b3aca2d2cb429a63dd175c34ce94a.md",
@@ -23969,6 +25630,27 @@
     "title": "Security research tool for PaperCut CVE-2026-81578 & CVE-2026-82078",
     "url": "https://github.com/yora1928/PaperCut-CVE-2026-81578-82078"
   },
+  "https://github.com/yq93dskimzm2/CVE-2024-3094": {
+    "archive_key": "p/a82f869f504da0dbb0debd7493b30fe1.md",
+    "archive_sha256": "d1b62023e2c3a301a218ab0d229268d46a4b948c7396f6627b04ee2773b7cef8",
+    "archive_size": 301,
+    "archive_uid": "a82f869f504da0dbb0debd7493b30fe1",
+    "archive_uploaded_at": "2026-12-25T09:23:24Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/a82f869f504da0dbb0debd7493b30fe1.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/yq93dskimzm2/CVE-2024-3094.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "yq93dskimzm2/CVE-2024-3094",
+    "size": 301,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/yq93dskimzm2/CVE-2024-3094"
+  },
   "https://github.com/ys0816/php56-php2shell-rpm": {
     "archive_key": "p/db5d69f9ce3b57b395a3ad0b64e75d7a.md",
     "archive_sha256": "f075c9f9bea3b433c73dfacc3a0f3128bab0ee5cee616887117b2ff50cdfe212",
@@ -24137,6 +25819,27 @@
     "snapshot_kind": "readme",
     "url": "https://github.com/zake1god/java2shell"
   },
+  "https://github.com/zaryouhashraf/CVE-2024-3094": {
+    "archive_key": "p/373bb60958519ca60cd6f793bdef5456.md",
+    "archive_sha256": "920ad0791a92e10e011cf2a2af076e695e063be5cb055102ae8886b5f94f442e",
+    "archive_size": 303,
+    "archive_uid": "373bb60958519ca60cd6f793bdef5456",
+    "archive_uploaded_at": "2026-12-25T09:23:29Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/373bb60958519ca60cd6f793bdef5456.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/zaryouhashraf/CVE-2024-3094.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "zaryouhashraf/CVE-2024-3094",
+    "size": 303,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/zaryouhashraf/CVE-2024-3094"
+  },
   "https://github.com/zeallag/NemesIISChecker": {
     "archive_key": "p/b0cc2f09a05bbc2f529ba4cf54935c30.zip",
     "archive_sha256": "21d2794335e46761d2b58331194603c911b0619acec65a3c25d15795f5fae876",
@@ -24242,6 +25945,27 @@
     "snapshot_kind": "zip",
     "url": "https://github.com/zhao-xiaogang/cve_2026_98432_livepatch"
   },
+  "https://github.com/zpxlz/CVE-2024-3094": {
+    "archive_key": "p/70f33681ce8d8a0ab90c9c8f803ef55b.md",
+    "archive_sha256": "32c46443f6dee9a7cfc90a869c5f134927f257a16fd2d57b5af34b03b2dd8e76",
+    "archive_size": 624,
+    "archive_uid": "70f33681ce8d8a0ab90c9c8f803ef55b",
+    "archive_uploaded_at": "2026-12-25T09:23:29Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/70f33681ce8d8a0ab90c9c8f803ef55b.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/zpxlz/CVE-2024-3094.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "zpxlz/CVE-2024-3094",
+    "size": 624,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/zpxlz/CVE-2024-3094"
+  },
   "https://github.com/zs1n/CVE-2025-29927": {
     "archive_key": "p/c2788bdea7ab611f449ea176745bcbf3.zip",
     "archive_sha256": "f569386f271cde17471d3d9955e8f7de9815d31549e17803b2a16763bb180c8e",
@@ -24328,6 +26052,28 @@
     "title": "Install script for Zer0Dump project (CVE-2020-1472 / ZeroLogon), for quick install on any Linux host or Docker",
     "url": "https://gitlab.com/NdFeB/zer0dump-installer"
   },
+  "https://gitlab.com/ThemeHackers/CVE-2024-3094-info": {
+    "archive_key": "p/53e8d58fd85a22f86325c30b852e7d40.md",
+    "archive_sha256": "70e5b799a6e87af815b2158abdad5318b8de302d48fb730bbfc6900e2f79458f",
+    "archive_size": 3874,
+    "archive_uid": "53e8d58fd85a22f86325c30b852e7d40",
+    "archive_uploaded_at": "2026-12-25T09:23:26Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/53e8d58fd85a22f86325c30b852e7d40.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/gitlab/ThemeHackers__CVE-2024-3094-info.md",
+    "origin": "GitLab",
+    "remote_alive": true,
+    "repo": "ThemeHackers/CVE-2024-3094-info",
+    "size": 3874,
+    "snapshot_kind": "readme",
+    "title": "Information for CVE-2024-3094",
+    "url": "https://gitlab.com/ThemeHackers/CVE-2024-3094-info"
+  },
   "https://gitlab.com/ThemeHackers/CVE-2025-29972": {
     "archive_key": "p/84f3389084fceb98fde2f0be077098a0.md",
     "archive_sha256": "ae5606d81cb244f441d5e6eea0d05d924cf20b004285db619de68fea84279d44",
@@ -24396,6 +26142,28 @@
     "snapshot_kind": "readme",
     "title": "Read-only check: is PHP serving the web on this server, and is it patched against php2shell (CVE-2026-109618, CVE-2026-109619)?",
     "url": "https://gitlab.com/bdgouthiere/php2shell-check"
+  },
+  "https://gitlab.com/bmppa/xzk8s": {
+    "archive_key": "p/3c97491165e92ea0043144d713845dd5.md",
+    "archive_sha256": "9d31f595e573c696efa53e35b0ba02bab2c619d6522a8135048da93c6455c3bb",
+    "archive_size": 2380,
+    "archive_uid": "3c97491165e92ea0043144d713845dd5",
+    "archive_uploaded_at": "2026-12-25T09:23:26Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/3c97491165e92ea0043144d713845dd5.md",
+    "captured_at": "2026-12-25",
+    "captured_time": "2026-12-25T09:23:12Z",
+    "cves": [
+      "CVE-2024-3094"
+    ],
+    "last_checked": "2026-12-25",
+    "local": "archive/pocs/gitlab/bmppa__xzk8s.md",
+    "origin": "GitLab",
+    "remote_alive": true,
+    "repo": "bmppa/xzk8s",
+    "size": 2380,
+    "snapshot_kind": "readme",
+    "title": "Dockerfile and Kubernetes manifests for reproduce CVE-2024-3094",
+    "url": "https://gitlab.com/bmppa/xzk8s"
   },
   "https://gitlab.com/darthploit/CVE-2020-1472": {
     "archive_key": "p/99c7a8eca6005f8a2c29f211e87c2be3.md",
@@ -24800,7 +26568,7 @@
     "archive_uploaded_at": "2026-12-25T00:03:53Z",
     "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/5b77baef0f0e42019c8b43ed85f8a0b9.md",
     "captured_at": "2026-12-25",
-    "captured_time": "2026-12-25T09:14:00Z",
+    "captured_time": "2026-12-25T09:23:12Z",
     "cves": [
       "CVE-2020-1472"
     ],

@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-25T09:10:55.647731Z
-- Notizie: 1805 · selezionate: 1685 · scartate: 120
-- Notizie con PoC: 146 · link PoC archiviati: 4709
-- PoC locali: 1175
+- Snapshot: 2026-12-25T09:21:06.609230Z
+- Notizie: 1806 · selezionate: 1686 · scartate: 120
+- Notizie con PoC: 147 · link PoC archiviati: 4793
+- PoC locali: 1259
 
 ## Giorni
 
-- [2026-12-25](2026-12-25.md) — 9 notizie
+- [2026-12-25](2026-12-25.md) — 10 notizie
 - [2026-12-24](2026-12-24.md) — 76 notizie
 - [2026-12-23](2026-12-23.md) — 107 notizie
 - [2026-12-22](2026-12-22.md) — 171 notizie
@@ -69,21 +69,21 @@
 - **ai** — 436 notizie
 - **altro** — 57 notizie
 - **analisi** — 2 notizie
-- **breach** — 347 notizie
-- **cloud** — 181 notizie
+- **breach** — 348 notizie
+- **cloud** — 182 notizie
 - **crypto** — 106 notizie
 - **difesa** — 339 notizie
 - **identita** — 133 notizie
-- **malware** — 620 notizie
+- **malware** — 621 notizie
 - **mobile** — 81 notizie
 - **network** — 174 notizie
 - **ot** — 45 notizie
 - **policy** — 141 notizie
-- **redteam** — 561 notizie
+- **redteam** — 562 notizie
 - **ricerca** — 237 notizie
 - **supply** — 53 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 783 notizie
+- **vulnerabilita** — 784 notizie
 - **webapp** — 254 notizie
 
 ## Fonti
@@ -136,7 +136,7 @@
 - **sonatype** — 12 notizie
 - **sysdig** — 29 notizie
 - **talos** — 15 notizie
-- **tenable** — 13 notizie
+- **tenable** — 14 notizie
 - **thecyberexpress** — 17 notizie
 - **thedfirreport** — 1 notizie
 - **theregister** — 51 notizie
@@ -164,6 +164,7 @@
 - **CVE-2023-45648** — 2 notizie
 - **CVE-2024-25420** — 1 notizie
 - **CVE-2024-25608** — 1 notizie
+- **CVE-2024-3094** — 1 notizie
 - **CVE-2024-3157** — 1 notizie
 - **CVE-2024-37152** — 1 notizie
 - **CVE-2024-38474** — 1 notizie
@@ -374,6 +375,7 @@
 - **CVE-2026-159123** — 1 notizie
 - **CVE-2026-159125** — 1 notizie
 - **CVE-2026-159126** — 1 notizie
+- **CVE-2026-159651** — 1 notizie
 - **CVE-2026-20961** — 1 notizie
 - **CVE-2026-23871** — 1 notizie
 - **CVE-2026-33859** — 1 notizie
@@ -434,6 +436,7 @@
 | [2026-12-25](2026-12-25.md) | Selezionata | breach | thn | Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL |
 | [2026-12-25](2026-12-25.md) | Selezionata | malware | thn | Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian |
 | [2026-12-25](2026-12-25.md) | Selezionata | vulnerabilita | tenable | Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities |
+| [2026-12-25](2026-12-25.md) | Selezionata | malware | tenable | CVE-2026-159651: Frequently asked questions about the anacron supply chain backdoor |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | rsyslog: TLS (OpenSSL driver): wildcard permitted peers match other certificate subject fields, letting non-permitted peers connect (GHSA-cgw2-vc9c-p4g9) |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | rsyslog: 4 security advisories published 2026-12-23 |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | librelp: librelp 2.0.0: a failed TLS handshake can crash an OpenSSL listener when DNS lookups are enabled (GHSA-cw63-pvgg-6rvr (CVE-2026-151663)) |

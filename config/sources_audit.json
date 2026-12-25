@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T09:14:19Z",
+  "generatedAt": "2026-12-25T09:23:29Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.4,
@@ -230,7 +230,7 @@
       "weight": 72
     },
     "cyberscoop": {
-      "avg_score": 32.5,
+      "avg_score": 32.4,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -249,7 +249,7 @@
       "weight": 82
     },
     "cybersecurity360": {
-      "avg_score": 30.0,
+      "avg_score": 29.9,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -306,7 +306,7 @@
       "weight": 68
     },
     "fulldisclosure": {
-      "avg_score": 28.9,
+      "avg_score": 28.8,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -520,7 +520,7 @@
       "commercial_interest": false,
       "cve_items": 81,
       "discarded": 0,
-      "hot": 10,
+      "hot": 9,
       "items": 81,
       "kept": 81,
       "kept_ratio": 1.0,
@@ -530,7 +530,7 @@
       "primary_stories": 1,
       "role": "primary_evidence",
       "status": "core",
-      "stories": 8,
+      "stories": 9,
       "weight": 100
     },
     "krebsonsecurity": {
@@ -781,7 +781,7 @@
       "weight": 72
     },
     "record": {
-      "avg_score": 34.3,
+      "avg_score": 34.2,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
@@ -858,7 +858,7 @@
     },
     "securityaffairs": {
       "avg_score": 45.0,
-      "breaking": 3,
+      "breaking": 2,
       "commercial_interest": false,
       "cve_items": 9,
       "discarded": 2,
@@ -990,18 +990,18 @@
       "weight": 72
     },
     "tenable": {
-      "avg_score": 42.7,
-      "breaking": 1,
+      "avg_score": 46.0,
+      "breaking": 2,
       "commercial_interest": true,
-      "cve_items": 4,
+      "cve_items": 5,
       "discarded": 2,
-      "hot": 4,
-      "items": 13,
-      "kept": 11,
-      "kept_ratio": 0.846,
+      "hot": 5,
+      "items": 14,
+      "kept": 12,
+      "kept_ratio": 0.857,
       "kind": "commercial_research",
       "name": "Tenable",
-      "poc_items": 4,
+      "poc_items": 5,
       "primary_stories": 1,
       "role": "research",
       "status": "supplemental",
