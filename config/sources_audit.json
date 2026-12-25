@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-25T04:33:24Z",
+  "generatedAt": "2026-12-25T04:43:48Z",
   "sources": {
     "agendadigitale": {
-      "avg_score": 28.6,
+      "avg_score": 28.5,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -249,7 +249,7 @@
       "weight": 82
     },
     "cybersecurity360": {
-      "avg_score": 30.3,
+      "avg_score": 30.2,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -268,7 +268,7 @@
       "weight": 78
     },
     "darkreading": {
-      "avg_score": 32.3,
+      "avg_score": 32.2,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
@@ -363,7 +363,7 @@
       "weight": 90
     },
     "hackernews": {
-      "avg_score": 11.8,
+      "avg_score": 11.9,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
