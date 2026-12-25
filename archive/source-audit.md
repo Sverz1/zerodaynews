@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-25T20:23:14Z
+Generated: 2026-12-25T20:34:25Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -9,7 +9,7 @@ Generated: 2026-12-25T20:23:14Z
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 144 | 135 | 9 | 0 | 0 | 0 | 28.2 | 18 |
 | The Hacker News (thn) | specialist_press | supplemental | 95 | 94 | 1 | 2 | 9 | 15 | 42.9 | 22 |
 | CISA KEV (kev) | authority | core | 81 | 81 | 0 | 0 | 8 | 54 | 72.8 | 8 |
-| oss-sec (osssec) | community | supplemental | 77 | 75 | 2 | 0 | 0 | 3 | 44.6 | 4 |
+| oss-sec (osssec) | community | supplemental | 77 | 75 | 2 | 0 | 0 | 3 | 44.5 | 4 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 68 | 64 | 4 | 0 | 1 | 1 | 31.9 | 4 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 57 | 51 | 6 | 0 | 2 | 2 | 29.1 | 6 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 56 | 50 | 6 | 0 | 0 | 1 | 28.0 | 6 |
@@ -27,7 +27,7 @@ Generated: 2026-12-25T20:23:14Z
 | Hacker News (hackernews) | aggregator | discovery | 47 | 24 | 23 | 0 | 0 | 0 | 13.3 | 2 |
 | CyberScoop (cyberscoop) | independent_press | supplemental | 22 | 22 | 0 | 0 | 0 | 0 | 31.8 | 2 |
 | Hackread (hackread) | independent_press | supplemental | 27 | 22 | 5 | 1 | 1 | 1 | 27.5 | 3 |
-| Rapid7 (rapid7) | commercial_research | supplemental | 21 | 18 | 3 | 0 | 4 | 7 | 46.4 | 2 |
+| Rapid7 (rapid7) | commercial_research | supplemental | 21 | 18 | 3 | 0 | 4 | 7 | 46.3 | 2 |
 | Check Point Research (checkpoint) | commercial_research | supplemental | 17 | 17 | 0 | 0 | 1 | 2 | 33.1 | 1 |
 | Snyk (snyk) | commercial_research | supplemental | 22 | 17 | 5 | 0 | 0 | 1 | 25.4 | 1 |
 | The Cyber Express (thecyberexpress) | independent_press | supplemental | 18 | 17 | 1 | 0 | 2 | 3 | 39.2 | 5 |
@@ -57,7 +57,7 @@ Generated: 2026-12-25T20:23:14Z
 | Metasploit Blog (metasploit_blog) | commercial_research | supplemental | 5 | 5 | 0 | 0 | 0 | 2 | 48.9 | 0 |
 | Google Project Zero (projectzero) | research | supplemental | 5 | 5 | 0 | 0 | 0 | 1 | 39.8 | 1 |
 | Amnesty Security Lab (amnesty) | research | supplemental | 3 | 3 | 0 | 0 | 0 | 0 | 31.1 | 0 |
-| GitHub Security (githubsecurity) | official_vendor | core | 4 | 3 | 1 | 0 | 0 | 0 | 29.6 | 0 |
+| GitHub Security (githubsecurity) | official_vendor | core | 4 | 3 | 1 | 0 | 0 | 0 | 29.5 | 0 |
 | SentinelLabs (sentinellabs) | commercial_research | supplemental | 3 | 3 | 0 | 0 | 0 | 0 | 31.0 | 0 |
 | Exploit-DB (exploitdb) | reference_archive | supplemental | 2 | 2 | 0 | 0 | 0 | 0 | 31.2 | 0 |
 | ProjectDiscovery (projectdiscovery) | commercial_research | supplemental | 1 | 1 | 0 | 0 | 0 | 0 | 28.8 | 0 |
