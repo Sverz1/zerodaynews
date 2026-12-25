@@ -9998,7 +9998,7 @@
     "last_checked": "2026-12-25",
     "local": "archive/pocs/alinaclark672377250/CVE-2025-29927-POC.md",
     "origin": "PoC-in-GitHub",
-    "remote_alive": true,
+    "remote_alive": false,
     "repo": "alinaclark672377250/CVE-2025-29927-POC",
     "size": 325,
     "snapshot_kind": "readme",
@@ -26568,7 +26568,7 @@
     "archive_uploaded_at": "2026-12-25T00:03:53Z",
     "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/5b77baef0f0e42019c8b43ed85f8a0b9.md",
     "captured_at": "2026-12-25",
-    "captured_time": "2026-12-25T11:33:19Z",
+    "captured_time": "2026-12-25T11:47:38Z",
     "cves": [
       "CVE-2020-1472"
     ],
