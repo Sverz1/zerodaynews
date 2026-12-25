@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T03:53:48Z",
+  "generatedAt": "2026-12-25T04:03:57Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.6,
@@ -1047,7 +1047,7 @@
       "weight": 78
     },
     "theregister": {
-      "avg_score": 33.3,
+      "avg_score": 33.2,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 3,
