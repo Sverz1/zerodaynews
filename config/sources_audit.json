@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T16:25:03Z",
+  "generatedAt": "2026-12-25T16:33:54Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.2,
@@ -65,8 +65,8 @@
       "cve_items": 0,
       "discarded": 13,
       "hot": 0,
-      "items": 166,
-      "kept": 153,
+      "items": 167,
+      "kept": 154,
       "kept_ratio": 0.922,
       "kind": "aggregator",
       "name": "BleepingComputer",
@@ -74,7 +74,7 @@
       "primary_stories": 20,
       "role": "discovery",
       "status": "discovery",
-      "stories": 24,
+      "stories": 25,
       "weight": 48
     },
     "bleeping_mobile": {
@@ -382,7 +382,7 @@
       "weight": 48
     },
     "hackread": {
-      "avg_score": 27.6,
+      "avg_score": 27.5,
       "breaking": 1,
       "commercial_interest": false,
       "cve_items": 1,
@@ -610,7 +610,7 @@
       "weight": 72
     },
     "microsoft_security": {
-      "avg_score": 37.6,
+      "avg_score": 37.5,
       "breaking": 1,
       "commercial_interest": false,
       "cve_items": 2,
@@ -819,7 +819,7 @@
       "weight": 84
     },
     "sansisc": {
-      "avg_score": 25.1,
+      "avg_score": 25.0,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -1047,7 +1047,7 @@
       "weight": 78
     },
     "theregister": {
-      "avg_score": 33.1,
+      "avg_score": 33.0,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 3,
@@ -1085,7 +1085,7 @@
       "weight": 78
     },
     "trailofbits": {
-      "avg_score": 41.2,
+      "avg_score": 41.1,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 2,

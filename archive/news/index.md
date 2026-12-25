@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-25T16:23:02.936081Z
-- Notizie: 1820 · selezionate: 1698 · scartate: 122
+- Snapshot: 2026-12-25T16:31:07.710716Z
+- Notizie: 1821 · selezionate: 1699 · scartate: 122
 - Notizie con PoC: 151 · link PoC archiviati: 4920
 - PoC locali: 1265
 
 ## Giorni
 
-- [2026-12-25](2026-12-25.md) — 23 notizie
+- [2026-12-25](2026-12-25.md) — 24 notizie
 - [2026-12-24](2026-12-24.md) — 76 notizie
 - [2026-12-23](2026-12-23.md) — 107 notizie
 - [2026-12-22](2026-12-22.md) — 171 notizie
@@ -74,7 +74,7 @@
 - **crypto** — 109 notizie
 - **difesa** — 339 notizie
 - **identita** — 135 notizie
-- **malware** — 626 notizie
+- **malware** — 627 notizie
 - **mobile** — 82 notizie
 - **network** — 178 notizie
 - **ot** — 45 notizie
@@ -90,7 +90,7 @@
 
 - **agendadigitale** — 24 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 166 notizie
+- **bleeping_gnews** — 167 notizie
 - **bleeping_mobile** — 14 notizie
 - **certagid** — 14 notizie
 - **checkpoint** — 17 notizie
@@ -444,6 +444,7 @@
 | [2026-12-25](2026-12-25.md) | Selezionata | identita | thn | Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords |
 | [2026-12-25](2026-12-25.md) | Selezionata | breach | hackernews | KFC Japan breach exposes up to 17.45M app accounts |
 | [2026-12-25](2026-12-25.md) | Selezionata | vulnerabilita | securityweek_gnews | In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw |
+| [2026-12-25](2026-12-25.md) | Selezionata | malware | bleeping_gnews | Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux |
 | [2026-12-25](2026-12-25.md) | Selezionata | malware | thn | Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian |
 | [2026-12-25](2026-12-25.md) | Selezionata | vulnerabilita | tenable | Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities |
 | [2026-12-25](2026-12-25.md) | Selezionata | malware | hackernews | Found a backdoor on my NixOS laptop |
