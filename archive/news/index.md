@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-25T09:01:39.122860Z
-- Notizie: 1804 · selezionate: 1684 · scartate: 120
+- Snapshot: 2026-12-25T09:10:55.647731Z
+- Notizie: 1805 · selezionate: 1685 · scartate: 120
 - Notizie con PoC: 146 · link PoC archiviati: 4709
 - PoC locali: 1175
 
 ## Giorni
 
-- [2026-12-25](2026-12-25.md) — 8 notizie
+- [2026-12-25](2026-12-25.md) — 9 notizie
 - [2026-12-24](2026-12-24.md) — 76 notizie
 - [2026-12-23](2026-12-23.md) — 107 notizie
 - [2026-12-22](2026-12-22.md) — 171 notizie
@@ -67,7 +67,7 @@
 ## Categorie
 
 - **ai** — 436 notizie
-- **altro** — 56 notizie
+- **altro** — 57 notizie
 - **analisi** — 2 notizie
 - **breach** — 347 notizie
 - **cloud** — 181 notizie
@@ -105,7 +105,7 @@
 - **exploitdb** — 2 notizie
 - **fulldisclosure** — 27 notizie
 - **githubsecurity** — 4 notizie
-- **hackernews** — 40 notizie
+- **hackernews** — 41 notizie
 - **hackread** — 27 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 57 notizie
@@ -428,6 +428,7 @@
 | [2026-12-25](2026-12-25.md) | Selezionata | vulnerabilita | osssec | wolfSSL <= 5.9.4: client certificate authentication bypasses and out-of-bounds writes fixed without CVE; wolfCrypt FIPS 140-3 conformance |
 | [2026-12-25](2026-12-25.md) | Selezionata | mobile | thn | iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap |
 | [2026-12-25](2026-12-25.md) | Selezionata | vulnerabilita | osssec | [No CVE] VotingWorks VxSuite: missing authorization, sync event forgery and unsigned configuration in VxPollbook; script execution in VxDesign |
+| [2026-12-25](2026-12-25.md) | Selezionata | altro | hackernews | Zerotier Data Security Incident |
 | [2026-12-25](2026-12-25.md) | Selezionata | breach | securityaffairs | Singapore Healthcare Breach: Attackers Accessed Data of 1.1 Million People |
 | [2026-12-25](2026-12-25.md) | Selezionata | malware | osssec | Re: backdoor in upstream anacron since Dec 2025 |
 | [2026-12-25](2026-12-25.md) | Selezionata | breach | thn | Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL |
