@@ -1,15 +1,15 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-25T16:58:02Z
+Generated: 2026-12-25T17:03:53Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 243 | 241 | 2 | 0 | 1 | 2 | 32.6 | 12 |
 | BleepingComputer (bleeping_gnews) | aggregator | discovery | 167 | 154 | 13 | 0 | 0 | 0 | 28.9 | 25 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 144 | 135 | 9 | 0 | 0 | 0 | 28.2 | 18 |
-| The Hacker News (thn) | specialist_press | supplemental | 92 | 91 | 1 | 2 | 9 | 15 | 43.1 | 22 |
+| The Hacker News (thn) | specialist_press | supplemental | 93 | 92 | 1 | 2 | 9 | 15 | 43.1 | 22 |
 | CISA KEV (kev) | authority | core | 81 | 81 | 0 | 0 | 8 | 54 | 72.9 | 8 |
-| oss-sec (osssec) | community | supplemental | 77 | 75 | 2 | 0 | 0 | 3 | 44.9 | 4 |
+| oss-sec (osssec) | community | supplemental | 77 | 75 | 2 | 0 | 0 | 3 | 44.8 | 4 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 68 | 64 | 4 | 0 | 1 | 1 | 31.9 | 4 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 57 | 51 | 6 | 0 | 2 | 2 | 29.3 | 6 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 56 | 50 | 6 | 0 | 0 | 1 | 28.0 | 6 |
@@ -34,10 +34,10 @@ Generated: 2026-12-25T16:58:02Z
 | Unit 42 (unit42) | commercial_research | supplemental | 18 | 17 | 1 | 0 | 1 | 2 | 34.9 | 2 |
 | Microsoft Security (microsoft_security) | official_vendor | core | 17 | 16 | 1 | 1 | 2 | 2 | 37.5 | 1 |
 | Cisco Talos (talos) | commercial_research | supplemental | 15 | 15 | 0 | 0 | 1 | 2 | 36.5 | 0 |
-| CERT-AGID (certagid) | authority | core | 14 | 14 | 0 | 0 | 0 | 0 | 35.3 | 0 |
+| CERT-AGID (certagid) | authority | core | 14 | 14 | 0 | 0 | 0 | 0 | 35.2 | 0 |
 | OffSec (offsec) | research | supplemental | 16 | 14 | 2 | 0 | 0 | 1 | 29.8 | 1 |
 | Securelist (securelist) | commercial_research | supplemental | 14 | 14 | 0 | 0 | 1 | 1 | 35.3 | 0 |
-| BleepingComputer Mobile (bleeping_mobile) | specialist_press | supplemental | 14 | 13 | 1 | 0 | 0 | 0 | 31.6 | 9 |
+| BleepingComputer Mobile (bleeping_mobile) | specialist_press | supplemental | 14 | 13 | 1 | 0 | 0 | 0 | 31.5 | 9 |
 | Citizen Lab (citizenlab) | research | supplemental | 12 | 12 | 0 | 0 | 0 | 0 | 29.5 | 0 |
 | Cloudflare Blog (cloudflareblog) | official_vendor | core | 15 | 12 | 3 | 0 | 0 | 0 | 28.0 | 1 |
 | Sonatype (sonatype) | commercial_research | supplemental | 12 | 12 | 0 | 0 | 1 | 2 | 38.1 | 1 |

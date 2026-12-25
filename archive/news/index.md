@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-25T16:51:00.534120Z
-- Notizie: 1822 · selezionate: 1700 · scartate: 122
+- Snapshot: 2026-12-25T17:01:28.796929Z
+- Notizie: 1823 · selezionate: 1701 · scartate: 122
 - Notizie con PoC: 151 · link PoC archiviati: 4920
 - PoC locali: 1265
 
 ## Giorni
 
-- [2026-12-25](2026-12-25.md) — 25 notizie
+- [2026-12-25](2026-12-25.md) — 26 notizie
 - [2026-12-24](2026-12-24.md) — 76 notizie
 - [2026-12-23](2026-12-23.md) — 107 notizie
 - [2026-12-22](2026-12-22.md) — 171 notizie
@@ -70,7 +70,7 @@
 - **altro** — 59 notizie
 - **analisi** — 2 notizie
 - **breach** — 353 notizie
-- **cloud** — 182 notizie
+- **cloud** — 183 notizie
 - **crypto** — 109 notizie
 - **difesa** — 339 notizie
 - **identita** — 135 notizie
@@ -83,8 +83,8 @@
 - **ricerca** — 242 notizie
 - **supply** — 53 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 789 notizie
-- **webapp** — 257 notizie
+- **vulnerabilita** — 790 notizie
+- **webapp** — 258 notizie
 
 ## Fonti
 
@@ -140,7 +140,7 @@
 - **thecyberexpress** — 18 notizie
 - **thedfirreport** — 1 notizie
 - **theregister** — 51 notizie
-- **thn** — 92 notizie
+- **thn** — 93 notizie
 - **trailofbits** — 9 notizie
 - **unit42** — 18 notizie
 - **watchtowr** — 1 notizie
@@ -452,6 +452,7 @@
 | [2026-12-25](2026-12-25.md) | Selezionata | malware | tenable | CVE-2026-159651: Frequently asked questions about the anacron supply chain backdoor |
 | [2026-12-25](2026-12-25.md) | Scartata | malware | cybersecurity360 | Avast antivirus, sconti fino al 60% sul primo anno: protezione per 10 dispositivi contro malware, ransomware e phishing |
 | [2026-12-25](2026-12-25.md) | Selezionata | malware | hackernews | Anacron was backdoored, what now |
+| [2026-12-25](2026-12-25.md) | Selezionata | vulnerabilita | thn | Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | rsyslog: TLS (OpenSSL driver): wildcard permitted peers match other certificate subject fields, letting non-permitted peers connect (GHSA-cgw2-vc9c-p4g9) |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | rsyslog: 4 security advisories published 2026-12-23 |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | librelp: librelp 2.0.0: a failed TLS handshake can crash an OpenSSL listener when DNS lookups are enabled (GHSA-cw63-pvgg-6rvr (CVE-2026-151663)) |
@@ -567,8 +568,8 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | mobile | infosecuritymag | MOTT Botnet Targets Exposed Android Devices in 83 Countries |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | infosecuritymag | Ivanti Takes ITSM Service Offline After ARTEX Attack |
 | [2026-12-23](2026-12-23.md) | Selezionata | ricerca | trailofbits | It’s 10 p.m. Do you know what your crypto is doing? |
-| [2026-12-23](2026-12-23.md) | Selezionata | malware | bleeping_gnews | InfraTrust warns of exploited network device flaws, AI-powered attacks |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | bleeping_mobile | InfraTrust warns of exploited network device flaws, AI-powered attacks |
+| [2026-12-23](2026-12-23.md) | Selezionata | malware | bleeping_gnews | InfraTrust warns of exploited network device flaws, AI-powered attacks |
 | [2026-12-23](2026-12-23.md) | Selezionata | breach | thecyberexpress | IKEA Data Breach: Customer Review Data Copied in Third-Party Cyberattack |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | cybersecurity360 | IIS2Bleed, oltre la patch: anatomia dell’exploit e strategie di difesa per i server IIS |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | cyberscoop | House leaders press financial industry on quantum-era encryption |
@@ -619,8 +620,8 @@
 | [2026-12-23](2026-12-23.md) | Scartata | cloud | cloudflareblog | Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | microsoft_security | Behind the prompts: What agentic attackers’ own conversations reveal |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | certagid | BTMob RAT diffuso via SMS attraverso un falso sito della Regione Toscana |
-| [2026-12-23](2026-12-23.md) | Selezionata | mobile | bleeping_mobile | Australian agencies pause online services over holidays to thwart hackers |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | bleeping_gnews | Australian agencies pause online services over holidays to thwart hackers |
+| [2026-12-23](2026-12-23.md) | Selezionata | mobile | bleeping_mobile | Australian agencies pause online services over holidays to thwart hackers |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | securityaffairs | Attackers Exploit Critical Trellix HX Vulnerabilities Before Patches |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | thn | Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware |
 | [2026-12-23](2026-12-23.md) | Selezionata | mobile | malwarebytes | Apple fixes exploited iPhone flaw in latest security update |
