@@ -1,7 +1,7 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-25T01:01:19.439857Z
-- Notizie: 1796 · selezionate: 1678 · scartate: 118
+- Snapshot: 2026-12-25T01:10:57.527368Z
+- Notizie: 1797 · selezionate: 1679 · scartate: 118
 - Notizie con PoC: 144 · link PoC archiviati: 4691
 - PoC locali: 1157
 
@@ -9,7 +9,7 @@
 
 - [2026-12-24](2026-12-24.md) — 77 notizie
 - [2026-12-23](2026-12-23.md) — 107 notizie
-- [2026-12-22](2026-12-22.md) — 170 notizie
+- [2026-12-22](2026-12-22.md) — 171 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
 - [2026-12-20](2026-12-20.md) — 18 notizie
 - [2026-12-19](2026-12-19.md) — 25 notizie
@@ -73,8 +73,8 @@
 - **crypto** — 104 notizie
 - **difesa** — 340 notizie
 - **identita** — 131 notizie
-- **malware** — 617 notizie
-- **mobile** — 79 notizie
+- **malware** — 618 notizie
+- **mobile** — 80 notizie
 - **network** — 173 notizie
 - **ot** — 45 notizie
 - **policy** — 141 notizie
@@ -90,7 +90,7 @@
 - **agendadigitale** — 24 notizie
 - **amnesty** — 3 notizie
 - **bleeping_gnews** — 166 notizie
-- **bleeping_mobile** — 12 notizie
+- **bleeping_mobile** — 13 notizie
 - **certagid** — 14 notizie
 - **checkpoint** — 16 notizie
 - **cisa** — 31 notizie
@@ -533,7 +533,6 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | Mail-Make versions before 0.24.0 for Perl (7 CVEs) |
 | [2026-12-23](2026-12-23.md) | Scartata | difesa | snyk | Machine-Speed Attacks Need Machine-Speed Defense: Snyk Partners with CMU CyLab |
 | [2026-12-23](2026-12-23.md) | Selezionata | mobile | infosecuritymag | MOTT Botnet Targets Exposed Android Devices in 83 Countries |
-| [2026-12-23](2026-12-23.md) | Selezionata | cloud | bleeping_gnews | Ivanti shuts down ITSM cloud services after AI-driven cyberattack |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | infosecuritymag | Ivanti Takes ITSM Service Offline After ARTEX Attack |
 | [2026-12-23](2026-12-23.md) | Selezionata | ricerca | trailofbits | It’s 10 p.m. Do you know what your crypto is doing? |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | bleeping_mobile | InfraTrust warns of exploited network device flaws, AI-powered attacks |
@@ -588,6 +587,7 @@
 | [2026-12-23](2026-12-23.md) | Scartata | cloud | cloudflareblog | Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | microsoft_security | Behind the prompts: What agentic attackers’ own conversations reveal |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | certagid | BTMob RAT diffuso via SMS attraverso un falso sito della Regione Toscana |
+| [2026-12-23](2026-12-23.md) | Selezionata | mobile | bleeping_mobile | Australian agencies pause online services over holidays to thwart hackers |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | bleeping_gnews | Australian agencies pause online services over holidays to thwart hackers |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | securityaffairs | Attackers Exploit Critical Trellix HX Vulnerabilities Before Patches |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | thn | Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware |
@@ -657,6 +657,7 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | cybersecurity360 | La FRIA: che cos’è, chi la deve fare e che cosa aggiunge alla DPIA |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | securityaffairs | Konami Warns of Data Breach Affecting Up to 2.24 Million Customers |
 | [2026-12-22](2026-12-22.md) | Selezionata | cloud | cyberscoop | Ivanti takes ITSM cloud offline after automated attack using AI tools |
+| [2026-12-22](2026-12-22.md) | Selezionata | cloud | bleeping_gnews | Ivanti shuts down ITSM cloud services after AI-driven cyberattack |
 | [2026-12-22](2026-12-22.md) | Selezionata | cloud | bleeping_mobile | Ivanti shuts down ITSM cloud services after AI-driven cyberattack |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | theregister | Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack |
 | [2026-12-22](2026-12-22.md) | Selezionata | cloud | securityweek_gnews | Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack |
