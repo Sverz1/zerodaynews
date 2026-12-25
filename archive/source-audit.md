@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-25T04:13:17Z
+Generated: 2026-12-25T04:22:40Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -20,7 +20,7 @@ Generated: 2026-12-25T04:13:17Z
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 33 | 29 | 4 | 0 | 0 | 0 | 30.3 | 2 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 27 | 27 | 0 | 0 | 0 | 0 | 29.1 | 2 |
 | Sysdig (sysdig) | commercial_research | supplemental | 29 | 27 | 2 | 0 | 0 | 4 | 33.1 | 4 |
-| Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 30 | 26 | 4 | 0 | 0 | 0 | 27.0 | 6 |
+| Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 30 | 26 | 4 | 0 | 0 | 0 | 26.9 | 6 |
 | The Record (record) | independent_press | supplemental | 26 | 26 | 0 | 0 | 0 | 1 | 34.6 | 5 |
 | Wired Security (wired) | independent_press | supplemental | 26 | 25 | 1 | 0 | 0 | 0 | 27.8 | 0 |
 | Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 24 | 24 | 0 | 0 | 0 | 0 | 28.6 | 2 |
@@ -44,7 +44,7 @@ Generated: 2026-12-25T04:13:17Z
 | CrowdStrike (crowdstrike) | commercial_research | supplemental | 11 | 11 | 0 | 0 | 2 | 2 | 39.1 | 0 |
 | KrebsOnSecurity (krebsonsecurity) | specialist_press | supplemental | 11 | 11 | 0 | 0 | 0 | 0 | 31.1 | 1 |
 | PortSwigger Research (portswiggerresearch) | research | supplemental | 11 | 11 | 0 | 0 | 0 | 0 | 33.0 | 0 |
-| Qualys (qualys) | commercial_research | supplemental | 12 | 11 | 1 | 0 | 0 | 2 | 34.2 | 1 |
+| Qualys (qualys) | commercial_research | supplemental | 12 | 11 | 1 | 0 | 0 | 2 | 34.1 | 1 |
 | JFrog (jfrog) | commercial_research | supplemental | 10 | 10 | 0 | 0 | 0 | 0 | 29.4 | 0 |
 | Tenable (tenable) | commercial_research | supplemental | 12 | 10 | 2 | 0 | 3 | 3 | 38.8 | 2 |
 | Hack The Box (hackthebox) | commercial_research | supplemental | 10 | 9 | 1 | 0 | 1 | 1 | 31.2 | 1 |
