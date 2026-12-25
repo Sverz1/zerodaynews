@@ -1,14 +1,14 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-25T10:52:48Z
+Generated: 2026-12-25T11:03:28Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 243 | 241 | 2 | 0 | 1 | 2 | 32.6 | 12 |
 | BleepingComputer (bleeping_gnews) | aggregator | discovery | 166 | 153 | 13 | 0 | 0 | 0 | 29.0 | 24 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 143 | 134 | 9 | 0 | 0 | 0 | 28.3 | 18 |
-| The Hacker News (thn) | specialist_press | supplemental | 92 | 91 | 1 | 2 | 9 | 14 | 43.3 | 22 |
-| CISA KEV (kev) | authority | core | 81 | 81 | 0 | 0 | 9 | 53 | 72.8 | 9 |
+| The Hacker News (thn) | specialist_press | supplemental | 92 | 91 | 1 | 2 | 8 | 14 | 43.3 | 22 |
+| CISA KEV (kev) | authority | core | 81 | 81 | 0 | 0 | 10 | 53 | 72.8 | 9 |
 | oss-sec (osssec) | community | supplemental | 77 | 74 | 3 | 0 | 0 | 2 | 44.8 | 3 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 68 | 64 | 4 | 0 | 1 | 1 | 32.1 | 4 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 57 | 51 | 6 | 0 | 2 | 2 | 29.5 | 6 |
@@ -49,7 +49,7 @@ Generated: 2026-12-25T10:52:48Z
 | JFrog (jfrog) | commercial_research | supplemental | 10 | 10 | 0 | 0 | 0 | 0 | 29.4 | 0 |
 | SANS ISC (sansisc) | research | supplemental | 10 | 10 | 0 | 0 | 0 | 0 | 25.2 | 0 |
 | Hack The Box (hackthebox) | commercial_research | supplemental | 10 | 9 | 1 | 0 | 1 | 1 | 31.2 | 1 |
-| Trail of Bits (trailofbits) | research | supplemental | 9 | 9 | 0 | 0 | 0 | 2 | 41.4 | 2 |
+| Trail of Bits (trailofbits) | research | supplemental | 9 | 9 | 0 | 0 | 0 | 2 | 41.3 | 2 |
 | Help Net Security Mobile (helpnet_mobile) | specialist_press | supplemental | 6 | 6 | 0 | 0 | 0 | 0 | 31.3 | 0 |
 | CISA News (cisanews) | authority | core | 5 | 5 | 0 | 0 | 0 | 0 | 33.4 | 1 |
 | Intruder (intruder) | commercial_research | supplemental | 5 | 5 | 0 | 0 | 0 | 0 | 37.2 | 0 |
