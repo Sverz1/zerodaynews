@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-25T11:22:54Z
+Generated: 2026-12-25T11:33:36Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -17,7 +17,7 @@ Generated: 2026-12-25T11:22:54Z
 | Wiz (wiz) | commercial_research | supplemental | 53 | 46 | 7 | 0 | 2 | 6 | 32.9 | 5 |
 | Security Affairs (securityaffairs) | independent_press | supplemental | 37 | 35 | 2 | 2 | 7 | 9 | 44.9 | 11 |
 | CISA (cisa) | authority | core | 31 | 31 | 0 | 2 | 6 | 9 | 65.0 | 4 |
-| Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 34 | 29 | 5 | 0 | 0 | 0 | 29.0 | 2 |
+| Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 34 | 29 | 5 | 0 | 0 | 0 | 28.9 | 2 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 27 | 27 | 0 | 0 | 0 | 0 | 28.7 | 2 |
 | Sysdig (sysdig) | commercial_research | supplemental | 29 | 27 | 2 | 0 | 0 | 4 | 33.1 | 4 |
 | Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 30 | 26 | 4 | 0 | 0 | 0 | 26.8 | 6 |
@@ -26,7 +26,7 @@ Generated: 2026-12-25T11:22:54Z
 | Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 24 | 24 | 0 | 0 | 0 | 0 | 28.3 | 2 |
 | CyberScoop (cyberscoop) | independent_press | supplemental | 22 | 22 | 0 | 0 | 0 | 0 | 32.3 | 2 |
 | Hackread (hackread) | independent_press | supplemental | 27 | 22 | 5 | 1 | 1 | 1 | 27.7 | 3 |
-| Hacker News (hackernews) | aggregator | discovery | 41 | 19 | 22 | 0 | 0 | 0 | 12.2 | 2 |
+| Hacker News (hackernews) | aggregator | discovery | 42 | 20 | 22 | 0 | 0 | 0 | 12.6 | 2 |
 | Rapid7 (rapid7) | commercial_research | supplemental | 21 | 18 | 3 | 0 | 4 | 7 | 46.4 | 2 |
 | Snyk (snyk) | commercial_research | supplemental | 22 | 17 | 5 | 0 | 0 | 1 | 25.5 | 1 |
 | The Cyber Express (thecyberexpress) | independent_press | supplemental | 17 | 17 | 0 | 0 | 2 | 3 | 41.6 | 5 |
@@ -36,10 +36,10 @@ Generated: 2026-12-25T11:22:54Z
 | Cisco Talos (talos) | commercial_research | supplemental | 15 | 15 | 0 | 0 | 1 | 2 | 36.5 | 0 |
 | CERT-AGID (certagid) | authority | core | 14 | 14 | 0 | 0 | 0 | 0 | 35.4 | 0 |
 | OffSec (offsec) | research | supplemental | 16 | 14 | 2 | 0 | 0 | 1 | 29.8 | 1 |
-| Securelist (securelist) | commercial_research | supplemental | 14 | 14 | 0 | 0 | 1 | 1 | 35.5 | 0 |
+| Securelist (securelist) | commercial_research | supplemental | 14 | 14 | 0 | 0 | 1 | 1 | 35.4 | 0 |
 | BleepingComputer Mobile (bleeping_mobile) | specialist_press | supplemental | 14 | 13 | 1 | 0 | 0 | 0 | 31.8 | 9 |
 | Citizen Lab (citizenlab) | research | supplemental | 12 | 12 | 0 | 0 | 0 | 0 | 29.6 | 0 |
-| Cloudflare Blog (cloudflareblog) | official_vendor | core | 15 | 12 | 3 | 0 | 0 | 0 | 28.1 | 1 |
+| Cloudflare Blog (cloudflareblog) | official_vendor | core | 15 | 12 | 3 | 0 | 0 | 0 | 28.0 | 1 |
 | Sonatype (sonatype) | commercial_research | supplemental | 12 | 12 | 0 | 0 | 1 | 2 | 38.2 | 1 |
 | Tenable (tenable) | commercial_research | supplemental | 14 | 12 | 2 | 2 | 5 | 5 | 45.9 | 3 |
 | CrowdStrike (crowdstrike) | commercial_research | supplemental | 11 | 11 | 0 | 0 | 2 | 2 | 39.0 | 0 |

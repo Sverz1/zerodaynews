@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-25T11:20:47.337723Z
-- Notizie: 1811 · selezionate: 1690 · scartate: 121
+- Snapshot: 2026-12-25T11:31:07.185460Z
+- Notizie: 1812 · selezionate: 1691 · scartate: 121
 - Notizie con PoC: 147 · link PoC archiviati: 4793
 - PoC locali: 1259
 
 ## Giorni
 
-- [2026-12-25](2026-12-25.md) — 14 notizie
+- [2026-12-25](2026-12-25.md) — 15 notizie
 - [2026-12-24](2026-12-24.md) — 77 notizie
 - [2026-12-23](2026-12-23.md) — 107 notizie
 - [2026-12-22](2026-12-22.md) — 171 notizie
@@ -69,7 +69,7 @@
 - **ai** — 436 notizie
 - **altro** — 57 notizie
 - **analisi** — 2 notizie
-- **breach** — 349 notizie
+- **breach** — 350 notizie
 - **cloud** — 182 notizie
 - **crypto** — 108 notizie
 - **difesa** — 339 notizie
@@ -105,7 +105,7 @@
 - **exploitdb** — 2 notizie
 - **fulldisclosure** — 27 notizie
 - **githubsecurity** — 4 notizie
-- **hackernews** — 41 notizie
+- **hackernews** — 42 notizie
 - **hackread** — 27 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 57 notizie
@@ -432,6 +432,7 @@
 | [2026-12-25](2026-12-25.md) | Selezionata | vulnerabilita | osssec | [No CVE] VotingWorks VxSuite: missing authorization, sync event forgery and unsigned configuration in VxPollbook; script execution in VxDesign |
 | [2026-12-25](2026-12-25.md) | Selezionata | altro | hackernews | Zerotier Data Security Incident |
 | [2026-12-25](2026-12-25.md) | Selezionata | ricerca | sansisc | Wireshark's Distribution Feature, (Fri, Dec 25th) |
+| [2026-12-25](2026-12-25.md) | Selezionata | breach | hackernews | Windows 3.1 source code from OS/2 leaked |
 | [2026-12-25](2026-12-25.md) | Selezionata | breach | securityaffairs | Singapore Healthcare Breach: Attackers Accessed Data of 1.1 Million People |
 | [2026-12-25](2026-12-25.md) | Selezionata | vulnerabilita | thn | Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track |
 | [2026-12-25](2026-12-25.md) | Selezionata | malware | osssec | Re: backdoor in upstream anacron since Dec 2025 |
