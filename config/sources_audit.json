@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T01:33:01Z",
+  "generatedAt": "2026-12-25T01:43:15Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.7,
@@ -192,7 +192,7 @@
       "weight": 84
     },
     "cloudflareblog": {
-      "avg_score": 28.3,
+      "avg_score": 28.2,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -420,7 +420,7 @@
       "weight": 72
     },
     "helpnet": {
-      "avg_score": 30.0,
+      "avg_score": 29.9,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 2,
@@ -781,7 +781,7 @@
       "weight": 72
     },
     "record": {
-      "avg_score": 34.9,
+      "avg_score": 34.8,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
@@ -1047,7 +1047,7 @@
       "weight": 78
     },
     "theregister": {
-      "avg_score": 33.2,
+      "avg_score": 33.3,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 3,
@@ -1066,7 +1066,7 @@
       "weight": 82
     },
     "thn": {
-      "avg_score": 43.4,
+      "avg_score": 43.3,
       "breaking": 3,
       "commercial_interest": false,
       "cve_items": 17,
