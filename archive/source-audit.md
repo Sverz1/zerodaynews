@@ -1,14 +1,14 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-25T23:08:06Z
+Generated: 2026-12-25T23:13:36Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 243 | 241 | 2 | 0 | 1 | 2 | 32.5 | 12 |
 | BleepingComputer (bleeping_gnews) | aggregator | discovery | 168 | 154 | 14 | 0 | 0 | 0 | 28.6 | 25 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 144 | 135 | 9 | 0 | 0 | 0 | 28.1 | 18 |
-| The Hacker News (thn) | specialist_press | supplemental | 96 | 95 | 1 | 2 | 9 | 15 | 42.8 | 22 |
-| CISA KEV (kev) | authority | core | 81 | 81 | 0 | 0 | 8 | 54 | 72.8 | 8 |
+| The Hacker News (thn) | specialist_press | supplemental | 96 | 95 | 1 | 2 | 8 | 15 | 42.8 | 22 |
+| CISA KEV (kev) | authority | core | 81 | 81 | 0 | 0 | 9 | 54 | 72.8 | 8 |
 | oss-sec (osssec) | community | supplemental | 77 | 74 | 3 | 0 | 0 | 3 | 43.9 | 4 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 68 | 64 | 4 | 0 | 1 | 1 | 31.8 | 4 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 57 | 51 | 6 | 0 | 2 | 2 | 29.0 | 6 |
@@ -23,7 +23,7 @@ Generated: 2026-12-25T23:08:06Z
 | Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 30 | 26 | 4 | 0 | 0 | 0 | 26.6 | 6 |
 | The Record (record) | independent_press | supplemental | 26 | 26 | 0 | 0 | 0 | 1 | 33.3 | 5 |
 | Wired Security (wired) | independent_press | supplemental | 26 | 25 | 1 | 0 | 0 | 0 | 27.5 | 0 |
-| Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 24 | 24 | 0 | 0 | 0 | 0 | 28.0 | 2 |
+| Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 24 | 24 | 0 | 0 | 0 | 0 | 27.9 | 2 |
 | Hacker News (hackernews) | aggregator | discovery | 48 | 24 | 24 | 0 | 0 | 0 | 13.0 | 2 |
 | CyberScoop (cyberscoop) | independent_press | supplemental | 22 | 22 | 0 | 0 | 0 | 0 | 31.6 | 2 |
 | Hackread (hackread) | independent_press | supplemental | 27 | 22 | 5 | 1 | 1 | 1 | 27.4 | 3 |
@@ -57,7 +57,7 @@ Generated: 2026-12-25T23:08:06Z
 | Metasploit Blog (metasploit_blog) | commercial_research | supplemental | 5 | 5 | 0 | 0 | 0 | 2 | 48.9 | 0 |
 | Google Project Zero (projectzero) | research | supplemental | 5 | 5 | 0 | 0 | 0 | 1 | 39.8 | 1 |
 | Amnesty Security Lab (amnesty) | research | supplemental | 3 | 3 | 0 | 0 | 0 | 0 | 31.1 | 0 |
-| GitHub Security (githubsecurity) | official_vendor | core | 4 | 3 | 1 | 0 | 0 | 0 | 29.5 | 0 |
+| GitHub Security (githubsecurity) | official_vendor | core | 4 | 3 | 1 | 0 | 0 | 0 | 29.4 | 0 |
 | SentinelLabs (sentinellabs) | commercial_research | supplemental | 3 | 3 | 0 | 0 | 0 | 0 | 31.0 | 0 |
 | Exploit-DB (exploitdb) | reference_archive | supplemental | 2 | 2 | 0 | 0 | 0 | 0 | 31.2 | 0 |
 | ProjectDiscovery (projectdiscovery) | commercial_research | supplemental | 1 | 1 | 0 | 0 | 0 | 0 | 28.8 | 0 |
