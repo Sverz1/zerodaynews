@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-25T15:01:26.465184Z
-- Notizie: 1817 · selezionate: 1696 · scartate: 121
+- Snapshot: 2026-12-25T15:10:49.851825Z
+- Notizie: 1818 · selezionate: 1696 · scartate: 122
 - Notizie con PoC: 151 · link PoC archiviati: 4920
 - PoC locali: 1265
 
 ## Giorni
 
-- [2026-12-25](2026-12-25.md) — 20 notizie
+- [2026-12-25](2026-12-25.md) — 21 notizie
 - [2026-12-24](2026-12-24.md) — 76 notizie
 - [2026-12-23](2026-12-23.md) — 107 notizie
 - [2026-12-22](2026-12-22.md) — 171 notizie
@@ -67,7 +67,7 @@
 ## Categorie
 
 - **ai** — 437 notizie
-- **altro** — 57 notizie
+- **altro** — 58 notizie
 - **analisi** — 2 notizie
 - **breach** — 352 notizie
 - **cloud** — 182 notizie
@@ -105,7 +105,7 @@
 - **exploitdb** — 2 notizie
 - **fulldisclosure** — 27 notizie
 - **githubsecurity** — 4 notizie
-- **hackernews** — 43 notizie
+- **hackernews** — 44 notizie
 - **hackread** — 27 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 57 notizie
@@ -435,6 +435,7 @@
 | [2026-12-25](2026-12-25.md) | Selezionata | breach | hackernews | Windows 3.1 source code from OS/2 leaked |
 | [2026-12-25](2026-12-25.md) | Scartata | breach | thecyberexpress | The Cyber Express Weekly Roundup: Nadella’s AI Warning, Eurostar and IKEA Supplier Breaches, and More |
 | [2026-12-25](2026-12-25.md) | Selezionata | breach | securityaffairs | Singapore Healthcare Breach: Attackers Accessed Data of 1.1 Million People |
+| [2026-12-25](2026-12-25.md) | Scartata | altro | hackernews | Ruby 4.1.0 Released |
 | [2026-12-25](2026-12-25.md) | Selezionata | vulnerabilita | thn | Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track |
 | [2026-12-25](2026-12-25.md) | Selezionata | vulnerabilita | osssec | Re: figlet 2.2.5: heap out-of-bounds read in addchar() via crafted FIGfont (.flf) [CVE request] |
 | [2026-12-25](2026-12-25.md) | Selezionata | malware | osssec | Re: backdoor in upstream anacron since Dec 2025 |
