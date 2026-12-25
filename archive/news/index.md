@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-25T15:10:49.851825Z
-- Notizie: 1818 · selezionate: 1696 · scartate: 122
+- Snapshot: 2026-12-25T15:21:12.530634Z
+- Notizie: 1819 · selezionate: 1697 · scartate: 122
 - Notizie con PoC: 151 · link PoC archiviati: 4920
 - PoC locali: 1265
 
 ## Giorni
 
-- [2026-12-25](2026-12-25.md) — 21 notizie
+- [2026-12-25](2026-12-25.md) — 22 notizie
 - [2026-12-24](2026-12-24.md) — 76 notizie
 - [2026-12-23](2026-12-23.md) — 107 notizie
 - [2026-12-22](2026-12-22.md) — 171 notizie
@@ -69,7 +69,7 @@
 - **ai** — 437 notizie
 - **altro** — 58 notizie
 - **analisi** — 2 notizie
-- **breach** — 352 notizie
+- **breach** — 353 notizie
 - **cloud** — 182 notizie
 - **crypto** — 109 notizie
 - **difesa** — 339 notizie
@@ -105,7 +105,7 @@
 - **exploitdb** — 2 notizie
 - **fulldisclosure** — 27 notizie
 - **githubsecurity** — 4 notizie
-- **hackernews** — 44 notizie
+- **hackernews** — 45 notizie
 - **hackread** — 27 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 57 notizie
@@ -442,6 +442,7 @@
 | [2026-12-25](2026-12-25.md) | Selezionata | breach | securityaffairs | PaperCut Warns of Exploit Chains Targeting Internet-Exposed Servers |
 | [2026-12-25](2026-12-25.md) | Selezionata | breach | thn | Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL |
 | [2026-12-25](2026-12-25.md) | Selezionata | identita | thn | Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords |
+| [2026-12-25](2026-12-25.md) | Selezionata | breach | hackernews | KFC Japan breach exposes up to 17.45M app accounts |
 | [2026-12-25](2026-12-25.md) | Selezionata | vulnerabilita | securityweek_gnews | In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw |
 | [2026-12-25](2026-12-25.md) | Selezionata | malware | thn | Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian |
 | [2026-12-25](2026-12-25.md) | Selezionata | vulnerabilita | tenable | Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities |

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T15:13:10Z",
+  "generatedAt": "2026-12-25T15:23:14Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.2,
@@ -249,7 +249,7 @@
       "weight": 82
     },
     "cybersecurity360": {
-      "avg_score": 28.8,
+      "avg_score": 28.7,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -306,7 +306,7 @@
       "weight": 68
     },
     "fulldisclosure": {
-      "avg_score": 28.6,
+      "avg_score": 28.5,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -363,15 +363,15 @@
       "weight": 90
     },
     "hackernews": {
-      "avg_score": 12.7,
+      "avg_score": 13.3,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
       "discarded": 23,
       "hot": 0,
-      "items": 44,
-      "kept": 21,
-      "kept_ratio": 0.477,
+      "items": 45,
+      "kept": 22,
+      "kept_ratio": 0.489,
       "kind": "aggregator",
       "name": "Hacker News",
       "poc_items": 0,
@@ -553,7 +553,7 @@
       "weight": 78
     },
     "malwarebytes": {
-      "avg_score": 26.8,
+      "avg_score": 26.7,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -838,7 +838,7 @@
       "weight": 84
     },
     "securelist": {
-      "avg_score": 35.4,
+      "avg_score": 35.3,
       "breaking": 0,
       "commercial_interest": true,
       "cve_items": 1,
