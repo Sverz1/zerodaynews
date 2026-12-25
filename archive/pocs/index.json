@@ -25876,7 +25876,7 @@
     "last_checked": "2026-12-25",
     "local": "archive/pocs/yq93dskimzm2/CVE-2024-3094.md",
     "origin": "PoC-in-GitHub",
-    "remote_alive": true,
+    "remote_alive": false,
     "repo": "yq93dskimzm2/CVE-2024-3094",
     "size": 301,
     "snapshot_kind": "readme",
@@ -26065,7 +26065,7 @@
     "last_checked": "2026-12-25",
     "local": "archive/pocs/zaryouhashraf/CVE-2024-3094.md",
     "origin": "PoC-in-GitHub",
-    "remote_alive": true,
+    "remote_alive": false,
     "repo": "zaryouhashraf/CVE-2024-3094",
     "size": 303,
     "snapshot_kind": "readme",
@@ -26799,7 +26799,7 @@
     "archive_uploaded_at": "2026-12-25T00:03:53Z",
     "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/5b77baef0f0e42019c8b43ed85f8a0b9.md",
     "captured_at": "2026-12-25",
-    "captured_time": "2026-12-25T20:06:10Z",
+    "captured_time": "2026-12-25T20:14:49Z",
     "cves": [
       "CVE-2020-1472"
     ],
