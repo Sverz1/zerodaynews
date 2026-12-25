@@ -1,14 +1,14 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-25T13:10:57.568280Z
-- Notizie: 1814 · selezionate: 1693 · scartate: 121
+- Snapshot: 2026-12-25T13:21:00.306611Z
+- Notizie: 1814 · selezionate: 1694 · scartate: 120
 - Notizie con PoC: 147 · link PoC archiviati: 4793
 - PoC locali: 1259
 
 ## Giorni
 
-- [2026-12-25](2026-12-25.md) — 17 notizie
-- [2026-12-24](2026-12-24.md) — 77 notizie
+- [2026-12-25](2026-12-25.md) — 18 notizie
+- [2026-12-24](2026-12-24.md) — 76 notizie
 - [2026-12-23](2026-12-23.md) — 107 notizie
 - [2026-12-22](2026-12-22.md) — 171 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
@@ -435,6 +435,7 @@
 | [2026-12-25](2026-12-25.md) | Selezionata | breach | hackernews | Windows 3.1 source code from OS/2 leaked |
 | [2026-12-25](2026-12-25.md) | Selezionata | breach | securityaffairs | Singapore Healthcare Breach: Attackers Accessed Data of 1.1 Million People |
 | [2026-12-25](2026-12-25.md) | Selezionata | vulnerabilita | thn | Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track |
+| [2026-12-25](2026-12-25.md) | Selezionata | vulnerabilita | osssec | Re: figlet 2.2.5: heap out-of-bounds read in addchar() via crafted FIGfont (.flf) [CVE request] |
 | [2026-12-25](2026-12-25.md) | Selezionata | malware | osssec | Re: backdoor in upstream anacron since Dec 2025 |
 | [2026-12-25](2026-12-25.md) | Selezionata | breach | thn | Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL |
 | [2026-12-25](2026-12-25.md) | Selezionata | identita | thn | Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords |
@@ -461,7 +462,6 @@
 | [2026-12-24](2026-12-24.md) | Selezionata | breach | bleeping_gnews | Singapore healthcare data breach impacts 1.1 million people |
 | [2026-12-24](2026-12-24.md) | Selezionata | breach | securityweek_gnews | ScyllaDB Cloud Breach Exposes Customer Data and Source Code |
 | [2026-12-24](2026-12-24.md) | Selezionata | cloud | thn | Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure |
-| [2026-12-24](2026-12-24.md) | Scartata | vulnerabilita | osssec | Re: figlet 2.2.5: heap out-of-bounds read in addchar() via crafted FIGfont (.flf) [CVE request] |
 | [2026-12-24](2026-12-24.md) | Scartata | vulnerabilita | osssec | Re: Two Emacs arbitrary code execution vulnerabilities |
 | [2026-12-24](2026-12-24.md) | Scartata | vulnerabilita | osssec | Re: CVE request for denial of service in intarweb (HTTP library for CHICKEN) |
 | [2026-12-24](2026-12-24.md) | Selezionata | policy | cyberscoop | Pentagon unveils new cyber strategy that highlights AI threats and opportunities |
