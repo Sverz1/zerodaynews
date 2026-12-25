@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-25T06:10:54.030547Z
-- Notizie: 1801 · selezionate: 1681 · scartate: 120
+- Snapshot: 2026-12-25T06:20:51.981866Z
+- Notizie: 1803 · selezionate: 1683 · scartate: 120
 - Notizie con PoC: 145 · link PoC archiviati: 4697
 - PoC locali: 1163
 
 ## Giorni
 
-- [2026-12-25](2026-12-25.md) — 5 notizie
+- [2026-12-25](2026-12-25.md) — 7 notizie
 - [2026-12-24](2026-12-24.md) — 76 notizie
 - [2026-12-23](2026-12-23.md) — 107 notizie
 - [2026-12-22](2026-12-22.md) — 171 notizie
@@ -69,19 +69,19 @@
 - **ai** — 436 notizie
 - **altro** — 56 notizie
 - **analisi** — 2 notizie
-- **breach** — 346 notizie
+- **breach** — 347 notizie
 - **cloud** — 181 notizie
 - **crypto** — 105 notizie
 - **difesa** — 339 notizie
 - **identita** — 133 notizie
-- **malware** — 619 notizie
+- **malware** — 620 notizie
 - **mobile** — 80 notizie
 - **network** — 174 notizie
 - **ot** — 45 notizie
 - **policy** — 141 notizie
-- **redteam** — 559 notizie
-- **ricerca** — 234 notizie
-- **supply** — 52 notizie
+- **redteam** — 560 notizie
+- **ricerca** — 236 notizie
+- **supply** — 53 notizie
 - **threatintel** — 6 notizie
 - **vulnerabilita** — 782 notizie
 - **webapp** — 254 notizie
@@ -140,7 +140,7 @@
 - **thecyberexpress** — 17 notizie
 - **thedfirreport** — 1 notizie
 - **theregister** — 51 notizie
-- **thn** — 87 notizie
+- **thn** — 89 notizie
 - **trailofbits** — 9 notizie
 - **unit42** — 18 notizie
 - **watchtowr** — 1 notizie
@@ -428,6 +428,8 @@
 | [2026-12-25](2026-12-25.md) | Selezionata | vulnerabilita | osssec | [No CVE] VotingWorks VxSuite: missing authorization, sync event forgery and unsigned configuration in VxPollbook; script execution in VxDesign |
 | [2026-12-25](2026-12-25.md) | Selezionata | breach | securityaffairs | Singapore Healthcare Breach: Attackers Accessed Data of 1.1 Million People |
 | [2026-12-25](2026-12-25.md) | Selezionata | malware | osssec | Re: backdoor in upstream anacron since Dec 2025 |
+| [2026-12-25](2026-12-25.md) | Selezionata | breach | thn | Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL |
+| [2026-12-25](2026-12-25.md) | Selezionata | malware | thn | Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian |
 | [2026-12-25](2026-12-25.md) | Selezionata | vulnerabilita | tenable | Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | rsyslog: TLS (OpenSSL driver): wildcard permitted peers match other certificate subject fields, letting non-permitted peers connect (GHSA-cgw2-vc9c-p4g9) |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | rsyslog: 4 security advisories published 2026-12-23 |

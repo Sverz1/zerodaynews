@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T06:18:03Z",
+  "generatedAt": "2026-12-25T06:23:02Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.5,
@@ -382,7 +382,7 @@
       "weight": 48
     },
     "hackread": {
-      "avg_score": 28.0,
+      "avg_score": 27.9,
       "breaking": 1,
       "commercial_interest": false,
       "cve_items": 1,
@@ -679,7 +679,7 @@
       "kind": "community",
       "name": "oss-sec",
       "poc_items": 2,
-      "primary_stories": 2,
+      "primary_stories": 1,
       "role": "community",
       "status": "supplemental",
       "stories": 3,
@@ -1072,16 +1072,16 @@
       "cve_items": 17,
       "discarded": 1,
       "hot": 8,
-      "items": 87,
-      "kept": 86,
+      "items": 89,
+      "kept": 88,
       "kept_ratio": 0.989,
       "kind": "specialist_press",
       "name": "The Hacker News",
       "poc_items": 13,
-      "primary_stories": 14,
+      "primary_stories": 15,
       "role": "reporting",
       "status": "supplemental",
-      "stories": 21,
+      "stories": 22,
       "weight": 78
     },
     "trailofbits": {
