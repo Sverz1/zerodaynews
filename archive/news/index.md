@@ -1,14 +1,14 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-25T09:31:07.455502Z
-- Notizie: 1806 · selezionate: 1686 · scartate: 120
+- Snapshot: 2026-12-25T09:44:19.011646Z
+- Notizie: 1807 · selezionate: 1687 · scartate: 120
 - Notizie con PoC: 147 · link PoC archiviati: 4793
 - PoC locali: 1259
 
 ## Giorni
 
 - [2026-12-25](2026-12-25.md) — 10 notizie
-- [2026-12-24](2026-12-24.md) — 76 notizie
+- [2026-12-24](2026-12-24.md) — 77 notizie
 - [2026-12-23](2026-12-23.md) — 107 notizie
 - [2026-12-22](2026-12-22.md) — 171 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
@@ -69,7 +69,7 @@
 - **ai** — 436 notizie
 - **altro** — 57 notizie
 - **analisi** — 2 notizie
-- **breach** — 348 notizie
+- **breach** — 349 notizie
 - **cloud** — 182 notizie
 - **crypto** — 106 notizie
 - **difesa** — 339 notizie
@@ -91,7 +91,7 @@
 - **agendadigitale** — 24 notizie
 - **amnesty** — 3 notizie
 - **bleeping_gnews** — 166 notizie
-- **bleeping_mobile** — 13 notizie
+- **bleeping_mobile** — 14 notizie
 - **certagid** — 14 notizie
 - **checkpoint** — 16 notizie
 - **cisa** — 31 notizie
@@ -474,6 +474,7 @@
 | [2026-12-24](2026-12-24.md) | Scartata | malware | malwarebytes | Malwarebytes earns top certification in all 6 MRG Effitas tests of 2026 |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | Lemonldap-NG-Portal for Perl (14 CVEs) |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | Lemonldap-NG-Common for Perl (2 CVEs) |
+| [2026-12-24](2026-12-24.md) | Selezionata | breach | bleeping_mobile | KFC Japan warns of data breach affecting up to 17.45 million customers |
 | [2026-12-24](2026-12-24.md) | Selezionata | breach | bleeping_gnews | KFC Japan warns of data breach affecting up to 17.45 million customers |
 | [2026-12-24](2026-12-24.md) | Selezionata | breach | securityaffairs | KFC Japan Data Breach May Expose Personal Information of 17.45 Million Users |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | JSON-Schema-Validate versions before 0.9.3 for Perl (5 CVEs) |
@@ -552,8 +553,8 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | mobile | infosecuritymag | MOTT Botnet Targets Exposed Android Devices in 83 Countries |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | infosecuritymag | Ivanti Takes ITSM Service Offline After ARTEX Attack |
 | [2026-12-23](2026-12-23.md) | Selezionata | ricerca | trailofbits | It’s 10 p.m. Do you know what your crypto is doing? |
-| [2026-12-23](2026-12-23.md) | Selezionata | malware | bleeping_mobile | InfraTrust warns of exploited network device flaws, AI-powered attacks |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | bleeping_gnews | InfraTrust warns of exploited network device flaws, AI-powered attacks |
+| [2026-12-23](2026-12-23.md) | Selezionata | malware | bleeping_mobile | InfraTrust warns of exploited network device flaws, AI-powered attacks |
 | [2026-12-23](2026-12-23.md) | Selezionata | breach | thecyberexpress | IKEA Data Breach: Customer Review Data Copied in Third-Party Cyberattack |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | cybersecurity360 | IIS2Bleed, oltre la patch: anatomia dell’exploit e strategie di difesa per i server IIS |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | cyberscoop | House leaders press financial industry on quantum-era encryption |

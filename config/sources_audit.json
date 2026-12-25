@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T09:39:08Z",
+  "generatedAt": "2026-12-25T09:47:15Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.4,
@@ -78,22 +78,22 @@
       "weight": 48
     },
     "bleeping_mobile": {
-      "avg_score": 31.3,
+      "avg_score": 31.9,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
       "discarded": 1,
       "hot": 0,
-      "items": 13,
-      "kept": 12,
-      "kept_ratio": 0.923,
+      "items": 14,
+      "kept": 13,
+      "kept_ratio": 0.929,
       "kind": "specialist_press",
       "name": "BleepingComputer Mobile",
       "poc_items": 0,
       "primary_stories": 0,
       "role": "reporting",
       "status": "supplemental",
-      "stories": 8,
+      "stories": 9,
       "weight": 78
     },
     "certagid": {
@@ -743,7 +743,7 @@
       "weight": 84
     },
     "qualys": {
-      "avg_score": 34.1,
+      "avg_score": 34.0,
       "breaking": 0,
       "commercial_interest": true,
       "cve_items": 2,
@@ -869,10 +869,10 @@
       "kind": "independent_press",
       "name": "Security Affairs",
       "poc_items": 9,
-      "primary_stories": 2,
+      "primary_stories": 3,
       "role": "reporting",
       "status": "supplemental",
-      "stories": 10,
+      "stories": 11,
       "weight": 82
     },
     "securityweek_gnews": {
