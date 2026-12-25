@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-25T19:10:52.840609Z
-- Notizie: 1826 · selezionate: 1704 · scartate: 122
+- Snapshot: 2026-12-25T19:20:56.059481Z
+- Notizie: 1827 · selezionate: 1705 · scartate: 122
 - Notizie con PoC: 151 · link PoC archiviati: 4920
 - PoC locali: 1265
 
 ## Giorni
 
-- [2026-12-25](2026-12-25.md) — 29 notizie
+- [2026-12-25](2026-12-25.md) — 30 notizie
 - [2026-12-24](2026-12-24.md) — 76 notizie
 - [2026-12-23](2026-12-23.md) — 107 notizie
 - [2026-12-22](2026-12-22.md) — 171 notizie
@@ -74,7 +74,7 @@
 - **crypto** — 110 notizie
 - **difesa** — 339 notizie
 - **identita** — 135 notizie
-- **malware** — 629 notizie
+- **malware** — 630 notizie
 - **mobile** — 82 notizie
 - **network** — 179 notizie
 - **ot** — 45 notizie
@@ -100,7 +100,7 @@
 - **cloudflareblog** — 15 notizie
 - **crowdstrike** — 11 notizie
 - **cyberscoop** — 22 notizie
-- **cybersecurity360** — 34 notizie
+- **cybersecurity360** — 35 notizie
 - **darkreading** — 68 notizie
 - **exploitdb** — 2 notizie
 - **fulldisclosure** — 27 notizie
@@ -454,6 +454,7 @@
 | [2026-12-25](2026-12-25.md) | Selezionata | malware | tenable | CVE-2026-159651: Frequently asked questions about the anacron supply chain backdoor |
 | [2026-12-25](2026-12-25.md) | Scartata | malware | cybersecurity360 | Avast antivirus, sconti fino al 60% sul primo anno: protezione per 10 dispositivi contro malware, ransomware e phishing |
 | [2026-12-25](2026-12-25.md) | Selezionata | malware | thn | Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites |
+| [2026-12-25](2026-12-25.md) | Selezionata | malware | cybersecurity360 | Attacco ad A2A a Natale: chiariamo le conseguenze |
 | [2026-12-25](2026-12-25.md) | Selezionata | malware | hackernews | Anacron was backdoored, what now |
 | [2026-12-25](2026-12-25.md) | Selezionata | vulnerabilita | thn | Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | rsyslog: TLS (OpenSSL driver): wildcard permitted peers match other certificate subject fields, letting non-permitted peers connect (GHSA-cgw2-vc9c-p4g9) |

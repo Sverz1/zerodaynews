@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T19:13:01Z",
+  "generatedAt": "2026-12-25T19:23:18Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.1,
@@ -78,7 +78,7 @@
       "weight": 48
     },
     "bleeping_mobile": {
-      "avg_score": 31.5,
+      "avg_score": 31.4,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -249,15 +249,15 @@
       "weight": 82
     },
     "cybersecurity360": {
-      "avg_score": 28.5,
+      "avg_score": 28.9,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
       "discarded": 5,
       "hot": 0,
-      "items": 34,
-      "kept": 29,
-      "kept_ratio": 0.853,
+      "items": 35,
+      "kept": 30,
+      "kept_ratio": 0.857,
       "kind": "specialist_press",
       "name": "Cybersecurity360",
       "poc_items": 0,
@@ -667,7 +667,7 @@
       "weight": 84
     },
     "osssec": {
-      "avg_score": 44.7,
+      "avg_score": 44.6,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 54,
@@ -1009,7 +1009,7 @@
       "weight": 72
     },
     "thecyberexpress": {
-      "avg_score": 39.3,
+      "avg_score": 39.2,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 3,
@@ -1085,7 +1085,7 @@
       "weight": 78
     },
     "trailofbits": {
-      "avg_score": 41.1,
+      "avg_score": 41.0,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 2,
