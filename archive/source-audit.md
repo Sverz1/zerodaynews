@@ -1,15 +1,15 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-25T12:57:50Z
+Generated: 2026-12-25T13:03:48Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 243 | 241 | 2 | 0 | 1 | 2 | 32.6 | 12 |
 | BleepingComputer (bleeping_gnews) | aggregator | discovery | 166 | 153 | 13 | 0 | 0 | 0 | 28.9 | 24 |
-| SecurityWeek (securityweek_gnews) | aggregator | discovery | 143 | 134 | 9 | 0 | 0 | 0 | 28.2 | 18 |
+| SecurityWeek (securityweek_gnews) | aggregator | discovery | 144 | 135 | 9 | 0 | 0 | 0 | 28.3 | 18 |
 | The Hacker News (thn) | specialist_press | supplemental | 92 | 91 | 1 | 2 | 8 | 14 | 43.2 | 22 |
 | CISA KEV (kev) | authority | core | 81 | 81 | 0 | 0 | 10 | 53 | 72.8 | 9 |
-| oss-sec (osssec) | community | supplemental | 77 | 74 | 3 | 0 | 0 | 2 | 44.7 | 3 |
+| oss-sec (osssec) | community | supplemental | 77 | 74 | 3 | 0 | 0 | 2 | 44.6 | 3 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 68 | 64 | 4 | 0 | 1 | 1 | 32.0 | 4 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 57 | 51 | 6 | 0 | 2 | 2 | 29.4 | 6 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 56 | 50 | 6 | 0 | 0 | 1 | 28.0 | 6 |
@@ -26,7 +26,7 @@ Generated: 2026-12-25T12:57:50Z
 | Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 24 | 24 | 0 | 0 | 0 | 0 | 28.3 | 2 |
 | CyberScoop (cyberscoop) | independent_press | supplemental | 22 | 22 | 0 | 0 | 0 | 0 | 32.2 | 2 |
 | Hackread (hackread) | independent_press | supplemental | 27 | 22 | 5 | 1 | 1 | 1 | 27.7 | 3 |
-| Hacker News (hackernews) | aggregator | discovery | 43 | 21 | 22 | 0 | 0 | 0 | 13.1 | 2 |
+| Hacker News (hackernews) | aggregator | discovery | 43 | 21 | 22 | 0 | 0 | 0 | 13.0 | 2 |
 | Rapid7 (rapid7) | commercial_research | supplemental | 21 | 18 | 3 | 0 | 4 | 7 | 46.4 | 2 |
 | Snyk (snyk) | commercial_research | supplemental | 22 | 17 | 5 | 0 | 0 | 1 | 25.5 | 1 |
 | The Cyber Express (thecyberexpress) | independent_press | supplemental | 17 | 17 | 0 | 0 | 2 | 3 | 41.6 | 5 |
@@ -37,7 +37,7 @@ Generated: 2026-12-25T12:57:50Z
 | CERT-AGID (certagid) | authority | core | 14 | 14 | 0 | 0 | 0 | 0 | 35.4 | 0 |
 | OffSec (offsec) | research | supplemental | 16 | 14 | 2 | 0 | 0 | 1 | 29.8 | 1 |
 | Securelist (securelist) | commercial_research | supplemental | 14 | 14 | 0 | 0 | 1 | 1 | 35.4 | 0 |
-| BleepingComputer Mobile (bleeping_mobile) | specialist_press | supplemental | 14 | 13 | 1 | 0 | 0 | 0 | 31.8 | 9 |
+| BleepingComputer Mobile (bleeping_mobile) | specialist_press | supplemental | 14 | 13 | 1 | 0 | 0 | 0 | 31.7 | 9 |
 | Citizen Lab (citizenlab) | research | supplemental | 12 | 12 | 0 | 0 | 0 | 0 | 29.6 | 0 |
 | Cloudflare Blog (cloudflareblog) | official_vendor | core | 15 | 12 | 3 | 0 | 0 | 0 | 28.0 | 1 |
 | Sonatype (sonatype) | commercial_research | supplemental | 12 | 12 | 0 | 0 | 1 | 2 | 38.2 | 1 |

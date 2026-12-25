@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-25T12:50:54.338793Z
-- Notizie: 1813 · selezionate: 1692 · scartate: 121
+- Snapshot: 2026-12-25T13:01:23.393092Z
+- Notizie: 1814 · selezionate: 1693 · scartate: 121
 - Notizie con PoC: 147 · link PoC archiviati: 4793
 - PoC locali: 1259
 
 ## Giorni
 
-- [2026-12-25](2026-12-25.md) — 16 notizie
+- [2026-12-25](2026-12-25.md) — 17 notizie
 - [2026-12-24](2026-12-24.md) — 77 notizie
 - [2026-12-23](2026-12-23.md) — 107 notizie
 - [2026-12-22](2026-12-22.md) — 171 notizie
@@ -71,19 +71,19 @@
 - **analisi** — 2 notizie
 - **breach** — 350 notizie
 - **cloud** — 182 notizie
-- **crypto** — 108 notizie
+- **crypto** — 109 notizie
 - **difesa** — 339 notizie
 - **identita** — 135 notizie
 - **malware** — 624 notizie
 - **mobile** — 81 notizie
-- **network** — 176 notizie
+- **network** — 177 notizie
 - **ot** — 45 notizie
 - **policy** — 142 notizie
 - **redteam** — 562 notizie
-- **ricerca** — 239 notizie
+- **ricerca** — 240 notizie
 - **supply** — 53 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 785 notizie
+- **vulnerabilita** — 786 notizie
 - **webapp** — 256 notizie
 
 ## Fonti
@@ -130,7 +130,7 @@
 - **sansisc** — 10 notizie
 - **securelist** — 14 notizie
 - **securityaffairs** — 37 notizie
-- **securityweek_gnews** — 143 notizie
+- **securityweek_gnews** — 144 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 22 notizie
 - **sonatype** — 12 notizie
@@ -438,6 +438,7 @@
 | [2026-12-25](2026-12-25.md) | Selezionata | malware | osssec | Re: backdoor in upstream anacron since Dec 2025 |
 | [2026-12-25](2026-12-25.md) | Selezionata | breach | thn | Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL |
 | [2026-12-25](2026-12-25.md) | Selezionata | identita | thn | Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords |
+| [2026-12-25](2026-12-25.md) | Selezionata | vulnerabilita | securityweek_gnews | In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw |
 | [2026-12-25](2026-12-25.md) | Selezionata | malware | thn | Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian |
 | [2026-12-25](2026-12-25.md) | Selezionata | vulnerabilita | tenable | Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities |
 | [2026-12-25](2026-12-25.md) | Selezionata | malware | tenable | CVE-2026-159651: Frequently asked questions about the anacron supply chain backdoor |

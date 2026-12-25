@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T12:57:50Z",
+  "generatedAt": "2026-12-25T13:03:48Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.3,
@@ -78,7 +78,7 @@
       "weight": 48
     },
     "bleeping_mobile": {
-      "avg_score": 31.8,
+      "avg_score": 31.7,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -363,7 +363,7 @@
       "weight": 90
     },
     "hackernews": {
-      "avg_score": 13.1,
+      "avg_score": 13.0,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -667,7 +667,7 @@
       "weight": 84
     },
     "osssec": {
-      "avg_score": 44.7,
+      "avg_score": 44.6,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 54,
@@ -876,15 +876,15 @@
       "weight": 82
     },
     "securityweek_gnews": {
-      "avg_score": 28.2,
+      "avg_score": 28.3,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
       "discarded": 9,
       "hot": 0,
-      "items": 143,
-      "kept": 134,
-      "kept_ratio": 0.937,
+      "items": 144,
+      "kept": 135,
+      "kept_ratio": 0.938,
       "kind": "aggregator",
       "name": "SecurityWeek",
       "poc_items": 0,
