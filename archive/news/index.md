@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-25T18:31:32.198841Z
-- Notizie: 1824 · selezionate: 1702 · scartate: 122
+- Snapshot: 2026-12-25T18:40:56.032891Z
+- Notizie: 1826 · selezionate: 1704 · scartate: 122
 - Notizie con PoC: 151 · link PoC archiviati: 4920
 - PoC locali: 1265
 
 ## Giorni
 
-- [2026-12-25](2026-12-25.md) — 27 notizie
+- [2026-12-25](2026-12-25.md) — 29 notizie
 - [2026-12-24](2026-12-24.md) — 76 notizie
 - [2026-12-23](2026-12-23.md) — 107 notizie
 - [2026-12-22](2026-12-22.md) — 171 notizie
@@ -69,22 +69,22 @@
 - **ai** — 437 notizie
 - **altro** — 59 notizie
 - **analisi** — 2 notizie
-- **breach** — 353 notizie
+- **breach** — 354 notizie
 - **cloud** — 183 notizie
 - **crypto** — 110 notizie
 - **difesa** — 339 notizie
 - **identita** — 135 notizie
-- **malware** — 628 notizie
+- **malware** — 629 notizie
 - **mobile** — 82 notizie
-- **network** — 178 notizie
+- **network** — 179 notizie
 - **ot** — 45 notizie
 - **policy** — 142 notizie
 - **redteam** — 567 notizie
-- **ricerca** — 242 notizie
+- **ricerca** — 243 notizie
 - **supply** — 53 notizie
 - **threatintel** — 6 notizie
 - **vulnerabilita** — 791 notizie
-- **webapp** — 259 notizie
+- **webapp** — 260 notizie
 
 ## Fonti
 
@@ -129,7 +129,7 @@
 - **record** — 26 notizie
 - **sansisc** — 10 notizie
 - **securelist** — 14 notizie
-- **securityaffairs** — 38 notizie
+- **securityaffairs** — 39 notizie
 - **securityweek_gnews** — 144 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 22 notizie
@@ -140,7 +140,7 @@
 - **thecyberexpress** — 18 notizie
 - **thedfirreport** — 1 notizie
 - **theregister** — 51 notizie
-- **thn** — 94 notizie
+- **thn** — 95 notizie
 - **trailofbits** — 9 notizie
 - **unit42** — 18 notizie
 - **watchtowr** — 1 notizie
@@ -440,6 +440,7 @@
 | [2026-12-25](2026-12-25.md) | Selezionata | vulnerabilita | osssec | Re: figlet 2.2.5: heap out-of-bounds read in addchar() via crafted FIGfont (.flf) [CVE request] |
 | [2026-12-25](2026-12-25.md) | Selezionata | malware | osssec | Re: backdoor in upstream anacron since Dec 2025 |
 | [2026-12-25](2026-12-25.md) | Selezionata | breach | securityaffairs | PaperCut Warns of Exploit Chains Targeting Internet-Exposed Servers |
+| [2026-12-25](2026-12-25.md) | Selezionata | breach | securityaffairs | Nexi Confirms Data Breach Involving Payment Card Details and Some CVVs |
 | [2026-12-25](2026-12-25.md) | Selezionata | breach | thn | Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL |
 | [2026-12-25](2026-12-25.md) | Selezionata | identita | thn | Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords |
 | [2026-12-25](2026-12-25.md) | Selezionata | breach | hackernews | KFC Japan breach exposes up to 17.45M app accounts |
@@ -452,6 +453,7 @@
 | [2026-12-25](2026-12-25.md) | Selezionata | altro | hackernews | Coinbase Hack - $80M+ Stolen |
 | [2026-12-25](2026-12-25.md) | Selezionata | malware | tenable | CVE-2026-159651: Frequently asked questions about the anacron supply chain backdoor |
 | [2026-12-25](2026-12-25.md) | Scartata | malware | cybersecurity360 | Avast antivirus, sconti fino al 60% sul primo anno: protezione per 10 dispositivi contro malware, ransomware e phishing |
+| [2026-12-25](2026-12-25.md) | Selezionata | malware | thn | Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites |
 | [2026-12-25](2026-12-25.md) | Selezionata | malware | hackernews | Anacron was backdoored, what now |
 | [2026-12-25](2026-12-25.md) | Selezionata | vulnerabilita | thn | Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | rsyslog: TLS (OpenSSL driver): wildcard permitted peers match other certificate subject fields, letting non-permitted peers connect (GHSA-cgw2-vc9c-p4g9) |
