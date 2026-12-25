@@ -1,21 +1,21 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-25T04:43:48Z
+Generated: 2026-12-25T04:54:04Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 243 | 241 | 2 | 0 | 1 | 2 | 32.6 | 12 |
 | BleepingComputer (bleeping_gnews) | aggregator | discovery | 166 | 153 | 13 | 0 | 0 | 0 | 29.1 | 23 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 143 | 134 | 9 | 0 | 0 | 0 | 28.4 | 18 |
-| The Hacker News (thn) | specialist_press | supplemental | 87 | 86 | 1 | 3 | 8 | 13 | 43.2 | 21 |
+| The Hacker News (thn) | specialist_press | supplemental | 87 | 86 | 1 | 2 | 8 | 13 | 43.2 | 21 |
 | CISA KEV (kev) | authority | core | 81 | 81 | 0 | 0 | 11 | 53 | 72.9 | 8 |
-| oss-sec (osssec) | community | supplemental | 75 | 74 | 1 | 0 | 0 | 2 | 46.1 | 3 |
+| oss-sec (osssec) | community | supplemental | 75 | 74 | 1 | 0 | 0 | 2 | 46.0 | 3 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 68 | 64 | 4 | 0 | 1 | 1 | 32.2 | 4 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 57 | 51 | 6 | 0 | 2 | 2 | 29.8 | 6 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 56 | 50 | 6 | 0 | 0 | 1 | 27.6 | 6 |
 | The Register (theregister) | independent_press | supplemental | 51 | 46 | 5 | 0 | 2 | 3 | 33.2 | 9 |
 | Wiz (wiz) | commercial_research | supplemental | 53 | 46 | 7 | 0 | 2 | 6 | 32.9 | 5 |
-| Security Affairs (securityaffairs) | independent_press | supplemental | 37 | 35 | 2 | 3 | 8 | 9 | 45.3 | 10 |
+| Security Affairs (securityaffairs) | independent_press | supplemental | 37 | 35 | 2 | 3 | 8 | 9 | 45.2 | 10 |
 | CISA (cisa) | authority | core | 31 | 31 | 0 | 2 | 6 | 9 | 65.0 | 4 |
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 33 | 29 | 4 | 0 | 0 | 0 | 30.2 | 2 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 27 | 27 | 0 | 0 | 0 | 0 | 29.1 | 2 |
@@ -40,7 +40,7 @@ Generated: 2026-12-25T04:43:48Z
 | BleepingComputer Mobile (bleeping_mobile) | specialist_press | supplemental | 13 | 12 | 1 | 0 | 0 | 0 | 31.5 | 8 |
 | Citizen Lab (citizenlab) | research | supplemental | 12 | 12 | 0 | 0 | 0 | 0 | 29.8 | 0 |
 | Cloudflare Blog (cloudflareblog) | official_vendor | core | 15 | 12 | 3 | 0 | 0 | 0 | 28.2 | 1 |
-| Sonatype (sonatype) | commercial_research | supplemental | 12 | 12 | 0 | 0 | 1 | 2 | 38.4 | 1 |
+| Sonatype (sonatype) | commercial_research | supplemental | 12 | 12 | 0 | 0 | 1 | 2 | 38.3 | 1 |
 | CrowdStrike (crowdstrike) | commercial_research | supplemental | 11 | 11 | 0 | 0 | 2 | 2 | 39.1 | 0 |
 | KrebsOnSecurity (krebsonsecurity) | specialist_press | supplemental | 11 | 11 | 0 | 0 | 0 | 0 | 31.1 | 1 |
 | PortSwigger Research (portswiggerresearch) | research | supplemental | 11 | 11 | 0 | 0 | 0 | 0 | 33.0 | 0 |
