@@ -1,6 +1,6 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-25T09:50:49.914160Z
+- Snapshot: 2026-12-25T10:01:28.328046Z
 - Notizie: 1808 · selezionate: 1687 · scartate: 121
 - Notizie con PoC: 147 · link PoC archiviati: 4793
 - PoC locali: 1259
@@ -475,8 +475,8 @@
 | [2026-12-24](2026-12-24.md) | Scartata | malware | malwarebytes | Malwarebytes earns top certification in all 6 MRG Effitas tests of 2026 |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | Lemonldap-NG-Portal for Perl (14 CVEs) |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | Lemonldap-NG-Common for Perl (2 CVEs) |
-| [2026-12-24](2026-12-24.md) | Selezionata | breach | bleeping_mobile | KFC Japan warns of data breach affecting up to 17.45 million customers |
 | [2026-12-24](2026-12-24.md) | Selezionata | breach | bleeping_gnews | KFC Japan warns of data breach affecting up to 17.45 million customers |
+| [2026-12-24](2026-12-24.md) | Selezionata | breach | bleeping_mobile | KFC Japan warns of data breach affecting up to 17.45 million customers |
 | [2026-12-24](2026-12-24.md) | Selezionata | breach | securityaffairs | KFC Japan Data Breach May Expose Personal Information of 17.45 Million Users |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | JSON-Schema-Validate versions before 0.9.3 for Perl (5 CVEs) |
 | [2026-12-24](2026-12-24.md) | Selezionata | difesa | malwarebytes | How to set up your new phone safely this Christmas |
@@ -606,8 +606,8 @@
 | [2026-12-23](2026-12-23.md) | Scartata | cloud | cloudflareblog | Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | microsoft_security | Behind the prompts: What agentic attackers’ own conversations reveal |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | certagid | BTMob RAT diffuso via SMS attraverso un falso sito della Regione Toscana |
-| [2026-12-23](2026-12-23.md) | Selezionata | mobile | bleeping_mobile | Australian agencies pause online services over holidays to thwart hackers |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | bleeping_gnews | Australian agencies pause online services over holidays to thwart hackers |
+| [2026-12-23](2026-12-23.md) | Selezionata | mobile | bleeping_mobile | Australian agencies pause online services over holidays to thwart hackers |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | securityaffairs | Attackers Exploit Critical Trellix HX Vulnerabilities Before Patches |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | thn | Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware |
 | [2026-12-23](2026-12-23.md) | Selezionata | mobile | malwarebytes | Apple fixes exploited iPhone flaw in latest security update |
