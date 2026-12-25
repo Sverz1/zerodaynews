@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-25T10:24:39Z",
+  "generatedAt": "2026-12-25T10:34:04Z",
   "sources": {
     "agendadigitale": {
-      "avg_score": 28.4,
+      "avg_score": 28.3,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -382,7 +382,7 @@
       "weight": 48
     },
     "hackread": {
-      "avg_score": 27.8,
+      "avg_score": 27.7,
       "breaking": 1,
       "commercial_interest": false,
       "cve_items": 1,
@@ -781,7 +781,7 @@
       "weight": 72
     },
     "record": {
-      "avg_score": 34.2,
+      "avg_score": 34.1,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
