@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-25T02:55:03Z
+Generated: 2026-12-25T03:04:00Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -21,7 +21,7 @@ Generated: 2026-12-25T02:55:03Z
 | Full Disclosure (fulldisclosure) | community | supplemental | 27 | 27 | 0 | 0 | 0 | 0 | 29.2 | 2 |
 | Sysdig (sysdig) | commercial_research | supplemental | 29 | 27 | 2 | 0 | 0 | 4 | 33.1 | 4 |
 | Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 30 | 26 | 4 | 0 | 0 | 0 | 27.0 | 6 |
-| The Record (record) | independent_press | supplemental | 26 | 26 | 0 | 0 | 0 | 1 | 34.8 | 5 |
+| The Record (record) | independent_press | supplemental | 26 | 26 | 0 | 0 | 0 | 1 | 34.7 | 5 |
 | Wired Security (wired) | independent_press | supplemental | 26 | 25 | 1 | 0 | 0 | 0 | 27.8 | 0 |
 | Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 24 | 24 | 0 | 0 | 0 | 0 | 28.6 | 2 |
 | CyberScoop (cyberscoop) | independent_press | supplemental | 22 | 22 | 0 | 0 | 0 | 0 | 32.9 | 2 |
@@ -37,7 +37,7 @@ Generated: 2026-12-25T02:55:03Z
 | CERT-AGID (certagid) | authority | core | 14 | 14 | 0 | 0 | 0 | 0 | 35.7 | 0 |
 | OffSec (offsec) | research | supplemental | 16 | 14 | 2 | 0 | 0 | 1 | 29.8 | 1 |
 | Securelist (securelist) | commercial_research | supplemental | 14 | 14 | 0 | 0 | 1 | 1 | 35.7 | 0 |
-| BleepingComputer Mobile (bleeping_mobile) | specialist_press | supplemental | 13 | 12 | 1 | 0 | 0 | 0 | 31.6 | 8 |
+| BleepingComputer Mobile (bleeping_mobile) | specialist_press | supplemental | 13 | 12 | 1 | 0 | 0 | 0 | 31.5 | 8 |
 | Citizen Lab (citizenlab) | research | supplemental | 12 | 12 | 0 | 0 | 0 | 0 | 29.8 | 0 |
 | Cloudflare Blog (cloudflareblog) | official_vendor | core | 15 | 12 | 3 | 0 | 0 | 0 | 28.2 | 1 |
 | Sonatype (sonatype) | commercial_research | supplemental | 12 | 12 | 0 | 0 | 1 | 2 | 38.4 | 1 |

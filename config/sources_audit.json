@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T02:55:03Z",
+  "generatedAt": "2026-12-25T03:04:00Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.6,
@@ -78,7 +78,7 @@
       "weight": 48
     },
     "bleeping_mobile": {
-      "avg_score": 31.6,
+      "avg_score": 31.5,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -781,7 +781,7 @@
       "weight": 72
     },
     "record": {
-      "avg_score": 34.8,
+      "avg_score": 34.7,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
