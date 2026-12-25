@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-25T22:01:46.366798Z
-- Notizie: 1830 · selezionate: 1707 · scartate: 123
+- Snapshot: 2026-12-25T22:11:51.339816Z
+- Notizie: 1831 · selezionate: 1707 · scartate: 124
 - Notizie con PoC: 151 · link PoC archiviati: 4925
 - PoC locali: 1270
 
 ## Giorni
 
-- [2026-12-25](2026-12-25.md) — 32 notizie
+- [2026-12-25](2026-12-25.md) — 33 notizie
 - [2026-12-24](2026-12-24.md) — 76 notizie
 - [2026-12-23](2026-12-23.md) — 107 notizie
 - [2026-12-22](2026-12-22.md) — 172 notizie
@@ -73,7 +73,7 @@
 - **cloud** — 184 notizie
 - **crypto** — 110 notizie
 - **difesa** — 340 notizie
-- **identita** — 135 notizie
+- **identita** — 136 notizie
 - **malware** — 631 notizie
 - **mobile** — 82 notizie
 - **network** — 180 notizie
@@ -105,7 +105,7 @@
 - **exploitdb** — 2 notizie
 - **fulldisclosure** — 27 notizie
 - **githubsecurity** — 4 notizie
-- **hackernews** — 47 notizie
+- **hackernews** — 48 notizie
 - **hackread** — 27 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 57 notizie
@@ -443,6 +443,7 @@
 | [2026-12-25](2026-12-25.md) | Selezionata | breach | securityaffairs | Nexi Confirms Data Breach Involving Payment Card Details and Some CVVs |
 | [2026-12-25](2026-12-25.md) | Selezionata | breach | thn | Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL |
 | [2026-12-25](2026-12-25.md) | Selezionata | identita | thn | Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords |
+| [2026-12-25](2026-12-25.md) | Scartata | identita | hackernews | Ladybird 2026.52.0 (alpha); password manager improvements, among others |
 | [2026-12-25](2026-12-25.md) | Selezionata | breach | hackernews | KFC Japan breach exposes up to 17.45M app accounts |
 | [2026-12-25](2026-12-25.md) | Selezionata | vulnerabilita | securityweek_gnews | In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw |
 | [2026-12-25](2026-12-25.md) | Selezionata | malware | thn | Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds |
