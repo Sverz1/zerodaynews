@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-25T07:23:06Z
+Generated: 2026-12-25T07:38:35Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -37,7 +37,7 @@ Generated: 2026-12-25T07:23:06Z
 | CERT-AGID (certagid) | authority | core | 14 | 14 | 0 | 0 | 0 | 0 | 35.5 | 0 |
 | OffSec (offsec) | research | supplemental | 16 | 14 | 2 | 0 | 0 | 1 | 29.8 | 1 |
 | Securelist (securelist) | commercial_research | supplemental | 14 | 14 | 0 | 0 | 1 | 1 | 35.5 | 0 |
-| BleepingComputer Mobile (bleeping_mobile) | specialist_press | supplemental | 13 | 12 | 1 | 0 | 0 | 0 | 31.4 | 8 |
+| BleepingComputer Mobile (bleeping_mobile) | specialist_press | supplemental | 13 | 12 | 1 | 0 | 0 | 0 | 31.3 | 8 |
 | Citizen Lab (citizenlab) | research | supplemental | 12 | 12 | 0 | 0 | 0 | 0 | 29.7 | 0 |
 | Cloudflare Blog (cloudflareblog) | official_vendor | core | 15 | 12 | 3 | 0 | 0 | 0 | 28.1 | 1 |
 | Sonatype (sonatype) | commercial_research | supplemental | 12 | 12 | 0 | 0 | 1 | 2 | 38.3 | 1 |
