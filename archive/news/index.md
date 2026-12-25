@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-25T14:01:28.382196Z
-- Notizie: 1815 · selezionate: 1695 · scartate: 120
+- Snapshot: 2026-12-25T14:10:54.976148Z
+- Notizie: 1816 · selezionate: 1695 · scartate: 121
 - Notizie con PoC: 151 · link PoC archiviati: 4920
 - PoC locali: 1265
 
 ## Giorni
 
-- [2026-12-25](2026-12-25.md) — 18 notizie
+- [2026-12-25](2026-12-25.md) — 19 notizie
 - [2026-12-24](2026-12-24.md) — 76 notizie
 - [2026-12-23](2026-12-23.md) — 107 notizie
 - [2026-12-22](2026-12-22.md) — 171 notizie
@@ -69,21 +69,21 @@
 - **ai** — 436 notizie
 - **altro** — 57 notizie
 - **analisi** — 2 notizie
-- **breach** — 350 notizie
+- **breach** — 351 notizie
 - **cloud** — 182 notizie
 - **crypto** — 109 notizie
 - **difesa** — 339 notizie
 - **identita** — 135 notizie
-- **malware** — 624 notizie
-- **mobile** — 81 notizie
+- **malware** — 625 notizie
+- **mobile** — 82 notizie
 - **network** — 178 notizie
 - **ot** — 45 notizie
 - **policy** — 142 notizie
-- **redteam** — 564 notizie
+- **redteam** — 565 notizie
 - **ricerca** — 241 notizie
 - **supply** — 53 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 787 notizie
+- **vulnerabilita** — 788 notizie
 - **webapp** — 257 notizie
 
 ## Fonti
@@ -137,7 +137,7 @@
 - **sysdig** — 29 notizie
 - **talos** — 15 notizie
 - **tenable** — 14 notizie
-- **thecyberexpress** — 17 notizie
+- **thecyberexpress** — 18 notizie
 - **thedfirreport** — 1 notizie
 - **theregister** — 51 notizie
 - **thn** — 92 notizie
@@ -433,6 +433,7 @@
 | [2026-12-25](2026-12-25.md) | Selezionata | altro | hackernews | Zerotier Data Security Incident |
 | [2026-12-25](2026-12-25.md) | Selezionata | ricerca | sansisc | Wireshark's Distribution Feature, (Fri, Dec 25th) |
 | [2026-12-25](2026-12-25.md) | Selezionata | breach | hackernews | Windows 3.1 source code from OS/2 leaked |
+| [2026-12-25](2026-12-25.md) | Scartata | breach | thecyberexpress | The Cyber Express Weekly Roundup: Nadella’s AI Warning, Eurostar and IKEA Supplier Breaches, and More |
 | [2026-12-25](2026-12-25.md) | Selezionata | breach | securityaffairs | Singapore Healthcare Breach: Attackers Accessed Data of 1.1 Million People |
 | [2026-12-25](2026-12-25.md) | Selezionata | vulnerabilita | thn | Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track |
 | [2026-12-25](2026-12-25.md) | Selezionata | vulnerabilita | osssec | Re: figlet 2.2.5: heap out-of-bounds read in addchar() via crafted FIGfont (.flf) [CVE request] |
