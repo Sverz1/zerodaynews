@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-25T05:52:50Z
+Generated: 2026-12-25T06:03:57Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -9,7 +9,7 @@ Generated: 2026-12-25T05:52:50Z
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 143 | 134 | 9 | 0 | 0 | 0 | 28.3 | 18 |
 | The Hacker News (thn) | specialist_press | supplemental | 87 | 86 | 1 | 2 | 8 | 13 | 43.1 | 21 |
 | CISA KEV (kev) | authority | core | 81 | 81 | 0 | 0 | 10 | 53 | 72.9 | 8 |
-| oss-sec (osssec) | community | supplemental | 75 | 74 | 1 | 0 | 0 | 2 | 46.0 | 3 |
+| oss-sec (osssec) | community | supplemental | 77 | 74 | 3 | 0 | 0 | 2 | 45.2 | 3 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 68 | 64 | 4 | 0 | 1 | 1 | 32.2 | 4 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 57 | 51 | 6 | 0 | 2 | 2 | 29.7 | 6 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 56 | 50 | 6 | 0 | 0 | 1 | 27.6 | 6 |
@@ -39,7 +39,7 @@ Generated: 2026-12-25T05:52:50Z
 | Securelist (securelist) | commercial_research | supplemental | 14 | 14 | 0 | 0 | 1 | 1 | 35.6 | 0 |
 | BleepingComputer Mobile (bleeping_mobile) | specialist_press | supplemental | 13 | 12 | 1 | 0 | 0 | 0 | 31.4 | 8 |
 | Citizen Lab (citizenlab) | research | supplemental | 12 | 12 | 0 | 0 | 0 | 0 | 29.7 | 0 |
-| Cloudflare Blog (cloudflareblog) | official_vendor | core | 15 | 12 | 3 | 0 | 0 | 0 | 28.2 | 1 |
+| Cloudflare Blog (cloudflareblog) | official_vendor | core | 15 | 12 | 3 | 0 | 0 | 0 | 28.1 | 1 |
 | Sonatype (sonatype) | commercial_research | supplemental | 12 | 12 | 0 | 0 | 1 | 2 | 38.3 | 1 |
 | CrowdStrike (crowdstrike) | commercial_research | supplemental | 11 | 11 | 0 | 0 | 2 | 2 | 39.1 | 0 |
 | KrebsOnSecurity (krebsonsecurity) | specialist_press | supplemental | 11 | 11 | 0 | 0 | 0 | 0 | 31.1 | 1 |

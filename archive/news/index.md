@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-25T05:50:50.660625Z
-- Notizie: 1799 · selezionate: 1681 · scartate: 118
+- Snapshot: 2026-12-25T06:01:24.698541Z
+- Notizie: 1801 · selezionate: 1681 · scartate: 120
 - Notizie con PoC: 145 · link PoC archiviati: 4697
 - PoC locali: 1163
 
 ## Giorni
 
-- [2026-12-25](2026-12-25.md) — 3 notizie
+- [2026-12-25](2026-12-25.md) — 5 notizie
 - [2026-12-24](2026-12-24.md) — 76 notizie
 - [2026-12-23](2026-12-23.md) — 107 notizie
 - [2026-12-22](2026-12-22.md) — 171 notizie
@@ -70,20 +70,20 @@
 - **altro** — 56 notizie
 - **analisi** — 2 notizie
 - **breach** — 346 notizie
-- **cloud** — 180 notizie
-- **crypto** — 104 notizie
+- **cloud** — 181 notizie
+- **crypto** — 105 notizie
 - **difesa** — 339 notizie
-- **identita** — 131 notizie
+- **identita** — 133 notizie
 - **malware** — 619 notizie
 - **mobile** — 80 notizie
-- **network** — 173 notizie
+- **network** — 174 notizie
 - **ot** — 45 notizie
 - **policy** — 141 notizie
-- **redteam** — 557 notizie
+- **redteam** — 559 notizie
 - **ricerca** — 234 notizie
 - **supply** — 52 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 780 notizie
+- **vulnerabilita** — 782 notizie
 - **webapp** — 254 notizie
 
 ## Fonti
@@ -120,7 +120,7 @@
 - **metasploit_blog** — 5 notizie
 - **microsoft_security** — 17 notizie
 - **offsec** — 16 notizie
-- **osssec** — 75 notizie
+- **osssec** — 77 notizie
 - **portswiggerresearch** — 11 notizie
 - **projectdiscovery** — 1 notizie
 - **projectzero** — 5 notizie
@@ -424,6 +424,8 @@
 
 | Data | Stato | Categoria | Fonte | Titolo |
 | --- | --- | --- | --- | --- |
+| [2026-12-25](2026-12-25.md) | Selezionata | vulnerabilita | osssec | wolfSSL <= 5.9.4: client certificate authentication bypasses and out-of-bounds writes fixed without CVE; wolfCrypt FIPS 140-3 conformance |
+| [2026-12-25](2026-12-25.md) | Selezionata | vulnerabilita | osssec | [No CVE] VotingWorks VxSuite: missing authorization, sync event forgery and unsigned configuration in VxPollbook; script execution in VxDesign |
 | [2026-12-25](2026-12-25.md) | Selezionata | breach | securityaffairs | Singapore Healthcare Breach: Attackers Accessed Data of 1.1 Million People |
 | [2026-12-25](2026-12-25.md) | Selezionata | malware | osssec | Re: backdoor in upstream anacron since Dec 2025 |
 | [2026-12-25](2026-12-25.md) | Selezionata | vulnerabilita | tenable | Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities |
@@ -444,8 +446,8 @@
 | [2026-12-24](2026-12-24.md) | Selezionata | breach | bleeping_gnews | Singapore healthcare data breach impacts 1.1 million people |
 | [2026-12-24](2026-12-24.md) | Selezionata | breach | securityweek_gnews | ScyllaDB Cloud Breach Exposes Customer Data and Source Code |
 | [2026-12-24](2026-12-24.md) | Selezionata | cloud | thn | Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure |
-| [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | Re: figlet 2.2.5: heap out-of-bounds read in addchar() via crafted FIGfont (.flf) [CVE request] |
-| [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | Re: Two Emacs arbitrary code execution vulnerabilities |
+| [2026-12-24](2026-12-24.md) | Scartata | vulnerabilita | osssec | Re: figlet 2.2.5: heap out-of-bounds read in addchar() via crafted FIGfont (.flf) [CVE request] |
+| [2026-12-24](2026-12-24.md) | Scartata | vulnerabilita | osssec | Re: Two Emacs arbitrary code execution vulnerabilities |
 | [2026-12-24](2026-12-24.md) | Scartata | vulnerabilita | osssec | Re: CVE request for denial of service in intarweb (HTTP library for CHICKEN) |
 | [2026-12-24](2026-12-24.md) | Selezionata | policy | cyberscoop | Pentagon unveils new cyber strategy that highlights AI threats and opportunities |
 | [2026-12-24](2026-12-24.md) | Selezionata | breach | record | Pentagon turns to private sector to bolster offensive cyber capabilities |
