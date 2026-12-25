@@ -1,7 +1,7 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-25T23:10:49.114081Z
-- Notizie: 1832 · selezionate: 1707 · scartate: 125
+- Snapshot: 2026-12-25T23:20:52.042623Z
+- Notizie: 1832 · selezionate: 1708 · scartate: 124
 - Notizie con PoC: 151 · link PoC archiviati: 4925
 - PoC locali: 1270
 
@@ -438,7 +438,7 @@
 | [2026-12-25](2026-12-25.md) | Scartata | altro | hackernews | Ruby 4.1.0 Released |
 | [2026-12-25](2026-12-25.md) | Selezionata | vulnerabilita | thn | Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track |
 | [2026-12-25](2026-12-25.md) | Selezionata | vulnerabilita | osssec | Re: figlet 2.2.5: heap out-of-bounds read in addchar() via crafted FIGfont (.flf) [CVE request] |
-| [2026-12-25](2026-12-25.md) | Scartata | malware | osssec | Re: backdoor in upstream anacron since Dec 2025 |
+| [2026-12-25](2026-12-25.md) | Selezionata | malware | osssec | Re: backdoor in upstream anacron since Dec 2025 |
 | [2026-12-25](2026-12-25.md) | Selezionata | breach | securityaffairs | PaperCut Warns of Exploit Chains Targeting Internet-Exposed Servers |
 | [2026-12-25](2026-12-25.md) | Selezionata | breach | securityaffairs | Nexi Confirms Data Breach Involving Payment Card Details and Some CVVs |
 | [2026-12-25](2026-12-25.md) | Selezionata | breach | thn | Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL |

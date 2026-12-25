@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T23:13:36Z",
+  "generatedAt": "2026-12-25T23:23:20Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 27.9,
@@ -378,7 +378,7 @@
       "primary_stories": 0,
       "role": "discovery",
       "status": "discovery",
-      "stories": 2,
+      "stories": 3,
       "weight": 48
     },
     "hackread": {
@@ -667,22 +667,22 @@
       "weight": 84
     },
     "osssec": {
-      "avg_score": 43.9,
+      "avg_score": 44.3,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 54,
-      "discarded": 3,
+      "discarded": 2,
       "hot": 0,
       "items": 77,
-      "kept": 74,
-      "kept_ratio": 0.961,
+      "kept": 75,
+      "kept_ratio": 0.974,
       "kind": "community",
       "name": "oss-sec",
       "poc_items": 3,
-      "primary_stories": 2,
+      "primary_stories": 3,
       "role": "community",
       "status": "supplemental",
-      "stories": 4,
+      "stories": 5,
       "weight": 62
     },
     "portswiggerresearch": {
@@ -1066,7 +1066,7 @@
       "weight": 82
     },
     "thn": {
-      "avg_score": 42.8,
+      "avg_score": 42.7,
       "breaking": 2,
       "commercial_interest": false,
       "cve_items": 18,
