@@ -1,6 +1,6 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-25T02:01:21.211051Z
+- Snapshot: 2026-12-25T02:10:54.468452Z
 - Notizie: 1797 · selezionate: 1679 · scartate: 118
 - Notizie con PoC: 144 · link PoC archiviati: 4691
 - PoC locali: 1157
@@ -658,8 +658,8 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | cybersecurity360 | La FRIA: che cos’è, chi la deve fare e che cosa aggiunge alla DPIA |
 | [2026-12-22](2026-12-22.md) | Selezionata | breach | securityaffairs | Konami Warns of Data Breach Affecting Up to 2.24 Million Customers |
 | [2026-12-22](2026-12-22.md) | Selezionata | cloud | cyberscoop | Ivanti takes ITSM cloud offline after automated attack using AI tools |
-| [2026-12-22](2026-12-22.md) | Selezionata | cloud | bleeping_gnews | Ivanti shuts down ITSM cloud services after AI-driven cyberattack |
 | [2026-12-22](2026-12-22.md) | Selezionata | cloud | bleeping_mobile | Ivanti shuts down ITSM cloud services after AI-driven cyberattack |
+| [2026-12-22](2026-12-22.md) | Selezionata | cloud | bleeping_gnews | Ivanti shuts down ITSM cloud services after AI-driven cyberattack |
 | [2026-12-22](2026-12-22.md) | Selezionata | malware | theregister | Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack |
 | [2026-12-22](2026-12-22.md) | Selezionata | cloud | securityweek_gnews | Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack |
 | [2026-12-22](2026-12-22.md) | Scartata | malware | cloudflareblog | Introducing Autonomous WAF: The attack is in the pattern |
