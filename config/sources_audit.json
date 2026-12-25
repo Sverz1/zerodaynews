@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T23:57:51Z",
+  "generatedAt": "2026-12-25T00:03:53Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.8,
@@ -154,14 +154,14 @@
       "weight": 100
     },
     "cisanews": {
-      "avg_score": 34.1,
+      "avg_score": 33.4,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
       "discarded": 0,
       "hot": 0,
-      "items": 6,
-      "kept": 6,
+      "items": 5,
+      "kept": 5,
       "kept_ratio": 1.0,
       "kind": "authority",
       "name": "CISA News",
@@ -169,7 +169,7 @@
       "primary_stories": 0,
       "role": "primary_evidence",
       "status": "core",
-      "stories": 2,
+      "stories": 1,
       "weight": 100
     },
     "citizenlab": {
@@ -287,22 +287,22 @@
       "weight": 78
     },
     "exploitdb": {
-      "avg_score": 30.6,
+      "avg_score": 31.2,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
       "discarded": 0,
       "hot": 0,
-      "items": 13,
-      "kept": 13,
+      "items": 2,
+      "kept": 2,
       "kept_ratio": 1.0,
       "kind": "reference_archive",
       "name": "Exploit-DB",
       "poc_items": 0,
-      "primary_stories": 1,
+      "primary_stories": 0,
       "role": "reference",
       "status": "supplemental",
-      "stories": 1,
+      "stories": 0,
       "weight": 68
     },
     "fulldisclosure": {
@@ -464,16 +464,16 @@
       "cve_items": 2,
       "discarded": 2,
       "hot": 1,
-      "items": 249,
-      "kept": 247,
+      "items": 243,
+      "kept": 241,
       "kept_ratio": 0.992,
       "kind": "independent_press",
       "name": "Infosecurity Magazine",
       "poc_items": 2,
-      "primary_stories": 6,
+      "primary_stories": 5,
       "role": "reporting",
       "status": "supplemental",
-      "stories": 13,
+      "stories": 12,
       "weight": 82
     },
     "intruder": {
@@ -610,7 +610,7 @@
       "weight": 72
     },
     "microsoft_security": {
-      "avg_score": 38.0,
+      "avg_score": 37.9,
       "breaking": 1,
       "commercial_interest": false,
       "cve_items": 2,
@@ -857,7 +857,7 @@
       "weight": 72
     },
     "securityaffairs": {
-      "avg_score": 45.6,
+      "avg_score": 45.5,
       "breaking": 3,
       "commercial_interest": false,
       "cve_items": 9,
@@ -914,15 +914,15 @@
       "weight": 72
     },
     "snyk": {
-      "avg_score": 26.1,
+      "avg_score": 25.7,
       "breaking": 0,
       "commercial_interest": true,
       "cve_items": 1,
       "discarded": 5,
       "hot": 0,
-      "items": 24,
-      "kept": 19,
-      "kept_ratio": 0.792,
+      "items": 22,
+      "kept": 17,
+      "kept_ratio": 0.773,
       "kind": "commercial_research",
       "name": "Snyk",
       "poc_items": 1,
@@ -990,7 +990,7 @@
       "weight": 72
     },
     "tenable": {
-      "avg_score": 38.9,
+      "avg_score": 38.8,
       "breaking": 0,
       "commercial_interest": true,
       "cve_items": 3,
@@ -1085,14 +1085,14 @@
       "weight": 78
     },
     "trailofbits": {
-      "avg_score": 40.8,
+      "avg_score": 41.8,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 2,
       "discarded": 0,
       "hot": 0,
-      "items": 10,
-      "kept": 10,
+      "items": 9,
+      "kept": 9,
       "kept_ratio": 1.0,
       "kind": "research",
       "name": "Trail of Bits",
@@ -1148,9 +1148,9 @@
       "cve_items": 1,
       "discarded": 6,
       "hot": 0,
-      "items": 57,
-      "kept": 51,
-      "kept_ratio": 0.895,
+      "items": 56,
+      "kept": 50,
+      "kept_ratio": 0.893,
       "kind": "specialist_press",
       "name": "ESET WeLiveSecurity",
       "poc_items": 1,
@@ -1186,16 +1186,16 @@
       "cve_items": 6,
       "discarded": 7,
       "hot": 2,
-      "items": 55,
-      "kept": 48,
-      "kept_ratio": 0.873,
+      "items": 53,
+      "kept": 46,
+      "kept_ratio": 0.868,
       "kind": "commercial_research",
       "name": "Wiz",
       "poc_items": 6,
       "primary_stories": 0,
       "role": "research",
       "status": "supplemental",
-      "stories": 6,
+      "stories": 5,
       "weight": 72
     }
   },

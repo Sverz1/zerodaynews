@@ -1,7 +1,7 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-24T23:50:54.473003Z
-- Notizie: 1819 · selezionate: 1701 · scartate: 118
+- Snapshot: 2026-12-25T00:01:28.312192Z
+- Notizie: 1795 · selezionate: 1677 · scartate: 118
 - Notizie con PoC: 144 · link PoC archiviati: 4691
 - PoC locali: 1157
 
@@ -62,29 +62,28 @@
 - [2026-10-25](2026-10-25.md) — 2 notizie
 - [2026-10-23](2026-10-23.md) — 4 notizie
 - [2026-10-22](2026-10-22.md) — 14 notizie
-- [2026-10-21](2026-10-21.md) — 24 notizie
 
 ## Categorie
 
-- **ai** — 441 notizie
+- **ai** — 436 notizie
 - **altro** — 56 notizie
 - **analisi** — 2 notizie
-- **breach** — 348 notizie
-- **cloud** — 180 notizie
+- **breach** — 343 notizie
+- **cloud** — 179 notizie
 - **crypto** — 104 notizie
-- **difesa** — 344 notizie
-- **identita** — 135 notizie
-- **malware** — 624 notizie
+- **difesa** — 340 notizie
+- **identita** — 131 notizie
+- **malware** — 617 notizie
 - **mobile** — 79 notizie
 - **network** — 173 notizie
 - **ot** — 45 notizie
 - **policy** — 141 notizie
-- **redteam** — 569 notizie
-- **ricerca** — 237 notizie
+- **redteam** — 556 notizie
+- **ricerca** — 234 notizie
 - **supply** — 52 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 793 notizie
-- **webapp** — 261 notizie
+- **vulnerabilita** — 779 notizie
+- **webapp** — 253 notizie
 
 ## Fonti
 
@@ -95,14 +94,14 @@
 - **certagid** — 14 notizie
 - **checkpoint** — 16 notizie
 - **cisa** — 31 notizie
-- **cisanews** — 6 notizie
+- **cisanews** — 5 notizie
 - **citizenlab** — 12 notizie
 - **cloudflareblog** — 15 notizie
 - **crowdstrike** — 11 notizie
 - **cyberscoop** — 22 notizie
 - **cybersecurity360** — 33 notizie
 - **darkreading** — 68 notizie
-- **exploitdb** — 13 notizie
+- **exploitdb** — 2 notizie
 - **fulldisclosure** — 27 notizie
 - **githubsecurity** — 4 notizie
 - **hackernews** — 40 notizie
@@ -110,7 +109,7 @@
 - **hackthebox** — 10 notizie
 - **helpnet** — 57 notizie
 - **helpnet_mobile** — 6 notizie
-- **infosecuritymag** — 249 notizie
+- **infosecuritymag** — 243 notizie
 - **intruder** — 5 notizie
 - **jfrog** — 10 notizie
 - **kev** — 81 notizie
@@ -132,7 +131,7 @@
 - **securityaffairs** — 36 notizie
 - **securityweek_gnews** — 143 notizie
 - **sentinellabs** — 3 notizie
-- **snyk** — 24 notizie
+- **snyk** — 22 notizie
 - **sonatype** — 12 notizie
 - **sysdig** — 29 notizie
 - **talos** — 15 notizie
@@ -141,12 +140,12 @@
 - **thedfirreport** — 1 notizie
 - **theregister** — 51 notizie
 - **thn** — 87 notizie
-- **trailofbits** — 10 notizie
+- **trailofbits** — 9 notizie
 - **unit42** — 18 notizie
 - **watchtowr** — 1 notizie
-- **welivesecurity** — 57 notizie
+- **welivesecurity** — 56 notizie
 - **wired** — 26 notizie
-- **wiz** — 55 notizie
+- **wiz** — 53 notizie
 
 ## CVE
 
@@ -2215,27 +2214,3 @@
 | [2026-10-22](2026-10-22.md) | Selezionata | vulnerabilita | wiz | ASPM in the AI Era Part 2: Prioritize Exploitable Risks with Code-to-Cloud Context |
 | [2026-10-22](2026-10-22.md) | Selezionata | malware | wiz | ARTEX in the Wild: Storm-0940 Expands Targeting of IT and Software Vendors |
 | [2026-10-22](2026-10-22.md) | Scartata | ricerca | metasploit | 6.5.8 |
-| [2026-10-21](2026-10-21.md) | Selezionata | vulnerabilita | exploitdb | [webapps] pizzafy-1.0 - SQL Injection (SQLi) |
-| [2026-10-21](2026-10-21.md) | Selezionata | vulnerabilita | exploitdb | [webapps] Open eClass 3.15 - Remote Code Execution (RCE) |
-| [2026-10-21](2026-10-21.md) | Selezionata | identita | exploitdb | [webapps] Keycloak 26.7.2 - Unauthenticated Account Takeover |
-| [2026-10-21](2026-10-21.md) | Selezionata | vulnerabilita | exploitdb | [webapps] GUnet Open eClass 3.15 - Remote Code Execution (RCE) |
-| [2026-10-21](2026-10-21.md) | Selezionata | vulnerabilita | exploitdb | [webapps] Automotive Shop Management System 1.0 - SQL Injection (SQLi) |
-| [2026-10-21](2026-10-21.md) | Selezionata | vulnerabilita | exploitdb | [remote] Synametrics Syncrify 6.2 - Command Execution |
-| [2026-10-21](2026-10-21.md) | Selezionata | vulnerabilita | exploitdb | [remote] South River Technologies Titan MFT Server 26.0.0 - Code Execution |
-| [2026-10-21](2026-10-21.md) | Selezionata | vulnerabilita | exploitdb | [remote] ProSoft RLX-IFH24E 2.2.44 - Unsigned Firmware Upgrade Package Executed as Root |
-| [2026-10-21](2026-10-21.md) | Selezionata | vulnerabilita | exploitdb | [remote] Parasoft Continuous Testing Platform 10.7.5 - Unauthenticated Remote Code Execution (RCE) |
-| [2026-10-21](2026-10-21.md) | Selezionata | vulnerabilita | exploitdb | [remote] Exasol Database 7.1.30 - Default Credentials / Remote Code Execution (RCE) |
-| [2026-10-21](2026-10-21.md) | Selezionata | vulnerabilita | exploitdb | [remote] Edimax BR-6478AC firmware 2.20 - 'setWAN' Authenticated Command Injection |
-| [2026-10-21](2026-10-21.md) | Selezionata | ricerca | trailofbits | Your AI agent fixed the bug, but what else did it change? |
-| [2026-10-21](2026-10-21.md) | Selezionata | malware | infosecuritymag | Symantec Uncovers AI Agent Hijacking Models for Autonomous Cyber-Attacks |
-| [2026-10-21](2026-10-21.md) | Selezionata | cloud | infosecuritymag | SafePay Has Compromised 600 Critical Infrastructure Victims Worldwide, CISA Warns |
-| [2026-10-21](2026-10-21.md) | Selezionata | malware | infosecuritymag | Ransomware Attacks Rise as Rival Gangs Vie For Market Supremacy |
-| [2026-10-21](2026-10-21.md) | Selezionata | vulnerabilita | wiz | PHP2Shell: AI uncovers critical RCE vulnerabilities affecting 70% of the Internet |
-| [2026-10-21](2026-10-21.md) | Selezionata | malware | infosecuritymag | New PhaaS Platform Uses AI to Craft Phishing Lures and Mask Malicious Activity |
-| [2026-10-21](2026-10-21.md) | Selezionata | malware | welivesecurity | Meet the team: Inside ESET MDR with security analyst Mitsuyuki Soto, part two |
-| [2026-10-21](2026-10-21.md) | Selezionata | identita | wiz | LiteLLM Compromised, Steals Credentials |
-| [2026-10-21](2026-10-21.md) | Selezionata | breach | infosecuritymag | Critical PHP Vulnerabilities Leaked Ahead of Scheduled Security Patches |
-| [2026-10-21](2026-10-21.md) | Selezionata | malware | infosecuritymag | Children’s Data Stolen After Ransomware Attack Compromises ‘Password1’ Account |
-| [2026-10-21](2026-10-21.md) | Selezionata | malware | cisanews | CISA, FBI and Partners Warn Organizations of SafePay Ransomware Actors Targeting Multiple Critical Infrastructure Sectors |
-| [2026-10-21](2026-10-21.md) | Selezionata | difesa | snyk | AI Model Risk Depends on What the Model Can Reach |
-| [2026-10-21](2026-10-21.md) | Selezionata | difesa | snyk | AI Is Calling In Every Risk You've Accepted: Seven Insights From The AI Security Panel: Unfiltered |
