@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-25T12:03:35Z
+Generated: 2026-12-25T12:13:06Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -24,9 +24,9 @@ Generated: 2026-12-25T12:03:35Z
 | The Record (record) | independent_press | supplemental | 26 | 26 | 0 | 0 | 0 | 1 | 34.0 | 5 |
 | Wired Security (wired) | independent_press | supplemental | 26 | 25 | 1 | 0 | 0 | 0 | 27.6 | 0 |
 | Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 24 | 24 | 0 | 0 | 0 | 0 | 28.3 | 2 |
-| CyberScoop (cyberscoop) | independent_press | supplemental | 22 | 22 | 0 | 0 | 0 | 0 | 32.3 | 2 |
+| CyberScoop (cyberscoop) | independent_press | supplemental | 22 | 22 | 0 | 0 | 0 | 0 | 32.2 | 2 |
 | Hackread (hackread) | independent_press | supplemental | 27 | 22 | 5 | 1 | 1 | 1 | 27.7 | 3 |
-| Hacker News (hackernews) | aggregator | discovery | 42 | 20 | 22 | 0 | 0 | 0 | 12.6 | 2 |
+| Hacker News (hackernews) | aggregator | discovery | 43 | 21 | 22 | 0 | 0 | 0 | 13.1 | 2 |
 | Rapid7 (rapid7) | commercial_research | supplemental | 21 | 18 | 3 | 0 | 4 | 7 | 46.4 | 2 |
 | Snyk (snyk) | commercial_research | supplemental | 22 | 17 | 5 | 0 | 0 | 1 | 25.5 | 1 |
 | The Cyber Express (thecyberexpress) | independent_press | supplemental | 17 | 17 | 0 | 0 | 2 | 3 | 41.6 | 5 |

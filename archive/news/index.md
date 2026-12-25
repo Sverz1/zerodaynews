@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-25T12:01:26.748697Z
-- Notizie: 1812 · selezionate: 1691 · scartate: 121
+- Snapshot: 2026-12-25T12:10:51.339196Z
+- Notizie: 1813 · selezionate: 1692 · scartate: 121
 - Notizie con PoC: 147 · link PoC archiviati: 4793
 - PoC locali: 1259
 
 ## Giorni
 
-- [2026-12-25](2026-12-25.md) — 15 notizie
+- [2026-12-25](2026-12-25.md) — 16 notizie
 - [2026-12-24](2026-12-24.md) — 77 notizie
 - [2026-12-23](2026-12-23.md) — 107 notizie
 - [2026-12-22](2026-12-22.md) — 171 notizie
@@ -74,7 +74,7 @@
 - **crypto** — 108 notizie
 - **difesa** — 339 notizie
 - **identita** — 135 notizie
-- **malware** — 623 notizie
+- **malware** — 624 notizie
 - **mobile** — 81 notizie
 - **network** — 176 notizie
 - **ot** — 45 notizie
@@ -105,7 +105,7 @@
 - **exploitdb** — 2 notizie
 - **fulldisclosure** — 27 notizie
 - **githubsecurity** — 4 notizie
-- **hackernews** — 42 notizie
+- **hackernews** — 43 notizie
 - **hackread** — 27 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 57 notizie
@@ -442,6 +442,7 @@
 | [2026-12-25](2026-12-25.md) | Selezionata | vulnerabilita | tenable | Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities |
 | [2026-12-25](2026-12-25.md) | Selezionata | malware | tenable | CVE-2026-159651: Frequently asked questions about the anacron supply chain backdoor |
 | [2026-12-25](2026-12-25.md) | Scartata | malware | cybersecurity360 | Avast antivirus, sconti fino al 60% sul primo anno: protezione per 10 dispositivi contro malware, ransomware e phishing |
+| [2026-12-25](2026-12-25.md) | Selezionata | malware | hackernews | Anacron was backdoored, what now |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | rsyslog: TLS (OpenSSL driver): wildcard permitted peers match other certificate subject fields, letting non-permitted peers connect (GHSA-cgw2-vc9c-p4g9) |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | rsyslog: 4 security advisories published 2026-12-23 |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | librelp: librelp 2.0.0: a failed TLS handshake can crash an OpenSSL listener when DNS lookups are enabled (GHSA-cw63-pvgg-6rvr (CVE-2026-151663)) |
