@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-25T16:31:07.710716Z
-- Notizie: 1821 · selezionate: 1699 · scartate: 122
+- Snapshot: 2026-12-25T16:40:58.606326Z
+- Notizie: 1822 · selezionate: 1700 · scartate: 122
 - Notizie con PoC: 151 · link PoC archiviati: 4920
 - PoC locali: 1265
 
 ## Giorni
 
-- [2026-12-25](2026-12-25.md) — 24 notizie
+- [2026-12-25](2026-12-25.md) — 25 notizie
 - [2026-12-24](2026-12-24.md) — 76 notizie
 - [2026-12-23](2026-12-23.md) — 107 notizie
 - [2026-12-22](2026-12-22.md) — 171 notizie
@@ -67,7 +67,7 @@
 ## Categorie
 
 - **ai** — 437 notizie
-- **altro** — 58 notizie
+- **altro** — 59 notizie
 - **analisi** — 2 notizie
 - **breach** — 353 notizie
 - **cloud** — 182 notizie
@@ -105,7 +105,7 @@
 - **exploitdb** — 2 notizie
 - **fulldisclosure** — 27 notizie
 - **githubsecurity** — 4 notizie
-- **hackernews** — 46 notizie
+- **hackernews** — 47 notizie
 - **hackread** — 27 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 57 notizie
@@ -448,6 +448,7 @@
 | [2026-12-25](2026-12-25.md) | Selezionata | malware | thn | Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian |
 | [2026-12-25](2026-12-25.md) | Selezionata | vulnerabilita | tenable | Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities |
 | [2026-12-25](2026-12-25.md) | Selezionata | malware | hackernews | Found a backdoor on my NixOS laptop |
+| [2026-12-25](2026-12-25.md) | Selezionata | altro | hackernews | Coinbase Hack - $80M+ Stolen |
 | [2026-12-25](2026-12-25.md) | Selezionata | malware | tenable | CVE-2026-159651: Frequently asked questions about the anacron supply chain backdoor |
 | [2026-12-25](2026-12-25.md) | Scartata | malware | cybersecurity360 | Avast antivirus, sconti fino al 60% sul primo anno: protezione per 10 dispositivi contro malware, ransomware e phishing |
 | [2026-12-25](2026-12-25.md) | Selezionata | malware | hackernews | Anacron was backdoored, what now |
