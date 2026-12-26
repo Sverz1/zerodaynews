@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T11:13:24Z",
+  "generatedAt": "2026-12-26T11:24:06Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 27.6,
@@ -667,7 +667,7 @@
       "weight": 84
     },
     "osssec": {
-      "avg_score": 43.5,
+      "avg_score": 43.4,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 54,
@@ -1047,7 +1047,7 @@
       "weight": 78
     },
     "theregister": {
-      "avg_score": 32.8,
+      "avg_score": 32.9,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 3,
