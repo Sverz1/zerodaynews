@@ -1,14 +1,14 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-26T16:21:00.141952Z
+- Snapshot: 2026-12-26T16:31:15.654166Z
 - Notizie: 1831 · selezionate: 1707 · scartate: 124
 - Notizie con PoC: 153 · link PoC archiviati: 4966
 - PoC locali: 1277
 
 ## Giorni
 
-- [2026-12-26](2026-12-26.md) — 10 notizie
-- [2026-12-25](2026-12-25.md) — 35 notizie
+- [2026-12-26](2026-12-26.md) — 11 notizie
+- [2026-12-25](2026-12-25.md) — 34 notizie
 - [2026-12-24](2026-12-24.md) — 76 notizie
 - [2026-12-23](2026-12-23.md) — 107 notizie
 - [2026-12-22](2026-12-22.md) — 172 notizie
@@ -429,6 +429,7 @@
 | --- | --- | --- | --- | --- |
 | [2026-12-26](2026-12-26.md) | Selezionata | vulnerabilita | wired | You’ll Need to Update Your Phone More Often Now |
 | [2026-12-26](2026-12-26.md) | Selezionata | malware | thn | WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data |
+| [2026-12-26](2026-12-26.md) | Selezionata | malware | osssec | Re: backdoor in upstream anacron since Dec 2025 |
 | [2026-12-26](2026-12-26.md) | Selezionata | difesa | agendadigitale | Nexi, CVV rubati: il rischio dei dati conservati senza motivo |
 | [2026-12-26](2026-12-26.md) | Selezionata | breach | thn | Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs |
 | [2026-12-26](2026-12-26.md) | Selezionata | mobile | hackread | MOTT.ADB Botnet Targets Android Phones and TV Boxes in 83 Countries |
@@ -448,7 +449,6 @@
 | [2026-12-25](2026-12-25.md) | Scartata | altro | hackernews | Ruby 4.1.0 Released |
 | [2026-12-25](2026-12-25.md) | Selezionata | vulnerabilita | thn | Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track |
 | [2026-12-25](2026-12-25.md) | Selezionata | vulnerabilita | osssec | Re: figlet 2.2.5: heap out-of-bounds read in addchar() via crafted FIGfont (.flf) [CVE request] |
-| [2026-12-25](2026-12-25.md) | Selezionata | malware | osssec | Re: backdoor in upstream anacron since Dec 2025 |
 | [2026-12-25](2026-12-25.md) | Selezionata | breach | securityaffairs | PaperCut Warns of Exploit Chains Targeting Internet-Exposed Servers |
 | [2026-12-25](2026-12-25.md) | Selezionata | breach | securityaffairs | Nexi Confirms Data Breach Involving Payment Card Details and Some CVVs |
 | [2026-12-25](2026-12-25.md) | Selezionata | breach | thn | Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL |
