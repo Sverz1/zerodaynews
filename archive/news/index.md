@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-26T16:31:15.654166Z
-- Notizie: 1831 · selezionate: 1707 · scartate: 124
+- Snapshot: 2026-12-26T16:38:56.622119Z
+- Notizie: 1832 · selezionate: 1707 · scartate: 125
 - Notizie con PoC: 153 · link PoC archiviati: 4966
 - PoC locali: 1277
 
 ## Giorni
 
-- [2026-12-26](2026-12-26.md) — 11 notizie
+- [2026-12-26](2026-12-26.md) — 12 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
 - [2026-12-24](2026-12-24.md) — 76 notizie
 - [2026-12-23](2026-12-23.md) — 107 notizie
@@ -67,7 +67,7 @@
 ## Categorie
 
 - **ai** — 434 notizie
-- **altro** — 60 notizie
+- **altro** — 61 notizie
 - **analisi** — 2 notizie
 - **breach** — 355 notizie
 - **cloud** — 184 notizie
@@ -105,7 +105,7 @@
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 27 notizie
 - **githubsecurity** — 4 notizie
-- **hackernews** — 49 notizie
+- **hackernews** — 50 notizie
 - **hackread** — 28 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 57 notizie
@@ -435,6 +435,7 @@
 | [2026-12-26](2026-12-26.md) | Selezionata | mobile | hackread | MOTT.ADB Botnet Targets Android Phones and TV Boxes in 83 Countries |
 | [2026-12-26](2026-12-26.md) | Selezionata | malware | securityaffairs | Lazarus Rewrites BLINDINGCAN Backdoor After Intrusion in Japan |
 | [2026-12-26](2026-12-26.md) | Selezionata | cloud | bleeping_mobile | Kali Linux 2026.4 released with 5 new tools, GNOME 51 |
+| [2026-12-26](2026-12-26.md) | Scartata | altro | hackernews | Everyone is building something and no one is using anything |
 | [2026-12-26](2026-12-26.md) | Scartata | altro | hackernews | Dolphin Progress Release 2612 |
 | [2026-12-26](2026-12-26.md) | Selezionata | malware | securityaffairs | CVE-2026-159651: Google Uncovers Hidden Root Backdoor in Linux Anacron |
 | [2026-12-26](2026-12-26.md) | Selezionata | difesa | cybersecurity360 | Attacco informatico a Nexi: perché il furto dei CVV è rilevante |
