@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T08:50:37Z",
+  "generatedAt": "2026-12-26T09:01:22Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 27.7,
@@ -387,7 +387,7 @@
       "commercial_interest": false,
       "cve_items": 1,
       "discarded": 5,
-      "hot": 1,
+      "hot": 0,
       "items": 27,
       "kept": 22,
       "kept_ratio": 0.815,
@@ -520,7 +520,7 @@
       "commercial_interest": false,
       "cve_items": 81,
       "discarded": 0,
-      "hot": 9,
+      "hot": 10,
       "items": 81,
       "kept": 81,
       "kept_ratio": 1.0,
