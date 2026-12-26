@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-26T14:31:09.755705Z
-- Notizie: 1829 · selezionate: 1705 · scartate: 124
+- Snapshot: 2026-12-26T14:40:54.662647Z
+- Notizie: 1830 · selezionate: 1706 · scartate: 124
 - Notizie con PoC: 153 · link PoC archiviati: 4966
 - PoC locali: 1277
 
 ## Giorni
 
-- [2026-12-26](2026-12-26.md) — 8 notizie
+- [2026-12-26](2026-12-26.md) — 9 notizie
 - [2026-12-25](2026-12-25.md) — 35 notizie
 - [2026-12-24](2026-12-24.md) — 76 notizie
 - [2026-12-23](2026-12-23.md) — 107 notizie
@@ -73,8 +73,8 @@
 - **cloud** — 183 notizie
 - **crypto** — 110 notizie
 - **difesa** — 341 notizie
-- **identita** — 136 notizie
-- **malware** — 627 notizie
+- **identita** — 137 notizie
+- **malware** — 628 notizie
 - **mobile** — 84 notizie
 - **network** — 179 notizie
 - **ot** — 45 notizie
@@ -84,7 +84,7 @@
 - **supply** — 52 notizie
 - **threatintel** — 6 notizie
 - **vulnerabilita** — 792 notizie
-- **webapp** — 259 notizie
+- **webapp** — 260 notizie
 
 ## Fonti
 
@@ -129,7 +129,7 @@
 - **record** — 26 notizie
 - **sansisc** — 10 notizie
 - **securelist** — 14 notizie
-- **securityaffairs** — 42 notizie
+- **securityaffairs** — 43 notizie
 - **securityweek_gnews** — 145 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 21 notizie
@@ -432,6 +432,7 @@
 | [2026-12-26](2026-12-26.md) | Selezionata | difesa | agendadigitale | Nexi, CVV rubati: il rischio dei dati conservati senza motivo |
 | [2026-12-26](2026-12-26.md) | Selezionata | breach | thn | Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs |
 | [2026-12-26](2026-12-26.md) | Selezionata | mobile | hackread | MOTT.ADB Botnet Targets Android Phones and TV Boxes in 83 Countries |
+| [2026-12-26](2026-12-26.md) | Selezionata | malware | securityaffairs | Lazarus Rewrites BLINDINGCAN Backdoor After Intrusion in Japan |
 | [2026-12-26](2026-12-26.md) | Scartata | altro | hackernews | Dolphin Progress Release 2612 |
 | [2026-12-26](2026-12-26.md) | Selezionata | malware | securityaffairs | CVE-2026-159651: Google Uncovers Hidden Root Backdoor in Linux Anacron |
 | [2026-12-26](2026-12-26.md) | Selezionata | difesa | cybersecurity360 | Attacco informatico a Nexi: perché il furto dei CVV è rilevante |

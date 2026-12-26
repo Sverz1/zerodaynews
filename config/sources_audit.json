@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T14:33:07Z",
+  "generatedAt": "2026-12-26T14:43:00Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.1,
@@ -97,7 +97,7 @@
       "weight": 78
     },
     "certagid": {
-      "avg_score": 34.8,
+      "avg_score": 34.7,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -863,9 +863,9 @@
       "cve_items": 10,
       "discarded": 2,
       "hot": 8,
-      "items": 42,
-      "kept": 40,
-      "kept_ratio": 0.952,
+      "items": 43,
+      "kept": 41,
+      "kept_ratio": 0.953,
       "kind": "independent_press",
       "name": "Security Affairs",
       "poc_items": 10,
