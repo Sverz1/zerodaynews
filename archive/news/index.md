@@ -1,6 +1,6 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-26T23:40:52.678590Z
+- Snapshot: 2026-12-26T23:50:56.895073Z
 - Notizie: 1852 · selezionate: 1725 · scartate: 127
 - Notizie con PoC: 153 · link PoC archiviati: 4968
 - PoC locali: 1279
@@ -1101,8 +1101,8 @@
 | [2026-12-18](2026-12-18.md) | Selezionata | malware | thn | Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs |
 | [2026-12-18](2026-12-18.md) | Selezionata | policy | securityaffairs | Google Faces Record $1 Billion Penalty Over Gemini and Children’s Privacy |
 | [2026-12-18](2026-12-18.md) | Selezionata | cloud | helpnet | GitLab 19.7 adds safeguards for agent-driven software development |
-| [2026-12-18](2026-12-18.md) | Selezionata | vulnerabilita | bleeping_gnews | FreshBooks takes accounting platform offline after security threat |
 | [2026-12-18](2026-12-18.md) | Selezionata | mobile | bleeping_mobile | FreshBooks takes accounting platform offline after security threat |
+| [2026-12-18](2026-12-18.md) | Selezionata | vulnerabilita | bleeping_gnews | FreshBooks takes accounting platform offline after security threat |
 | [2026-12-18](2026-12-18.md) | Selezionata | altro | theregister | Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop |
 | [2026-12-18](2026-12-18.md) | Selezionata | malware | helpnet | Fiorano AI Shield detects malicious requests before they reach critical business systems |
 | [2026-12-18](2026-12-18.md) | Selezionata | breach | securityweek_gnews | Fake Job Interview Led to 1Password Data Breach |
