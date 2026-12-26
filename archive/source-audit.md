@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-26T22:13:29Z
+Generated: 2026-12-26T22:25:37Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -13,13 +13,13 @@ Generated: 2026-12-26T22:13:29Z
 | Dark Reading (darkreading) | specialist_press | supplemental | 68 | 64 | 4 | 0 | 1 | 1 | 31.5 | 4 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 57 | 51 | 6 | 0 | 2 | 2 | 28.4 | 6 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 52 | 47 | 5 | 0 | 0 | 1 | 27.9 | 6 |
-| The Register (theregister) | independent_press | supplemental | 51 | 46 | 5 | 0 | 2 | 3 | 32.8 | 9 |
+| The Register (theregister) | independent_press | supplemental | 51 | 46 | 5 | 0 | 2 | 3 | 32.7 | 9 |
 | Wiz (wiz) | commercial_research | supplemental | 51 | 44 | 7 | 0 | 2 | 6 | 32.6 | 5 |
 | Security Affairs (securityaffairs) | independent_press | supplemental | 44 | 42 | 2 | 2 | 8 | 10 | 44.0 | 13 |
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 37 | 32 | 5 | 0 | 0 | 0 | 28.3 | 2 |
 | CISA (cisa) | authority | core | 31 | 31 | 0 | 1 | 6 | 9 | 64.8 | 4 |
+| Hacker News (hackernews) | aggregator | discovery | 54 | 28 | 26 | 0 | 0 | 0 | 13.5 | 3 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 27 | 27 | 0 | 0 | 0 | 0 | 28.0 | 2 |
-| Hacker News (hackernews) | aggregator | discovery | 53 | 27 | 26 | 0 | 0 | 0 | 13.2 | 3 |
 | Sysdig (sysdig) | commercial_research | supplemental | 29 | 27 | 2 | 0 | 0 | 4 | 33.1 | 4 |
 | Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 30 | 26 | 4 | 0 | 0 | 0 | 26.4 | 6 |
 | The Record (record) | independent_press | supplemental | 26 | 26 | 0 | 0 | 0 | 1 | 32.2 | 5 |

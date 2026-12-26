@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-26T22:10:54.129502Z
-- Notizie: 1847 · selezionate: 1722 · scartate: 125
+- Snapshot: 2026-12-26T22:20:52.254070Z
+- Notizie: 1848 · selezionate: 1723 · scartate: 125
 - Notizie con PoC: 153 · link PoC archiviati: 4968
 - PoC locali: 1279
 
 ## Giorni
 
-- [2026-12-26](2026-12-26.md) — 27 notizie
+- [2026-12-26](2026-12-26.md) — 28 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
 - [2026-12-24](2026-12-24.md) — 76 notizie
 - [2026-12-23](2026-12-23.md) — 107 notizie
@@ -78,7 +78,7 @@
 - **mobile** — 84 notizie
 - **network** — 185 notizie
 - **ot** — 45 notizie
-- **policy** — 142 notizie
+- **policy** — 143 notizie
 - **redteam** — 575 notizie
 - **ricerca** — 242 notizie
 - **supply** — 52 notizie
@@ -105,7 +105,7 @@
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 27 notizie
 - **githubsecurity** — 4 notizie
-- **hackernews** — 53 notizie
+- **hackernews** — 54 notizie
 - **hackread** — 28 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 57 notizie
@@ -449,6 +449,7 @@
 | [2026-12-26](2026-12-26.md) | Selezionata | breach | thn | Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs |
 | [2026-12-26](2026-12-26.md) | Selezionata | mobile | hackread | MOTT.ADB Botnet Targets Android Phones and TV Boxes in 83 Countries |
 | [2026-12-26](2026-12-26.md) | Selezionata | vulnerabilita | osssec | MIME-Lite versions before 3.039 for Perl (4 CVEs) |
+| [2026-12-26](2026-12-26.md) | Selezionata | policy | hackernews | London's facial recognition cameras blur the lines between security and privacy |
 | [2026-12-26](2026-12-26.md) | Selezionata | vulnerabilita | securityaffairs | Linux TCP Exploit Chains Two Old Kernel Bugs to Gain Remote Root Access |
 | [2026-12-26](2026-12-26.md) | Selezionata | malware | securityaffairs | Lazarus Rewrites BLINDINGCAN Backdoor After Intrusion in Japan |
 | [2026-12-26](2026-12-26.md) | Selezionata | cloud | bleeping_mobile | Kali Linux 2026.4 released with 5 new tools, GNOME 51 |
