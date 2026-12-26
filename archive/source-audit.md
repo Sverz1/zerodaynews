@@ -1,11 +1,11 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-26T14:43:00Z
+Generated: 2026-12-26T14:52:53Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 238 | 236 | 2 | 0 | 1 | 2 | 32.5 | 12 |
-| BleepingComputer (bleeping_gnews) | aggregator | discovery | 169 | 154 | 15 | 0 | 0 | 0 | 28.3 | 25 |
+| BleepingComputer (bleeping_gnews) | aggregator | discovery | 169 | 154 | 15 | 0 | 0 | 0 | 28.2 | 25 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 145 | 136 | 9 | 0 | 0 | 0 | 27.9 | 18 |
 | The Hacker News (thn) | specialist_press | supplemental | 98 | 97 | 1 | 1 | 8 | 15 | 42.2 | 23 |
 | CISA KEV (kev) | authority | core | 81 | 81 | 0 | 0 | 10 | 54 | 72.7 | 8 |
@@ -20,7 +20,7 @@ Generated: 2026-12-26T14:43:00Z
 | CISA (cisa) | authority | core | 31 | 31 | 0 | 1 | 6 | 9 | 64.8 | 4 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 27 | 27 | 0 | 0 | 0 | 0 | 28.0 | 2 |
 | Sysdig (sysdig) | commercial_research | supplemental | 29 | 27 | 2 | 0 | 0 | 4 | 33.1 | 4 |
-| Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 30 | 26 | 4 | 0 | 0 | 0 | 26.5 | 6 |
+| Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 30 | 26 | 4 | 0 | 0 | 0 | 26.4 | 6 |
 | The Record (record) | independent_press | supplemental | 26 | 26 | 0 | 0 | 0 | 1 | 32.5 | 5 |
 | Wired Security (wired) | independent_press | supplemental | 27 | 26 | 1 | 0 | 0 | 0 | 27.6 | 0 |
 | Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 25 | 25 | 0 | 0 | 0 | 0 | 28.1 | 2 |
