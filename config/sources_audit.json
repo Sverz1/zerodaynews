@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T04:47:54Z",
+  "generatedAt": "2026-12-26T04:52:50Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 27.8,
@@ -268,7 +268,7 @@
       "weight": 78
     },
     "darkreading": {
-      "avg_score": 31.8,
+      "avg_score": 31.7,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
@@ -686,7 +686,7 @@
       "weight": 62
     },
     "portswiggerresearch": {
-      "avg_score": 32.8,
+      "avg_score": 32.7,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
