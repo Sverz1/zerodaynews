@@ -1,7 +1,7 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-26T12:41:00.829317Z
-- Notizie: 1828 · selezionate: 1704 · scartate: 124
+- Snapshot: 2026-12-26T12:50:53.232152Z
+- Notizie: 1829 · selezionate: 1705 · scartate: 124
 - Notizie con PoC: 153 · link PoC archiviati: 4959
 - PoC locali: 1275
 
@@ -36,7 +36,7 @@
 - [2026-11-30](2026-11-30.md) — 28 notizie
 - [2026-11-29](2026-11-29.md) — 1 notizie
 - [2026-11-27](2026-11-27.md) — 10 notizie
-- [2026-11-26](2026-11-26.md) — 11 notizie
+- [2026-11-26](2026-11-26.md) — 12 notizie
 - [2026-11-25](2026-11-25.md) — 30 notizie
 - [2026-11-24](2026-11-24.md) — 23 notizie
 - [2026-11-23](2026-11-23.md) — 17 notizie
@@ -66,7 +66,7 @@
 
 ## Categorie
 
-- **ai** — 433 notizie
+- **ai** — 434 notizie
 - **altro** — 60 notizie
 - **analisi** — 2 notizie
 - **breach** — 355 notizie
@@ -79,11 +79,11 @@
 - **network** — 179 notizie
 - **ot** — 45 notizie
 - **policy** — 142 notizie
-- **redteam** — 564 notizie
+- **redteam** — 565 notizie
 - **ricerca** — 241 notizie
 - **supply** — 52 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 791 notizie
+- **vulnerabilita** — 792 notizie
 - **webapp** — 259 notizie
 
 ## Fonti
@@ -130,7 +130,7 @@
 - **sansisc** — 10 notizie
 - **securelist** — 14 notizie
 - **securityaffairs** — 42 notizie
-- **securityweek_gnews** — 144 notizie
+- **securityweek_gnews** — 145 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 21 notizie
 - **sonatype** — 12 notizie
@@ -1935,6 +1935,7 @@
 | [2026-11-27](2026-11-27.md) | Selezionata | vulnerabilita | kev | CISA KEV: Drupal Core - CVE-2026-136716 |
 | [2026-11-26](2026-11-26.md) | Selezionata | mobile | helpnet_mobile | Preinstalled Keenadu malware turns up on 220,000+ Android devices |
 | [2026-11-26](2026-11-26.md) | Selezionata | malware | infosecuritymag | Phishers Abuse Hugging Face's AI Site Builder to Spoof Big Brands |
+| [2026-11-26](2026-11-26.md) | Selezionata | vulnerabilita | securityweek_gnews | Mitel MiCollab Zero-Days Exploited in Suspected AI-Assisted Attacks |
 | [2026-11-26](2026-11-26.md) | Selezionata | cloud | wiz | Introducing Wiz ADR: Strengthening Cloud and AI Detection and Response with Application Context |
 | [2026-11-26](2026-11-26.md) | Selezionata | policy | infosecuritymag | Home Office Reprimanded After GDPR Failure at the Border |
 | [2026-11-26](2026-11-26.md) | Selezionata | cloud | infosecuritymag | Google Cloud Requires AI Agents to Access Workspace Through Approved Methods |
