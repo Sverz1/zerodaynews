@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T07:33:13Z",
+  "generatedAt": "2026-12-26T07:43:19Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 27.7,
@@ -192,7 +192,7 @@
       "weight": 84
     },
     "cloudflareblog": {
-      "avg_score": 27.8,
+      "avg_score": 27.7,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -249,7 +249,7 @@
       "weight": 82
     },
     "cybersecurity360": {
-      "avg_score": 28.6,
+      "avg_score": 28.5,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -363,15 +363,15 @@
       "weight": 90
     },
     "hackernews": {
-      "avg_score": 12.8,
+      "avg_score": 12.5,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
-      "discarded": 24,
+      "discarded": 25,
       "hot": 0,
-      "items": 48,
+      "items": 49,
       "kept": 24,
-      "kept_ratio": 0.5,
+      "kept_ratio": 0.49,
       "kind": "aggregator",
       "name": "Hacker News",
       "poc_items": 0,
@@ -477,7 +477,7 @@
       "weight": 82
     },
     "intruder": {
-      "avg_score": 36.8,
+      "avg_score": 39.5,
       "breaking": 0,
       "commercial_interest": true,
       "cve_items": 1,
@@ -488,7 +488,7 @@
       "kept_ratio": 1.0,
       "kind": "commercial_research",
       "name": "Intruder",
-      "poc_items": 0,
+      "poc_items": 1,
       "primary_stories": 0,
       "role": "research",
       "status": "supplemental",

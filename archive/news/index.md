@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-26T07:31:12.849270Z
-- Notizie: 1821 · selezionate: 1698 · scartate: 123
-- Notizie con PoC: 151 · link PoC archiviati: 4925
-- PoC locali: 1270
+- Snapshot: 2026-12-26T07:41:13.344700Z
+- Notizie: 1822 · selezionate: 1698 · scartate: 124
+- Notizie con PoC: 152 · link PoC archiviati: 4954
+- PoC locali: 1275
 
 ## Giorni
 
-- [2026-12-26](2026-12-26.md) — 1 notizie
+- [2026-12-26](2026-12-26.md) — 2 notizie
 - [2026-12-25](2026-12-25.md) — 35 notizie
 - [2026-12-24](2026-12-24.md) — 76 notizie
 - [2026-12-23](2026-12-23.md) — 107 notizie
@@ -67,7 +67,7 @@
 ## Categorie
 
 - **ai** — 432 notizie
-- **altro** — 59 notizie
+- **altro** — 60 notizie
 - **analisi** — 2 notizie
 - **breach** — 353 notizie
 - **cloud** — 182 notizie
@@ -105,7 +105,7 @@
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 27 notizie
 - **githubsecurity** — 4 notizie
-- **hackernews** — 48 notizie
+- **hackernews** — 49 notizie
 - **hackread** — 27 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 57 notizie
@@ -428,6 +428,7 @@
 | Data | Stato | Categoria | Fonte | Titolo |
 | --- | --- | --- | --- | --- |
 | [2026-12-26](2026-12-26.md) | Selezionata | malware | thn | WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data |
+| [2026-12-26](2026-12-26.md) | Scartata | altro | hackernews | Dolphin Progress Release 2612 |
 | [2026-12-25](2026-12-25.md) | Selezionata | vulnerabilita | osssec | wolfSSL <= 5.9.4: client certificate authentication bypasses and out-of-bounds writes fixed without CVE; wolfCrypt FIPS 140-3 conformance |
 | [2026-12-25](2026-12-25.md) | Selezionata | mobile | thn | iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap |
 | [2026-12-25](2026-12-25.md) | Selezionata | vulnerabilita | osssec | [No CVE] VotingWorks VxSuite: missing authorization, sync event forgery and unsigned configuration in VxPollbook; script execution in VxDesign |
