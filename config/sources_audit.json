@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T01:33:38Z",
+  "generatedAt": "2026-12-26T01:43:41Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 27.9,
@@ -306,7 +306,7 @@
       "weight": 68
     },
     "fulldisclosure": {
-      "avg_score": 28.1,
+      "avg_score": 28.0,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -819,7 +819,7 @@
       "weight": 84
     },
     "sansisc": {
-      "avg_score": 24.8,
+      "avg_score": 24.7,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -1066,7 +1066,7 @@
       "weight": 82
     },
     "thn": {
-      "avg_score": 42.7,
+      "avg_score": 42.6,
       "breaking": 2,
       "commercial_interest": false,
       "cve_items": 18,
