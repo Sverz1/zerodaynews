@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T03:33:32Z",
+  "generatedAt": "2026-12-26T03:43:14Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 27.8,
@@ -325,7 +325,7 @@
       "weight": 62
     },
     "githubsecurity": {
-      "avg_score": 29.4,
+      "avg_score": 29.3,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -520,7 +520,7 @@
       "commercial_interest": false,
       "cve_items": 81,
       "discarded": 0,
-      "hot": 9,
+      "hot": 10,
       "items": 81,
       "kept": 81,
       "kept_ratio": 1.0,
@@ -615,7 +615,7 @@
       "commercial_interest": false,
       "cve_items": 2,
       "discarded": 1,
-      "hot": 2,
+      "hot": 1,
       "items": 17,
       "kept": 16,
       "kept_ratio": 0.941,
