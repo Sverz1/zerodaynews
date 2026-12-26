@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-26T13:13:01Z
+Generated: 2026-12-26T13:23:19Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -13,7 +13,7 @@ Generated: 2026-12-26T13:13:01Z
 | Dark Reading (darkreading) | specialist_press | supplemental | 68 | 64 | 4 | 0 | 1 | 1 | 31.6 | 4 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 57 | 51 | 6 | 0 | 2 | 2 | 28.6 | 6 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 52 | 47 | 5 | 0 | 0 | 1 | 27.9 | 6 |
-| The Register (theregister) | independent_press | supplemental | 51 | 46 | 5 | 0 | 2 | 3 | 32.9 | 9 |
+| The Register (theregister) | independent_press | supplemental | 51 | 46 | 5 | 0 | 2 | 3 | 32.8 | 9 |
 | Wiz (wiz) | commercial_research | supplemental | 51 | 44 | 7 | 0 | 2 | 6 | 32.6 | 5 |
 | Security Affairs (securityaffairs) | independent_press | supplemental | 42 | 40 | 2 | 2 | 8 | 10 | 44.4 | 13 |
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 37 | 32 | 5 | 0 | 0 | 0 | 28.7 | 2 |
