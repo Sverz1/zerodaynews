@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-26T11:20:54.685659Z
-- Notizie: 1827 · selezionate: 1703 · scartate: 124
+- Snapshot: 2026-12-26T11:31:10.458655Z
+- Notizie: 1828 · selezionate: 1704 · scartate: 124
 - Notizie con PoC: 153 · link PoC archiviati: 4959
 - PoC locali: 1275
 
 ## Giorni
 
-- [2026-12-26](2026-12-26.md) — 7 notizie
+- [2026-12-26](2026-12-26.md) — 8 notizie
 - [2026-12-25](2026-12-25.md) — 35 notizie
 - [2026-12-24](2026-12-24.md) — 76 notizie
 - [2026-12-23](2026-12-23.md) — 107 notizie
@@ -72,7 +72,7 @@
 - **breach** — 355 notizie
 - **cloud** — 183 notizie
 - **crypto** — 110 notizie
-- **difesa** — 340 notizie
+- **difesa** — 341 notizie
 - **identita** — 136 notizie
 - **malware** — 627 notizie
 - **mobile** — 84 notizie
@@ -88,7 +88,7 @@
 
 ## Fonti
 
-- **agendadigitale** — 24 notizie
+- **agendadigitale** — 25 notizie
 - **amnesty** — 3 notizie
 - **bleeping_gnews** — 169 notizie
 - **bleeping_mobile** — 14 notizie
@@ -429,6 +429,7 @@
 | --- | --- | --- | --- | --- |
 | [2026-12-26](2026-12-26.md) | Selezionata | vulnerabilita | wired | You’ll Need to Update Your Phone More Often Now |
 | [2026-12-26](2026-12-26.md) | Selezionata | malware | thn | WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data |
+| [2026-12-26](2026-12-26.md) | Selezionata | difesa | agendadigitale | Nexi, CVV rubati: il rischio dei dati conservati senza motivo |
 | [2026-12-26](2026-12-26.md) | Selezionata | breach | thn | Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs |
 | [2026-12-26](2026-12-26.md) | Selezionata | mobile | hackread | MOTT.ADB Botnet Targets Android Phones and TV Boxes in 83 Countries |
 | [2026-12-26](2026-12-26.md) | Scartata | altro | hackernews | Dolphin Progress Release 2612 |

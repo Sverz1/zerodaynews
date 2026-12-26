@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-26T11:24:06Z",
+  "generatedAt": "2026-12-26T11:33:52Z",
   "sources": {
     "agendadigitale": {
-      "avg_score": 27.6,
+      "avg_score": 28.1,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
       "discarded": 0,
       "hot": 0,
-      "items": 24,
-      "kept": 24,
+      "items": 25,
+      "kept": 25,
       "kept_ratio": 1.0,
       "kind": "specialist_press",
       "name": "Agenda Digitale Sicurezza",
