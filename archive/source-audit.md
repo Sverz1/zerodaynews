@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-26T10:53:27Z
+Generated: 2026-12-26T11:03:38Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -10,7 +10,7 @@ Generated: 2026-12-26T10:53:27Z
 | The Hacker News (thn) | specialist_press | supplemental | 98 | 97 | 1 | 2 | 8 | 15 | 42.3 | 23 |
 | CISA KEV (kev) | authority | core | 81 | 81 | 0 | 0 | 10 | 54 | 72.7 | 8 |
 | oss-sec (osssec) | community | supplemental | 77 | 75 | 2 | 0 | 0 | 3 | 43.5 | 5 |
-| Dark Reading (darkreading) | specialist_press | supplemental | 68 | 64 | 4 | 0 | 1 | 1 | 31.7 | 4 |
+| Dark Reading (darkreading) | specialist_press | supplemental | 68 | 64 | 4 | 0 | 1 | 1 | 31.6 | 4 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 57 | 51 | 6 | 0 | 2 | 2 | 28.6 | 6 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 52 | 47 | 5 | 0 | 0 | 1 | 27.9 | 6 |
 | The Register (theregister) | independent_press | supplemental | 51 | 46 | 5 | 0 | 2 | 3 | 32.9 | 9 |
@@ -25,18 +25,18 @@ Generated: 2026-12-26T10:53:27Z
 | Wired Security (wired) | independent_press | supplemental | 27 | 26 | 1 | 0 | 0 | 0 | 27.7 | 0 |
 | Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 24 | 24 | 0 | 0 | 0 | 0 | 27.6 | 2 |
 | Hacker News (hackernews) | aggregator | discovery | 49 | 24 | 25 | 0 | 0 | 0 | 12.5 | 3 |
+| Hackread (hackread) | independent_press | supplemental | 28 | 23 | 5 | 1 | 0 | 1 | 27.7 | 3 |
 | CyberScoop (cyberscoop) | independent_press | supplemental | 22 | 22 | 0 | 0 | 0 | 0 | 31.1 | 2 |
-| Hackread (hackread) | independent_press | supplemental | 27 | 22 | 5 | 1 | 0 | 1 | 27.2 | 3 |
 | Rapid7 (rapid7) | commercial_research | supplemental | 21 | 18 | 3 | 0 | 4 | 7 | 46.3 | 2 |
 | Check Point Research (checkpoint) | commercial_research | supplemental | 17 | 17 | 0 | 0 | 1 | 2 | 33.1 | 1 |
-| The Cyber Express (thecyberexpress) | independent_press | supplemental | 18 | 17 | 1 | 0 | 2 | 3 | 38.8 | 5 |
+| The Cyber Express (thecyberexpress) | independent_press | supplemental | 18 | 17 | 1 | 0 | 2 | 3 | 38.7 | 5 |
 | Unit 42 (unit42) | commercial_research | supplemental | 18 | 17 | 1 | 0 | 1 | 2 | 34.8 | 2 |
 | Microsoft Security (microsoft_security) | official_vendor | core | 17 | 16 | 1 | 1 | 1 | 2 | 37.2 | 1 |
 | Snyk (snyk) | commercial_research | supplemental | 21 | 16 | 5 | 0 | 0 | 1 | 25.2 | 1 |
 | Cisco Talos (talos) | commercial_research | supplemental | 15 | 15 | 0 | 0 | 1 | 2 | 36.5 | 0 |
 | CERT-AGID (certagid) | authority | core | 14 | 14 | 0 | 0 | 0 | 0 | 34.8 | 0 |
 | OffSec (offsec) | research | supplemental | 16 | 14 | 2 | 0 | 0 | 1 | 29.8 | 1 |
-| Securelist (securelist) | commercial_research | supplemental | 14 | 14 | 0 | 0 | 1 | 1 | 35.0 | 0 |
+| Securelist (securelist) | commercial_research | supplemental | 14 | 14 | 0 | 0 | 1 | 1 | 34.9 | 0 |
 | BleepingComputer Mobile (bleeping_mobile) | specialist_press | supplemental | 14 | 13 | 1 | 0 | 0 | 0 | 30.9 | 9 |
 | Citizen Lab (citizenlab) | research | supplemental | 12 | 12 | 0 | 0 | 0 | 0 | 29.2 | 0 |
 | Cloudflare Blog (cloudflareblog) | official_vendor | core | 15 | 12 | 3 | 0 | 0 | 0 | 27.7 | 1 |

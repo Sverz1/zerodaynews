@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-26T10:50:54.331932Z
-- Notizie: 1826 · selezionate: 1702 · scartate: 124
+- Snapshot: 2026-12-26T11:01:27.137713Z
+- Notizie: 1827 · selezionate: 1703 · scartate: 124
 - Notizie con PoC: 153 · link PoC archiviati: 4959
 - PoC locali: 1275
 
 ## Giorni
 
-- [2026-12-26](2026-12-26.md) — 6 notizie
+- [2026-12-26](2026-12-26.md) — 7 notizie
 - [2026-12-25](2026-12-25.md) — 35 notizie
 - [2026-12-24](2026-12-24.md) — 76 notizie
 - [2026-12-23](2026-12-23.md) — 107 notizie
@@ -69,13 +69,13 @@
 - **ai** — 433 notizie
 - **altro** — 60 notizie
 - **analisi** — 2 notizie
-- **breach** — 354 notizie
-- **cloud** — 182 notizie
+- **breach** — 355 notizie
+- **cloud** — 183 notizie
 - **crypto** — 110 notizie
 - **difesa** — 340 notizie
 - **identita** — 136 notizie
-- **malware** — 626 notizie
-- **mobile** — 83 notizie
+- **malware** — 627 notizie
+- **mobile** — 84 notizie
 - **network** — 179 notizie
 - **ot** — 45 notizie
 - **policy** — 142 notizie
@@ -106,7 +106,7 @@
 - **fulldisclosure** — 27 notizie
 - **githubsecurity** — 4 notizie
 - **hackernews** — 49 notizie
-- **hackread** — 27 notizie
+- **hackread** — 28 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 57 notizie
 - **helpnet_mobile** — 6 notizie
@@ -430,6 +430,7 @@
 | [2026-12-26](2026-12-26.md) | Selezionata | vulnerabilita | wired | You’ll Need to Update Your Phone More Often Now |
 | [2026-12-26](2026-12-26.md) | Selezionata | malware | thn | WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data |
 | [2026-12-26](2026-12-26.md) | Selezionata | breach | thn | Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs |
+| [2026-12-26](2026-12-26.md) | Selezionata | mobile | hackread | MOTT.ADB Botnet Targets Android Phones and TV Boxes in 83 Countries |
 | [2026-12-26](2026-12-26.md) | Scartata | altro | hackernews | Dolphin Progress Release 2612 |
 | [2026-12-26](2026-12-26.md) | Selezionata | malware | securityaffairs | CVE-2026-159651: Google Uncovers Hidden Root Backdoor in Linux Anacron |
 | [2026-12-26](2026-12-26.md) | Selezionata | difesa | cybersecurity360 | Attacco informatico a Nexi: perché il furto dei CVV è rilevante |
