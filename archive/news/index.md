@@ -1,7 +1,7 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-25T23:52:08.404421Z
-- Notizie: 1833 · selezionate: 1709 · scartate: 124
+- Snapshot: 2026-12-26T00:01:24.440249Z
+- Notizie: 1819 · selezionate: 1697 · scartate: 122
 - Notizie con PoC: 151 · link PoC archiviati: 4925
 - PoC locali: 1270
 
@@ -62,29 +62,28 @@
 - [2026-10-26](2026-10-26.md) — 11 notizie
 - [2026-10-25](2026-10-25.md) — 2 notizie
 - [2026-10-23](2026-10-23.md) — 4 notizie
-- [2026-10-22](2026-10-22.md) — 14 notizie
 
 ## Categorie
 
-- **ai** — 437 notizie
+- **ai** — 432 notizie
 - **altro** — 59 notizie
 - **analisi** — 2 notizie
-- **breach** — 354 notizie
-- **cloud** — 184 notizie
+- **breach** — 353 notizie
+- **cloud** — 182 notizie
 - **crypto** — 110 notizie
-- **difesa** — 340 notizie
+- **difesa** — 339 notizie
 - **identita** — 136 notizie
-- **malware** — 632 notizie
+- **malware** — 624 notizie
 - **mobile** — 82 notizie
-- **network** — 180 notizie
+- **network** — 179 notizie
 - **ot** — 45 notizie
-- **policy** — 143 notizie
-- **redteam** — 568 notizie
-- **ricerca** — 243 notizie
-- **supply** — 53 notizie
+- **policy** — 142 notizie
+- **redteam** — 563 notizie
+- **ricerca** — 240 notizie
+- **supply** — 52 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 792 notizie
-- **webapp** — 261 notizie
+- **vulnerabilita** — 788 notizie
+- **webapp** — 259 notizie
 
 ## Fonti
 
@@ -102,7 +101,7 @@
 - **cyberscoop** — 22 notizie
 - **cybersecurity360** — 36 notizie
 - **darkreading** — 68 notizie
-- **exploitdb** — 2 notizie
+- **exploitdb** — 1 notizie
 - **fulldisclosure** — 27 notizie
 - **githubsecurity** — 4 notizie
 - **hackernews** — 48 notizie
@@ -110,13 +109,13 @@
 - **hackthebox** — 10 notizie
 - **helpnet** — 57 notizie
 - **helpnet_mobile** — 6 notizie
-- **infosecuritymag** — 243 notizie
+- **infosecuritymag** — 238 notizie
 - **intruder** — 5 notizie
 - **jfrog** — 10 notizie
 - **kev** — 81 notizie
 - **krebsonsecurity** — 11 notizie
 - **malwarebytes** — 30 notizie
-- **metasploit** — 8 notizie
+- **metasploit** — 7 notizie
 - **metasploit_blog** — 5 notizie
 - **microsoft_security** — 17 notizie
 - **offsec** — 16 notizie
@@ -132,7 +131,7 @@
 - **securityaffairs** — 41 notizie
 - **securityweek_gnews** — 144 notizie
 - **sentinellabs** — 3 notizie
-- **snyk** — 22 notizie
+- **snyk** — 21 notizie
 - **sonatype** — 12 notizie
 - **sysdig** — 29 notizie
 - **talos** — 15 notizie
@@ -144,9 +143,9 @@
 - **trailofbits** — 9 notizie
 - **unit42** — 18 notizie
 - **watchtowr** — 1 notizie
-- **welivesecurity** — 56 notizie
+- **welivesecurity** — 52 notizie
 - **wired** — 26 notizie
-- **wiz** — 53 notizie
+- **wiz** — 51 notizie
 
 ## CVE
 
@@ -2246,17 +2245,3 @@
 | [2026-10-23](2026-10-23.md) | Selezionata | malware | metasploit_blog | Metasploit Wrap Up: Langflow, MongoDB, and More |
 | [2026-10-23](2026-10-23.md) | Selezionata | breach | infosecuritymag | Gaming Giant Capcom Confirms Data Breach Exposed Users’ Personal Information |
 | [2026-10-23](2026-10-23.md) | Selezionata | breach | infosecuritymag | Attacks on Tech Firms Behind Most Third-Party Data Breach Victims |
-| [2026-10-22](2026-10-22.md) | Selezionata | vulnerabilita | exploitdb | [remote] PHP > 5.4 - 'PHP2Shell' Remote Code Execution (RCE) |
-| [2026-10-22](2026-10-22.md) | Selezionata | malware | welivesecurity | What is a cyber warranty and why are security vendors offering them? |
-| [2026-10-22](2026-10-22.md) | Selezionata | vulnerabilita | snyk | Turn Your Vulnerability Backlog Into Pull Requests With Agentic Remediation |
-| [2026-10-22](2026-10-22.md) | Selezionata | vulnerabilita | infosecuritymag | PHP2Shell Exploitation Attempt Detected by Amazon Four Days Before Vulnerability Disclosure |
-| [2026-10-22](2026-10-22.md) | Selezionata | malware | welivesecurity | MythicRatatoskr: An Yggdrasil-enabled backdoor deployed in a UAC-0099-Sandworm collaboration |
-| [2026-10-22](2026-10-22.md) | Selezionata | malware | infosecuritymag | Microsoft: Chinese State Actor Used AI to Compromise ConnectWise Tenants |
-| [2026-10-22](2026-10-22.md) | Selezionata | malware | infosecuritymag | Iranian Hacking Group Found Hosting C2 Infrastructure in the US |
-| [2026-10-22](2026-10-22.md) | Selezionata | policy | infosecuritymag | EU Regulators to Investigate Booking.com Over Scam Risks |
-| [2026-10-22](2026-10-22.md) | Scartata | malware | welivesecurity | Cyber insurance vs. cyber warranty: What’s the difference? |
-| [2026-10-22](2026-10-22.md) | Selezionata | cloud | infosecuritymag | Cloud Security Maturity Lags Despite Widespread Adoption, SANS Warns |
-| [2026-10-22](2026-10-22.md) | Selezionata | malware | welivesecurity | Beyond the alert: How ESET is teaching AI to understand security incidents |
-| [2026-10-22](2026-10-22.md) | Selezionata | vulnerabilita | wiz | ASPM in the AI Era Part 2: Prioritize Exploitable Risks with Code-to-Cloud Context |
-| [2026-10-22](2026-10-22.md) | Selezionata | malware | wiz | ARTEX in the Wild: Storm-0940 Expands Targeting of IT and Software Vendors |
-| [2026-10-22](2026-10-22.md) | Scartata | ricerca | metasploit | 6.5.8 |
