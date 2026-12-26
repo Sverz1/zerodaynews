@@ -1,13 +1,13 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-26T14:52:53Z
+Generated: 2026-12-26T15:03:30Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 238 | 236 | 2 | 0 | 1 | 2 | 32.5 | 12 |
 | BleepingComputer (bleeping_gnews) | aggregator | discovery | 169 | 154 | 15 | 0 | 0 | 0 | 28.2 | 25 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 145 | 136 | 9 | 0 | 0 | 0 | 27.9 | 18 |
-| The Hacker News (thn) | specialist_press | supplemental | 98 | 97 | 1 | 1 | 8 | 15 | 42.2 | 23 |
+| The Hacker News (thn) | specialist_press | supplemental | 98 | 97 | 1 | 1 | 8 | 15 | 42.1 | 23 |
 | CISA KEV (kev) | authority | core | 81 | 81 | 0 | 0 | 10 | 54 | 72.7 | 8 |
 | oss-sec (osssec) | community | supplemental | 77 | 75 | 2 | 0 | 0 | 3 | 43.3 | 5 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 68 | 64 | 4 | 0 | 1 | 1 | 31.6 | 4 |
@@ -15,7 +15,7 @@ Generated: 2026-12-26T14:52:53Z
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 52 | 47 | 5 | 0 | 0 | 1 | 27.9 | 6 |
 | The Register (theregister) | independent_press | supplemental | 51 | 46 | 5 | 0 | 2 | 3 | 32.8 | 9 |
 | Wiz (wiz) | commercial_research | supplemental | 51 | 44 | 7 | 0 | 2 | 6 | 32.6 | 5 |
-| Security Affairs (securityaffairs) | independent_press | supplemental | 43 | 41 | 2 | 2 | 8 | 10 | 44.4 | 13 |
+| Security Affairs (securityaffairs) | independent_press | supplemental | 43 | 41 | 2 | 2 | 8 | 10 | 44.3 | 13 |
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 37 | 32 | 5 | 0 | 0 | 0 | 28.6 | 2 |
 | CISA (cisa) | authority | core | 31 | 31 | 0 | 1 | 6 | 9 | 64.8 | 4 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 27 | 27 | 0 | 0 | 0 | 0 | 28.0 | 2 |
@@ -26,10 +26,10 @@ Generated: 2026-12-26T14:52:53Z
 | Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 25 | 25 | 0 | 0 | 0 | 0 | 28.1 | 2 |
 | Hacker News (hackernews) | aggregator | discovery | 49 | 24 | 25 | 0 | 0 | 0 | 12.4 | 3 |
 | Hackread (hackread) | independent_press | supplemental | 28 | 23 | 5 | 1 | 0 | 1 | 27.7 | 3 |
-| CyberScoop (cyberscoop) | independent_press | supplemental | 22 | 22 | 0 | 0 | 0 | 0 | 31.0 | 2 |
+| CyberScoop (cyberscoop) | independent_press | supplemental | 22 | 22 | 0 | 0 | 0 | 0 | 30.9 | 2 |
 | Rapid7 (rapid7) | commercial_research | supplemental | 21 | 18 | 3 | 0 | 4 | 7 | 46.3 | 2 |
 | Check Point Research (checkpoint) | commercial_research | supplemental | 17 | 17 | 0 | 0 | 1 | 2 | 33.1 | 1 |
-| The Cyber Express (thecyberexpress) | independent_press | supplemental | 18 | 17 | 1 | 0 | 2 | 3 | 38.7 | 5 |
+| The Cyber Express (thecyberexpress) | independent_press | supplemental | 18 | 17 | 1 | 0 | 2 | 3 | 38.6 | 5 |
 | Unit 42 (unit42) | commercial_research | supplemental | 18 | 17 | 1 | 0 | 1 | 2 | 34.8 | 2 |
 | Microsoft Security (microsoft_security) | official_vendor | core | 17 | 16 | 1 | 1 | 1 | 2 | 37.1 | 1 |
 | Snyk (snyk) | commercial_research | supplemental | 21 | 16 | 5 | 0 | 0 | 1 | 25.2 | 1 |
