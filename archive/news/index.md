@@ -1,7 +1,7 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-26T02:13:42.911841Z
-- Notizie: 1819 · selezionate: 1697 · scartate: 122
+- Snapshot: 2026-12-26T02:20:51.811577Z
+- Notizie: 1820 · selezionate: 1697 · scartate: 123
 - Notizie con PoC: 151 · link PoC archiviati: 4925
 - PoC locali: 1270
 
@@ -13,7 +13,7 @@
 - [2026-12-22](2026-12-22.md) — 172 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
 - [2026-12-20](2026-12-20.md) — 18 notizie
-- [2026-12-19](2026-12-19.md) — 25 notizie
+- [2026-12-19](2026-12-19.md) — 26 notizie
 - [2026-12-18](2026-12-18.md) — 124 notizie
 - [2026-12-17](2026-12-17.md) — 133 notizie
 - [2026-12-16](2026-12-16.md) — 121 notizie
@@ -82,14 +82,14 @@
 - **ricerca** — 240 notizie
 - **supply** — 52 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 788 notizie
+- **vulnerabilita** — 789 notizie
 - **webapp** — 259 notizie
 
 ## Fonti
 
 - **agendadigitale** — 24 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 168 notizie
+- **bleeping_gnews** — 169 notizie
 - **bleeping_mobile** — 14 notizie
 - **certagid** — 14 notizie
 - **checkpoint** — 17 notizie
@@ -971,6 +971,7 @@
 | [2026-12-19](2026-12-19.md) | Selezionata | breach | bleeping_gnews | Konami breach impacts up to 2.24 million accounts dating back to 2003 |
 | [2026-12-19](2026-12-19.md) | Selezionata | malware | thn | Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers |
 | [2026-12-19](2026-12-19.md) | Selezionata | vulnerabilita | thn | Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP |
+| [2026-12-19](2026-12-19.md) | Scartata | vulnerabilita | bleeping_gnews | Get 1,000+ piano pieces and step-by-step lessons for $55.99 |
 | [2026-12-19](2026-12-19.md) | Selezionata | vulnerabilita | osssec | Fwd: krb5-1.22.5 is released |
 | [2026-12-19](2026-12-19.md) | Selezionata | vulnerabilita | osssec | Fwd: [ANN] Prosody 13.0.9 security release |
 | [2026-12-19](2026-12-19.md) | Selezionata | vulnerabilita | securityweek_gnews | Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks |
