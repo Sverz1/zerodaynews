@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-26T21:40:56.158385Z
-- Notizie: 1845 · selezionate: 1720 · scartate: 125
+- Snapshot: 2026-12-26T21:50:49.554846Z
+- Notizie: 1847 · selezionate: 1722 · scartate: 125
 - Notizie con PoC: 153 · link PoC archiviati: 4968
 - PoC locali: 1279
 
 ## Giorni
 
-- [2026-12-26](2026-12-26.md) — 25 notizie
+- [2026-12-26](2026-12-26.md) — 27 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
 - [2026-12-24](2026-12-24.md) — 76 notizie
 - [2026-12-23](2026-12-23.md) — 107 notizie
@@ -67,10 +67,10 @@
 ## Categorie
 
 - **ai** — 436 notizie
-- **altro** — 62 notizie
+- **altro** — 63 notizie
 - **analisi** — 2 notizie
 - **breach** — 356 notizie
-- **cloud** — 184 notizie
+- **cloud** — 185 notizie
 - **crypto** — 110 notizie
 - **difesa** — 341 notizie
 - **identita** — 140 notizie
@@ -83,7 +83,7 @@
 - **ricerca** — 242 notizie
 - **supply** — 52 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 802 notizie
+- **vulnerabilita** — 803 notizie
 - **webapp** — 267 notizie
 
 ## Fonti
@@ -105,7 +105,7 @@
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 27 notizie
 - **githubsecurity** — 4 notizie
-- **hackernews** — 51 notizie
+- **hackernews** — 53 notizie
 - **hackread** — 28 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 57 notizie
@@ -439,8 +439,10 @@
 | --- | --- | --- | --- | --- |
 | [2026-12-26](2026-12-26.md) | Selezionata | vulnerabilita | wired | You’ll Need to Update Your Phone More Often Now |
 | [2026-12-26](2026-12-26.md) | Selezionata | malware | thn | WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data |
+| [2026-12-26](2026-12-26.md) | Selezionata | altro | hackernews | We are investigating a security incident affecting the Gem platform |
 | [2026-12-26](2026-12-26.md) | Scartata | altro | hackernews | Tell HN: Everyone is building something and no one is using anything |
 | [2026-12-26](2026-12-26.md) | Selezionata | malware | osssec | Re: backdoor in upstream anacron since Dec 2025 |
+| [2026-12-26](2026-12-26.md) | Selezionata | vulnerabilita | hackernews | Proxmox VE flaw lets container console users run commands as root on the host |
 | [2026-12-26](2026-12-26.md) | Selezionata | malware | bleeping_gnews | Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack |
 | [2026-12-26](2026-12-26.md) | Selezionata | malware | bleeping_gnews | Orlando Health confirms AI-powered ARTEX cyberattack |
 | [2026-12-26](2026-12-26.md) | Selezionata | difesa | agendadigitale | Nexi, CVV rubati: il rischio dei dati conservati senza motivo |
