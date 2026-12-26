@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-26T19:50:55.193438Z
-- Notizie: 1843 · selezionate: 1718 · scartate: 125
+- Snapshot: 2026-12-26T20:01:16.786889Z
+- Notizie: 1844 · selezionate: 1719 · scartate: 125
 - Notizie con PoC: 153 · link PoC archiviati: 4968
 - PoC locali: 1279
 
 ## Giorni
 
-- [2026-12-26](2026-12-26.md) — 23 notizie
+- [2026-12-26](2026-12-26.md) — 24 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
 - [2026-12-24](2026-12-24.md) — 76 notizie
 - [2026-12-23](2026-12-23.md) — 107 notizie
@@ -66,7 +66,7 @@
 
 ## Categorie
 
-- **ai** — 435 notizie
+- **ai** — 436 notizie
 - **altro** — 61 notizie
 - **analisi** — 2 notizie
 - **breach** — 356 notizie
@@ -74,7 +74,7 @@
 - **crypto** — 110 notizie
 - **difesa** — 341 notizie
 - **identita** — 140 notizie
-- **malware** — 629 notizie
+- **malware** — 630 notizie
 - **mobile** — 84 notizie
 - **network** — 185 notizie
 - **ot** — 45 notizie
@@ -90,7 +90,7 @@
 
 - **agendadigitale** — 25 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 171 notizie
+- **bleeping_gnews** — 172 notizie
 - **bleeping_mobile** — 15 notizie
 - **certagid** — 14 notizie
 - **checkpoint** — 17 notizie
@@ -439,7 +439,9 @@
 | --- | --- | --- | --- | --- |
 | [2026-12-26](2026-12-26.md) | Selezionata | vulnerabilita | wired | You’ll Need to Update Your Phone More Often Now |
 | [2026-12-26](2026-12-26.md) | Selezionata | malware | thn | WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data |
+| [2026-12-26](2026-12-26.md) | Scartata | altro | hackernews | Tell HN: Everyone is building something and no one is using anything |
 | [2026-12-26](2026-12-26.md) | Selezionata | malware | osssec | Re: backdoor in upstream anacron since Dec 2025 |
+| [2026-12-26](2026-12-26.md) | Selezionata | malware | bleeping_gnews | Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack |
 | [2026-12-26](2026-12-26.md) | Selezionata | malware | bleeping_gnews | Orlando Health confirms AI-powered ARTEX cyberattack |
 | [2026-12-26](2026-12-26.md) | Selezionata | difesa | agendadigitale | Nexi, CVV rubati: il rischio dei dati conservati senza motivo |
 | [2026-12-26](2026-12-26.md) | Selezionata | breach | thn | Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs |
@@ -448,7 +450,6 @@
 | [2026-12-26](2026-12-26.md) | Selezionata | vulnerabilita | securityaffairs | Linux TCP Exploit Chains Two Old Kernel Bugs to Gain Remote Root Access |
 | [2026-12-26](2026-12-26.md) | Selezionata | malware | securityaffairs | Lazarus Rewrites BLINDINGCAN Backdoor After Intrusion in Japan |
 | [2026-12-26](2026-12-26.md) | Selezionata | cloud | bleeping_mobile | Kali Linux 2026.4 released with 5 new tools, GNOME 51 |
-| [2026-12-26](2026-12-26.md) | Scartata | altro | hackernews | Everyone is building something and no one is using anything |
 | [2026-12-26](2026-12-26.md) | Scartata | altro | hackernews | Dolphin Progress Release 2612 |
 | [2026-12-26](2026-12-26.md) | Selezionata | vulnerabilita | bleeping_gnews | Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals |
 | [2026-12-26](2026-12-26.md) | Selezionata | breach | osssec | CVE-2026-160301: Catalyst::Plugin::CSRFToken versions from 1.001 before 1.100 for Perl expose a stable CSRF token to a BREACH compression oracle |
