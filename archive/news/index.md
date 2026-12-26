@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-26T08:10:52.462019Z
-- Notizie: 1822 · selezionate: 1698 · scartate: 124
-- Notizie con PoC: 152 · link PoC archiviati: 4954
+- Snapshot: 2026-12-26T08:46:25.333031Z
+- Notizie: 1823 · selezionate: 1699 · scartate: 124
+- Notizie con PoC: 153 · link PoC archiviati: 4959
 - PoC locali: 1275
 
 ## Giorni
 
-- [2026-12-26](2026-12-26.md) — 2 notizie
+- [2026-12-26](2026-12-26.md) — 3 notizie
 - [2026-12-25](2026-12-25.md) — 35 notizie
 - [2026-12-24](2026-12-24.md) — 76 notizie
 - [2026-12-23](2026-12-23.md) — 107 notizie
@@ -74,16 +74,16 @@
 - **crypto** — 110 notizie
 - **difesa** — 339 notizie
 - **identita** — 136 notizie
-- **malware** — 625 notizie
+- **malware** — 626 notizie
 - **mobile** — 82 notizie
 - **network** — 179 notizie
 - **ot** — 45 notizie
 - **policy** — 142 notizie
-- **redteam** — 563 notizie
-- **ricerca** — 240 notizie
+- **redteam** — 564 notizie
+- **ricerca** — 241 notizie
 - **supply** — 52 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 789 notizie
+- **vulnerabilita** — 790 notizie
 - **webapp** — 259 notizie
 
 ## Fonti
@@ -129,7 +129,7 @@
 - **record** — 26 notizie
 - **sansisc** — 10 notizie
 - **securelist** — 14 notizie
-- **securityaffairs** — 41 notizie
+- **securityaffairs** — 42 notizie
 - **securityweek_gnews** — 144 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 21 notizie
@@ -375,7 +375,7 @@
 - **CVE-2026-159123** — 1 notizie
 - **CVE-2026-159125** — 1 notizie
 - **CVE-2026-159126** — 1 notizie
-- **CVE-2026-159651** — 1 notizie
+- **CVE-2026-159651** — 2 notizie
 - **CVE-2026-20961** — 1 notizie
 - **CVE-2026-23871** — 1 notizie
 - **CVE-2026-33859** — 1 notizie
@@ -429,6 +429,7 @@
 | --- | --- | --- | --- | --- |
 | [2026-12-26](2026-12-26.md) | Selezionata | malware | thn | WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data |
 | [2026-12-26](2026-12-26.md) | Scartata | altro | hackernews | Dolphin Progress Release 2612 |
+| [2026-12-26](2026-12-26.md) | Selezionata | malware | securityaffairs | CVE-2026-159651: Google Uncovers Hidden Root Backdoor in Linux Anacron |
 | [2026-12-25](2026-12-25.md) | Selezionata | vulnerabilita | osssec | wolfSSL <= 5.9.4: client certificate authentication bypasses and out-of-bounds writes fixed without CVE; wolfCrypt FIPS 140-3 conformance |
 | [2026-12-25](2026-12-25.md) | Selezionata | mobile | thn | iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap |
 | [2026-12-25](2026-12-25.md) | Selezionata | vulnerabilita | osssec | [No CVE] VotingWorks VxSuite: missing authorization, sync event forgery and unsigned configuration in VxPollbook; script execution in VxDesign |
