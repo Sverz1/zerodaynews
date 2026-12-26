@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T08:03:27Z",
+  "generatedAt": "2026-12-26T08:12:57Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 27.7,
@@ -173,7 +173,7 @@
       "weight": 100
     },
     "citizenlab": {
-      "avg_score": 29.3,
+      "avg_score": 29.2,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
