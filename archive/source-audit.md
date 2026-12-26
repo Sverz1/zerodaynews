@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-26T03:04:16Z
+Generated: 2026-12-26T03:13:15Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -25,7 +25,7 @@ Generated: 2026-12-26T03:04:16Z
 | Wired Security (wired) | independent_press | supplemental | 26 | 25 | 1 | 0 | 0 | 0 | 27.4 | 0 |
 | Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 24 | 24 | 0 | 0 | 0 | 0 | 27.8 | 2 |
 | Hacker News (hackernews) | aggregator | discovery | 48 | 24 | 24 | 0 | 0 | 0 | 12.9 | 3 |
-| CyberScoop (cyberscoop) | independent_press | supplemental | 22 | 22 | 0 | 0 | 0 | 0 | 31.5 | 2 |
+| CyberScoop (cyberscoop) | independent_press | supplemental | 22 | 22 | 0 | 0 | 0 | 0 | 31.4 | 2 |
 | Hackread (hackread) | independent_press | supplemental | 27 | 22 | 5 | 1 | 1 | 1 | 27.3 | 3 |
 | Rapid7 (rapid7) | commercial_research | supplemental | 21 | 18 | 3 | 0 | 4 | 7 | 46.3 | 2 |
 | Check Point Research (checkpoint) | commercial_research | supplemental | 17 | 17 | 0 | 0 | 1 | 2 | 33.1 | 1 |
