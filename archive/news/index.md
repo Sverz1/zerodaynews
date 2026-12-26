@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-26T23:10:54.441507Z
-- Notizie: 1848 · selezionate: 1723 · scartate: 125
+- Snapshot: 2026-12-26T23:20:47.724529Z
+- Notizie: 1851 · selezionate: 1725 · scartate: 126
 - Notizie con PoC: 153 · link PoC archiviati: 4968
 - PoC locali: 1279
 
 ## Giorni
 
-- [2026-12-26](2026-12-26.md) — 28 notizie
+- [2026-12-26](2026-12-26.md) — 31 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
 - [2026-12-24](2026-12-24.md) — 76 notizie
 - [2026-12-23](2026-12-23.md) — 107 notizie
@@ -78,12 +78,12 @@
 - **mobile** — 84 notizie
 - **network** — 185 notizie
 - **ot** — 45 notizie
-- **policy** — 143 notizie
-- **redteam** — 575 notizie
+- **policy** — 144 notizie
+- **redteam** — 578 notizie
 - **ricerca** — 242 notizie
 - **supply** — 52 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 803 notizie
+- **vulnerabilita** — 806 notizie
 - **webapp** — 267 notizie
 
 ## Fonti
@@ -120,7 +120,7 @@
 - **metasploit_blog** — 5 notizie
 - **microsoft_security** — 17 notizie
 - **offsec** — 16 notizie
-- **osssec** — 85 notizie
+- **osssec** — 88 notizie
 - **portswiggerresearch** — 11 notizie
 - **projectdiscovery** — 1 notizie
 - **projectzero** — 5 notizie
@@ -217,7 +217,12 @@
 - **CVE-2026-119618** — 2 notizie
 - **CVE-2026-120017** — 3 notizie
 - **CVE-2026-120321** — 1 notizie
+- **CVE-2026-120363** — 1 notizie
 - **CVE-2026-120505** — 1 notizie
+- **CVE-2026-120603** — 1 notizie
+- **CVE-2026-120604** — 1 notizie
+- **CVE-2026-120614** — 1 notizie
+- **CVE-2026-120617** — 1 notizie
 - **CVE-2026-120705** — 2 notizie
 - **CVE-2026-121004** — 1 notizie
 - **CVE-2026-121005** — 1 notizie
@@ -386,6 +391,8 @@
 - **CVE-2026-159126** — 1 notizie
 - **CVE-2026-159651** — 2 notizie
 - **CVE-2026-160301** — 1 notizie
+- **CVE-2026-160349** — 1 notizie
+- **CVE-2026-160350** — 1 notizie
 - **CVE-2026-20961** — 1 notizie
 - **CVE-2026-23871** — 1 notizie
 - **CVE-2026-33859** — 1 notizie
@@ -441,12 +448,13 @@
 | [2026-12-26](2026-12-26.md) | Selezionata | malware | thn | WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data |
 | [2026-12-26](2026-12-26.md) | Selezionata | altro | hackernews | We are investigating a security incident affecting the Gem platform |
 | [2026-12-26](2026-12-26.md) | Scartata | altro | hackernews | Tell HN: Everyone is building something and no one is using anything |
-| [2026-12-26](2026-12-26.md) | Selezionata | malware | osssec | Re: backdoor in upstream anacron since Dec 2025 |
+| [2026-12-26](2026-12-26.md) | Scartata | malware | osssec | Re: backdoor in upstream anacron since Dec 2025 |
 | [2026-12-26](2026-12-26.md) | Selezionata | vulnerabilita | hackernews | Proxmox VE flaw lets container console users run commands as root on the host |
 | [2026-12-26](2026-12-26.md) | Selezionata | malware | bleeping_gnews | Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack |
 | [2026-12-26](2026-12-26.md) | Selezionata | malware | bleeping_gnews | Orlando Health confirms AI-powered ARTEX cyberattack |
 | [2026-12-26](2026-12-26.md) | Selezionata | difesa | agendadigitale | Nexi, CVV rubati: il rischio dei dati conservati senza motivo |
 | [2026-12-26](2026-12-26.md) | Selezionata | breach | thn | Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs |
+| [2026-12-26](2026-12-26.md) | Selezionata | vulnerabilita | osssec | MooX-Cmd for Perl (2 CVEs) |
 | [2026-12-26](2026-12-26.md) | Selezionata | mobile | hackread | MOTT.ADB Botnet Targets Android Phones and TV Boxes in 83 Countries |
 | [2026-12-26](2026-12-26.md) | Selezionata | vulnerabilita | osssec | MIME-Lite versions before 3.039 for Perl (4 CVEs) |
 | [2026-12-26](2026-12-26.md) | Selezionata | policy | hackernews | London's facial recognition cameras blur the lines between security and privacy |
@@ -454,6 +462,8 @@
 | [2026-12-26](2026-12-26.md) | Selezionata | malware | securityaffairs | Lazarus Rewrites BLINDINGCAN Backdoor After Intrusion in Japan |
 | [2026-12-26](2026-12-26.md) | Selezionata | cloud | bleeping_mobile | Kali Linux 2026.4 released with 5 new tools, GNOME 51 |
 | [2026-12-26](2026-12-26.md) | Selezionata | altro | hackernews | Global Blackboard service outage due to security incident |
+| [2026-12-26](2026-12-26.md) | Selezionata | vulnerabilita | osssec | Email-MIME-ContentType versions before 1.029 for Perl (2 CVEs) |
+| [2026-12-26](2026-12-26.md) | Selezionata | vulnerabilita | osssec | Email-MIME versions before 1.955 for Perl (11 CVEs) |
 | [2026-12-26](2026-12-26.md) | Scartata | altro | hackernews | Dolphin Progress Release 2612 |
 | [2026-12-26](2026-12-26.md) | Selezionata | vulnerabilita | bleeping_gnews | Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals |
 | [2026-12-26](2026-12-26.md) | Selezionata | breach | osssec | CVE-2026-160301: Catalyst::Plugin::CSRFToken versions from 1.001 before 1.100 for Perl expose a stable CSRF token to a BREACH compression oracle |
