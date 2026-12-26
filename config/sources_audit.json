@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T09:44:34Z",
+  "generatedAt": "2026-12-26T09:52:05Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 27.6,
@@ -1072,8 +1072,8 @@
       "cve_items": 18,
       "discarded": 1,
       "hot": 8,
-      "items": 97,
-      "kept": 96,
+      "items": 98,
+      "kept": 97,
       "kept_ratio": 0.99,
       "kind": "specialist_press",
       "name": "The Hacker News",

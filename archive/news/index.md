@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-26T09:36:51.641435Z
-- Notizie: 1824 · selezionate: 1700 · scartate: 124
+- Snapshot: 2026-12-26T09:45:05.213739Z
+- Notizie: 1825 · selezionate: 1701 · scartate: 124
 - Notizie con PoC: 153 · link PoC archiviati: 4959
 - PoC locali: 1275
 
 ## Giorni
 
-- [2026-12-26](2026-12-26.md) — 4 notizie
+- [2026-12-26](2026-12-26.md) — 5 notizie
 - [2026-12-25](2026-12-25.md) — 35 notizie
 - [2026-12-24](2026-12-24.md) — 76 notizie
 - [2026-12-23](2026-12-23.md) — 107 notizie
@@ -69,7 +69,7 @@
 - **ai** — 432 notizie
 - **altro** — 60 notizie
 - **analisi** — 2 notizie
-- **breach** — 353 notizie
+- **breach** — 354 notizie
 - **cloud** — 182 notizie
 - **crypto** — 110 notizie
 - **difesa** — 340 notizie
@@ -140,7 +140,7 @@
 - **thecyberexpress** — 18 notizie
 - **thedfirreport** — 1 notizie
 - **theregister** — 51 notizie
-- **thn** — 97 notizie
+- **thn** — 98 notizie
 - **trailofbits** — 9 notizie
 - **unit42** — 18 notizie
 - **watchtowr** — 1 notizie
@@ -428,6 +428,7 @@
 | Data | Stato | Categoria | Fonte | Titolo |
 | --- | --- | --- | --- | --- |
 | [2026-12-26](2026-12-26.md) | Selezionata | malware | thn | WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data |
+| [2026-12-26](2026-12-26.md) | Selezionata | breach | thn | Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs |
 | [2026-12-26](2026-12-26.md) | Scartata | altro | hackernews | Dolphin Progress Release 2612 |
 | [2026-12-26](2026-12-26.md) | Selezionata | malware | securityaffairs | CVE-2026-159651: Google Uncovers Hidden Root Backdoor in Linux Anacron |
 | [2026-12-26](2026-12-26.md) | Selezionata | difesa | cybersecurity360 | Attacco informatico a Nexi: perché il furto dei CVV è rilevante |
