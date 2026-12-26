@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-26T10:04:02Z
+Generated: 2026-12-26T10:13:15Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -21,8 +21,8 @@ Generated: 2026-12-26T10:04:02Z
 | Full Disclosure (fulldisclosure) | community | supplemental | 27 | 27 | 0 | 0 | 0 | 0 | 28.0 | 2 |
 | Sysdig (sysdig) | commercial_research | supplemental | 29 | 27 | 2 | 0 | 0 | 4 | 33.1 | 4 |
 | Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 30 | 26 | 4 | 0 | 0 | 0 | 26.5 | 6 |
-| The Record (record) | independent_press | supplemental | 26 | 26 | 0 | 0 | 0 | 1 | 32.7 | 5 |
-| Wired Security (wired) | independent_press | supplemental | 26 | 25 | 1 | 0 | 0 | 0 | 27.4 | 0 |
+| The Record (record) | independent_press | supplemental | 26 | 26 | 0 | 0 | 0 | 1 | 32.6 | 5 |
+| Wired Security (wired) | independent_press | supplemental | 27 | 26 | 1 | 0 | 0 | 0 | 27.7 | 0 |
 | Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 24 | 24 | 0 | 0 | 0 | 0 | 27.6 | 2 |
 | Hacker News (hackernews) | aggregator | discovery | 49 | 24 | 25 | 0 | 0 | 0 | 12.5 | 3 |
 | CyberScoop (cyberscoop) | independent_press | supplemental | 22 | 22 | 0 | 0 | 0 | 0 | 31.1 | 2 |
@@ -34,7 +34,7 @@ Generated: 2026-12-26T10:04:02Z
 | Microsoft Security (microsoft_security) | official_vendor | core | 17 | 16 | 1 | 1 | 1 | 2 | 37.2 | 1 |
 | Snyk (snyk) | commercial_research | supplemental | 21 | 16 | 5 | 0 | 0 | 1 | 25.2 | 1 |
 | Cisco Talos (talos) | commercial_research | supplemental | 15 | 15 | 0 | 0 | 1 | 2 | 36.5 | 0 |
-| CERT-AGID (certagid) | authority | core | 14 | 14 | 0 | 0 | 0 | 0 | 34.9 | 0 |
+| CERT-AGID (certagid) | authority | core | 14 | 14 | 0 | 0 | 0 | 0 | 34.8 | 0 |
 | OffSec (offsec) | research | supplemental | 16 | 14 | 2 | 0 | 0 | 1 | 29.8 | 1 |
 | Securelist (securelist) | commercial_research | supplemental | 14 | 14 | 0 | 0 | 1 | 1 | 35.0 | 0 |
 | BleepingComputer Mobile (bleeping_mobile) | specialist_press | supplemental | 14 | 13 | 1 | 0 | 0 | 0 | 30.9 | 9 |

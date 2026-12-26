@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T10:04:02Z",
+  "generatedAt": "2026-12-26T10:13:15Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 27.6,
@@ -97,7 +97,7 @@
       "weight": 78
     },
     "certagid": {
-      "avg_score": 34.9,
+      "avg_score": 34.8,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -781,7 +781,7 @@
       "weight": 72
     },
     "record": {
-      "avg_score": 32.7,
+      "avg_score": 32.6,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
@@ -1161,15 +1161,15 @@
       "weight": 78
     },
     "wired": {
-      "avg_score": 27.4,
+      "avg_score": 27.7,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
       "discarded": 1,
       "hot": 0,
-      "items": 26,
-      "kept": 25,
-      "kept_ratio": 0.962,
+      "items": 27,
+      "kept": 26,
+      "kept_ratio": 0.963,
       "kind": "independent_press",
       "name": "Wired Security",
       "poc_items": 0,

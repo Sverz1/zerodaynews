@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-26T10:01:19.926898Z
-- Notizie: 1825 · selezionate: 1701 · scartate: 124
+- Snapshot: 2026-12-26T10:11:04.134438Z
+- Notizie: 1826 · selezionate: 1702 · scartate: 124
 - Notizie con PoC: 153 · link PoC archiviati: 4959
 - PoC locali: 1275
 
 ## Giorni
 
-- [2026-12-26](2026-12-26.md) — 5 notizie
+- [2026-12-26](2026-12-26.md) — 6 notizie
 - [2026-12-25](2026-12-25.md) — 35 notizie
 - [2026-12-24](2026-12-24.md) — 76 notizie
 - [2026-12-23](2026-12-23.md) — 107 notizie
@@ -66,7 +66,7 @@
 
 ## Categorie
 
-- **ai** — 432 notizie
+- **ai** — 433 notizie
 - **altro** — 60 notizie
 - **analisi** — 2 notizie
 - **breach** — 354 notizie
@@ -75,7 +75,7 @@
 - **difesa** — 340 notizie
 - **identita** — 136 notizie
 - **malware** — 626 notizie
-- **mobile** — 82 notizie
+- **mobile** — 83 notizie
 - **network** — 179 notizie
 - **ot** — 45 notizie
 - **policy** — 142 notizie
@@ -83,7 +83,7 @@
 - **ricerca** — 241 notizie
 - **supply** — 52 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 790 notizie
+- **vulnerabilita** — 791 notizie
 - **webapp** — 259 notizie
 
 ## Fonti
@@ -145,7 +145,7 @@
 - **unit42** — 18 notizie
 - **watchtowr** — 1 notizie
 - **welivesecurity** — 52 notizie
-- **wired** — 26 notizie
+- **wired** — 27 notizie
 - **wiz** — 51 notizie
 
 ## CVE
@@ -427,6 +427,7 @@
 
 | Data | Stato | Categoria | Fonte | Titolo |
 | --- | --- | --- | --- | --- |
+| [2026-12-26](2026-12-26.md) | Selezionata | vulnerabilita | wired | You’ll Need to Update Your Phone More Often Now |
 | [2026-12-26](2026-12-26.md) | Selezionata | malware | thn | WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data |
 | [2026-12-26](2026-12-26.md) | Selezionata | breach | thn | Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs |
 | [2026-12-26](2026-12-26.md) | Scartata | altro | hackernews | Dolphin Progress Release 2612 |
