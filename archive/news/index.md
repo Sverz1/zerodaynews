@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-26T16:41:48.691296Z
-- Notizie: 1832 · selezionate: 1707 · scartate: 125
+- Snapshot: 2026-12-26T16:50:49.729775Z
+- Notizie: 1840 · selezionate: 1715 · scartate: 125
 - Notizie con PoC: 153 · link PoC archiviati: 4966
 - PoC locali: 1277
 
 ## Giorni
 
-- [2026-12-26](2026-12-26.md) — 12 notizie
+- [2026-12-26](2026-12-26.md) — 20 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
 - [2026-12-24](2026-12-24.md) — 76 notizie
 - [2026-12-23](2026-12-23.md) — 107 notizie
@@ -69,22 +69,22 @@
 - **ai** — 434 notizie
 - **altro** — 61 notizie
 - **analisi** — 2 notizie
-- **breach** — 355 notizie
+- **breach** — 356 notizie
 - **cloud** — 184 notizie
 - **crypto** — 110 notizie
 - **difesa** — 341 notizie
-- **identita** — 137 notizie
+- **identita** — 139 notizie
 - **malware** — 628 notizie
 - **mobile** — 84 notizie
-- **network** — 179 notizie
+- **network** — 184 notizie
 - **ot** — 45 notizie
 - **policy** — 142 notizie
-- **redteam** — 565 notizie
+- **redteam** — 573 notizie
 - **ricerca** — 241 notizie
 - **supply** — 52 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 792 notizie
-- **webapp** — 260 notizie
+- **vulnerabilita** — 800 notizie
+- **webapp** — 267 notizie
 
 ## Fonti
 
@@ -120,7 +120,7 @@
 - **metasploit_blog** — 5 notizie
 - **microsoft_security** — 17 notizie
 - **offsec** — 16 notizie
-- **osssec** — 77 notizie
+- **osssec** — 85 notizie
 - **portswiggerresearch** — 11 notizie
 - **projectdiscovery** — 1 notizie
 - **projectzero** — 5 notizie
@@ -205,13 +205,18 @@
 - **CVE-2026-113805** — 1 notizie
 - **CVE-2026-113806** — 1 notizie
 - **CVE-2026-113807** — 1 notizie
+- **CVE-2026-113878** — 1 notizie
 - **CVE-2026-114015** — 1 notizie
 - **CVE-2026-114938** — 3 notizie
 - **CVE-2026-115560** — 3 notizie
 - **CVE-2026-116606** — 1 notizie
+- **CVE-2026-118506** — 1 notizie
+- **CVE-2026-118507** — 1 notizie
+- **CVE-2026-118508** — 1 notizie
 - **CVE-2026-118633** — 1 notizie
 - **CVE-2026-119618** — 2 notizie
 - **CVE-2026-120017** — 3 notizie
+- **CVE-2026-120321** — 1 notizie
 - **CVE-2026-120505** — 1 notizie
 - **CVE-2026-120705** — 2 notizie
 - **CVE-2026-121004** — 1 notizie
@@ -223,6 +228,7 @@
 - **CVE-2026-123793** — 1 notizie
 - **CVE-2026-123890** — 1 notizie
 - **CVE-2026-123903** — 3 notizie
+- **CVE-2026-124322** — 1 notizie
 - **CVE-2026-125131** — 1 notizie
 - **CVE-2026-125160** — 1 notizie
 - **CVE-2026-125413** — 1 notizie
@@ -261,6 +267,7 @@
 - **CVE-2026-132165** — 1 notizie
 - **CVE-2026-132224** — 1 notizie
 - **CVE-2026-132613** — 1 notizie
+- **CVE-2026-133125** — 1 notizie
 - **CVE-2026-133146** — 4 notizie
 - **CVE-2026-133275** — 1 notizie
 - **CVE-2026-133303** — 1 notizie
@@ -302,6 +309,7 @@
 - **CVE-2026-145693** — 2 notizie
 - **CVE-2026-145705** — 6 notizie
 - **CVE-2026-145717** — 1 notizie
+- **CVE-2026-145781** — 1 notizie
 - **CVE-2026-145930** — 2 notizie
 - **CVE-2026-146410** — 1 notizie
 - **CVE-2026-146700** — 1 notizie
@@ -321,6 +329,7 @@
 - **CVE-2026-147205** — 1 notizie
 - **CVE-2026-147536** — 1 notizie
 - **CVE-2026-147577** — 1 notizie
+- **CVE-2026-147699** — 1 notizie
 - **CVE-2026-147700** — 1 notizie
 - **CVE-2026-147761** — 1 notizie
 - **CVE-2026-148715** — 1 notizie
@@ -376,6 +385,7 @@
 - **CVE-2026-159125** — 1 notizie
 - **CVE-2026-159126** — 1 notizie
 - **CVE-2026-159651** — 2 notizie
+- **CVE-2026-160301** — 1 notizie
 - **CVE-2026-20961** — 1 notizie
 - **CVE-2026-23871** — 1 notizie
 - **CVE-2026-33859** — 1 notizie
@@ -433,11 +443,19 @@
 | [2026-12-26](2026-12-26.md) | Selezionata | difesa | agendadigitale | Nexi, CVV rubati: il rischio dei dati conservati senza motivo |
 | [2026-12-26](2026-12-26.md) | Selezionata | breach | thn | Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs |
 | [2026-12-26](2026-12-26.md) | Selezionata | mobile | hackread | MOTT.ADB Botnet Targets Android Phones and TV Boxes in 83 Countries |
+| [2026-12-26](2026-12-26.md) | Selezionata | vulnerabilita | osssec | MIME-Lite versions before 3.039 for Perl (4 CVEs) |
 | [2026-12-26](2026-12-26.md) | Selezionata | malware | securityaffairs | Lazarus Rewrites BLINDINGCAN Backdoor After Intrusion in Japan |
 | [2026-12-26](2026-12-26.md) | Selezionata | cloud | bleeping_mobile | Kali Linux 2026.4 released with 5 new tools, GNOME 51 |
 | [2026-12-26](2026-12-26.md) | Scartata | altro | hackernews | Everyone is building something and no one is using anything |
 | [2026-12-26](2026-12-26.md) | Scartata | altro | hackernews | Dolphin Progress Release 2612 |
+| [2026-12-26](2026-12-26.md) | Selezionata | breach | osssec | CVE-2026-160301: Catalyst::Plugin::CSRFToken versions from 1.001 before 1.100 for Perl expose a stable CSRF token to a BREACH compression oracle |
 | [2026-12-26](2026-12-26.md) | Selezionata | malware | securityaffairs | CVE-2026-159651: Google Uncovers Hidden Root Backdoor in Linux Anacron |
+| [2026-12-26](2026-12-26.md) | Selezionata | vulnerabilita | osssec | CVE-2026-147699: Apache MINA SSHD: Improper client-side authentication |
+| [2026-12-26](2026-12-26.md) | Selezionata | vulnerabilita | osssec | CVE-2026-145781: Apache MINA SSHD: Server accepts multiple service requests for the same service |
+| [2026-12-26](2026-12-26.md) | Selezionata | vulnerabilita | osssec | CVE-2026-133125: Apache MINA SSHD: Pre-auth OOM |
+| [2026-12-26](2026-12-26.md) | Selezionata | vulnerabilita | osssec | CVE-2026-124322: Apache MINA SSHD: Possible memory exhaustion in server-side SCP with WinSCP clients |
+| [2026-12-26](2026-12-26.md) | Selezionata | vulnerabilita | osssec | CVE-2026-120321: Apache MINA SSHD: File handle leak on error path in SFTP |
+| [2026-12-26](2026-12-26.md) | Selezionata | vulnerabilita | osssec | CVE-2026-113878: Apache MINA SSHD: Missing critical step in gssapi-with-mic SSH authentication |
 | [2026-12-26](2026-12-26.md) | Selezionata | difesa | cybersecurity360 | Attacco informatico a Nexi: perché il furto dei CVV è rilevante |
 | [2026-12-25](2026-12-25.md) | Selezionata | vulnerabilita | osssec | wolfSSL <= 5.9.4: client certificate authentication bypasses and out-of-bounds writes fixed without CVE; wolfCrypt FIPS 140-3 conformance |
 | [2026-12-25](2026-12-25.md) | Selezionata | mobile | thn | iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap |
