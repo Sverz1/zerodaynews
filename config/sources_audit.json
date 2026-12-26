@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T12:54:01Z",
+  "generatedAt": "2026-12-26T13:04:00Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.1,
@@ -439,7 +439,7 @@
       "weight": 78
     },
     "helpnet_mobile": {
-      "avg_score": 30.9,
+      "avg_score": 30.8,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -667,7 +667,7 @@
       "weight": 84
     },
     "osssec": {
-      "avg_score": 43.4,
+      "avg_score": 43.3,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 54,
@@ -857,7 +857,7 @@
       "weight": 72
     },
     "securityaffairs": {
-      "avg_score": 44.5,
+      "avg_score": 44.4,
       "breaking": 2,
       "commercial_interest": false,
       "cve_items": 10,
