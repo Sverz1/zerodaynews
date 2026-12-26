@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-26T13:04:00Z
+Generated: 2026-12-26T13:13:01Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -31,7 +31,7 @@ Generated: 2026-12-26T13:04:00Z
 | Check Point Research (checkpoint) | commercial_research | supplemental | 17 | 17 | 0 | 0 | 1 | 2 | 33.1 | 1 |
 | The Cyber Express (thecyberexpress) | independent_press | supplemental | 18 | 17 | 1 | 0 | 2 | 3 | 38.7 | 5 |
 | Unit 42 (unit42) | commercial_research | supplemental | 18 | 17 | 1 | 0 | 1 | 2 | 34.8 | 2 |
-| Microsoft Security (microsoft_security) | official_vendor | core | 17 | 16 | 1 | 1 | 1 | 2 | 37.2 | 1 |
+| Microsoft Security (microsoft_security) | official_vendor | core | 17 | 16 | 1 | 1 | 1 | 2 | 37.1 | 1 |
 | Snyk (snyk) | commercial_research | supplemental | 21 | 16 | 5 | 0 | 0 | 1 | 25.2 | 1 |
 | Cisco Talos (talos) | commercial_research | supplemental | 15 | 15 | 0 | 0 | 1 | 2 | 36.5 | 0 |
 | CERT-AGID (certagid) | authority | core | 14 | 14 | 0 | 0 | 0 | 0 | 34.8 | 0 |

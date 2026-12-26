@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T13:04:00Z",
+  "generatedAt": "2026-12-26T13:13:01Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.1,
@@ -610,7 +610,7 @@
       "weight": 72
     },
     "microsoft_security": {
-      "avg_score": 37.2,
+      "avg_score": 37.1,
       "breaking": 1,
       "commercial_interest": false,
       "cve_items": 2,
