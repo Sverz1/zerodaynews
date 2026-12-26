@@ -1,11 +1,11 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-26T16:54:50Z
+Generated: 2026-12-26T17:04:29Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 238 | 236 | 2 | 0 | 1 | 2 | 32.4 | 12 |
-| BleepingComputer (bleeping_gnews) | aggregator | discovery | 169 | 154 | 15 | 0 | 0 | 0 | 28.2 | 25 |
+| BleepingComputer (bleeping_gnews) | aggregator | discovery | 170 | 155 | 15 | 0 | 0 | 0 | 28.3 | 25 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 145 | 136 | 9 | 0 | 0 | 0 | 27.9 | 18 |
 | The Hacker News (thn) | specialist_press | supplemental | 98 | 97 | 1 | 1 | 8 | 15 | 42.1 | 23 |
 | oss-sec (osssec) | community | supplemental | 85 | 83 | 2 | 0 | 0 | 3 | 43.6 | 5 |
@@ -25,7 +25,7 @@ Generated: 2026-12-26T16:54:50Z
 | Wired Security (wired) | independent_press | supplemental | 27 | 26 | 1 | 0 | 0 | 0 | 27.6 | 0 |
 | Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 25 | 25 | 0 | 0 | 0 | 0 | 28.0 | 2 |
 | Hacker News (hackernews) | aggregator | discovery | 50 | 24 | 26 | 0 | 0 | 0 | 12.1 | 3 |
-| Hackread (hackread) | independent_press | supplemental | 28 | 23 | 5 | 1 | 0 | 1 | 27.7 | 3 |
+| Hackread (hackread) | independent_press | supplemental | 28 | 23 | 5 | 1 | 0 | 1 | 27.6 | 3 |
 | CyberScoop (cyberscoop) | independent_press | supplemental | 22 | 22 | 0 | 0 | 0 | 0 | 30.9 | 2 |
 | Rapid7 (rapid7) | commercial_research | supplemental | 21 | 18 | 3 | 0 | 4 | 7 | 46.3 | 2 |
 | Check Point Research (checkpoint) | commercial_research | supplemental | 17 | 17 | 0 | 0 | 1 | 2 | 33.1 | 1 |

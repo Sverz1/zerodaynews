@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-26T16:50:49.729775Z
-- Notizie: 1840 · selezionate: 1715 · scartate: 125
+- Snapshot: 2026-12-26T17:01:19.294783Z
+- Notizie: 1841 · selezionate: 1716 · scartate: 125
 - Notizie con PoC: 153 · link PoC archiviati: 4966
 - PoC locali: 1277
 
 ## Giorni
 
-- [2026-12-26](2026-12-26.md) — 20 notizie
+- [2026-12-26](2026-12-26.md) — 21 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
 - [2026-12-24](2026-12-24.md) — 76 notizie
 - [2026-12-23](2026-12-23.md) — 107 notizie
@@ -79,18 +79,18 @@
 - **network** — 184 notizie
 - **ot** — 45 notizie
 - **policy** — 142 notizie
-- **redteam** — 573 notizie
+- **redteam** — 574 notizie
 - **ricerca** — 241 notizie
 - **supply** — 52 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 800 notizie
+- **vulnerabilita** — 801 notizie
 - **webapp** — 267 notizie
 
 ## Fonti
 
 - **agendadigitale** — 25 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 169 notizie
+- **bleeping_gnews** — 170 notizie
 - **bleeping_mobile** — 15 notizie
 - **certagid** — 14 notizie
 - **checkpoint** — 17 notizie
@@ -448,6 +448,7 @@
 | [2026-12-26](2026-12-26.md) | Selezionata | cloud | bleeping_mobile | Kali Linux 2026.4 released with 5 new tools, GNOME 51 |
 | [2026-12-26](2026-12-26.md) | Scartata | altro | hackernews | Everyone is building something and no one is using anything |
 | [2026-12-26](2026-12-26.md) | Scartata | altro | hackernews | Dolphin Progress Release 2612 |
+| [2026-12-26](2026-12-26.md) | Selezionata | vulnerabilita | bleeping_gnews | Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals |
 | [2026-12-26](2026-12-26.md) | Selezionata | breach | osssec | CVE-2026-160301: Catalyst::Plugin::CSRFToken versions from 1.001 before 1.100 for Perl expose a stable CSRF token to a BREACH compression oracle |
 | [2026-12-26](2026-12-26.md) | Selezionata | malware | securityaffairs | CVE-2026-159651: Google Uncovers Hidden Root Backdoor in Linux Anacron |
 | [2026-12-26](2026-12-26.md) | Selezionata | vulnerabilita | osssec | CVE-2026-147699: Apache MINA SSHD: Improper client-side authentication |
