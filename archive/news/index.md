@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-26T23:20:47.724529Z
-- Notizie: 1851 · selezionate: 1725 · scartate: 126
+- Snapshot: 2026-12-26T23:31:10.961920Z
+- Notizie: 1852 · selezionate: 1725 · scartate: 127
 - Notizie con PoC: 153 · link PoC archiviati: 4968
 - PoC locali: 1279
 
 ## Giorni
 
-- [2026-12-26](2026-12-26.md) — 31 notizie
+- [2026-12-26](2026-12-26.md) — 32 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
 - [2026-12-24](2026-12-24.md) — 76 notizie
 - [2026-12-23](2026-12-23.md) — 107 notizie
@@ -66,7 +66,7 @@
 
 ## Categorie
 
-- **ai** — 436 notizie
+- **ai** — 437 notizie
 - **altro** — 63 notizie
 - **analisi** — 2 notizie
 - **breach** — 356 notizie
@@ -83,14 +83,14 @@
 - **ricerca** — 242 notizie
 - **supply** — 52 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 806 notizie
+- **vulnerabilita** — 807 notizie
 - **webapp** — 267 notizie
 
 ## Fonti
 
 - **agendadigitale** — 25 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 172 notizie
+- **bleeping_gnews** — 173 notizie
 - **bleeping_mobile** — 15 notizie
 - **certagid** — 14 notizie
 - **checkpoint** — 17 notizie
@@ -459,6 +459,7 @@
 | [2026-12-26](2026-12-26.md) | Selezionata | vulnerabilita | osssec | MIME-Lite versions before 3.039 for Perl (4 CVEs) |
 | [2026-12-26](2026-12-26.md) | Selezionata | policy | hackernews | London's facial recognition cameras blur the lines between security and privacy |
 | [2026-12-26](2026-12-26.md) | Selezionata | vulnerabilita | securityaffairs | Linux TCP Exploit Chains Two Old Kernel Bugs to Gain Remote Root Access |
+| [2026-12-26](2026-12-26.md) | Scartata | vulnerabilita | bleeping_gnews | Learn Claude and ChatGPT in one $19.97 training bundle |
 | [2026-12-26](2026-12-26.md) | Selezionata | malware | securityaffairs | Lazarus Rewrites BLINDINGCAN Backdoor After Intrusion in Japan |
 | [2026-12-26](2026-12-26.md) | Selezionata | cloud | bleeping_mobile | Kali Linux 2026.4 released with 5 new tools, GNOME 51 |
 | [2026-12-26](2026-12-26.md) | Selezionata | altro | hackernews | Global Blackboard service outage due to security incident |
