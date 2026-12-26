@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-26T17:10:55.857417Z
-- Notizie: 1841 · selezionate: 1716 · scartate: 125
+- Snapshot: 2026-12-26T17:20:54.963768Z
+- Notizie: 1842 · selezionate: 1717 · scartate: 125
 - Notizie con PoC: 153 · link PoC archiviati: 4966
 - PoC locali: 1277
 
 ## Giorni
 
-- [2026-12-26](2026-12-26.md) — 21 notizie
+- [2026-12-26](2026-12-26.md) — 22 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
 - [2026-12-24](2026-12-24.md) — 76 notizie
 - [2026-12-23](2026-12-23.md) — 107 notizie
@@ -66,7 +66,7 @@
 
 ## Categorie
 
-- **ai** — 434 notizie
+- **ai** — 435 notizie
 - **altro** — 61 notizie
 - **analisi** — 2 notizie
 - **breach** — 356 notizie
@@ -74,7 +74,7 @@
 - **crypto** — 110 notizie
 - **difesa** — 341 notizie
 - **identita** — 139 notizie
-- **malware** — 628 notizie
+- **malware** — 629 notizie
 - **mobile** — 84 notizie
 - **network** — 184 notizie
 - **ot** — 45 notizie
@@ -90,7 +90,7 @@
 
 - **agendadigitale** — 25 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 170 notizie
+- **bleeping_gnews** — 171 notizie
 - **bleeping_mobile** — 15 notizie
 - **certagid** — 14 notizie
 - **checkpoint** — 17 notizie
@@ -440,6 +440,7 @@
 | [2026-12-26](2026-12-26.md) | Selezionata | vulnerabilita | wired | You’ll Need to Update Your Phone More Often Now |
 | [2026-12-26](2026-12-26.md) | Selezionata | malware | thn | WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data |
 | [2026-12-26](2026-12-26.md) | Selezionata | malware | osssec | Re: backdoor in upstream anacron since Dec 2025 |
+| [2026-12-26](2026-12-26.md) | Selezionata | malware | bleeping_gnews | Orlando Health confirms AI-powered ARTEX cyberattack |
 | [2026-12-26](2026-12-26.md) | Selezionata | difesa | agendadigitale | Nexi, CVV rubati: il rischio dei dati conservati senza motivo |
 | [2026-12-26](2026-12-26.md) | Selezionata | breach | thn | Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs |
 | [2026-12-26](2026-12-26.md) | Selezionata | mobile | hackread | MOTT.ADB Botnet Targets Android Phones and TV Boxes in 83 Countries |
