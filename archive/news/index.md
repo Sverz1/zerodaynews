@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-26T20:50:49.250546Z
-- Notizie: 1844 · selezionate: 1719 · scartate: 125
+- Snapshot: 2026-12-26T21:01:22.585454Z
+- Notizie: 1845 · selezionate: 1720 · scartate: 125
 - Notizie con PoC: 153 · link PoC archiviati: 4968
 - PoC locali: 1279
 
 ## Giorni
 
-- [2026-12-26](2026-12-26.md) — 24 notizie
+- [2026-12-26](2026-12-26.md) — 25 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
 - [2026-12-24](2026-12-24.md) — 76 notizie
 - [2026-12-23](2026-12-23.md) — 107 notizie
@@ -67,7 +67,7 @@
 ## Categorie
 
 - **ai** — 436 notizie
-- **altro** — 61 notizie
+- **altro** — 62 notizie
 - **analisi** — 2 notizie
 - **breach** — 356 notizie
 - **cloud** — 184 notizie
@@ -105,7 +105,7 @@
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 27 notizie
 - **githubsecurity** — 4 notizie
-- **hackernews** — 50 notizie
+- **hackernews** — 51 notizie
 - **hackread** — 28 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 57 notizie
@@ -450,6 +450,7 @@
 | [2026-12-26](2026-12-26.md) | Selezionata | vulnerabilita | securityaffairs | Linux TCP Exploit Chains Two Old Kernel Bugs to Gain Remote Root Access |
 | [2026-12-26](2026-12-26.md) | Selezionata | malware | securityaffairs | Lazarus Rewrites BLINDINGCAN Backdoor After Intrusion in Japan |
 | [2026-12-26](2026-12-26.md) | Selezionata | cloud | bleeping_mobile | Kali Linux 2026.4 released with 5 new tools, GNOME 51 |
+| [2026-12-26](2026-12-26.md) | Selezionata | altro | hackernews | Global Blackboard service outage due to security incident |
 | [2026-12-26](2026-12-26.md) | Scartata | altro | hackernews | Dolphin Progress Release 2612 |
 | [2026-12-26](2026-12-26.md) | Selezionata | vulnerabilita | bleeping_gnews | Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals |
 | [2026-12-26](2026-12-26.md) | Selezionata | breach | osssec | CVE-2026-160301: Catalyst::Plugin::CSRFToken versions from 1.001 before 1.100 for Perl expose a stable CSRF token to a BREACH compression oracle |
