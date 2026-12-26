@@ -1,13 +1,13 @@
 {
   "day": "2026-12-26",
-  "day_usd": 0.065526,
+  "day_usd": 0.1755,
   "month": "2026-12",
-  "month_usd": 2.851321,
-  "last_run": "2026-12-26T02:28:44.887Z",
-  "last_label": "refine d4ada2b8 CVE-2026-120505 it red,purple",
-  "calls": 1496,
-  "prompt_tokens": 17667635,
-  "completion_tokens": 3038593,
-  "reasoning_tokens": 277488,
-  "cached_tokens": 3260232
+  "month_usd": 2.961295,
+  "last_run": "2026-12-26T11:10:32.957Z",
+  "last_label": "refine ac2081c6 CVE-2026-118633 en red,purple",
+  "calls": 1553,
+  "prompt_tokens": 18509520,
+  "completion_tokens": 3180619,
+  "reasoning_tokens": 292019,
+  "cached_tokens": 3452364
 }
