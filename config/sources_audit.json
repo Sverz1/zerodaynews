@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T02:53:49Z",
+  "generatedAt": "2026-12-26T03:04:16Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 27.8,
@@ -78,7 +78,7 @@
       "weight": 48
     },
     "bleeping_mobile": {
-      "avg_score": 31.2,
+      "avg_score": 31.1,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -249,7 +249,7 @@
       "weight": 82
     },
     "cybersecurity360": {
-      "avg_score": 28.8,
+      "avg_score": 28.7,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -439,7 +439,7 @@
       "weight": 78
     },
     "helpnet_mobile": {
-      "avg_score": 31.1,
+      "avg_score": 31.0,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -610,7 +610,7 @@
       "weight": 72
     },
     "microsoft_security": {
-      "avg_score": 37.4,
+      "avg_score": 37.3,
       "breaking": 1,
       "commercial_interest": false,
       "cve_items": 2,
