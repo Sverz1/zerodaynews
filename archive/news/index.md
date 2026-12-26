@@ -1,6 +1,6 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-26T06:11:02.445706Z
+- Snapshot: 2026-12-26T06:20:56.257163Z
 - Notizie: 1820 · selezionate: 1697 · scartate: 123
 - Notizie con PoC: 151 · link PoC archiviati: 4925
 - PoC locali: 1270
@@ -1350,8 +1350,8 @@
 | [2026-12-16](2026-12-16.md) | Selezionata | vulnerabilita | securityaffairs | Attackers exploit max-severity SAP NetWeaver flaw to forge administrator logins |
 | [2026-12-16](2026-12-16.md) | Selezionata | cloud | infosecuritymag | Attacker Rigged Bex Log Redactor to Leak Cloud Secrets |
 | [2026-12-16](2026-12-16.md) | Scartata | difesa | helpnet | Askeal Starter brings AI and curated OSINT to security teams |
-| [2026-12-16](2026-12-16.md) | Selezionata | malware | bleeping_gnews | Allstate blames service disruptions on AI-driven cyberattacks |
 | [2026-12-16](2026-12-16.md) | Selezionata | malware | bleeping_mobile | Allstate blames service disruptions on AI-driven cyberattacks |
+| [2026-12-16](2026-12-16.md) | Selezionata | malware | bleeping_gnews | Allstate blames service disruptions on AI-driven cyberattacks |
 | [2026-12-16](2026-12-16.md) | Selezionata | malware | helpnet | Allstate blames AI-driven cyberattacks for widespread system outages |
 | [2026-12-16](2026-12-16.md) | Scartata | difesa | helpnet | Airia automates routine AI assessments and flags overdue reviews |
 | [2026-12-16](2026-12-16.md) | Selezionata | vulnerabilita | theregister | Airbus's all-hands bug alarms go off 65 times as AI flaw finding goes into overdrive |
