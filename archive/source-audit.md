@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-26T18:38:19Z
+Generated: 2026-12-26T18:43:17Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -15,7 +15,7 @@ Generated: 2026-12-26T18:38:19Z
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 52 | 47 | 5 | 0 | 0 | 1 | 27.9 | 6 |
 | The Register (theregister) | independent_press | supplemental | 51 | 46 | 5 | 0 | 2 | 3 | 32.8 | 9 |
 | Wiz (wiz) | commercial_research | supplemental | 51 | 44 | 7 | 0 | 2 | 6 | 32.6 | 5 |
-| Security Affairs (securityaffairs) | independent_press | supplemental | 43 | 41 | 2 | 2 | 8 | 10 | 44.2 | 13 |
+| Security Affairs (securityaffairs) | independent_press | supplemental | 44 | 42 | 2 | 2 | 8 | 10 | 44.2 | 13 |
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 37 | 32 | 5 | 0 | 0 | 0 | 28.5 | 2 |
 | CISA (cisa) | authority | core | 31 | 31 | 0 | 1 | 6 | 9 | 64.8 | 4 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 27 | 27 | 0 | 0 | 0 | 0 | 28.0 | 2 |

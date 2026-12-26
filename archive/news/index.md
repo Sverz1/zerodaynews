@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-26T18:31:15.387022Z
-- Notizie: 1842 · selezionate: 1717 · scartate: 125
+- Snapshot: 2026-12-26T18:40:50.055571Z
+- Notizie: 1843 · selezionate: 1718 · scartate: 125
 - Notizie con PoC: 153 · link PoC archiviati: 4966
 - PoC locali: 1277
 
 ## Giorni
 
-- [2026-12-26](2026-12-26.md) — 22 notizie
+- [2026-12-26](2026-12-26.md) — 23 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
 - [2026-12-24](2026-12-24.md) — 76 notizie
 - [2026-12-23](2026-12-23.md) — 107 notizie
@@ -73,17 +73,17 @@
 - **cloud** — 184 notizie
 - **crypto** — 110 notizie
 - **difesa** — 341 notizie
-- **identita** — 139 notizie
+- **identita** — 140 notizie
 - **malware** — 629 notizie
 - **mobile** — 84 notizie
-- **network** — 184 notizie
+- **network** — 185 notizie
 - **ot** — 45 notizie
 - **policy** — 142 notizie
-- **redteam** — 574 notizie
-- **ricerca** — 241 notizie
+- **redteam** — 575 notizie
+- **ricerca** — 242 notizie
 - **supply** — 52 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 801 notizie
+- **vulnerabilita** — 802 notizie
 - **webapp** — 267 notizie
 
 ## Fonti
@@ -129,7 +129,7 @@
 - **record** — 26 notizie
 - **sansisc** — 10 notizie
 - **securelist** — 14 notizie
-- **securityaffairs** — 43 notizie
+- **securityaffairs** — 44 notizie
 - **securityweek_gnews** — 145 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 21 notizie
@@ -445,6 +445,7 @@
 | [2026-12-26](2026-12-26.md) | Selezionata | breach | thn | Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs |
 | [2026-12-26](2026-12-26.md) | Selezionata | mobile | hackread | MOTT.ADB Botnet Targets Android Phones and TV Boxes in 83 Countries |
 | [2026-12-26](2026-12-26.md) | Selezionata | vulnerabilita | osssec | MIME-Lite versions before 3.039 for Perl (4 CVEs) |
+| [2026-12-26](2026-12-26.md) | Selezionata | vulnerabilita | securityaffairs | Linux TCP Exploit Chains Two Old Kernel Bugs to Gain Remote Root Access |
 | [2026-12-26](2026-12-26.md) | Selezionata | malware | securityaffairs | Lazarus Rewrites BLINDINGCAN Backdoor After Intrusion in Japan |
 | [2026-12-26](2026-12-26.md) | Selezionata | cloud | bleeping_mobile | Kali Linux 2026.4 released with 5 new tools, GNOME 51 |
 | [2026-12-26](2026-12-26.md) | Scartata | altro | hackernews | Everyone is building something and no one is using anything |
