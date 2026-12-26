@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-26T13:53:59Z
+Generated: 2026-12-26T14:03:59Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -22,7 +22,7 @@ Generated: 2026-12-26T13:53:59Z
 | Sysdig (sysdig) | commercial_research | supplemental | 29 | 27 | 2 | 0 | 0 | 4 | 33.1 | 4 |
 | Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 30 | 26 | 4 | 0 | 0 | 0 | 26.5 | 6 |
 | The Record (record) | independent_press | supplemental | 26 | 26 | 0 | 0 | 0 | 1 | 32.5 | 5 |
-| Wired Security (wired) | independent_press | supplemental | 27 | 26 | 1 | 0 | 0 | 0 | 27.7 | 0 |
+| Wired Security (wired) | independent_press | supplemental | 27 | 26 | 1 | 0 | 0 | 0 | 27.6 | 0 |
 | Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 25 | 25 | 0 | 0 | 0 | 0 | 28.1 | 2 |
 | Hacker News (hackernews) | aggregator | discovery | 49 | 24 | 25 | 0 | 0 | 0 | 12.4 | 3 |
 | Hackread (hackread) | independent_press | supplemental | 28 | 23 | 5 | 1 | 0 | 1 | 27.7 | 3 |
@@ -49,7 +49,7 @@ Generated: 2026-12-26T13:53:59Z
 | JFrog (jfrog) | commercial_research | supplemental | 10 | 10 | 0 | 0 | 0 | 0 | 29.4 | 0 |
 | SANS ISC (sansisc) | research | supplemental | 10 | 10 | 0 | 0 | 0 | 0 | 24.5 | 0 |
 | Hack The Box (hackthebox) | commercial_research | supplemental | 10 | 9 | 1 | 0 | 1 | 1 | 31.2 | 1 |
-| Trail of Bits (trailofbits) | research | supplemental | 9 | 9 | 0 | 0 | 0 | 2 | 40.5 | 2 |
+| Trail of Bits (trailofbits) | research | supplemental | 9 | 9 | 0 | 0 | 0 | 2 | 40.4 | 2 |
 | Help Net Security Mobile (helpnet_mobile) | specialist_press | supplemental | 6 | 6 | 0 | 0 | 0 | 0 | 30.8 | 0 |
 | CISA News (cisanews) | authority | core | 5 | 5 | 0 | 0 | 0 | 0 | 33.4 | 1 |
 | Intruder (intruder) | commercial_research | supplemental | 5 | 5 | 0 | 0 | 0 | 1 | 39.5 | 0 |
