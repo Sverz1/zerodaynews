@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-27T16:31:15.795011Z
-- Notizie: 1859 · selezionate: 1731 · scartate: 128
+- Snapshot: 2026-12-27T16:40:35.526194Z
+- Notizie: 1860 · selezionate: 1731 · scartate: 129
 - Notizie con PoC: 152 · link PoC archiviati: 5023
 - PoC locali: 1283
 
 ## Giorni
 
-- [2026-12-27](2026-12-27.md) — 10 notizie
+- [2026-12-27](2026-12-27.md) — 11 notizie
 - [2026-12-26](2026-12-26.md) — 32 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
 - [2026-12-24](2026-12-24.md) — 76 notizie
@@ -74,13 +74,13 @@
 - **crypto** — 111 notizie
 - **difesa** — 341 notizie
 - **identita** — 140 notizie
-- **malware** — 631 notizie
+- **malware** — 632 notizie
 - **mobile** — 85 notizie
 - **network** — 184 notizie
 - **ot** — 45 notizie
 - **policy** — 144 notizie
 - **redteam** — 578 notizie
-- **ricerca** — 242 notizie
+- **ricerca** — 243 notizie
 - **supply** — 52 notizie
 - **threatintel** — 6 notizie
 - **vulnerabilita** — 810 notizie
@@ -129,7 +129,7 @@
 - **record** — 26 notizie
 - **sansisc** — 11 notizie
 - **securelist** — 14 notizie
-- **securityaffairs** — 47 notizie
+- **securityaffairs** — 48 notizie
 - **securityweek_gnews** — 145 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 21 notizie
@@ -443,6 +443,7 @@
 | [2026-12-27](2026-12-27.md) | Selezionata | vulnerabilita | sansisc | Wireshark 5.0.1 Released, (Sun, Dec 27th) |
 | [2026-12-27](2026-12-27.md) | Selezionata | policy | wired | Trump’s Feds Have Been Overusing Specialized Subpoenas. Now Congress Gets Its Turn |
 | [2026-12-27](2026-12-27.md) | Scartata | vulnerabilita | securityaffairs | Security Affairs newsletter Round 610 by Pierluigi Paganini - INTERNATIONAL EDITION |
+| [2026-12-27](2026-12-27.md) | Scartata | malware | securityaffairs | SECURITY AFFAIRS MALWARE NEWSLETTER ROUND 128 |
 | [2026-12-27](2026-12-27.md) | Selezionata | breach | bleeping_gnews | Rogers warns of data breach impacting internet and TV customers |
 | [2026-12-27](2026-12-27.md) | Selezionata | malware | osssec | Re: backdoor in upstream anacron since Dec 2025 |
 | [2026-12-27](2026-12-27.md) | Selezionata | malware | securityaffairs | Orlando Health Confirms Artex AI Cyberattack Behind Hospital IT Outage |
