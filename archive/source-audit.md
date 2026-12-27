@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-27T19:53:31Z
+Generated: 2026-12-27T20:04:22Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -37,7 +37,7 @@ Generated: 2026-12-27T19:53:31Z
 | Cisco Talos (talos) | commercial_research | supplemental | 15 | 15 | 0 | 0 | 1 | 2 | 36.5 | 0 |
 | CERT-AGID (certagid) | authority | core | 14 | 14 | 0 | 0 | 0 | 0 | 34.2 | 0 |
 | OffSec (offsec) | research | supplemental | 16 | 14 | 2 | 0 | 0 | 1 | 29.8 | 1 |
-| Securelist (securelist) | commercial_research | supplemental | 14 | 14 | 0 | 0 | 1 | 1 | 34.6 | 0 |
+| Securelist (securelist) | commercial_research | supplemental | 14 | 14 | 0 | 0 | 1 | 1 | 34.5 | 0 |
 | Citizen Lab (citizenlab) | research | supplemental | 12 | 12 | 0 | 0 | 0 | 0 | 29.1 | 0 |
 | Cloudflare Blog (cloudflareblog) | official_vendor | core | 15 | 12 | 3 | 0 | 0 | 0 | 27.7 | 1 |
 | Sonatype (sonatype) | commercial_research | supplemental | 12 | 12 | 0 | 0 | 1 | 2 | 38.0 | 1 |
