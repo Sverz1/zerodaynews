@@ -1,12 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-27T00:31:10.814521Z
-- Notizie: 1848 · selezionate: 1721 · scartate: 127
+- Snapshot: 2026-12-27T00:41:15.541478Z
+- Notizie: 1849 · selezionate: 1722 · scartate: 127
 - Notizie con PoC: 152 · link PoC archiviati: 4961
 - PoC locali: 1279
 
 ## Giorni
 
+- [2026-12-27](2026-12-27.md) — 1 notizie
 - [2026-12-26](2026-12-26.md) — 32 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
 - [2026-12-24](2026-12-24.md) — 76 notizie
@@ -65,7 +66,7 @@
 
 ## Categorie
 
-- **ai** — 437 notizie
+- **ai** — 438 notizie
 - **altro** — 63 notizie
 - **analisi** — 2 notizie
 - **breach** — 353 notizie
@@ -73,16 +74,16 @@
 - **crypto** — 110 notizie
 - **difesa** — 340 notizie
 - **identita** — 140 notizie
-- **malware** — 628 notizie
+- **malware** — 629 notizie
 - **mobile** — 84 notizie
 - **network** — 184 notizie
 - **ot** — 45 notizie
 - **policy** — 144 notizie
-- **redteam** — 577 notizie
+- **redteam** — 578 notizie
 - **ricerca** — 241 notizie
 - **supply** — 52 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 806 notizie
+- **vulnerabilita** — 807 notizie
 - **webapp** — 266 notizie
 
 ## Fonti
@@ -128,7 +129,7 @@
 - **record** — 26 notizie
 - **sansisc** — 10 notizie
 - **securelist** — 14 notizie
-- **securityaffairs** — 44 notizie
+- **securityaffairs** — 45 notizie
 - **securityweek_gnews** — 145 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 21 notizie
@@ -439,6 +440,7 @@
 
 | Data | Stato | Categoria | Fonte | Titolo |
 | --- | --- | --- | --- | --- |
+| [2026-12-27](2026-12-27.md) | Selezionata | malware | securityaffairs | AI-Powered Cyberattacks Hit More Than 50 Chinese Payment Firms |
 | [2026-12-26](2026-12-26.md) | Selezionata | vulnerabilita | wired | You’ll Need to Update Your Phone More Often Now |
 | [2026-12-26](2026-12-26.md) | Selezionata | malware | thn | WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data |
 | [2026-12-26](2026-12-26.md) | Selezionata | altro | hackernews | We are investigating a security incident affecting the Gem platform |
