@@ -1,14 +1,14 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-27T19:43:37Z
+Generated: 2026-12-27T19:53:31Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 235 | 233 | 2 | 0 | 1 | 2 | 32.4 | 12 |
-| BleepingComputer (bleeping_gnews) | aggregator | discovery | 177 | 161 | 16 | 0 | 0 | 0 | 28.1 | 29 |
+| BleepingComputer (bleeping_gnews) | aggregator | discovery | 177 | 161 | 16 | 0 | 0 | 0 | 28.0 | 29 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 145 | 136 | 9 | 0 | 0 | 0 | 27.8 | 18 |
 | The Hacker News (thn) | specialist_press | supplemental | 98 | 97 | 1 | 1 | 8 | 15 | 41.3 | 23 |
-| oss-sec (osssec) | community | supplemental | 88 | 86 | 2 | 0 | 0 | 3 | 43.0 | 5 |
+| oss-sec (osssec) | community | supplemental | 88 | 86 | 2 | 0 | 0 | 3 | 43.6 | 5 |
 | CISA KEV (kev) | authority | core | 81 | 81 | 0 | 0 | 11 | 54 | 72.6 | 8 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 68 | 64 | 4 | 0 | 1 | 1 | 31.3 | 4 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 57 | 51 | 6 | 0 | 2 | 2 | 28.2 | 6 |
@@ -35,7 +35,7 @@ Generated: 2026-12-27T19:43:37Z
 | Microsoft Security (microsoft_security) | official_vendor | core | 17 | 16 | 1 | 0 | 1 | 2 | 36.8 | 1 |
 | Snyk (snyk) | commercial_research | supplemental | 21 | 16 | 5 | 0 | 0 | 1 | 25.2 | 1 |
 | Cisco Talos (talos) | commercial_research | supplemental | 15 | 15 | 0 | 0 | 1 | 2 | 36.5 | 0 |
-| CERT-AGID (certagid) | authority | core | 14 | 14 | 0 | 0 | 0 | 0 | 34.3 | 0 |
+| CERT-AGID (certagid) | authority | core | 14 | 14 | 0 | 0 | 0 | 0 | 34.2 | 0 |
 | OffSec (offsec) | research | supplemental | 16 | 14 | 2 | 0 | 0 | 1 | 29.8 | 1 |
 | Securelist (securelist) | commercial_research | supplemental | 14 | 14 | 0 | 0 | 1 | 1 | 34.6 | 0 |
 | Citizen Lab (citizenlab) | research | supplemental | 12 | 12 | 0 | 0 | 0 | 0 | 29.1 | 0 |
