@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T08:38:28Z",
+  "generatedAt": "2026-12-27T08:43:24Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 27.9,
@@ -863,9 +863,9 @@
       "cve_items": 10,
       "discarded": 2,
       "hot": 7,
-      "items": 45,
-      "kept": 43,
-      "kept_ratio": 0.956,
+      "items": 46,
+      "kept": 44,
+      "kept_ratio": 0.957,
       "kind": "independent_press",
       "name": "Security Affairs",
       "poc_items": 10,
