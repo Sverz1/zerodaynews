@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-27T19:31:29.661370Z
-- Notizie: 1865 · selezionate: 1736 · scartate: 129
+- Snapshot: 2026-12-27T19:40:52.554134Z
+- Notizie: 1866 · selezionate: 1736 · scartate: 130
 - Notizie con PoC: 152 · link PoC archiviati: 5023
 - PoC locali: 1283
 
 ## Giorni
 
-- [2026-12-27](2026-12-27.md) — 15 notizie
+- [2026-12-27](2026-12-27.md) — 16 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
 - [2026-12-24](2026-12-24.md) — 76 notizie
@@ -66,7 +66,7 @@
 
 ## Categorie
 
-- **ai** — 439 notizie
+- **ai** — 440 notizie
 - **altro** — 65 notizie
 - **analisi** — 2 notizie
 - **breach** — 357 notizie
@@ -74,16 +74,16 @@
 - **crypto** — 111 notizie
 - **difesa** — 341 notizie
 - **identita** — 140 notizie
-- **malware** — 632 notizie
+- **malware** — 633 notizie
 - **mobile** — 85 notizie
 - **network** — 184 notizie
 - **ot** — 45 notizie
 - **policy** — 144 notizie
 - **redteam** — 579 notizie
-- **ricerca** — 243 notizie
+- **ricerca** — 244 notizie
 - **supply** — 52 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 812 notizie
+- **vulnerabilita** — 813 notizie
 - **webapp** — 266 notizie
 
 ## Fonti
@@ -129,7 +129,7 @@
 - **record** — 26 notizie
 - **sansisc** — 11 notizie
 - **securelist** — 14 notizie
-- **securityaffairs** — 49 notizie
+- **securityaffairs** — 50 notizie
 - **securityweek_gnews** — 145 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 21 notizie
@@ -446,6 +446,7 @@
 | [2026-12-27](2026-12-27.md) | Selezionata | policy | wired | Trump’s Feds Have Been Overusing Specialized Subpoenas. Now Congress Gets Its Turn |
 | [2026-12-27](2026-12-27.md) | Scartata | vulnerabilita | securityaffairs | Security Affairs newsletter Round 610 by Pierluigi Paganini - INTERNATIONAL EDITION |
 | [2026-12-27](2026-12-27.md) | Scartata | malware | securityaffairs | SECURITY AFFAIRS MALWARE NEWSLETTER ROUND 128 |
+| [2026-12-27](2026-12-27.md) | Scartata | vulnerabilita | securityaffairs | SECURITY AFFAIRS AI-CYBERSECURITY NEWSLETTER ROUND 14 |
 | [2026-12-27](2026-12-27.md) | Selezionata | vulnerabilita | securityaffairs | Russia Suspected of GPS Spoofing Against Thousands of British Flights |
 | [2026-12-27](2026-12-27.md) | Selezionata | breach | bleeping_gnews | Rogers warns of data breach impacting internet and TV customers |
 | [2026-12-27](2026-12-27.md) | Selezionata | malware | osssec | Re: backdoor in upstream anacron since Dec 2025 |
