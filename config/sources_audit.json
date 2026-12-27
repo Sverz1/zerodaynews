@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T07:42:58Z",
+  "generatedAt": "2026-12-27T07:53:09Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 27.9,
@@ -59,7 +59,7 @@
       "weight": 72
     },
     "bleeping_gnews": {
-      "avg_score": 28.1,
+      "avg_score": 28.0,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -990,7 +990,7 @@
       "weight": 72
     },
     "tenable": {
-      "avg_score": 44.9,
+      "avg_score": 44.8,
       "breaking": 2,
       "commercial_interest": true,
       "cve_items": 5,
