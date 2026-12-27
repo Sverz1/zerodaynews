@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-27T22:31:08.456299Z
-- Notizie: 1867 · selezionate: 1737 · scartate: 130
+- Snapshot: 2026-12-27T22:40:57.410578Z
+- Notizie: 1868 · selezionate: 1738 · scartate: 130
 - Notizie con PoC: 152 · link PoC archiviati: 5023
 - PoC locali: 1283
 
 ## Giorni
 
-- [2026-12-27](2026-12-27.md) — 17 notizie
+- [2026-12-27](2026-12-27.md) — 18 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
 - [2026-12-24](2026-12-24.md) — 76 notizie
@@ -74,7 +74,7 @@
 - **crypto** — 111 notizie
 - **difesa** — 341 notizie
 - **identita** — 140 notizie
-- **malware** — 633 notizie
+- **malware** — 634 notizie
 - **mobile** — 85 notizie
 - **network** — 184 notizie
 - **ot** — 45 notizie
@@ -129,7 +129,7 @@
 - **record** — 26 notizie
 - **sansisc** — 11 notizie
 - **securelist** — 14 notizie
-- **securityaffairs** — 50 notizie
+- **securityaffairs** — 51 notizie
 - **securityweek_gnews** — 145 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 21 notizie
@@ -444,6 +444,7 @@
 | [2026-12-27](2026-12-27.md) | Selezionata | breach | hackernews | Windows 3.1 source code leaked |
 | [2026-12-27](2026-12-27.md) | Selezionata | breach | bleeping_mobile | Vodafone data breach exposes banking details of some UK customers |
 | [2026-12-27](2026-12-27.md) | Selezionata | breach | bleeping_gnews | Vodafone data breach exposes banking details of some UK customers |
+| [2026-12-27](2026-12-27.md) | Selezionata | malware | securityaffairs | Vodafone UK Contacts 25,000 Customers After Cyberattack |
 | [2026-12-27](2026-12-27.md) | Selezionata | policy | wired | Trump’s Feds Have Been Overusing Specialized Subpoenas. Now Congress Gets Its Turn |
 | [2026-12-27](2026-12-27.md) | Scartata | vulnerabilita | securityaffairs | Security Affairs newsletter Round 610 by Pierluigi Paganini - INTERNATIONAL EDITION |
 | [2026-12-27](2026-12-27.md) | Scartata | malware | securityaffairs | SECURITY AFFAIRS MALWARE NEWSLETTER ROUND 128 |
