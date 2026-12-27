@@ -1,6 +1,6 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-27T21:20:56.608636Z
+- Snapshot: 2026-12-27T21:31:13.811855Z
 - Notizie: 1866 · selezionate: 1736 · scartate: 130
 - Notizie con PoC: 152 · link PoC archiviati: 5023
 - PoC locali: 1283
@@ -1230,8 +1230,8 @@
 | [2026-12-17](2026-12-17.md) | Selezionata | mobile | theregister | OpenAI's GPT-6.3 Astra guesses iPhone PINs from videos of thumb movements |
 | [2026-12-17](2026-12-17.md) | Scartata | vulnerabilita | hackread | OffSec Offers Free Monthly Labs as Exploit Timelines Shrink Heading Into 2027 |
 | [2026-12-17](2026-12-17.md) | Selezionata | ot | cisa | OFFIS DCMTK |
-| [2026-12-17](2026-12-17.md) | Selezionata | mobile | bleeping_mobile | New GhostBroker Android malware uses 133 exploits to root devices |
 | [2026-12-17](2026-12-17.md) | Selezionata | mobile | bleeping_gnews | New GhostBroker Android malware uses 133 exploits to root devices |
+| [2026-12-17](2026-12-17.md) | Selezionata | mobile | bleeping_mobile | New GhostBroker Android malware uses 133 exploits to root devices |
 | [2026-12-17](2026-12-17.md) | Selezionata | ot | cisa | Netis Systems MW5360 |
 | [2026-12-17](2026-12-17.md) | Selezionata | malware | bleeping_gnews | NemesIIS: From reconnaissance to ransomware. How to buy time. |
 | [2026-12-17](2026-12-17.md) | Selezionata | vulnerabilita | offsec | NemesIIS: A Crafted Request Can Execute Code on IIS |
