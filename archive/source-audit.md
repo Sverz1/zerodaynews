@@ -1,11 +1,11 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-27T06:23:04Z
+Generated: 2026-12-27T06:38:24Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 235 | 233 | 2 | 0 | 1 | 2 | 32.4 | 12 |
-| BleepingComputer (bleeping_gnews) | aggregator | discovery | 173 | 157 | 16 | 0 | 0 | 0 | 28.1 | 26 |
+| BleepingComputer (bleeping_gnews) | aggregator | discovery | 174 | 158 | 16 | 0 | 0 | 0 | 28.1 | 27 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 145 | 136 | 9 | 0 | 0 | 0 | 27.8 | 18 |
 | The Hacker News (thn) | specialist_press | supplemental | 98 | 97 | 1 | 1 | 8 | 15 | 41.6 | 23 |
 | oss-sec (osssec) | community | supplemental | 88 | 85 | 3 | 0 | 0 | 3 | 42.9 | 4 |
@@ -18,7 +18,7 @@ Generated: 2026-12-27T06:23:04Z
 | Security Affairs (securityaffairs) | independent_press | supplemental | 45 | 43 | 2 | 2 | 7 | 10 | 43.7 | 13 |
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 37 | 32 | 5 | 0 | 0 | 0 | 28.1 | 2 |
 | CISA (cisa) | authority | core | 31 | 31 | 0 | 1 | 6 | 9 | 64.8 | 4 |
-| Hacker News (hackernews) | aggregator | discovery | 54 | 28 | 26 | 0 | 0 | 0 | 13.4 | 2 |
+| Hacker News (hackernews) | aggregator | discovery | 54 | 28 | 26 | 0 | 0 | 0 | 13.3 | 2 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 27 | 27 | 0 | 0 | 0 | 0 | 28.0 | 2 |
 | Sysdig (sysdig) | commercial_research | supplemental | 29 | 27 | 2 | 0 | 0 | 4 | 33.1 | 4 |
 | Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 30 | 26 | 4 | 0 | 0 | 0 | 26.3 | 6 |
@@ -34,7 +34,7 @@ Generated: 2026-12-27T06:23:04Z
 | Microsoft Security (microsoft_security) | official_vendor | core | 17 | 16 | 1 | 0 | 1 | 2 | 36.9 | 1 |
 | Snyk (snyk) | commercial_research | supplemental | 21 | 16 | 5 | 0 | 0 | 1 | 25.2 | 1 |
 | Cisco Talos (talos) | commercial_research | supplemental | 15 | 15 | 0 | 0 | 1 | 2 | 36.5 | 0 |
-| BleepingComputer Mobile (bleeping_mobile) | specialist_press | supplemental | 15 | 14 | 1 | 0 | 0 | 0 | 30.6 | 9 |
+| BleepingComputer Mobile (bleeping_mobile) | specialist_press | supplemental | 15 | 14 | 1 | 0 | 0 | 0 | 30.6 | 10 |
 | CERT-AGID (certagid) | authority | core | 14 | 14 | 0 | 0 | 0 | 0 | 34.4 | 0 |
 | OffSec (offsec) | research | supplemental | 16 | 14 | 2 | 0 | 0 | 1 | 29.8 | 1 |
 | Securelist (securelist) | commercial_research | supplemental | 14 | 14 | 0 | 0 | 1 | 1 | 34.7 | 0 |
