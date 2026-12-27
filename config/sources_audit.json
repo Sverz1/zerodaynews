@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T00:43:27Z",
+  "generatedAt": "2026-12-27T00:54:10Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 27.9,
@@ -249,7 +249,7 @@
       "weight": 82
     },
     "cybersecurity360": {
-      "avg_score": 28.3,
+      "avg_score": 28.2,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -439,7 +439,7 @@
       "weight": 78
     },
     "helpnet_mobile": {
-      "avg_score": 30.7,
+      "avg_score": 30.6,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
