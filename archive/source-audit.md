@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-27T01:23:22Z
+Generated: 2026-12-27T01:33:15Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -8,7 +8,7 @@ Generated: 2026-12-27T01:23:22Z
 | BleepingComputer (bleeping_gnews) | aggregator | discovery | 173 | 157 | 16 | 0 | 0 | 0 | 28.1 | 26 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 145 | 136 | 9 | 0 | 0 | 0 | 27.9 | 18 |
 | The Hacker News (thn) | specialist_press | supplemental | 98 | 97 | 1 | 1 | 8 | 15 | 41.8 | 23 |
-| oss-sec (osssec) | community | supplemental | 88 | 85 | 3 | 0 | 0 | 3 | 43.2 | 4 |
+| oss-sec (osssec) | community | supplemental | 88 | 85 | 3 | 0 | 0 | 3 | 43.1 | 4 |
 | CISA KEV (kev) | authority | core | 81 | 81 | 0 | 0 | 11 | 54 | 72.6 | 8 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 68 | 64 | 4 | 0 | 1 | 1 | 31.4 | 4 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 57 | 51 | 6 | 0 | 2 | 2 | 28.3 | 6 |
@@ -22,7 +22,7 @@ Generated: 2026-12-27T01:23:22Z
 | Full Disclosure (fulldisclosure) | community | supplemental | 27 | 27 | 0 | 0 | 0 | 0 | 28.0 | 2 |
 | Sysdig (sysdig) | commercial_research | supplemental | 29 | 27 | 2 | 0 | 0 | 4 | 33.1 | 4 |
 | Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 30 | 26 | 4 | 0 | 0 | 0 | 26.4 | 6 |
-| The Record (record) | independent_press | supplemental | 26 | 26 | 0 | 0 | 0 | 1 | 32.2 | 5 |
+| The Record (record) | independent_press | supplemental | 26 | 26 | 0 | 0 | 0 | 1 | 32.1 | 5 |
 | Wired Security (wired) | independent_press | supplemental | 27 | 26 | 1 | 0 | 0 | 0 | 27.5 | 0 |
 | Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 25 | 25 | 0 | 0 | 0 | 0 | 27.9 | 2 |
 | Hackread (hackread) | independent_press | supplemental | 28 | 23 | 5 | 0 | 0 | 1 | 27.5 | 3 |
