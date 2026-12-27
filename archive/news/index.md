@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-27T15:31:10.256916Z
-- Notizie: 1856 · selezionate: 1729 · scartate: 127
+- Snapshot: 2026-12-27T15:40:57.657712Z
+- Notizie: 1858 · selezionate: 1730 · scartate: 128
 - Notizie con PoC: 152 · link PoC archiviati: 5023
 - PoC locali: 1283
 
 ## Giorni
 
-- [2026-12-27](2026-12-27.md) — 8 notizie
+- [2026-12-27](2026-12-27.md) — 9 notizie
 - [2026-12-26](2026-12-26.md) — 32 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
 - [2026-12-24](2026-12-24.md) — 76 notizie
@@ -32,7 +32,7 @@
 - [2026-12-05](2026-12-05.md) — 5 notizie
 - [2026-12-04](2026-12-04.md) — 29 notizie
 - [2026-12-03](2026-12-03.md) — 38 notizie
-- [2026-12-02](2026-12-02.md) — 37 notizie
+- [2026-12-02](2026-12-02.md) — 38 notizie
 - [2026-12-01](2026-12-01.md) — 27 notizie
 - [2026-11-30](2026-11-30.md) — 28 notizie
 - [2026-11-29](2026-11-29.md) — 1 notizie
@@ -74,8 +74,8 @@
 - **crypto** — 111 notizie
 - **difesa** — 341 notizie
 - **identita** — 140 notizie
-- **malware** — 630 notizie
-- **mobile** — 84 notizie
+- **malware** — 631 notizie
+- **mobile** — 85 notizie
 - **network** — 184 notizie
 - **ot** — 45 notizie
 - **policy** — 144 notizie
@@ -83,14 +83,14 @@
 - **ricerca** — 242 notizie
 - **supply** — 52 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 809 notizie
+- **vulnerabilita** — 810 notizie
 - **webapp** — 266 notizie
 
 ## Fonti
 
 - **agendadigitale** — 25 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 174 notizie
+- **bleeping_gnews** — 175 notizie
 - **bleeping_mobile** — 15 notizie
 - **certagid** — 14 notizie
 - **checkpoint** — 17 notizie
@@ -129,7 +129,7 @@
 - **record** — 26 notizie
 - **sansisc** — 11 notizie
 - **securelist** — 14 notizie
-- **securityaffairs** — 46 notizie
+- **securityaffairs** — 47 notizie
 - **securityweek_gnews** — 145 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 21 notizie
@@ -442,6 +442,7 @@
 | --- | --- | --- | --- | --- |
 | [2026-12-27](2026-12-27.md) | Selezionata | vulnerabilita | sansisc | Wireshark 5.0.1 Released, (Sun, Dec 27th) |
 | [2026-12-27](2026-12-27.md) | Selezionata | policy | wired | Trump’s Feds Have Been Overusing Specialized Subpoenas. Now Congress Gets Its Turn |
+| [2026-12-27](2026-12-27.md) | Scartata | vulnerabilita | securityaffairs | Security Affairs newsletter Round 610 by Pierluigi Paganini - INTERNATIONAL EDITION |
 | [2026-12-27](2026-12-27.md) | Selezionata | malware | osssec | Re: backdoor in upstream anacron since Dec 2025 |
 | [2026-12-27](2026-12-27.md) | Selezionata | malware | securityaffairs | Orlando Health Confirms Artex AI Cyberattack Behind Hospital IT Outage |
 | [2026-12-27](2026-12-27.md) | Selezionata | altro | hackernews | New Collision Attacks on SHA-512 (37- and 38-step practical collisions) |
@@ -1889,6 +1890,7 @@
 | [2026-12-02](2026-12-02.md) | Selezionata | ricerca | unit42 | Perspectives on the Cryptographic Threat Horizon |
 | [2026-12-02](2026-12-02.md) | Selezionata | breach | bleeping_gnews | Osaic Wealth data breach impacts personal info of 3.3 million people |
 | [2026-12-02](2026-12-02.md) | Selezionata | breach | securityweek_gnews | Osaic Wealth Data Breach Affects 3.3 Million Individuals |
+| [2026-12-02](2026-12-02.md) | Selezionata | mobile | bleeping_gnews | New TZRat Android malware silently livestreams victims’ screens |
 | [2026-12-02](2026-12-02.md) | Selezionata | mobile | bleeping_mobile | New TZRat Android malware silently livestreams victims’ screens |
 | [2026-12-02](2026-12-02.md) | Selezionata | ot | unit42 | Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems |
 | [2026-12-02](2026-12-02.md) | Selezionata | policy | krebsonsecurity | Lawmakers Probe Data Security at ID Verification Firms |

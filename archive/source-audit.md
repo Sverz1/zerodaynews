@@ -1,11 +1,11 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-27T15:33:20Z
+Generated: 2026-12-27T15:43:56Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 235 | 233 | 2 | 0 | 1 | 2 | 32.4 | 12 |
-| BleepingComputer (bleeping_gnews) | aggregator | discovery | 174 | 158 | 16 | 0 | 0 | 0 | 28.0 | 27 |
+| BleepingComputer (bleeping_gnews) | aggregator | discovery | 175 | 159 | 16 | 0 | 0 | 0 | 28.0 | 28 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 145 | 136 | 9 | 0 | 0 | 0 | 27.8 | 18 |
 | The Hacker News (thn) | specialist_press | supplemental | 98 | 97 | 1 | 1 | 8 | 15 | 41.4 | 23 |
 | oss-sec (osssec) | community | supplemental | 88 | 86 | 2 | 0 | 0 | 3 | 42.9 | 5 |
@@ -14,9 +14,9 @@ Generated: 2026-12-27T15:33:20Z
 | Help Net Security (helpnet) | specialist_press | supplemental | 57 | 51 | 6 | 0 | 2 | 2 | 28.2 | 6 |
 | The Register (theregister) | independent_press | supplemental | 52 | 47 | 5 | 0 | 2 | 3 | 32.6 | 9 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 52 | 47 | 5 | 0 | 0 | 1 | 27.9 | 6 |
-| Security Affairs (securityaffairs) | independent_press | supplemental | 46 | 44 | 2 | 0 | 6 | 10 | 43.3 | 13 |
+| Security Affairs (securityaffairs) | independent_press | supplemental | 47 | 44 | 3 | 0 | 6 | 10 | 42.4 | 13 |
 | Wiz (wiz) | commercial_research | supplemental | 51 | 44 | 7 | 0 | 2 | 6 | 32.6 | 5 |
-| Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 37 | 32 | 5 | 0 | 0 | 0 | 28.0 | 2 |
+| Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 37 | 32 | 5 | 0 | 0 | 0 | 27.9 | 2 |
 | CISA (cisa) | authority | core | 31 | 31 | 0 | 0 | 7 | 9 | 64.8 | 4 |
 | Hacker News (hackernews) | aggregator | discovery | 55 | 29 | 26 | 0 | 0 | 0 | 13.6 | 3 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 27 | 27 | 0 | 0 | 0 | 0 | 28.0 | 2 |
