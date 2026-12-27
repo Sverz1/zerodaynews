@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-27T08:20:53.239601Z
-- Notizie: 1850 · selezionate: 1723 · scartate: 127
+- Snapshot: 2026-12-27T08:31:16.426909Z
+- Notizie: 1851 · selezionate: 1723 · scartate: 128
 - Notizie con PoC: 152 · link PoC archiviati: 5023
 - PoC locali: 1283
 
 ## Giorni
 
-- [2026-12-27](2026-12-27.md) — 1 notizie
+- [2026-12-27](2026-12-27.md) — 2 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
 - [2026-12-24](2026-12-24.md) — 76 notizie
@@ -71,8 +71,8 @@
 - **analisi** — 2 notizie
 - **breach** — 353 notizie
 - **cloud** — 186 notizie
-- **crypto** — 110 notizie
-- **difesa** — 340 notizie
+- **crypto** — 111 notizie
+- **difesa** — 341 notizie
 - **identita** — 140 notizie
 - **malware** — 629 notizie
 - **mobile** — 84 notizie
@@ -106,7 +106,7 @@
 - **fulldisclosure** — 27 notizie
 - **githubsecurity** — 4 notizie
 - **hackernews** — 54 notizie
-- **hackread** — 28 notizie
+- **hackread** — 29 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 57 notizie
 - **helpnet_mobile** — 6 notizie
@@ -440,6 +440,7 @@
 
 | Data | Stato | Categoria | Fonte | Titolo |
 | --- | --- | --- | --- | --- |
+| [2026-12-27](2026-12-27.md) | Scartata | difesa | hackread | Cryptography Consulting Releases Guide to Help Organizations Migrate to Post-Quantum Cryptography |
 | [2026-12-27](2026-12-27.md) | Selezionata | malware | securityaffairs | AI-Powered Cyberattacks Hit More Than 50 Chinese Payment Firms |
 | [2026-12-26](2026-12-26.md) | Selezionata | vulnerabilita | wired | You’ll Need to Update Your Phone More Often Now |
 | [2026-12-26](2026-12-26.md) | Selezionata | malware | thn | WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data |
