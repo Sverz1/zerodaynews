@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-27T17:10:50.554688Z
-- Notizie: 1860 · selezionate: 1731 · scartate: 129
+- Snapshot: 2026-12-27T17:20:56.206004Z
+- Notizie: 1861 · selezionate: 1732 · scartate: 129
 - Notizie con PoC: 152 · link PoC archiviati: 5023
 - PoC locali: 1283
 
 ## Giorni
 
-- [2026-12-27](2026-12-27.md) — 11 notizie
+- [2026-12-27](2026-12-27.md) — 12 notizie
 - [2026-12-26](2026-12-26.md) — 32 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
 - [2026-12-24](2026-12-24.md) — 76 notizie
@@ -69,7 +69,7 @@
 - **ai** — 439 notizie
 - **altro** — 64 notizie
 - **analisi** — 2 notizie
-- **breach** — 355 notizie
+- **breach** — 356 notizie
 - **cloud** — 186 notizie
 - **crypto** — 111 notizie
 - **difesa** — 341 notizie
@@ -90,7 +90,7 @@
 
 - **agendadigitale** — 25 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 176 notizie
+- **bleeping_gnews** — 177 notizie
 - **bleeping_mobile** — 15 notizie
 - **certagid** — 14 notizie
 - **checkpoint** — 17 notizie
@@ -441,6 +441,7 @@
 | Data | Stato | Categoria | Fonte | Titolo |
 | --- | --- | --- | --- | --- |
 | [2026-12-27](2026-12-27.md) | Selezionata | vulnerabilita | sansisc | Wireshark 5.0.1 Released, (Sun, Dec 27th) |
+| [2026-12-27](2026-12-27.md) | Selezionata | breach | bleeping_gnews | Vodafone data breach exposes banking details of some UK customers |
 | [2026-12-27](2026-12-27.md) | Selezionata | policy | wired | Trump’s Feds Have Been Overusing Specialized Subpoenas. Now Congress Gets Its Turn |
 | [2026-12-27](2026-12-27.md) | Scartata | vulnerabilita | securityaffairs | Security Affairs newsletter Round 610 by Pierluigi Paganini - INTERNATIONAL EDITION |
 | [2026-12-27](2026-12-27.md) | Scartata | malware | securityaffairs | SECURITY AFFAIRS MALWARE NEWSLETTER ROUND 128 |

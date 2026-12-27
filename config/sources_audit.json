@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T17:12:59Z",
+  "generatedAt": "2026-12-27T17:28:07Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 27.8,
@@ -59,15 +59,15 @@
       "weight": 72
     },
     "bleeping_gnews": {
-      "avg_score": 28.0,
+      "avg_score": 28.1,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
       "discarded": 16,
       "hot": 0,
-      "items": 176,
-      "kept": 160,
-      "kept_ratio": 0.909,
+      "items": 177,
+      "kept": 161,
+      "kept_ratio": 0.91,
       "kind": "aggregator",
       "name": "BleepingComputer",
       "poc_items": 0,
@@ -610,7 +610,7 @@
       "weight": 72
     },
     "microsoft_security": {
-      "avg_score": 36.9,
+      "avg_score": 36.8,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 2,
