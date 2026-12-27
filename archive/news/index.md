@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-27T11:01:24.660664Z
-- Notizie: 1853 · selezionate: 1725 · scartate: 128
+- Snapshot: 2026-12-27T11:10:56.226244Z
+- Notizie: 1854 · selezionate: 1726 · scartate: 128
 - Notizie con PoC: 152 · link PoC archiviati: 5023
 - PoC locali: 1283
 
 ## Giorni
 
-- [2026-12-27](2026-12-27.md) — 4 notizie
+- [2026-12-27](2026-12-27.md) — 5 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
 - [2026-12-24](2026-12-24.md) — 76 notizie
@@ -78,7 +78,7 @@
 - **mobile** — 84 notizie
 - **network** — 184 notizie
 - **ot** — 45 notizie
-- **policy** — 144 notizie
+- **policy** — 145 notizie
 - **redteam** — 578 notizie
 - **ricerca** — 242 notizie
 - **supply** — 52 notizie
@@ -145,7 +145,7 @@
 - **unit42** — 18 notizie
 - **watchtowr** — 1 notizie
 - **welivesecurity** — 52 notizie
-- **wired** — 27 notizie
+- **wired** — 28 notizie
 - **wiz** — 51 notizie
 
 ## CVE
@@ -441,6 +441,7 @@
 | Data | Stato | Categoria | Fonte | Titolo |
 | --- | --- | --- | --- | --- |
 | [2026-12-27](2026-12-27.md) | Selezionata | vulnerabilita | sansisc | Wireshark 5.0.1 Released, (Sun, Dec 27th) |
+| [2026-12-27](2026-12-27.md) | Selezionata | policy | wired | Trump’s Feds Have Been Overusing Specialized Subpoenas. Now Congress Gets Its Turn |
 | [2026-12-27](2026-12-27.md) | Selezionata | malware | securityaffairs | Orlando Health Confirms Artex AI Cyberattack Behind Hospital IT Outage |
 | [2026-12-27](2026-12-27.md) | Scartata | difesa | hackread | Cryptography Consulting Releases Guide to Help Organizations Migrate to Post-Quantum Cryptography |
 | [2026-12-27](2026-12-27.md) | Selezionata | malware | securityaffairs | AI-Powered Cyberattacks Hit More Than 50 Chinese Payment Firms |
