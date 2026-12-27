@@ -1,14 +1,14 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-27T13:40:54.843922Z
-- Notizie: 1855 · selezionate: 1727 · scartate: 128
+- Snapshot: 2026-12-27T13:50:52.948841Z
+- Notizie: 1855 · selezionate: 1728 · scartate: 127
 - Notizie con PoC: 152 · link PoC archiviati: 5023
 - PoC locali: 1283
 
 ## Giorni
 
-- [2026-12-27](2026-12-27.md) — 6 notizie
-- [2026-12-26](2026-12-26.md) — 33 notizie
+- [2026-12-27](2026-12-27.md) — 7 notizie
+- [2026-12-26](2026-12-26.md) — 32 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
 - [2026-12-24](2026-12-24.md) — 76 notizie
 - [2026-12-23](2026-12-23.md) — 107 notizie
@@ -78,7 +78,7 @@
 - **mobile** — 84 notizie
 - **network** — 184 notizie
 - **ot** — 45 notizie
-- **policy** — 145 notizie
+- **policy** — 144 notizie
 - **redteam** — 578 notizie
 - **ricerca** — 242 notizie
 - **supply** — 52 notizie
@@ -442,6 +442,7 @@
 | --- | --- | --- | --- | --- |
 | [2026-12-27](2026-12-27.md) | Selezionata | vulnerabilita | sansisc | Wireshark 5.0.1 Released, (Sun, Dec 27th) |
 | [2026-12-27](2026-12-27.md) | Selezionata | policy | wired | Trump’s Feds Have Been Overusing Specialized Subpoenas. Now Congress Gets Its Turn |
+| [2026-12-27](2026-12-27.md) | Selezionata | malware | osssec | Re: backdoor in upstream anacron since Dec 2025 |
 | [2026-12-27](2026-12-27.md) | Selezionata | malware | securityaffairs | Orlando Health Confirms Artex AI Cyberattack Behind Hospital IT Outage |
 | [2026-12-27](2026-12-27.md) | Selezionata | altro | hackernews | New Collision Attacks on SHA-512 (37- and 38-step practical collisions) |
 | [2026-12-27](2026-12-27.md) | Scartata | difesa | hackread | Cryptography Consulting Releases Guide to Help Organizations Migrate to Post-Quantum Cryptography |
@@ -450,7 +451,6 @@
 | [2026-12-26](2026-12-26.md) | Selezionata | malware | thn | WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data |
 | [2026-12-26](2026-12-26.md) | Selezionata | altro | hackernews | We are investigating a security incident affecting the Gem platform |
 | [2026-12-26](2026-12-26.md) | Scartata | altro | hackernews | Tell HN: Everyone is building something and no one is using anything |
-| [2026-12-26](2026-12-26.md) | Scartata | malware | osssec | Re: backdoor in upstream anacron since Dec 2025 |
 | [2026-12-26](2026-12-26.md) | Selezionata | vulnerabilita | hackernews | Proxmox VE flaw lets container console users run commands as root on the host |
 | [2026-12-26](2026-12-26.md) | Selezionata | malware | bleeping_gnews | Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack |
 | [2026-12-26](2026-12-26.md) | Selezionata | malware | bleeping_gnews | Orlando Health confirms AI-powered ARTEX cyberattack |
