@@ -1,8 +1,8 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-26T23:58:35.503633Z
-- Notizie: 1852 · selezionate: 1725 · scartate: 127
-- Notizie con PoC: 153 · link PoC archiviati: 4968
+- Snapshot: 2026-12-27T00:11:06.515255Z
+- Notizie: 1848 · selezionate: 1721 · scartate: 127
+- Notizie con PoC: 152 · link PoC archiviati: 4961
 - PoC locali: 1279
 
 ## Giorni
@@ -62,29 +62,28 @@
 - [2026-10-27](2026-10-27.md) — 15 notizie
 - [2026-10-26](2026-10-26.md) — 11 notizie
 - [2026-10-25](2026-10-25.md) — 2 notizie
-- [2026-10-23](2026-10-23.md) — 4 notizie
 
 ## Categorie
 
 - **ai** — 437 notizie
 - **altro** — 63 notizie
 - **analisi** — 2 notizie
-- **breach** — 356 notizie
+- **breach** — 353 notizie
 - **cloud** — 185 notizie
 - **crypto** — 110 notizie
-- **difesa** — 341 notizie
+- **difesa** — 340 notizie
 - **identita** — 140 notizie
-- **malware** — 630 notizie
+- **malware** — 628 notizie
 - **mobile** — 84 notizie
-- **network** — 185 notizie
+- **network** — 184 notizie
 - **ot** — 45 notizie
 - **policy** — 144 notizie
-- **redteam** — 578 notizie
-- **ricerca** — 242 notizie
+- **redteam** — 577 notizie
+- **ricerca** — 241 notizie
 - **supply** — 52 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 807 notizie
-- **webapp** — 267 notizie
+- **vulnerabilita** — 806 notizie
+- **webapp** — 266 notizie
 
 ## Fonti
 
@@ -110,14 +109,14 @@
 - **hackthebox** — 10 notizie
 - **helpnet** — 57 notizie
 - **helpnet_mobile** — 6 notizie
-- **infosecuritymag** — 238 notizie
+- **infosecuritymag** — 235 notizie
 - **intruder** — 5 notizie
 - **jfrog** — 10 notizie
 - **kev** — 81 notizie
 - **krebsonsecurity** — 11 notizie
 - **malwarebytes** — 30 notizie
 - **metasploit** — 7 notizie
-- **metasploit_blog** — 5 notizie
+- **metasploit_blog** — 4 notizie
 - **microsoft_security** — 17 notizie
 - **offsec** — 16 notizie
 - **osssec** — 88 notizie
@@ -178,13 +177,10 @@
 - **CVE-2025-54249** — 1 notizie
 - **CVE-2025-54309** — 1 notizie
 - **CVE-2026-0342** — 1 notizie
-- **CVE-2026-0768** — 1 notizie
-- **CVE-2026-0769** — 1 notizie
 - **CVE-2026-101194** — 1 notizie
 - **CVE-2026-101197** — 1 notizie
 - **CVE-2026-101198** — 1 notizie
 - **CVE-2026-101199** — 1 notizie
-- **CVE-2026-10134** — 1 notizie
 - **CVE-2026-102764** — 1 notizie
 - **CVE-2026-103406** — 1 notizie
 - **CVE-2026-103861** — 1 notizie
@@ -436,7 +432,6 @@
 - **CVE-2026-93644** — 1 notizie
 - **CVE-2026-93645** — 1 notizie
 - **CVE-2026-93646** — 1 notizie
-- **CVE-2026-93680** — 1 notizie
 - **CVE-2026-95690** — 1 notizie
 - **CVE-2026-98432** — 2 notizie
 
@@ -1101,8 +1096,8 @@
 | [2026-12-18](2026-12-18.md) | Selezionata | malware | thn | Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs |
 | [2026-12-18](2026-12-18.md) | Selezionata | policy | securityaffairs | Google Faces Record $1 Billion Penalty Over Gemini and Children’s Privacy |
 | [2026-12-18](2026-12-18.md) | Selezionata | cloud | helpnet | GitLab 19.7 adds safeguards for agent-driven software development |
-| [2026-12-18](2026-12-18.md) | Selezionata | vulnerabilita | bleeping_gnews | FreshBooks takes accounting platform offline after security threat |
 | [2026-12-18](2026-12-18.md) | Selezionata | mobile | bleeping_mobile | FreshBooks takes accounting platform offline after security threat |
+| [2026-12-18](2026-12-18.md) | Selezionata | vulnerabilita | bleeping_gnews | FreshBooks takes accounting platform offline after security threat |
 | [2026-12-18](2026-12-18.md) | Selezionata | altro | theregister | Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop |
 | [2026-12-18](2026-12-18.md) | Selezionata | malware | helpnet | Fiorano AI Shield detects malicious requests before they reach critical business systems |
 | [2026-12-18](2026-12-18.md) | Selezionata | breach | securityweek_gnews | Fake Job Interview Led to 1Password Data Breach |
@@ -2292,7 +2287,3 @@
 | [2026-10-26](2026-10-26.md) | Selezionata | vulnerabilita | infosecuritymag | Blue Initiative Offers Maritime Sector Dedicated Vulnerability Database |
 | [2026-10-25](2026-10-25.md) | Selezionata | cloud | wiz | Gheist: Attempted Scaled Abuse of Stolen GitHub Tokens Stumbles |
 | [2026-10-25](2026-10-25.md) | Selezionata | vulnerabilita | wiz | Broccoli2shell: Everything You Need To Know About The Critical Brotli Decoder Vulnerability |
-| [2026-10-23](2026-10-23.md) | Selezionata | malware | infosecuritymag | Widespread Token-Spraying Attacks Target Microsoft 365 Accounts For Email Compromise |
-| [2026-10-23](2026-10-23.md) | Selezionata | malware | metasploit_blog | Metasploit Wrap Up: Langflow, MongoDB, and More |
-| [2026-10-23](2026-10-23.md) | Selezionata | breach | infosecuritymag | Gaming Giant Capcom Confirms Data Breach Exposed Users’ Personal Information |
-| [2026-10-23](2026-10-23.md) | Selezionata | breach | infosecuritymag | Attacks on Tech Firms Behind Most Third-Party Data Breach Victims |

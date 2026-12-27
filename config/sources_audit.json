@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T00:04:53Z",
+  "generatedAt": "2026-12-27T00:13:50Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 27.9,
@@ -464,9 +464,9 @@
       "cve_items": 2,
       "discarded": 2,
       "hot": 1,
-      "items": 238,
-      "kept": 236,
-      "kept_ratio": 0.992,
+      "items": 235,
+      "kept": 233,
+      "kept_ratio": 0.991,
       "kind": "independent_press",
       "name": "Infosecurity Magazine",
       "poc_items": 2,
@@ -591,18 +591,18 @@
       "weight": 72
     },
     "metasploit_blog": {
-      "avg_score": 48.9,
+      "avg_score": 41.3,
       "breaking": 0,
       "commercial_interest": true,
-      "cve_items": 2,
+      "cve_items": 1,
       "discarded": 0,
       "hot": 0,
-      "items": 5,
-      "kept": 5,
+      "items": 4,
+      "kept": 4,
       "kept_ratio": 1.0,
       "kind": "commercial_research",
       "name": "Metasploit Blog",
-      "poc_items": 2,
+      "poc_items": 1,
       "primary_stories": 0,
       "role": "research",
       "status": "supplemental",
