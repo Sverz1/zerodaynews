@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-27T22:01:21.689346Z
-- Notizie: 1866 · selezionate: 1736 · scartate: 130
+- Snapshot: 2026-12-27T22:10:52.660407Z
+- Notizie: 1867 · selezionate: 1737 · scartate: 130
 - Notizie con PoC: 152 · link PoC archiviati: 5023
 - PoC locali: 1283
 
 ## Giorni
 
-- [2026-12-27](2026-12-27.md) — 16 notizie
+- [2026-12-27](2026-12-27.md) — 17 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
 - [2026-12-24](2026-12-24.md) — 76 notizie
@@ -69,7 +69,7 @@
 - **ai** — 440 notizie
 - **altro** — 65 notizie
 - **analisi** — 2 notizie
-- **breach** — 357 notizie
+- **breach** — 358 notizie
 - **cloud** — 186 notizie
 - **crypto** — 111 notizie
 - **difesa** — 341 notizie
@@ -105,7 +105,7 @@
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 27 notizie
 - **githubsecurity** — 4 notizie
-- **hackernews** — 56 notizie
+- **hackernews** — 57 notizie
 - **hackread** — 29 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 57 notizie
@@ -441,6 +441,7 @@
 | Data | Stato | Categoria | Fonte | Titolo |
 | --- | --- | --- | --- | --- |
 | [2026-12-27](2026-12-27.md) | Selezionata | vulnerabilita | sansisc | Wireshark 5.0.1 Released, (Sun, Dec 27th) |
+| [2026-12-27](2026-12-27.md) | Selezionata | breach | hackernews | Windows 3.1 source code leaked |
 | [2026-12-27](2026-12-27.md) | Selezionata | breach | bleeping_mobile | Vodafone data breach exposes banking details of some UK customers |
 | [2026-12-27](2026-12-27.md) | Selezionata | breach | bleeping_gnews | Vodafone data breach exposes banking details of some UK customers |
 | [2026-12-27](2026-12-27.md) | Selezionata | policy | wired | Trump’s Feds Have Been Overusing Specialized Subpoenas. Now Congress Gets Its Turn |
