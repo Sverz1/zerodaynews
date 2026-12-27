@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-27T03:53:36Z
+Generated: 2026-12-27T04:04:07Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -47,7 +47,7 @@ Generated: 2026-12-27T03:53:36Z
 | PortSwigger Research (portswiggerresearch) | research | supplemental | 11 | 11 | 0 | 0 | 0 | 0 | 32.7 | 0 |
 | Qualys (qualys) | commercial_research | supplemental | 12 | 11 | 1 | 0 | 0 | 2 | 33.6 | 1 |
 | JFrog (jfrog) | commercial_research | supplemental | 10 | 10 | 0 | 0 | 0 | 0 | 29.4 | 0 |
-| SANS ISC (sansisc) | research | supplemental | 10 | 10 | 0 | 0 | 0 | 0 | 24.2 | 0 |
+| SANS ISC (sansisc) | research | supplemental | 10 | 10 | 0 | 0 | 0 | 0 | 24.1 | 0 |
 | Hack The Box (hackthebox) | commercial_research | supplemental | 10 | 9 | 1 | 0 | 1 | 1 | 31.2 | 1 |
 | Trail of Bits (trailofbits) | research | supplemental | 9 | 9 | 0 | 0 | 0 | 2 | 40.1 | 2 |
 | Help Net Security Mobile (helpnet_mobile) | specialist_press | supplemental | 6 | 6 | 0 | 0 | 0 | 0 | 30.6 | 0 |
