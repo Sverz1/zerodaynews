@@ -1,14 +1,14 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-27T17:20:56.206004Z
-- Notizie: 1861 · selezionate: 1732 · scartate: 129
+- Snapshot: 2026-12-27T17:31:12.629027Z
+- Notizie: 1862 · selezionate: 1733 · scartate: 129
 - Notizie con PoC: 152 · link PoC archiviati: 5023
 - PoC locali: 1283
 
 ## Giorni
 
 - [2026-12-27](2026-12-27.md) — 12 notizie
-- [2026-12-26](2026-12-26.md) — 32 notizie
+- [2026-12-26](2026-12-26.md) — 33 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
 - [2026-12-24](2026-12-24.md) — 76 notizie
 - [2026-12-23](2026-12-23.md) — 107 notizie
@@ -79,11 +79,11 @@
 - **network** — 184 notizie
 - **ot** — 45 notizie
 - **policy** — 144 notizie
-- **redteam** — 578 notizie
+- **redteam** — 579 notizie
 - **ricerca** — 243 notizie
 - **supply** — 52 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 810 notizie
+- **vulnerabilita** — 811 notizie
 - **webapp** — 266 notizie
 
 ## Fonti
@@ -91,7 +91,7 @@
 - **agendadigitale** — 25 notizie
 - **amnesty** — 3 notizie
 - **bleeping_gnews** — 177 notizie
-- **bleeping_mobile** — 15 notizie
+- **bleeping_mobile** — 16 notizie
 - **certagid** — 14 notizie
 - **checkpoint** — 17 notizie
 - **cisa** — 31 notizie
@@ -474,6 +474,7 @@
 | [2026-12-26](2026-12-26.md) | Selezionata | vulnerabilita | osssec | Email-MIME-ContentType versions before 1.029 for Perl (2 CVEs) |
 | [2026-12-26](2026-12-26.md) | Selezionata | vulnerabilita | osssec | Email-MIME versions before 1.955 for Perl (11 CVEs) |
 | [2026-12-26](2026-12-26.md) | Scartata | altro | hackernews | Dolphin Progress Release 2612 |
+| [2026-12-26](2026-12-26.md) | Selezionata | vulnerabilita | bleeping_mobile | Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals |
 | [2026-12-26](2026-12-26.md) | Selezionata | vulnerabilita | bleeping_gnews | Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals |
 | [2026-12-26](2026-12-26.md) | Selezionata | breach | osssec | CVE-2026-160301: Catalyst::Plugin::CSRFToken versions from 1.001 before 1.100 for Perl expose a stable CSRF token to a BREACH compression oracle |
 | [2026-12-26](2026-12-26.md) | Selezionata | malware | securityaffairs | CVE-2026-159651: Google Uncovers Hidden Root Backdoor in Linux Anacron |
@@ -554,8 +555,8 @@
 | [2026-12-24](2026-12-24.md) | Scartata | malware | malwarebytes | Malwarebytes earns top certification in all 6 MRG Effitas tests of 2026 |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | Lemonldap-NG-Portal for Perl (14 CVEs) |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | Lemonldap-NG-Common for Perl (2 CVEs) |
-| [2026-12-24](2026-12-24.md) | Selezionata | breach | bleeping_mobile | KFC Japan warns of data breach affecting up to 17.45 million customers |
 | [2026-12-24](2026-12-24.md) | Selezionata | breach | bleeping_gnews | KFC Japan warns of data breach affecting up to 17.45 million customers |
+| [2026-12-24](2026-12-24.md) | Selezionata | breach | bleeping_mobile | KFC Japan warns of data breach affecting up to 17.45 million customers |
 | [2026-12-24](2026-12-24.md) | Selezionata | breach | securityaffairs | KFC Japan Data Breach May Expose Personal Information of 17.45 Million Users |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | JSON-Schema-Validate versions before 0.9.3 for Perl (5 CVEs) |
 | [2026-12-24](2026-12-24.md) | Selezionata | difesa | malwarebytes | How to set up your new phone safely this Christmas |
