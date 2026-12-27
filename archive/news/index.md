@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-27T14:21:14.551664Z
-- Notizie: 1855 · selezionate: 1728 · scartate: 127
+- Snapshot: 2026-12-27T14:31:09.450497Z
+- Notizie: 1856 · selezionate: 1729 · scartate: 127
 - Notizie con PoC: 152 · link PoC archiviati: 5023
 - PoC locali: 1283
 
 ## Giorni
 
-- [2026-12-27](2026-12-27.md) — 7 notizie
+- [2026-12-27](2026-12-27.md) — 8 notizie
 - [2026-12-26](2026-12-26.md) — 32 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
 - [2026-12-24](2026-12-24.md) — 76 notizie
@@ -83,7 +83,7 @@
 - **ricerca** — 242 notizie
 - **supply** — 52 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 808 notizie
+- **vulnerabilita** — 809 notizie
 - **webapp** — 266 notizie
 
 ## Fonti
@@ -139,7 +139,7 @@
 - **tenable** — 14 notizie
 - **thecyberexpress** — 18 notizie
 - **thedfirreport** — 1 notizie
-- **theregister** — 51 notizie
+- **theregister** — 52 notizie
 - **thn** — 98 notizie
 - **trailofbits** — 9 notizie
 - **unit42** — 18 notizie
@@ -445,6 +445,7 @@
 | [2026-12-27](2026-12-27.md) | Selezionata | malware | osssec | Re: backdoor in upstream anacron since Dec 2025 |
 | [2026-12-27](2026-12-27.md) | Selezionata | malware | securityaffairs | Orlando Health Confirms Artex AI Cyberattack Behind Hospital IT Outage |
 | [2026-12-27](2026-12-27.md) | Selezionata | altro | hackernews | New Collision Attacks on SHA-512 (37- and 38-step practical collisions) |
+| [2026-12-27](2026-12-27.md) | Selezionata | vulnerabilita | theregister | Former Microsoft tester recalls the bugs that kept Windows printing on hold |
 | [2026-12-27](2026-12-27.md) | Scartata | difesa | hackread | Cryptography Consulting Releases Guide to Help Organizations Migrate to Post-Quantum Cryptography |
 | [2026-12-27](2026-12-27.md) | Selezionata | malware | securityaffairs | AI-Powered Cyberattacks Hit More Than 50 Chinese Payment Firms |
 | [2026-12-26](2026-12-26.md) | Selezionata | vulnerabilita | wired | You’ll Need to Update Your Phone More Often Now |
