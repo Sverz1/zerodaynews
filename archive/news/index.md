@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-27T18:41:02.811673Z
-- Notizie: 1864 · selezionate: 1735 · scartate: 129
+- Snapshot: 2026-12-27T18:50:49.808059Z
+- Notizie: 1865 · selezionate: 1736 · scartate: 129
 - Notizie con PoC: 152 · link PoC archiviati: 5023
 - PoC locali: 1283
 
 ## Giorni
 
-- [2026-12-27](2026-12-27.md) — 14 notizie
+- [2026-12-27](2026-12-27.md) — 15 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
 - [2026-12-24](2026-12-24.md) — 76 notizie
@@ -67,7 +67,7 @@
 ## Categorie
 
 - **ai** — 439 notizie
-- **altro** — 64 notizie
+- **altro** — 65 notizie
 - **analisi** — 2 notizie
 - **breach** — 357 notizie
 - **cloud** — 186 notizie
@@ -105,7 +105,7 @@
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 27 notizie
 - **githubsecurity** — 4 notizie
-- **hackernews** — 55 notizie
+- **hackernews** — 56 notizie
 - **hackread** — 29 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 57 notizie
@@ -451,6 +451,7 @@
 | [2026-12-27](2026-12-27.md) | Selezionata | malware | osssec | Re: backdoor in upstream anacron since Dec 2025 |
 | [2026-12-27](2026-12-27.md) | Selezionata | malware | securityaffairs | Orlando Health Confirms Artex AI Cyberattack Behind Hospital IT Outage |
 | [2026-12-27](2026-12-27.md) | Selezionata | altro | hackernews | New Collision Attacks on SHA-512 (37- and 38-step practical collisions) |
+| [2026-12-27](2026-12-27.md) | Selezionata | altro | hackernews | New Collision Attacks on SHA-512 |
 | [2026-12-27](2026-12-27.md) | Selezionata | vulnerabilita | theregister | Former Microsoft tester recalls the bugs that kept Windows printing on hold |
 | [2026-12-27](2026-12-27.md) | Scartata | difesa | hackread | Cryptography Consulting Releases Guide to Help Organizations Migrate to Post-Quantum Cryptography |
 | [2026-12-27](2026-12-27.md) | Selezionata | malware | securityaffairs | AI-Powered Cyberattacks Hit More Than 50 Chinese Payment Firms |

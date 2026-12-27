@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-27T18:43:50Z
+Generated: 2026-12-27T18:53:20Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -8,7 +8,7 @@ Generated: 2026-12-27T18:43:50Z
 | BleepingComputer (bleeping_gnews) | aggregator | discovery | 177 | 161 | 16 | 0 | 0 | 0 | 28.1 | 29 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 145 | 136 | 9 | 0 | 0 | 0 | 27.8 | 18 |
 | The Hacker News (thn) | specialist_press | supplemental | 98 | 97 | 1 | 1 | 8 | 15 | 41.3 | 23 |
-| oss-sec (osssec) | community | supplemental | 88 | 86 | 2 | 0 | 0 | 3 | 42.8 | 5 |
+| oss-sec (osssec) | community | supplemental | 88 | 86 | 2 | 0 | 0 | 3 | 42.7 | 5 |
 | CISA KEV (kev) | authority | core | 81 | 81 | 0 | 0 | 11 | 54 | 72.6 | 8 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 68 | 64 | 4 | 0 | 1 | 1 | 31.3 | 4 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 57 | 51 | 6 | 0 | 2 | 2 | 28.2 | 6 |
@@ -18,7 +18,7 @@ Generated: 2026-12-27T18:43:50Z
 | Wiz (wiz) | commercial_research | supplemental | 51 | 44 | 7 | 0 | 2 | 6 | 32.6 | 5 |
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 37 | 32 | 5 | 0 | 0 | 0 | 27.9 | 2 |
 | CISA (cisa) | authority | core | 31 | 31 | 0 | 0 | 7 | 9 | 64.8 | 4 |
-| Hacker News (hackernews) | aggregator | discovery | 55 | 29 | 26 | 0 | 0 | 0 | 13.5 | 3 |
+| Hacker News (hackernews) | aggregator | discovery | 56 | 30 | 26 | 0 | 0 | 0 | 13.8 | 4 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 27 | 27 | 0 | 0 | 0 | 0 | 28.0 | 2 |
 | Sysdig (sysdig) | commercial_research | supplemental | 29 | 27 | 2 | 0 | 0 | 4 | 33.1 | 4 |
 | Wired Security (wired) | independent_press | supplemental | 28 | 27 | 1 | 0 | 0 | 0 | 27.6 | 0 |
