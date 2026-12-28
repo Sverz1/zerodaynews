@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-28T19:40:54.627438Z
-- Notizie: 1968 · selezionate: 1824 · scartate: 144
-- Notizie con PoC: 156 · link PoC archiviati: 5076
-- PoC locali: 1333
+- Snapshot: 2026-12-28T20:06:08.896999Z
+- Notizie: 1971 · selezionate: 1827 · scartate: 144
+- Notizie con PoC: 156 · link PoC archiviati: 5091
+- PoC locali: 1342
 
 ## Giorni
 
-- [2026-12-28](2026-12-28.md) — 100 notizie
+- [2026-12-28](2026-12-28.md) — 103 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
@@ -71,21 +71,21 @@
 - **altro** — 73 notizie
 - **analisi** — 2 notizie
 - **breach** — 373 notizie
-- **cloud** — 202 notizie
+- **cloud** — 205 notizie
 - **crypto** — 122 notizie
 - **difesa** — 354 notizie
-- **identita** — 147 notizie
+- **identita** — 148 notizie
 - **malware** — 661 notizie
 - **mobile** — 87 notizie
 - **network** — 196 notizie
 - **ot** — 46 notizie
 - **policy** — 153 notizie
-- **redteam** — 618 notizie
+- **redteam** — 621 notizie
 - **ricerca** — 251 notizie
 - **supply** — 54 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 852 notizie
-- **webapp** — 292 notizie
+- **vulnerabilita** — 855 notizie
+- **webapp** — 294 notizie
 
 ## Fonti
 
@@ -121,7 +121,7 @@
 - **metasploit_blog** — 4 notizie
 - **microsoft_security** — 17 notizie
 - **offsec** — 16 notizie
-- **osssec** — 107 notizie
+- **osssec** — 110 notizie
 - **portswiggerresearch** — 11 notizie
 - **projectdiscovery** — 1 notizie
 - **projectzero** — 5 notizie
@@ -193,6 +193,7 @@
 - **CVE-2026-107235** — 1 notizie
 - **CVE-2026-107749** — 1 notizie
 - **CVE-2026-107760** — 1 notizie
+- **CVE-2026-107919** — 1 notizie
 - **CVE-2026-109618** — 4 notizie
 - **CVE-2026-109619** — 3 notizie
 - **CVE-2026-111182** — 1 notizie
@@ -312,6 +313,7 @@
 - **CVE-2026-141361** — 1 notizie
 - **CVE-2026-142119** — 1 notizie
 - **CVE-2026-142383** — 3 notizie
+- **CVE-2026-142467** — 1 notizie
 - **CVE-2026-142748** — 20 notizie
 - **CVE-2026-143945** — 2 notizie
 - **CVE-2026-144285** — 1 notizie
@@ -411,6 +413,7 @@
 - **CVE-2026-160589** — 1 notizie
 - **CVE-2026-160590** — 1 notizie
 - **CVE-2026-160591** — 1 notizie
+- **CVE-2026-161219** — 1 notizie
 - **CVE-2026-20961** — 1 notizie
 - **CVE-2026-23871** — 1 notizie
 - **CVE-2026-33859** — 1 notizie
@@ -464,6 +467,7 @@
 | [2026-12-28](2026-12-28.md) | Scartata | vulnerabilita | osssec | librelp: librelp: a TLS certificate for another name can pass as a permitted peer in name authentication mode (GHSA-8g48-c54p-7hm7) |
 | [2026-12-28](2026-12-28.md) | Scartata | difesa | hackread | eCurrency (ECR) Wallets: How to Verify Official Apps and Protect Your Keys |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | osssec | [vim-security] security advisories for Vim |
+| [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | osssec | Xen Security Advisory 553 v1 (CVE-2026-161219) - x86: PV emulation may invoke NULL put-FPU hook |
 | [2026-12-28](2026-12-28.md) | Selezionata | breach | hackread | Vodafone Data Breach Affects Up to 25,000 UK Customers |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | thn | Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks |
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | record | University of Arizona delays classes after cyberattack |
@@ -546,7 +550,9 @@
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | kev | CISA KEV: Six Apart Movable Type - CVE-2026-139968 |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | kev | CISA KEV: Rocket Software Rocket Terminal Emulator - CVE-2026-155261 |
 | [2026-12-28](2026-12-28.md) | Selezionata | breach | securityweek_gnews | Blackboard Breach Triggers Global Learning Platform Outage |
+| [2026-12-28](2026-12-28.md) | Selezionata | cloud | osssec | Apache Answer: 16 CVEs |
 | [2026-12-28](2026-12-28.md) | Selezionata | cloud | osssec | Apache Airflow providers: 11 CVEs fixed in recent provider releases |
+| [2026-12-28](2026-12-28.md) | Selezionata | cloud | osssec | Apache ActiveMQ: 17 CVEs |
 | [2026-12-28](2026-12-28.md) | Selezionata | policy | bleeping_gnews | Anthropic removes Claude app system scanner after privacy backlash |
 | [2026-12-28](2026-12-28.md) | Selezionata | difesa | bleeping_gnews | Anthropic removes Claude app system scanner after backlash |
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | hackernews | Anthropic engineer confirms putting a trojan in Claude Desktop |

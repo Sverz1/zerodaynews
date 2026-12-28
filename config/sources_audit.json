@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T19:43:12Z",
+  "generatedAt": "2026-12-28T20:10:44Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 27.6,
@@ -78,7 +78,7 @@
       "weight": 48
     },
     "bleeping_mobile": {
-      "avg_score": 30.9,
+      "avg_score": 30.8,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -306,7 +306,7 @@
       "weight": 68
     },
     "fulldisclosure": {
-      "avg_score": 29.3,
+      "avg_score": 29.2,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -667,15 +667,15 @@
       "weight": 84
     },
     "osssec": {
-      "avg_score": 44.4,
+      "avg_score": 44.5,
       "breaking": 0,
       "commercial_interest": false,
-      "cve_items": 81,
+      "cve_items": 84,
       "discarded": 3,
       "hot": 0,
-      "items": 107,
-      "kept": 104,
-      "kept_ratio": 0.972,
+      "items": 110,
+      "kept": 107,
+      "kept_ratio": 0.973,
       "kind": "community",
       "name": "oss-sec",
       "poc_items": 4,
@@ -819,7 +819,7 @@
       "weight": 84
     },
     "sansisc": {
-      "avg_score": 25.2,
+      "avg_score": 25.1,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
