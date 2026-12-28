@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-28T01:40:58.923023Z
-- Notizie: 1877 · selezionate: 1746 · scartate: 131
-- Notizie con PoC: 152 · link PoC archiviati: 5023
-- PoC locali: 1283
+- Snapshot: 2026-12-28T01:50:52.597297Z
+- Notizie: 1878 · selezionate: 1747 · scartate: 131
+- Notizie con PoC: 152 · link PoC archiviati: 5025
+- PoC locali: 1285
 
 ## Giorni
 
-- [2026-12-28](2026-12-28.md) — 9 notizie
+- [2026-12-28](2026-12-28.md) — 10 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
@@ -71,7 +71,7 @@
 - **altro** — 65 notizie
 - **analisi** — 2 notizie
 - **breach** — 358 notizie
-- **cloud** — 190 notizie
+- **cloud** — 191 notizie
 - **crypto** — 113 notizie
 - **difesa** — 342 notizie
 - **identita** — 141 notizie
@@ -80,12 +80,12 @@
 - **network** — 186 notizie
 - **ot** — 45 notizie
 - **policy** — 144 notizie
-- **redteam** — 587 notizie
+- **redteam** — 588 notizie
 - **ricerca** — 245 notizie
 - **supply** — 52 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 817 notizie
-- **webapp** — 267 notizie
+- **vulnerabilita** — 818 notizie
+- **webapp** — 268 notizie
 
 ## Fonti
 
@@ -121,7 +121,7 @@
 - **metasploit_blog** — 4 notizie
 - **microsoft_security** — 17 notizie
 - **offsec** — 16 notizie
-- **osssec** — 88 notizie
+- **osssec** — 89 notizie
 - **portswiggerresearch** — 11 notizie
 - **projectdiscovery** — 1 notizie
 - **projectzero** — 5 notizie
@@ -385,6 +385,7 @@
 - **CVE-2026-159123** — 1 notizie
 - **CVE-2026-159125** — 1 notizie
 - **CVE-2026-159126** — 1 notizie
+- **CVE-2026-159183** — 1 notizie
 - **CVE-2026-159651** — 2 notizie
 - **CVE-2026-160301** — 1 notizie
 - **CVE-2026-160349** — 1 notizie
@@ -450,6 +451,7 @@
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | fulldisclosure | Linux Kernel All Supported Versions -- Intel Wireless (iwlwifi) Firmware-Debug Internal-Buffer Region Size Computation Integer Overflow Causes Heap Buffer Overflow |
 | [2026-12-28](2026-12-28.md) | Selezionata | cloud | fulldisclosure | Linux Kernel All Supported Versions -- Denial of Service (DoS) via Unbounded Status-Polling Loops |
 | [2026-12-28](2026-12-28.md) | Selezionata | cloud | fulldisclosure | Linux Kernel All Supported Versions -- Bluetooth Security Manager Protocol Responder Silently Falls Back from Secure Connections to Legacy Just Works Pairing |
+| [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | osssec | CVE-2026-159183: SQL::Abstract versions from 1.69 before 2.000004 for Perl allow SQL injection via a hashref column value in insert and update |
 | [2026-12-27](2026-12-27.md) | Selezionata | vulnerabilita | sansisc | Wireshark 5.0.1 Released, (Sun, Dec 27th) |
 | [2026-12-27](2026-12-27.md) | Selezionata | breach | hackernews | Windows 3.1 source code leaked |
 | [2026-12-27](2026-12-27.md) | Selezionata | breach | bleeping_mobile | Vodafone data breach exposes banking details of some UK customers |
@@ -1100,8 +1102,8 @@
 | [2026-12-18](2026-12-18.md) | Selezionata | vulnerabilita | offsec | OffSec Offers Free Monthly Labs as Exploit Timelines Shrink Heading Into 2027 |
 | [2026-12-18](2026-12-18.md) | Selezionata | malware | infosecuritymag | North Korean Hackers Set Up Fake Company to Target Crypto Firms: FBI |
 | [2026-12-18](2026-12-18.md) | Selezionata | malware | thn | New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks |
-| [2026-12-18](2026-12-18.md) | Selezionata | vulnerabilita | bleeping_gnews | New Barracuda ESG vulnerability exploited in zero-day attacks |
 | [2026-12-18](2026-12-18.md) | Selezionata | vulnerabilita | bleeping_mobile | New Barracuda ESG vulnerability exploited in zero-day attacks |
+| [2026-12-18](2026-12-18.md) | Selezionata | vulnerabilita | bleeping_gnews | New Barracuda ESG vulnerability exploited in zero-day attacks |
 | [2026-12-18](2026-12-18.md) | Selezionata | policy | helpnet | NIST wants forensic labs’ deepfake findings to stand up in court |
 | [2026-12-18](2026-12-18.md) | Selezionata | difesa | cybersecurity360 | NIS2, il timoniere e il generale: che cosa significa governare la sicurezza |
 | [2026-12-18](2026-12-18.md) | Selezionata | difesa | agendadigitale | Multa TikTok, perché un avviso sullo schermo può servire a poco |
