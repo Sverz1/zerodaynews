@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-28T03:31:09.462377Z
-- Notizie: 1879 · selezionate: 1748 · scartate: 131
+- Snapshot: 2026-12-28T03:40:51.651007Z
+- Notizie: 1880 · selezionate: 1749 · scartate: 131
 - Notizie con PoC: 153 · link PoC archiviati: 5026
 - PoC locali: 1286
 
 ## Giorni
 
-- [2026-12-28](2026-12-28.md) — 11 notizie
+- [2026-12-28](2026-12-28.md) — 12 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
@@ -67,7 +67,7 @@
 
 ## Categorie
 
-- **ai** — 440 notizie
+- **ai** — 441 notizie
 - **altro** — 65 notizie
 - **analisi** — 2 notizie
 - **breach** — 358 notizie
@@ -75,7 +75,7 @@
 - **crypto** — 113 notizie
 - **difesa** — 342 notizie
 - **identita** — 141 notizie
-- **malware** — 635 notizie
+- **malware** — 636 notizie
 - **mobile** — 85 notizie
 - **network** — 186 notizie
 - **ot** — 45 notizie
@@ -106,7 +106,7 @@
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 35 notizie
 - **githubsecurity** — 4 notizie
-- **hackernews** — 57 notizie
+- **hackernews** — 58 notizie
 - **hackread** — 29 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 57 notizie
@@ -454,6 +454,7 @@
 | [2026-12-28](2026-12-28.md) | Selezionata | cloud | fulldisclosure | Linux Kernel All Supported Versions -- Denial of Service (DoS) via Unbounded Status-Polling Loops |
 | [2026-12-28](2026-12-28.md) | Selezionata | cloud | fulldisclosure | Linux Kernel All Supported Versions -- Bluetooth Security Manager Protocol Responder Silently Falls Back from Secure Connections to Legacy Just Works Pairing |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | osssec | CVE-2026-159183: SQL::Abstract versions from 1.69 before 2.000004 for Perl allow SQL injection via a hashref column value in insert and update |
+| [2026-12-28](2026-12-28.md) | Selezionata | malware | hackernews | Anthropic engineer confirms putting a trojan in Claude Desktop |
 | [2026-12-27](2026-12-27.md) | Selezionata | vulnerabilita | sansisc | Wireshark 5.0.1 Released, (Sun, Dec 27th) |
 | [2026-12-27](2026-12-27.md) | Selezionata | breach | hackernews | Windows 3.1 source code leaked |
 | [2026-12-27](2026-12-27.md) | Selezionata | breach | bleeping_mobile | Vodafone data breach exposes banking details of some UK customers |
