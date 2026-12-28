@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-28T15:41:24.900867Z
-- Notizie: 1941 · selezionate: 1799 · scartate: 142
+- Snapshot: 2026-12-28T15:50:54.282265Z
+- Notizie: 1943 · selezionate: 1801 · scartate: 142
 - Notizie con PoC: 154 · link PoC archiviati: 5073
 - PoC locali: 1333
 
 ## Giorni
 
-- [2026-12-28](2026-12-28.md) — 73 notizie
+- [2026-12-28](2026-12-28.md) — 75 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
@@ -77,15 +77,15 @@
 - **identita** — 146 notizie
 - **malware** — 652 notizie
 - **mobile** — 87 notizie
-- **network** — 193 notizie
+- **network** — 195 notizie
 - **ot** — 46 notizie
 - **policy** — 149 notizie
-- **redteam** — 612 notizie
+- **redteam** — 614 notizie
 - **ricerca** — 247 notizie
 - **supply** — 52 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 846 notizie
-- **webapp** — 287 notizie
+- **vulnerabilita** — 848 notizie
+- **webapp** — 289 notizie
 
 ## Fonti
 
@@ -121,7 +121,7 @@
 - **metasploit_blog** — 4 notizie
 - **microsoft_security** — 17 notizie
 - **offsec** — 16 notizie
-- **osssec** — 104 notizie
+- **osssec** — 106 notizie
 - **portswiggerresearch** — 11 notizie
 - **projectdiscovery** — 1 notizie
 - **projectzero** — 5 notizie
@@ -332,6 +332,7 @@
 - **CVE-2026-146879** — 2 notizie
 - **CVE-2026-146888** — 2 notizie
 - **CVE-2026-146959** — 1 notizie
+- **CVE-2026-146961** — 1 notizie
 - **CVE-2026-147182** — 1 notizie
 - **CVE-2026-147194** — 1 notizie
 - **CVE-2026-147195** — 1 notizie
@@ -350,6 +351,7 @@
 - **CVE-2026-149378** — 1 notizie
 - **CVE-2026-149556** — 1 notizie
 - **CVE-2026-149590** — 1 notizie
+- **CVE-2026-149701** — 1 notizie
 - **CVE-2026-149784** — 1 notizie
 - **CVE-2026-149785** — 1 notizie
 - **CVE-2026-149786** — 1 notizie
@@ -511,6 +513,8 @@
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | osssec | CVE-2026-154397: Apache Perl: Apache2::Status: shell command injection in the dot pipe (noh_b_graph) |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | osssec | CVE-2026-154396: Apache Perl: Apache2::Status: Perl code execution through B::Concise option injection (noh_b_terse) |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | osssec | CVE-2026-151086: Apache Perl: heap buffer overflow in Apache2::RequestRec::read() with negative LENGTH |
+| [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | osssec | CVE-2026-149701: Apache Karaf: A viewer-only console user installs and starts arbitrary bundles with feature repo-add feature refresh (feature refresh has no command ACL) |
+| [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | osssec | CVE-2026-146961: Apache Karaf: Viewer can write feature bundles into the Karaf installation |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | osssec | CVE-2026-146959: Apache Karaf: Viewer can persist shell aliases that run with other users' roles |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | osssec | CVE-2026-141098: Apache Calcite Avatica: Missing authorization check allows users to access other users' statements and connections |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | osssec | CVE-2026-139910: Apache Karaf: console file-access built-ins are not restricted by RBAC |
