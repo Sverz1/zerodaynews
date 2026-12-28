@@ -1,20 +1,20 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-28T05:43:15Z
+Generated: 2026-12-28T05:54:20Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 235 | 233 | 2 | 0 | 1 | 2 | 32.4 | 12 |
 | BleepingComputer (bleeping_gnews) | aggregator | discovery | 178 | 161 | 17 | 0 | 0 | 0 | 27.8 | 29 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 145 | 136 | 9 | 0 | 0 | 0 | 27.7 | 18 |
-| The Hacker News (thn) | specialist_press | supplemental | 102 | 101 | 1 | 1 | 9 | 16 | 41.6 | 23 |
+| The Hacker News (thn) | specialist_press | supplemental | 102 | 101 | 1 | 0 | 9 | 16 | 41.6 | 23 |
 | oss-sec (osssec) | community | supplemental | 89 | 87 | 2 | 0 | 0 | 3 | 43.6 | 5 |
 | CISA KEV (kev) | authority | core | 81 | 81 | 0 | 0 | 11 | 54 | 72.6 | 8 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 68 | 64 | 4 | 0 | 1 | 1 | 31.2 | 4 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 59 | 51 | 8 | 0 | 2 | 2 | 27.3 | 6 |
 | The Register (theregister) | independent_press | supplemental | 52 | 47 | 5 | 0 | 2 | 3 | 32.5 | 9 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 52 | 47 | 5 | 0 | 0 | 1 | 27.9 | 6 |
-| Security Affairs (securityaffairs) | independent_press | supplemental | 51 | 46 | 5 | 0 | 6 | 10 | 40.3 | 13 |
+| Security Affairs (securityaffairs) | independent_press | supplemental | 51 | 46 | 5 | 0 | 6 | 10 | 40.2 | 13 |
 | Wiz (wiz) | commercial_research | supplemental | 51 | 44 | 7 | 0 | 2 | 6 | 32.6 | 5 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 35 | 35 | 0 | 0 | 0 | 0 | 29.6 | 2 |
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 37 | 32 | 5 | 0 | 0 | 0 | 27.8 | 2 |
@@ -31,7 +31,7 @@ Generated: 2026-12-28T05:43:15Z
 | Check Point Research (checkpoint) | commercial_research | supplemental | 17 | 17 | 0 | 0 | 1 | 2 | 33.1 | 1 |
 | The Cyber Express (thecyberexpress) | independent_press | supplemental | 18 | 17 | 1 | 0 | 2 | 3 | 38.0 | 5 |
 | Unit 42 (unit42) | commercial_research | supplemental | 18 | 17 | 1 | 0 | 1 | 2 | 34.8 | 2 |
-| BleepingComputer Mobile (bleeping_mobile) | specialist_press | supplemental | 17 | 16 | 1 | 0 | 0 | 0 | 31.2 | 11 |
+| BleepingComputer Mobile (bleeping_mobile) | specialist_press | supplemental | 17 | 16 | 1 | 0 | 0 | 0 | 31.1 | 11 |
 | Microsoft Security (microsoft_security) | official_vendor | core | 17 | 16 | 1 | 0 | 1 | 2 | 36.8 | 1 |
 | Snyk (snyk) | commercial_research | supplemental | 21 | 16 | 5 | 0 | 0 | 1 | 25.2 | 1 |
 | Cisco Talos (talos) | commercial_research | supplemental | 15 | 15 | 0 | 0 | 1 | 2 | 36.5 | 0 |
