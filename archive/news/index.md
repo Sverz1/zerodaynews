@@ -1,12 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-28T00:11:01.005100Z
+- Snapshot: 2026-12-28T00:20:51.888741Z
 - Notizie: 1869 · selezionate: 1738 · scartate: 131
 - Notizie con PoC: 152 · link PoC archiviati: 5023
 - PoC locali: 1283
 
 ## Giorni
 
+- [2026-12-28](2026-12-28.md) — 1 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
@@ -16,7 +17,7 @@
 - [2026-12-21](2026-12-21.md) — 125 notizie
 - [2026-12-20](2026-12-20.md) — 18 notizie
 - [2026-12-19](2026-12-19.md) — 26 notizie
-- [2026-12-18](2026-12-18.md) — 124 notizie
+- [2026-12-18](2026-12-18.md) — 123 notizie
 - [2026-12-17](2026-12-17.md) — 133 notizie
 - [2026-12-16](2026-12-16.md) — 121 notizie
 - [2026-12-15](2026-12-15.md) — 81 notizie
@@ -358,7 +359,6 @@
 - **CVE-2026-152079** — 1 notizie
 - **CVE-2026-152654** — 1 notizie
 - **CVE-2026-154269** — 2 notizie
-- **CVE-2026-154491** — 1 notizie
 - **CVE-2026-155034** — 1 notizie
 - **CVE-2026-155035** — 1 notizie
 - **CVE-2026-155036** — 1 notizie
@@ -368,7 +368,6 @@
 - **CVE-2026-155117** — 1 notizie
 - **CVE-2026-155310** — 1 notizie
 - **CVE-2026-155311** — 1 notizie
-- **CVE-2026-155334** — 1 notizie
 - **CVE-2026-155801** — 1 notizie
 - **CVE-2026-155802** — 1 notizie
 - **CVE-2026-156441** — 3 notizie
@@ -390,6 +389,8 @@
 - **CVE-2026-160301** — 1 notizie
 - **CVE-2026-160349** — 1 notizie
 - **CVE-2026-160350** — 1 notizie
+- **CVE-2026-160589** — 1 notizie
+- **CVE-2026-160590** — 1 notizie
 - **CVE-2026-20961** — 1 notizie
 - **CVE-2026-23871** — 1 notizie
 - **CVE-2026-33859** — 1 notizie
@@ -440,6 +441,7 @@
 
 | Data | Stato | Categoria | Fonte | Titolo |
 | --- | --- | --- | --- | --- |
+| [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | osssec | [vim-security] security advisories for Vim |
 | [2026-12-27](2026-12-27.md) | Selezionata | vulnerabilita | sansisc | Wireshark 5.0.1 Released, (Sun, Dec 27th) |
 | [2026-12-27](2026-12-27.md) | Selezionata | breach | hackernews | Windows 3.1 source code leaked |
 | [2026-12-27](2026-12-27.md) | Selezionata | breach | bleeping_mobile | Vodafone data breach exposes banking details of some UK customers |
@@ -1051,7 +1053,6 @@
 | [2026-12-19](2026-12-19.md) | Selezionata | difesa | securityaffairs | ARTEX, CyberStrikeAI and More: Tracking the Rise of Offensive AI Frameworks |
 | [2026-12-19](2026-12-19.md) | Selezionata | breach | hackernews | 1Password to stop using Linux devices after fake job interview led to breach |
 | [2026-12-18](2026-12-18.md) | Selezionata | difesa | hackread | “No Algorithm is Permanent”: Coinspaid Dev’s Engineering Approach to Post-Quantum Security |
-| [2026-12-18](2026-12-18.md) | Selezionata | vulnerabilita | osssec | [vim-security] security advisories for Vim |
 | [2026-12-18](2026-12-18.md) | Selezionata | vulnerabilita | osssec | [Golang] crypto/tls: ECH HRR acceptance state not rolled back on final ServerHello rejection (RFC 9849 §6.1.5 MUST terminate) |
 | [2026-12-18](2026-12-18.md) | Selezionata | malware | sysdig | Why your coding agent looks like a C2 implant |
 | [2026-12-18](2026-12-18.md) | Selezionata | vulnerabilita | osssec | WebKitGTK and WPE WebKit Security Advisory WSA-2026-0008 |
