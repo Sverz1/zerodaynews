@@ -1,6 +1,6 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-28T17:43:09.535033Z
+- Snapshot: 2026-12-28T17:50:58.136553Z
 - Notizie: 1958 · selezionate: 1816 · scartate: 142
 - Notizie con PoC: 154 · link PoC archiviati: 5073
 - PoC locali: 1333
@@ -84,7 +84,7 @@
 - **ricerca** — 249 notizie
 - **supply** — 54 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 850 notizie
+- **vulnerabilita** — 849 notizie
 - **webapp** — 291 notizie
 
 ## Fonti
@@ -2072,7 +2072,7 @@
 | [2026-11-30](2026-11-30.md) | Selezionata | difesa | wired | Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat |
 | [2026-11-30](2026-11-30.md) | Selezionata | mobile | infosecuritymag | Ordinary Telegram Job Ads Tied to Iran-Branded Recruitment Network |
 | [2026-11-30](2026-11-30.md) | Selezionata | vulnerabilita | offsec | Node2Shell: The Brotli Decoder Flaw Behind CVE-2026-111497 |
-| [2026-11-30](2026-11-30.md) | Selezionata | vulnerabilita | bleeping_gnews | New Google Authenticator update locks iOS 27 users out of accounts |
+| [2026-11-30](2026-11-30.md) | Selezionata | mobile | bleeping_gnews | New Google Authenticator update locks iOS 27 users out of accounts |
 | [2026-11-30](2026-11-30.md) | Selezionata | vulnerabilita | infosecuritymag | New Balance Japan Discloses Cyber Incident Affecting Online Store Customers |
 | [2026-11-30](2026-11-30.md) | Selezionata | breach | infosecuritymag | Exposed Server Reveals Rhysida Affiliate’s AI Use in Cyber-Attacks |
 | [2026-11-30](2026-11-30.md) | Selezionata | cloud | wiz | Closing the Cloud Security Loop: From Detection to Prevention |

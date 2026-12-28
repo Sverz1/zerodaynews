@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T17:45:28Z",
+  "generatedAt": "2026-12-28T17:54:35Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 27.6,
@@ -869,7 +869,7 @@
       "kind": "independent_press",
       "name": "Security Affairs",
       "poc_items": 10,
-      "primary_stories": 3,
+      "primary_stories": 4,
       "role": "reporting",
       "status": "supplemental",
       "stories": 13,
@@ -991,7 +991,7 @@
     },
     "tenable": {
       "avg_score": 44.3,
-      "breaking": 2,
+      "breaking": 1,
       "commercial_interest": true,
       "cve_items": 5,
       "discarded": 2,
@@ -1002,7 +1002,7 @@
       "kind": "commercial_research",
       "name": "Tenable",
       "poc_items": 5,
-      "primary_stories": 2,
+      "primary_stories": 1,
       "role": "research",
       "status": "supplemental",
       "stories": 4,
