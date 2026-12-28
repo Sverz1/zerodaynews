@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-28T16:40:54.208989Z
-- Notizie: 1952 · selezionate: 1810 · scartate: 142
+- Snapshot: 2026-12-28T16:50:51.340505Z
+- Notizie: 1953 · selezionate: 1811 · scartate: 142
 - Notizie con PoC: 154 · link PoC archiviati: 5073
 - PoC locali: 1333
 
 ## Giorni
 
-- [2026-12-28](2026-12-28.md) — 84 notizie
+- [2026-12-28](2026-12-28.md) — 85 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
@@ -67,8 +67,8 @@
 
 ## Categorie
 
-- **ai** — 461 notizie
-- **altro** — 71 notizie
+- **ai** — 462 notizie
+- **altro** — 72 notizie
 - **analisi** — 2 notizie
 - **breach** — 369 notizie
 - **cloud** — 202 notizie
@@ -102,7 +102,7 @@
 - **crowdstrike** — 12 notizie
 - **cyberscoop** — 22 notizie
 - **cybersecurity360** — 41 notizie
-- **darkreading** — 68 notizie
+- **darkreading** — 69 notizie
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 35 notizie
 - **githubsecurity** — 4 notizie
@@ -474,6 +474,7 @@
 | [2026-12-28](2026-12-28.md) | Selezionata | identita | fulldisclosure | SCHUTZWERK-SA-2026-003: Insecure Password Hashing Algorithm in Novalys Visual Guard Repository |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | fulldisclosure | SCHUTZWERK-SA-2026-002: Privilege Escalation in Novalys Visual Guard Database through Role Misconfiguration |
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | thn | React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget |
+| [2026-12-28](2026-12-28.md) | Selezionata | altro | darkreading | Re-Evaluating the Cyber Crystal Ball: Did 2026 Live Up to Expectations? |
 | [2026-12-28](2026-12-28.md) | Selezionata | identita | hackread | Passkeys Explained: A Faster, Safer Way to Log Into Your Crypto Account |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | securityweek_gnews | PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks |
 | [2026-12-28](2026-12-28.md) | Scartata | altro | hackernews | OpenSSH 10.7 Released |
