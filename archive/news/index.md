@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-28T21:21:03.135361Z
-- Notizie: 1977 · selezionate: 1832 · scartate: 145
+- Snapshot: 2026-12-28T21:31:08.594610Z
+- Notizie: 1978 · selezionate: 1833 · scartate: 145
 - Notizie con PoC: 156 · link PoC archiviati: 5090
 - PoC locali: 1342
 
 ## Giorni
 
-- [2026-12-28](2026-12-28.md) — 110 notizie
+- [2026-12-28](2026-12-28.md) — 111 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
@@ -67,7 +67,7 @@
 
 ## Categorie
 
-- **ai** — 467 notizie
+- **ai** — 468 notizie
 - **altro** — 74 notizie
 - **analisi** — 2 notizie
 - **breach** — 374 notizie
@@ -75,7 +75,7 @@
 - **crypto** — 122 notizie
 - **difesa** — 355 notizie
 - **identita** — 149 notizie
-- **malware** — 662 notizie
+- **malware** — 663 notizie
 - **mobile** — 87 notizie
 - **network** — 196 notizie
 - **ot** — 46 notizie
@@ -106,7 +106,7 @@
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 35 notizie
 - **githubsecurity** — 4 notizie
-- **hackernews** — 70 notizie
+- **hackernews** — 71 notizie
 - **hackread** — 35 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 61 notizie
@@ -535,6 +535,7 @@
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | thecyberexpress | Coinbase Confirms Christmas Day Hack, $86.4M in Crypto Withdrawals Reported |
 | [2026-12-28](2026-12-28.md) | Selezionata | ricerca | securityaffairs | Claude Desktop Secretly Collected 136 Device Data Fields, Researchers Find |
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | record | Christmas cyberattack on Krakow disrupts parking payments, municipal services |
+| [2026-12-28](2026-12-28.md) | Selezionata | malware | hackernews | Check if Claude's trojan ran on your device |
 | [2026-12-28](2026-12-28.md) | Selezionata | breach | securityweek_gnews | Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026 |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | osssec | CVE-2026-159183: SQL::Abstract versions from 1.69 before 2.000004 for Perl allow SQL injection via a hashref column value in insert and update |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | osssec | CVE-2026-157519 (Linux perf): perf_event_paranoid=3 does not help on Rocky Linux 10 |
