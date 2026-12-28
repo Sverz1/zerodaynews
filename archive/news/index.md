@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-28T11:31:09.606461Z
-- Notizie: 1905 · selezionate: 1768 · scartate: 137
+- Snapshot: 2026-12-28T11:40:54.359936Z
+- Notizie: 1906 · selezionate: 1769 · scartate: 137
 - Notizie con PoC: 153 · link PoC archiviati: 5027
 - PoC locali: 1287
 
 ## Giorni
 
-- [2026-12-28](2026-12-28.md) — 37 notizie
+- [2026-12-28](2026-12-28.md) — 38 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
@@ -75,7 +75,7 @@
 - **crypto** — 113 notizie
 - **difesa** — 347 notizie
 - **identita** — 142 notizie
-- **malware** — 643 notizie
+- **malware** — 644 notizie
 - **mobile** — 86 notizie
 - **network** — 187 notizie
 - **ot** — 46 notizie
@@ -130,7 +130,7 @@
 - **record** — 26 notizie
 - **sansisc** — 11 notizie
 - **securelist** — 14 notizie
-- **securityaffairs** — 53 notizie
+- **securityaffairs** — 54 notizie
 - **securityweek_gnews** — 150 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 21 notizie
@@ -461,6 +461,7 @@
 | [2026-12-28](2026-12-28.md) | Selezionata | cloud | fulldisclosure | Linux Kernel All Supported Versions -- Denial of Service (DoS) via Unbounded Status-Polling Loops |
 | [2026-12-28](2026-12-28.md) | Selezionata | cloud | fulldisclosure | Linux Kernel All Supported Versions -- Bluetooth Security Manager Protocol Responder Silently Falls Back from Secure Connections to Legacy Just Works Pairing |
 | [2026-12-28](2026-12-28.md) | Selezionata | breach | thn | Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved |
+| [2026-12-28](2026-12-28.md) | Selezionata | malware | securityaffairs | INTERPOL ‘s Operation HAECHI VII Seizes USD 142 Million, Identifies 5,760 Suspects |
 | [2026-12-28](2026-12-28.md) | Scartata | altro | hackernews | I'm Exhausted |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | thn | Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public |
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | hackread | Hackers Exploit Microsoft IIS Vulnerability to Deploy NukeRAT C2 Framework |
