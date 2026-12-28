@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-28T13:20:52.591791Z
-- Notizie: 1909 · selezionate: 1772 · scartate: 137
+- Snapshot: 2026-12-28T13:31:16.658773Z
+- Notizie: 1910 · selezionate: 1773 · scartate: 137
 - Notizie con PoC: 153 · link PoC archiviati: 5027
 - PoC locali: 1287
 
 ## Giorni
 
-- [2026-12-28](2026-12-28.md) — 41 notizie
+- [2026-12-28](2026-12-28.md) — 42 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
@@ -75,7 +75,7 @@
 - **crypto** — 113 notizie
 - **difesa** — 347 notizie
 - **identita** — 142 notizie
-- **malware** — 646 notizie
+- **malware** — 647 notizie
 - **mobile** — 86 notizie
 - **network** — 187 notizie
 - **ot** — 46 notizie
@@ -85,13 +85,13 @@
 - **supply** — 52 notizie
 - **threatintel** — 6 notizie
 - **vulnerabilita** — 826 notizie
-- **webapp** — 272 notizie
+- **webapp** — 273 notizie
 
 ## Fonti
 
 - **agendadigitale** — 25 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 178 notizie
+- **bleeping_gnews** — 179 notizie
 - **bleeping_mobile** — 17 notizie
 - **certagid** — 14 notizie
 - **checkpoint** — 17 notizie
@@ -482,6 +482,7 @@
 | [2026-12-28](2026-12-28.md) | Selezionata | breach | securityweek_gnews | Blackboard Breach Triggers Global Learning Platform Outage |
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | hackernews | Anthropic engineer confirms putting a trojan in Claude Desktop |
 | [2026-12-28](2026-12-28.md) | Selezionata | difesa | cybersecurity360 | Affidarsi al solo SOC è un’illusione quando il problema è il debito accumulato |
+| [2026-12-28](2026-12-28.md) | Selezionata | malware | bleeping_gnews | Academic publishing giant Springer Nature hit by cyberattack |
 | [2026-12-28](2026-12-28.md) | Scartata | malware | malwarebytes | A week in security (December 21 - December 27) |
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | malwarebytes | 2026: The year cybercriminals hired an AI workforce |
 | [2026-12-27](2026-12-27.md) | Selezionata | vulnerabilita | sansisc | Wireshark 5.0.1 Released, (Sun, Dec 27th) |
