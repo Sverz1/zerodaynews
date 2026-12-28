@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-28T13:01:32.260105Z
-- Notizie: 1908 · selezionate: 1771 · scartate: 137
+- Snapshot: 2026-12-28T13:10:51.786098Z
+- Notizie: 1909 · selezionate: 1772 · scartate: 137
 - Notizie con PoC: 153 · link PoC archiviati: 5027
 - PoC locali: 1287
 
 ## Giorni
 
-- [2026-12-28](2026-12-28.md) — 40 notizie
+- [2026-12-28](2026-12-28.md) — 41 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
@@ -75,7 +75,7 @@
 - **crypto** — 113 notizie
 - **difesa** — 347 notizie
 - **identita** — 142 notizie
-- **malware** — 645 notizie
+- **malware** — 646 notizie
 - **mobile** — 86 notizie
 - **network** — 187 notizie
 - **ot** — 46 notizie
@@ -127,7 +127,7 @@
 - **projectzero** — 5 notizie
 - **qualys** — 12 notizie
 - **rapid7** — 21 notizie
-- **record** — 26 notizie
+- **record** — 27 notizie
 - **sansisc** — 11 notizie
 - **securelist** — 14 notizie
 - **securityaffairs** — 54 notizie
@@ -475,6 +475,7 @@
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | thn | Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled |
 | [2026-12-28](2026-12-28.md) | Selezionata | difesa | helpnet | Companies give AI agents human-level access, often without a key security control |
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | thecyberexpress | Coinbase Confirms Christmas Day Hack, $86.4M in Crypto Withdrawals Reported |
+| [2026-12-28](2026-12-28.md) | Selezionata | malware | record | Christmas cyberattack on Krakow disrupts parking payments, municipal services |
 | [2026-12-28](2026-12-28.md) | Selezionata | breach | securityweek_gnews | Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026 |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | osssec | CVE-2026-159183: SQL::Abstract versions from 1.69 before 2.000004 for Perl allow SQL injection via a hashref column value in insert and update |
 | [2026-12-28](2026-12-28.md) | Scartata | vulnerabilita | helpnet | CISOs on when to trust AI, which flaws need fixing first and where money should go |
