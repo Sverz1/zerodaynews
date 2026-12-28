@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-28T20:50:53.466963Z
-- Notizie: 1975 · selezionate: 1830 · scartate: 145
+- Snapshot: 2026-12-28T21:01:25.424379Z
+- Notizie: 1976 · selezionate: 1831 · scartate: 145
 - Notizie con PoC: 156 · link PoC archiviati: 5090
 - PoC locali: 1342
 
 ## Giorni
 
-- [2026-12-28](2026-12-28.md) — 108 notizie
+- [2026-12-28](2026-12-28.md) — 109 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
@@ -80,11 +80,11 @@
 - **network** — 196 notizie
 - **ot** — 46 notizie
 - **policy** — 154 notizie
-- **redteam** — 621 notizie
+- **redteam** — 622 notizie
 - **ricerca** — 252 notizie
 - **supply** — 54 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 857 notizie
+- **vulnerabilita** — 858 notizie
 - **webapp** — 294 notizie
 
 ## Fonti
@@ -121,7 +121,7 @@
 - **metasploit_blog** — 4 notizie
 - **microsoft_security** — 17 notizie
 - **offsec** — 16 notizie
-- **osssec** — 110 notizie
+- **osssec** — 111 notizie
 - **portswiggerresearch** — 11 notizie
 - **projectdiscovery** — 1 notizie
 - **projectzero** — 5 notizie
@@ -514,6 +514,7 @@
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | thn | Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation |
 | [2026-12-28](2026-12-28.md) | Selezionata | policy | cyberscoop | Google is putting crypto-cracking guardrails on Gemini |
 | [2026-12-28](2026-12-28.md) | Selezionata | difesa | thn | Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic |
+| [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | osssec | Fwd: [rsync-announce] rsync 3.5.3 and 3.2.9 released |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | osssec | Fwd: [exim-announce] Exim Security Release - 4.100.4 |
 | [2026-12-28](2026-12-28.md) | Selezionata | policy | record | French law firm whose clients include Telegram’s Durov confirms cyberattack |
 | [2026-12-28](2026-12-28.md) | Selezionata | cloud | helpnet | Free open-source scanner finds AWS roles that can make themselves admin |
