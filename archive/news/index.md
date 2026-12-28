@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-28T08:01:25.154361Z
-- Notizie: 1890 · selezionate: 1757 · scartate: 133
+- Snapshot: 2026-12-28T08:10:55.548006Z
+- Notizie: 1891 · selezionate: 1758 · scartate: 133
 - Notizie con PoC: 153 · link PoC archiviati: 5027
 - PoC locali: 1287
 
 ## Giorni
 
-- [2026-12-28](2026-12-28.md) — 22 notizie
+- [2026-12-28](2026-12-28.md) — 23 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
@@ -70,22 +70,22 @@
 - **ai** — 446 notizie
 - **altro** — 65 notizie
 - **analisi** — 2 notizie
-- **breach** — 360 notizie
+- **breach** — 361 notizie
 - **cloud** — 194 notizie
 - **crypto** — 113 notizie
 - **difesa** — 345 notizie
 - **identita** — 142 notizie
-- **malware** — 636 notizie
+- **malware** — 637 notizie
 - **mobile** — 85 notizie
 - **network** — 187 notizie
 - **ot** — 46 notizie
 - **policy** — 145 notizie
-- **redteam** — 591 notizie
+- **redteam** — 592 notizie
 - **ricerca** — 247 notizie
 - **supply** — 52 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 824 notizie
-- **webapp** — 270 notizie
+- **vulnerabilita** — 825 notizie
+- **webapp** — 271 notizie
 
 ## Fonti
 
@@ -138,7 +138,7 @@
 - **sysdig** — 29 notizie
 - **talos** — 15 notizie
 - **tenable** — 14 notizie
-- **thecyberexpress** — 18 notizie
+- **thecyberexpress** — 19 notizie
 - **thedfirreport** — 1 notizie
 - **theregister** — 52 notizie
 - **thn** — 103 notizie
@@ -461,6 +461,7 @@
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | thn | Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | thn | Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled |
 | [2026-12-28](2026-12-28.md) | Selezionata | difesa | helpnet | Companies give AI agents human-level access, often without a key security control |
+| [2026-12-28](2026-12-28.md) | Selezionata | malware | thecyberexpress | Coinbase Confirms Christmas Day Hack, $86.4M in Crypto Withdrawals Reported |
 | [2026-12-28](2026-12-28.md) | Selezionata | breach | securityweek_gnews | Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026 |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | osssec | CVE-2026-159183: SQL::Abstract versions from 1.69 before 2.000004 for Perl allow SQL injection via a hashref column value in insert and update |
 | [2026-12-28](2026-12-28.md) | Scartata | vulnerabilita | helpnet | CISOs on when to trust AI, which flaws need fixing first and where money should go |
