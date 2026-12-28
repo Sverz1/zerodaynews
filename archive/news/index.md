@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-28T08:50:54.851400Z
-- Notizie: 1893 · selezionate: 1759 · scartate: 134
+- Snapshot: 2026-12-28T09:01:27.338953Z
+- Notizie: 1895 · selezionate: 1761 · scartate: 134
 - Notizie con PoC: 153 · link PoC archiviati: 5027
 - PoC locali: 1287
 
 ## Giorni
 
-- [2026-12-28](2026-12-28.md) — 25 notizie
+- [2026-12-28](2026-12-28.md) — 27 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
@@ -73,13 +73,13 @@
 - **breach** — 362 notizie
 - **cloud** — 194 notizie
 - **crypto** — 113 notizie
-- **difesa** — 345 notizie
+- **difesa** — 346 notizie
 - **identita** — 142 notizie
 - **malware** — 639 notizie
 - **mobile** — 85 notizie
 - **network** — 187 notizie
 - **ot** — 46 notizie
-- **policy** — 145 notizie
+- **policy** — 146 notizie
 - **redteam** — 592 notizie
 - **ricerca** — 247 notizie
 - **supply** — 52 notizie
@@ -101,7 +101,7 @@
 - **cloudflareblog** — 15 notizie
 - **crowdstrike** — 11 notizie
 - **cyberscoop** — 22 notizie
-- **cybersecurity360** — 37 notizie
+- **cybersecurity360** — 38 notizie
 - **darkreading** — 68 notizie
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 35 notizie
@@ -131,7 +131,7 @@
 - **sansisc** — 11 notizie
 - **securelist** — 14 notizie
 - **securityaffairs** — 52 notizie
-- **securityweek_gnews** — 147 notizie
+- **securityweek_gnews** — 148 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 21 notizie
 - **sonatype** — 12 notizie
@@ -459,6 +459,7 @@
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | thn | Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public |
 | [2026-12-28](2026-12-28.md) | Selezionata | cloud | helpnet | Free open-source scanner finds AWS roles that can make themselves admin |
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | securityaffairs | EZTV Hacked: Hundreds of TV Downloads Swapped for Windows Malware |
+| [2026-12-28](2026-12-28.md) | Selezionata | policy | securityweek_gnews | Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | thn | Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | thn | Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled |
 | [2026-12-28](2026-12-28.md) | Selezionata | difesa | helpnet | Companies give AI agents human-level access, often without a key security control |
@@ -467,6 +468,7 @@
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | osssec | CVE-2026-159183: SQL::Abstract versions from 1.69 before 2.000004 for Perl allow SQL injection via a hashref column value in insert and update |
 | [2026-12-28](2026-12-28.md) | Scartata | vulnerabilita | helpnet | CISOs on when to trust AI, which flaws need fixing first and where money should go |
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | hackernews | Anthropic engineer confirms putting a trojan in Claude Desktop |
+| [2026-12-28](2026-12-28.md) | Selezionata | difesa | cybersecurity360 | Affidarsi al solo SOC è un’illusione quando il problema è il debito accumulato |
 | [2026-12-28](2026-12-28.md) | Scartata | malware | malwarebytes | A week in security (December 21 - December 27) |
 | [2026-12-27](2026-12-27.md) | Selezionata | vulnerabilita | sansisc | Wireshark 5.0.1 Released, (Sun, Dec 27th) |
 | [2026-12-27](2026-12-27.md) | Selezionata | breach | hackernews | Windows 3.1 source code leaked |

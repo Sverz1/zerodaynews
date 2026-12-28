@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T08:53:44Z",
+  "generatedAt": "2026-12-28T09:04:25Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 27.7,
@@ -249,15 +249,15 @@
       "weight": 82
     },
     "cybersecurity360": {
-      "avg_score": 27.8,
+      "avg_score": 28.0,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
       "discarded": 5,
       "hot": 0,
-      "items": 37,
-      "kept": 32,
-      "kept_ratio": 0.865,
+      "items": 38,
+      "kept": 33,
+      "kept_ratio": 0.868,
       "kind": "specialist_press",
       "name": "Cybersecurity360",
       "poc_items": 0,
@@ -882,8 +882,8 @@
       "cve_items": 0,
       "discarded": 9,
       "hot": 0,
-      "items": 147,
-      "kept": 138,
+      "items": 148,
+      "kept": 139,
       "kept_ratio": 0.939,
       "kind": "aggregator",
       "name": "SecurityWeek",
