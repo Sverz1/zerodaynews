@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-27T23:50:58.334027Z
-- Notizie: 1868 · selezionate: 1738 · scartate: 130
+- Snapshot: 2026-12-28T00:01:24.407291Z
+- Notizie: 1869 · selezionate: 1738 · scartate: 131
 - Notizie con PoC: 152 · link PoC archiviati: 5023
 - PoC locali: 1283
 
 ## Giorni
 
-- [2026-12-27](2026-12-27.md) — 18 notizie
+- [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
 - [2026-12-24](2026-12-24.md) — 76 notizie
@@ -72,7 +72,7 @@
 - **breach** — 358 notizie
 - **cloud** — 186 notizie
 - **crypto** — 111 notizie
-- **difesa** — 341 notizie
+- **difesa** — 342 notizie
 - **identita** — 140 notizie
 - **malware** — 634 notizie
 - **mobile** — 85 notizie
@@ -90,7 +90,7 @@
 
 - **agendadigitale** — 25 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 177 notizie
+- **bleeping_gnews** — 178 notizie
 - **bleeping_mobile** — 17 notizie
 - **certagid** — 14 notizie
 - **checkpoint** — 17 notizie
@@ -457,6 +457,7 @@
 | [2026-12-27](2026-12-27.md) | Selezionata | altro | hackernews | New Collision Attacks on SHA-512 |
 | [2026-12-27](2026-12-27.md) | Selezionata | vulnerabilita | theregister | Former Microsoft tester recalls the bugs that kept Windows printing on hold |
 | [2026-12-27](2026-12-27.md) | Scartata | difesa | hackread | Cryptography Consulting Releases Guide to Help Organizations Migrate to Post-Quantum Cryptography |
+| [2026-12-27](2026-12-27.md) | Scartata | difesa | bleeping_gnews | AutoCAD with seven industry toolsets is $289.97 for a year at StackCommerce |
 | [2026-12-27](2026-12-27.md) | Selezionata | malware | securityaffairs | AI-Powered Cyberattacks Hit More Than 50 Chinese Payment Firms |
 | [2026-12-26](2026-12-26.md) | Selezionata | vulnerabilita | wired | You’ll Need to Update Your Phone More Often Now |
 | [2026-12-26](2026-12-26.md) | Selezionata | malware | thn | WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data |
