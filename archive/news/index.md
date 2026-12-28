@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-28T19:20:56.432270Z
-- Notizie: 1966 · selezionate: 1822 · scartate: 144
+- Snapshot: 2026-12-28T19:31:11.003102Z
+- Notizie: 1967 · selezionate: 1823 · scartate: 144
 - Notizie con PoC: 156 · link PoC archiviati: 5076
 - PoC locali: 1333
 
 ## Giorni
 
-- [2026-12-28](2026-12-28.md) — 98 notizie
+- [2026-12-28](2026-12-28.md) — 99 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
@@ -75,7 +75,7 @@
 - **crypto** — 122 notizie
 - **difesa** — 354 notizie
 - **identita** — 147 notizie
-- **malware** — 660 notizie
+- **malware** — 661 notizie
 - **mobile** — 87 notizie
 - **network** — 196 notizie
 - **ot** — 46 notizie
@@ -127,7 +127,7 @@
 - **projectzero** — 5 notizie
 - **qualys** — 12 notizie
 - **rapid7** — 21 notizie
-- **record** — 32 notizie
+- **record** — 33 notizie
 - **sansisc** — 11 notizie
 - **securelist** — 14 notizie
 - **securityaffairs** — 55 notizie
@@ -466,6 +466,7 @@
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | osssec | [vim-security] security advisories for Vim |
 | [2026-12-28](2026-12-28.md) | Selezionata | breach | hackread | Vodafone Data Breach Affects Up to 25,000 UK Customers |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | thn | Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks |
+| [2026-12-28](2026-12-28.md) | Selezionata | malware | record | University of Arizona delays classes after cyberattack |
 | [2026-12-28](2026-12-28.md) | Selezionata | altro | hackernews | University of Arizona Systems Down After Cybersecurity Incident |
 | [2026-12-28](2026-12-28.md) | Scartata | malware | hackernews | US launches strike on Cuba |
 | [2026-12-28](2026-12-28.md) | Scartata | altro | hackernews | US launches airstrikes on Cuba |

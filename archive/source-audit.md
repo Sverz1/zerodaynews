@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-28T19:28:39Z
+Generated: 2026-12-28T19:34:05Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -19,7 +19,7 @@ Generated: 2026-12-28T19:28:39Z
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 41 | 36 | 5 | 0 | 0 | 0 | 28.4 | 2 |
 | Hacker News (hackernews) | aggregator | discovery | 68 | 36 | 32 | 0 | 0 | 0 | 13.7 | 4 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 35 | 35 | 0 | 0 | 0 | 0 | 29.3 | 2 |
-| The Record (record) | independent_press | supplemental | 32 | 32 | 0 | 0 | 0 | 1 | 33.3 | 6 |
+| The Record (record) | independent_press | supplemental | 33 | 33 | 0 | 0 | 0 | 1 | 33.6 | 6 |
 | CISA (cisa) | authority | core | 31 | 31 | 0 | 0 | 6 | 9 | 64.8 | 4 |
 | Hackread (hackread) | independent_press | supplemental | 35 | 28 | 7 | 0 | 0 | 1 | 27.8 | 3 |
 | Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 32 | 27 | 5 | 0 | 0 | 0 | 25.7 | 6 |
