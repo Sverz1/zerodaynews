@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-28T22:31:09.851687Z
-- Notizie: 1979 · selezionate: 1834 · scartate: 145
+- Snapshot: 2026-12-28T22:40:59.988397Z
+- Notizie: 1980 · selezionate: 1835 · scartate: 145
 - Notizie con PoC: 156 · link PoC archiviati: 5090
 - PoC locali: 1342
 
 ## Giorni
 
-- [2026-12-28](2026-12-28.md) — 112 notizie
+- [2026-12-28](2026-12-28.md) — 113 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
@@ -68,7 +68,7 @@
 ## Categorie
 
 - **ai** — 469 notizie
-- **altro** — 75 notizie
+- **altro** — 76 notizie
 - **analisi** — 2 notizie
 - **breach** — 374 notizie
 - **cloud** — 205 notizie
@@ -102,7 +102,7 @@
 - **crowdstrike** — 12 notizie
 - **cyberscoop** — 23 notizie
 - **cybersecurity360** — 41 notizie
-- **darkreading** — 69 notizie
+- **darkreading** — 70 notizie
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 35 notizie
 - **githubsecurity** — 4 notizie
@@ -573,6 +573,7 @@
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | unit42 | Abuse With RMMs: The Needle in a Haystack |
 | [2026-12-28](2026-12-28.md) | Selezionata | ricerca | hackread | AI threat detection: how it works and where it falls short for SOC teams |
 | [2026-12-28](2026-12-28.md) | Scartata | malware | malwarebytes | A week in security (December 21 - December 27) |
+| [2026-12-28](2026-12-28.md) | Selezionata | altro | darkreading | A Tour of Hacktivism in the United States |
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | hackernews | A SpaceX Odyssey: Hacking the Starlink User Terminal |
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | checkpoint | 28th December - Threat Intelligence Report |
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | malwarebytes | 2026: The year cybercriminals hired an AI workforce |
