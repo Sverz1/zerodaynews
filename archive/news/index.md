@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-28T01:20:54.442810Z
-- Notizie: 1875 · selezionate: 1744 · scartate: 131
+- Snapshot: 2026-12-28T01:31:11.877904Z
+- Notizie: 1877 · selezionate: 1746 · scartate: 131
 - Notizie con PoC: 152 · link PoC archiviati: 5023
 - PoC locali: 1283
 
 ## Giorni
 
-- [2026-12-28](2026-12-28.md) — 7 notizie
+- [2026-12-28](2026-12-28.md) — 9 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
@@ -71,7 +71,7 @@
 - **altro** — 65 notizie
 - **analisi** — 2 notizie
 - **breach** — 358 notizie
-- **cloud** — 189 notizie
+- **cloud** — 190 notizie
 - **crypto** — 113 notizie
 - **difesa** — 342 notizie
 - **identita** — 141 notizie
@@ -80,11 +80,11 @@
 - **network** — 186 notizie
 - **ot** — 45 notizie
 - **policy** — 144 notizie
-- **redteam** — 585 notizie
+- **redteam** — 587 notizie
 - **ricerca** — 245 notizie
 - **supply** — 52 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 815 notizie
+- **vulnerabilita** — 817 notizie
 - **webapp** — 267 notizie
 
 ## Fonti
@@ -104,7 +104,7 @@
 - **cybersecurity360** — 37 notizie
 - **darkreading** — 68 notizie
 - **exploitdb** — 1 notizie
-- **fulldisclosure** — 33 notizie
+- **fulldisclosure** — 35 notizie
 - **githubsecurity** — 4 notizie
 - **hackernews** — 57 notizie
 - **hackread** — 29 notizie
@@ -444,6 +444,8 @@
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | osssec | [vim-security] security advisories for Vim |
 | [2026-12-28](2026-12-28.md) | Selezionata | identita | fulldisclosure | SCHUTZWERK-SA-2026-003: Insecure Password Hashing Algorithm in Novalys Visual Guard Repository |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | fulldisclosure | SCHUTZWERK-SA-2026-002: Privilege Escalation in Novalys Visual Guard Database through Role Misconfiguration |
+| [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | fulldisclosure | Linux Kernel All Supported Versions -- USB DesignWare Hi-Speed OTG (DWC2) Non-Isochronous Descriptor-DMA Chain-Limit Out-of-Bounds Write |
+| [2026-12-28](2026-12-28.md) | Selezionata | cloud | fulldisclosure | Linux Kernel All Supported Versions -- NVM Express (NVMe) Multipath Asymmetric Namespace Access Log Buffer Reallocated Without Holding Its Own Lock |
 | [2026-12-28](2026-12-28.md) | Selezionata | cloud | fulldisclosure | Linux Kernel All Supported Versions -- Korina Ethernet Media-Check Timer Non-Synchronous Delete on Close |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | fulldisclosure | Linux Kernel All Supported Versions -- Intel Wireless (iwlwifi) Firmware-Debug Internal-Buffer Region Size Computation Integer Overflow Causes Heap Buffer Overflow |
 | [2026-12-28](2026-12-28.md) | Selezionata | cloud | fulldisclosure | Linux Kernel All Supported Versions -- Denial of Service (DoS) via Unbounded Status-Polling Loops |
