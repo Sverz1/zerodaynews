@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-28T18:50:51.734608Z
-- Notizie: 1962 · selezionate: 1818 · scartate: 144
-- Notizie con PoC: 154 · link PoC archiviati: 5073
+- Snapshot: 2026-12-28T19:01:29.205781Z
+- Notizie: 1965 · selezionate: 1821 · scartate: 144
+- Notizie con PoC: 156 · link PoC archiviati: 5076
 - PoC locali: 1333
 
 ## Giorni
 
-- [2026-12-28](2026-12-28.md) — 94 notizie
+- [2026-12-28](2026-12-28.md) — 97 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
@@ -80,11 +80,11 @@
 - **network** — 196 notizie
 - **ot** — 46 notizie
 - **policy** — 153 notizie
-- **redteam** — 616 notizie
+- **redteam** — 618 notizie
 - **ricerca** — 249 notizie
 - **supply** — 54 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 849 notizie
+- **vulnerabilita** — 852 notizie
 - **webapp** — 291 notizie
 
 ## Fonti
@@ -114,7 +114,7 @@
 - **infosecuritymag** — 235 notizie
 - **intruder** — 5 notizie
 - **jfrog** — 10 notizie
-- **kev** — 81 notizie
+- **kev** — 84 notizie
 - **krebsonsecurity** — 11 notizie
 - **malwarebytes** — 32 notizie
 - **metasploit** — 7 notizie
@@ -300,6 +300,7 @@
 - **CVE-2026-138442** — 4 notizie
 - **CVE-2026-139910** — 1 notizie
 - **CVE-2026-139934** — 2 notizie
+- **CVE-2026-139968** — 1 notizie
 - **CVE-2026-140097** — 2 notizie
 - **CVE-2026-140125** — 1 notizie
 - **CVE-2026-140322** — 1 notizie
@@ -369,7 +370,7 @@
 - **CVE-2026-151779** — 1 notizie
 - **CVE-2026-152070** — 1 notizie
 - **CVE-2026-152079** — 1 notizie
-- **CVE-2026-152654** — 1 notizie
+- **CVE-2026-152654** — 2 notizie
 - **CVE-2026-154269** — 2 notizie
 - **CVE-2026-154396** — 1 notizie
 - **CVE-2026-154397** — 1 notizie
@@ -381,6 +382,7 @@
 - **CVE-2026-155111** — 1 notizie
 - **CVE-2026-155112** — 1 notizie
 - **CVE-2026-155117** — 1 notizie
+- **CVE-2026-155261** — 1 notizie
 - **CVE-2026-155310** — 1 notizie
 - **CVE-2026-155311** — 1 notizie
 - **CVE-2026-155801** — 1 notizie
@@ -537,6 +539,9 @@
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | osssec | CVE-2026-135460: Apache HttpClient: SpkiPinningClientTlsStrategy matches pins against any certificate sent by the peer |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | osssec | CVE-2026-135274: Apache Karaf: viewer-role console user bypasses shell ACL via Gogo reflection redirection (RCE arbitrary file write) |
 | [2026-12-28](2026-12-28.md) | Scartata | vulnerabilita | helpnet | CISOs on when to trust AI, which flaws need fixing first and where money should go |
+| [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | kev | CISA KEV: SonicWall SMA1000 Appliances - CVE-2026-152654 |
+| [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | kev | CISA KEV: Six Apart Movable Type - CVE-2026-139968 |
+| [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | kev | CISA KEV: Rocket Software Rocket Terminal Emulator - CVE-2026-155261 |
 | [2026-12-28](2026-12-28.md) | Selezionata | breach | securityweek_gnews | Blackboard Breach Triggers Global Learning Platform Outage |
 | [2026-12-28](2026-12-28.md) | Selezionata | cloud | osssec | Apache Airflow providers: 11 CVEs fixed in recent provider releases |
 | [2026-12-28](2026-12-28.md) | Selezionata | policy | bleeping_gnews | Anthropic removes Claude app system scanner after privacy backlash |

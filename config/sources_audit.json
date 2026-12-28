@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T18:53:23Z",
+  "generatedAt": "2026-12-28T19:04:20Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 27.6,
@@ -140,7 +140,7 @@
       "commercial_interest": false,
       "cve_items": 31,
       "discarded": 0,
-      "hot": 7,
+      "hot": 6,
       "items": 31,
       "kept": 31,
       "kept_ratio": 1.0,
@@ -515,22 +515,22 @@
       "weight": 72
     },
     "kev": {
-      "avg_score": 72.6,
+      "avg_score": 73.0,
       "breaking": 0,
       "commercial_interest": false,
-      "cve_items": 81,
+      "cve_items": 84,
       "discarded": 0,
-      "hot": 11,
-      "items": 81,
-      "kept": 81,
+      "hot": 12,
+      "items": 84,
+      "kept": 84,
       "kept_ratio": 1.0,
       "kind": "authority",
       "name": "CISA KEV",
-      "poc_items": 54,
+      "poc_items": 56,
       "primary_stories": 1,
       "role": "primary_evidence",
       "status": "core",
-      "stories": 8,
+      "stories": 9,
       "weight": 100
     },
     "krebsonsecurity": {
@@ -1078,10 +1078,10 @@
       "kind": "specialist_press",
       "name": "The Hacker News",
       "poc_items": 16,
-      "primary_stories": 16,
+      "primary_stories": 17,
       "role": "reporting",
       "status": "supplemental",
-      "stories": 23,
+      "stories": 24,
       "weight": 78
     },
     "trailofbits": {
