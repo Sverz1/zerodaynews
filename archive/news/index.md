@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-28T12:20:53.019060Z
-- Notizie: 1907 · selezionate: 1770 · scartate: 137
+- Snapshot: 2026-12-28T12:31:12.323344Z
+- Notizie: 1908 · selezionate: 1771 · scartate: 137
 - Notizie con PoC: 153 · link PoC archiviati: 5027
 - PoC locali: 1287
 
 ## Giorni
 
-- [2026-12-28](2026-12-28.md) — 39 notizie
+- [2026-12-28](2026-12-28.md) — 40 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
@@ -67,10 +67,10 @@
 
 ## Categorie
 
-- **ai** — 450 notizie
+- **ai** — 451 notizie
 - **altro** — 68 notizie
 - **analisi** — 2 notizie
-- **breach** — 365 notizie
+- **breach** — 366 notizie
 - **cloud** — 196 notizie
 - **crypto** — 113 notizie
 - **difesa** — 347 notizie
@@ -131,7 +131,7 @@
 - **sansisc** — 11 notizie
 - **securelist** — 14 notizie
 - **securityaffairs** — 54 notizie
-- **securityweek_gnews** — 150 notizie
+- **securityweek_gnews** — 151 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 21 notizie
 - **sonatype** — 12 notizie
@@ -454,6 +454,7 @@
 | [2026-12-28](2026-12-28.md) | Selezionata | identita | fulldisclosure | SCHUTZWERK-SA-2026-003: Insecure Password Hashing Algorithm in Novalys Visual Guard Repository |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | fulldisclosure | SCHUTZWERK-SA-2026-002: Privilege Escalation in Novalys Visual Guard Database through Role Misconfiguration |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | securityweek_gnews | PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks |
+| [2026-12-28](2026-12-28.md) | Selezionata | breach | securityweek_gnews | Mistral AI Discloses Security Breach Affecting Vibe Users |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | fulldisclosure | Linux Kernel All Supported Versions -- USB DesignWare Hi-Speed OTG (DWC2) Non-Isochronous Descriptor-DMA Chain-Limit Out-of-Bounds Write |
 | [2026-12-28](2026-12-28.md) | Selezionata | cloud | fulldisclosure | Linux Kernel All Supported Versions -- NVM Express (NVMe) Multipath Asymmetric Namespace Access Log Buffer Reallocated Without Holding Its Own Lock |
 | [2026-12-28](2026-12-28.md) | Selezionata | cloud | fulldisclosure | Linux Kernel All Supported Versions -- Korina Ethernet Media-Check Timer Non-Synchronous Delete on Close |

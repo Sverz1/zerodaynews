@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T12:23:04Z",
+  "generatedAt": "2026-12-28T12:33:07Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 27.7,
@@ -882,8 +882,8 @@
       "cve_items": 0,
       "discarded": 9,
       "hot": 0,
-      "items": 150,
-      "kept": 141,
+      "items": 151,
+      "kept": 142,
       "kept_ratio": 0.94,
       "kind": "aggregator",
       "name": "SecurityWeek",
