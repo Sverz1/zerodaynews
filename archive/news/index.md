@@ -1,6 +1,6 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-28T04:50:54.561487Z
+- Snapshot: 2026-12-28T05:01:22.265965Z
 - Notizie: 1880 · selezionate: 1749 · scartate: 131
 - Notizie con PoC: 153 · link PoC archiviati: 5026
 - PoC locali: 1286
@@ -457,8 +457,8 @@
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | hackernews | Anthropic engineer confirms putting a trojan in Claude Desktop |
 | [2026-12-27](2026-12-27.md) | Selezionata | vulnerabilita | sansisc | Wireshark 5.0.1 Released, (Sun, Dec 27th) |
 | [2026-12-27](2026-12-27.md) | Selezionata | breach | hackernews | Windows 3.1 source code leaked |
-| [2026-12-27](2026-12-27.md) | Selezionata | breach | bleeping_mobile | Vodafone data breach exposes banking details of some UK customers |
 | [2026-12-27](2026-12-27.md) | Selezionata | breach | bleeping_gnews | Vodafone data breach exposes banking details of some UK customers |
+| [2026-12-27](2026-12-27.md) | Selezionata | breach | bleeping_mobile | Vodafone data breach exposes banking details of some UK customers |
 | [2026-12-27](2026-12-27.md) | Selezionata | malware | securityaffairs | Vodafone UK Contacts 25,000 Customers After Cyberattack |
 | [2026-12-27](2026-12-27.md) | Selezionata | policy | wired | Trump’s Feds Have Been Overusing Specialized Subpoenas. Now Congress Gets Its Turn |
 | [2026-12-27](2026-12-27.md) | Scartata | vulnerabilita | securityaffairs | Security Affairs newsletter Round 610 by Pierluigi Paganini - INTERNATIONAL EDITION |
@@ -490,8 +490,8 @@
 | [2026-12-26](2026-12-26.md) | Selezionata | vulnerabilita | securityaffairs | Linux TCP Exploit Chains Two Old Kernel Bugs to Gain Remote Root Access |
 | [2026-12-26](2026-12-26.md) | Scartata | vulnerabilita | bleeping_gnews | Learn Claude and ChatGPT in one $19.97 training bundle |
 | [2026-12-26](2026-12-26.md) | Selezionata | malware | securityaffairs | Lazarus Rewrites BLINDINGCAN Backdoor After Intrusion in Japan |
-| [2026-12-26](2026-12-26.md) | Selezionata | cloud | bleeping_mobile | Kali Linux 2026.4 released with 5 new tools, GNOME 51 |
 | [2026-12-26](2026-12-26.md) | Selezionata | cloud | bleeping_gnews | Kali Linux 2026.4 released with 5 new tools, GNOME 51 |
+| [2026-12-26](2026-12-26.md) | Selezionata | cloud | bleeping_mobile | Kali Linux 2026.4 released with 5 new tools, GNOME 51 |
 | [2026-12-26](2026-12-26.md) | Selezionata | altro | hackernews | Global Blackboard service outage due to security incident |
 | [2026-12-26](2026-12-26.md) | Selezionata | vulnerabilita | osssec | Email-MIME-ContentType versions before 1.029 for Perl (2 CVEs) |
 | [2026-12-26](2026-12-26.md) | Selezionata | vulnerabilita | osssec | Email-MIME versions before 1.955 for Perl (11 CVEs) |
