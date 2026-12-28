@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-28T18:40:56.102688Z
-- Notizie: 1959 · selezionate: 1816 · scartate: 143
+- Snapshot: 2026-12-28T18:50:51.734608Z
+- Notizie: 1962 · selezionate: 1818 · scartate: 144
 - Notizie con PoC: 154 · link PoC archiviati: 5073
 - PoC locali: 1333
 
 ## Giorni
 
-- [2026-12-28](2026-12-28.md) — 91 notizie
+- [2026-12-28](2026-12-28.md) — 94 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
@@ -67,10 +67,10 @@
 
 ## Categorie
 
-- **ai** — 463 notizie
-- **altro** — 72 notizie
+- **ai** — 464 notizie
+- **altro** — 73 notizie
 - **analisi** — 2 notizie
-- **breach** — 370 notizie
+- **breach** — 371 notizie
 - **cloud** — 202 notizie
 - **crypto** — 122 notizie
 - **difesa** — 354 notizie
@@ -79,7 +79,7 @@
 - **mobile** — 87 notizie
 - **network** — 196 notizie
 - **ot** — 46 notizie
-- **policy** — 152 notizie
+- **policy** — 153 notizie
 - **redteam** — 616 notizie
 - **ricerca** — 249 notizie
 - **supply** — 54 notizie
@@ -91,7 +91,7 @@
 
 - **agendadigitale** — 25 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 183 notizie
+- **bleeping_gnews** — 184 notizie
 - **bleeping_mobile** — 17 notizie
 - **certagid** — 14 notizie
 - **checkpoint** — 18 notizie
@@ -106,7 +106,7 @@
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 35 notizie
 - **githubsecurity** — 4 notizie
-- **hackernews** — 66 notizie
+- **hackernews** — 68 notizie
 - **hackread** — 35 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 61 notizie
@@ -466,6 +466,7 @@
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | thn | Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks |
 | [2026-12-28](2026-12-28.md) | Selezionata | altro | hackernews | University of Arizona Systems Down After Cybersecurity Incident |
 | [2026-12-28](2026-12-28.md) | Scartata | malware | hackernews | US launches strike on Cuba |
+| [2026-12-28](2026-12-28.md) | Scartata | altro | hackernews | US launches airstrikes on Cuba |
 | [2026-12-28](2026-12-28.md) | Scartata | altro | hackernews | US Has Attacked Cuba |
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | securityweek_gnews | UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack |
 | [2026-12-28](2026-12-28.md) | Scartata | difesa | helpnet | The old data you delete today could be what AI needs tomorrow |
@@ -484,6 +485,7 @@
 | [2026-12-28](2026-12-28.md) | Selezionata | breach | securityweek_gnews | Mistral AI Discloses Security Breach Affecting Vibe Users |
 | [2026-12-28](2026-12-28.md) | Selezionata | cloud | bleeping_gnews | Microsoft to disable Exchange Online basic auth by default in January |
 | [2026-12-28](2026-12-28.md) | Selezionata | cloud | bleeping_gnews | Microsoft Teams now lets admins block custom file extensions |
+| [2026-12-28](2026-12-28.md) | Selezionata | breach | hackernews | Major breach of Ansible's official registry |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | fulldisclosure | Linux Kernel All Supported Versions -- USB DesignWare Hi-Speed OTG (DWC2) Non-Isochronous Descriptor-DMA Chain-Limit Out-of-Bounds Write |
 | [2026-12-28](2026-12-28.md) | Selezionata | cloud | fulldisclosure | Linux Kernel All Supported Versions -- NVM Express (NVMe) Multipath Asymmetric Namespace Access Log Buffer Reallocated Without Holding Its Own Lock |
 | [2026-12-28](2026-12-28.md) | Selezionata | cloud | fulldisclosure | Linux Kernel All Supported Versions -- Korina Ethernet Media-Check Timer Non-Synchronous Delete on Close |
@@ -537,6 +539,7 @@
 | [2026-12-28](2026-12-28.md) | Scartata | vulnerabilita | helpnet | CISOs on when to trust AI, which flaws need fixing first and where money should go |
 | [2026-12-28](2026-12-28.md) | Selezionata | breach | securityweek_gnews | Blackboard Breach Triggers Global Learning Platform Outage |
 | [2026-12-28](2026-12-28.md) | Selezionata | cloud | osssec | Apache Airflow providers: 11 CVEs fixed in recent provider releases |
+| [2026-12-28](2026-12-28.md) | Selezionata | policy | bleeping_gnews | Anthropic removes Claude app system scanner after privacy backlash |
 | [2026-12-28](2026-12-28.md) | Selezionata | difesa | bleeping_gnews | Anthropic removes Claude app system scanner after backlash |
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | hackernews | Anthropic engineer confirms putting a trojan in Claude Desktop |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | osssec | Announce: OpenSSH 10.7 released |
