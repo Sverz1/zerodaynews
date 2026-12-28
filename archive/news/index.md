@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-28T19:31:11.003102Z
-- Notizie: 1967 · selezionate: 1823 · scartate: 144
+- Snapshot: 2026-12-28T19:40:54.627438Z
+- Notizie: 1968 · selezionate: 1824 · scartate: 144
 - Notizie con PoC: 156 · link PoC archiviati: 5076
 - PoC locali: 1333
 
 ## Giorni
 
-- [2026-12-28](2026-12-28.md) — 99 notizie
+- [2026-12-28](2026-12-28.md) — 100 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
@@ -67,10 +67,10 @@
 
 ## Categorie
 
-- **ai** — 464 notizie
+- **ai** — 465 notizie
 - **altro** — 73 notizie
 - **analisi** — 2 notizie
-- **breach** — 372 notizie
+- **breach** — 373 notizie
 - **cloud** — 202 notizie
 - **crypto** — 122 notizie
 - **difesa** — 354 notizie
@@ -81,7 +81,7 @@
 - **ot** — 46 notizie
 - **policy** — 153 notizie
 - **redteam** — 618 notizie
-- **ricerca** — 250 notizie
+- **ricerca** — 251 notizie
 - **supply** — 54 notizie
 - **threatintel** — 6 notizie
 - **vulnerabilita** — 852 notizie
@@ -130,7 +130,7 @@
 - **record** — 33 notizie
 - **sansisc** — 11 notizie
 - **securelist** — 14 notizie
-- **securityaffairs** — 55 notizie
+- **securityaffairs** — 56 notizie
 - **securityweek_gnews** — 151 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 21 notizie
@@ -523,6 +523,7 @@
 | [2026-12-28](2026-12-28.md) | Selezionata | difesa | helpnet | Companies give AI agents human-level access, often without a key security control |
 | [2026-12-28](2026-12-28.md) | Selezionata | breach | record | Coinbase confirms security incident after $84 million stolen on Christmas Day |
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | thecyberexpress | Coinbase Confirms Christmas Day Hack, $86.4M in Crypto Withdrawals Reported |
+| [2026-12-28](2026-12-28.md) | Selezionata | ricerca | securityaffairs | Claude Desktop Secretly Collected 136 Device Data Fields, Researchers Find |
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | record | Christmas cyberattack on Krakow disrupts parking payments, municipal services |
 | [2026-12-28](2026-12-28.md) | Selezionata | breach | securityweek_gnews | Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026 |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | osssec | CVE-2026-159183: SQL::Abstract versions from 1.69 before 2.000004 for Perl allow SQL injection via a hashref column value in insert and update |
