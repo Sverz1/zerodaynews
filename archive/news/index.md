@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-28T16:01:26.848527Z
-- Notizie: 1943 · selezionate: 1801 · scartate: 142
+- Snapshot: 2026-12-28T16:10:57.807028Z
+- Notizie: 1944 · selezionate: 1802 · scartate: 142
 - Notizie con PoC: 154 · link PoC archiviati: 5073
 - PoC locali: 1333
 
 ## Giorni
 
-- [2026-12-28](2026-12-28.md) — 75 notizie
+- [2026-12-28](2026-12-28.md) — 76 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
@@ -67,13 +67,13 @@
 
 ## Categorie
 
-- **ai** — 455 notizie
+- **ai** — 456 notizie
 - **altro** — 71 notizie
 - **analisi** — 2 notizie
 - **breach** — 367 notizie
 - **cloud** — 200 notizie
 - **crypto** — 119 notizie
-- **difesa** — 351 notizie
+- **difesa** — 352 notizie
 - **identita** — 146 notizie
 - **malware** — 652 notizie
 - **mobile** — 87 notizie
@@ -91,7 +91,7 @@
 
 - **agendadigitale** — 25 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 181 notizie
+- **bleeping_gnews** — 182 notizie
 - **bleeping_mobile** — 17 notizie
 - **certagid** — 14 notizie
 - **checkpoint** — 18 notizie
@@ -525,6 +525,7 @@
 | [2026-12-28](2026-12-28.md) | Scartata | vulnerabilita | helpnet | CISOs on when to trust AI, which flaws need fixing first and where money should go |
 | [2026-12-28](2026-12-28.md) | Selezionata | breach | securityweek_gnews | Blackboard Breach Triggers Global Learning Platform Outage |
 | [2026-12-28](2026-12-28.md) | Selezionata | cloud | osssec | Apache Airflow providers: 11 CVEs fixed in recent provider releases |
+| [2026-12-28](2026-12-28.md) | Selezionata | difesa | bleeping_gnews | Anthropic removes Claude app system scanner after backlash |
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | hackernews | Anthropic engineer confirms putting a trojan in Claude Desktop |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | osssec | Announce: OpenSSH 10.7 released |
 | [2026-12-28](2026-12-28.md) | Selezionata | difesa | cybersecurity360 | Agenti AI, il controllo umano non tiene il passo delle segnalazioni |

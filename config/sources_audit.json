@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T16:03:54Z",
+  "generatedAt": "2026-12-28T16:13:19Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 27.6,
@@ -65,9 +65,9 @@
       "cve_items": 0,
       "discarded": 17,
       "hot": 0,
-      "items": 181,
-      "kept": 164,
-      "kept_ratio": 0.906,
+      "items": 182,
+      "kept": 165,
+      "kept_ratio": 0.907,
       "kind": "aggregator",
       "name": "BleepingComputer",
       "poc_items": 0,
