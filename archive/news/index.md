@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-28T14:10:53.601745Z
-- Notizie: 1913 · selezionate: 1776 · scartate: 137
+- Snapshot: 2026-12-28T14:21:10.701513Z
+- Notizie: 1914 · selezionate: 1776 · scartate: 138
 - Notizie con PoC: 153 · link PoC archiviati: 5027
 - PoC locali: 1287
 
 ## Giorni
 
-- [2026-12-28](2026-12-28.md) — 45 notizie
+- [2026-12-28](2026-12-28.md) — 46 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
@@ -84,7 +84,7 @@
 - **ricerca** — 247 notizie
 - **supply** — 52 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 827 notizie
+- **vulnerabilita** — 828 notizie
 - **webapp** — 273 notizie
 
 ## Fonti
@@ -99,7 +99,7 @@
 - **cisanews** — 5 notizie
 - **citizenlab** — 12 notizie
 - **cloudflareblog** — 15 notizie
-- **crowdstrike** — 11 notizie
+- **crowdstrike** — 12 notizie
 - **cyberscoop** — 22 notizie
 - **cybersecurity360** — 41 notizie
 - **darkreading** — 68 notizie
@@ -473,6 +473,7 @@
 | [2026-12-28](2026-12-28.md) | Selezionata | policy | securityweek_gnews | Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns |
 | [2026-12-28](2026-12-28.md) | Selezionata | difesa | cybersecurity360 | Dall’automobile alla rete elettrica, i rischi cyber nascosti nelle colonnine di ricarica |
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | securityaffairs | Cyberattacks Put Banks on Alert as AI Accelerates Threats Against Financial Institutions |
+| [2026-12-28](2026-12-28.md) | Scartata | vulnerabilita | crowdstrike | CrowdStrike Named a Visionary Leader in Two 2026 Frost Radar™ Reports for Exposure Management |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | thn | Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | thn | Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled |
 | [2026-12-28](2026-12-28.md) | Selezionata | difesa | helpnet | Companies give AI agents human-level access, often without a key security control |

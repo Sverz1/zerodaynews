@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T14:14:15Z",
+  "generatedAt": "2026-12-28T14:23:15Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 27.6,
@@ -211,15 +211,15 @@
       "weight": 90
     },
     "crowdstrike": {
-      "avg_score": 38.7,
+      "avg_score": 35.5,
       "breaking": 0,
       "commercial_interest": true,
       "cve_items": 2,
-      "discarded": 0,
+      "discarded": 1,
       "hot": 2,
-      "items": 11,
+      "items": 12,
       "kept": 11,
-      "kept_ratio": 1.0,
+      "kept_ratio": 0.917,
       "kind": "commercial_research",
       "name": "CrowdStrike",
       "poc_items": 2,
@@ -363,7 +363,7 @@
       "weight": 90
     },
     "hackernews": {
-      "avg_score": 13.8,
+      "avg_score": 13.7,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -1161,7 +1161,7 @@
       "weight": 78
     },
     "wired": {
-      "avg_score": 26.6,
+      "avg_score": 26.5,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
