@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-28T09:53:22Z
+Generated: 2026-12-28T10:09:09Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -13,7 +13,7 @@ Generated: 2026-12-28T09:53:22Z
 | Dark Reading (darkreading) | specialist_press | supplemental | 68 | 64 | 4 | 0 | 1 | 1 | 31.2 | 4 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 61 | 53 | 8 | 0 | 2 | 2 | 27.7 | 6 |
 | Security Affairs (securityaffairs) | independent_press | supplemental | 52 | 47 | 5 | 0 | 6 | 10 | 40.2 | 13 |
-| The Register (theregister) | independent_press | supplemental | 52 | 47 | 5 | 0 | 2 | 3 | 32.5 | 9 |
+| The Register (theregister) | independent_press | supplemental | 52 | 47 | 5 | 0 | 2 | 3 | 32.6 | 9 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 52 | 47 | 5 | 0 | 0 | 1 | 27.9 | 6 |
 | Wiz (wiz) | commercial_research | supplemental | 51 | 44 | 7 | 0 | 2 | 6 | 32.6 | 5 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 35 | 35 | 0 | 0 | 0 | 0 | 29.5 | 2 |
@@ -46,7 +46,7 @@ Generated: 2026-12-28T09:53:22Z
 | KrebsOnSecurity (krebsonsecurity) | specialist_press | supplemental | 11 | 11 | 0 | 0 | 0 | 0 | 31.0 | 1 |
 | PortSwigger Research (portswiggerresearch) | research | supplemental | 11 | 11 | 0 | 0 | 0 | 0 | 32.7 | 0 |
 | Qualys (qualys) | commercial_research | supplemental | 12 | 11 | 1 | 0 | 0 | 2 | 33.6 | 1 |
-| SANS ISC (sansisc) | research | supplemental | 11 | 11 | 0 | 0 | 0 | 0 | 25.4 | 0 |
+| SANS ISC (sansisc) | research | supplemental | 11 | 11 | 0 | 0 | 0 | 0 | 25.3 | 0 |
 | JFrog (jfrog) | commercial_research | supplemental | 10 | 10 | 0 | 0 | 0 | 0 | 29.4 | 0 |
 | Hack The Box (hackthebox) | commercial_research | supplemental | 10 | 9 | 1 | 0 | 1 | 1 | 31.2 | 1 |
 | Trail of Bits (trailofbits) | research | supplemental | 9 | 9 | 0 | 0 | 0 | 2 | 40.0 | 2 |
