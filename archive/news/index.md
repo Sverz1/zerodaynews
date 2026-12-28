@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-28T20:42:52.493740Z
-- Notizie: 1974 · selezionate: 1829 · scartate: 145
+- Snapshot: 2026-12-28T20:50:53.466963Z
+- Notizie: 1975 · selezionate: 1830 · scartate: 145
 - Notizie con PoC: 156 · link PoC archiviati: 5090
 - PoC locali: 1342
 
 ## Giorni
 
-- [2026-12-28](2026-12-28.md) — 107 notizie
+- [2026-12-28](2026-12-28.md) — 108 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
@@ -84,14 +84,14 @@
 - **ricerca** — 252 notizie
 - **supply** — 54 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 856 notizie
+- **vulnerabilita** — 857 notizie
 - **webapp** — 294 notizie
 
 ## Fonti
 
 - **agendadigitale** — 25 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 184 notizie
+- **bleeping_gnews** — 185 notizie
 - **bleeping_mobile** — 17 notizie
 - **certagid** — 14 notizie
 - **checkpoint** — 18 notizie
@@ -508,6 +508,7 @@
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | securityaffairs | INTERPOL ‘s Operation HAECHI VII Seizes USD 142 Million, Identifies 5,760 Suspects |
 | [2026-12-28](2026-12-28.md) | Scartata | altro | hackernews | I'm Exhausted |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | theregister | Hollywood-style cyberattacks became a reality in 2026, thanks to AI |
+| [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | bleeping_gnews | HaloPSA urges self-hosted users to go offline amid zero-day attacks |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | thn | Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public |
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | hackread | Hackers Exploit Microsoft IIS Vulnerability to Deploy NukeRAT C2 Framework |
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | thn | Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation |
