@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-28T12:01:26.851248Z
-- Notizie: 1906 · selezionate: 1769 · scartate: 137
+- Snapshot: 2026-12-28T12:11:07.626083Z
+- Notizie: 1907 · selezionate: 1770 · scartate: 137
 - Notizie con PoC: 153 · link PoC archiviati: 5027
 - PoC locali: 1287
 
 ## Giorni
 
-- [2026-12-28](2026-12-28.md) — 38 notizie
+- [2026-12-28](2026-12-28.md) — 39 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
@@ -67,7 +67,7 @@
 
 ## Categorie
 
-- **ai** — 449 notizie
+- **ai** — 450 notizie
 - **altro** — 68 notizie
 - **analisi** — 2 notizie
 - **breach** — 365 notizie
@@ -75,7 +75,7 @@
 - **crypto** — 113 notizie
 - **difesa** — 347 notizie
 - **identita** — 142 notizie
-- **malware** — 644 notizie
+- **malware** — 645 notizie
 - **mobile** — 86 notizie
 - **network** — 187 notizie
 - **ot** — 46 notizie
@@ -116,7 +116,7 @@
 - **jfrog** — 10 notizie
 - **kev** — 81 notizie
 - **krebsonsecurity** — 11 notizie
-- **malwarebytes** — 31 notizie
+- **malwarebytes** — 32 notizie
 - **metasploit** — 7 notizie
 - **metasploit_blog** — 4 notizie
 - **microsoft_security** — 17 notizie
@@ -481,6 +481,7 @@
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | hackernews | Anthropic engineer confirms putting a trojan in Claude Desktop |
 | [2026-12-28](2026-12-28.md) | Selezionata | difesa | cybersecurity360 | Affidarsi al solo SOC è un’illusione quando il problema è il debito accumulato |
 | [2026-12-28](2026-12-28.md) | Scartata | malware | malwarebytes | A week in security (December 21 - December 27) |
+| [2026-12-28](2026-12-28.md) | Selezionata | malware | malwarebytes | 2026: The year cybercriminals hired an AI workforce |
 | [2026-12-27](2026-12-27.md) | Selezionata | vulnerabilita | sansisc | Wireshark 5.0.1 Released, (Sun, Dec 27th) |
 | [2026-12-27](2026-12-27.md) | Selezionata | breach | hackernews | Windows 3.1 source code leaked |
 | [2026-12-27](2026-12-27.md) | Selezionata | breach | bleeping_mobile | Vodafone data breach exposes banking details of some UK customers |

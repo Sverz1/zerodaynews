@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-28T12:03:46Z
+Generated: 2026-12-28T12:15:00Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -20,9 +20,9 @@ Generated: 2026-12-28T12:03:46Z
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 39 | 34 | 5 | 0 | 0 | 0 | 28.2 | 2 |
 | Hacker News (hackernews) | aggregator | discovery | 61 | 33 | 28 | 0 | 0 | 0 | 13.8 | 5 |
 | CISA (cisa) | authority | core | 31 | 31 | 0 | 0 | 7 | 9 | 64.8 | 4 |
+| Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 32 | 27 | 5 | 0 | 0 | 0 | 25.7 | 6 |
 | Sysdig (sysdig) | commercial_research | supplemental | 29 | 27 | 2 | 0 | 0 | 4 | 33.1 | 4 |
 | Wired Security (wired) | independent_press | supplemental | 29 | 27 | 2 | 0 | 0 | 0 | 26.6 | 0 |
-| Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 31 | 26 | 5 | 0 | 0 | 0 | 25.4 | 6 |
 | The Record (record) | independent_press | supplemental | 26 | 26 | 0 | 0 | 0 | 1 | 31.7 | 5 |
 | Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 25 | 25 | 0 | 0 | 0 | 0 | 27.7 | 2 |
 | Hackread (hackread) | independent_press | supplemental | 31 | 25 | 6 | 0 | 0 | 1 | 27.8 | 3 |
