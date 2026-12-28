@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-28T09:31:15.070622Z
-- Notizie: 1897 · selezionate: 1762 · scartate: 135
+- Snapshot: 2026-12-28T09:40:52.372852Z
+- Notizie: 1898 · selezionate: 1763 · scartate: 135
 - Notizie con PoC: 153 · link PoC archiviati: 5027
 - PoC locali: 1287
 
 ## Giorni
 
-- [2026-12-28](2026-12-28.md) — 29 notizie
+- [2026-12-28](2026-12-28.md) — 30 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
@@ -71,21 +71,21 @@
 - **altro** — 66 notizie
 - **analisi** — 2 notizie
 - **breach** — 362 notizie
-- **cloud** — 195 notizie
+- **cloud** — 196 notizie
 - **crypto** — 113 notizie
 - **difesa** — 347 notizie
 - **identita** — 142 notizie
-- **malware** — 639 notizie
+- **malware** — 640 notizie
 - **mobile** — 86 notizie
 - **network** — 187 notizie
 - **ot** — 46 notizie
 - **policy** — 146 notizie
-- **redteam** — 592 notizie
+- **redteam** — 593 notizie
 - **ricerca** — 247 notizie
 - **supply** — 52 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 825 notizie
-- **webapp** — 271 notizie
+- **vulnerabilita** — 826 notizie
+- **webapp** — 272 notizie
 
 ## Fonti
 
@@ -107,7 +107,7 @@
 - **fulldisclosure** — 35 notizie
 - **githubsecurity** — 4 notizie
 - **hackernews** — 59 notizie
-- **hackread** — 29 notizie
+- **hackread** — 30 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 61 notizie
 - **helpnet_mobile** — 6 notizie
@@ -458,6 +458,7 @@
 | [2026-12-28](2026-12-28.md) | Selezionata | breach | thn | Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved |
 | [2026-12-28](2026-12-28.md) | Scartata | altro | hackernews | I'm Exhausted |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | thn | Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public |
+| [2026-12-28](2026-12-28.md) | Selezionata | malware | hackread | Hackers Exploit Microsoft IIS Vulnerability to Deploy NukeRAT C2 Framework |
 | [2026-12-28](2026-12-28.md) | Selezionata | cloud | helpnet | Free open-source scanner finds AWS roles that can make themselves admin |
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | securityaffairs | EZTV Hacked: Hundreds of TV Downloads Swapped for Windows Malware |
 | [2026-12-28](2026-12-28.md) | Selezionata | policy | securityweek_gnews | Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns |
