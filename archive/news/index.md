@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-28T05:31:08.374210Z
-- Notizie: 1884 · selezionate: 1752 · scartate: 132
+- Snapshot: 2026-12-28T05:40:52.528673Z
+- Notizie: 1885 · selezionate: 1752 · scartate: 133
 - Notizie con PoC: 153 · link PoC archiviati: 5026
 - PoC locali: 1286
 
 ## Giorni
 
-- [2026-12-28](2026-12-28.md) — 16 notizie
+- [2026-12-28](2026-12-28.md) — 17 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
@@ -67,7 +67,7 @@
 
 ## Categorie
 
-- **ai** — 443 notizie
+- **ai** — 444 notizie
 - **altro** — 65 notizie
 - **analisi** — 2 notizie
 - **breach** — 359 notizie
@@ -78,13 +78,13 @@
 - **malware** — 636 notizie
 - **mobile** — 85 notizie
 - **network** — 186 notizie
-- **ot** — 45 notizie
+- **ot** — 46 notizie
 - **policy** — 145 notizie
 - **redteam** — 590 notizie
 - **ricerca** — 246 notizie
 - **supply** — 52 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 821 notizie
+- **vulnerabilita** — 822 notizie
 - **webapp** — 269 notizie
 
 ## Fonti
@@ -109,7 +109,7 @@
 - **hackernews** — 58 notizie
 - **hackread** — 29 notizie
 - **hackthebox** — 10 notizie
-- **helpnet** — 58 notizie
+- **helpnet** — 59 notizie
 - **helpnet_mobile** — 6 notizie
 - **infosecuritymag** — 235 notizie
 - **intruder** — 5 notizie
@@ -458,6 +458,7 @@
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | thn | Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | thn | Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | osssec | CVE-2026-159183: SQL::Abstract versions from 1.69 before 2.000004 for Perl allow SQL injection via a hashref column value in insert and update |
+| [2026-12-28](2026-12-28.md) | Scartata | vulnerabilita | helpnet | CISOs on when to trust AI, which flaws need fixing first and where money should go |
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | hackernews | Anthropic engineer confirms putting a trojan in Claude Desktop |
 | [2026-12-27](2026-12-27.md) | Selezionata | vulnerabilita | sansisc | Wireshark 5.0.1 Released, (Sun, Dec 27th) |
 | [2026-12-27](2026-12-27.md) | Selezionata | breach | hackernews | Windows 3.1 source code leaked |
