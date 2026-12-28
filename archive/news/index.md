@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-28T03:10:54.713927Z
-- Notizie: 1878 · selezionate: 1747 · scartate: 131
-- Notizie con PoC: 152 · link PoC archiviati: 5025
-- PoC locali: 1285
+- Snapshot: 2026-12-28T03:20:53.907623Z
+- Notizie: 1879 · selezionate: 1748 · scartate: 131
+- Notizie con PoC: 153 · link PoC archiviati: 5026
+- PoC locali: 1286
 
 ## Giorni
 
-- [2026-12-28](2026-12-28.md) — 10 notizie
+- [2026-12-28](2026-12-28.md) — 11 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
@@ -80,11 +80,11 @@
 - **network** — 186 notizie
 - **ot** — 45 notizie
 - **policy** — 144 notizie
-- **redteam** — 588 notizie
+- **redteam** — 589 notizie
 - **ricerca** — 245 notizie
 - **supply** — 52 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 818 notizie
+- **vulnerabilita** — 819 notizie
 - **webapp** — 268 notizie
 
 ## Fonti
@@ -141,7 +141,7 @@
 - **thecyberexpress** — 18 notizie
 - **thedfirreport** — 1 notizie
 - **theregister** — 52 notizie
-- **thn** — 98 notizie
+- **thn** — 99 notizie
 - **trailofbits** — 9 notizie
 - **unit42** — 18 notizie
 - **watchtowr** — 1 notizie
@@ -392,6 +392,7 @@
 - **CVE-2026-160350** — 1 notizie
 - **CVE-2026-160589** — 1 notizie
 - **CVE-2026-160590** — 1 notizie
+- **CVE-2026-160591** — 1 notizie
 - **CVE-2026-20961** — 1 notizie
 - **CVE-2026-23871** — 1 notizie
 - **CVE-2026-33859** — 1 notizie
@@ -443,6 +444,7 @@
 | Data | Stato | Categoria | Fonte | Titolo |
 | --- | --- | --- | --- | --- |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | osssec | [vim-security] security advisories for Vim |
+| [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | thn | Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks |
 | [2026-12-28](2026-12-28.md) | Selezionata | identita | fulldisclosure | SCHUTZWERK-SA-2026-003: Insecure Password Hashing Algorithm in Novalys Visual Guard Repository |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | fulldisclosure | SCHUTZWERK-SA-2026-002: Privilege Escalation in Novalys Visual Guard Database through Role Misconfiguration |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | fulldisclosure | Linux Kernel All Supported Versions -- USB DesignWare Hi-Speed OTG (DWC2) Non-Isochronous Descriptor-DMA Chain-Limit Out-of-Bounds Write |
