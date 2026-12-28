@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-28T18:31:19.724850Z
-- Notizie: 1958 · selezionate: 1816 · scartate: 142
+- Snapshot: 2026-12-28T18:40:56.102688Z
+- Notizie: 1959 · selezionate: 1816 · scartate: 143
 - Notizie con PoC: 154 · link PoC archiviati: 5073
 - PoC locali: 1333
 
 ## Giorni
 
-- [2026-12-28](2026-12-28.md) — 90 notizie
+- [2026-12-28](2026-12-28.md) — 91 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
@@ -75,7 +75,7 @@
 - **crypto** — 122 notizie
 - **difesa** — 354 notizie
 - **identita** — 147 notizie
-- **malware** — 659 notizie
+- **malware** — 660 notizie
 - **mobile** — 87 notizie
 - **network** — 196 notizie
 - **ot** — 46 notizie
@@ -106,7 +106,7 @@
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 35 notizie
 - **githubsecurity** — 4 notizie
-- **hackernews** — 65 notizie
+- **hackernews** — 66 notizie
 - **hackread** — 35 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 61 notizie
@@ -465,6 +465,7 @@
 | [2026-12-28](2026-12-28.md) | Selezionata | breach | hackread | Vodafone Data Breach Affects Up to 25,000 UK Customers |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | thn | Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks |
 | [2026-12-28](2026-12-28.md) | Selezionata | altro | hackernews | University of Arizona Systems Down After Cybersecurity Incident |
+| [2026-12-28](2026-12-28.md) | Scartata | malware | hackernews | US launches strike on Cuba |
 | [2026-12-28](2026-12-28.md) | Scartata | altro | hackernews | US Has Attacked Cuba |
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | securityweek_gnews | UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack |
 | [2026-12-28](2026-12-28.md) | Scartata | difesa | helpnet | The old data you delete today could be what AI needs tomorrow |
