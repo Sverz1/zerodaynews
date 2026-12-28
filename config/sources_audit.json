@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T17:04:19Z",
+  "generatedAt": "2026-12-28T17:14:17Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 27.6,
@@ -363,7 +363,7 @@
       "weight": 90
     },
     "hackernews": {
-      "avg_score": 13.9,
+      "avg_score": 13.8,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -781,22 +781,22 @@
       "weight": 72
     },
     "record": {
-      "avg_score": 32.7,
+      "avg_score": 32.9,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
       "discarded": 0,
       "hot": 0,
-      "items": 29,
-      "kept": 29,
+      "items": 30,
+      "kept": 30,
       "kept_ratio": 1.0,
       "kind": "independent_press",
       "name": "The Record",
       "poc_items": 1,
-      "primary_stories": 1,
+      "primary_stories": 2,
       "role": "reporting",
       "status": "supplemental",
-      "stories": 5,
+      "stories": 6,
       "weight": 82
     },
     "ret2": {

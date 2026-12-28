@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-28T17:01:27.452216Z
-- Notizie: 1956 · selezionate: 1814 · scartate: 142
+- Snapshot: 2026-12-28T17:11:26.800206Z
+- Notizie: 1957 · selezionate: 1815 · scartate: 142
 - Notizie con PoC: 154 · link PoC archiviati: 5073
 - PoC locali: 1333
 
 ## Giorni
 
-- [2026-12-28](2026-12-28.md) — 88 notizie
+- [2026-12-28](2026-12-28.md) — 89 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
@@ -75,7 +75,7 @@
 - **crypto** — 122 notizie
 - **difesa** — 354 notizie
 - **identita** — 147 notizie
-- **malware** — 657 notizie
+- **malware** — 658 notizie
 - **mobile** — 87 notizie
 - **network** — 196 notizie
 - **ot** — 46 notizie
@@ -127,7 +127,7 @@
 - **projectzero** — 5 notizie
 - **qualys** — 12 notizie
 - **rapid7** — 21 notizie
-- **record** — 29 notizie
+- **record** — 30 notizie
 - **sansisc** — 11 notizie
 - **securelist** — 14 notizie
 - **securityaffairs** — 55 notizie
@@ -507,6 +507,7 @@
 | [2026-12-28](2026-12-28.md) | Selezionata | policy | securityweek_gnews | Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns |
 | [2026-12-28](2026-12-28.md) | Selezionata | difesa | cybersecurity360 | Dall’automobile alla rete elettrica, i rischi cyber nascosti nelle colonnine di ricarica |
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | securityaffairs | Cyberattacks Put Banks on Alert as AI Accelerates Threats Against Financial Institutions |
+| [2026-12-28](2026-12-28.md) | Selezionata | malware | record | Cyberattack on Krakow disrupts parking payments, municipal services |
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | thn | CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo |
 | [2026-12-28](2026-12-28.md) | Scartata | vulnerabilita | crowdstrike | CrowdStrike Named a Visionary Leader in Two 2026 Frost Radar™ Reports for Exposure Management |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | thn | Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups |
