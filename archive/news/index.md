@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-28T16:21:16.846530Z
-- Notizie: 1945 · selezionate: 1803 · scartate: 142
+- Snapshot: 2026-12-28T16:31:14.232186Z
+- Notizie: 1952 · selezionate: 1810 · scartate: 142
 - Notizie con PoC: 154 · link PoC archiviati: 5073
 - PoC locali: 1333
 
 ## Giorni
 
-- [2026-12-28](2026-12-28.md) — 77 notizie
+- [2026-12-28](2026-12-28.md) — 84 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
@@ -67,31 +67,31 @@
 
 ## Categorie
 
-- **ai** — 456 notizie
+- **ai** — 461 notizie
 - **altro** — 71 notizie
 - **analisi** — 2 notizie
-- **breach** — 367 notizie
-- **cloud** — 200 notizie
-- **crypto** — 119 notizie
-- **difesa** — 352 notizie
-- **identita** — 146 notizie
-- **malware** — 653 notizie
+- **breach** — 369 notizie
+- **cloud** — 202 notizie
+- **crypto** — 120 notizie
+- **difesa** — 354 notizie
+- **identita** — 147 notizie
+- **malware** — 657 notizie
 - **mobile** — 87 notizie
-- **network** — 195 notizie
+- **network** — 196 notizie
 - **ot** — 46 notizie
-- **policy** — 149 notizie
-- **redteam** — 614 notizie
-- **ricerca** — 247 notizie
-- **supply** — 52 notizie
+- **policy** — 150 notizie
+- **redteam** — 615 notizie
+- **ricerca** — 249 notizie
+- **supply** — 54 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 848 notizie
-- **webapp** — 289 notizie
+- **vulnerabilita** — 849 notizie
+- **webapp** — 290 notizie
 
 ## Fonti
 
 - **agendadigitale** — 25 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 182 notizie
+- **bleeping_gnews** — 183 notizie
 - **bleeping_mobile** — 17 notizie
 - **certagid** — 14 notizie
 - **checkpoint** — 18 notizie
@@ -107,7 +107,7 @@
 - **fulldisclosure** — 35 notizie
 - **githubsecurity** — 4 notizie
 - **hackernews** — 65 notizie
-- **hackread** — 34 notizie
+- **hackread** — 35 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 61 notizie
 - **helpnet_mobile** — 6 notizie
@@ -141,9 +141,9 @@
 - **thecyberexpress** — 19 notizie
 - **thedfirreport** — 1 notizie
 - **theregister** — 53 notizie
-- **thn** — 103 notizie
+- **thn** — 107 notizie
 - **trailofbits** — 9 notizie
-- **unit42** — 19 notizie
+- **unit42** — 20 notizie
 - **watchtowr** — 1 notizie
 - **welivesecurity** — 52 notizie
 - **wired** — 29 notizie
@@ -473,10 +473,12 @@
 | [2026-12-28](2026-12-28.md) | Selezionata | breach | hackread | Sompo Japan Warns of Up to 27.57M Records Exposed in Second Vendor Breach |
 | [2026-12-28](2026-12-28.md) | Selezionata | identita | fulldisclosure | SCHUTZWERK-SA-2026-003: Insecure Password Hashing Algorithm in Novalys Visual Guard Repository |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | fulldisclosure | SCHUTZWERK-SA-2026-002: Privilege Escalation in Novalys Visual Guard Database through Role Misconfiguration |
+| [2026-12-28](2026-12-28.md) | Selezionata | malware | thn | React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget |
 | [2026-12-28](2026-12-28.md) | Selezionata | identita | hackread | Passkeys Explained: A Faster, Safer Way to Log Into Your Crypto Account |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | securityweek_gnews | PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks |
 | [2026-12-28](2026-12-28.md) | Scartata | altro | hackernews | OpenSSH 10.7 Released |
 | [2026-12-28](2026-12-28.md) | Scartata | altro | hackernews | NetHack 5.0.1 |
+| [2026-12-28](2026-12-28.md) | Selezionata | breach | bleeping_gnews | Mistral AI discloses breach, asks users to rotate credentials |
 | [2026-12-28](2026-12-28.md) | Selezionata | breach | securityweek_gnews | Mistral AI Discloses Security Breach Affecting Vibe Users |
 | [2026-12-28](2026-12-28.md) | Selezionata | cloud | bleeping_gnews | Microsoft to disable Exchange Online basic auth by default in January |
 | [2026-12-28](2026-12-28.md) | Selezionata | cloud | bleeping_gnews | Microsoft Teams now lets admins block custom file extensions |
@@ -494,12 +496,15 @@
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | theregister | Hollywood-style cyberattacks became a reality in 2026, thanks to AI |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | thn | Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public |
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | hackread | Hackers Exploit Microsoft IIS Vulnerability to Deploy NukeRAT C2 Framework |
+| [2026-12-28](2026-12-28.md) | Selezionata | malware | thn | Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation |
+| [2026-12-28](2026-12-28.md) | Selezionata | difesa | thn | Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic |
 | [2026-12-28](2026-12-28.md) | Selezionata | policy | record | French law firm whose clients include Telegram’s Durov confirms cyberattack |
 | [2026-12-28](2026-12-28.md) | Selezionata | cloud | helpnet | Free open-source scanner finds AWS roles that can make themselves admin |
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | securityaffairs | EZTV Hacked: Hundreds of TV Downloads Swapped for Windows Malware |
 | [2026-12-28](2026-12-28.md) | Selezionata | policy | securityweek_gnews | Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns |
 | [2026-12-28](2026-12-28.md) | Selezionata | difesa | cybersecurity360 | Dall’automobile alla rete elettrica, i rischi cyber nascosti nelle colonnine di ricarica |
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | securityaffairs | Cyberattacks Put Banks on Alert as AI Accelerates Threats Against Financial Institutions |
+| [2026-12-28](2026-12-28.md) | Selezionata | malware | thn | CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo |
 | [2026-12-28](2026-12-28.md) | Scartata | vulnerabilita | crowdstrike | CrowdStrike Named a Visionary Leader in Two 2026 Frost Radar™ Reports for Exposure Management |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | thn | Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | thn | Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled |
@@ -532,6 +537,8 @@
 | [2026-12-28](2026-12-28.md) | Selezionata | difesa | cybersecurity360 | Affidarsi al solo SOC è un’illusione quando il problema è il debito accumulato |
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | bleeping_gnews | Academic publishing giant Springer Nature hit by cyberattack |
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | unit42 | Abuse with RMMs: The Needle in a Haystack |
+| [2026-12-28](2026-12-28.md) | Selezionata | malware | unit42 | Abuse With RMMs: The Needle in a Haystack |
+| [2026-12-28](2026-12-28.md) | Selezionata | ricerca | hackread | AI threat detection: how it works and where it falls short for SOC teams |
 | [2026-12-28](2026-12-28.md) | Scartata | malware | malwarebytes | A week in security (December 21 - December 27) |
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | hackernews | A SpaceX Odyssey: Hacking the Starlink User Terminal |
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | checkpoint | 28th December - Threat Intelligence Report |
@@ -1996,8 +2003,8 @@
 | [2026-12-02](2026-12-02.md) | Selezionata | ricerca | unit42 | Perspectives on the Cryptographic Threat Horizon |
 | [2026-12-02](2026-12-02.md) | Selezionata | breach | bleeping_gnews | Osaic Wealth data breach impacts personal info of 3.3 million people |
 | [2026-12-02](2026-12-02.md) | Selezionata | breach | securityweek_gnews | Osaic Wealth Data Breach Affects 3.3 Million Individuals |
-| [2026-12-02](2026-12-02.md) | Selezionata | mobile | bleeping_mobile | New TZRat Android malware silently livestreams victims’ screens |
 | [2026-12-02](2026-12-02.md) | Selezionata | mobile | bleeping_gnews | New TZRat Android malware silently livestreams victims’ screens |
+| [2026-12-02](2026-12-02.md) | Selezionata | mobile | bleeping_mobile | New TZRat Android malware silently livestreams victims’ screens |
 | [2026-12-02](2026-12-02.md) | Selezionata | ot | unit42 | Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems |
 | [2026-12-02](2026-12-02.md) | Selezionata | policy | krebsonsecurity | Lawmakers Probe Data Security at ID Verification Firms |
 | [2026-12-02](2026-12-02.md) | Selezionata | ricerca | cisanews | Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities |
