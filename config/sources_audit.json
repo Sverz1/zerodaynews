@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T16:53:36Z",
+  "generatedAt": "2026-12-28T17:04:19Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 27.6,
@@ -230,14 +230,14 @@
       "weight": 72
     },
     "cyberscoop": {
-      "avg_score": 30.1,
+      "avg_score": 30.4,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
       "discarded": 0,
       "hot": 0,
-      "items": 22,
-      "kept": 22,
+      "items": 23,
+      "kept": 23,
       "kept_ratio": 1.0,
       "kind": "independent_press",
       "name": "CyberScoop",
@@ -667,14 +667,14 @@
       "weight": 84
     },
     "osssec": {
-      "avg_score": 44.6,
+      "avg_score": 44.5,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 81,
       "discarded": 3,
       "hot": 0,
-      "items": 106,
-      "kept": 103,
+      "items": 107,
+      "kept": 104,
       "kept_ratio": 0.972,
       "kind": "community",
       "name": "oss-sec",
@@ -781,14 +781,14 @@
       "weight": 72
     },
     "record": {
-      "avg_score": 32.3,
+      "avg_score": 32.7,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
       "discarded": 0,
       "hot": 0,
-      "items": 28,
-      "kept": 28,
+      "items": 29,
+      "kept": 29,
       "kept_ratio": 1.0,
       "kind": "independent_press",
       "name": "The Record",
@@ -1047,7 +1047,7 @@
       "weight": 78
     },
     "theregister": {
-      "avg_score": 32.5,
+      "avg_score": 32.6,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 3,

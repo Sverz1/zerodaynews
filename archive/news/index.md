@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-28T16:50:51.340505Z
-- Notizie: 1953 · selezionate: 1811 · scartate: 142
+- Snapshot: 2026-12-28T17:01:27.452216Z
+- Notizie: 1956 · selezionate: 1814 · scartate: 142
 - Notizie con PoC: 154 · link PoC archiviati: 5073
 - PoC locali: 1333
 
 ## Giorni
 
-- [2026-12-28](2026-12-28.md) — 85 notizie
+- [2026-12-28](2026-12-28.md) — 88 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
@@ -67,25 +67,25 @@
 
 ## Categorie
 
-- **ai** — 462 notizie
+- **ai** — 463 notizie
 - **altro** — 72 notizie
 - **analisi** — 2 notizie
-- **breach** — 369 notizie
+- **breach** — 370 notizie
 - **cloud** — 202 notizie
-- **crypto** — 120 notizie
+- **crypto** — 122 notizie
 - **difesa** — 354 notizie
 - **identita** — 147 notizie
 - **malware** — 657 notizie
 - **mobile** — 87 notizie
 - **network** — 196 notizie
 - **ot** — 46 notizie
-- **policy** — 150 notizie
-- **redteam** — 615 notizie
+- **policy** — 151 notizie
+- **redteam** — 616 notizie
 - **ricerca** — 249 notizie
 - **supply** — 54 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 849 notizie
-- **webapp** — 290 notizie
+- **vulnerabilita** — 850 notizie
+- **webapp** — 291 notizie
 
 ## Fonti
 
@@ -100,7 +100,7 @@
 - **citizenlab** — 12 notizie
 - **cloudflareblog** — 15 notizie
 - **crowdstrike** — 12 notizie
-- **cyberscoop** — 22 notizie
+- **cyberscoop** — 23 notizie
 - **cybersecurity360** — 41 notizie
 - **darkreading** — 69 notizie
 - **exploitdb** — 1 notizie
@@ -121,13 +121,13 @@
 - **metasploit_blog** — 4 notizie
 - **microsoft_security** — 17 notizie
 - **offsec** — 16 notizie
-- **osssec** — 106 notizie
+- **osssec** — 107 notizie
 - **portswiggerresearch** — 11 notizie
 - **projectdiscovery** — 1 notizie
 - **projectzero** — 5 notizie
 - **qualys** — 12 notizie
 - **rapid7** — 21 notizie
-- **record** — 28 notizie
+- **record** — 29 notizie
 - **sansisc** — 11 notizie
 - **securelist** — 14 notizie
 - **securityaffairs** — 55 notizie
@@ -498,7 +498,9 @@
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | thn | Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public |
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | hackread | Hackers Exploit Microsoft IIS Vulnerability to Deploy NukeRAT C2 Framework |
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | thn | Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation |
+| [2026-12-28](2026-12-28.md) | Selezionata | policy | cyberscoop | Google is putting crypto-cracking guardrails on Gemini |
 | [2026-12-28](2026-12-28.md) | Selezionata | difesa | thn | Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic |
+| [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | osssec | Fwd: [exim-announce] Exim Security Release - 4.100.4 |
 | [2026-12-28](2026-12-28.md) | Selezionata | policy | record | French law firm whose clients include Telegram’s Durov confirms cyberattack |
 | [2026-12-28](2026-12-28.md) | Selezionata | cloud | helpnet | Free open-source scanner finds AWS roles that can make themselves admin |
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | securityaffairs | EZTV Hacked: Hundreds of TV Downloads Swapped for Windows Malware |
@@ -510,6 +512,7 @@
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | thn | Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | thn | Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled |
 | [2026-12-28](2026-12-28.md) | Selezionata | difesa | helpnet | Companies give AI agents human-level access, often without a key security control |
+| [2026-12-28](2026-12-28.md) | Selezionata | breach | record | Coinbase confirms security incident after $84 million stolen on Christmas Day |
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | thecyberexpress | Coinbase Confirms Christmas Day Hack, $86.4M in Crypto Withdrawals Reported |
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | record | Christmas cyberattack on Krakow disrupts parking payments, municipal services |
 | [2026-12-28](2026-12-28.md) | Selezionata | breach | securityweek_gnews | Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026 |
