@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T15:24:21Z",
+  "generatedAt": "2026-12-28T15:34:44Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 27.6,
@@ -59,14 +59,14 @@
       "weight": 72
     },
     "bleeping_gnews": {
-      "avg_score": 27.8,
+      "avg_score": 27.9,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
       "discarded": 17,
       "hot": 0,
-      "items": 180,
-      "kept": 163,
+      "items": 181,
+      "kept": 164,
       "kept_ratio": 0.906,
       "kind": "aggregator",
       "name": "BleepingComputer",
@@ -378,19 +378,19 @@
       "primary_stories": 2,
       "role": "discovery",
       "status": "discovery",
-      "stories": 5,
+      "stories": 4,
       "weight": 48
     },
     "hackread": {
-      "avg_score": 28.0,
+      "avg_score": 27.6,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
-      "discarded": 6,
+      "discarded": 7,
       "hot": 0,
-      "items": 32,
-      "kept": 26,
-      "kept_ratio": 0.812,
+      "items": 34,
+      "kept": 27,
+      "kept_ratio": 0.794,
       "kind": "independent_press",
       "name": "Hackread",
       "poc_items": 1,
@@ -667,22 +667,22 @@
       "weight": 84
     },
     "osssec": {
-      "avg_score": 43.6,
+      "avg_score": 44.6,
       "breaking": 0,
       "commercial_interest": false,
-      "cve_items": 71,
+      "cve_items": 79,
       "discarded": 3,
       "hot": 0,
-      "items": 96,
-      "kept": 93,
-      "kept_ratio": 0.969,
+      "items": 104,
+      "kept": 101,
+      "kept_ratio": 0.971,
       "kind": "community",
       "name": "oss-sec",
-      "poc_items": 3,
-      "primary_stories": 3,
+      "poc_items": 4,
+      "primary_stories": 2,
       "role": "community",
       "status": "supplemental",
-      "stories": 5,
+      "stories": 4,
       "weight": 62
     },
     "portswiggerresearch": {
@@ -990,7 +990,7 @@
       "weight": 72
     },
     "tenable": {
-      "avg_score": 44.4,
+      "avg_score": 44.3,
       "breaking": 2,
       "commercial_interest": true,
       "cve_items": 5,

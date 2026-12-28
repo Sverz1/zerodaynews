@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-28T15:21:17.619692Z
-- Notizie: 1929 · selezionate: 1788 · scartate: 141
-- Notizie con PoC: 153 · link PoC archiviati: 5027
-- PoC locali: 1287
+- Snapshot: 2026-12-28T15:31:11.650141Z
+- Notizie: 1940 · selezionate: 1798 · scartate: 142
+- Notizie con PoC: 154 · link PoC archiviati: 5073
+- PoC locali: 1333
 
 ## Giorni
 
-- [2026-12-28](2026-12-28.md) — 61 notizie
+- [2026-12-28](2026-12-28.md) — 72 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
@@ -70,28 +70,28 @@
 - **ai** — 455 notizie
 - **altro** — 71 notizie
 - **analisi** — 2 notizie
-- **breach** — 366 notizie
-- **cloud** — 199 notizie
-- **crypto** — 116 notizie
-- **difesa** — 350 notizie
-- **identita** — 145 notizie
-- **malware** — 650 notizie
+- **breach** — 367 notizie
+- **cloud** — 200 notizie
+- **crypto** — 119 notizie
+- **difesa** — 351 notizie
+- **identita** — 146 notizie
+- **malware** — 651 notizie
 - **mobile** — 87 notizie
-- **network** — 190 notizie
+- **network** — 193 notizie
 - **ot** — 46 notizie
-- **policy** — 148 notizie
-- **redteam** — 603 notizie
+- **policy** — 149 notizie
+- **redteam** — 611 notizie
 - **ricerca** — 247 notizie
 - **supply** — 52 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 837 notizie
-- **webapp** — 278 notizie
+- **vulnerabilita** — 845 notizie
+- **webapp** — 287 notizie
 
 ## Fonti
 
 - **agendadigitale** — 25 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 180 notizie
+- **bleeping_gnews** — 181 notizie
 - **bleeping_mobile** — 17 notizie
 - **certagid** — 14 notizie
 - **checkpoint** — 18 notizie
@@ -107,7 +107,7 @@
 - **fulldisclosure** — 35 notizie
 - **githubsecurity** — 4 notizie
 - **hackernews** — 64 notizie
-- **hackread** — 32 notizie
+- **hackread** — 34 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 61 notizie
 - **helpnet_mobile** — 6 notizie
@@ -121,7 +121,7 @@
 - **metasploit_blog** — 4 notizie
 - **microsoft_security** — 17 notizie
 - **offsec** — 16 notizie
-- **osssec** — 96 notizie
+- **osssec** — 104 notizie
 - **portswiggerresearch** — 11 notizie
 - **projectdiscovery** — 1 notizie
 - **projectzero** — 5 notizie
@@ -162,6 +162,7 @@
 - **CVE-2023-25914** — 1 notizie
 - **CVE-2023-25915** — 1 notizie
 - **CVE-2023-27351** — 1 notizie
+- **CVE-2023-44487** — 1 notizie
 - **CVE-2023-45648** — 2 notizie
 - **CVE-2024-25420** — 1 notizie
 - **CVE-2024-25608** — 1 notizie
@@ -284,7 +285,10 @@
 - **CVE-2026-134905** — 1 notizie
 - **CVE-2026-134906** — 1 notizie
 - **CVE-2026-134911** — 1 notizie
+- **CVE-2026-135274** — 1 notizie
 - **CVE-2026-135312** — 1 notizie
+- **CVE-2026-135460** — 1 notizie
+- **CVE-2026-135461** — 1 notizie
 - **CVE-2026-136161** — 1 notizie
 - **CVE-2026-136162** — 1 notizie
 - **CVE-2026-136716** — 1 notizie
@@ -292,7 +296,9 @@
 - **CVE-2026-137445** — 1 notizie
 - **CVE-2026-137843** — 1 notizie
 - **CVE-2026-137897** — 1 notizie
+- **CVE-2026-137904** — 1 notizie
 - **CVE-2026-138442** — 4 notizie
+- **CVE-2026-139910** — 1 notizie
 - **CVE-2026-139934** — 2 notizie
 - **CVE-2026-140097** — 2 notizie
 - **CVE-2026-140125** — 1 notizie
@@ -325,6 +331,7 @@
 - **CVE-2026-146868** — 3 notizie
 - **CVE-2026-146879** — 2 notizie
 - **CVE-2026-146888** — 2 notizie
+- **CVE-2026-146959** — 1 notizie
 - **CVE-2026-147182** — 1 notizie
 - **CVE-2026-147194** — 1 notizie
 - **CVE-2026-147195** — 1 notizie
@@ -363,6 +370,8 @@
 - **CVE-2026-152654** — 1 notizie
 - **CVE-2026-154269** — 2 notizie
 - **CVE-2026-154396** — 1 notizie
+- **CVE-2026-154397** — 1 notizie
+- **CVE-2026-154398** — 1 notizie
 - **CVE-2026-155034** — 1 notizie
 - **CVE-2026-155035** — 1 notizie
 - **CVE-2026-155036** — 1 notizie
@@ -449,6 +458,7 @@
 | Data | Stato | Categoria | Fonte | Titolo |
 | --- | --- | --- | --- | --- |
 | [2026-12-28](2026-12-28.md) | Scartata | vulnerabilita | osssec | librelp: librelp: a TLS certificate for another name can pass as a permitted peer in name authentication mode (GHSA-8g48-c54p-7hm7) |
+| [2026-12-28](2026-12-28.md) | Scartata | difesa | hackread | eCurrency (ECR) Wallets: How to Verify Official Apps and Protect Your Keys |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | osssec | [vim-security] security advisories for Vim |
 | [2026-12-28](2026-12-28.md) | Selezionata | breach | hackread | Vodafone Data Breach Affects Up to 25,000 UK Customers |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | thn | Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks |
@@ -457,6 +467,7 @@
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | securityweek_gnews | UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack |
 | [2026-12-28](2026-12-28.md) | Scartata | difesa | helpnet | The old data you delete today could be what AI needs tomorrow |
 | [2026-12-28](2026-12-28.md) | Scartata | policy | wired | The Most Dangerous People on the Internet in 2026 |
+| [2026-12-28](2026-12-28.md) | Selezionata | breach | hackread | Sompo Japan Warns of Up to 27.57M Records Exposed in Second Vendor Breach |
 | [2026-12-28](2026-12-28.md) | Selezionata | identita | fulldisclosure | SCHUTZWERK-SA-2026-003: Insecure Password Hashing Algorithm in Novalys Visual Guard Repository |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | fulldisclosure | SCHUTZWERK-SA-2026-002: Privilege Escalation in Novalys Visual Guard Database through Role Misconfiguration |
 | [2026-12-28](2026-12-28.md) | Selezionata | identita | hackread | Passkeys Explained: A Faster, Safer Way to Log Into Your Crypto Account |
@@ -464,6 +475,7 @@
 | [2026-12-28](2026-12-28.md) | Scartata | altro | hackernews | OpenSSH 10.7 Released |
 | [2026-12-28](2026-12-28.md) | Scartata | altro | hackernews | NetHack 5.0.1 |
 | [2026-12-28](2026-12-28.md) | Selezionata | breach | securityweek_gnews | Mistral AI Discloses Security Breach Affecting Vibe Users |
+| [2026-12-28](2026-12-28.md) | Selezionata | cloud | bleeping_gnews | Microsoft to disable Exchange Online basic auth by default in January |
 | [2026-12-28](2026-12-28.md) | Selezionata | cloud | bleeping_gnews | Microsoft Teams now lets admins block custom file extensions |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | fulldisclosure | Linux Kernel All Supported Versions -- USB DesignWare Hi-Speed OTG (DWC2) Non-Isochronous Descriptor-DMA Chain-Limit Out-of-Bounds Write |
 | [2026-12-28](2026-12-28.md) | Selezionata | cloud | fulldisclosure | Linux Kernel All Supported Versions -- NVM Express (NVMe) Multipath Asymmetric Namespace Access Log Buffer Reallocated Without Holding Its Own Lock |
@@ -494,9 +506,17 @@
 | [2026-12-28](2026-12-28.md) | Selezionata | breach | securityweek_gnews | Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026 |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | osssec | CVE-2026-159183: SQL::Abstract versions from 1.69 before 2.000004 for Perl allow SQL injection via a hashref column value in insert and update |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | osssec | CVE-2026-157519 (Linux perf): perf_event_paranoid=3 does not help on Rocky Linux 10 |
+| [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | osssec | CVE-2026-154398: Apache Perl: Apache2::Status: arbitrary file overwrite through B::Xref option injection (noh_xref) |
+| [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | osssec | CVE-2026-154397: Apache Perl: Apache2::Status: shell command injection in the dot pipe (noh_b_graph) |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | osssec | CVE-2026-154396: Apache Perl: Apache2::Status: Perl code execution through B::Concise option injection (noh_b_terse) |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | osssec | CVE-2026-151086: Apache Perl: heap buffer overflow in Apache2::RequestRec::read() with negative LENGTH |
+| [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | osssec | CVE-2026-146959: Apache Karaf: Viewer can persist shell aliases that run with other users' roles |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | osssec | CVE-2026-141098: Apache Calcite Avatica: Missing authorization check allows users to access other users' statements and connections |
+| [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | osssec | CVE-2026-139910: Apache Karaf: console file-access built-ins are not restricted by RBAC |
+| [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | osssec | CVE-2026-137904: Apache HttpComponents Core: HTTP/2 rapid-reset protection bypassed via server-triggered stream resets |
+| [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | osssec | CVE-2026-135461: Apache HttpClient: SpkiPinningClientTlsStrategy pinning bypass via trailing-dot hostname |
+| [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | osssec | CVE-2026-135460: Apache HttpClient: SpkiPinningClientTlsStrategy matches pins against any certificate sent by the peer |
+| [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | osssec | CVE-2026-135274: Apache Karaf: viewer-role console user bypasses shell ACL via Gogo reflection redirection (RCE arbitrary file write) |
 | [2026-12-28](2026-12-28.md) | Scartata | vulnerabilita | helpnet | CISOs on when to trust AI, which flaws need fixing first and where money should go |
 | [2026-12-28](2026-12-28.md) | Selezionata | breach | securityweek_gnews | Blackboard Breach Triggers Global Learning Platform Outage |
 | [2026-12-28](2026-12-28.md) | Selezionata | cloud | osssec | Apache Airflow providers: 11 CVEs fixed in recent provider releases |
