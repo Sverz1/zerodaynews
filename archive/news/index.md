@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-28T05:01:22.265965Z
-- Notizie: 1880 · selezionate: 1749 · scartate: 131
+- Snapshot: 2026-12-28T05:11:06.044430Z
+- Notizie: 1884 · selezionate: 1752 · scartate: 132
 - Notizie con PoC: 153 · link PoC archiviati: 5026
 - PoC locali: 1286
 
 ## Giorni
 
-- [2026-12-28](2026-12-28.md) — 12 notizie
+- [2026-12-28](2026-12-28.md) — 16 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
@@ -67,25 +67,25 @@
 
 ## Categorie
 
-- **ai** — 441 notizie
+- **ai** — 443 notizie
 - **altro** — 65 notizie
 - **analisi** — 2 notizie
-- **breach** — 358 notizie
-- **cloud** — 191 notizie
+- **breach** — 359 notizie
+- **cloud** — 192 notizie
 - **crypto** — 113 notizie
-- **difesa** — 342 notizie
+- **difesa** — 343 notizie
 - **identita** — 141 notizie
 - **malware** — 636 notizie
 - **mobile** — 85 notizie
 - **network** — 186 notizie
 - **ot** — 45 notizie
-- **policy** — 144 notizie
-- **redteam** — 589 notizie
-- **ricerca** — 245 notizie
+- **policy** — 145 notizie
+- **redteam** — 590 notizie
+- **ricerca** — 246 notizie
 - **supply** — 52 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 819 notizie
-- **webapp** — 268 notizie
+- **vulnerabilita** — 821 notizie
+- **webapp** — 269 notizie
 
 ## Fonti
 
@@ -109,7 +109,7 @@
 - **hackernews** — 58 notizie
 - **hackread** — 29 notizie
 - **hackthebox** — 10 notizie
-- **helpnet** — 57 notizie
+- **helpnet** — 58 notizie
 - **helpnet_mobile** — 6 notizie
 - **infosecuritymag** — 235 notizie
 - **intruder** — 5 notizie
@@ -141,7 +141,7 @@
 - **thecyberexpress** — 18 notizie
 - **thedfirreport** — 1 notizie
 - **theregister** — 52 notizie
-- **thn** — 99 notizie
+- **thn** — 102 notizie
 - **trailofbits** — 9 notizie
 - **unit42** — 18 notizie
 - **watchtowr** — 1 notizie
@@ -445,6 +445,7 @@
 | --- | --- | --- | --- | --- |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | osssec | [vim-security] security advisories for Vim |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | thn | Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks |
+| [2026-12-28](2026-12-28.md) | Scartata | difesa | helpnet | The old data you delete today could be what AI needs tomorrow |
 | [2026-12-28](2026-12-28.md) | Selezionata | identita | fulldisclosure | SCHUTZWERK-SA-2026-003: Insecure Password Hashing Algorithm in Novalys Visual Guard Repository |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | fulldisclosure | SCHUTZWERK-SA-2026-002: Privilege Escalation in Novalys Visual Guard Database through Role Misconfiguration |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | fulldisclosure | Linux Kernel All Supported Versions -- USB DesignWare Hi-Speed OTG (DWC2) Non-Isochronous Descriptor-DMA Chain-Limit Out-of-Bounds Write |
@@ -453,12 +454,15 @@
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | fulldisclosure | Linux Kernel All Supported Versions -- Intel Wireless (iwlwifi) Firmware-Debug Internal-Buffer Region Size Computation Integer Overflow Causes Heap Buffer Overflow |
 | [2026-12-28](2026-12-28.md) | Selezionata | cloud | fulldisclosure | Linux Kernel All Supported Versions -- Denial of Service (DoS) via Unbounded Status-Polling Loops |
 | [2026-12-28](2026-12-28.md) | Selezionata | cloud | fulldisclosure | Linux Kernel All Supported Versions -- Bluetooth Security Manager Protocol Responder Silently Falls Back from Secure Connections to Legacy Just Works Pairing |
+| [2026-12-28](2026-12-28.md) | Selezionata | breach | thn | Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved |
+| [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | thn | Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public |
+| [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | thn | Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | osssec | CVE-2026-159183: SQL::Abstract versions from 1.69 before 2.000004 for Perl allow SQL injection via a hashref column value in insert and update |
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | hackernews | Anthropic engineer confirms putting a trojan in Claude Desktop |
 | [2026-12-27](2026-12-27.md) | Selezionata | vulnerabilita | sansisc | Wireshark 5.0.1 Released, (Sun, Dec 27th) |
 | [2026-12-27](2026-12-27.md) | Selezionata | breach | hackernews | Windows 3.1 source code leaked |
-| [2026-12-27](2026-12-27.md) | Selezionata | breach | bleeping_gnews | Vodafone data breach exposes banking details of some UK customers |
 | [2026-12-27](2026-12-27.md) | Selezionata | breach | bleeping_mobile | Vodafone data breach exposes banking details of some UK customers |
+| [2026-12-27](2026-12-27.md) | Selezionata | breach | bleeping_gnews | Vodafone data breach exposes banking details of some UK customers |
 | [2026-12-27](2026-12-27.md) | Selezionata | malware | securityaffairs | Vodafone UK Contacts 25,000 Customers After Cyberattack |
 | [2026-12-27](2026-12-27.md) | Selezionata | policy | wired | Trump’s Feds Have Been Overusing Specialized Subpoenas. Now Congress Gets Its Turn |
 | [2026-12-27](2026-12-27.md) | Scartata | vulnerabilita | securityaffairs | Security Affairs newsletter Round 610 by Pierluigi Paganini - INTERNATIONAL EDITION |
@@ -490,8 +494,8 @@
 | [2026-12-26](2026-12-26.md) | Selezionata | vulnerabilita | securityaffairs | Linux TCP Exploit Chains Two Old Kernel Bugs to Gain Remote Root Access |
 | [2026-12-26](2026-12-26.md) | Scartata | vulnerabilita | bleeping_gnews | Learn Claude and ChatGPT in one $19.97 training bundle |
 | [2026-12-26](2026-12-26.md) | Selezionata | malware | securityaffairs | Lazarus Rewrites BLINDINGCAN Backdoor After Intrusion in Japan |
-| [2026-12-26](2026-12-26.md) | Selezionata | cloud | bleeping_gnews | Kali Linux 2026.4 released with 5 new tools, GNOME 51 |
 | [2026-12-26](2026-12-26.md) | Selezionata | cloud | bleeping_mobile | Kali Linux 2026.4 released with 5 new tools, GNOME 51 |
+| [2026-12-26](2026-12-26.md) | Selezionata | cloud | bleeping_gnews | Kali Linux 2026.4 released with 5 new tools, GNOME 51 |
 | [2026-12-26](2026-12-26.md) | Selezionata | altro | hackernews | Global Blackboard service outage due to security incident |
 | [2026-12-26](2026-12-26.md) | Selezionata | vulnerabilita | osssec | Email-MIME-ContentType versions before 1.029 for Perl (2 CVEs) |
 | [2026-12-26](2026-12-26.md) | Selezionata | vulnerabilita | osssec | Email-MIME versions before 1.955 for Perl (11 CVEs) |

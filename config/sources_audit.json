@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T05:03:28Z",
+  "generatedAt": "2026-12-28T05:12:57Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 27.7,
@@ -420,15 +420,15 @@
       "weight": 72
     },
     "helpnet": {
-      "avg_score": 28.2,
+      "avg_score": 27.7,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 2,
-      "discarded": 6,
+      "discarded": 7,
       "hot": 2,
-      "items": 57,
+      "items": 58,
       "kept": 51,
-      "kept_ratio": 0.895,
+      "kept_ratio": 0.879,
       "kind": "specialist_press",
       "name": "Help Net Security",
       "poc_items": 2,
@@ -1072,8 +1072,8 @@
       "cve_items": 19,
       "discarded": 1,
       "hot": 9,
-      "items": 99,
-      "kept": 98,
+      "items": 102,
+      "kept": 101,
       "kept_ratio": 0.99,
       "kind": "specialist_press",
       "name": "The Hacker News",
