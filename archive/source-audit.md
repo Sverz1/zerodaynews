@@ -1,11 +1,11 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-28T14:53:49Z
+Generated: 2026-12-28T15:04:28Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 235 | 233 | 2 | 0 | 1 | 2 | 32.4 | 12 |
-| BleepingComputer (bleeping_gnews) | aggregator | discovery | 179 | 162 | 17 | 0 | 0 | 0 | 27.8 | 29 |
+| BleepingComputer (bleeping_gnews) | aggregator | discovery | 180 | 163 | 17 | 0 | 0 | 0 | 27.8 | 29 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 151 | 142 | 9 | 0 | 0 | 0 | 28.0 | 18 |
 | The Hacker News (thn) | specialist_press | supplemental | 103 | 102 | 1 | 0 | 9 | 16 | 41.4 | 23 |
 | oss-sec (osssec) | community | supplemental | 89 | 87 | 2 | 0 | 0 | 3 | 43.3 | 5 |
@@ -20,18 +20,18 @@ Generated: 2026-12-28T14:53:49Z
 | Full Disclosure (fulldisclosure) | community | supplemental | 35 | 35 | 0 | 0 | 0 | 0 | 29.4 | 2 |
 | Hacker News (hackernews) | aggregator | discovery | 64 | 34 | 30 | 0 | 0 | 0 | 13.6 | 5 |
 | CISA (cisa) | authority | core | 31 | 31 | 0 | 0 | 7 | 9 | 64.8 | 4 |
+| The Record (record) | independent_press | supplemental | 28 | 28 | 0 | 0 | 0 | 1 | 32.3 | 5 |
 | Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 32 | 27 | 5 | 0 | 0 | 0 | 25.7 | 6 |
-| The Record (record) | independent_press | supplemental | 27 | 27 | 0 | 0 | 0 | 1 | 32.0 | 5 |
 | Sysdig (sysdig) | commercial_research | supplemental | 29 | 27 | 2 | 0 | 0 | 4 | 33.1 | 4 |
 | Wired Security (wired) | independent_press | supplemental | 29 | 27 | 2 | 0 | 0 | 0 | 26.5 | 0 |
+| Hackread (hackread) | independent_press | supplemental | 32 | 26 | 6 | 0 | 0 | 1 | 28.0 | 3 |
 | Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 25 | 25 | 0 | 0 | 0 | 0 | 27.6 | 2 |
-| Hackread (hackread) | independent_press | supplemental | 31 | 25 | 6 | 0 | 0 | 1 | 27.8 | 3 |
 | CyberScoop (cyberscoop) | independent_press | supplemental | 22 | 22 | 0 | 0 | 0 | 0 | 30.1 | 2 |
+| Check Point Research (checkpoint) | commercial_research | supplemental | 18 | 18 | 0 | 0 | 1 | 2 | 33.2 | 1 |
 | Rapid7 (rapid7) | commercial_research | supplemental | 21 | 18 | 3 | 0 | 4 | 7 | 46.3 | 2 |
 | The Cyber Express (thecyberexpress) | independent_press | supplemental | 19 | 18 | 1 | 0 | 2 | 3 | 38.2 | 5 |
-| Check Point Research (checkpoint) | commercial_research | supplemental | 17 | 17 | 0 | 0 | 1 | 2 | 33.1 | 1 |
 | Unit 42 (unit42) | commercial_research | supplemental | 18 | 17 | 1 | 0 | 1 | 2 | 34.8 | 2 |
-| BleepingComputer Mobile (bleeping_mobile) | specialist_press | supplemental | 17 | 16 | 1 | 0 | 0 | 0 | 31.0 | 11 |
+| BleepingComputer Mobile (bleeping_mobile) | specialist_press | supplemental | 17 | 16 | 1 | 0 | 0 | 0 | 30.9 | 11 |
 | Microsoft Security (microsoft_security) | official_vendor | core | 17 | 16 | 1 | 0 | 1 | 2 | 36.8 | 1 |
 | Snyk (snyk) | commercial_research | supplemental | 21 | 16 | 5 | 0 | 0 | 1 | 25.2 | 1 |
 | Cisco Talos (talos) | commercial_research | supplemental | 15 | 15 | 0 | 0 | 1 | 2 | 36.5 | 0 |

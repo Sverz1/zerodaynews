@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-28T14:51:03.836824Z
-- Notizie: 1917 · selezionate: 1777 · scartate: 140
+- Snapshot: 2026-12-28T15:01:34.790534Z
+- Notizie: 1921 · selezionate: 1781 · scartate: 140
 - Notizie con PoC: 153 · link PoC archiviati: 5027
 - PoC locali: 1287
 
 ## Giorni
 
-- [2026-12-28](2026-12-28.md) — 49 notizie
+- [2026-12-28](2026-12-28.md) — 53 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
@@ -71,30 +71,30 @@
 - **altro** — 71 notizie
 - **analisi** — 2 notizie
 - **breach** — 366 notizie
-- **cloud** — 196 notizie
-- **crypto** — 114 notizie
-- **difesa** — 349 notizie
-- **identita** — 142 notizie
-- **malware** — 647 notizie
-- **mobile** — 86 notizie
-- **network** — 187 notizie
+- **cloud** — 197 notizie
+- **crypto** — 115 notizie
+- **difesa** — 350 notizie
+- **identita** — 143 notizie
+- **malware** — 649 notizie
+- **mobile** — 87 notizie
+- **network** — 188 notizie
 - **ot** — 46 notizie
-- **policy** — 147 notizie
-- **redteam** — 594 notizie
+- **policy** — 148 notizie
+- **redteam** — 595 notizie
 - **ricerca** — 247 notizie
 - **supply** — 52 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 828 notizie
-- **webapp** — 273 notizie
+- **vulnerabilita** — 829 notizie
+- **webapp** — 274 notizie
 
 ## Fonti
 
 - **agendadigitale** — 25 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 179 notizie
+- **bleeping_gnews** — 180 notizie
 - **bleeping_mobile** — 17 notizie
 - **certagid** — 14 notizie
-- **checkpoint** — 17 notizie
+- **checkpoint** — 18 notizie
 - **cisa** — 31 notizie
 - **cisanews** — 5 notizie
 - **citizenlab** — 12 notizie
@@ -107,7 +107,7 @@
 - **fulldisclosure** — 35 notizie
 - **githubsecurity** — 4 notizie
 - **hackernews** — 64 notizie
-- **hackread** — 31 notizie
+- **hackread** — 32 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 61 notizie
 - **helpnet_mobile** — 6 notizie
@@ -127,7 +127,7 @@
 - **projectzero** — 5 notizie
 - **qualys** — 12 notizie
 - **rapid7** — 21 notizie
-- **record** — 27 notizie
+- **record** — 28 notizie
 - **sansisc** — 11 notizie
 - **securelist** — 14 notizie
 - **securityaffairs** — 54 notizie
@@ -453,10 +453,12 @@
 | [2026-12-28](2026-12-28.md) | Scartata | policy | wired | The Most Dangerous People on the Internet in 2026 |
 | [2026-12-28](2026-12-28.md) | Selezionata | identita | fulldisclosure | SCHUTZWERK-SA-2026-003: Insecure Password Hashing Algorithm in Novalys Visual Guard Repository |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | fulldisclosure | SCHUTZWERK-SA-2026-002: Privilege Escalation in Novalys Visual Guard Database through Role Misconfiguration |
+| [2026-12-28](2026-12-28.md) | Selezionata | identita | hackread | Passkeys Explained: A Faster, Safer Way to Log Into Your Crypto Account |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | securityweek_gnews | PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks |
 | [2026-12-28](2026-12-28.md) | Scartata | altro | hackernews | OpenSSH 10.7 Released |
 | [2026-12-28](2026-12-28.md) | Scartata | altro | hackernews | NetHack 5.0.1 |
 | [2026-12-28](2026-12-28.md) | Selezionata | breach | securityweek_gnews | Mistral AI Discloses Security Breach Affecting Vibe Users |
+| [2026-12-28](2026-12-28.md) | Selezionata | cloud | bleeping_gnews | Microsoft Teams now lets admins block custom file extensions |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | fulldisclosure | Linux Kernel All Supported Versions -- USB DesignWare Hi-Speed OTG (DWC2) Non-Isochronous Descriptor-DMA Chain-Limit Out-of-Bounds Write |
 | [2026-12-28](2026-12-28.md) | Selezionata | cloud | fulldisclosure | Linux Kernel All Supported Versions -- NVM Express (NVMe) Multipath Asymmetric Namespace Access Log Buffer Reallocated Without Holding Its Own Lock |
 | [2026-12-28](2026-12-28.md) | Selezionata | cloud | fulldisclosure | Linux Kernel All Supported Versions -- Korina Ethernet Media-Check Timer Non-Synchronous Delete on Close |
@@ -471,6 +473,7 @@
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | theregister | Hollywood-style cyberattacks became a reality in 2026, thanks to AI |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | thn | Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public |
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | hackread | Hackers Exploit Microsoft IIS Vulnerability to Deploy NukeRAT C2 Framework |
+| [2026-12-28](2026-12-28.md) | Selezionata | policy | record | French law firm whose clients include Telegram’s Durov confirms cyberattack |
 | [2026-12-28](2026-12-28.md) | Selezionata | cloud | helpnet | Free open-source scanner finds AWS roles that can make themselves admin |
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | securityaffairs | EZTV Hacked: Hundreds of TV Downloads Swapped for Windows Malware |
 | [2026-12-28](2026-12-28.md) | Selezionata | policy | securityweek_gnews | Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns |
@@ -491,6 +494,7 @@
 | [2026-12-28](2026-12-28.md) | Selezionata | difesa | cybersecurity360 | Affidarsi al solo SOC è un’illusione quando il problema è il debito accumulato |
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | bleeping_gnews | Academic publishing giant Springer Nature hit by cyberattack |
 | [2026-12-28](2026-12-28.md) | Scartata | malware | malwarebytes | A week in security (December 21 - December 27) |
+| [2026-12-28](2026-12-28.md) | Selezionata | malware | checkpoint | 28th December - Threat Intelligence Report |
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | malwarebytes | 2026: The year cybercriminals hired an AI workforce |
 | [2026-12-27](2026-12-27.md) | Selezionata | vulnerabilita | sansisc | Wireshark 5.0.1 Released, (Sun, Dec 27th) |
 | [2026-12-27](2026-12-27.md) | Selezionata | breach | hackernews | Windows 3.1 source code leaked |
