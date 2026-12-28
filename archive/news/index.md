@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-28T15:31:11.650141Z
-- Notizie: 1940 · selezionate: 1798 · scartate: 142
+- Snapshot: 2026-12-28T15:41:24.900867Z
+- Notizie: 1941 · selezionate: 1799 · scartate: 142
 - Notizie con PoC: 154 · link PoC archiviati: 5073
 - PoC locali: 1333
 
 ## Giorni
 
-- [2026-12-28](2026-12-28.md) — 72 notizie
+- [2026-12-28](2026-12-28.md) — 73 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
@@ -75,16 +75,16 @@
 - **crypto** — 119 notizie
 - **difesa** — 351 notizie
 - **identita** — 146 notizie
-- **malware** — 651 notizie
+- **malware** — 652 notizie
 - **mobile** — 87 notizie
 - **network** — 193 notizie
 - **ot** — 46 notizie
 - **policy** — 149 notizie
-- **redteam** — 611 notizie
+- **redteam** — 612 notizie
 - **ricerca** — 247 notizie
 - **supply** — 52 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 845 notizie
+- **vulnerabilita** — 846 notizie
 - **webapp** — 287 notizie
 
 ## Fonti
@@ -130,7 +130,7 @@
 - **record** — 28 notizie
 - **sansisc** — 11 notizie
 - **securelist** — 14 notizie
-- **securityaffairs** — 54 notizie
+- **securityaffairs** — 55 notizie
 - **securityweek_gnews** — 151 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 21 notizie
@@ -467,6 +467,7 @@
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | securityweek_gnews | UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack |
 | [2026-12-28](2026-12-28.md) | Scartata | difesa | helpnet | The old data you delete today could be what AI needs tomorrow |
 | [2026-12-28](2026-12-28.md) | Scartata | policy | wired | The Most Dangerous People on the Internet in 2026 |
+| [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | securityaffairs | The Hidden Links Between Dataflow Security, Mossad Veterans and Israel’s Cyber Industry |
 | [2026-12-28](2026-12-28.md) | Selezionata | breach | hackread | Sompo Japan Warns of Up to 27.57M Records Exposed in Second Vendor Breach |
 | [2026-12-28](2026-12-28.md) | Selezionata | identita | fulldisclosure | SCHUTZWERK-SA-2026-003: Insecure Password Hashing Algorithm in Novalys Visual Guard Repository |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | fulldisclosure | SCHUTZWERK-SA-2026-002: Privilege Escalation in Novalys Visual Guard Database through Role Misconfiguration |
