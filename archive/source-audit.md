@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-28T10:23:31Z
+Generated: 2026-12-28T10:33:53Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -13,7 +13,7 @@ Generated: 2026-12-28T10:23:31Z
 | Dark Reading (darkreading) | specialist_press | supplemental | 68 | 64 | 4 | 0 | 1 | 1 | 31.2 | 4 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 61 | 53 | 8 | 0 | 2 | 2 | 27.7 | 6 |
 | Security Affairs (securityaffairs) | independent_press | supplemental | 52 | 47 | 5 | 0 | 6 | 10 | 40.1 | 13 |
-| The Register (theregister) | independent_press | supplemental | 52 | 47 | 5 | 0 | 2 | 3 | 32.6 | 9 |
+| The Register (theregister) | independent_press | supplemental | 52 | 47 | 5 | 0 | 2 | 3 | 32.5 | 9 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 52 | 47 | 5 | 0 | 0 | 1 | 27.9 | 6 |
 | Wiz (wiz) | commercial_research | supplemental | 51 | 44 | 7 | 0 | 2 | 6 | 32.6 | 5 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 35 | 35 | 0 | 0 | 0 | 0 | 29.5 | 2 |
@@ -25,7 +25,7 @@ Generated: 2026-12-28T10:23:31Z
 | Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 31 | 26 | 5 | 0 | 0 | 0 | 25.4 | 6 |
 | The Record (record) | independent_press | supplemental | 26 | 26 | 0 | 0 | 0 | 1 | 31.7 | 5 |
 | Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 25 | 25 | 0 | 0 | 0 | 0 | 27.7 | 2 |
-| Hackread (hackread) | independent_press | supplemental | 30 | 24 | 6 | 0 | 0 | 1 | 27.3 | 3 |
+| Hackread (hackread) | independent_press | supplemental | 31 | 25 | 6 | 0 | 0 | 1 | 27.8 | 3 |
 | CyberScoop (cyberscoop) | independent_press | supplemental | 22 | 22 | 0 | 0 | 0 | 0 | 30.1 | 2 |
 | Rapid7 (rapid7) | commercial_research | supplemental | 21 | 18 | 3 | 0 | 4 | 7 | 46.3 | 2 |
 | The Cyber Express (thecyberexpress) | independent_press | supplemental | 19 | 18 | 1 | 0 | 2 | 3 | 38.3 | 5 |

@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-28T10:21:14.357793Z
-- Notizie: 1899 · selezionate: 1763 · scartate: 136
+- Snapshot: 2026-12-28T10:31:10.037698Z
+- Notizie: 1900 · selezionate: 1764 · scartate: 136
 - Notizie con PoC: 153 · link PoC archiviati: 5027
 - PoC locali: 1287
 
 ## Giorni
 
-- [2026-12-28](2026-12-28.md) — 31 notizie
+- [2026-12-28](2026-12-28.md) — 32 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
@@ -70,7 +70,7 @@
 - **ai** — 448 notizie
 - **altro** — 66 notizie
 - **analisi** — 2 notizie
-- **breach** — 362 notizie
+- **breach** — 363 notizie
 - **cloud** — 196 notizie
 - **crypto** — 113 notizie
 - **difesa** — 347 notizie
@@ -107,7 +107,7 @@
 - **fulldisclosure** — 35 notizie
 - **githubsecurity** — 4 notizie
 - **hackernews** — 59 notizie
-- **hackread** — 30 notizie
+- **hackread** — 31 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 61 notizie
 - **helpnet_mobile** — 6 notizie
@@ -444,6 +444,7 @@
 | Data | Stato | Categoria | Fonte | Titolo |
 | --- | --- | --- | --- | --- |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | osssec | [vim-security] security advisories for Vim |
+| [2026-12-28](2026-12-28.md) | Selezionata | breach | hackread | Vodafone Data Breach Affects Up to 25,000 UK Customers |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | thn | Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks |
 | [2026-12-28](2026-12-28.md) | Scartata | difesa | helpnet | The old data you delete today could be what AI needs tomorrow |
 | [2026-12-28](2026-12-28.md) | Scartata | policy | wired | The Most Dangerous People on the Internet in 2026 |
