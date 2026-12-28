@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-28T09:42:58Z
+Generated: 2026-12-28T09:53:22Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -8,7 +8,7 @@ Generated: 2026-12-28T09:42:58Z
 | BleepingComputer (bleeping_gnews) | aggregator | discovery | 178 | 161 | 17 | 0 | 0 | 0 | 27.8 | 29 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 148 | 139 | 9 | 0 | 0 | 0 | 27.9 | 18 |
 | The Hacker News (thn) | specialist_press | supplemental | 103 | 102 | 1 | 0 | 9 | 16 | 41.5 | 23 |
-| oss-sec (osssec) | community | supplemental | 89 | 87 | 2 | 0 | 0 | 3 | 43.5 | 5 |
+| oss-sec (osssec) | community | supplemental | 89 | 87 | 2 | 0 | 0 | 3 | 43.4 | 5 |
 | CISA KEV (kev) | authority | core | 81 | 81 | 0 | 0 | 11 | 54 | 72.6 | 8 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 68 | 64 | 4 | 0 | 1 | 1 | 31.2 | 4 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 61 | 53 | 8 | 0 | 2 | 2 | 27.7 | 6 |
@@ -31,7 +31,7 @@ Generated: 2026-12-28T09:42:58Z
 | The Cyber Express (thecyberexpress) | independent_press | supplemental | 19 | 18 | 1 | 0 | 2 | 3 | 38.3 | 5 |
 | Check Point Research (checkpoint) | commercial_research | supplemental | 17 | 17 | 0 | 0 | 1 | 2 | 33.1 | 1 |
 | Unit 42 (unit42) | commercial_research | supplemental | 18 | 17 | 1 | 0 | 1 | 2 | 34.8 | 2 |
-| BleepingComputer Mobile (bleeping_mobile) | specialist_press | supplemental | 17 | 16 | 1 | 0 | 0 | 0 | 31.1 | 11 |
+| BleepingComputer Mobile (bleeping_mobile) | specialist_press | supplemental | 17 | 16 | 1 | 0 | 0 | 0 | 31.0 | 11 |
 | Microsoft Security (microsoft_security) | official_vendor | core | 17 | 16 | 1 | 0 | 1 | 2 | 36.8 | 1 |
 | Snyk (snyk) | commercial_research | supplemental | 21 | 16 | 5 | 0 | 0 | 1 | 25.2 | 1 |
 | Cisco Talos (talos) | commercial_research | supplemental | 15 | 15 | 0 | 0 | 1 | 2 | 36.5 | 0 |
