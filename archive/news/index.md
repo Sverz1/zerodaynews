@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-28T09:10:58.428778Z
-- Notizie: 1895 · selezionate: 1761 · scartate: 134
+- Snapshot: 2026-12-28T09:20:52.988957Z
+- Notizie: 1897 · selezionate: 1762 · scartate: 135
 - Notizie con PoC: 153 · link PoC archiviati: 5027
 - PoC locali: 1287
 
 ## Giorni
 
-- [2026-12-28](2026-12-28.md) — 27 notizie
+- [2026-12-28](2026-12-28.md) — 29 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
@@ -67,16 +67,16 @@
 
 ## Categorie
 
-- **ai** — 446 notizie
-- **altro** — 65 notizie
+- **ai** — 447 notizie
+- **altro** — 66 notizie
 - **analisi** — 2 notizie
 - **breach** — 362 notizie
-- **cloud** — 194 notizie
+- **cloud** — 195 notizie
 - **crypto** — 113 notizie
-- **difesa** — 346 notizie
+- **difesa** — 347 notizie
 - **identita** — 142 notizie
 - **malware** — 639 notizie
-- **mobile** — 85 notizie
+- **mobile** — 86 notizie
 - **network** — 187 notizie
 - **ot** — 46 notizie
 - **policy** — 146 notizie
@@ -101,12 +101,12 @@
 - **cloudflareblog** — 15 notizie
 - **crowdstrike** — 11 notizie
 - **cyberscoop** — 22 notizie
-- **cybersecurity360** — 38 notizie
+- **cybersecurity360** — 39 notizie
 - **darkreading** — 68 notizie
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 35 notizie
 - **githubsecurity** — 4 notizie
-- **hackernews** — 58 notizie
+- **hackernews** — 59 notizie
 - **hackread** — 29 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 61 notizie
@@ -456,10 +456,12 @@
 | [2026-12-28](2026-12-28.md) | Selezionata | cloud | fulldisclosure | Linux Kernel All Supported Versions -- Denial of Service (DoS) via Unbounded Status-Polling Loops |
 | [2026-12-28](2026-12-28.md) | Selezionata | cloud | fulldisclosure | Linux Kernel All Supported Versions -- Bluetooth Security Manager Protocol Responder Silently Falls Back from Secure Connections to Legacy Just Works Pairing |
 | [2026-12-28](2026-12-28.md) | Selezionata | breach | thn | Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved |
+| [2026-12-28](2026-12-28.md) | Scartata | altro | hackernews | I'm Exhausted |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | thn | Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public |
 | [2026-12-28](2026-12-28.md) | Selezionata | cloud | helpnet | Free open-source scanner finds AWS roles that can make themselves admin |
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | securityaffairs | EZTV Hacked: Hundreds of TV Downloads Swapped for Windows Malware |
 | [2026-12-28](2026-12-28.md) | Selezionata | policy | securityweek_gnews | Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns |
+| [2026-12-28](2026-12-28.md) | Selezionata | difesa | cybersecurity360 | Dall’automobile alla rete elettrica, i rischi cyber nascosti nelle colonnine di ricarica |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | thn | Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | thn | Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled |
 | [2026-12-28](2026-12-28.md) | Selezionata | difesa | helpnet | Companies give AI agents human-level access, often without a key security control |

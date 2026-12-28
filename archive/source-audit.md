@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-28T09:13:17Z
+Generated: 2026-12-28T09:23:18Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -17,8 +17,8 @@ Generated: 2026-12-28T09:13:17Z
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 52 | 47 | 5 | 0 | 0 | 1 | 27.9 | 6 |
 | Wiz (wiz) | commercial_research | supplemental | 51 | 44 | 7 | 0 | 2 | 6 | 32.6 | 5 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 35 | 35 | 0 | 0 | 0 | 0 | 29.5 | 2 |
-| Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 38 | 33 | 5 | 0 | 0 | 0 | 28.0 | 2 |
-| Hacker News (hackernews) | aggregator | discovery | 58 | 32 | 26 | 0 | 0 | 0 | 14.1 | 5 |
+| Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 39 | 34 | 5 | 0 | 0 | 0 | 28.3 | 2 |
+| Hacker News (hackernews) | aggregator | discovery | 59 | 32 | 27 | 0 | 0 | 0 | 13.8 | 5 |
 | CISA (cisa) | authority | core | 31 | 31 | 0 | 0 | 6 | 9 | 64.8 | 4 |
 | Sysdig (sysdig) | commercial_research | supplemental | 29 | 27 | 2 | 0 | 0 | 4 | 33.1 | 4 |
 | Wired Security (wired) | independent_press | supplemental | 28 | 27 | 1 | 0 | 0 | 0 | 27.5 | 0 |
