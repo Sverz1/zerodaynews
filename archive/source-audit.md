@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-28T15:13:57Z
+Generated: 2026-12-28T15:24:21Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -8,12 +8,12 @@ Generated: 2026-12-28T15:13:57Z
 | BleepingComputer (bleeping_gnews) | aggregator | discovery | 180 | 163 | 17 | 0 | 0 | 0 | 27.8 | 29 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 151 | 142 | 9 | 0 | 0 | 0 | 28.0 | 18 |
 | The Hacker News (thn) | specialist_press | supplemental | 103 | 102 | 1 | 0 | 9 | 16 | 41.4 | 23 |
-| oss-sec (osssec) | community | supplemental | 89 | 87 | 2 | 0 | 0 | 3 | 43.3 | 5 |
+| oss-sec (osssec) | community | supplemental | 96 | 93 | 3 | 0 | 0 | 3 | 43.6 | 5 |
 | CISA KEV (kev) | authority | core | 81 | 81 | 0 | 0 | 11 | 54 | 72.6 | 8 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 68 | 64 | 4 | 0 | 1 | 1 | 31.2 | 4 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 61 | 53 | 8 | 0 | 2 | 2 | 27.7 | 6 |
 | Security Affairs (securityaffairs) | independent_press | supplemental | 54 | 49 | 5 | 0 | 6 | 10 | 39.9 | 13 |
-| The Register (theregister) | independent_press | supplemental | 53 | 48 | 5 | 0 | 2 | 3 | 32.6 | 9 |
+| The Register (theregister) | independent_press | supplemental | 53 | 48 | 5 | 0 | 2 | 3 | 32.5 | 9 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 52 | 47 | 5 | 0 | 0 | 1 | 27.9 | 6 |
 | Wiz (wiz) | commercial_research | supplemental | 51 | 44 | 7 | 0 | 2 | 6 | 32.6 | 5 |
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 41 | 36 | 5 | 0 | 0 | 0 | 28.5 | 2 |

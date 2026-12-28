@@ -2709,7 +2709,7 @@
     "last_checked": "2026-12-28",
     "local": "archive/pocs/DesDoTvl/CVE-2025-4123grafana.md",
     "origin": "PoC-in-GitHub",
-    "remote_alive": true,
+    "remote_alive": false,
     "repo": "DesDoTvl/CVE-2025-4123grafana",
     "size": 307,
     "snapshot_kind": "readme",
@@ -26423,7 +26423,7 @@
     "last_checked": "2026-12-28",
     "local": "archive/pocs/zaryouhashraf/CVE-2024-3094.md",
     "origin": "PoC-in-GitHub",
-    "remote_alive": true,
+    "remote_alive": false,
     "repo": "zaryouhashraf/CVE-2024-3094",
     "size": 303,
     "snapshot_kind": "readme",
@@ -27157,7 +27157,7 @@
     "archive_uploaded_at": "2026-12-28T00:04:09Z",
     "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/5b77baef0f0e42019c8b43ed85f8a0b9.md",
     "captured_at": "2026-12-28",
-    "captured_time": "2026-12-28T15:13:48Z",
+    "captured_time": "2026-12-28T15:24:10Z",
     "cves": [
       "CVE-2020-1472"
     ],

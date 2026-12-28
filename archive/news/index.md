@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-28T15:11:27.391274Z
-- Notizie: 1922 · selezionate: 1782 · scartate: 140
+- Snapshot: 2026-12-28T15:21:17.619692Z
+- Notizie: 1929 · selezionate: 1788 · scartate: 141
 - Notizie con PoC: 153 · link PoC archiviati: 5027
 - PoC locali: 1287
 
 ## Giorni
 
-- [2026-12-28](2026-12-28.md) — 54 notizie
+- [2026-12-28](2026-12-28.md) — 61 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
@@ -67,25 +67,25 @@
 
 ## Categorie
 
-- **ai** — 454 notizie
+- **ai** — 455 notizie
 - **altro** — 71 notizie
 - **analisi** — 2 notizie
 - **breach** — 366 notizie
-- **cloud** — 197 notizie
-- **crypto** — 115 notizie
+- **cloud** — 199 notizie
+- **crypto** — 116 notizie
 - **difesa** — 350 notizie
-- **identita** — 143 notizie
+- **identita** — 145 notizie
 - **malware** — 650 notizie
 - **mobile** — 87 notizie
-- **network** — 188 notizie
+- **network** — 190 notizie
 - **ot** — 46 notizie
 - **policy** — 148 notizie
-- **redteam** — 596 notizie
+- **redteam** — 603 notizie
 - **ricerca** — 247 notizie
 - **supply** — 52 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 830 notizie
-- **webapp** — 274 notizie
+- **vulnerabilita** — 837 notizie
+- **webapp** — 278 notizie
 
 ## Fonti
 
@@ -121,7 +121,7 @@
 - **metasploit_blog** — 4 notizie
 - **microsoft_security** — 17 notizie
 - **offsec** — 16 notizie
-- **osssec** — 89 notizie
+- **osssec** — 96 notizie
 - **portswiggerresearch** — 11 notizie
 - **projectdiscovery** — 1 notizie
 - **projectzero** — 5 notizie
@@ -289,6 +289,7 @@
 - **CVE-2026-136162** — 1 notizie
 - **CVE-2026-136716** — 1 notizie
 - **CVE-2026-136858** — 1 notizie
+- **CVE-2026-137445** — 1 notizie
 - **CVE-2026-137843** — 1 notizie
 - **CVE-2026-137897** — 1 notizie
 - **CVE-2026-138442** — 4 notizie
@@ -299,6 +300,7 @@
 - **CVE-2026-140323** — 1 notizie
 - **CVE-2026-140324** — 1 notizie
 - **CVE-2026-140328** — 1 notizie
+- **CVE-2026-141098** — 1 notizie
 - **CVE-2026-141110** — 1 notizie
 - **CVE-2026-141361** — 1 notizie
 - **CVE-2026-142119** — 1 notizie
@@ -350,6 +352,7 @@
 - **CVE-2026-149934** — 1 notizie
 - **CVE-2026-149935** — 1 notizie
 - **CVE-2026-151084** — 1 notizie
+- **CVE-2026-151086** — 1 notizie
 - **CVE-2026-151663** — 1 notizie
 - **CVE-2026-151692** — 1 notizie
 - **CVE-2026-151754** — 4 notizie
@@ -359,6 +362,7 @@
 - **CVE-2026-152079** — 1 notizie
 - **CVE-2026-152654** — 1 notizie
 - **CVE-2026-154269** — 2 notizie
+- **CVE-2026-154396** — 1 notizie
 - **CVE-2026-155034** — 1 notizie
 - **CVE-2026-155035** — 1 notizie
 - **CVE-2026-155036** — 1 notizie
@@ -377,6 +381,7 @@
 - **CVE-2026-156512** — 1 notizie
 - **CVE-2026-156973** — 1 notizie
 - **CVE-2026-156983** — 1 notizie
+- **CVE-2026-157519** — 1 notizie
 - **CVE-2026-157853** — 1 notizie
 - **CVE-2026-157854** — 1 notizie
 - **CVE-2026-158426** — 1 notizie
@@ -443,6 +448,7 @@
 
 | Data | Stato | Categoria | Fonte | Titolo |
 | --- | --- | --- | --- | --- |
+| [2026-12-28](2026-12-28.md) | Scartata | vulnerabilita | osssec | librelp: librelp: a TLS certificate for another name can pass as a permitted peer in name authentication mode (GHSA-8g48-c54p-7hm7) |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | osssec | [vim-security] security advisories for Vim |
 | [2026-12-28](2026-12-28.md) | Selezionata | breach | hackread | Vodafone Data Breach Affects Up to 25,000 UK Customers |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | thn | Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks |
@@ -487,9 +493,15 @@
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | record | Christmas cyberattack on Krakow disrupts parking payments, municipal services |
 | [2026-12-28](2026-12-28.md) | Selezionata | breach | securityweek_gnews | Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026 |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | osssec | CVE-2026-159183: SQL::Abstract versions from 1.69 before 2.000004 for Perl allow SQL injection via a hashref column value in insert and update |
+| [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | osssec | CVE-2026-157519 (Linux perf): perf_event_paranoid=3 does not help on Rocky Linux 10 |
+| [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | osssec | CVE-2026-154396: Apache Perl: Apache2::Status: Perl code execution through B::Concise option injection (noh_b_terse) |
+| [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | osssec | CVE-2026-151086: Apache Perl: heap buffer overflow in Apache2::RequestRec::read() with negative LENGTH |
+| [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | osssec | CVE-2026-141098: Apache Calcite Avatica: Missing authorization check allows users to access other users' statements and connections |
 | [2026-12-28](2026-12-28.md) | Scartata | vulnerabilita | helpnet | CISOs on when to trust AI, which flaws need fixing first and where money should go |
 | [2026-12-28](2026-12-28.md) | Selezionata | breach | securityweek_gnews | Blackboard Breach Triggers Global Learning Platform Outage |
+| [2026-12-28](2026-12-28.md) | Selezionata | cloud | osssec | Apache Airflow providers: 11 CVEs fixed in recent provider releases |
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | hackernews | Anthropic engineer confirms putting a trojan in Claude Desktop |
+| [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | osssec | Announce: OpenSSH 10.7 released |
 | [2026-12-28](2026-12-28.md) | Selezionata | difesa | cybersecurity360 | Agenti AI, il controllo umano non tiene il passo delle segnalazioni |
 | [2026-12-28](2026-12-28.md) | Selezionata | difesa | cybersecurity360 | Affidarsi al solo SOC è un’illusione quando il problema è il debito accumulato |
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | bleeping_gnews | Academic publishing giant Springer Nature hit by cyberattack |
