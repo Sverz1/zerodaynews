@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-28T15:01:34.790534Z
-- Notizie: 1921 · selezionate: 1781 · scartate: 140
+- Snapshot: 2026-12-28T15:11:27.391274Z
+- Notizie: 1922 · selezionate: 1782 · scartate: 140
 - Notizie con PoC: 153 · link PoC archiviati: 5027
 - PoC locali: 1287
 
 ## Giorni
 
-- [2026-12-28](2026-12-28.md) — 53 notizie
+- [2026-12-28](2026-12-28.md) — 54 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
@@ -75,16 +75,16 @@
 - **crypto** — 115 notizie
 - **difesa** — 350 notizie
 - **identita** — 143 notizie
-- **malware** — 649 notizie
+- **malware** — 650 notizie
 - **mobile** — 87 notizie
 - **network** — 188 notizie
 - **ot** — 46 notizie
 - **policy** — 148 notizie
-- **redteam** — 595 notizie
+- **redteam** — 596 notizie
 - **ricerca** — 247 notizie
 - **supply** — 52 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 829 notizie
+- **vulnerabilita** — 830 notizie
 - **webapp** — 274 notizie
 
 ## Fonti
@@ -143,7 +143,7 @@
 - **theregister** — 53 notizie
 - **thn** — 103 notizie
 - **trailofbits** — 9 notizie
-- **unit42** — 18 notizie
+- **unit42** — 19 notizie
 - **watchtowr** — 1 notizie
 - **welivesecurity** — 52 notizie
 - **wired** — 29 notizie
@@ -493,6 +493,7 @@
 | [2026-12-28](2026-12-28.md) | Selezionata | difesa | cybersecurity360 | Agenti AI, il controllo umano non tiene il passo delle segnalazioni |
 | [2026-12-28](2026-12-28.md) | Selezionata | difesa | cybersecurity360 | Affidarsi al solo SOC è un’illusione quando il problema è il debito accumulato |
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | bleeping_gnews | Academic publishing giant Springer Nature hit by cyberattack |
+| [2026-12-28](2026-12-28.md) | Selezionata | malware | unit42 | Abuse with RMMs: The Needle in a Haystack |
 | [2026-12-28](2026-12-28.md) | Scartata | malware | malwarebytes | A week in security (December 21 - December 27) |
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | checkpoint | 28th December - Threat Intelligence Report |
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | malwarebytes | 2026: The year cybercriminals hired an AI workforce |
