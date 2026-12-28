@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-28T16:10:57.807028Z
-- Notizie: 1944 · selezionate: 1802 · scartate: 142
+- Snapshot: 2026-12-28T16:21:16.846530Z
+- Notizie: 1945 · selezionate: 1803 · scartate: 142
 - Notizie con PoC: 154 · link PoC archiviati: 5073
 - PoC locali: 1333
 
 ## Giorni
 
-- [2026-12-28](2026-12-28.md) — 76 notizie
+- [2026-12-28](2026-12-28.md) — 77 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
@@ -75,7 +75,7 @@
 - **crypto** — 119 notizie
 - **difesa** — 352 notizie
 - **identita** — 146 notizie
-- **malware** — 652 notizie
+- **malware** — 653 notizie
 - **mobile** — 87 notizie
 - **network** — 195 notizie
 - **ot** — 46 notizie
@@ -106,7 +106,7 @@
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 35 notizie
 - **githubsecurity** — 4 notizie
-- **hackernews** — 64 notizie
+- **hackernews** — 65 notizie
 - **hackread** — 34 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 61 notizie
@@ -533,6 +533,7 @@
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | bleeping_gnews | Academic publishing giant Springer Nature hit by cyberattack |
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | unit42 | Abuse with RMMs: The Needle in a Haystack |
 | [2026-12-28](2026-12-28.md) | Scartata | malware | malwarebytes | A week in security (December 21 - December 27) |
+| [2026-12-28](2026-12-28.md) | Selezionata | malware | hackernews | A SpaceX Odyssey: Hacking the Starlink User Terminal |
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | checkpoint | 28th December - Threat Intelligence Report |
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | malwarebytes | 2026: The year cybercriminals hired an AI workforce |
 | [2026-12-27](2026-12-27.md) | Selezionata | vulnerabilita | sansisc | Wireshark 5.0.1 Released, (Sun, Dec 27th) |
@@ -1995,8 +1996,8 @@
 | [2026-12-02](2026-12-02.md) | Selezionata | ricerca | unit42 | Perspectives on the Cryptographic Threat Horizon |
 | [2026-12-02](2026-12-02.md) | Selezionata | breach | bleeping_gnews | Osaic Wealth data breach impacts personal info of 3.3 million people |
 | [2026-12-02](2026-12-02.md) | Selezionata | breach | securityweek_gnews | Osaic Wealth Data Breach Affects 3.3 Million Individuals |
-| [2026-12-02](2026-12-02.md) | Selezionata | mobile | bleeping_gnews | New TZRat Android malware silently livestreams victims’ screens |
 | [2026-12-02](2026-12-02.md) | Selezionata | mobile | bleeping_mobile | New TZRat Android malware silently livestreams victims’ screens |
+| [2026-12-02](2026-12-02.md) | Selezionata | mobile | bleeping_gnews | New TZRat Android malware silently livestreams victims’ screens |
 | [2026-12-02](2026-12-02.md) | Selezionata | ot | unit42 | Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems |
 | [2026-12-02](2026-12-02.md) | Selezionata | policy | krebsonsecurity | Lawmakers Probe Data Security at ID Verification Firms |
 | [2026-12-02](2026-12-02.md) | Selezionata | ricerca | cisanews | Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities |

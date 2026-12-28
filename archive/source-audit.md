@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-28T16:13:19Z
+Generated: 2026-12-28T16:25:22Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -13,12 +13,12 @@ Generated: 2026-12-28T16:13:19Z
 | Dark Reading (darkreading) | specialist_press | supplemental | 68 | 64 | 4 | 0 | 1 | 1 | 31.2 | 4 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 61 | 53 | 8 | 0 | 2 | 2 | 27.7 | 6 |
 | Security Affairs (securityaffairs) | independent_press | supplemental | 55 | 50 | 5 | 0 | 6 | 10 | 39.8 | 13 |
-| The Register (theregister) | independent_press | supplemental | 53 | 48 | 5 | 0 | 2 | 3 | 32.5 | 9 |
+| The Register (theregister) | independent_press | supplemental | 53 | 48 | 5 | 0 | 2 | 3 | 32.6 | 9 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 52 | 47 | 5 | 0 | 0 | 1 | 27.9 | 6 |
 | Wiz (wiz) | commercial_research | supplemental | 51 | 44 | 7 | 0 | 2 | 6 | 32.6 | 5 |
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 41 | 36 | 5 | 0 | 0 | 0 | 28.5 | 2 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 35 | 35 | 0 | 0 | 0 | 0 | 29.3 | 2 |
-| Hacker News (hackernews) | aggregator | discovery | 64 | 34 | 30 | 0 | 0 | 0 | 13.6 | 4 |
+| Hacker News (hackernews) | aggregator | discovery | 65 | 35 | 30 | 0 | 0 | 0 | 13.9 | 4 |
 | CISA (cisa) | authority | core | 31 | 31 | 0 | 0 | 7 | 9 | 64.8 | 4 |
 | The Record (record) | independent_press | supplemental | 28 | 28 | 0 | 0 | 0 | 1 | 32.3 | 5 |
 | Hackread (hackread) | independent_press | supplemental | 34 | 27 | 7 | 0 | 0 | 1 | 27.6 | 3 |
