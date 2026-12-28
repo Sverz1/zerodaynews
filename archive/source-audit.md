@@ -1,17 +1,17 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-28T06:33:15Z
+Generated: 2026-12-28T06:42:51Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 235 | 233 | 2 | 0 | 1 | 2 | 32.4 | 12 |
 | BleepingComputer (bleeping_gnews) | aggregator | discovery | 178 | 161 | 17 | 0 | 0 | 0 | 27.8 | 29 |
-| SecurityWeek (securityweek_gnews) | aggregator | discovery | 145 | 136 | 9 | 0 | 0 | 0 | 27.7 | 18 |
+| SecurityWeek (securityweek_gnews) | aggregator | discovery | 146 | 137 | 9 | 0 | 0 | 0 | 27.8 | 18 |
 | The Hacker News (thn) | specialist_press | supplemental | 103 | 102 | 1 | 0 | 9 | 16 | 41.6 | 23 |
 | oss-sec (osssec) | community | supplemental | 89 | 87 | 2 | 0 | 0 | 3 | 43.5 | 5 |
 | CISA KEV (kev) | authority | core | 81 | 81 | 0 | 0 | 11 | 54 | 72.6 | 8 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 68 | 64 | 4 | 0 | 1 | 1 | 31.2 | 4 |
-| Help Net Security (helpnet) | specialist_press | supplemental | 60 | 52 | 8 | 0 | 2 | 2 | 27.5 | 6 |
+| Help Net Security (helpnet) | specialist_press | supplemental | 61 | 53 | 8 | 0 | 2 | 2 | 27.7 | 6 |
 | The Register (theregister) | independent_press | supplemental | 52 | 47 | 5 | 0 | 2 | 3 | 32.5 | 9 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 52 | 47 | 5 | 0 | 0 | 1 | 27.9 | 6 |
 | Security Affairs (securityaffairs) | independent_press | supplemental | 51 | 46 | 5 | 0 | 6 | 10 | 40.2 | 13 |

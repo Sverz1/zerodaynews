@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-28T06:31:10.360033Z
-- Notizie: 1887 · selezionate: 1754 · scartate: 133
+- Snapshot: 2026-12-28T06:40:53.528815Z
+- Notizie: 1889 · selezionate: 1756 · scartate: 133
 - Notizie con PoC: 153 · link PoC archiviati: 5026
 - PoC locali: 1286
 
 ## Giorni
 
-- [2026-12-28](2026-12-28.md) — 19 notizie
+- [2026-12-28](2026-12-28.md) — 21 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
@@ -70,8 +70,8 @@
 - **ai** — 445 notizie
 - **altro** — 65 notizie
 - **analisi** — 2 notizie
-- **breach** — 359 notizie
-- **cloud** — 193 notizie
+- **breach** — 360 notizie
+- **cloud** — 194 notizie
 - **crypto** — 113 notizie
 - **difesa** — 345 notizie
 - **identita** — 142 notizie
@@ -81,7 +81,7 @@
 - **ot** — 46 notizie
 - **policy** — 145 notizie
 - **redteam** — 590 notizie
-- **ricerca** — 246 notizie
+- **ricerca** — 247 notizie
 - **supply** — 52 notizie
 - **threatintel** — 6 notizie
 - **vulnerabilita** — 823 notizie
@@ -109,7 +109,7 @@
 - **hackernews** — 58 notizie
 - **hackread** — 29 notizie
 - **hackthebox** — 10 notizie
-- **helpnet** — 60 notizie
+- **helpnet** — 61 notizie
 - **helpnet_mobile** — 6 notizie
 - **infosecuritymag** — 235 notizie
 - **intruder** — 5 notizie
@@ -131,7 +131,7 @@
 - **sansisc** — 11 notizie
 - **securelist** — 14 notizie
 - **securityaffairs** — 51 notizie
-- **securityweek_gnews** — 145 notizie
+- **securityweek_gnews** — 146 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 21 notizie
 - **sonatype** — 12 notizie
@@ -456,9 +456,11 @@
 | [2026-12-28](2026-12-28.md) | Selezionata | cloud | fulldisclosure | Linux Kernel All Supported Versions -- Bluetooth Security Manager Protocol Responder Silently Falls Back from Secure Connections to Legacy Just Works Pairing |
 | [2026-12-28](2026-12-28.md) | Selezionata | breach | thn | Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | thn | Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public |
+| [2026-12-28](2026-12-28.md) | Selezionata | cloud | helpnet | Free open-source scanner finds AWS roles that can make themselves admin |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | thn | Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | thn | Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled |
 | [2026-12-28](2026-12-28.md) | Selezionata | difesa | helpnet | Companies give AI agents human-level access, often without a key security control |
+| [2026-12-28](2026-12-28.md) | Selezionata | breach | securityweek_gnews | Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026 |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | osssec | CVE-2026-159183: SQL::Abstract versions from 1.69 before 2.000004 for Perl allow SQL injection via a hashref column value in insert and update |
 | [2026-12-28](2026-12-28.md) | Scartata | vulnerabilita | helpnet | CISOs on when to trust AI, which flaws need fixing first and where money should go |
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | hackernews | Anthropic engineer confirms putting a trojan in Claude Desktop |
