@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-28T23:40:56.719546Z
-- Notizie: 1982 · selezionate: 1836 · scartate: 146
+- Snapshot: 2026-12-28T23:50:56.304452Z
+- Notizie: 1983 · selezionate: 1837 · scartate: 146
 - Notizie con PoC: 156 · link PoC archiviati: 5090
 - PoC locali: 1342
 
 ## Giorni
 
-- [2026-12-28](2026-12-28.md) — 115 notizie
+- [2026-12-28](2026-12-28.md) — 116 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
@@ -70,7 +70,7 @@
 - **ai** — 470 notizie
 - **altro** — 77 notizie
 - **analisi** — 2 notizie
-- **breach** — 375 notizie
+- **breach** — 376 notizie
 - **cloud** — 205 notizie
 - **crypto** — 122 notizie
 - **difesa** — 355 notizie
@@ -91,7 +91,7 @@
 
 - **agendadigitale** — 25 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 186 notizie
+- **bleeping_gnews** — 187 notizie
 - **bleeping_mobile** — 17 notizie
 - **certagid** — 14 notizie
 - **checkpoint** — 18 notizie
@@ -504,6 +504,7 @@
 | [2026-12-28](2026-12-28.md) | Selezionata | cloud | fulldisclosure | Linux Kernel All Supported Versions -- Denial of Service (DoS) via Unbounded Status-Polling Loops |
 | [2026-12-28](2026-12-28.md) | Selezionata | cloud | fulldisclosure | Linux Kernel All Supported Versions -- Bluetooth Security Manager Protocol Responder Silently Falls Back from Secure Connections to Legacy Just Works Pairing |
 | [2026-12-28](2026-12-28.md) | Selezionata | difesa | cybersecurity360 | La cyber security delle PMI alla prova degli attacchi automatizzati |
+| [2026-12-28](2026-12-28.md) | Selezionata | breach | bleeping_gnews | Japan suspends some online services after My Number Portal breach |
 | [2026-12-28](2026-12-28.md) | Selezionata | breach | thn | Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved |
 | [2026-12-28](2026-12-28.md) | Selezionata | altro | hackernews | Insecure RSA Keys in China's Passport-Issuing Certificates |
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | securityaffairs | INTERPOL ‘s Operation HAECHI VII Seizes USD 142 Million, Identifies 5,760 Suspects |

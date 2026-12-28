@@ -1,11 +1,11 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-28T23:44:19Z
+Generated: 2026-12-28T23:54:02Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 235 | 233 | 2 | 0 | 1 | 2 | 32.4 | 12 |
-| BleepingComputer (bleeping_gnews) | aggregator | discovery | 186 | 169 | 17 | 0 | 0 | 0 | 28.1 | 31 |
+| BleepingComputer (bleeping_gnews) | aggregator | discovery | 187 | 170 | 17 | 0 | 0 | 0 | 28.1 | 31 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 151 | 142 | 9 | 0 | 0 | 0 | 28.0 | 19 |
 | oss-sec (osssec) | community | supplemental | 111 | 108 | 3 | 0 | 0 | 4 | 44.4 | 4 |
 | The Hacker News (thn) | specialist_press | supplemental | 107 | 106 | 1 | 0 | 9 | 16 | 41.3 | 24 |
