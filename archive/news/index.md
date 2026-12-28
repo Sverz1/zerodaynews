@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-28T23:01:25.369057Z
-- Notizie: 1980 · selezionate: 1835 · scartate: 145
+- Snapshot: 2026-12-28T23:11:08.823355Z
+- Notizie: 1982 · selezionate: 1836 · scartate: 146
 - Notizie con PoC: 156 · link PoC archiviati: 5090
 - PoC locali: 1342
 
 ## Giorni
 
-- [2026-12-28](2026-12-28.md) — 113 notizie
+- [2026-12-28](2026-12-28.md) — 115 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
@@ -67,10 +67,10 @@
 
 ## Categorie
 
-- **ai** — 469 notizie
-- **altro** — 76 notizie
+- **ai** — 470 notizie
+- **altro** — 77 notizie
 - **analisi** — 2 notizie
-- **breach** — 374 notizie
+- **breach** — 375 notizie
 - **cloud** — 205 notizie
 - **crypto** — 122 notizie
 - **difesa** — 355 notizie
@@ -91,7 +91,7 @@
 
 - **agendadigitale** — 25 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 185 notizie
+- **bleeping_gnews** — 186 notizie
 - **bleeping_mobile** — 17 notizie
 - **certagid** — 14 notizie
 - **checkpoint** — 18 notizie
@@ -106,7 +106,7 @@
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 35 notizie
 - **githubsecurity** — 4 notizie
-- **hackernews** — 71 notizie
+- **hackernews** — 72 notizie
 - **hackread** — 35 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 61 notizie
@@ -519,6 +519,7 @@
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | osssec | Fwd: [exim-announce] Exim Security Release - 4.100.4 |
 | [2026-12-28](2026-12-28.md) | Selezionata | policy | record | French law firm whose clients include Telegram’s Durov confirms cyberattack |
 | [2026-12-28](2026-12-28.md) | Selezionata | cloud | helpnet | Free open-source scanner finds AWS roles that can make themselves admin |
+| [2026-12-28](2026-12-28.md) | Scartata | altro | hackernews | Fraude - Anthropic Wall of Shame |
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | securityaffairs | EZTV Hacked: Hundreds of TV Downloads Swapped for Windows Malware |
 | [2026-12-28](2026-12-28.md) | Selezionata | policy | securityweek_gnews | Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns |
 | [2026-12-28](2026-12-28.md) | Selezionata | difesa | cybersecurity360 | Dall’automobile alla rete elettrica, i rischi cyber nascosti nelle colonnine di ricarica |
@@ -557,6 +558,7 @@
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | kev | CISA KEV: Six Apart Movable Type - CVE-2026-139968 |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | kev | CISA KEV: Rocket Software Rocket Terminal Emulator - CVE-2026-155261 |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | cisa | CISA Adds Three Known Exploited Vulnerabilities to Catalog |
+| [2026-12-28](2026-12-28.md) | Selezionata | breach | bleeping_gnews | Blackboard confirms security breach behind global LMS outage |
 | [2026-12-28](2026-12-28.md) | Selezionata | breach | securityweek_gnews | Blackboard Breach Triggers Global Learning Platform Outage |
 | [2026-12-28](2026-12-28.md) | Selezionata | cloud | osssec | Apache Answer: 16 CVEs |
 | [2026-12-28](2026-12-28.md) | Selezionata | cloud | osssec | Apache Airflow providers: 11 CVEs fixed in recent provider releases |

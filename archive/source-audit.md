@@ -1,12 +1,12 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-28T23:04:11Z
+Generated: 2026-12-28T23:14:54Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 235 | 233 | 2 | 0 | 1 | 2 | 32.4 | 12 |
-| BleepingComputer (bleeping_gnews) | aggregator | discovery | 185 | 168 | 17 | 0 | 0 | 0 | 28.0 | 30 |
-| SecurityWeek (securityweek_gnews) | aggregator | discovery | 151 | 142 | 9 | 0 | 0 | 0 | 28.0 | 18 |
+| BleepingComputer (bleeping_gnews) | aggregator | discovery | 186 | 169 | 17 | 0 | 0 | 0 | 28.1 | 31 |
+| SecurityWeek (securityweek_gnews) | aggregator | discovery | 151 | 142 | 9 | 0 | 0 | 0 | 28.0 | 19 |
 | oss-sec (osssec) | community | supplemental | 111 | 108 | 3 | 0 | 0 | 4 | 44.4 | 4 |
 | The Hacker News (thn) | specialist_press | supplemental | 107 | 106 | 1 | 0 | 9 | 16 | 41.3 | 24 |
 | CISA KEV (kev) | authority | core | 84 | 84 | 0 | 0 | 12 | 56 | 73.0 | 9 |
@@ -16,7 +16,7 @@ Generated: 2026-12-28T23:04:11Z
 | The Register (theregister) | independent_press | supplemental | 55 | 50 | 5 | 0 | 2 | 3 | 32.8 | 9 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 52 | 47 | 5 | 0 | 0 | 1 | 27.9 | 6 |
 | Wiz (wiz) | commercial_research | supplemental | 51 | 44 | 7 | 0 | 2 | 6 | 32.6 | 5 |
-| Hacker News (hackernews) | aggregator | discovery | 71 | 38 | 33 | 0 | 0 | 0 | 14.0 | 5 |
+| Hacker News (hackernews) | aggregator | discovery | 72 | 38 | 34 | 0 | 0 | 0 | 13.8 | 5 |
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 41 | 36 | 5 | 0 | 0 | 0 | 28.4 | 2 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 35 | 35 | 0 | 0 | 0 | 0 | 29.2 | 2 |
 | The Record (record) | independent_press | supplemental | 33 | 33 | 0 | 0 | 0 | 1 | 33.5 | 6 |
