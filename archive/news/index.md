@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-28T01:11:02.490798Z
-- Notizie: 1869 · selezionate: 1738 · scartate: 131
+- Snapshot: 2026-12-28T01:20:54.442810Z
+- Notizie: 1875 · selezionate: 1744 · scartate: 131
 - Notizie con PoC: 152 · link PoC archiviati: 5023
 - PoC locali: 1283
 
 ## Giorni
 
-- [2026-12-28](2026-12-28.md) — 1 notizie
+- [2026-12-28](2026-12-28.md) — 7 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
@@ -71,21 +71,21 @@
 - **altro** — 65 notizie
 - **analisi** — 2 notizie
 - **breach** — 358 notizie
-- **cloud** — 186 notizie
-- **crypto** — 111 notizie
+- **cloud** — 189 notizie
+- **crypto** — 113 notizie
 - **difesa** — 342 notizie
-- **identita** — 140 notizie
-- **malware** — 634 notizie
+- **identita** — 141 notizie
+- **malware** — 635 notizie
 - **mobile** — 85 notizie
-- **network** — 184 notizie
+- **network** — 186 notizie
 - **ot** — 45 notizie
 - **policy** — 144 notizie
-- **redteam** — 579 notizie
-- **ricerca** — 244 notizie
+- **redteam** — 585 notizie
+- **ricerca** — 245 notizie
 - **supply** — 52 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 813 notizie
-- **webapp** — 266 notizie
+- **vulnerabilita** — 815 notizie
+- **webapp** — 267 notizie
 
 ## Fonti
 
@@ -104,7 +104,7 @@
 - **cybersecurity360** — 37 notizie
 - **darkreading** — 68 notizie
 - **exploitdb** — 1 notizie
-- **fulldisclosure** — 27 notizie
+- **fulldisclosure** — 33 notizie
 - **githubsecurity** — 4 notizie
 - **hackernews** — 57 notizie
 - **hackread** — 29 notizie
@@ -442,6 +442,12 @@
 | Data | Stato | Categoria | Fonte | Titolo |
 | --- | --- | --- | --- | --- |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | osssec | [vim-security] security advisories for Vim |
+| [2026-12-28](2026-12-28.md) | Selezionata | identita | fulldisclosure | SCHUTZWERK-SA-2026-003: Insecure Password Hashing Algorithm in Novalys Visual Guard Repository |
+| [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | fulldisclosure | SCHUTZWERK-SA-2026-002: Privilege Escalation in Novalys Visual Guard Database through Role Misconfiguration |
+| [2026-12-28](2026-12-28.md) | Selezionata | cloud | fulldisclosure | Linux Kernel All Supported Versions -- Korina Ethernet Media-Check Timer Non-Synchronous Delete on Close |
+| [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | fulldisclosure | Linux Kernel All Supported Versions -- Intel Wireless (iwlwifi) Firmware-Debug Internal-Buffer Region Size Computation Integer Overflow Causes Heap Buffer Overflow |
+| [2026-12-28](2026-12-28.md) | Selezionata | cloud | fulldisclosure | Linux Kernel All Supported Versions -- Denial of Service (DoS) via Unbounded Status-Polling Loops |
+| [2026-12-28](2026-12-28.md) | Selezionata | cloud | fulldisclosure | Linux Kernel All Supported Versions -- Bluetooth Security Manager Protocol Responder Silently Falls Back from Secure Connections to Legacy Just Works Pairing |
 | [2026-12-27](2026-12-27.md) | Selezionata | vulnerabilita | sansisc | Wireshark 5.0.1 Released, (Sun, Dec 27th) |
 | [2026-12-27](2026-12-27.md) | Selezionata | breach | hackernews | Windows 3.1 source code leaked |
 | [2026-12-27](2026-12-27.md) | Selezionata | breach | bleeping_mobile | Vodafone data breach exposes banking details of some UK customers |
