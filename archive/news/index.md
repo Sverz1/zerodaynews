@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-28T21:01:25.424379Z
-- Notizie: 1976 · selezionate: 1831 · scartate: 145
+- Snapshot: 2026-12-28T21:11:21.490191Z
+- Notizie: 1977 · selezionate: 1832 · scartate: 145
 - Notizie con PoC: 156 · link PoC archiviati: 5090
 - PoC locali: 1342
 
 ## Giorni
 
-- [2026-12-28](2026-12-28.md) — 109 notizie
+- [2026-12-28](2026-12-28.md) — 110 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
@@ -67,14 +67,14 @@
 
 ## Categorie
 
-- **ai** — 466 notizie
+- **ai** — 467 notizie
 - **altro** — 74 notizie
 - **analisi** — 2 notizie
-- **breach** — 373 notizie
+- **breach** — 374 notizie
 - **cloud** — 205 notizie
 - **crypto** — 122 notizie
 - **difesa** — 355 notizie
-- **identita** — 148 notizie
+- **identita** — 149 notizie
 - **malware** — 662 notizie
 - **mobile** — 87 notizie
 - **network** — 196 notizie
@@ -106,7 +106,7 @@
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 35 notizie
 - **githubsecurity** — 4 notizie
-- **hackernews** — 69 notizie
+- **hackernews** — 70 notizie
 - **hackread** — 35 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 61 notizie
@@ -491,6 +491,7 @@
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | securityweek_gnews | PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks |
 | [2026-12-28](2026-12-28.md) | Scartata | altro | hackernews | OpenSSH 10.7 Released |
 | [2026-12-28](2026-12-28.md) | Scartata | altro | hackernews | NetHack 5.0.1 |
+| [2026-12-28](2026-12-28.md) | Selezionata | breach | hackernews | Mistral AI discloses breach, asks users to rotate credentials |
 | [2026-12-28](2026-12-28.md) | Selezionata | breach | bleeping_gnews | Mistral AI discloses breach, asks users to rotate credentials |
 | [2026-12-28](2026-12-28.md) | Selezionata | breach | securityweek_gnews | Mistral AI Discloses Security Breach Affecting Vibe Users |
 | [2026-12-28](2026-12-28.md) | Selezionata | cloud | bleeping_gnews | Microsoft to disable Exchange Online basic auth by default in January |

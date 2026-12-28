@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T21:04:14Z",
+  "generatedAt": "2026-12-28T21:13:52Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 27.6,
@@ -71,10 +71,10 @@
       "kind": "aggregator",
       "name": "BleepingComputer",
       "poc_items": 0,
-      "primary_stories": 24,
+      "primary_stories": 25,
       "role": "discovery",
       "status": "discovery",
-      "stories": 29,
+      "stories": 30,
       "weight": 48
     },
     "bleeping_mobile": {
@@ -363,22 +363,22 @@
       "weight": 90
     },
     "hackernews": {
-      "avg_score": 13.5,
+      "avg_score": 13.8,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
       "discarded": 33,
       "hot": 0,
-      "items": 69,
-      "kept": 36,
-      "kept_ratio": 0.522,
+      "items": 70,
+      "kept": 37,
+      "kept_ratio": 0.529,
       "kind": "aggregator",
       "name": "Hacker News",
       "poc_items": 0,
       "primary_stories": 2,
       "role": "discovery",
       "status": "discovery",
-      "stories": 4,
+      "stories": 5,
       "weight": 48
     },
     "hackread": {
@@ -1047,7 +1047,7 @@
       "weight": 78
     },
     "theregister": {
-      "avg_score": 32.7,
+      "avg_score": 32.8,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 3,
