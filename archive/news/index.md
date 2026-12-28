@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-28T13:50:52.409211Z
-- Notizie: 1910 · selezionate: 1773 · scartate: 137
+- Snapshot: 2026-12-28T14:01:30.436848Z
+- Notizie: 1913 · selezionate: 1776 · scartate: 137
 - Notizie con PoC: 153 · link PoC archiviati: 5027
 - PoC locali: 1287
 
 ## Giorni
 
-- [2026-12-28](2026-12-28.md) — 42 notizie
+- [2026-12-28](2026-12-28.md) — 45 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
@@ -67,24 +67,24 @@
 
 ## Categorie
 
-- **ai** — 451 notizie
+- **ai** — 454 notizie
 - **altro** — 68 notizie
 - **analisi** — 2 notizie
 - **breach** — 366 notizie
 - **cloud** — 196 notizie
 - **crypto** — 113 notizie
-- **difesa** — 347 notizie
+- **difesa** — 349 notizie
 - **identita** — 142 notizie
 - **malware** — 647 notizie
 - **mobile** — 86 notizie
 - **network** — 187 notizie
 - **ot** — 46 notizie
 - **policy** — 147 notizie
-- **redteam** — 593 notizie
+- **redteam** — 594 notizie
 - **ricerca** — 247 notizie
 - **supply** — 52 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 826 notizie
+- **vulnerabilita** — 827 notizie
 - **webapp** — 273 notizie
 
 ## Fonti
@@ -101,7 +101,7 @@
 - **cloudflareblog** — 15 notizie
 - **crowdstrike** — 11 notizie
 - **cyberscoop** — 22 notizie
-- **cybersecurity360** — 39 notizie
+- **cybersecurity360** — 41 notizie
 - **darkreading** — 68 notizie
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 35 notizie
@@ -140,7 +140,7 @@
 - **tenable** — 14 notizie
 - **thecyberexpress** — 19 notizie
 - **thedfirreport** — 1 notizie
-- **theregister** — 52 notizie
+- **theregister** — 53 notizie
 - **thn** — 103 notizie
 - **trailofbits** — 9 notizie
 - **unit42** — 18 notizie
@@ -461,9 +461,11 @@
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | fulldisclosure | Linux Kernel All Supported Versions -- Intel Wireless (iwlwifi) Firmware-Debug Internal-Buffer Region Size Computation Integer Overflow Causes Heap Buffer Overflow |
 | [2026-12-28](2026-12-28.md) | Selezionata | cloud | fulldisclosure | Linux Kernel All Supported Versions -- Denial of Service (DoS) via Unbounded Status-Polling Loops |
 | [2026-12-28](2026-12-28.md) | Selezionata | cloud | fulldisclosure | Linux Kernel All Supported Versions -- Bluetooth Security Manager Protocol Responder Silently Falls Back from Secure Connections to Legacy Just Works Pairing |
+| [2026-12-28](2026-12-28.md) | Selezionata | difesa | cybersecurity360 | La cyber security delle PMI alla prova degli attacchi automatizzati |
 | [2026-12-28](2026-12-28.md) | Selezionata | breach | thn | Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved |
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | securityaffairs | INTERPOL ‘s Operation HAECHI VII Seizes USD 142 Million, Identifies 5,760 Suspects |
 | [2026-12-28](2026-12-28.md) | Scartata | altro | hackernews | I'm Exhausted |
+| [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | theregister | Hollywood-style cyberattacks became a reality in 2026, thanks to AI |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | thn | Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public |
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | hackread | Hackers Exploit Microsoft IIS Vulnerability to Deploy NukeRAT C2 Framework |
 | [2026-12-28](2026-12-28.md) | Selezionata | cloud | helpnet | Free open-source scanner finds AWS roles that can make themselves admin |
@@ -481,6 +483,7 @@
 | [2026-12-28](2026-12-28.md) | Scartata | vulnerabilita | helpnet | CISOs on when to trust AI, which flaws need fixing first and where money should go |
 | [2026-12-28](2026-12-28.md) | Selezionata | breach | securityweek_gnews | Blackboard Breach Triggers Global Learning Platform Outage |
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | hackernews | Anthropic engineer confirms putting a trojan in Claude Desktop |
+| [2026-12-28](2026-12-28.md) | Selezionata | difesa | cybersecurity360 | Agenti AI, il controllo umano non tiene il passo delle segnalazioni |
 | [2026-12-28](2026-12-28.md) | Selezionata | difesa | cybersecurity360 | Affidarsi al solo SOC è un’illusione quando il problema è il debito accumulato |
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | bleeping_gnews | Academic publishing giant Springer Nature hit by cyberattack |
 | [2026-12-28](2026-12-28.md) | Scartata | malware | malwarebytes | A week in security (December 21 - December 27) |

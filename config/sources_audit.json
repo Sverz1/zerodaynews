@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T13:52:55Z",
+  "generatedAt": "2026-12-28T14:04:30Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 27.7,
@@ -249,15 +249,15 @@
       "weight": 82
     },
     "cybersecurity360": {
-      "avg_score": 28.2,
+      "avg_score": 28.5,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
       "discarded": 5,
       "hot": 0,
-      "items": 39,
-      "kept": 34,
-      "kept_ratio": 0.872,
+      "items": 41,
+      "kept": 36,
+      "kept_ratio": 0.878,
       "kind": "specialist_press",
       "name": "Cybersecurity360",
       "poc_items": 0,
@@ -1047,15 +1047,15 @@
       "weight": 78
     },
     "theregister": {
-      "avg_score": 32.5,
+      "avg_score": 32.6,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 3,
       "discarded": 5,
       "hot": 2,
-      "items": 52,
-      "kept": 47,
-      "kept_ratio": 0.904,
+      "items": 53,
+      "kept": 48,
+      "kept_ratio": 0.906,
       "kind": "independent_press",
       "name": "The Register",
       "poc_items": 3,
