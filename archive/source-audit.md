@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-28T17:54:35Z
+Generated: 2026-12-28T17:59:40Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -12,8 +12,8 @@ Generated: 2026-12-28T17:54:35Z
 | CISA KEV (kev) | authority | core | 81 | 81 | 0 | 0 | 11 | 54 | 72.6 | 8 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 69 | 65 | 4 | 0 | 1 | 1 | 31.3 | 4 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 61 | 53 | 8 | 0 | 2 | 2 | 27.7 | 6 |
-| Security Affairs (securityaffairs) | independent_press | supplemental | 55 | 50 | 5 | 0 | 6 | 10 | 39.8 | 13 |
-| The Register (theregister) | independent_press | supplemental | 53 | 48 | 5 | 0 | 2 | 3 | 32.6 | 9 |
+| Security Affairs (securityaffairs) | independent_press | supplemental | 55 | 50 | 5 | 0 | 6 | 10 | 39.7 | 13 |
+| The Register (theregister) | independent_press | supplemental | 53 | 48 | 5 | 0 | 2 | 3 | 32.5 | 9 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 52 | 47 | 5 | 0 | 0 | 1 | 27.9 | 6 |
 | Wiz (wiz) | commercial_research | supplemental | 51 | 44 | 7 | 0 | 2 | 6 | 32.6 | 5 |
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 41 | 36 | 5 | 0 | 0 | 0 | 28.5 | 2 |
