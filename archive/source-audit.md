@@ -1,30 +1,30 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-28T20:10:44Z
+Generated: 2026-12-28T20:42:26Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 235 | 233 | 2 | 0 | 1 | 2 | 32.4 | 12 |
 | BleepingComputer (bleeping_gnews) | aggregator | discovery | 184 | 167 | 17 | 0 | 0 | 0 | 27.9 | 29 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 151 | 142 | 9 | 0 | 0 | 0 | 28.0 | 18 |
-| oss-sec (osssec) | community | supplemental | 110 | 107 | 3 | 0 | 0 | 4 | 44.5 | 4 |
-| The Hacker News (thn) | specialist_press | supplemental | 107 | 106 | 1 | 0 | 9 | 16 | 41.4 | 24 |
+| oss-sec (osssec) | community | supplemental | 110 | 107 | 3 | 0 | 0 | 4 | 44.6 | 4 |
+| The Hacker News (thn) | specialist_press | supplemental | 107 | 106 | 1 | 0 | 9 | 16 | 41.3 | 24 |
 | CISA KEV (kev) | authority | core | 84 | 84 | 0 | 0 | 12 | 56 | 73.0 | 9 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 69 | 65 | 4 | 0 | 1 | 1 | 31.3 | 4 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 61 | 53 | 8 | 0 | 2 | 2 | 27.7 | 6 |
 | Security Affairs (securityaffairs) | independent_press | supplemental | 56 | 51 | 5 | 0 | 6 | 10 | 39.7 | 13 |
-| The Register (theregister) | independent_press | supplemental | 53 | 48 | 5 | 0 | 2 | 3 | 32.6 | 9 |
+| The Register (theregister) | independent_press | supplemental | 53 | 48 | 5 | 0 | 2 | 3 | 32.5 | 9 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 52 | 47 | 5 | 0 | 0 | 1 | 27.9 | 6 |
 | Wiz (wiz) | commercial_research | supplemental | 51 | 44 | 7 | 0 | 2 | 6 | 32.6 | 5 |
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 41 | 36 | 5 | 0 | 0 | 0 | 28.4 | 2 |
-| Hacker News (hackernews) | aggregator | discovery | 68 | 36 | 32 | 0 | 0 | 0 | 13.7 | 4 |
+| Hacker News (hackernews) | aggregator | discovery | 69 | 36 | 33 | 0 | 0 | 0 | 13.5 | 4 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 35 | 35 | 0 | 0 | 0 | 0 | 29.2 | 2 |
 | The Record (record) | independent_press | supplemental | 33 | 33 | 0 | 0 | 0 | 1 | 33.6 | 6 |
-| CISA (cisa) | authority | core | 31 | 31 | 0 | 0 | 6 | 9 | 64.8 | 4 |
+| CISA (cisa) | authority | core | 31 | 31 | 0 | 1 | 6 | 9 | 65.0 | 5 |
 | Hackread (hackread) | independent_press | supplemental | 35 | 28 | 7 | 0 | 0 | 1 | 27.8 | 3 |
+| Wired Security (wired) | independent_press | supplemental | 30 | 28 | 2 | 0 | 0 | 0 | 26.7 | 0 |
 | Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 32 | 27 | 5 | 0 | 0 | 0 | 25.7 | 6 |
 | Sysdig (sysdig) | commercial_research | supplemental | 29 | 27 | 2 | 0 | 0 | 4 | 33.1 | 4 |
-| Wired Security (wired) | independent_press | supplemental | 29 | 27 | 2 | 0 | 0 | 0 | 26.5 | 0 |
 | Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 25 | 25 | 0 | 0 | 0 | 0 | 27.6 | 2 |
 | CyberScoop (cyberscoop) | independent_press | supplemental | 23 | 23 | 0 | 0 | 0 | 0 | 30.3 | 2 |
 | Unit 42 (unit42) | commercial_research | supplemental | 20 | 19 | 1 | 0 | 1 | 2 | 35.2 | 3 |

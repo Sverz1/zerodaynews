@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T20:10:44Z",
+  "generatedAt": "2026-12-28T20:42:26Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 27.6,
@@ -135,8 +135,8 @@
       "weight": 72
     },
     "cisa": {
-      "avg_score": 64.8,
-      "breaking": 0,
+      "avg_score": 65.0,
+      "breaking": 1,
       "commercial_interest": false,
       "cve_items": 31,
       "discarded": 0,
@@ -147,10 +147,10 @@
       "kind": "authority",
       "name": "CISA",
       "poc_items": 9,
-      "primary_stories": 2,
+      "primary_stories": 3,
       "role": "primary_evidence",
       "status": "core",
-      "stories": 4,
+      "stories": 5,
       "weight": 100
     },
     "cisanews": {
@@ -363,15 +363,15 @@
       "weight": 90
     },
     "hackernews": {
-      "avg_score": 13.7,
+      "avg_score": 13.5,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
-      "discarded": 32,
+      "discarded": 33,
       "hot": 0,
-      "items": 68,
+      "items": 69,
       "kept": 36,
-      "kept_ratio": 0.529,
+      "kept_ratio": 0.522,
       "kind": "aggregator",
       "name": "Hacker News",
       "poc_items": 0,
@@ -667,7 +667,7 @@
       "weight": 84
     },
     "osssec": {
-      "avg_score": 44.5,
+      "avg_score": 44.6,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 84,
@@ -1047,7 +1047,7 @@
       "weight": 78
     },
     "theregister": {
-      "avg_score": 32.6,
+      "avg_score": 32.5,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 3,
@@ -1066,7 +1066,7 @@
       "weight": 82
     },
     "thn": {
-      "avg_score": 41.4,
+      "avg_score": 41.3,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 19,
@@ -1078,7 +1078,7 @@
       "kind": "specialist_press",
       "name": "The Hacker News",
       "poc_items": 16,
-      "primary_stories": 17,
+      "primary_stories": 16,
       "role": "reporting",
       "status": "supplemental",
       "stories": 24,
@@ -1161,15 +1161,15 @@
       "weight": 78
     },
     "wired": {
-      "avg_score": 26.5,
+      "avg_score": 26.7,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
       "discarded": 2,
       "hot": 0,
-      "items": 29,
-      "kept": 27,
-      "kept_ratio": 0.931,
+      "items": 30,
+      "kept": 28,
+      "kept_ratio": 0.933,
       "kind": "independent_press",
       "name": "Wired Security",
       "poc_items": 0,

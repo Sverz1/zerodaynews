@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-28T20:06:08.896999Z
-- Notizie: 1971 · selezionate: 1827 · scartate: 144
-- Notizie con PoC: 156 · link PoC archiviati: 5091
+- Snapshot: 2026-12-28T20:37:02.101809Z
+- Notizie: 1973 · selezionate: 1828 · scartate: 145
+- Notizie con PoC: 156 · link PoC archiviati: 5090
 - PoC locali: 1342
 
 ## Giorni
 
-- [2026-12-28](2026-12-28.md) — 103 notizie
+- [2026-12-28](2026-12-28.md) — 106 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
@@ -18,7 +18,7 @@
 - [2026-12-20](2026-12-20.md) — 18 notizie
 - [2026-12-19](2026-12-19.md) — 26 notizie
 - [2026-12-18](2026-12-18.md) — 123 notizie
-- [2026-12-17](2026-12-17.md) — 133 notizie
+- [2026-12-17](2026-12-17.md) — 132 notizie
 - [2026-12-16](2026-12-16.md) — 121 notizie
 - [2026-12-15](2026-12-15.md) — 81 notizie
 - [2026-12-14](2026-12-14.md) — 60 notizie
@@ -67,19 +67,19 @@
 
 ## Categorie
 
-- **ai** — 465 notizie
-- **altro** — 73 notizie
+- **ai** — 466 notizie
+- **altro** — 74 notizie
 - **analisi** — 2 notizie
 - **breach** — 373 notizie
 - **cloud** — 205 notizie
 - **crypto** — 122 notizie
-- **difesa** — 354 notizie
+- **difesa** — 355 notizie
 - **identita** — 148 notizie
-- **malware** — 661 notizie
+- **malware** — 662 notizie
 - **mobile** — 87 notizie
 - **network** — 196 notizie
 - **ot** — 46 notizie
-- **policy** — 153 notizie
+- **policy** — 154 notizie
 - **redteam** — 621 notizie
 - **ricerca** — 251 notizie
 - **supply** — 54 notizie
@@ -106,7 +106,7 @@
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 35 notizie
 - **githubsecurity** — 4 notizie
-- **hackernews** — 68 notizie
+- **hackernews** — 69 notizie
 - **hackread** — 35 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 61 notizie
@@ -146,7 +146,7 @@
 - **unit42** — 20 notizie
 - **watchtowr** — 1 notizie
 - **welivesecurity** — 52 notizie
-- **wired** — 29 notizie
+- **wired** — 30 notizie
 - **wiz** — 51 notizie
 
 ## CVE
@@ -273,7 +273,7 @@
 - **CVE-2026-132224** — 1 notizie
 - **CVE-2026-132613** — 1 notizie
 - **CVE-2026-133125** — 1 notizie
-- **CVE-2026-133146** — 4 notizie
+- **CVE-2026-133146** — 3 notizie
 - **CVE-2026-133275** — 1 notizie
 - **CVE-2026-133303** — 1 notizie
 - **CVE-2026-133311** — 1 notizie
@@ -301,7 +301,7 @@
 - **CVE-2026-138442** — 4 notizie
 - **CVE-2026-139910** — 1 notizie
 - **CVE-2026-139934** — 2 notizie
-- **CVE-2026-139968** — 1 notizie
+- **CVE-2026-139968** — 2 notizie
 - **CVE-2026-140097** — 2 notizie
 - **CVE-2026-140125** — 1 notizie
 - **CVE-2026-140322** — 1 notizie
@@ -367,13 +367,13 @@
 - **CVE-2026-151086** — 1 notizie
 - **CVE-2026-151663** — 1 notizie
 - **CVE-2026-151692** — 1 notizie
-- **CVE-2026-151754** — 4 notizie
+- **CVE-2026-151754** — 3 notizie
 - **CVE-2026-151777** — 1 notizie
 - **CVE-2026-151779** — 1 notizie
 - **CVE-2026-152070** — 1 notizie
 - **CVE-2026-152079** — 1 notizie
-- **CVE-2026-152654** — 2 notizie
-- **CVE-2026-154269** — 2 notizie
+- **CVE-2026-152654** — 3 notizie
+- **CVE-2026-154269** — 1 notizie
 - **CVE-2026-154396** — 1 notizie
 - **CVE-2026-154397** — 1 notizie
 - **CVE-2026-154398** — 1 notizie
@@ -384,7 +384,7 @@
 - **CVE-2026-155111** — 1 notizie
 - **CVE-2026-155112** — 1 notizie
 - **CVE-2026-155117** — 1 notizie
-- **CVE-2026-155261** — 1 notizie
+- **CVE-2026-155261** — 2 notizie
 - **CVE-2026-155310** — 1 notizie
 - **CVE-2026-155311** — 1 notizie
 - **CVE-2026-155801** — 1 notizie
@@ -477,8 +477,10 @@
 | [2026-12-28](2026-12-28.md) | Scartata | altro | hackernews | US Has Attacked Cuba |
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | securityweek_gnews | UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack |
 | [2026-12-28](2026-12-28.md) | Scartata | difesa | helpnet | The old data you delete today could be what AI needs tomorrow |
+| [2026-12-28](2026-12-28.md) | Selezionata | policy | wired | The Truth About Cuba’s ‘Dangerous’ Drone Program |
 | [2026-12-28](2026-12-28.md) | Scartata | policy | wired | The Most Dangerous People on the Internet in 2026 |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | securityaffairs | The Hidden Links Between Dataflow Security, Mossad Veterans and Israel’s Cyber Industry |
+| [2026-12-28](2026-12-28.md) | Scartata | altro | hackernews | Tell HN: I am still not convinced |
 | [2026-12-28](2026-12-28.md) | Selezionata | breach | hackread | Sompo Japan Warns of Up to 27.57M Records Exposed in Second Vendor Breach |
 | [2026-12-28](2026-12-28.md) | Selezionata | identita | fulldisclosure | SCHUTZWERK-SA-2026-003: Insecure Password Hashing Algorithm in Novalys Visual Guard Repository |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | fulldisclosure | SCHUTZWERK-SA-2026-002: Privilege Escalation in Novalys Visual Guard Database through Role Misconfiguration |
@@ -549,6 +551,7 @@
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | kev | CISA KEV: SonicWall SMA1000 Appliances - CVE-2026-152654 |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | kev | CISA KEV: Six Apart Movable Type - CVE-2026-139968 |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | kev | CISA KEV: Rocket Software Rocket Terminal Emulator - CVE-2026-155261 |
+| [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | cisa | CISA Adds Three Known Exploited Vulnerabilities to Catalog |
 | [2026-12-28](2026-12-28.md) | Selezionata | breach | securityweek_gnews | Blackboard Breach Triggers Global Learning Platform Outage |
 | [2026-12-28](2026-12-28.md) | Selezionata | cloud | osssec | Apache Answer: 16 CVEs |
 | [2026-12-28](2026-12-28.md) | Selezionata | cloud | osssec | Apache Airflow providers: 11 CVEs fixed in recent provider releases |
@@ -1418,7 +1421,6 @@
 | [2026-12-17](2026-12-17.md) | Selezionata | vulnerabilita | kev | CISA KEV: Ping Identity PingAM - CVE-2026-133146 |
 | [2026-12-17](2026-12-17.md) | Selezionata | vulnerabilita | kev | CISA KEV: Drupal Core - CVE-2026-154269 |
 | [2026-12-17](2026-12-17.md) | Selezionata | vulnerabilita | kev | CISA KEV: Barracuda Networks Email Security Gateway (ESG) - CVE-2026-151754 |
-| [2026-12-17](2026-12-17.md) | Selezionata | vulnerabilita | cisa | CISA Adds Three Known Exploited Vulnerabilities to Catalog |
 | [2026-12-17](2026-12-17.md) | Selezionata | difesa | offsec | Building Blue Team Skills for Real Investigations |
 | [2026-12-17](2026-12-17.md) | Selezionata | breach | bleeping_gnews | Booking.com warns of third-party breach exposing ID verification data |
 | [2026-12-17](2026-12-17.md) | Selezionata | breach | hackread | Booking.com Warns Passport and ID Data Is at Risk After Vendor Breach |
