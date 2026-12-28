@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T14:33:45Z",
+  "generatedAt": "2026-12-28T14:43:19Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 27.6,
@@ -363,15 +363,15 @@
       "weight": 90
     },
     "hackernews": {
-      "avg_score": 13.7,
+      "avg_score": 13.6,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
-      "discarded": 28,
+      "discarded": 30,
       "hot": 0,
-      "items": 61,
-      "kept": 33,
-      "kept_ratio": 0.541,
+      "items": 64,
+      "kept": 34,
+      "kept_ratio": 0.531,
       "kind": "aggregator",
       "name": "Hacker News",
       "poc_items": 0,
@@ -819,7 +819,7 @@
       "weight": 84
     },
     "sansisc": {
-      "avg_score": 25.3,
+      "avg_score": 25.2,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,

@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-28T14:31:15.431608Z
-- Notizie: 1914 · selezionate: 1776 · scartate: 138
+- Snapshot: 2026-12-28T14:41:08.405352Z
+- Notizie: 1917 · selezionate: 1777 · scartate: 140
 - Notizie con PoC: 153 · link PoC archiviati: 5027
 - PoC locali: 1287
 
 ## Giorni
 
-- [2026-12-28](2026-12-28.md) — 46 notizie
+- [2026-12-28](2026-12-28.md) — 49 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
@@ -68,11 +68,11 @@
 ## Categorie
 
 - **ai** — 454 notizie
-- **altro** — 68 notizie
+- **altro** — 71 notizie
 - **analisi** — 2 notizie
 - **breach** — 366 notizie
 - **cloud** — 196 notizie
-- **crypto** — 113 notizie
+- **crypto** — 114 notizie
 - **difesa** — 349 notizie
 - **identita** — 142 notizie
 - **malware** — 647 notizie
@@ -106,7 +106,7 @@
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 35 notizie
 - **githubsecurity** — 4 notizie
-- **hackernews** — 61 notizie
+- **hackernews** — 64 notizie
 - **hackread** — 31 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 61 notizie
@@ -454,6 +454,8 @@
 | [2026-12-28](2026-12-28.md) | Selezionata | identita | fulldisclosure | SCHUTZWERK-SA-2026-003: Insecure Password Hashing Algorithm in Novalys Visual Guard Repository |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | fulldisclosure | SCHUTZWERK-SA-2026-002: Privilege Escalation in Novalys Visual Guard Database through Role Misconfiguration |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | securityweek_gnews | PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks |
+| [2026-12-28](2026-12-28.md) | Scartata | altro | hackernews | OpenSSH 10.7 Released |
+| [2026-12-28](2026-12-28.md) | Scartata | altro | hackernews | NetHack 5.0.1 |
 | [2026-12-28](2026-12-28.md) | Selezionata | breach | securityweek_gnews | Mistral AI Discloses Security Breach Affecting Vibe Users |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | fulldisclosure | Linux Kernel All Supported Versions -- USB DesignWare Hi-Speed OTG (DWC2) Non-Isochronous Descriptor-DMA Chain-Limit Out-of-Bounds Write |
 | [2026-12-28](2026-12-28.md) | Selezionata | cloud | fulldisclosure | Linux Kernel All Supported Versions -- NVM Express (NVMe) Multipath Asymmetric Namespace Access Log Buffer Reallocated Without Holding Its Own Lock |
@@ -463,6 +465,7 @@
 | [2026-12-28](2026-12-28.md) | Selezionata | cloud | fulldisclosure | Linux Kernel All Supported Versions -- Bluetooth Security Manager Protocol Responder Silently Falls Back from Secure Connections to Legacy Just Works Pairing |
 | [2026-12-28](2026-12-28.md) | Selezionata | difesa | cybersecurity360 | La cyber security delle PMI alla prova degli attacchi automatizzati |
 | [2026-12-28](2026-12-28.md) | Selezionata | breach | thn | Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved |
+| [2026-12-28](2026-12-28.md) | Selezionata | altro | hackernews | Insecure RSA Keys in China's Passport-Issuing Certificates |
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | securityaffairs | INTERPOL ‘s Operation HAECHI VII Seizes USD 142 Million, Identifies 5,760 Suspects |
 | [2026-12-28](2026-12-28.md) | Scartata | altro | hackernews | I'm Exhausted |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | theregister | Hollywood-style cyberattacks became a reality in 2026, thanks to AI |
