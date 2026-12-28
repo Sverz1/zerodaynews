@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-28T11:24:15Z
+Generated: 2026-12-28T11:33:28Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -19,7 +19,7 @@ Generated: 2026-12-28T11:24:15Z
 | Full Disclosure (fulldisclosure) | community | supplemental | 35 | 35 | 0 | 0 | 0 | 0 | 29.5 | 2 |
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 39 | 34 | 5 | 0 | 0 | 0 | 28.2 | 2 |
 | Hacker News (hackernews) | aggregator | discovery | 61 | 33 | 28 | 0 | 0 | 0 | 13.8 | 5 |
-| CISA (cisa) | authority | core | 31 | 31 | 0 | 0 | 6 | 9 | 64.8 | 4 |
+| CISA (cisa) | authority | core | 31 | 31 | 0 | 0 | 7 | 9 | 64.8 | 4 |
 | Sysdig (sysdig) | commercial_research | supplemental | 29 | 27 | 2 | 0 | 0 | 4 | 33.1 | 4 |
 | Wired Security (wired) | independent_press | supplemental | 29 | 27 | 2 | 0 | 0 | 0 | 26.6 | 0 |
 | Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 31 | 26 | 5 | 0 | 0 | 0 | 25.4 | 6 |
@@ -41,7 +41,7 @@ Generated: 2026-12-28T11:24:15Z
 | Citizen Lab (citizenlab) | research | supplemental | 12 | 12 | 0 | 0 | 0 | 0 | 29.1 | 0 |
 | Cloudflare Blog (cloudflareblog) | official_vendor | core | 15 | 12 | 3 | 0 | 0 | 0 | 27.7 | 1 |
 | Sonatype (sonatype) | commercial_research | supplemental | 12 | 12 | 0 | 0 | 1 | 2 | 38.0 | 1 |
-| Tenable (tenable) | commercial_research | supplemental | 14 | 12 | 2 | 2 | 5 | 5 | 44.4 | 4 |
+| Tenable (tenable) | commercial_research | supplemental | 14 | 12 | 2 | 2 | 4 | 5 | 44.4 | 4 |
 | CrowdStrike (crowdstrike) | commercial_research | supplemental | 11 | 11 | 0 | 0 | 2 | 2 | 38.7 | 0 |
 | KrebsOnSecurity (krebsonsecurity) | specialist_press | supplemental | 11 | 11 | 0 | 0 | 0 | 0 | 31.0 | 1 |
 | PortSwigger Research (portswiggerresearch) | research | supplemental | 11 | 11 | 0 | 0 | 0 | 0 | 32.7 | 0 |
