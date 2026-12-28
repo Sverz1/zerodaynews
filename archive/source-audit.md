@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-28T19:04:20Z
+Generated: 2026-12-28T19:15:11Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -8,7 +8,7 @@ Generated: 2026-12-28T19:04:20Z
 | BleepingComputer (bleeping_gnews) | aggregator | discovery | 184 | 167 | 17 | 0 | 0 | 0 | 27.9 | 29 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 151 | 142 | 9 | 0 | 0 | 0 | 28.0 | 18 |
 | The Hacker News (thn) | specialist_press | supplemental | 107 | 106 | 1 | 0 | 9 | 16 | 41.4 | 24 |
-| oss-sec (osssec) | community | supplemental | 107 | 104 | 3 | 0 | 0 | 4 | 44.5 | 4 |
+| oss-sec (osssec) | community | supplemental | 107 | 104 | 3 | 0 | 0 | 4 | 44.4 | 4 |
 | CISA KEV (kev) | authority | core | 84 | 84 | 0 | 0 | 12 | 56 | 73.0 | 9 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 69 | 65 | 4 | 0 | 1 | 1 | 31.3 | 4 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 61 | 53 | 8 | 0 | 2 | 2 | 27.7 | 6 |
@@ -19,14 +19,14 @@ Generated: 2026-12-28T19:04:20Z
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 41 | 36 | 5 | 0 | 0 | 0 | 28.5 | 2 |
 | Hacker News (hackernews) | aggregator | discovery | 68 | 36 | 32 | 0 | 0 | 0 | 13.7 | 4 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 35 | 35 | 0 | 0 | 0 | 0 | 29.3 | 2 |
+| The Record (record) | independent_press | supplemental | 32 | 32 | 0 | 0 | 0 | 1 | 33.3 | 6 |
 | CISA (cisa) | authority | core | 31 | 31 | 0 | 0 | 6 | 9 | 64.8 | 4 |
-| The Record (record) | independent_press | supplemental | 31 | 31 | 0 | 0 | 0 | 1 | 33.1 | 6 |
 | Hackread (hackread) | independent_press | supplemental | 35 | 28 | 7 | 0 | 0 | 1 | 27.8 | 3 |
 | Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 32 | 27 | 5 | 0 | 0 | 0 | 25.7 | 6 |
 | Sysdig (sysdig) | commercial_research | supplemental | 29 | 27 | 2 | 0 | 0 | 4 | 33.1 | 4 |
 | Wired Security (wired) | independent_press | supplemental | 29 | 27 | 2 | 0 | 0 | 0 | 26.5 | 0 |
 | Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 25 | 25 | 0 | 0 | 0 | 0 | 27.6 | 2 |
-| CyberScoop (cyberscoop) | independent_press | supplemental | 23 | 23 | 0 | 0 | 0 | 0 | 30.4 | 2 |
+| CyberScoop (cyberscoop) | independent_press | supplemental | 23 | 23 | 0 | 0 | 0 | 0 | 30.3 | 2 |
 | Unit 42 (unit42) | commercial_research | supplemental | 20 | 19 | 1 | 0 | 1 | 2 | 35.3 | 3 |
 | Check Point Research (checkpoint) | commercial_research | supplemental | 18 | 18 | 0 | 0 | 1 | 2 | 33.2 | 1 |
 | Rapid7 (rapid7) | commercial_research | supplemental | 21 | 18 | 3 | 0 | 4 | 7 | 46.3 | 2 |

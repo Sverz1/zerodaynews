@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-28T19:01:29.205781Z
-- Notizie: 1965 · selezionate: 1821 · scartate: 144
+- Snapshot: 2026-12-28T19:10:53.336814Z
+- Notizie: 1966 · selezionate: 1822 · scartate: 144
 - Notizie con PoC: 156 · link PoC archiviati: 5076
 - PoC locali: 1333
 
 ## Giorni
 
-- [2026-12-28](2026-12-28.md) — 97 notizie
+- [2026-12-28](2026-12-28.md) — 98 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
@@ -70,7 +70,7 @@
 - **ai** — 464 notizie
 - **altro** — 73 notizie
 - **analisi** — 2 notizie
-- **breach** — 371 notizie
+- **breach** — 372 notizie
 - **cloud** — 202 notizie
 - **crypto** — 122 notizie
 - **difesa** — 354 notizie
@@ -81,11 +81,11 @@
 - **ot** — 46 notizie
 - **policy** — 153 notizie
 - **redteam** — 618 notizie
-- **ricerca** — 249 notizie
+- **ricerca** — 250 notizie
 - **supply** — 54 notizie
 - **threatintel** — 6 notizie
 - **vulnerabilita** — 852 notizie
-- **webapp** — 291 notizie
+- **webapp** — 292 notizie
 
 ## Fonti
 
@@ -127,7 +127,7 @@
 - **projectzero** — 5 notizie
 - **qualys** — 12 notizie
 - **rapid7** — 21 notizie
-- **record** — 31 notizie
+- **record** — 32 notizie
 - **sansisc** — 11 notizie
 - **securelist** — 14 notizie
 - **securityaffairs** — 55 notizie
@@ -514,6 +514,7 @@
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | securityaffairs | Cyberattacks Put Banks on Alert as AI Accelerates Threats Against Financial Institutions |
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | record | Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees |
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | record | Cyberattack on Krakow disrupts parking payments, municipal services |
+| [2026-12-28](2026-12-28.md) | Selezionata | breach | record | Cyberattack disrupts access to hundreds of scientific journals |
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | thn | CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo |
 | [2026-12-28](2026-12-28.md) | Scartata | vulnerabilita | crowdstrike | CrowdStrike Named a Visionary Leader in Two 2026 Frost Radar™ Reports for Exposure Management |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | thn | Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups |

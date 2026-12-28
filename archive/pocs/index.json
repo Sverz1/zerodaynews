@@ -17285,7 +17285,7 @@
     "last_checked": "2026-12-28",
     "local": "archive/pocs/hadhub/ad-scanner.md",
     "origin": "PoC-in-GitHub",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "hadhub/ad-scanner",
     "size": 283,
     "snapshot_kind": "readme",
@@ -28107,7 +28107,7 @@
     "archive_uploaded_at": "2026-12-28T00:04:09Z",
     "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/5b77baef0f0e42019c8b43ed85f8a0b9.md",
     "captured_at": "2026-12-28",
-    "captured_time": "2026-12-28T19:03:51Z",
+    "captured_time": "2026-12-28T19:13:33Z",
     "cves": [
       "CVE-2020-1472"
     ],
