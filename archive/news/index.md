@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-28T08:31:14.281218Z
-- Notizie: 1892 · selezionate: 1758 · scartate: 134
+- Snapshot: 2026-12-28T08:40:58.583572Z
+- Notizie: 1893 · selezionate: 1759 · scartate: 134
 - Notizie con PoC: 153 · link PoC archiviati: 5027
 - PoC locali: 1287
 
 ## Giorni
 
-- [2026-12-28](2026-12-28.md) — 24 notizie
+- [2026-12-28](2026-12-28.md) — 25 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
@@ -70,12 +70,12 @@
 - **ai** — 446 notizie
 - **altro** — 65 notizie
 - **analisi** — 2 notizie
-- **breach** — 361 notizie
+- **breach** — 362 notizie
 - **cloud** — 194 notizie
 - **crypto** — 113 notizie
 - **difesa** — 345 notizie
 - **identita** — 142 notizie
-- **malware** — 638 notizie
+- **malware** — 639 notizie
 - **mobile** — 85 notizie
 - **network** — 187 notizie
 - **ot** — 46 notizie
@@ -130,7 +130,7 @@
 - **record** — 26 notizie
 - **sansisc** — 11 notizie
 - **securelist** — 14 notizie
-- **securityaffairs** — 51 notizie
+- **securityaffairs** — 52 notizie
 - **securityweek_gnews** — 147 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 21 notizie
@@ -458,6 +458,7 @@
 | [2026-12-28](2026-12-28.md) | Selezionata | breach | thn | Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | thn | Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public |
 | [2026-12-28](2026-12-28.md) | Selezionata | cloud | helpnet | Free open-source scanner finds AWS roles that can make themselves admin |
+| [2026-12-28](2026-12-28.md) | Selezionata | malware | securityaffairs | EZTV Hacked: Hundreds of TV Downloads Swapped for Windows Malware |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | thn | Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | thn | Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled |
 | [2026-12-28](2026-12-28.md) | Selezionata | difesa | helpnet | Companies give AI agents human-level access, often without a key security control |
