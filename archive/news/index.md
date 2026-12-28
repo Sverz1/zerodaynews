@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-28T07:31:58.611190Z
-- Notizie: 1889 · selezionate: 1756 · scartate: 133
+- Snapshot: 2026-12-28T07:40:56.853033Z
+- Notizie: 1890 · selezionate: 1757 · scartate: 133
 - Notizie con PoC: 153 · link PoC archiviati: 5026
 - PoC locali: 1286
 
 ## Giorni
 
-- [2026-12-28](2026-12-28.md) — 21 notizie
+- [2026-12-28](2026-12-28.md) — 22 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
@@ -67,7 +67,7 @@
 
 ## Categorie
 
-- **ai** — 445 notizie
+- **ai** — 446 notizie
 - **altro** — 65 notizie
 - **analisi** — 2 notizie
 - **breach** — 360 notizie
@@ -80,11 +80,11 @@
 - **network** — 187 notizie
 - **ot** — 46 notizie
 - **policy** — 145 notizie
-- **redteam** — 590 notizie
+- **redteam** — 591 notizie
 - **ricerca** — 247 notizie
 - **supply** — 52 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 823 notizie
+- **vulnerabilita** — 824 notizie
 - **webapp** — 270 notizie
 
 ## Fonti
@@ -131,7 +131,7 @@
 - **sansisc** — 11 notizie
 - **securelist** — 14 notizie
 - **securityaffairs** — 51 notizie
-- **securityweek_gnews** — 146 notizie
+- **securityweek_gnews** — 147 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 21 notizie
 - **sonatype** — 12 notizie
@@ -448,6 +448,7 @@
 | [2026-12-28](2026-12-28.md) | Scartata | difesa | helpnet | The old data you delete today could be what AI needs tomorrow |
 | [2026-12-28](2026-12-28.md) | Selezionata | identita | fulldisclosure | SCHUTZWERK-SA-2026-003: Insecure Password Hashing Algorithm in Novalys Visual Guard Repository |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | fulldisclosure | SCHUTZWERK-SA-2026-002: Privilege Escalation in Novalys Visual Guard Database through Role Misconfiguration |
+| [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | securityweek_gnews | PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | fulldisclosure | Linux Kernel All Supported Versions -- USB DesignWare Hi-Speed OTG (DWC2) Non-Isochronous Descriptor-DMA Chain-Limit Out-of-Bounds Write |
 | [2026-12-28](2026-12-28.md) | Selezionata | cloud | fulldisclosure | Linux Kernel All Supported Versions -- NVM Express (NVMe) Multipath Asymmetric Namespace Access Log Buffer Reallocated Without Holding Its Own Lock |
 | [2026-12-28](2026-12-28.md) | Selezionata | cloud | fulldisclosure | Linux Kernel All Supported Versions -- Korina Ethernet Media-Check Timer Non-Synchronous Delete on Close |
