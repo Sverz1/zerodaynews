@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-28T08:10:55.548006Z
-- Notizie: 1891 · selezionate: 1758 · scartate: 133
+- Snapshot: 2026-12-28T08:20:54.594805Z
+- Notizie: 1892 · selezionate: 1758 · scartate: 134
 - Notizie con PoC: 153 · link PoC archiviati: 5027
 - PoC locali: 1287
 
 ## Giorni
 
-- [2026-12-28](2026-12-28.md) — 23 notizie
+- [2026-12-28](2026-12-28.md) — 24 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
@@ -75,7 +75,7 @@
 - **crypto** — 113 notizie
 - **difesa** — 345 notizie
 - **identita** — 142 notizie
-- **malware** — 637 notizie
+- **malware** — 638 notizie
 - **mobile** — 85 notizie
 - **network** — 187 notizie
 - **ot** — 46 notizie
@@ -116,7 +116,7 @@
 - **jfrog** — 10 notizie
 - **kev** — 81 notizie
 - **krebsonsecurity** — 11 notizie
-- **malwarebytes** — 30 notizie
+- **malwarebytes** — 31 notizie
 - **metasploit** — 7 notizie
 - **metasploit_blog** — 4 notizie
 - **microsoft_security** — 17 notizie
@@ -466,6 +466,7 @@
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | osssec | CVE-2026-159183: SQL::Abstract versions from 1.69 before 2.000004 for Perl allow SQL injection via a hashref column value in insert and update |
 | [2026-12-28](2026-12-28.md) | Scartata | vulnerabilita | helpnet | CISOs on when to trust AI, which flaws need fixing first and where money should go |
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | hackernews | Anthropic engineer confirms putting a trojan in Claude Desktop |
+| [2026-12-28](2026-12-28.md) | Scartata | malware | malwarebytes | A week in security (December 21 - December 27) |
 | [2026-12-27](2026-12-27.md) | Selezionata | vulnerabilita | sansisc | Wireshark 5.0.1 Released, (Sun, Dec 27th) |
 | [2026-12-27](2026-12-27.md) | Selezionata | breach | hackernews | Windows 3.1 source code leaked |
 | [2026-12-27](2026-12-27.md) | Selezionata | breach | bleeping_mobile | Vodafone data breach exposes banking details of some UK customers |

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T08:18:17Z",
+  "generatedAt": "2026-12-28T08:23:07Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 27.7,
@@ -553,15 +553,15 @@
       "weight": 78
     },
     "malwarebytes": {
-      "avg_score": 26.2,
+      "avg_score": 25.4,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
-      "discarded": 4,
+      "discarded": 5,
       "hot": 0,
-      "items": 30,
+      "items": 31,
       "kept": 26,
-      "kept_ratio": 0.867,
+      "kept_ratio": 0.839,
       "kind": "specialist_press",
       "name": "Malwarebytes Labs",
       "poc_items": 0,
