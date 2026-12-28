@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-28T10:31:10.037698Z
-- Notizie: 1900 · selezionate: 1764 · scartate: 136
+- Snapshot: 2026-12-28T10:40:58.184809Z
+- Notizie: 1903 · selezionate: 1766 · scartate: 137
 - Notizie con PoC: 153 · link PoC archiviati: 5027
 - PoC locali: 1287
 
 ## Giorni
 
-- [2026-12-28](2026-12-28.md) — 32 notizie
+- [2026-12-28](2026-12-28.md) — 35 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
@@ -67,15 +67,15 @@
 
 ## Categorie
 
-- **ai** — 448 notizie
-- **altro** — 66 notizie
+- **ai** — 449 notizie
+- **altro** — 68 notizie
 - **analisi** — 2 notizie
-- **breach** — 363 notizie
+- **breach** — 364 notizie
 - **cloud** — 196 notizie
 - **crypto** — 113 notizie
 - **difesa** — 347 notizie
 - **identita** — 142 notizie
-- **malware** — 641 notizie
+- **malware** — 642 notizie
 - **mobile** — 86 notizie
 - **network** — 187 notizie
 - **ot** — 46 notizie
@@ -106,7 +106,7 @@
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 35 notizie
 - **githubsecurity** — 4 notizie
-- **hackernews** — 59 notizie
+- **hackernews** — 61 notizie
 - **hackread** — 31 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 61 notizie
@@ -130,7 +130,7 @@
 - **record** — 26 notizie
 - **sansisc** — 11 notizie
 - **securelist** — 14 notizie
-- **securityaffairs** — 52 notizie
+- **securityaffairs** — 53 notizie
 - **securityweek_gnews** — 148 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 21 notizie
@@ -446,6 +446,8 @@
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | osssec | [vim-security] security advisories for Vim |
 | [2026-12-28](2026-12-28.md) | Selezionata | breach | hackread | Vodafone Data Breach Affects Up to 25,000 UK Customers |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | thn | Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks |
+| [2026-12-28](2026-12-28.md) | Selezionata | altro | hackernews | University of Arizona Systems Down After Cybersecurity Incident |
+| [2026-12-28](2026-12-28.md) | Scartata | altro | hackernews | US Has Attacked Cuba |
 | [2026-12-28](2026-12-28.md) | Scartata | difesa | helpnet | The old data you delete today could be what AI needs tomorrow |
 | [2026-12-28](2026-12-28.md) | Scartata | policy | wired | The Most Dangerous People on the Internet in 2026 |
 | [2026-12-28](2026-12-28.md) | Selezionata | identita | fulldisclosure | SCHUTZWERK-SA-2026-003: Insecure Password Hashing Algorithm in Novalys Visual Guard Repository |
@@ -465,6 +467,7 @@
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | securityaffairs | EZTV Hacked: Hundreds of TV Downloads Swapped for Windows Malware |
 | [2026-12-28](2026-12-28.md) | Selezionata | policy | securityweek_gnews | Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns |
 | [2026-12-28](2026-12-28.md) | Selezionata | difesa | cybersecurity360 | Dall’automobile alla rete elettrica, i rischi cyber nascosti nelle colonnine di ricarica |
+| [2026-12-28](2026-12-28.md) | Selezionata | malware | securityaffairs | Cyberattacks Put Banks on Alert as AI Accelerates Threats Against Financial Institutions |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | thn | Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | thn | Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled |
 | [2026-12-28](2026-12-28.md) | Selezionata | difesa | helpnet | Companies give AI agents human-level access, often without a key security control |
