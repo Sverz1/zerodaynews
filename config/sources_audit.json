@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T11:05:11Z",
+  "generatedAt": "2026-12-28T11:13:14Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 27.7,
@@ -876,15 +876,15 @@
       "weight": 82
     },
     "securityweek_gnews": {
-      "avg_score": 27.9,
+      "avg_score": 28.0,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
       "discarded": 9,
       "hot": 0,
-      "items": 148,
-      "kept": 139,
-      "kept_ratio": 0.939,
+      "items": 150,
+      "kept": 141,
+      "kept_ratio": 0.94,
       "kind": "aggregator",
       "name": "SecurityWeek",
       "poc_items": 0,
