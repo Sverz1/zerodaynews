@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T10:09:09Z",
+  "generatedAt": "2026-12-28T10:14:08Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 27.7,
@@ -249,7 +249,7 @@
       "weight": 82
     },
     "cybersecurity360": {
-      "avg_score": 28.3,
+      "avg_score": 28.2,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -857,7 +857,7 @@
       "weight": 72
     },
     "securityaffairs": {
-      "avg_score": 40.2,
+      "avg_score": 40.1,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 10,
@@ -1161,15 +1161,15 @@
       "weight": 78
     },
     "wired": {
-      "avg_score": 27.5,
+      "avg_score": 26.6,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
-      "discarded": 1,
+      "discarded": 2,
       "hot": 0,
-      "items": 28,
+      "items": 29,
       "kept": 27,
-      "kept_ratio": 0.964,
+      "kept_ratio": 0.931,
       "kind": "independent_press",
       "name": "Wired Security",
       "poc_items": 0,

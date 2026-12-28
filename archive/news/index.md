@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-28T10:01:30.560968Z
-- Notizie: 1898 · selezionate: 1763 · scartate: 135
+- Snapshot: 2026-12-28T10:10:55.560544Z
+- Notizie: 1899 · selezionate: 1763 · scartate: 136
 - Notizie con PoC: 153 · link PoC archiviati: 5027
 - PoC locali: 1287
 
 ## Giorni
 
-- [2026-12-28](2026-12-28.md) — 30 notizie
+- [2026-12-28](2026-12-28.md) — 31 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
@@ -67,7 +67,7 @@
 
 ## Categorie
 
-- **ai** — 447 notizie
+- **ai** — 448 notizie
 - **altro** — 66 notizie
 - **analisi** — 2 notizie
 - **breach** — 362 notizie
@@ -75,11 +75,11 @@
 - **crypto** — 113 notizie
 - **difesa** — 347 notizie
 - **identita** — 142 notizie
-- **malware** — 640 notizie
+- **malware** — 641 notizie
 - **mobile** — 86 notizie
 - **network** — 187 notizie
 - **ot** — 46 notizie
-- **policy** — 146 notizie
+- **policy** — 147 notizie
 - **redteam** — 593 notizie
 - **ricerca** — 247 notizie
 - **supply** — 52 notizie
@@ -146,7 +146,7 @@
 - **unit42** — 18 notizie
 - **watchtowr** — 1 notizie
 - **welivesecurity** — 52 notizie
-- **wired** — 28 notizie
+- **wired** — 29 notizie
 - **wiz** — 51 notizie
 
 ## CVE
@@ -446,6 +446,7 @@
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | osssec | [vim-security] security advisories for Vim |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | thn | Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks |
 | [2026-12-28](2026-12-28.md) | Scartata | difesa | helpnet | The old data you delete today could be what AI needs tomorrow |
+| [2026-12-28](2026-12-28.md) | Scartata | policy | wired | The Most Dangerous People on the Internet in 2026 |
 | [2026-12-28](2026-12-28.md) | Selezionata | identita | fulldisclosure | SCHUTZWERK-SA-2026-003: Insecure Password Hashing Algorithm in Novalys Visual Guard Repository |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | fulldisclosure | SCHUTZWERK-SA-2026-002: Privilege Escalation in Novalys Visual Guard Database through Role Misconfiguration |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | securityweek_gnews | PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks |
