@@ -1,6 +1,6 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-28T01:50:52.597297Z
+- Snapshot: 2026-12-28T02:01:21.225491Z
 - Notizie: 1878 · selezionate: 1747 · scartate: 131
 - Notizie con PoC: 152 · link PoC archiviati: 5025
 - PoC locali: 1285
@@ -1102,8 +1102,8 @@
 | [2026-12-18](2026-12-18.md) | Selezionata | vulnerabilita | offsec | OffSec Offers Free Monthly Labs as Exploit Timelines Shrink Heading Into 2027 |
 | [2026-12-18](2026-12-18.md) | Selezionata | malware | infosecuritymag | North Korean Hackers Set Up Fake Company to Target Crypto Firms: FBI |
 | [2026-12-18](2026-12-18.md) | Selezionata | malware | thn | New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks |
-| [2026-12-18](2026-12-18.md) | Selezionata | vulnerabilita | bleeping_mobile | New Barracuda ESG vulnerability exploited in zero-day attacks |
 | [2026-12-18](2026-12-18.md) | Selezionata | vulnerabilita | bleeping_gnews | New Barracuda ESG vulnerability exploited in zero-day attacks |
+| [2026-12-18](2026-12-18.md) | Selezionata | vulnerabilita | bleeping_mobile | New Barracuda ESG vulnerability exploited in zero-day attacks |
 | [2026-12-18](2026-12-18.md) | Selezionata | policy | helpnet | NIST wants forensic labs’ deepfake findings to stand up in court |
 | [2026-12-18](2026-12-18.md) | Selezionata | difesa | cybersecurity360 | NIS2, il timoniere e il generale: che cosa significa governare la sicurezza |
 | [2026-12-18](2026-12-18.md) | Selezionata | difesa | agendadigitale | Multa TikTok, perché un avviso sullo schermo può servire a poco |
