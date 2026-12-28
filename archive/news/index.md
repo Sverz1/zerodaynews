@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-28T22:01:27.663430Z
-- Notizie: 1978 · selezionate: 1833 · scartate: 145
+- Snapshot: 2026-12-28T22:10:57.411645Z
+- Notizie: 1979 · selezionate: 1834 · scartate: 145
 - Notizie con PoC: 156 · link PoC archiviati: 5090
 - PoC locali: 1342
 
 ## Giorni
 
-- [2026-12-28](2026-12-28.md) — 111 notizie
+- [2026-12-28](2026-12-28.md) — 112 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
@@ -67,8 +67,8 @@
 
 ## Categorie
 
-- **ai** — 468 notizie
-- **altro** — 74 notizie
+- **ai** — 469 notizie
+- **altro** — 75 notizie
 - **analisi** — 2 notizie
 - **breach** — 374 notizie
 - **cloud** — 205 notizie
@@ -140,7 +140,7 @@
 - **tenable** — 14 notizie
 - **thecyberexpress** — 19 notizie
 - **thedfirreport** — 1 notizie
-- **theregister** — 54 notizie
+- **theregister** — 55 notizie
 - **thn** — 107 notizie
 - **trailofbits** — 9 notizie
 - **unit42** — 20 notizie
@@ -561,6 +561,7 @@
 | [2026-12-28](2026-12-28.md) | Selezionata | cloud | osssec | Apache Answer: 16 CVEs |
 | [2026-12-28](2026-12-28.md) | Selezionata | cloud | osssec | Apache Airflow providers: 11 CVEs fixed in recent provider releases |
 | [2026-12-28](2026-12-28.md) | Selezionata | cloud | osssec | Apache ActiveMQ: 17 CVEs |
+| [2026-12-28](2026-12-28.md) | Selezionata | altro | theregister | Anthropic under fire for hoovering up metadata on Claude users |
 | [2026-12-28](2026-12-28.md) | Selezionata | policy | bleeping_gnews | Anthropic removes Claude app system scanner after privacy backlash |
 | [2026-12-28](2026-12-28.md) | Selezionata | difesa | bleeping_gnews | Anthropic removes Claude app system scanner after backlash |
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | hackernews | Anthropic engineer confirms putting a trojan in Claude Desktop |
