@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-28T20:37:02.101809Z
-- Notizie: 1973 · selezionate: 1828 · scartate: 145
+- Snapshot: 2026-12-28T20:42:52.493740Z
+- Notizie: 1974 · selezionate: 1829 · scartate: 145
 - Notizie con PoC: 156 · link PoC archiviati: 5090
 - PoC locali: 1342
 
 ## Giorni
 
-- [2026-12-28](2026-12-28.md) — 106 notizie
+- [2026-12-28](2026-12-28.md) — 107 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
@@ -81,10 +81,10 @@
 - **ot** — 46 notizie
 - **policy** — 154 notizie
 - **redteam** — 621 notizie
-- **ricerca** — 251 notizie
+- **ricerca** — 252 notizie
 - **supply** — 54 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 855 notizie
+- **vulnerabilita** — 856 notizie
 - **webapp** — 294 notizie
 
 ## Fonti
@@ -140,7 +140,7 @@
 - **tenable** — 14 notizie
 - **thecyberexpress** — 19 notizie
 - **thedfirreport** — 1 notizie
-- **theregister** — 53 notizie
+- **theregister** — 54 notizie
 - **thn** — 107 notizie
 - **trailofbits** — 9 notizie
 - **unit42** — 20 notizie
@@ -481,6 +481,7 @@
 | [2026-12-28](2026-12-28.md) | Scartata | policy | wired | The Most Dangerous People on the Internet in 2026 |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | securityaffairs | The Hidden Links Between Dataflow Security, Mossad Veterans and Israel’s Cyber Industry |
 | [2026-12-28](2026-12-28.md) | Scartata | altro | hackernews | Tell HN: I am still not convinced |
+| [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | theregister | Starlink praised for quick patch of RCE vuln in Dishy terminal |
 | [2026-12-28](2026-12-28.md) | Selezionata | breach | hackread | Sompo Japan Warns of Up to 27.57M Records Exposed in Second Vendor Breach |
 | [2026-12-28](2026-12-28.md) | Selezionata | identita | fulldisclosure | SCHUTZWERK-SA-2026-003: Insecure Password Hashing Algorithm in Novalys Visual Guard Repository |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | fulldisclosure | SCHUTZWERK-SA-2026-002: Privilege Escalation in Novalys Visual Guard Database through Role Misconfiguration |
