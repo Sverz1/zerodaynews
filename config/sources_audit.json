@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T19:26:38Z",
+  "generatedAt": "2026-12-29T19:34:31Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.6,
@@ -135,8 +135,8 @@
       "weight": 72
     },
     "cisa": {
-      "avg_score": 65.3,
-      "breaking": 2,
+      "avg_score": 65.0,
+      "breaking": 1,
       "commercial_interest": false,
       "cve_items": 31,
       "discarded": 0,
@@ -530,7 +530,7 @@
       "primary_stories": 1,
       "role": "primary_evidence",
       "status": "core",
-      "stories": 11,
+      "stories": 9,
       "weight": 100
     },
     "krebsonsecurity": {
@@ -667,14 +667,14 @@
       "weight": 84
     },
     "osssec": {
-      "avg_score": 46.2,
+      "avg_score": 46.3,
       "breaking": 0,
       "commercial_interest": false,
-      "cve_items": 90,
+      "cve_items": 92,
       "discarded": 3,
       "hot": 0,
-      "items": 119,
-      "kept": 116,
+      "items": 121,
+      "kept": 118,
       "kept_ratio": 0.975,
       "kind": "community",
       "name": "oss-sec",
@@ -869,10 +869,10 @@
       "kind": "independent_press",
       "name": "Security Affairs",
       "poc_items": 12,
-      "primary_stories": 6,
+      "primary_stories": 5,
       "role": "reporting",
       "status": "supplemental",
-      "stories": 16,
+      "stories": 15,
       "weight": 82
     },
     "securityweek_gnews": {
@@ -1078,10 +1078,10 @@
       "kind": "specialist_press",
       "name": "The Hacker News",
       "poc_items": 17,
-      "primary_stories": 18,
+      "primary_stories": 17,
       "role": "reporting",
       "status": "supplemental",
-      "stories": 28,
+      "stories": 27,
       "weight": 78
     },
     "trailofbits": {

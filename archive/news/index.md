@@ -1,19 +1,19 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-29T19:21:18.877756Z
-- Notizie: 2068 · selezionate: 1917 · scartate: 151
-- Notizie con PoC: 161 · link PoC archiviati: 5086
+- Snapshot: 2026-12-29T19:31:49.476638Z
+- Notizie: 2070 · selezionate: 1919 · scartate: 151
+- Notizie con PoC: 161 · link PoC archiviati: 5088
 - PoC locali: 1357
 
 ## Giorni
 
-- [2026-12-29](2026-12-29.md) — 87 notizie
+- [2026-12-29](2026-12-29.md) — 88 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
 - [2026-12-24](2026-12-24.md) — 76 notizie
-- [2026-12-23](2026-12-23.md) — 106 notizie
+- [2026-12-23](2026-12-23.md) — 107 notizie
 - [2026-12-22](2026-12-22.md) — 172 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
 - [2026-12-20](2026-12-20.md) — 18 notizie
@@ -71,20 +71,20 @@
 - **altro** — 83 notizie
 - **analisi** — 2 notizie
 - **breach** — 396 notizie
-- **cloud** — 217 notizie
+- **cloud** — 218 notizie
 - **crypto** — 126 notizie
 - **difesa** — 375 notizie
 - **identita** — 158 notizie
 - **malware** — 690 notizie
 - **mobile** — 96 notizie
-- **network** — 215 notizie
+- **network** — 216 notizie
 - **ot** — 49 notizie
 - **policy** — 156 notizie
-- **redteam** — 649 notizie
+- **redteam** — 651 notizie
 - **ricerca** — 255 notizie
 - **supply** — 56 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 894 notizie
+- **vulnerabilita** — 896 notizie
 - **webapp** — 307 notizie
 
 ## Fonti
@@ -121,7 +121,7 @@
 - **metasploit_blog** — 4 notizie
 - **microsoft_security** — 17 notizie
 - **offsec** — 16 notizie
-- **osssec** — 119 notizie
+- **osssec** — 121 notizie
 - **portswiggerresearch** — 11 notizie
 - **projectdiscovery** — 1 notizie
 - **projectzero** — 5 notizie
@@ -154,7 +154,7 @@
 - **CVE-2007-4559** — 1 notizie
 - **CVE-2017-10271** — 1 notizie
 - **CVE-2020-1472** — 1 notizie
-- **CVE-2020-15175** — 2 notizie
+- **CVE-2020-15175** — 1 notizie
 - **CVE-2021-4483** — 1 notizie
 - **CVE-2022-0342** — 3 notizie
 - **CVE-2022-26771** — 3 notizie
@@ -248,7 +248,7 @@
 - **CVE-2026-125426** — 1 notizie
 - **CVE-2026-125427** — 1 notizie
 - **CVE-2026-125428** — 1 notizie
-- **CVE-2026-125615** — 2 notizie
+- **CVE-2026-125615** — 3 notizie
 - **CVE-2026-125958** — 1 notizie
 - **CVE-2026-127148** — 1 notizie
 - **CVE-2026-127506** — 2 notizie
@@ -320,7 +320,7 @@
 - **CVE-2026-143945** — 2 notizie
 - **CVE-2026-144285** — 1 notizie
 - **CVE-2026-144435** — 1 notizie
-- **CVE-2026-144980** — 2 notizie
+- **CVE-2026-144980** — 3 notizie
 - **CVE-2026-144985** — 1 notizie
 - **CVE-2026-145459** — 6 notizie
 - **CVE-2026-145693** — 2 notizie
@@ -352,7 +352,7 @@
 - **CVE-2026-147700** — 1 notizie
 - **CVE-2026-147761** — 1 notizie
 - **CVE-2026-148715** — 1 notizie
-- **CVE-2026-149358** — 2 notizie
+- **CVE-2026-149358** — 1 notizie
 - **CVE-2026-149376** — 1 notizie
 - **CVE-2026-149377** — 1 notizie
 - **CVE-2026-149378** — 1 notizie
@@ -396,8 +396,8 @@
 - **CVE-2026-155545** — 1 notizie
 - **CVE-2026-155801** — 1 notizie
 - **CVE-2026-155802** — 1 notizie
-- **CVE-2026-156441** — 2 notizie
-- **CVE-2026-156442** — 1 notizie
+- **CVE-2026-156441** — 3 notizie
+- **CVE-2026-156442** — 2 notizie
 - **CVE-2026-156462** — 1 notizie
 - **CVE-2026-156463** — 1 notizie
 - **CVE-2026-156512** — 1 notizie
@@ -405,6 +405,7 @@
 - **CVE-2026-156983** — 1 notizie
 - **CVE-2026-157519** — 1 notizie
 - **CVE-2026-157642** — 1 notizie
+- **CVE-2026-157840** — 1 notizie
 - **CVE-2026-157853** — 1 notizie
 - **CVE-2026-157854** — 1 notizie
 - **CVE-2026-158426** — 1 notizie
@@ -426,7 +427,7 @@
 - **CVE-2026-160620** — 1 notizie
 - **CVE-2026-160621** — 1 notizie
 - **CVE-2026-160917** — 1 notizie
-- **CVE-2026-161211** — 2 notizie
+- **CVE-2026-161211** — 1 notizie
 - **CVE-2026-161219** — 1 notizie
 - **CVE-2026-161366** — 1 notizie
 - **CVE-2026-161367** — 1 notizie
@@ -441,7 +442,7 @@
 - **CVE-2026-50054** — 1 notizie
 - **CVE-2026-50056** — 1 notizie
 - **CVE-2026-50057** — 1 notizie
-- **CVE-2026-52728** — 2 notizie
+- **CVE-2026-52728** — 1 notizie
 - **CVE-2026-52910** — 1 notizie
 - **CVE-2026-58072** — 1 notizie
 - **CVE-2026-58073** — 1 notizie
@@ -451,6 +452,7 @@
 - **CVE-2026-65320** — 1 notizie
 - **CVE-2026-65321** — 1 notizie
 - **CVE-2026-68766** — 1 notizie
+- **CVE-2026-72896** — 1 notizie
 - **CVE-2026-73571** — 1 notizie
 - **CVE-2026-76466** — 2 notizie
 - **CVE-2026-81572** — 1 notizie
@@ -507,6 +509,7 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | securityweek_gnews | PaperCut Rolls Out Patches for Exploited Zero-Days |
 | [2026-12-29](2026-12-29.md) | Selezionata | altro | darkreading | Panic, Prepare & Nothing Happens: The Paradox of Crisis Prevention |
 | [2026-12-29](2026-12-29.md) | Selezionata | breach | thecyberexpress | Orlando Health Cyberattack Disrupts Epic Patient Records, Recovery Underway |
+| [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | osssec | OpenSSL: 4 Low severity fixes merged publicly |
 | [2026-12-29](2026-12-29.md) | Selezionata | altro | hackernews | Not One Case: How Every Single "Rogue AI" Incident Was Prompted to Go Rogue |
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | githubsecurity | Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | thn | New "BunkerBuster" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules |
@@ -549,6 +552,7 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thecyberexpress | Christmas Eve Cyberattack Takes University of Arizona Offline, Delays Winter Classes |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | osssec | CVE-2026-161366: MIME::Lite versions from 3.039 before 3.040 for Perl send mail to an address hidden after an escaped quote in a display name when Mail::Address is not installed |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | osssec | CVE-2026-160917: Net::SAML2 versions from 0.86 before 0.91 for Perl allow SAML authentication bypass via an IdP-signed element nested in a forged Assertion when part of the Response is encrypted |
+| [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | osssec | CVE-2026-157840 "ConfusedTCP": Linux remote kernel memory corruption on default configuration from v3.6 (2012-09-30) to v7.4 |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | osssec | CVE-2026-144985: Tie::RangeHash versions through 1.05 for Perl return the value of an arbitrary range when a numeric range hash is given a NaN key |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | bleeping_gnews | CISA confirms SonicWall auth bypass now exploited in attacks |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | thn | CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws |
@@ -557,7 +561,6 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | kev | CISA KEV: Validator Nu.Validator - CVE-2026-161211 |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | kev | CISA KEV: GLPI Project / Teclib GLPI - CVE-2020-15175 |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | kev | CISA KEV: CAREL boss Supervisors - CVE-2026-149358 |
-| [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | cisa | CISA Adds Four Known Exploited Vulnerabilities to Catalog |
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | helpnet | Automation overtakes humans in responding to high-impact security incidents |
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | cybersecurity360 | Attacco a CSE, che cosa si sa del blocco su milioni di conti correnti |
 | [2026-12-29](2026-12-29.md) | Selezionata | mobile | thecyberexpress | Apple TLS Flaw Exposes iPhone and Mac Traffic to Interception |
@@ -931,6 +934,7 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | kev | CISA KEV: Quantum CatDV - CVE-2026-156442 |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | kev | CISA KEV: Quantum CatDV - CVE-2026-156441 |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | securityweek_gnews | CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day |
+| [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | cisa | CISA Adds Four Known Exploited Vulnerabilities to Catalog |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | CHI for Perl (5 CVEs) |
 | [2026-12-23](2026-12-23.md) | Selezionata | ricerca | trailofbits | Build a cryptographic inventory with Cryptogrep |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | helpnet | Blame for AI agent misbehavior falls on vendors and staff almost equally |

@@ -1,18 +1,18 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-29T19:26:38Z
+Generated: 2026-12-29T19:34:31Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 235 | 233 | 2 | 0 | 1 | 2 | 32.4 | 12 |
 | BleepingComputer (bleeping_gnews) | aggregator | discovery | 194 | 177 | 17 | 0 | 0 | 0 | 28.3 | 32 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 155 | 146 | 9 | 0 | 0 | 0 | 28.1 | 20 |
-| The Hacker News (thn) | specialist_press | supplemental | 123 | 122 | 1 | 1 | 9 | 17 | 41.7 | 28 |
-| oss-sec (osssec) | community | supplemental | 119 | 116 | 3 | 0 | 0 | 4 | 46.2 | 5 |
-| CISA KEV (kev) | authority | core | 88 | 88 | 0 | 0 | 10 | 58 | 73.2 | 11 |
+| The Hacker News (thn) | specialist_press | supplemental | 123 | 122 | 1 | 1 | 9 | 17 | 41.7 | 27 |
+| oss-sec (osssec) | community | supplemental | 121 | 118 | 3 | 0 | 0 | 4 | 46.3 | 5 |
+| CISA KEV (kev) | authority | core | 88 | 88 | 0 | 0 | 10 | 58 | 73.2 | 9 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 73 | 68 | 5 | 0 | 1 | 1 | 31.0 | 4 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 65 | 57 | 8 | 0 | 2 | 2 | 28.0 | 6 |
-| Security Affairs (securityaffairs) | independent_press | supplemental | 60 | 55 | 5 | 1 | 8 | 12 | 40.7 | 16 |
+| Security Affairs (securityaffairs) | independent_press | supplemental | 60 | 55 | 5 | 1 | 8 | 12 | 40.7 | 15 |
 | The Register (theregister) | independent_press | supplemental | 55 | 50 | 5 | 0 | 2 | 3 | 32.6 | 9 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 53 | 48 | 5 | 0 | 0 | 1 | 28.0 | 6 |
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 48 | 42 | 6 | 0 | 0 | 0 | 28.6 | 2 |
@@ -20,7 +20,7 @@ Generated: 2026-12-29T19:26:38Z
 | Wiz (wiz) | commercial_research | supplemental | 49 | 42 | 7 | 0 | 2 | 5 | 31.7 | 4 |
 | The Record (record) | independent_press | supplemental | 38 | 38 | 0 | 0 | 0 | 1 | 33.9 | 8 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 35 | 35 | 0 | 0 | 0 | 0 | 28.7 | 2 |
-| CISA (cisa) | authority | core | 31 | 31 | 0 | 2 | 6 | 9 | 65.3 | 5 |
+| CISA (cisa) | authority | core | 31 | 31 | 0 | 1 | 6 | 9 | 65.0 | 5 |
 | Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 28 | 28 | 0 | 0 | 0 | 0 | 28.6 | 2 |
 | Hackread (hackread) | independent_press | supplemental | 36 | 28 | 8 | 0 | 0 | 1 | 26.7 | 3 |
 | Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 33 | 28 | 5 | 0 | 0 | 0 | 25.8 | 6 |
