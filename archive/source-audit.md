@@ -1,12 +1,12 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-29T13:23:47Z
+Generated: 2026-12-29T13:33:55Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 235 | 233 | 2 | 0 | 1 | 2 | 32.4 | 12 |
 | BleepingComputer (bleeping_gnews) | aggregator | discovery | 191 | 174 | 17 | 0 | 0 | 0 | 28.2 | 32 |
-| SecurityWeek (securityweek_gnews) | aggregator | discovery | 155 | 146 | 9 | 0 | 0 | 0 | 28.2 | 20 |
+| SecurityWeek (securityweek_gnews) | aggregator | discovery | 155 | 146 | 9 | 0 | 0 | 0 | 28.1 | 20 |
 | The Hacker News (thn) | specialist_press | supplemental | 119 | 118 | 1 | 1 | 9 | 16 | 41.7 | 25 |
 | oss-sec (osssec) | community | supplemental | 114 | 111 | 3 | 0 | 0 | 4 | 44.2 | 4 |
 | CISA KEV (kev) | authority | core | 84 | 84 | 0 | 0 | 10 | 56 | 72.9 | 9 |
@@ -34,8 +34,8 @@ Generated: 2026-12-29T13:23:47Z
 | BleepingComputer Mobile (bleeping_mobile) | specialist_press | supplemental | 18 | 17 | 1 | 0 | 0 | 0 | 31.2 | 12 |
 | Microsoft Security (microsoft_security) | official_vendor | core | 17 | 16 | 1 | 0 | 1 | 2 | 36.8 | 1 |
 | Snyk (snyk) | commercial_research | supplemental | 21 | 16 | 5 | 0 | 0 | 1 | 25.2 | 1 |
+| CERT-AGID (certagid) | authority | core | 15 | 15 | 0 | 0 | 0 | 0 | 34.9 | 0 |
 | Cisco Talos (talos) | commercial_research | supplemental | 15 | 15 | 0 | 0 | 1 | 2 | 36.5 | 0 |
-| CERT-AGID (certagid) | authority | core | 14 | 14 | 0 | 0 | 0 | 0 | 34.2 | 0 |
 | OffSec (offsec) | research | supplemental | 16 | 14 | 2 | 0 | 0 | 1 | 29.8 | 1 |
 | Securelist (securelist) | commercial_research | supplemental | 14 | 14 | 0 | 0 | 1 | 1 | 34.5 | 0 |
 | Citizen Lab (citizenlab) | research | supplemental | 12 | 12 | 0 | 0 | 0 | 0 | 29.1 | 0 |

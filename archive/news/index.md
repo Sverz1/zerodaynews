@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-29T13:20:55.933535Z
-- Notizie: 2034 · selezionate: 1885 · scartate: 149
+- Snapshot: 2026-12-29T13:31:29.980910Z
+- Notizie: 2035 · selezionate: 1886 · scartate: 149
 - Notizie con PoC: 158 · link PoC archiviati: 5037
 - PoC locali: 1348
 
 ## Giorni
 
-- [2026-12-29](2026-12-29.md) — 52 notizie
+- [2026-12-29](2026-12-29.md) — 53 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
@@ -75,7 +75,7 @@
 - **crypto** — 124 notizie
 - **difesa** — 370 notizie
 - **identita** — 155 notizie
-- **malware** — 679 notizie
+- **malware** — 680 notizie
 - **mobile** — 94 notizie
 - **network** — 210 notizie
 - **ot** — 49 notizie
@@ -93,7 +93,7 @@
 - **amnesty** — 3 notizie
 - **bleeping_gnews** — 191 notizie
 - **bleeping_mobile** — 18 notizie
-- **certagid** — 14 notizie
+- **certagid** — 15 notizie
 - **checkpoint** — 18 notizie
 - **cisa** — 31 notizie
 - **cisanews** — 5 notizie
@@ -507,6 +507,7 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | mobile | securityaffairs | Hackers Breached Samsung Through a Vendor, South Korean Lawmaker Says |
 | [2026-12-29](2026-12-29.md) | Selezionata | mobile | thn | Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens |
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | agendadigitale | Fusioni e acquisizioni, la NIS2 cambia le regole della due diligence |
+| [2026-12-29](2026-12-29.md) | Selezionata | malware | certagid | Falsa attivazione SPID: un kit multi-banca con operatore ruba le credenziali di home banking |
 | [2026-12-29](2026-12-29.md) | Selezionata | altro | hackernews | Every "rogue AI" incident was prompted to go rogue |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | cybersecurity360 | Effetto spettatore nei SOC: quando la responsabilità condivisa diventa una vulnerabilità |
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | cybersecurity360 | DPIA, LIA e FRIA: quando servono, in quale ordine e come coordinarle |
