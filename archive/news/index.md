@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-29T21:31:12.421700Z
-- Notizie: 2085 · selezionate: 1933 · scartate: 152
+- Snapshot: 2026-12-29T21:40:57.231824Z
+- Notizie: 2086 · selezionate: 1934 · scartate: 152
 - Notizie con PoC: 162 · link PoC archiviati: 5087
 - PoC locali: 1358
 
 ## Giorni
 
-- [2026-12-29](2026-12-29.md) — 104 notizie
+- [2026-12-29](2026-12-29.md) — 105 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
@@ -67,15 +67,15 @@
 
 ## Categorie
 
-- **ai** — 497 notizie
+- **ai** — 498 notizie
 - **altro** — 83 notizie
 - **analisi** — 2 notizie
-- **breach** — 397 notizie
-- **cloud** — 219 notizie
+- **breach** — 398 notizie
+- **cloud** — 220 notizie
 - **crypto** — 126 notizie
 - **difesa** — 377 notizie
 - **identita** — 159 notizie
-- **malware** — 693 notizie
+- **malware** — 694 notizie
 - **mobile** — 97 notizie
 - **network** — 216 notizie
 - **ot** — 49 notizie
@@ -130,7 +130,7 @@
 - **record** — 40 notizie
 - **sansisc** — 12 notizie
 - **securelist** — 14 notizie
-- **securityaffairs** — 60 notizie
+- **securityaffairs** — 61 notizie
 - **securityweek_gnews** — 155 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 21 notizie
@@ -542,6 +542,7 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thn | Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages |
 | [2026-12-29](2026-12-29.md) | Selezionata | mobile | securityaffairs | Hackers Breached Samsung Through a Vendor, South Korean Lawmaker Says |
 | [2026-12-29](2026-12-29.md) | Selezionata | mobile | thn | Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens |
+| [2026-12-29](2026-12-29.md) | Selezionata | breach | securityaffairs | Hackers Breach Google Testing Environment and Steal Gemini Code |
 | [2026-12-29](2026-12-29.md) | Selezionata | altro | hackernews | Google says attacker copied Gemini 4 Hydrogen and Carbon code |
 | [2026-12-29](2026-12-29.md) | Selezionata | breach | bleeping_gnews | Google confirms hackers stole Gemini 4 AI model code in breach |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thecyberexpress | Google Gemini Hacked: Code for Two AI Models Stolen Over Christmas |
