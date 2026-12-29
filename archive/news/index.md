@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-29T21:11:01.451580Z
-- Notizie: 2082 · selezionate: 1930 · scartate: 152
+- Snapshot: 2026-12-29T21:20:54.432504Z
+- Notizie: 2083 · selezionate: 1931 · scartate: 152
 - Notizie con PoC: 162 · link PoC archiviati: 5087
 - PoC locali: 1358
 
 ## Giorni
 
-- [2026-12-29](2026-12-29.md) — 101 notizie
+- [2026-12-29](2026-12-29.md) — 102 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
@@ -80,11 +80,11 @@
 - **network** — 216 notizie
 - **ot** — 49 notizie
 - **policy** — 157 notizie
-- **redteam** — 659 notizie
+- **redteam** — 660 notizie
 - **ricerca** — 257 notizie
 - **supply** — 56 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 903 notizie
+- **vulnerabilita** — 904 notizie
 - **webapp** — 307 notizie
 
 ## Fonti
@@ -104,7 +104,7 @@
 - **cybersecurity360** — 49 notizie
 - **darkreading** — 73 notizie
 - **exploitdb** — 1 notizie
-- **fulldisclosure** — 41 notizie
+- **fulldisclosure** — 42 notizie
 - **githubsecurity** — 5 notizie
 - **hackernews** — 79 notizie
 - **hackread** — 36 notizie
@@ -576,6 +576,7 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | cybersecurity360 | Attacco a CSE, che cosa si sa del blocco su milioni di conti correnti |
 | [2026-12-29](2026-12-29.md) | Selezionata | mobile | thecyberexpress | Apple TLS Flaw Exposes iPhone and Mac Traffic to Interception |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | fulldisclosure | Apple Inc -Stack-Based Out-of-Bounds Read in Mach-O Export Trie Parsing |
+| [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | fulldisclosure | Apple Inc - Heap-Buffer Overflow in Mach-O Chained Fixups Validation |
 | [2026-12-29](2026-12-29.md) | Selezionata | mobile | thn | Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | helpnet | AI is changing cybersecurity from the codebase to the factory floor |
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | cybersecurity360 | AI in azienda: il rischio cambia anche quando la licenza resta la stessa |
