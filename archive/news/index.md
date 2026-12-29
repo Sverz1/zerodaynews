@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-29T17:31:13.223133Z
-- Notizie: 2055 · selezionate: 1904 · scartate: 151
+- Snapshot: 2026-12-29T17:40:56.829492Z
+- Notizie: 2057 · selezionate: 1906 · scartate: 151
 - Notizie con PoC: 159 · link PoC archiviati: 5086
 - PoC locali: 1355
 
 ## Giorni
 
-- [2026-12-29](2026-12-29.md) — 73 notizie
+- [2026-12-29](2026-12-29.md) — 75 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
@@ -67,7 +67,7 @@
 
 ## Categorie
 
-- **ai** — 492 notizie
+- **ai** — 494 notizie
 - **altro** — 83 notizie
 - **analisi** — 2 notizie
 - **breach** — 395 notizie
@@ -75,11 +75,11 @@
 - **crypto** — 125 notizie
 - **difesa** — 375 notizie
 - **identita** — 158 notizie
-- **malware** — 687 notizie
+- **malware** — 688 notizie
 - **mobile** — 96 notizie
 - **network** — 214 notizie
 - **ot** — 49 notizie
-- **policy** — 155 notizie
+- **policy** — 156 notizie
 - **redteam** — 641 notizie
 - **ricerca** — 255 notizie
 - **supply** — 56 notizie
@@ -100,7 +100,7 @@
 - **citizenlab** — 12 notizie
 - **cloudflareblog** — 15 notizie
 - **crowdstrike** — 12 notizie
-- **cyberscoop** — 25 notizie
+- **cyberscoop** — 27 notizie
 - **cybersecurity360** — 48 notizie
 - **darkreading** — 73 notizie
 - **exploitdb** — 1 notizie
@@ -513,6 +513,7 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | bleeping_gnews | Hidden Claude Code data collector used on less than 10% of users |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | securityweek_gnews | HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | thn | Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers |
+| [2026-12-29](2026-12-29.md) | Selezionata | malware | cyberscoop | Hackers made off with Google’s AI code, company says in SEC disclosure |
 | [2026-12-29](2026-12-29.md) | Selezionata | breach | cyberscoop | Hackers breached Citrix’s cloud service for managing work devices |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thn | Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages |
 | [2026-12-29](2026-12-29.md) | Selezionata | mobile | securityaffairs | Hackers Breached Samsung Through a Vendor, South Korean Lawmaker Says |
@@ -521,6 +522,7 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | breach | bleeping_gnews | Google confirms hackers stole Gemini 4 AI model code in breach |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thn | Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack |
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | agendadigitale | Fusioni e acquisizioni, la NIS2 cambia le regole della due diligence |
+| [2026-12-29](2026-12-29.md) | Selezionata | policy | cyberscoop | Following outcry, Anthropic removes encrypted ‘fingerprinting’ feature for user devices |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | certagid | Falsa attivazione SPID: un kit multi-banca con operatore ruba le credenziali di home banking |
 | [2026-12-29](2026-12-29.md) | Selezionata | altro | hackernews | Every "rogue AI" incident was prompted to go rogue |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | cybersecurity360 | Effetto spettatore nei SOC: quando la responsabilità condivisa diventa una vulnerabilità |

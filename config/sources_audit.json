@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T17:33:50Z",
+  "generatedAt": "2026-12-29T17:44:27Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.6,
@@ -230,14 +230,14 @@
       "weight": 72
     },
     "cyberscoop": {
-      "avg_score": 31.0,
+      "avg_score": 31.7,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
       "discarded": 0,
       "hot": 0,
-      "items": 25,
-      "kept": 25,
+      "items": 27,
+      "kept": 27,
       "kept_ratio": 1.0,
       "kind": "independent_press",
       "name": "CyberScoop",
