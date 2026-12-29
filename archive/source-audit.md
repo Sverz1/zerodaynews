@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-29T13:33:55Z
+Generated: 2026-12-29T13:43:41Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -18,8 +18,8 @@ Generated: 2026-12-29T13:33:55Z
 | Wiz (wiz) | commercial_research | supplemental | 49 | 42 | 7 | 0 | 2 | 5 | 31.7 | 4 |
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 47 | 41 | 6 | 0 | 0 | 0 | 28.5 | 2 |
 | Hacker News (hackernews) | aggregator | discovery | 76 | 41 | 35 | 0 | 0 | 0 | 14.7 | 5 |
+| The Record (record) | independent_press | supplemental | 36 | 36 | 0 | 0 | 0 | 1 | 33.8 | 7 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 35 | 35 | 0 | 0 | 0 | 0 | 28.8 | 2 |
-| The Record (record) | independent_press | supplemental | 34 | 34 | 0 | 0 | 0 | 1 | 33.3 | 7 |
 | CISA (cisa) | authority | core | 31 | 31 | 0 | 1 | 6 | 9 | 65.0 | 5 |
 | Hackread (hackread) | independent_press | supplemental | 35 | 28 | 7 | 0 | 0 | 1 | 27.4 | 3 |
 | Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 33 | 28 | 5 | 0 | 0 | 0 | 25.9 | 6 |

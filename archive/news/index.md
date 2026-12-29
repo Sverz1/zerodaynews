@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-29T13:31:29.980910Z
-- Notizie: 2035 · selezionate: 1886 · scartate: 149
+- Snapshot: 2026-12-29T13:40:52.633258Z
+- Notizie: 2037 · selezionate: 1888 · scartate: 149
 - Notizie con PoC: 158 · link PoC archiviati: 5037
 - PoC locali: 1348
 
 ## Giorni
 
-- [2026-12-29](2026-12-29.md) — 53 notizie
+- [2026-12-29](2026-12-29.md) — 55 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
@@ -70,14 +70,14 @@
 - **ai** — 483 notizie
 - **altro** — 81 notizie
 - **analisi** — 2 notizie
-- **breach** — 389 notizie
-- **cloud** — 210 notizie
+- **breach** — 391 notizie
+- **cloud** — 211 notizie
 - **crypto** — 124 notizie
 - **difesa** — 370 notizie
-- **identita** — 155 notizie
+- **identita** — 156 notizie
 - **malware** — 680 notizie
 - **mobile** — 94 notizie
-- **network** — 210 notizie
+- **network** — 212 notizie
 - **ot** — 49 notizie
 - **policy** — 155 notizie
 - **redteam** — 637 notizie
@@ -85,7 +85,7 @@
 - **supply** — 56 notizie
 - **threatintel** — 6 notizie
 - **vulnerabilita** — 878 notizie
-- **webapp** — 304 notizie
+- **webapp** — 305 notizie
 
 ## Fonti
 
@@ -127,7 +127,7 @@
 - **projectzero** — 5 notizie
 - **qualys** — 12 notizie
 - **rapid7** — 21 notizie
-- **record** — 34 notizie
+- **record** — 36 notizie
 - **sansisc** — 12 notizie
 - **securelist** — 14 notizie
 - **securityaffairs** — 59 notizie
@@ -474,6 +474,7 @@
 | Data | Stato | Categoria | Fonte | Titolo |
 | --- | --- | --- | --- | --- |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thn | mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server |
+| [2026-12-29](2026-12-29.md) | Selezionata | breach | record | Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thn | What Happens When Security Teams Give AI a Goal Instead of a Task |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | securityaffairs | Vim Flaw Allows Command Execution When Opening Text Files |
 | [2026-12-29](2026-12-29.md) | Scartata | difesa | cybersecurity360 | VPN per navigare in sicurezza: Proton VPN protegge fino a 10 dispositivi e offre oltre 20.000 server in 140 Paesi |
@@ -511,6 +512,7 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | altro | hackernews | Every "rogue AI" incident was prompted to go rogue |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | cybersecurity360 | Effetto spettatore nei SOC: quando la responsabilità condivisa diventa una vulnerabilità |
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | cybersecurity360 | DPIA, LIA e FRIA: quando servono, in quale ordine e come coordinarle |
+| [2026-12-29](2026-12-29.md) | Selezionata | breach | record | Citrix says breach exposed customers’ device management credentials |
 | [2026-12-29](2026-12-29.md) | Selezionata | breach | bleeping_mobile | Citrix discloses breach, urges customers to rotate credentials |
 | [2026-12-29](2026-12-29.md) | Selezionata | breach | bleeping_gnews | Citrix discloses breach, urges customers to rotate credentials |
 | [2026-12-29](2026-12-29.md) | Selezionata | breach | thn | Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation |
