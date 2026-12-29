@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-29T20:31:16.220087Z
-- Notizie: 2074 · selezionate: 1922 · scartate: 152
+- Snapshot: 2026-12-29T20:40:53.899142Z
+- Notizie: 2075 · selezionate: 1923 · scartate: 152
 - Notizie con PoC: 161 · link PoC archiviati: 5086
 - PoC locali: 1357
 
 ## Giorni
 
-- [2026-12-29](2026-12-29.md) — 93 notizie
+- [2026-12-29](2026-12-29.md) — 94 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
@@ -67,13 +67,13 @@
 
 ## Categorie
 
-- **ai** — 496 notizie
+- **ai** — 497 notizie
 - **altro** — 83 notizie
 - **analisi** — 2 notizie
 - **breach** — 397 notizie
 - **cloud** — 218 notizie
 - **crypto** — 126 notizie
-- **difesa** — 376 notizie
+- **difesa** — 377 notizie
 - **identita** — 158 notizie
 - **malware** — 692 notizie
 - **mobile** — 96 notizie
@@ -101,7 +101,7 @@
 - **cloudflareblog** — 15 notizie
 - **crowdstrike** — 12 notizie
 - **cyberscoop** — 27 notizie
-- **cybersecurity360** — 48 notizie
+- **cybersecurity360** — 49 notizie
 - **darkreading** — 73 notizie
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 35 notizie
@@ -547,6 +547,7 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | securityaffairs | Dutch Banks Face Cyber Threats as Customers Lose Online Access |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | osssec | DateTime versions before 1.69 for Perl (2 CVEs) |
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | cybersecurity360 | DPIA, LIA e FRIA: quando servono, in quale ordine e come coordinarle |
+| [2026-12-29](2026-12-29.md) | Selezionata | difesa | cybersecurity360 | Codice di Gemini 4 Carbon copiato: che cosa rivelano le carte di Google |
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | agendadigitale | Claude Desktop troppo invadente sui PC: ecco cosa poteva leggere |
 | [2026-12-29](2026-12-29.md) | Selezionata | breach | record | Citrix says breach exposed customers’ device management credentials |
 | [2026-12-29](2026-12-29.md) | Selezionata | breach | bleeping_mobile | Citrix discloses breach, urges customers to rotate credentials |
