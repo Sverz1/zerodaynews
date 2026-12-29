@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-29T20:01:49.651800Z
-- Notizie: 2073 · selezionate: 1921 · scartate: 152
+- Snapshot: 2026-12-29T20:10:57.697300Z
+- Notizie: 2074 · selezionate: 1922 · scartate: 152
 - Notizie con PoC: 161 · link PoC archiviati: 5086
 - PoC locali: 1357
 
 ## Giorni
 
-- [2026-12-29](2026-12-29.md) — 92 notizie
+- [2026-12-29](2026-12-29.md) — 93 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
@@ -67,7 +67,7 @@
 
 ## Categorie
 
-- **ai** — 495 notizie
+- **ai** — 496 notizie
 - **altro** — 83 notizie
 - **analisi** — 2 notizie
 - **breach** — 397 notizie
@@ -75,23 +75,23 @@
 - **crypto** — 126 notizie
 - **difesa** — 376 notizie
 - **identita** — 158 notizie
-- **malware** — 691 notizie
+- **malware** — 692 notizie
 - **mobile** — 96 notizie
 - **network** — 216 notizie
 - **ot** — 49 notizie
 - **policy** — 157 notizie
-- **redteam** — 652 notizie
+- **redteam** — 653 notizie
 - **ricerca** — 255 notizie
 - **supply** — 56 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 897 notizie
+- **vulnerabilita** — 898 notizie
 - **webapp** — 307 notizie
 
 ## Fonti
 
 - **agendadigitale** — 28 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 194 notizie
+- **bleeping_gnews** — 195 notizie
 - **bleeping_mobile** — 18 notizie
 - **certagid** — 15 notizie
 - **checkpoint** — 18 notizie
@@ -530,6 +530,7 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | securityweek_gnews | HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | thn | Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | cyberscoop | Hackers made off with Google’s AI code, company says in SEC disclosure |
+| [2026-12-29](2026-12-29.md) | Selezionata | malware | bleeping_gnews | Hackers exploit critical RCE flaw in ByteDance AI agent |
 | [2026-12-29](2026-12-29.md) | Selezionata | breach | cyberscoop | Hackers breached Citrix’s cloud service for managing work devices |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thn | Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages |
 | [2026-12-29](2026-12-29.md) | Selezionata | mobile | securityaffairs | Hackers Breached Samsung Through a Vendor, South Korean Lawmaker Says |
