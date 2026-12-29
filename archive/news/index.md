@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-29T15:31:12.404068Z
-- Notizie: 2045 · selezionate: 1895 · scartate: 150
-- Notizie con PoC: 158 · link PoC archiviati: 5039
-- PoC locali: 1349
+- Snapshot: 2026-12-29T15:40:52.587488Z
+- Notizie: 2047 · selezionate: 1897 · scartate: 150
+- Notizie con PoC: 158 · link PoC archiviati: 5052
+- PoC locali: 1351
 
 ## Giorni
 
-- [2026-12-29](2026-12-29.md) — 63 notizie
+- [2026-12-29](2026-12-29.md) — 65 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
@@ -70,22 +70,22 @@
 - **ai** — 489 notizie
 - **altro** — 83 notizie
 - **analisi** — 2 notizie
-- **breach** — 392 notizie
-- **cloud** — 211 notizie
+- **breach** — 393 notizie
+- **cloud** — 212 notizie
 - **crypto** — 125 notizie
 - **difesa** — 374 notizie
 - **identita** — 156 notizie
-- **malware** — 684 notizie
-- **mobile** — 94 notizie
-- **network** — 212 notizie
+- **malware** — 685 notizie
+- **mobile** — 95 notizie
+- **network** — 214 notizie
 - **ot** — 49 notizie
 - **policy** — 155 notizie
-- **redteam** — 637 notizie
+- **redteam** — 638 notizie
 - **ricerca** — 255 notizie
 - **supply** — 56 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 879 notizie
-- **webapp** — 305 notizie
+- **vulnerabilita** — 880 notizie
+- **webapp** — 306 notizie
 
 ## Fonti
 
@@ -100,7 +100,7 @@
 - **citizenlab** — 12 notizie
 - **cloudflareblog** — 15 notizie
 - **crowdstrike** — 12 notizie
-- **cyberscoop** — 24 notizie
+- **cyberscoop** — 25 notizie
 - **cybersecurity360** — 48 notizie
 - **darkreading** — 73 notizie
 - **exploitdb** — 1 notizie
@@ -141,7 +141,7 @@
 - **thecyberexpress** — 23 notizie
 - **thedfirreport** — 1 notizie
 - **theregister** — 55 notizie
-- **thn** — 119 notizie
+- **thn** — 120 notizie
 - **trailofbits** — 9 notizie
 - **unit42** — 20 notizie
 - **watchtowr** — 1 notizie
@@ -507,6 +507,7 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | bleeping_gnews | Hidden Claude Code data collector used on less than 10% of users |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | securityweek_gnews | HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | thn | Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers |
+| [2026-12-29](2026-12-29.md) | Selezionata | breach | cyberscoop | Hackers breached Citrix’s cloud service for managing work devices |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thn | Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages |
 | [2026-12-29](2026-12-29.md) | Selezionata | mobile | securityaffairs | Hackers Breached Samsung Through a Vendor, South Korean Lawmaker Says |
 | [2026-12-29](2026-12-29.md) | Selezionata | mobile | thn | Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens |
@@ -526,6 +527,7 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thecyberexpress | Christmas Eve Cyberattack Takes University of Arizona Offline, Delays Winter Classes |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | osssec | CVE-2026-160917: Net::SAML2 versions from 0.86 before 0.91 for Perl allow SAML authentication bypass via an IdP-signed element nested in a forged Assertion when part of the Response is encrypted |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | bleeping_gnews | CISA confirms SonicWall auth bypass now exploited in attacks |
+| [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | thn | CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | thn | CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws |
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | helpnet | Automation overtakes humans in responding to high-impact security incidents |
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | cybersecurity360 | Attacco a CSE, che cosa si sa del blocco su milioni di conti correnti |

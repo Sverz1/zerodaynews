@@ -1,13 +1,13 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-29T15:37:58Z
+Generated: 2026-12-29T15:48:40Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 235 | 233 | 2 | 0 | 1 | 2 | 32.4 | 12 |
 | BleepingComputer (bleeping_gnews) | aggregator | discovery | 193 | 176 | 17 | 0 | 0 | 0 | 28.3 | 32 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 155 | 146 | 9 | 0 | 0 | 0 | 28.1 | 20 |
-| The Hacker News (thn) | specialist_press | supplemental | 119 | 118 | 1 | 1 | 9 | 16 | 41.6 | 25 |
+| The Hacker News (thn) | specialist_press | supplemental | 120 | 119 | 1 | 1 | 9 | 16 | 41.7 | 26 |
 | oss-sec (osssec) | community | supplemental | 114 | 111 | 3 | 0 | 0 | 4 | 44.6 | 4 |
 | CISA KEV (kev) | authority | core | 84 | 84 | 0 | 0 | 10 | 56 | 72.9 | 9 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 73 | 68 | 5 | 0 | 1 | 1 | 31.0 | 4 |
@@ -18,7 +18,7 @@ Generated: 2026-12-29T15:37:58Z
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 48 | 42 | 6 | 0 | 0 | 0 | 28.7 | 2 |
 | Hacker News (hackernews) | aggregator | discovery | 77 | 42 | 35 | 0 | 0 | 0 | 14.8 | 5 |
 | Wiz (wiz) | commercial_research | supplemental | 49 | 42 | 7 | 0 | 2 | 5 | 31.7 | 4 |
-| The Record (record) | independent_press | supplemental | 36 | 36 | 0 | 0 | 0 | 1 | 33.7 | 7 |
+| The Record (record) | independent_press | supplemental | 36 | 36 | 0 | 0 | 0 | 1 | 33.7 | 8 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 35 | 35 | 0 | 0 | 0 | 0 | 28.8 | 2 |
 | CISA (cisa) | authority | core | 31 | 31 | 0 | 1 | 6 | 9 | 65.0 | 5 |
 | Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 28 | 28 | 0 | 0 | 0 | 0 | 28.6 | 2 |
@@ -26,7 +26,7 @@ Generated: 2026-12-29T15:37:58Z
 | Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 33 | 28 | 5 | 0 | 0 | 0 | 25.8 | 6 |
 | Wired Security (wired) | independent_press | supplemental | 31 | 28 | 3 | 0 | 0 | 0 | 25.7 | 0 |
 | Sysdig (sysdig) | commercial_research | supplemental | 29 | 27 | 2 | 0 | 0 | 4 | 33.1 | 4 |
-| CyberScoop (cyberscoop) | independent_press | supplemental | 24 | 24 | 0 | 0 | 0 | 0 | 30.5 | 2 |
+| CyberScoop (cyberscoop) | independent_press | supplemental | 25 | 25 | 0 | 0 | 0 | 0 | 31.0 | 3 |
 | The Cyber Express (thecyberexpress) | independent_press | supplemental | 23 | 22 | 1 | 1 | 3 | 4 | 40.5 | 7 |
 | Unit 42 (unit42) | commercial_research | supplemental | 20 | 19 | 1 | 0 | 1 | 2 | 35.0 | 3 |
 | Check Point Research (checkpoint) | commercial_research | supplemental | 18 | 18 | 0 | 0 | 1 | 2 | 33.1 | 1 |

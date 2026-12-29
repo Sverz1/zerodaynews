@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T15:37:58Z",
+  "generatedAt": "2026-12-29T15:48:40Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.6,
@@ -230,14 +230,14 @@
       "weight": 72
     },
     "cyberscoop": {
-      "avg_score": 30.5,
+      "avg_score": 31.0,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
       "discarded": 0,
       "hot": 0,
-      "items": 24,
-      "kept": 24,
+      "items": 25,
+      "kept": 25,
       "kept_ratio": 1.0,
       "kind": "independent_press",
       "name": "CyberScoop",
@@ -245,7 +245,7 @@
       "primary_stories": 0,
       "role": "reporting",
       "status": "supplemental",
-      "stories": 2,
+      "stories": 3,
       "weight": 82
     },
     "cybersecurity360": {
@@ -793,10 +793,10 @@
       "kind": "independent_press",
       "name": "The Record",
       "poc_items": 1,
-      "primary_stories": 3,
+      "primary_stories": 4,
       "role": "reporting",
       "status": "supplemental",
-      "stories": 7,
+      "stories": 8,
       "weight": 82
     },
     "ret2": {
@@ -1066,22 +1066,22 @@
       "weight": 82
     },
     "thn": {
-      "avg_score": 41.6,
+      "avg_score": 41.7,
       "breaking": 1,
       "commercial_interest": false,
       "cve_items": 21,
       "discarded": 1,
       "hot": 9,
-      "items": 119,
-      "kept": 118,
+      "items": 120,
+      "kept": 119,
       "kept_ratio": 0.992,
       "kind": "specialist_press",
       "name": "The Hacker News",
       "poc_items": 16,
-      "primary_stories": 15,
+      "primary_stories": 16,
       "role": "reporting",
       "status": "supplemental",
-      "stories": 25,
+      "stories": 26,
       "weight": 78
     },
     "trailofbits": {
