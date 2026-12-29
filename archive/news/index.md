@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-29T10:01:21.878126Z
-- Notizie: 2012 · selezionate: 1866 · scartate: 146
+- Snapshot: 2026-12-29T10:10:56.818886Z
+- Notizie: 2013 · selezionate: 1866 · scartate: 147
 - Notizie con PoC: 156 · link PoC archiviati: 5030
 - PoC locali: 1348
 
 ## Giorni
 
-- [2026-12-29](2026-12-29.md) — 30 notizie
+- [2026-12-29](2026-12-29.md) — 31 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
@@ -67,7 +67,7 @@
 
 ## Categorie
 
-- **ai** — 478 notizie
+- **ai** — 479 notizie
 - **altro** — 81 notizie
 - **analisi** — 2 notizie
 - **breach** — 387 notizie
@@ -75,10 +75,10 @@
 - **crypto** — 124 notizie
 - **difesa** — 362 notizie
 - **identita** — 154 notizie
-- **malware** — 674 notizie
+- **malware** — 675 notizie
 - **mobile** — 91 notizie
 - **network** — 204 notizie
-- **ot** — 48 notizie
+- **ot** — 49 notizie
 - **policy** — 154 notizie
 - **redteam** — 631 notizie
 - **ricerca** — 254 notizie
@@ -146,7 +146,7 @@
 - **unit42** — 20 notizie
 - **watchtowr** — 1 notizie
 - **welivesecurity** — 53 notizie
-- **wired** — 30 notizie
+- **wired** — 31 notizie
 - **wiz** — 49 notizie
 
 ## CVE
@@ -474,6 +474,7 @@
 | --- | --- | --- | --- | --- |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thn | mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thn | What Happens When Security Teams Give AI a Goal Instead of a Task |
+| [2026-12-29](2026-12-29.md) | Scartata | malware | wired | The Worst Hacks of 2026 |
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | osssec | Template-Toolkit versions before 3.107 for Perl (43 CVEs) |
 | [2026-12-29](2026-12-29.md) | Selezionata | altro | hackernews | Removing a fraud prevention test from Claude |
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | cybersecurity360 | Quali competenze servono oggi al CISO: tecnica o strategia di business? |

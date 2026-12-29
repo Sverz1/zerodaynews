@@ -1,16 +1,16 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-29T10:04:26Z
+Generated: 2026-12-29T10:13:19Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 235 | 233 | 2 | 0 | 1 | 2 | 32.4 | 12 |
 | BleepingComputer (bleeping_gnews) | aggregator | discovery | 189 | 172 | 17 | 0 | 0 | 0 | 28.2 | 32 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 153 | 144 | 9 | 0 | 0 | 0 | 28.0 | 20 |
-| The Hacker News (thn) | specialist_press | supplemental | 115 | 114 | 1 | 1 | 9 | 16 | 41.6 | 24 |
+| The Hacker News (thn) | specialist_press | supplemental | 115 | 114 | 1 | 1 | 9 | 16 | 41.5 | 24 |
 | oss-sec (osssec) | community | supplemental | 114 | 111 | 3 | 0 | 0 | 4 | 44.3 | 4 |
 | CISA KEV (kev) | authority | core | 84 | 84 | 0 | 0 | 12 | 56 | 72.9 | 9 |
-| Dark Reading (darkreading) | specialist_press | supplemental | 70 | 66 | 4 | 0 | 1 | 1 | 31.3 | 4 |
+| Dark Reading (darkreading) | specialist_press | supplemental | 70 | 66 | 4 | 0 | 1 | 1 | 31.2 | 4 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 65 | 57 | 8 | 0 | 2 | 2 | 28.1 | 6 |
 | Security Affairs (securityaffairs) | independent_press | supplemental | 57 | 52 | 5 | 0 | 6 | 10 | 39.3 | 13 |
 | The Register (theregister) | independent_press | supplemental | 55 | 50 | 5 | 0 | 2 | 3 | 32.7 | 9 |
@@ -19,10 +19,10 @@ Generated: 2026-12-29T10:04:26Z
 | Hacker News (hackernews) | aggregator | discovery | 75 | 41 | 34 | 0 | 0 | 0 | 14.6 | 5 |
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 43 | 38 | 5 | 0 | 0 | 0 | 28.5 | 2 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 35 | 35 | 0 | 0 | 0 | 0 | 28.9 | 2 |
-| The Record (record) | independent_press | supplemental | 33 | 33 | 0 | 0 | 0 | 1 | 33.3 | 7 |
+| The Record (record) | independent_press | supplemental | 33 | 33 | 0 | 0 | 0 | 1 | 33.2 | 7 |
 | CISA (cisa) | authority | core | 31 | 31 | 0 | 1 | 6 | 9 | 65.0 | 5 |
 | Hackread (hackread) | independent_press | supplemental | 35 | 28 | 7 | 0 | 0 | 1 | 27.5 | 3 |
-| Wired Security (wired) | independent_press | supplemental | 30 | 28 | 2 | 0 | 0 | 0 | 26.6 | 0 |
+| Wired Security (wired) | independent_press | supplemental | 31 | 28 | 3 | 0 | 0 | 0 | 25.8 | 0 |
 | Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 32 | 27 | 5 | 0 | 0 | 0 | 25.7 | 6 |
 | Sysdig (sysdig) | commercial_research | supplemental | 29 | 27 | 2 | 0 | 0 | 4 | 33.1 | 4 |
 | Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 25 | 25 | 0 | 0 | 0 | 0 | 27.6 | 2 |
