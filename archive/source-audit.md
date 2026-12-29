@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-29T11:23:42Z
+Generated: 2026-12-29T11:38:46Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -17,15 +17,15 @@ Generated: 2026-12-29T11:23:42Z
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 53 | 48 | 5 | 0 | 0 | 1 | 28.0 | 6 |
 | Wiz (wiz) | commercial_research | supplemental | 49 | 42 | 7 | 0 | 2 | 5 | 31.7 | 4 |
 | Hacker News (hackernews) | aggregator | discovery | 75 | 41 | 34 | 0 | 0 | 0 | 14.5 | 5 |
-| Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 45 | 39 | 6 | 0 | 0 | 0 | 28.1 | 2 |
+| Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 46 | 40 | 6 | 0 | 0 | 0 | 28.3 | 2 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 35 | 35 | 0 | 0 | 0 | 0 | 28.9 | 2 |
 | The Record (record) | independent_press | supplemental | 33 | 33 | 0 | 0 | 0 | 1 | 33.2 | 7 |
 | CISA (cisa) | authority | core | 31 | 31 | 0 | 1 | 6 | 9 | 65.0 | 5 |
 | Hackread (hackread) | independent_press | supplemental | 35 | 28 | 7 | 0 | 0 | 1 | 27.5 | 3 |
 | Wired Security (wired) | independent_press | supplemental | 31 | 28 | 3 | 0 | 0 | 0 | 25.8 | 0 |
+| Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 27 | 27 | 0 | 0 | 0 | 0 | 28.3 | 2 |
 | Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 32 | 27 | 5 | 0 | 0 | 0 | 25.7 | 6 |
 | Sysdig (sysdig) | commercial_research | supplemental | 29 | 27 | 2 | 0 | 0 | 4 | 33.1 | 4 |
-| Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 25 | 25 | 0 | 0 | 0 | 0 | 27.6 | 2 |
 | CyberScoop (cyberscoop) | independent_press | supplemental | 24 | 24 | 0 | 0 | 0 | 0 | 30.6 | 2 |
 | The Cyber Express (thecyberexpress) | independent_press | supplemental | 23 | 22 | 1 | 1 | 3 | 4 | 40.6 | 7 |
 | Unit 42 (unit42) | commercial_research | supplemental | 20 | 19 | 1 | 0 | 1 | 2 | 35.1 | 3 |
@@ -40,13 +40,13 @@ Generated: 2026-12-29T11:23:42Z
 | Securelist (securelist) | commercial_research | supplemental | 14 | 14 | 0 | 0 | 1 | 1 | 34.5 | 0 |
 | Citizen Lab (citizenlab) | research | supplemental | 12 | 12 | 0 | 0 | 0 | 0 | 29.1 | 0 |
 | Cloudflare Blog (cloudflareblog) | official_vendor | core | 15 | 12 | 3 | 0 | 0 | 0 | 27.7 | 1 |
+| SANS ISC (sansisc) | research | supplemental | 12 | 12 | 0 | 0 | 0 | 0 | 25.9 | 0 |
 | Sonatype (sonatype) | commercial_research | supplemental | 12 | 12 | 0 | 0 | 1 | 2 | 38.0 | 1 |
 | Tenable (tenable) | commercial_research | supplemental | 14 | 12 | 2 | 0 | 3 | 5 | 43.8 | 4 |
 | CrowdStrike (crowdstrike) | commercial_research | supplemental | 12 | 11 | 1 | 0 | 2 | 2 | 35.5 | 0 |
 | KrebsOnSecurity (krebsonsecurity) | specialist_press | supplemental | 11 | 11 | 0 | 0 | 0 | 0 | 31.0 | 1 |
 | PortSwigger Research (portswiggerresearch) | research | supplemental | 11 | 11 | 0 | 0 | 0 | 0 | 32.7 | 0 |
 | Qualys (qualys) | commercial_research | supplemental | 12 | 11 | 1 | 0 | 0 | 2 | 33.6 | 1 |
-| SANS ISC (sansisc) | research | supplemental | 11 | 11 | 0 | 0 | 0 | 0 | 24.9 | 0 |
 | JFrog (jfrog) | commercial_research | supplemental | 10 | 10 | 0 | 0 | 0 | 0 | 29.4 | 0 |
 | Hack The Box (hackthebox) | commercial_research | supplemental | 10 | 9 | 1 | 0 | 1 | 1 | 31.2 | 1 |
 | Trail of Bits (trailofbits) | research | supplemental | 9 | 9 | 0 | 0 | 0 | 2 | 40.0 | 2 |

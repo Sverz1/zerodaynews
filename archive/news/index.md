@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-29T11:20:59.539362Z
-- Notizie: 2020 · selezionate: 1872 · scartate: 148
+- Snapshot: 2026-12-29T11:31:13.779972Z
+- Notizie: 2024 · selezionate: 1876 · scartate: 148
 - Notizie con PoC: 158 · link PoC archiviati: 5037
 - PoC locali: 1348
 
 ## Giorni
 
-- [2026-12-29](2026-12-29.md) — 38 notizie
+- [2026-12-29](2026-12-29.md) — 42 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
@@ -73,7 +73,7 @@
 - **breach** — 387 notizie
 - **cloud** — 209 notizie
 - **crypto** — 124 notizie
-- **difesa** — 365 notizie
+- **difesa** — 369 notizie
 - **identita** — 155 notizie
 - **malware** — 676 notizie
 - **mobile** — 91 notizie
@@ -84,12 +84,12 @@
 - **ricerca** — 254 notizie
 - **supply** — 56 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 874 notizie
+- **vulnerabilita** — 875 notizie
 - **webapp** — 303 notizie
 
 ## Fonti
 
-- **agendadigitale** — 25 notizie
+- **agendadigitale** — 27 notizie
 - **amnesty** — 3 notizie
 - **bleeping_gnews** — 189 notizie
 - **bleeping_mobile** — 18 notizie
@@ -101,7 +101,7 @@
 - **cloudflareblog** — 15 notizie
 - **crowdstrike** — 12 notizie
 - **cyberscoop** — 24 notizie
-- **cybersecurity360** — 45 notizie
+- **cybersecurity360** — 46 notizie
 - **darkreading** — 70 notizie
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 35 notizie
@@ -128,7 +128,7 @@
 - **qualys** — 12 notizie
 - **rapid7** — 21 notizie
 - **record** — 33 notizie
-- **sansisc** — 11 notizie
+- **sansisc** — 12 notizie
 - **securelist** — 14 notizie
 - **securityaffairs** — 59 notizie
 - **securityweek_gnews** — 155 notizie
@@ -479,6 +479,7 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | securityaffairs | U.S. CISA adds SonicWall SMA1000, Six Apart Movable Type, and Rocket flaws to its Known Exploited Vulnerabilities catalog |
 | [2026-12-29](2026-12-29.md) | Scartata | malware | wired | The Worst Hacks of 2026 |
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | osssec | Template-Toolkit versions before 3.107 for Perl (43 CVEs) |
+| [2026-12-29](2026-12-29.md) | Selezionata | difesa | sansisc | Scan or Attack? 51 ToolShell Requests Hit My Honeypot [Guest Diary], (Tue, Dec 29th) |
 | [2026-12-29](2026-12-29.md) | Selezionata | altro | hackernews | Removing a fraud prevention test from Claude |
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | cybersecurity360 | Quali competenze servono oggi al CISO: tecnica o strategia di business? |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thecyberexpress | Poland’s Second-Largest City Goes Offline After Cyberattack on City Hall |
@@ -486,6 +487,7 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | securityweek_gnews | PaperCut Rolls Out Patches for Exploited Zero-Days |
 | [2026-12-29](2026-12-29.md) | Selezionata | breach | thecyberexpress | Orlando Health Cyberattack Disrupts Epic Patient Records, Recovery Underway |
 | [2026-12-29](2026-12-29.md) | Selezionata | altro | hackernews | Not One Case: How Every Single "Rogue AI" Incident Was Prompted to Go Rogue |
+| [2026-12-29](2026-12-29.md) | Selezionata | difesa | agendadigitale | NIS2 nella PA, chi decide e chi risponde della sicurezza digitale |
 | [2026-12-29](2026-12-29.md) | Selezionata | breach | helpnet | Most public safety workers worry about colleagues snooping in sensitive records |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | osssec | Mojolicious for Perl (12 CVEs) |
 | [2026-12-29](2026-12-29.md) | Selezionata | mobile | thn | Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One |
@@ -496,7 +498,9 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thn | Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages |
 | [2026-12-29](2026-12-29.md) | Selezionata | mobile | securityaffairs | Hackers Breached Samsung Through a Vendor, South Korean Lawmaker Says |
 | [2026-12-29](2026-12-29.md) | Selezionata | mobile | thn | Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens |
+| [2026-12-29](2026-12-29.md) | Selezionata | difesa | agendadigitale | Fusioni e acquisizioni, la NIS2 cambia le regole della due diligence |
 | [2026-12-29](2026-12-29.md) | Selezionata | altro | hackernews | Every "rogue AI" incident was prompted to go rogue |
+| [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | cybersecurity360 | Effetto spettatore nei SOC: quando la responsabilità condivisa diventa una vulnerabilità |
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | cybersecurity360 | DPIA, LIA e FRIA: quando servono, in quale ordine e come coordinarle |
 | [2026-12-29](2026-12-29.md) | Selezionata | breach | bleeping_mobile | Citrix discloses breach, urges customers to rotate credentials |
 | [2026-12-29](2026-12-29.md) | Selezionata | breach | bleeping_gnews | Citrix discloses breach, urges customers to rotate credentials |
