@@ -2879,7 +2879,7 @@
     "last_checked": "2026-12-29",
     "local": "archive/pocs/DistributedIT/cve2026-114938-java4shell-check.md",
     "origin": "PoC-in-GitHub",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "DistributedIT/cve2026-114938-java4shell-check",
     "size": 339,
     "snapshot_kind": "readme",
@@ -16736,7 +16736,7 @@
     "last_checked": "2026-12-29",
     "local": "archive/pocs/gbuyssens/CVE-2026-114938.md",
     "origin": "PoC-in-GitHub",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "gbuyssens/CVE-2026-114938",
     "size": 299,
     "snapshot_kind": "readme",
@@ -28650,7 +28650,7 @@
     "archive_uploaded_at": "2026-12-29T00:05:22Z",
     "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/5b77baef0f0e42019c8b43ed85f8a0b9.md",
     "captured_at": "2026-12-29",
-    "captured_time": "2026-12-29T23:23:18Z",
+    "captured_time": "2026-12-29T23:33:40Z",
     "cves": [
       "CVE-2020-1472"
     ],
