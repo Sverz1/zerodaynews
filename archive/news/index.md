@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-29T08:11:11.739469Z
-- Notizie: 2002 · selezionate: 1856 · scartate: 146
+- Snapshot: 2026-12-29T08:20:52.487970Z
+- Notizie: 2003 · selezionate: 1857 · scartate: 146
 - Notizie con PoC: 156 · link PoC archiviati: 5030
 - PoC locali: 1348
 
 ## Giorni
 
-- [2026-12-29](2026-12-29.md) — 21 notizie
+- [2026-12-29](2026-12-29.md) — 22 notizie
 - [2026-12-28](2026-12-28.md) — 116 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
@@ -67,24 +67,24 @@
 
 ## Categorie
 
-- **ai** — 476 notizie
-- **altro** — 80 notizie
+- **ai** — 477 notizie
+- **altro** — 81 notizie
 - **analisi** — 2 notizie
 - **breach** — 384 notizie
-- **cloud** — 209 notizie
+- **cloud** — 208 notizie
 - **crypto** — 123 notizie
 - **difesa** — 360 notizie
 - **identita** — 152 notizie
-- **malware** — 671 notizie
+- **malware** — 672 notizie
 - **mobile** — 90 notizie
 - **network** — 201 notizie
 - **ot** — 47 notizie
 - **policy** — 154 notizie
-- **redteam** — 628 notizie
+- **redteam** — 629 notizie
 - **ricerca** — 254 notizie
-- **supply** — 54 notizie
+- **supply** — 55 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 866 notizie
+- **vulnerabilita** — 867 notizie
 - **webapp** — 300 notizie
 
 ## Fonti
@@ -141,7 +141,7 @@
 - **thecyberexpress** — 23 notizie
 - **thedfirreport** — 1 notizie
 - **theregister** — 55 notizie
-- **thn** — 114 notizie
+- **thn** — 115 notizie
 - **trailofbits** — 9 notizie
 - **unit42** — 20 notizie
 - **watchtowr** — 1 notizie
@@ -448,6 +448,7 @@
 - **CVE-2026-81573** — 1 notizie
 - **CVE-2026-81574** — 1 notizie
 - **CVE-2026-81575** — 1 notizie
+- **CVE-2026-81735** — 1 notizie
 - **CVE-2026-82384** — 1 notizie
 - **CVE-2026-86206** — 1 notizie
 - **CVE-2026-86207** — 1 notizie
@@ -483,6 +484,7 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | osssec | Mojolicious for Perl (12 CVEs) |
 | [2026-12-29](2026-12-29.md) | Selezionata | mobile | thn | Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | thn | Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers |
+| [2026-12-29](2026-12-29.md) | Selezionata | malware | thn | Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages |
 | [2026-12-29](2026-12-29.md) | Selezionata | mobile | thn | Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens |
 | [2026-12-29](2026-12-29.md) | Selezionata | altro | hackernews | Every "rogue AI" incident was prompted to go rogue |
 | [2026-12-29](2026-12-29.md) | Selezionata | breach | thn | Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation |
@@ -513,7 +515,7 @@
 | [2026-12-28](2026-12-28.md) | Selezionata | breach | hackread | Sompo Japan Warns of Up to 27.57M Records Exposed in Second Vendor Breach |
 | [2026-12-28](2026-12-28.md) | Selezionata | identita | fulldisclosure | SCHUTZWERK-SA-2026-003: Insecure Password Hashing Algorithm in Novalys Visual Guard Repository |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | fulldisclosure | SCHUTZWERK-SA-2026-002: Privilege Escalation in Novalys Visual Guard Database through Role Misconfiguration |
-| [2026-12-28](2026-12-28.md) | Selezionata | malware | thn | React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget |
+| [2026-12-28](2026-12-28.md) | Selezionata | altro | thn | React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget |
 | [2026-12-28](2026-12-28.md) | Selezionata | altro | darkreading | Re-Evaluating the Cyber Crystal Ball: Did 2026 Live Up to Expectations? |
 | [2026-12-28](2026-12-28.md) | Selezionata | identita | hackread | Passkeys Explained: A Faster, Safer Way to Log Into Your Crypto Account |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | securityweek_gnews | PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks |

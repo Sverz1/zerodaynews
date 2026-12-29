@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T08:16:25Z",
+  "generatedAt": "2026-12-29T08:23:09Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 27.6,
@@ -520,7 +520,7 @@
       "commercial_interest": false,
       "cve_items": 84,
       "discarded": 0,
-      "hot": 13,
+      "hot": 12,
       "items": 84,
       "kept": 84,
       "kept_ratio": 1.0,
@@ -1066,14 +1066,14 @@
       "weight": 82
     },
     "thn": {
-      "avg_score": 41.2,
-      "breaking": 0,
+      "avg_score": 41.6,
+      "breaking": 1,
       "commercial_interest": false,
-      "cve_items": 19,
+      "cve_items": 20,
       "discarded": 1,
-      "hot": 8,
-      "items": 114,
-      "kept": 113,
+      "hot": 9,
+      "items": 115,
+      "kept": 114,
       "kept_ratio": 0.991,
       "kind": "specialist_press",
       "name": "The Hacker News",
