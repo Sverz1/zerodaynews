@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-29T14:20:59.194222Z
-- Notizie: 2038 · selezionate: 1889 · scartate: 149
+- Snapshot: 2026-12-29T14:31:16.282479Z
+- Notizie: 2039 · selezionate: 1890 · scartate: 149
 - Notizie con PoC: 158 · link PoC archiviati: 5039
 - PoC locali: 1349
 
 ## Giorni
 
-- [2026-12-29](2026-12-29.md) — 56 notizie
+- [2026-12-29](2026-12-29.md) — 57 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
@@ -67,15 +67,15 @@
 
 ## Categorie
 
-- **ai** — 483 notizie
+- **ai** — 484 notizie
 - **altro** — 82 notizie
 - **analisi** — 2 notizie
 - **breach** — 391 notizie
 - **cloud** — 211 notizie
 - **crypto** — 125 notizie
-- **difesa** — 371 notizie
+- **difesa** — 372 notizie
 - **identita** — 156 notizie
-- **malware** — 680 notizie
+- **malware** — 681 notizie
 - **mobile** — 94 notizie
 - **network** — 212 notizie
 - **ot** — 49 notizie
@@ -102,7 +102,7 @@
 - **crowdstrike** — 12 notizie
 - **cyberscoop** — 24 notizie
 - **cybersecurity360** — 47 notizie
-- **darkreading** — 71 notizie
+- **darkreading** — 72 notizie
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 35 notizie
 - **githubsecurity** — 4 notizie
@@ -529,6 +529,7 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | cybersecurity360 | AI in azienda: il rischio cambia anche quando la licenza resta la stessa |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | helpnet | AI agent attacks are noisy, predictable and beatable, says Defused CEO |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thn | A Defensive Framework to Mitigate Agentic Attacks |
+| [2026-12-29](2026-12-29.md) | Selezionata | difesa | darkreading | 3 AI Adoption Risks That Can Be Corrected - If You Act Now |
 | [2026-12-28](2026-12-28.md) | Scartata | vulnerabilita | osssec | librelp: librelp: a TLS certificate for another name can pass as a permitted peer in name authentication mode (GHSA-8g48-c54p-7hm7) |
 | [2026-12-28](2026-12-28.md) | Scartata | difesa | hackread | eCurrency (ECR) Wallets: How to Verify Official Apps and Protect Your Keys |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | osssec | [vim-security] security advisories for Vim |
