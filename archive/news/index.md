@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-29T21:51:17.405175Z
-- Notizie: 2086 · selezionate: 1934 · scartate: 152
+- Snapshot: 2026-12-29T22:01:19.742576Z
+- Notizie: 2087 · selezionate: 1935 · scartate: 152
 - Notizie con PoC: 162 · link PoC archiviati: 5087
 - PoC locali: 1358
 
 ## Giorni
 
-- [2026-12-29](2026-12-29.md) — 105 notizie
+- [2026-12-29](2026-12-29.md) — 106 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
@@ -80,11 +80,11 @@
 - **network** — 216 notizie
 - **ot** — 49 notizie
 - **policy** — 157 notizie
-- **redteam** — 661 notizie
-- **ricerca** — 257 notizie
+- **redteam** — 662 notizie
+- **ricerca** — 258 notizie
 - **supply** — 56 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 905 notizie
+- **vulnerabilita** — 906 notizie
 - **webapp** — 307 notizie
 
 ## Fonti
@@ -121,7 +121,7 @@
 - **metasploit_blog** — 4 notizie
 - **microsoft_security** — 17 notizie
 - **offsec** — 16 notizie
-- **osssec** — 122 notizie
+- **osssec** — 123 notizie
 - **portswiggerresearch** — 11 notizie
 - **projectdiscovery** — 1 notizie
 - **projectzero** — 5 notizie
@@ -508,6 +508,7 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | breach | record | Russia arrests cybersecurity executive suspected of spying for Ukraine |
 | [2026-12-29](2026-12-29.md) | Selezionata | altro | hackernews | Removing a fraud prevention test from Claude |
 | [2026-12-29](2026-12-29.md) | Selezionata | mobile | bleeping_gnews | Red Hat takes Ansible Galaxy offline following security breach |
+| [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | osssec | Re: The GNU C Library security advisories update for 2026-12-08 |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | osssec | Re: CVE-2026-157840 "ConfusedTCP": Linux remote kernel memory corruption on default configuration from v3.6 (2012-09-30) to v7.4 |
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | cybersecurity360 | Quali competenze servono oggi al CISO: tecnica o strategia di business? |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | thn | QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough |
