@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-29T19:04:11Z
+Generated: 2026-12-29T19:13:32Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -8,7 +8,7 @@ Generated: 2026-12-29T19:04:11Z
 | BleepingComputer (bleeping_gnews) | aggregator | discovery | 194 | 177 | 17 | 0 | 0 | 0 | 28.3 | 32 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 155 | 146 | 9 | 0 | 0 | 0 | 28.1 | 20 |
 | The Hacker News (thn) | specialist_press | supplemental | 123 | 122 | 1 | 1 | 9 | 17 | 41.7 | 27 |
-| oss-sec (osssec) | community | supplemental | 119 | 116 | 3 | 0 | 0 | 4 | 45.8 | 5 |
+| oss-sec (osssec) | community | supplemental | 119 | 116 | 3 | 0 | 0 | 4 | 46.0 | 5 |
 | CISA KEV (kev) | authority | core | 88 | 88 | 0 | 0 | 10 | 58 | 73.2 | 9 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 73 | 68 | 5 | 0 | 1 | 1 | 31.0 | 4 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 65 | 57 | 8 | 0 | 2 | 2 | 28.0 | 6 |
@@ -16,7 +16,7 @@ Generated: 2026-12-29T19:04:11Z
 | The Register (theregister) | independent_press | supplemental | 55 | 50 | 5 | 0 | 2 | 3 | 32.6 | 9 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 53 | 48 | 5 | 0 | 0 | 1 | 28.0 | 6 |
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 48 | 42 | 6 | 0 | 0 | 0 | 28.6 | 2 |
-| Hacker News (hackernews) | aggregator | discovery | 77 | 42 | 35 | 0 | 0 | 0 | 14.8 | 6 |
+| Hacker News (hackernews) | aggregator | discovery | 77 | 42 | 35 | 0 | 0 | 0 | 14.7 | 6 |
 | Wiz (wiz) | commercial_research | supplemental | 49 | 42 | 7 | 0 | 2 | 5 | 31.7 | 4 |
 | The Record (record) | independent_press | supplemental | 38 | 38 | 0 | 0 | 0 | 1 | 34.0 | 8 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 35 | 35 | 0 | 0 | 0 | 0 | 28.7 | 2 |
@@ -27,7 +27,7 @@ Generated: 2026-12-29T19:04:11Z
 | Wired Security (wired) | independent_press | supplemental | 31 | 28 | 3 | 0 | 0 | 0 | 25.7 | 0 |
 | CyberScoop (cyberscoop) | independent_press | supplemental | 27 | 27 | 0 | 0 | 0 | 0 | 31.7 | 3 |
 | Sysdig (sysdig) | commercial_research | supplemental | 29 | 27 | 2 | 0 | 0 | 4 | 33.1 | 4 |
-| The Cyber Express (thecyberexpress) | independent_press | supplemental | 24 | 23 | 1 | 1 | 3 | 4 | 40.6 | 7 |
+| The Cyber Express (thecyberexpress) | independent_press | supplemental | 24 | 23 | 1 | 1 | 3 | 4 | 40.5 | 7 |
 | Unit 42 (unit42) | commercial_research | supplemental | 20 | 19 | 1 | 0 | 1 | 2 | 35.0 | 3 |
 | Check Point Research (checkpoint) | commercial_research | supplemental | 18 | 18 | 0 | 0 | 1 | 2 | 33.1 | 1 |
 | Rapid7 (rapid7) | commercial_research | supplemental | 21 | 18 | 3 | 0 | 4 | 7 | 46.3 | 2 |
