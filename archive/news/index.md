@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-29T06:31:09.143220Z
-- Notizie: 1999 · selezionate: 1853 · scartate: 146
+- Snapshot: 2026-12-29T06:39:04.613622Z
+- Notizie: 2000 · selezionate: 1854 · scartate: 146
 - Notizie con PoC: 156 · link PoC archiviati: 5021
 - PoC locali: 1345
 
 ## Giorni
 
-- [2026-12-29](2026-12-29.md) — 18 notizie
+- [2026-12-29](2026-12-29.md) — 19 notizie
 - [2026-12-28](2026-12-28.md) — 116 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
@@ -67,7 +67,7 @@
 
 ## Categorie
 
-- **ai** — 473 notizie
+- **ai** — 474 notizie
 - **altro** — 80 notizie
 - **analisi** — 2 notizie
 - **breach** — 383 notizie
@@ -78,13 +78,13 @@
 - **malware** — 669 notizie
 - **mobile** — 90 notizie
 - **network** — 201 notizie
-- **ot** — 46 notizie
+- **ot** — 47 notizie
 - **policy** — 154 notizie
-- **redteam** — 627 notizie
-- **ricerca** — 253 notizie
+- **redteam** — 628 notizie
+- **ricerca** — 254 notizie
 - **supply** — 54 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 865 notizie
+- **vulnerabilita** — 866 notizie
 - **webapp** — 299 notizie
 
 ## Fonti
@@ -109,7 +109,7 @@
 - **hackernews** — 75 notizie
 - **hackread** — 35 notizie
 - **hackthebox** — 10 notizie
-- **helpnet** — 63 notizie
+- **helpnet** — 64 notizie
 - **helpnet_mobile** — 6 notizie
 - **infosecuritymag** — 235 notizie
 - **intruder** — 5 notizie
@@ -489,6 +489,7 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | osssec | CVE-2026-160917: Net::SAML2 versions from 0.86 before 0.91 for Perl allow SAML authentication bypass via an IdP-signed element nested in a forged Assertion when part of the Response is encrypted |
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | helpnet | Automation overtakes humans in responding to high-impact security incidents |
 | [2026-12-29](2026-12-29.md) | Selezionata | mobile | thecyberexpress | Apple TLS Flaw Exposes iPhone and Mac Traffic to Interception |
+| [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | helpnet | AI is changing cybersecurity from the codebase to the factory floor |
 | [2026-12-28](2026-12-28.md) | Scartata | vulnerabilita | osssec | librelp: librelp: a TLS certificate for another name can pass as a permitted peer in name authentication mode (GHSA-8g48-c54p-7hm7) |
 | [2026-12-28](2026-12-28.md) | Scartata | difesa | hackread | eCurrency (ECR) Wallets: How to Verify Official Apps and Protect Your Keys |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | osssec | [vim-security] security advisories for Vim |
