@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T21:23:14Z",
+  "generatedAt": "2026-12-29T21:34:59Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.5,
@@ -59,14 +59,14 @@
       "weight": 72
     },
     "bleeping_gnews": {
-      "avg_score": 28.3,
+      "avg_score": 28.4,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
       "discarded": 17,
       "hot": 0,
-      "items": 195,
-      "kept": 178,
+      "items": 196,
+      "kept": 179,
       "kept_ratio": 0.913,
       "kind": "aggregator",
       "name": "BleepingComputer",
@@ -667,7 +667,7 @@
       "weight": 84
     },
     "osssec": {
-      "avg_score": 47.7,
+      "avg_score": 47.9,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 93,
@@ -781,15 +781,15 @@
       "weight": 72
     },
     "record": {
-      "avg_score": 33.9,
+      "avg_score": 34.2,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
       "discarded": 1,
       "hot": 0,
-      "items": 39,
-      "kept": 38,
-      "kept_ratio": 0.974,
+      "items": 40,
+      "kept": 39,
+      "kept_ratio": 0.975,
       "kind": "independent_press",
       "name": "The Record",
       "poc_items": 1,
@@ -819,7 +819,7 @@
       "weight": 84
     },
     "sansisc": {
-      "avg_score": 25.8,
+      "avg_score": 25.7,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,

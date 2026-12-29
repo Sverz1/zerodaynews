@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-29T21:20:54.432504Z
-- Notizie: 2083 · selezionate: 1931 · scartate: 152
+- Snapshot: 2026-12-29T21:31:12.421700Z
+- Notizie: 2085 · selezionate: 1933 · scartate: 152
 - Notizie con PoC: 162 · link PoC archiviati: 5087
 - PoC locali: 1358
 
 ## Giorni
 
-- [2026-12-29](2026-12-29.md) — 102 notizie
+- [2026-12-29](2026-12-29.md) — 104 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
@@ -75,23 +75,23 @@
 - **crypto** — 126 notizie
 - **difesa** — 377 notizie
 - **identita** — 159 notizie
-- **malware** — 692 notizie
+- **malware** — 693 notizie
 - **mobile** — 97 notizie
 - **network** — 216 notizie
 - **ot** — 49 notizie
 - **policy** — 157 notizie
-- **redteam** — 660 notizie
+- **redteam** — 661 notizie
 - **ricerca** — 257 notizie
 - **supply** — 56 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 904 notizie
+- **vulnerabilita** — 905 notizie
 - **webapp** — 307 notizie
 
 ## Fonti
 
 - **agendadigitale** — 28 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 195 notizie
+- **bleeping_gnews** — 196 notizie
 - **bleeping_mobile** — 18 notizie
 - **certagid** — 15 notizie
 - **checkpoint** — 18 notizie
@@ -127,7 +127,7 @@
 - **projectzero** — 5 notizie
 - **qualys** — 12 notizie
 - **rapid7** — 21 notizie
-- **record** — 39 notizie
+- **record** — 40 notizie
 - **sansisc** — 12 notizie
 - **securelist** — 14 notizie
 - **securityaffairs** — 60 notizie
@@ -487,6 +487,7 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | osssec | rsyslog: 5 security advisories published 2026-12-29 |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thn | mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server |
 | [2026-12-29](2026-12-29.md) | Selezionata | breach | record | Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach |
+| [2026-12-29](2026-12-29.md) | Selezionata | malware | record | Wyoming latest state to declare state of emergency after series of cyber intrusions |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | bleeping_gnews | Wyoming declares state of emergency after flood of cyberattacks |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | fulldisclosure | WinBtrfs - Stack-Based Buffer Overflow in mkbtrfs.exe |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thn | What Happens When Security Teams Give AI a Goal Instead of a Task |
@@ -512,6 +513,7 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | thn | QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thecyberexpress | Poland’s Second-Largest City Goes Offline After Cyberattack on City Hall |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | cybersecurity360 | Phishing SPID, la falsa riattivazione punta al conto corrente |
+| [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | bleeping_gnews | PaperCut patches seven flaws exploited in zero-day attacks |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | thn | PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | securityweek_gnews | PaperCut Rolls Out Patches for Exploited Zero-Days |
 | [2026-12-29](2026-12-29.md) | Selezionata | altro | darkreading | Panic, Prepare & Nothing Happens: The Paradox of Crisis Prevention |
