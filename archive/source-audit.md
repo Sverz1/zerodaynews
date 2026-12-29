@@ -1,23 +1,23 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-29T08:58:16Z
+Generated: 2026-12-29T09:04:00Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 235 | 233 | 2 | 0 | 1 | 2 | 32.4 | 12 |
-| BleepingComputer (bleeping_gnews) | aggregator | discovery | 188 | 171 | 17 | 0 | 0 | 0 | 28.1 | 31 |
+| BleepingComputer (bleeping_gnews) | aggregator | discovery | 188 | 171 | 17 | 0 | 0 | 0 | 28.1 | 32 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 152 | 143 | 9 | 0 | 0 | 0 | 28.0 | 19 |
 | The Hacker News (thn) | specialist_press | supplemental | 115 | 114 | 1 | 1 | 9 | 16 | 41.6 | 24 |
-| oss-sec (osssec) | community | supplemental | 114 | 111 | 3 | 0 | 0 | 4 | 44.4 | 4 |
+| oss-sec (osssec) | community | supplemental | 114 | 111 | 3 | 0 | 0 | 4 | 44.3 | 4 |
 | CISA KEV (kev) | authority | core | 84 | 84 | 0 | 0 | 12 | 56 | 72.9 | 9 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 70 | 66 | 4 | 0 | 1 | 1 | 31.3 | 4 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 65 | 57 | 8 | 0 | 2 | 2 | 28.1 | 6 |
-| Security Affairs (securityaffairs) | independent_press | supplemental | 57 | 52 | 5 | 0 | 6 | 10 | 39.4 | 13 |
+| Security Affairs (securityaffairs) | independent_press | supplemental | 57 | 52 | 5 | 0 | 6 | 10 | 39.3 | 13 |
 | The Register (theregister) | independent_press | supplemental | 55 | 50 | 5 | 0 | 2 | 3 | 32.7 | 9 |
-| ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 53 | 48 | 5 | 0 | 0 | 1 | 28.1 | 6 |
+| ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 53 | 48 | 5 | 0 | 0 | 1 | 28.0 | 6 |
 | Wiz (wiz) | commercial_research | supplemental | 49 | 42 | 7 | 0 | 2 | 5 | 31.7 | 4 |
 | Hacker News (hackernews) | aggregator | discovery | 75 | 41 | 34 | 0 | 0 | 0 | 14.6 | 5 |
-| Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 41 | 36 | 5 | 0 | 0 | 0 | 28.2 | 2 |
+| Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 42 | 37 | 5 | 0 | 0 | 0 | 28.4 | 2 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 35 | 35 | 0 | 0 | 0 | 0 | 28.9 | 2 |
 | The Record (record) | independent_press | supplemental | 33 | 33 | 0 | 0 | 0 | 1 | 33.3 | 7 |
 | CISA (cisa) | authority | core | 31 | 31 | 0 | 1 | 6 | 9 | 65.0 | 5 |
@@ -31,7 +31,7 @@ Generated: 2026-12-29T08:58:16Z
 | Unit 42 (unit42) | commercial_research | supplemental | 20 | 19 | 1 | 0 | 1 | 2 | 35.1 | 3 |
 | Check Point Research (checkpoint) | commercial_research | supplemental | 18 | 18 | 0 | 0 | 1 | 2 | 33.1 | 1 |
 | Rapid7 (rapid7) | commercial_research | supplemental | 21 | 18 | 3 | 0 | 4 | 7 | 46.3 | 2 |
-| BleepingComputer Mobile (bleeping_mobile) | specialist_press | supplemental | 17 | 16 | 1 | 0 | 0 | 0 | 30.6 | 11 |
+| BleepingComputer Mobile (bleeping_mobile) | specialist_press | supplemental | 18 | 17 | 1 | 0 | 0 | 0 | 31.3 | 12 |
 | Microsoft Security (microsoft_security) | official_vendor | core | 17 | 16 | 1 | 0 | 1 | 2 | 36.8 | 1 |
 | Snyk (snyk) | commercial_research | supplemental | 21 | 16 | 5 | 0 | 0 | 1 | 25.2 | 1 |
 | Cisco Talos (talos) | commercial_research | supplemental | 15 | 15 | 0 | 0 | 1 | 2 | 36.5 | 0 |

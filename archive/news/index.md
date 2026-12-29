@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-29T08:50:58.016307Z
-- Notizie: 2007 · selezionate: 1861 · scartate: 146
+- Snapshot: 2026-12-29T09:01:23.731341Z
+- Notizie: 2009 · selezionate: 1863 · scartate: 146
 - Notizie con PoC: 156 · link PoC archiviati: 5030
 - PoC locali: 1348
 
 ## Giorni
 
-- [2026-12-29](2026-12-29.md) — 25 notizie
+- [2026-12-29](2026-12-29.md) — 27 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
@@ -70,14 +70,14 @@
 - **ai** — 478 notizie
 - **altro** — 81 notizie
 - **analisi** — 2 notizie
-- **breach** — 386 notizie
+- **breach** — 387 notizie
 - **cloud** — 208 notizie
 - **crypto** — 124 notizie
-- **difesa** — 360 notizie
-- **identita** — 153 notizie
+- **difesa** — 361 notizie
+- **identita** — 154 notizie
 - **malware** — 674 notizie
 - **mobile** — 91 notizie
-- **network** — 202 notizie
+- **network** — 203 notizie
 - **ot** — 48 notizie
 - **policy** — 154 notizie
 - **redteam** — 629 notizie
@@ -85,14 +85,14 @@
 - **supply** — 55 notizie
 - **threatintel** — 6 notizie
 - **vulnerabilita** — 867 notizie
-- **webapp** — 301 notizie
+- **webapp** — 302 notizie
 
 ## Fonti
 
 - **agendadigitale** — 25 notizie
 - **amnesty** — 3 notizie
 - **bleeping_gnews** — 188 notizie
-- **bleeping_mobile** — 17 notizie
+- **bleeping_mobile** — 18 notizie
 - **certagid** — 14 notizie
 - **checkpoint** — 18 notizie
 - **cisa** — 31 notizie
@@ -101,7 +101,7 @@
 - **cloudflareblog** — 15 notizie
 - **crowdstrike** — 12 notizie
 - **cyberscoop** — 23 notizie
-- **cybersecurity360** — 41 notizie
+- **cybersecurity360** — 42 notizie
 - **darkreading** — 70 notizie
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 35 notizie
@@ -489,6 +489,8 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | mobile | securityaffairs | Hackers Breached Samsung Through a Vendor, South Korean Lawmaker Says |
 | [2026-12-29](2026-12-29.md) | Selezionata | mobile | thn | Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens |
 | [2026-12-29](2026-12-29.md) | Selezionata | altro | hackernews | Every "rogue AI" incident was prompted to go rogue |
+| [2026-12-29](2026-12-29.md) | Selezionata | difesa | cybersecurity360 | DPIA, LIA e FRIA: quando servono, in quale ordine e come coordinarle |
+| [2026-12-29](2026-12-29.md) | Selezionata | breach | bleeping_mobile | Citrix discloses breach, urges customers to rotate credentials |
 | [2026-12-29](2026-12-29.md) | Selezionata | breach | bleeping_gnews | Citrix discloses breach, urges customers to rotate credentials |
 | [2026-12-29](2026-12-29.md) | Selezionata | breach | thn | Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thecyberexpress | Christmas Eve Cyberattack Takes University of Arizona Offline, Delays Winter Classes |
@@ -655,8 +657,8 @@
 | [2026-12-26](2026-12-26.md) | Selezionata | vulnerabilita | osssec | Email-MIME-ContentType versions before 1.029 for Perl (2 CVEs) |
 | [2026-12-26](2026-12-26.md) | Selezionata | vulnerabilita | osssec | Email-MIME versions before 1.955 for Perl (11 CVEs) |
 | [2026-12-26](2026-12-26.md) | Scartata | altro | hackernews | Dolphin Progress Release 2612 |
-| [2026-12-26](2026-12-26.md) | Selezionata | vulnerabilita | bleeping_mobile | Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals |
 | [2026-12-26](2026-12-26.md) | Selezionata | vulnerabilita | bleeping_gnews | Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals |
+| [2026-12-26](2026-12-26.md) | Selezionata | vulnerabilita | bleeping_mobile | Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals |
 | [2026-12-26](2026-12-26.md) | Selezionata | breach | osssec | CVE-2026-160301: Catalyst::Plugin::CSRFToken versions from 1.001 before 1.100 for Perl expose a stable CSRF token to a BREACH compression oracle |
 | [2026-12-26](2026-12-26.md) | Selezionata | malware | securityaffairs | CVE-2026-159651: Google Uncovers Hidden Root Backdoor in Linux Anacron |
 | [2026-12-26](2026-12-26.md) | Selezionata | vulnerabilita | osssec | CVE-2026-147699: Apache MINA SSHD: Improper client-side authentication |
