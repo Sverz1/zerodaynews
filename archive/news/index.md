@@ -1,8 +1,8 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-28T23:50:56.304452Z
-- Notizie: 1983 · selezionate: 1837 · scartate: 146
-- Notizie con PoC: 156 · link PoC archiviati: 5090
+- Snapshot: 2026-12-29T00:01:29.712456Z
+- Notizie: 1981 · selezionate: 1835 · scartate: 146
+- Notizie con PoC: 155 · link PoC archiviati: 4997
 - PoC locali: 1342
 
 ## Giorni
@@ -63,7 +63,6 @@
 - [2026-10-28](2026-10-28.md) — 11 notizie
 - [2026-10-27](2026-10-27.md) — 15 notizie
 - [2026-10-26](2026-10-26.md) — 11 notizie
-- [2026-10-25](2026-10-25.md) — 2 notizie
 
 ## Categorie
 
@@ -71,20 +70,20 @@
 - **altro** — 77 notizie
 - **analisi** — 2 notizie
 - **breach** — 376 notizie
-- **cloud** — 205 notizie
+- **cloud** — 204 notizie
 - **crypto** — 122 notizie
 - **difesa** — 355 notizie
 - **identita** — 149 notizie
-- **malware** — 663 notizie
+- **malware** — 662 notizie
 - **mobile** — 87 notizie
 - **network** — 196 notizie
 - **ot** — 46 notizie
 - **policy** — 154 notizie
-- **redteam** — 622 notizie
+- **redteam** — 620 notizie
 - **ricerca** — 252 notizie
 - **supply** — 54 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 858 notizie
+- **vulnerabilita** — 857 notizie
 - **webapp** — 294 notizie
 
 ## Fonti
@@ -147,7 +146,7 @@
 - **watchtowr** — 1 notizie
 - **welivesecurity** — 52 notizie
 - **wired** — 30 notizie
-- **wiz** — 51 notizie
+- **wiz** — 49 notizie
 
 ## CVE
 
@@ -199,7 +198,7 @@
 - **CVE-2026-111182** — 1 notizie
 - **CVE-2026-111186** — 1 notizie
 - **CVE-2026-111189** — 1 notizie
-- **CVE-2026-111497** — 4 notizie
+- **CVE-2026-111497** — 3 notizie
 - **CVE-2026-111560** — 1 notizie
 - **CVE-2026-111799** — 1 notizie
 - **CVE-2026-113805** — 1 notizie
@@ -2445,5 +2444,3 @@
 | [2026-10-26](2026-10-26.md) | Selezionata | difesa | cisanews | CISA Unveils New Strategy to Strengthen National Cyber Defense and Critical Infrastructure Security |
 | [2026-10-26](2026-10-26.md) | Selezionata | difesa | infosecuritymag | CISA 2030 Sets Out ‘Aggressive, Anticipatory’ Cyber Defense Strategy for Critical Infrastructure |
 | [2026-10-26](2026-10-26.md) | Selezionata | vulnerabilita | infosecuritymag | Blue Initiative Offers Maritime Sector Dedicated Vulnerability Database |
-| [2026-10-25](2026-10-25.md) | Selezionata | cloud | wiz | Gheist: Attempted Scaled Abuse of Stolen GitHub Tokens Stumbles |
-| [2026-10-25](2026-10-25.md) | Selezionata | vulnerabilita | wiz | Broccoli2shell: Everything You Need To Know About The Critical Brotli Decoder Vulnerability |

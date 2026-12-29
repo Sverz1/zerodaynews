@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T23:54:02Z",
+  "generatedAt": "2026-12-29T00:05:23Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 27.6,
@@ -306,7 +306,7 @@
       "weight": 68
     },
     "fulldisclosure": {
-      "avg_score": 29.2,
+      "avg_score": 29.1,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -1180,22 +1180,22 @@
       "weight": 82
     },
     "wiz": {
-      "avg_score": 32.6,
+      "avg_score": 31.7,
       "breaking": 0,
       "commercial_interest": true,
-      "cve_items": 6,
+      "cve_items": 5,
       "discarded": 7,
       "hot": 2,
-      "items": 51,
-      "kept": 44,
-      "kept_ratio": 0.863,
+      "items": 49,
+      "kept": 42,
+      "kept_ratio": 0.857,
       "kind": "commercial_research",
       "name": "Wiz",
-      "poc_items": 6,
+      "poc_items": 5,
       "primary_stories": 0,
       "role": "research",
       "status": "supplemental",
-      "stories": 5,
+      "stories": 4,
       "weight": 72
     }
   },
