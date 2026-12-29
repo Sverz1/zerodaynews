@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-29T20:50:55.268708Z
-- Notizie: 2075 · selezionate: 1923 · scartate: 152
-- Notizie con PoC: 161 · link PoC archiviati: 5086
-- PoC locali: 1357
+- Snapshot: 2026-12-29T21:01:36.997927Z
+- Notizie: 2081 · selezionate: 1929 · scartate: 152
+- Notizie con PoC: 162 · link PoC archiviati: 5087
+- PoC locali: 1358
 
 ## Giorni
 
-- [2026-12-29](2026-12-29.md) — 94 notizie
+- [2026-12-29](2026-12-29.md) — 100 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
@@ -71,20 +71,20 @@
 - **altro** — 83 notizie
 - **analisi** — 2 notizie
 - **breach** — 397 notizie
-- **cloud** — 218 notizie
+- **cloud** — 219 notizie
 - **crypto** — 126 notizie
 - **difesa** — 377 notizie
 - **identita** — 158 notizie
 - **malware** — 692 notizie
-- **mobile** — 96 notizie
+- **mobile** — 97 notizie
 - **network** — 216 notizie
 - **ot** — 49 notizie
 - **policy** — 157 notizie
-- **redteam** — 653 notizie
-- **ricerca** — 255 notizie
+- **redteam** — 659 notizie
+- **ricerca** — 257 notizie
 - **supply** — 56 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 898 notizie
+- **vulnerabilita** — 903 notizie
 - **webapp** — 307 notizie
 
 ## Fonti
@@ -104,7 +104,7 @@
 - **cybersecurity360** — 49 notizie
 - **darkreading** — 73 notizie
 - **exploitdb** — 1 notizie
-- **fulldisclosure** — 35 notizie
+- **fulldisclosure** — 41 notizie
 - **githubsecurity** — 5 notizie
 - **hackernews** — 78 notizie
 - **hackread** — 36 notizie
@@ -265,6 +265,7 @@
 - **CVE-2026-129497** — 1 notizie
 - **CVE-2026-129498** — 1 notizie
 - **CVE-2026-130487** — 1 notizie
+- **CVE-2026-131060** — 1 notizie
 - **CVE-2026-131524** — 6 notizie
 - **CVE-2026-131525** — 2 notizie
 - **CVE-2026-131526** — 2 notizie
@@ -487,16 +488,19 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thn | mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server |
 | [2026-12-29](2026-12-29.md) | Selezionata | breach | record | Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | bleeping_gnews | Wyoming declares state of emergency after flood of cyberattacks |
+| [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | fulldisclosure | WinBtrfs - Stack-Based Buffer Overflow in mkbtrfs.exe |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thn | What Happens When Security Teams Give AI a Goal Instead of a Task |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | securityaffairs | Vim Flaw Allows Command Execution When Opening Text Files |
 | [2026-12-29](2026-12-29.md) | Scartata | difesa | cybersecurity360 | VPN per navigare in sicurezza: Proton VPN protegge fino a 10 dispositivi e offre oltre 20.000 server in 140 Paesi |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | hackernews | Unauthorized exfiltration from a testing environment |
+| [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | fulldisclosure | Unauthenticated launch chains in diagnostic imaging media handed to patients: four packaging kits (GCVE-128-2026-0002, -0003, -0004) |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | securityaffairs | U.S. CISA adds SonicWall SMA1000, Six Apart Movable Type, and Rocket flaws to its Known Exploited Vulnerabilities catalog |
 | [2026-12-29](2026-12-29.md) | Selezionata | breach | record | Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty |
 | [2026-12-29](2026-12-29.md) | Scartata | malware | wired | The Worst Hacks of 2026 |
 | [2026-12-29](2026-12-29.md) | Scartata | cloud | hackread | The Best Cloud Container Runtime Protection Tools (and How Each Responds to Threats) |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | record | Testing environment for two AI models penetrated by attacker, Google says |
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | osssec | Template-Toolkit versions before 3.107 for Perl (43 CVEs) |
+| [2026-12-29](2026-12-29.md) | Selezionata | mobile | fulldisclosure | Telegram for iOS 13.5/13.5.1: MP4 reachability and stock-client impact of FFmpeg CVE-2026-131060 |
 | [2026-12-29](2026-12-29.md) | Scartata | policy | hackernews | Sony updates PlayStation privacy policy with AI rules users can't opt out of |
 | [2026-12-29](2026-12-29.md) | Scartata | policy | record | Sony notifies players their data may be used for AI training, months after changing privacy policy |
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | sansisc | Scan or Attack? 51 ToolShell Requests Hit My Honeypot [Guest Diary], (Tue, Dec 29th) |
@@ -521,6 +525,7 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | breach | helpnet | Most public safety workers worry about colleagues snooping in sensitive records |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | osssec | Mojolicious for Perl (12 CVEs) |
 | [2026-12-29](2026-12-29.md) | Selezionata | mobile | bleeping_gnews | Microsoft Defender fails to block malicious sites on iPhones |
+| [2026-12-29](2026-12-29.md) | Selezionata | cloud | fulldisclosure | Linux Kernel All Supported Versions -- Device Core `waiting_for_supplier`/`state_synced`/`coredump` Sysfs Removal Self-Deadlocks Against Each Attribute's Own `device_lock()`-Taking Callback |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | thn | Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code |
 | [2026-12-29](2026-12-29.md) | Selezionata | mobile | thn | Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One |
 | [2026-12-29](2026-12-29.md) | Selezionata | ot | securityweek_gnews | Industrial Automation Giant Phoenix Contact Hit by Cyberattack |
@@ -570,6 +575,7 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | helpnet | Automation overtakes humans in responding to high-impact security incidents |
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | cybersecurity360 | Attacco a CSE, che cosa si sa del blocco su milioni di conti correnti |
 | [2026-12-29](2026-12-29.md) | Selezionata | mobile | thecyberexpress | Apple TLS Flaw Exposes iPhone and Mac Traffic to Interception |
+| [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | fulldisclosure | Apple Inc -Stack-Based Out-of-Bounds Read in Mach-O Export Trie Parsing |
 | [2026-12-29](2026-12-29.md) | Selezionata | mobile | thn | Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | helpnet | AI is changing cybersecurity from the codebase to the factory floor |
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | cybersecurity360 | AI in azienda: il rischio cambia anche quando la licenza resta la stessa |
@@ -577,6 +583,7 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thn | A Defensive Framework to Mitigate Agentic Attacks |
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | darkreading | 3 AI Adoption Risks That Can Be Corrected - If You Act Now |
 | [2026-12-29](2026-12-29.md) | Scartata | difesa | darkreading | 3 AI Adoption Risks That Can Be Corrected - If You Act Now |
+| [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | fulldisclosure | 0day Rubbish batch 22 - 6 advisories (2 unauthenticated) in closed-source products |
 | [2026-12-28](2026-12-28.md) | Scartata | vulnerabilita | osssec | librelp: librelp: a TLS certificate for another name can pass as a permitted peer in name authentication mode (GHSA-8g48-c54p-7hm7) |
 | [2026-12-28](2026-12-28.md) | Scartata | difesa | hackread | eCurrency (ECR) Wallets: How to Verify Official Apps and Protect Your Keys |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | osssec | [vim-security] security advisories for Vim |

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T20:53:49Z",
+  "generatedAt": "2026-12-29T21:04:17Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.5,
@@ -306,18 +306,18 @@
       "weight": 68
     },
     "fulldisclosure": {
-      "avg_score": 28.6,
+      "avg_score": 30.4,
       "breaking": 0,
       "commercial_interest": false,
-      "cve_items": 0,
+      "cve_items": 1,
       "discarded": 0,
       "hot": 0,
-      "items": 35,
-      "kept": 35,
+      "items": 41,
+      "kept": 41,
       "kept_ratio": 1.0,
       "kind": "community",
       "name": "Full Disclosure",
-      "poc_items": 0,
+      "poc_items": 1,
       "primary_stories": 2,
       "role": "community",
       "status": "supplemental",

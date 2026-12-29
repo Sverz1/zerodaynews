@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-29T20:53:49Z
+Generated: 2026-12-29T21:04:17Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -18,8 +18,8 @@ Generated: 2026-12-29T20:53:49Z
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 49 | 43 | 6 | 0 | 0 | 0 | 28.8 | 3 |
 | Hacker News (hackernews) | aggregator | discovery | 78 | 43 | 35 | 0 | 0 | 0 | 14.9 | 6 |
 | Wiz (wiz) | commercial_research | supplemental | 49 | 42 | 7 | 0 | 2 | 5 | 31.7 | 4 |
+| Full Disclosure (fulldisclosure) | community | supplemental | 41 | 41 | 0 | 0 | 0 | 1 | 30.4 | 2 |
 | The Record (record) | independent_press | supplemental | 39 | 38 | 1 | 0 | 0 | 1 | 34.0 | 8 |
-| Full Disclosure (fulldisclosure) | community | supplemental | 35 | 35 | 0 | 0 | 0 | 0 | 28.6 | 2 |
 | CISA (cisa) | authority | core | 31 | 31 | 0 | 2 | 6 | 9 | 65.3 | 5 |
 | Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 28 | 28 | 0 | 0 | 0 | 0 | 28.5 | 2 |
 | Hackread (hackread) | independent_press | supplemental | 36 | 28 | 8 | 0 | 0 | 1 | 26.7 | 3 |
