@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-29T01:51:11.947113Z
-- Notizie: 1983 · selezionate: 1837 · scartate: 146
+- Snapshot: 2026-12-29T02:01:33.970715Z
+- Notizie: 1984 · selezionate: 1838 · scartate: 146
 - Notizie con PoC: 155 · link PoC archiviati: 5003
 - PoC locali: 1344
 
 ## Giorni
 
-- [2026-12-29](2026-12-29.md) — 2 notizie
+- [2026-12-29](2026-12-29.md) — 3 notizie
 - [2026-12-28](2026-12-28.md) — 116 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
@@ -73,18 +73,18 @@
 - **breach** — 376 notizie
 - **cloud** — 205 notizie
 - **crypto** — 122 notizie
-- **difesa** — 355 notizie
+- **difesa** — 356 notizie
 - **identita** — 150 notizie
 - **malware** — 662 notizie
 - **mobile** — 87 notizie
 - **network** — 196 notizie
 - **ot** — 46 notizie
 - **policy** — 154 notizie
-- **redteam** — 622 notizie
+- **redteam** — 623 notizie
 - **ricerca** — 252 notizie
 - **supply** — 54 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 859 notizie
+- **vulnerabilita** — 860 notizie
 - **webapp** — 296 notizie
 
 ## Fonti
@@ -121,7 +121,7 @@
 - **metasploit_blog** — 4 notizie
 - **microsoft_security** — 17 notizie
 - **offsec** — 16 notizie
-- **osssec** — 113 notizie
+- **osssec** — 114 notizie
 - **portswiggerresearch** — 11 notizie
 - **projectdiscovery** — 1 notizie
 - **projectzero** — 5 notizie
@@ -390,6 +390,9 @@
 - **CVE-2026-155261** — 2 notizie
 - **CVE-2026-155310** — 1 notizie
 - **CVE-2026-155311** — 1 notizie
+- **CVE-2026-155543** — 1 notizie
+- **CVE-2026-155544** — 1 notizie
+- **CVE-2026-155545** — 1 notizie
 - **CVE-2026-155801** — 1 notizie
 - **CVE-2026-155802** — 1 notizie
 - **CVE-2026-156441** — 3 notizie
@@ -468,6 +471,7 @@
 
 | Data | Stato | Categoria | Fonte | Titolo |
 | --- | --- | --- | --- | --- |
+| [2026-12-29](2026-12-29.md) | Selezionata | difesa | osssec | Template-Toolkit versions before 3.107 for Perl (43 CVEs) |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | osssec | Mojolicious for Perl (12 CVEs) |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | osssec | CVE-2026-160917: Net::SAML2 versions from 0.86 before 0.91 for Perl allow SAML authentication bypass via an IdP-signed element nested in a forged Assertion when part of the Response is encrypted |
 | [2026-12-28](2026-12-28.md) | Scartata | vulnerabilita | osssec | librelp: librelp: a TLS certificate for another name can pass as a permitted peer in name authentication mode (GHSA-8g48-c54p-7hm7) |
