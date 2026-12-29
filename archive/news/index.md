@@ -1,6 +1,6 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-29T14:01:25.705795Z
+- Snapshot: 2026-12-29T14:10:53.000019Z
 - Notizie: 2038 · selezionate: 1889 · scartate: 149
 - Notizie con PoC: 158 · link PoC archiviati: 5039
 - PoC locali: 1349
@@ -514,8 +514,8 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | cybersecurity360 | Effetto spettatore nei SOC: quando la responsabilità condivisa diventa una vulnerabilità |
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | cybersecurity360 | DPIA, LIA e FRIA: quando servono, in quale ordine e come coordinarle |
 | [2026-12-29](2026-12-29.md) | Selezionata | breach | record | Citrix says breach exposed customers’ device management credentials |
-| [2026-12-29](2026-12-29.md) | Selezionata | breach | bleeping_gnews | Citrix discloses breach, urges customers to rotate credentials |
 | [2026-12-29](2026-12-29.md) | Selezionata | breach | bleeping_mobile | Citrix discloses breach, urges customers to rotate credentials |
+| [2026-12-29](2026-12-29.md) | Selezionata | breach | bleeping_gnews | Citrix discloses breach, urges customers to rotate credentials |
 | [2026-12-29](2026-12-29.md) | Selezionata | breach | thn | Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | securityweek_gnews | Citrix Cloud Service Hacked via Known Apache Vulnerability |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thecyberexpress | Christmas Eve Cyberattack Takes University of Arizona Offline, Delays Winter Classes |
@@ -648,8 +648,8 @@
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | malwarebytes | 2026: The year cybercriminals hired an AI workforce |
 | [2026-12-27](2026-12-27.md) | Selezionata | vulnerabilita | sansisc | Wireshark 5.0.1 Released, (Sun, Dec 27th) |
 | [2026-12-27](2026-12-27.md) | Selezionata | breach | hackernews | Windows 3.1 source code leaked |
-| [2026-12-27](2026-12-27.md) | Selezionata | breach | bleeping_gnews | Vodafone data breach exposes banking details of some UK customers |
 | [2026-12-27](2026-12-27.md) | Selezionata | breach | bleeping_mobile | Vodafone data breach exposes banking details of some UK customers |
+| [2026-12-27](2026-12-27.md) | Selezionata | breach | bleeping_gnews | Vodafone data breach exposes banking details of some UK customers |
 | [2026-12-27](2026-12-27.md) | Selezionata | malware | securityaffairs | Vodafone UK Contacts 25,000 Customers After Cyberattack |
 | [2026-12-27](2026-12-27.md) | Selezionata | policy | wired | Trump’s Feds Have Been Overusing Specialized Subpoenas. Now Congress Gets Its Turn |
 | [2026-12-27](2026-12-27.md) | Scartata | vulnerabilita | securityaffairs | Security Affairs newsletter Round 610 by Pierluigi Paganini - INTERNATIONAL EDITION |
