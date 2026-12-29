@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-29T15:48:40Z
+Generated: 2026-12-29T15:58:33Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -8,7 +8,7 @@ Generated: 2026-12-29T15:48:40Z
 | BleepingComputer (bleeping_gnews) | aggregator | discovery | 193 | 176 | 17 | 0 | 0 | 0 | 28.3 | 32 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 155 | 146 | 9 | 0 | 0 | 0 | 28.1 | 20 |
 | The Hacker News (thn) | specialist_press | supplemental | 120 | 119 | 1 | 1 | 9 | 16 | 41.7 | 26 |
-| oss-sec (osssec) | community | supplemental | 114 | 111 | 3 | 0 | 0 | 4 | 44.6 | 4 |
+| oss-sec (osssec) | community | supplemental | 114 | 111 | 3 | 0 | 0 | 4 | 44.7 | 4 |
 | CISA KEV (kev) | authority | core | 84 | 84 | 0 | 0 | 10 | 56 | 72.9 | 9 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 73 | 68 | 5 | 0 | 1 | 1 | 31.0 | 4 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 65 | 57 | 8 | 0 | 2 | 2 | 28.0 | 6 |
@@ -19,7 +19,7 @@ Generated: 2026-12-29T15:48:40Z
 | Hacker News (hackernews) | aggregator | discovery | 77 | 42 | 35 | 0 | 0 | 0 | 14.8 | 5 |
 | Wiz (wiz) | commercial_research | supplemental | 49 | 42 | 7 | 0 | 2 | 5 | 31.7 | 4 |
 | The Record (record) | independent_press | supplemental | 36 | 36 | 0 | 0 | 0 | 1 | 33.7 | 8 |
-| Full Disclosure (fulldisclosure) | community | supplemental | 35 | 35 | 0 | 0 | 0 | 0 | 28.8 | 2 |
+| Full Disclosure (fulldisclosure) | community | supplemental | 35 | 35 | 0 | 0 | 0 | 0 | 28.7 | 2 |
 | CISA (cisa) | authority | core | 31 | 31 | 0 | 1 | 6 | 9 | 65.0 | 5 |
 | Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 28 | 28 | 0 | 0 | 0 | 0 | 28.6 | 2 |
 | Hackread (hackread) | independent_press | supplemental | 35 | 28 | 7 | 0 | 0 | 1 | 27.4 | 3 |
@@ -40,7 +40,7 @@ Generated: 2026-12-29T15:48:40Z
 | Securelist (securelist) | commercial_research | supplemental | 14 | 14 | 0 | 0 | 1 | 1 | 34.5 | 0 |
 | Citizen Lab (citizenlab) | research | supplemental | 12 | 12 | 0 | 0 | 0 | 0 | 29.1 | 0 |
 | Cloudflare Blog (cloudflareblog) | official_vendor | core | 15 | 12 | 3 | 0 | 0 | 0 | 27.7 | 1 |
-| SANS ISC (sansisc) | research | supplemental | 12 | 12 | 0 | 0 | 0 | 0 | 25.9 | 0 |
+| SANS ISC (sansisc) | research | supplemental | 12 | 12 | 0 | 0 | 0 | 0 | 25.8 | 0 |
 | Sonatype (sonatype) | commercial_research | supplemental | 12 | 12 | 0 | 0 | 1 | 2 | 38.0 | 1 |
 | Tenable (tenable) | commercial_research | supplemental | 14 | 12 | 2 | 0 | 3 | 5 | 43.8 | 4 |
 | CrowdStrike (crowdstrike) | commercial_research | supplemental | 12 | 11 | 1 | 0 | 2 | 2 | 35.5 | 0 |
