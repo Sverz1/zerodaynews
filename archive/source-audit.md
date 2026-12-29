@@ -1,11 +1,11 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-29T15:27:12Z
+Generated: 2026-12-29T15:37:58Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 235 | 233 | 2 | 0 | 1 | 2 | 32.4 | 12 |
-| BleepingComputer (bleeping_gnews) | aggregator | discovery | 192 | 175 | 17 | 0 | 0 | 0 | 28.3 | 32 |
+| BleepingComputer (bleeping_gnews) | aggregator | discovery | 193 | 176 | 17 | 0 | 0 | 0 | 28.3 | 32 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 155 | 146 | 9 | 0 | 0 | 0 | 28.1 | 20 |
 | The Hacker News (thn) | specialist_press | supplemental | 119 | 118 | 1 | 1 | 9 | 16 | 41.6 | 25 |
 | oss-sec (osssec) | community | supplemental | 114 | 111 | 3 | 0 | 0 | 4 | 44.6 | 4 |
@@ -15,9 +15,9 @@ Generated: 2026-12-29T15:27:12Z
 | Security Affairs (securityaffairs) | independent_press | supplemental | 59 | 54 | 5 | 1 | 8 | 12 | 40.8 | 15 |
 | The Register (theregister) | independent_press | supplemental | 55 | 50 | 5 | 0 | 2 | 3 | 32.7 | 9 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 53 | 48 | 5 | 0 | 0 | 1 | 28.0 | 6 |
-| Hacker News (hackernews) | aggregator | discovery | 77 | 42 | 35 | 0 | 0 | 0 | 14.9 | 5 |
+| Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 48 | 42 | 6 | 0 | 0 | 0 | 28.7 | 2 |
+| Hacker News (hackernews) | aggregator | discovery | 77 | 42 | 35 | 0 | 0 | 0 | 14.8 | 5 |
 | Wiz (wiz) | commercial_research | supplemental | 49 | 42 | 7 | 0 | 2 | 5 | 31.7 | 4 |
-| Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 47 | 41 | 6 | 0 | 0 | 0 | 28.4 | 2 |
 | The Record (record) | independent_press | supplemental | 36 | 36 | 0 | 0 | 0 | 1 | 33.7 | 7 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 35 | 35 | 0 | 0 | 0 | 0 | 28.8 | 2 |
 | CISA (cisa) | authority | core | 31 | 31 | 0 | 1 | 6 | 9 | 65.0 | 5 |

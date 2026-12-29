@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-29T15:21:24.964330Z
-- Notizie: 2043 · selezionate: 1893 · scartate: 150
+- Snapshot: 2026-12-29T15:31:12.404068Z
+- Notizie: 2045 · selezionate: 1895 · scartate: 150
 - Notizie con PoC: 158 · link PoC archiviati: 5039
 - PoC locali: 1349
 
 ## Giorni
 
-- [2026-12-29](2026-12-29.md) — 61 notizie
+- [2026-12-29](2026-12-29.md) — 63 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
@@ -67,7 +67,7 @@
 
 ## Categorie
 
-- **ai** — 488 notizie
+- **ai** — 489 notizie
 - **altro** — 83 notizie
 - **analisi** — 2 notizie
 - **breach** — 392 notizie
@@ -75,7 +75,7 @@
 - **crypto** — 125 notizie
 - **difesa** — 374 notizie
 - **identita** — 156 notizie
-- **malware** — 683 notizie
+- **malware** — 684 notizie
 - **mobile** — 94 notizie
 - **network** — 212 notizie
 - **ot** — 49 notizie
@@ -84,14 +84,14 @@
 - **ricerca** — 255 notizie
 - **supply** — 56 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 878 notizie
+- **vulnerabilita** — 879 notizie
 - **webapp** — 305 notizie
 
 ## Fonti
 
 - **agendadigitale** — 28 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 192 notizie
+- **bleeping_gnews** — 193 notizie
 - **bleeping_mobile** — 18 notizie
 - **certagid** — 15 notizie
 - **checkpoint** — 18 notizie
@@ -101,7 +101,7 @@
 - **cloudflareblog** — 15 notizie
 - **crowdstrike** — 12 notizie
 - **cyberscoop** — 24 notizie
-- **cybersecurity360** — 47 notizie
+- **cybersecurity360** — 48 notizie
 - **darkreading** — 73 notizie
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 35 notizie
@@ -488,6 +488,7 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | mobile | bleeping_gnews | Red Hat takes Ansible Galaxy offline following security breach |
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | cybersecurity360 | Quali competenze servono oggi al CISO: tecnica o strategia di business? |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thecyberexpress | Poland’s Second-Largest City Goes Offline After Cyberattack on City Hall |
+| [2026-12-29](2026-12-29.md) | Selezionata | malware | cybersecurity360 | Phishing SPID, la falsa riattivazione punta al conto corrente |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | thn | PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | securityweek_gnews | PaperCut Rolls Out Patches for Exploited Zero-Days |
 | [2026-12-29](2026-12-29.md) | Selezionata | altro | darkreading | Panic, Prepare & Nothing Happens: The Paradox of Crisis Prevention |
@@ -503,6 +504,7 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | ot | securityweek_gnews | Industrial Automation Giant Phoenix Contact Hit by Cyberattack |
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | cyberscoop | In 2027, the hardest part of remediation will be the fix itself |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | malwarebytes | If your phone is lost or stolen, do these 5 things first |
+| [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | bleeping_gnews | Hidden Claude Code data collector used on less than 10% of users |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | securityweek_gnews | HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | thn | Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thn | Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages |
