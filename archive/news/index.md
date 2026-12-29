@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-29T18:10:54.636960Z
-- Notizie: 2057 · selezionate: 1906 · scartate: 151
-- Notizie con PoC: 159 · link PoC archiviati: 5086
-- PoC locali: 1355
+- Snapshot: 2026-12-29T18:21:20.289671Z
+- Notizie: 2063 · selezionate: 1912 · scartate: 151
+- Notizie con PoC: 161 · link PoC archiviati: 5088
+- PoC locali: 1357
 
 ## Giorni
 
-- [2026-12-29](2026-12-29.md) — 75 notizie
+- [2026-12-29](2026-12-29.md) — 81 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
@@ -72,19 +72,19 @@
 - **analisi** — 2 notizie
 - **breach** — 395 notizie
 - **cloud** — 216 notizie
-- **crypto** — 125 notizie
+- **crypto** — 126 notizie
 - **difesa** — 375 notizie
 - **identita** — 158 notizie
 - **malware** — 688 notizie
 - **mobile** — 96 notizie
-- **network** — 214 notizie
+- **network** — 215 notizie
 - **ot** — 49 notizie
 - **policy** — 156 notizie
-- **redteam** — 641 notizie
+- **redteam** — 645 notizie
 - **ricerca** — 255 notizie
 - **supply** — 56 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 884 notizie
+- **vulnerabilita** — 890 notizie
 - **webapp** — 306 notizie
 
 ## Fonti
@@ -114,14 +114,14 @@
 - **infosecuritymag** — 235 notizie
 - **intruder** — 5 notizie
 - **jfrog** — 10 notizie
-- **kev** — 84 notizie
+- **kev** — 88 notizie
 - **krebsonsecurity** — 11 notizie
 - **malwarebytes** — 33 notizie
 - **metasploit** — 7 notizie
 - **metasploit_blog** — 4 notizie
 - **microsoft_security** — 17 notizie
 - **offsec** — 16 notizie
-- **osssec** — 114 notizie
+- **osssec** — 116 notizie
 - **portswiggerresearch** — 11 notizie
 - **projectdiscovery** — 1 notizie
 - **projectzero** — 5 notizie
@@ -154,6 +154,7 @@
 - **CVE-2007-4559** — 1 notizie
 - **CVE-2017-10271** — 1 notizie
 - **CVE-2020-1472** — 1 notizie
+- **CVE-2020-15175** — 1 notizie
 - **CVE-2021-4483** — 1 notizie
 - **CVE-2022-0342** — 3 notizie
 - **CVE-2022-26771** — 3 notizie
@@ -320,6 +321,7 @@
 - **CVE-2026-144285** — 1 notizie
 - **CVE-2026-144435** — 1 notizie
 - **CVE-2026-144980** — 3 notizie
+- **CVE-2026-144985** — 1 notizie
 - **CVE-2026-145459** — 6 notizie
 - **CVE-2026-145693** — 2 notizie
 - **CVE-2026-145705** — 6 notizie
@@ -350,6 +352,7 @@
 - **CVE-2026-147700** — 1 notizie
 - **CVE-2026-147761** — 1 notizie
 - **CVE-2026-148715** — 1 notizie
+- **CVE-2026-149358** — 1 notizie
 - **CVE-2026-149376** — 1 notizie
 - **CVE-2026-149377** — 1 notizie
 - **CVE-2026-149378** — 1 notizie
@@ -423,6 +426,7 @@
 - **CVE-2026-160620** — 1 notizie
 - **CVE-2026-160621** — 1 notizie
 - **CVE-2026-160917** — 1 notizie
+- **CVE-2026-161211** — 1 notizie
 - **CVE-2026-161219** — 1 notizie
 - **CVE-2026-20961** — 1 notizie
 - **CVE-2026-23871** — 1 notizie
@@ -434,6 +438,7 @@
 - **CVE-2026-50054** — 1 notizie
 - **CVE-2026-50056** — 1 notizie
 - **CVE-2026-50057** — 1 notizie
+- **CVE-2026-52728** — 1 notizie
 - **CVE-2026-52910** — 1 notizie
 - **CVE-2026-58072** — 1 notizie
 - **CVE-2026-58073** — 1 notizie
@@ -502,6 +507,7 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | githubsecurity | Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | thn | New "BunkerBuster" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules |
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | agendadigitale | NIS2 nella PA, chi decide e chi risponde della sicurezza digitale |
+| [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | osssec | Multiple terminal emulators: Kitty Graphics protocol size/existence oracle |
 | [2026-12-29](2026-12-29.md) | Selezionata | breach | helpnet | Most public safety workers worry about colleagues snooping in sensitive records |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | osssec | Mojolicious for Perl (12 CVEs) |
 | [2026-12-29](2026-12-29.md) | Selezionata | mobile | bleeping_gnews | Microsoft Defender fails to block malicious sites on iPhones |
@@ -535,9 +541,14 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | securityweek_gnews | Citrix Cloud Service Hacked via Known Apache Vulnerability |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thecyberexpress | Christmas Eve Cyberattack Takes University of Arizona Offline, Delays Winter Classes |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | osssec | CVE-2026-160917: Net::SAML2 versions from 0.86 before 0.91 for Perl allow SAML authentication bypass via an IdP-signed element nested in a forged Assertion when part of the Response is encrypted |
+| [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | osssec | CVE-2026-144985: Tie::RangeHash versions through 1.05 for Perl return the value of an arbitrary range when a numeric range hash is given a NaN key |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | bleeping_gnews | CISA confirms SonicWall auth bypass now exploited in attacks |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | thn | CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | thn | CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws |
+| [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | kev | CISA KEV: pluginsGLPI GenericObject - CVE-2026-52728 |
+| [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | kev | CISA KEV: Validator Nu.Validator - CVE-2026-161211 |
+| [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | kev | CISA KEV: GLPI Project / Teclib GLPI - CVE-2020-15175 |
+| [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | kev | CISA KEV: CAREL boss Supervisors - CVE-2026-149358 |
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | helpnet | Automation overtakes humans in responding to high-impact security incidents |
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | cybersecurity360 | Attacco a CSE, che cosa si sa del blocco su milioni di conti correnti |
 | [2026-12-29](2026-12-29.md) | Selezionata | mobile | thecyberexpress | Apple TLS Flaw Exposes iPhone and Mac Traffic to Interception |
