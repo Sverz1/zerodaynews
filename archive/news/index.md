@@ -1,19 +1,19 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-29T19:11:13.811320Z
+- Snapshot: 2026-12-29T19:21:18.877756Z
 - Notizie: 2068 · selezionate: 1917 · scartate: 151
-- Notizie con PoC: 161 · link PoC archiviati: 5088
+- Notizie con PoC: 161 · link PoC archiviati: 5086
 - PoC locali: 1357
 
 ## Giorni
 
-- [2026-12-29](2026-12-29.md) — 86 notizie
+- [2026-12-29](2026-12-29.md) — 87 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
 - [2026-12-24](2026-12-24.md) — 76 notizie
-- [2026-12-23](2026-12-23.md) — 107 notizie
+- [2026-12-23](2026-12-23.md) — 106 notizie
 - [2026-12-22](2026-12-22.md) — 172 notizie
 - [2026-12-21](2026-12-21.md) — 125 notizie
 - [2026-12-20](2026-12-20.md) — 18 notizie
@@ -154,7 +154,7 @@
 - **CVE-2007-4559** — 1 notizie
 - **CVE-2017-10271** — 1 notizie
 - **CVE-2020-1472** — 1 notizie
-- **CVE-2020-15175** — 1 notizie
+- **CVE-2020-15175** — 2 notizie
 - **CVE-2021-4483** — 1 notizie
 - **CVE-2022-0342** — 3 notizie
 - **CVE-2022-26771** — 3 notizie
@@ -248,7 +248,7 @@
 - **CVE-2026-125426** — 1 notizie
 - **CVE-2026-125427** — 1 notizie
 - **CVE-2026-125428** — 1 notizie
-- **CVE-2026-125615** — 3 notizie
+- **CVE-2026-125615** — 2 notizie
 - **CVE-2026-125958** — 1 notizie
 - **CVE-2026-127148** — 1 notizie
 - **CVE-2026-127506** — 2 notizie
@@ -320,7 +320,7 @@
 - **CVE-2026-143945** — 2 notizie
 - **CVE-2026-144285** — 1 notizie
 - **CVE-2026-144435** — 1 notizie
-- **CVE-2026-144980** — 3 notizie
+- **CVE-2026-144980** — 2 notizie
 - **CVE-2026-144985** — 1 notizie
 - **CVE-2026-145459** — 6 notizie
 - **CVE-2026-145693** — 2 notizie
@@ -352,7 +352,7 @@
 - **CVE-2026-147700** — 1 notizie
 - **CVE-2026-147761** — 1 notizie
 - **CVE-2026-148715** — 1 notizie
-- **CVE-2026-149358** — 1 notizie
+- **CVE-2026-149358** — 2 notizie
 - **CVE-2026-149376** — 1 notizie
 - **CVE-2026-149377** — 1 notizie
 - **CVE-2026-149378** — 1 notizie
@@ -396,8 +396,8 @@
 - **CVE-2026-155545** — 1 notizie
 - **CVE-2026-155801** — 1 notizie
 - **CVE-2026-155802** — 1 notizie
-- **CVE-2026-156441** — 3 notizie
-- **CVE-2026-156442** — 2 notizie
+- **CVE-2026-156441** — 2 notizie
+- **CVE-2026-156442** — 1 notizie
 - **CVE-2026-156462** — 1 notizie
 - **CVE-2026-156463** — 1 notizie
 - **CVE-2026-156512** — 1 notizie
@@ -426,7 +426,7 @@
 - **CVE-2026-160620** — 1 notizie
 - **CVE-2026-160621** — 1 notizie
 - **CVE-2026-160917** — 1 notizie
-- **CVE-2026-161211** — 1 notizie
+- **CVE-2026-161211** — 2 notizie
 - **CVE-2026-161219** — 1 notizie
 - **CVE-2026-161366** — 1 notizie
 - **CVE-2026-161367** — 1 notizie
@@ -441,7 +441,7 @@
 - **CVE-2026-50054** — 1 notizie
 - **CVE-2026-50056** — 1 notizie
 - **CVE-2026-50057** — 1 notizie
-- **CVE-2026-52728** — 1 notizie
+- **CVE-2026-52728** — 2 notizie
 - **CVE-2026-52910** — 1 notizie
 - **CVE-2026-58072** — 1 notizie
 - **CVE-2026-58073** — 1 notizie
@@ -557,6 +557,7 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | kev | CISA KEV: Validator Nu.Validator - CVE-2026-161211 |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | kev | CISA KEV: GLPI Project / Teclib GLPI - CVE-2020-15175 |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | kev | CISA KEV: CAREL boss Supervisors - CVE-2026-149358 |
+| [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | cisa | CISA Adds Four Known Exploited Vulnerabilities to Catalog |
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | helpnet | Automation overtakes humans in responding to high-impact security incidents |
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | cybersecurity360 | Attacco a CSE, che cosa si sa del blocco su milioni di conti correnti |
 | [2026-12-29](2026-12-29.md) | Selezionata | mobile | thecyberexpress | Apple TLS Flaw Exposes iPhone and Mac Traffic to Interception |
@@ -930,7 +931,6 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | kev | CISA KEV: Quantum CatDV - CVE-2026-156442 |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | kev | CISA KEV: Quantum CatDV - CVE-2026-156441 |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | securityweek_gnews | CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day |
-| [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | cisa | CISA Adds Four Known Exploited Vulnerabilities to Catalog |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | osssec | CHI for Perl (5 CVEs) |
 | [2026-12-23](2026-12-23.md) | Selezionata | ricerca | trailofbits | Build a cryptographic inventory with Cryptogrep |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | helpnet | Blame for AI agent misbehavior falls on vendors and staff almost equally |
