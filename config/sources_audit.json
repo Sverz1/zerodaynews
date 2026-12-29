@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T22:13:10Z",
+  "generatedAt": "2026-12-29T22:24:23Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.5,
@@ -667,14 +667,14 @@
       "weight": 84
     },
     "osssec": {
-      "avg_score": 47.7,
+      "avg_score": 47.8,
       "breaking": 0,
       "commercial_interest": false,
-      "cve_items": 93,
+      "cve_items": 94,
       "discarded": 3,
       "hot": 0,
-      "items": 123,
-      "kept": 120,
+      "items": 124,
+      "kept": 121,
       "kept_ratio": 0.976,
       "kind": "community",
       "name": "oss-sec",

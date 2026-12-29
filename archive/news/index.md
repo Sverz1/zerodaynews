@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-29T22:10:57.396179Z
-- Notizie: 2087 · selezionate: 1935 · scartate: 152
+- Snapshot: 2026-12-29T22:20:57.968032Z
+- Notizie: 2088 · selezionate: 1936 · scartate: 152
 - Notizie con PoC: 162 · link PoC archiviati: 5087
 - PoC locali: 1358
 
 ## Giorni
 
-- [2026-12-29](2026-12-29.md) — 106 notizie
+- [2026-12-29](2026-12-29.md) — 107 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
@@ -72,19 +72,19 @@
 - **analisi** — 2 notizie
 - **breach** — 398 notizie
 - **cloud** — 220 notizie
-- **crypto** — 126 notizie
+- **crypto** — 127 notizie
 - **difesa** — 377 notizie
 - **identita** — 159 notizie
 - **malware** — 694 notizie
 - **mobile** — 97 notizie
-- **network** — 216 notizie
+- **network** — 217 notizie
 - **ot** — 49 notizie
 - **policy** — 157 notizie
-- **redteam** — 662 notizie
+- **redteam** — 663 notizie
 - **ricerca** — 258 notizie
 - **supply** — 56 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 906 notizie
+- **vulnerabilita** — 907 notizie
 - **webapp** — 307 notizie
 
 ## Fonti
@@ -121,7 +121,7 @@
 - **metasploit_blog** — 4 notizie
 - **microsoft_security** — 17 notizie
 - **offsec** — 16 notizie
-- **osssec** — 123 notizie
+- **osssec** — 124 notizie
 - **portswiggerresearch** — 11 notizie
 - **projectdiscovery** — 1 notizie
 - **projectzero** — 5 notizie
@@ -430,6 +430,9 @@
 - **CVE-2026-160917** — 1 notizie
 - **CVE-2026-161211** — 2 notizie
 - **CVE-2026-161219** — 1 notizie
+- **CVE-2026-161326** — 1 notizie
+- **CVE-2026-161327** — 1 notizie
+- **CVE-2026-161328** — 1 notizie
 - **CVE-2026-161366** — 1 notizie
 - **CVE-2026-161367** — 1 notizie
 - **CVE-2026-161368** — 1 notizie
@@ -534,6 +537,7 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | ot | securityweek_gnews | Industrial Automation Giant Phoenix Contact Hit by Cyberattack |
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | cyberscoop | In 2027, the hardest part of remediation will be the fix itself |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | malwarebytes | If your phone is lost or stolen, do these 5 things first |
+| [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | osssec | IO-Socket-SSL versions before 2.100 for Perl (3 CVEs) |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | bleeping_gnews | Hidden Claude Code data collector used on less than 10% of users |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | securityweek_gnews | HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | thn | Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers |
