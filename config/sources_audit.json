@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T05:13:21Z",
+  "generatedAt": "2026-12-29T05:23:16Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 27.6,
@@ -515,7 +515,7 @@
       "weight": 72
     },
     "kev": {
-      "avg_score": 73.0,
+      "avg_score": 72.9,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 84,
@@ -1009,15 +1009,15 @@
       "weight": 72
     },
     "thecyberexpress": {
-      "avg_score": 40.6,
+      "avg_score": 40.7,
       "breaking": 1,
       "commercial_interest": false,
       "cve_items": 4,
       "discarded": 1,
       "hot": 3,
-      "items": 20,
-      "kept": 19,
-      "kept_ratio": 0.95,
+      "items": 21,
+      "kept": 20,
+      "kept_ratio": 0.952,
       "kind": "independent_press",
       "name": "The Cyber Express",
       "poc_items": 4,

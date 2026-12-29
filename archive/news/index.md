@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-29T05:10:55.056097Z
-- Notizie: 1994 · selezionate: 1848 · scartate: 146
+- Snapshot: 2026-12-29T05:20:53.773442Z
+- Notizie: 1995 · selezionate: 1849 · scartate: 146
 - Notizie con PoC: 156 · link PoC archiviati: 5021
 - PoC locali: 1345
 
 ## Giorni
 
-- [2026-12-29](2026-12-29.md) — 13 notizie
+- [2026-12-29](2026-12-29.md) — 14 notizie
 - [2026-12-28](2026-12-28.md) — 116 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
@@ -70,14 +70,14 @@
 - **ai** — 471 notizie
 - **altro** — 78 notizie
 - **analisi** — 2 notizie
-- **breach** — 382 notizie
+- **breach** — 383 notizie
 - **cloud** — 208 notizie
-- **crypto** — 122 notizie
-- **difesa** — 357 notizie
+- **crypto** — 123 notizie
+- **difesa** — 358 notizie
 - **identita** — 151 notizie
-- **malware** — 667 notizie
+- **malware** — 668 notizie
 - **mobile** — 90 notizie
-- **network** — 199 notizie
+- **network** — 200 notizie
 - **ot** — 46 notizie
 - **policy** — 154 notizie
 - **redteam** — 627 notizie
@@ -138,7 +138,7 @@
 - **sysdig** — 29 notizie
 - **talos** — 15 notizie
 - **tenable** — 14 notizie
-- **thecyberexpress** — 20 notizie
+- **thecyberexpress** — 21 notizie
 - **thedfirreport** — 1 notizie
 - **theregister** — 55 notizie
 - **thn** — 114 notizie
@@ -475,6 +475,7 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thn | What Happens When Security Teams Give AI a Goal Instead of a Task |
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | osssec | Template-Toolkit versions before 3.107 for Perl (43 CVEs) |
 | [2026-12-29](2026-12-29.md) | Selezionata | altro | hackernews | Removing a fraud prevention test from Claude |
+| [2026-12-29](2026-12-29.md) | Selezionata | malware | thecyberexpress | Poland’s Second-Largest City Goes Offline After Cyberattack on City Hall |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | thn | PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution |
 | [2026-12-29](2026-12-29.md) | Selezionata | breach | helpnet | Most public safety workers worry about colleagues snooping in sensitive records |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | osssec | Mojolicious for Perl (12 CVEs) |
