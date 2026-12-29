@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-29T14:34:51Z",
+  "generatedAt": "2026-12-29T14:47:34Z",
   "sources": {
     "agendadigitale": {
-      "avg_score": 28.2,
+      "avg_score": 28.6,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
       "discarded": 0,
       "hot": 0,
-      "items": 27,
-      "kept": 27,
+      "items": 28,
+      "kept": 28,
       "kept_ratio": 1.0,
       "kind": "specialist_press",
       "name": "Agenda Digitale Sicurezza",
@@ -78,7 +78,7 @@
       "weight": 48
     },
     "bleeping_mobile": {
-      "avg_score": 31.2,
+      "avg_score": 31.1,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -249,7 +249,7 @@
       "weight": 82
     },
     "cybersecurity360": {
-      "avg_score": 28.5,
+      "avg_score": 28.4,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -268,15 +268,15 @@
       "weight": 78
     },
     "darkreading": {
-      "avg_score": 31.4,
+      "avg_score": 31.0,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
-      "discarded": 4,
+      "discarded": 5,
       "hot": 1,
-      "items": 72,
+      "items": 73,
       "kept": 68,
-      "kept_ratio": 0.944,
+      "kept_ratio": 0.932,
       "kind": "specialist_press",
       "name": "Dark Reading",
       "poc_items": 1,
@@ -363,7 +363,7 @@
       "weight": 90
     },
     "hackernews": {
-      "avg_score": 14.7,
+      "avg_score": 14.6,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -857,7 +857,7 @@
       "weight": 72
     },
     "securityaffairs": {
-      "avg_score": 40.9,
+      "avg_score": 40.8,
       "breaking": 1,
       "commercial_interest": false,
       "cve_items": 12,
@@ -1009,7 +1009,7 @@
       "weight": 72
     },
     "thecyberexpress": {
-      "avg_score": 40.6,
+      "avg_score": 40.5,
       "breaking": 1,
       "commercial_interest": false,
       "cve_items": 4,
