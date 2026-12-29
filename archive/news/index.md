@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-29T10:41:09.771462Z
-- Notizie: 2016 · selezionate: 1868 · scartate: 148
+- Snapshot: 2026-12-29T10:51:04.222209Z
+- Notizie: 2018 · selezionate: 1870 · scartate: 148
 - Notizie con PoC: 158 · link PoC archiviati: 5037
 - PoC locali: 1348
 
 ## Giorni
 
-- [2026-12-29](2026-12-29.md) — 34 notizie
+- [2026-12-29](2026-12-29.md) — 36 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
@@ -67,24 +67,24 @@
 
 ## Categorie
 
-- **ai** — 479 notizie
+- **ai** — 480 notizie
 - **altro** — 81 notizie
 - **analisi** — 2 notizie
 - **breach** — 387 notizie
 - **cloud** — 208 notizie
 - **crypto** — 124 notizie
-- **difesa** — 363 notizie
+- **difesa** — 364 notizie
 - **identita** — 155 notizie
 - **malware** — 676 notizie
 - **mobile** — 91 notizie
 - **network** — 206 notizie
 - **ot** — 49 notizie
 - **policy** — 154 notizie
-- **redteam** — 633 notizie
+- **redteam** — 634 notizie
 - **ricerca** — 254 notizie
 - **supply** — 55 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 871 notizie
+- **vulnerabilita** — 872 notizie
 - **webapp** — 302 notizie
 
 ## Fonti
@@ -101,7 +101,7 @@
 - **cloudflareblog** — 15 notizie
 - **crowdstrike** — 12 notizie
 - **cyberscoop** — 23 notizie
-- **cybersecurity360** — 44 notizie
+- **cybersecurity360** — 45 notizie
 - **darkreading** — 70 notizie
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 35 notizie
@@ -131,7 +131,7 @@
 - **sansisc** — 11 notizie
 - **securelist** — 14 notizie
 - **securityaffairs** — 59 notizie
-- **securityweek_gnews** — 153 notizie
+- **securityweek_gnews** — 154 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 21 notizie
 - **sonatype** — 12 notizie
@@ -490,6 +490,7 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | osssec | Mojolicious for Perl (12 CVEs) |
 | [2026-12-29](2026-12-29.md) | Selezionata | mobile | thn | Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One |
 | [2026-12-29](2026-12-29.md) | Selezionata | ot | securityweek_gnews | Industrial Automation Giant Phoenix Contact Hit by Cyberattack |
+| [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | securityweek_gnews | HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | thn | Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thn | Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages |
 | [2026-12-29](2026-12-29.md) | Selezionata | mobile | securityaffairs | Hackers Breached Samsung Through a Vendor, South Korean Lawmaker Says |
@@ -505,6 +506,7 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | helpnet | Automation overtakes humans in responding to high-impact security incidents |
 | [2026-12-29](2026-12-29.md) | Selezionata | mobile | thecyberexpress | Apple TLS Flaw Exposes iPhone and Mac Traffic to Interception |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | helpnet | AI is changing cybersecurity from the codebase to the factory floor |
+| [2026-12-29](2026-12-29.md) | Selezionata | difesa | cybersecurity360 | AI in azienda: il rischio cambia anche quando la licenza resta la stessa |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | helpnet | AI agent attacks are noisy, predictable and beatable, says Defused CEO |
 | [2026-12-28](2026-12-28.md) | Scartata | vulnerabilita | osssec | librelp: librelp: a TLS certificate for another name can pass as a permitted peer in name authentication mode (GHSA-8g48-c54p-7hm7) |
 | [2026-12-28](2026-12-28.md) | Scartata | difesa | hackread | eCurrency (ECR) Wallets: How to Verify Official Apps and Protect Your Keys |
