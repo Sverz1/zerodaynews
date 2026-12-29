@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-29T12:01:20.044017Z
-- Notizie: 2025 · selezionate: 1877 · scartate: 148
+- Snapshot: 2026-12-29T12:10:54.198955Z
+- Notizie: 2026 · selezionate: 1878 · scartate: 148
 - Notizie con PoC: 158 · link PoC archiviati: 5037
 - PoC locali: 1348
 
 ## Giorni
 
-- [2026-12-29](2026-12-29.md) — 43 notizie
+- [2026-12-29](2026-12-29.md) — 44 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
@@ -75,7 +75,7 @@
 - **crypto** — 124 notizie
 - **difesa** — 369 notizie
 - **identita** — 155 notizie
-- **malware** — 677 notizie
+- **malware** — 678 notizie
 - **mobile** — 92 notizie
 - **network** — 207 notizie
 - **ot** — 49 notizie
@@ -116,7 +116,7 @@
 - **jfrog** — 10 notizie
 - **kev** — 84 notizie
 - **krebsonsecurity** — 11 notizie
-- **malwarebytes** — 32 notizie
+- **malwarebytes** — 33 notizie
 - **metasploit** — 7 notizie
 - **metasploit_blog** — 4 notizie
 - **microsoft_security** — 17 notizie
@@ -494,6 +494,7 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | mobile | thn | Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One |
 | [2026-12-29](2026-12-29.md) | Selezionata | ot | securityweek_gnews | Industrial Automation Giant Phoenix Contact Hit by Cyberattack |
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | cyberscoop | In 2027, the hardest part of remediation will be the fix itself |
+| [2026-12-29](2026-12-29.md) | Selezionata | malware | malwarebytes | If your phone is lost or stolen, do these 5 things first |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | securityweek_gnews | HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | thn | Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thn | Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages |

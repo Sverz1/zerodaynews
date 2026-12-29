@@ -21812,7 +21812,7 @@
     "last_checked": "2026-12-29",
     "local": "archive/pocs/nhwuxiaojun/CVE-2017-10271.md",
     "origin": "PoC-in-GitHub",
-    "remote_alive": true,
+    "remote_alive": false,
     "repo": "nhwuxiaojun/CVE-2017-10271",
     "size": 301,
     "snapshot_kind": "readme",
@@ -22549,7 +22549,7 @@
     "last_checked": "2026-12-29",
     "local": "archive/pocs/piecar21/CVE-2026-111497.md",
     "origin": "PoC-in-GitHub",
-    "remote_alive": true,
+    "remote_alive": false,
     "repo": "piecar21/CVE-2026-111497",
     "size": 297,
     "snapshot_kind": "readme",
@@ -28424,7 +28424,7 @@
     "archive_uploaded_at": "2026-12-29T00:05:22Z",
     "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/5b77baef0f0e42019c8b43ed85f8a0b9.md",
     "captured_at": "2026-12-29",
-    "captured_time": "2026-12-29T12:03:51Z",
+    "captured_time": "2026-12-29T12:13:12Z",
     "cves": [
       "CVE-2020-1472"
     ],
