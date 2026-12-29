@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-29T08:43:03.582012Z
-- Notizie: 2006 · selezionate: 1860 · scartate: 146
+- Snapshot: 2026-12-29T08:50:58.016307Z
+- Notizie: 2007 · selezionate: 1861 · scartate: 146
 - Notizie con PoC: 156 · link PoC archiviati: 5030
 - PoC locali: 1348
 
 ## Giorni
 
-- [2026-12-29](2026-12-29.md) — 24 notizie
+- [2026-12-29](2026-12-29.md) — 25 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
@@ -78,7 +78,7 @@
 - **malware** — 674 notizie
 - **mobile** — 91 notizie
 - **network** — 202 notizie
-- **ot** — 47 notizie
+- **ot** — 48 notizie
 - **policy** — 154 notizie
 - **redteam** — 629 notizie
 - **ricerca** — 254 notizie
@@ -131,7 +131,7 @@
 - **sansisc** — 11 notizie
 - **securelist** — 14 notizie
 - **securityaffairs** — 57 notizie
-- **securityweek_gnews** — 151 notizie
+- **securityweek_gnews** — 152 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 21 notizie
 - **sonatype** — 12 notizie
@@ -483,6 +483,7 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | breach | helpnet | Most public safety workers worry about colleagues snooping in sensitive records |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | osssec | Mojolicious for Perl (12 CVEs) |
 | [2026-12-29](2026-12-29.md) | Selezionata | mobile | thn | Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One |
+| [2026-12-29](2026-12-29.md) | Selezionata | ot | securityweek_gnews | Industrial Automation Giant Phoenix Contact Hit by Cyberattack |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | thn | Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thn | Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages |
 | [2026-12-29](2026-12-29.md) | Selezionata | mobile | securityaffairs | Hackers Breached Samsung Through a Vendor, South Korean Lawmaker Says |
