@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T10:34:43Z",
+  "generatedAt": "2026-12-29T10:43:26Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 27.6,
@@ -249,15 +249,15 @@
       "weight": 82
     },
     "cybersecurity360": {
-      "avg_score": 28.5,
+      "avg_score": 27.9,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
-      "discarded": 5,
+      "discarded": 6,
       "hot": 0,
-      "items": 43,
+      "items": 44,
       "kept": 38,
-      "kept_ratio": 0.884,
+      "kept_ratio": 0.864,
       "kind": "specialist_press",
       "name": "Cybersecurity360",
       "poc_items": 0,
@@ -520,7 +520,7 @@
       "commercial_interest": false,
       "cve_items": 84,
       "discarded": 0,
-      "hot": 12,
+      "hot": 10,
       "items": 84,
       "kept": 84,
       "kept_ratio": 1.0,
@@ -857,22 +857,22 @@
       "weight": 72
     },
     "securityaffairs": {
-      "avg_score": 39.3,
-      "breaking": 0,
+      "avg_score": 41.0,
+      "breaking": 1,
       "commercial_interest": false,
-      "cve_items": 10,
+      "cve_items": 12,
       "discarded": 5,
-      "hot": 6,
-      "items": 57,
-      "kept": 52,
-      "kept_ratio": 0.912,
+      "hot": 8,
+      "items": 59,
+      "kept": 54,
+      "kept_ratio": 0.915,
       "kind": "independent_press",
       "name": "Security Affairs",
-      "poc_items": 10,
-      "primary_stories": 4,
+      "poc_items": 12,
+      "primary_stories": 5,
       "role": "reporting",
       "status": "supplemental",
-      "stories": 13,
+      "stories": 15,
       "weight": 82
     },
     "securityweek_gnews": {
@@ -1081,7 +1081,7 @@
       "primary_stories": 15,
       "role": "reporting",
       "status": "supplemental",
-      "stories": 24,
+      "stories": 25,
       "weight": 78
     },
     "trailofbits": {

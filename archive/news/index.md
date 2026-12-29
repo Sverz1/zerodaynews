@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-29T10:31:11.618038Z
-- Notizie: 2013 · selezionate: 1866 · scartate: 147
-- Notizie con PoC: 156 · link PoC archiviati: 5030
+- Snapshot: 2026-12-29T10:41:09.771462Z
+- Notizie: 2016 · selezionate: 1868 · scartate: 148
+- Notizie con PoC: 158 · link PoC archiviati: 5037
 - PoC locali: 1348
 
 ## Giorni
 
-- [2026-12-29](2026-12-29.md) — 31 notizie
+- [2026-12-29](2026-12-29.md) — 34 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
@@ -73,18 +73,18 @@
 - **breach** — 387 notizie
 - **cloud** — 208 notizie
 - **crypto** — 124 notizie
-- **difesa** — 362 notizie
-- **identita** — 154 notizie
-- **malware** — 675 notizie
+- **difesa** — 363 notizie
+- **identita** — 155 notizie
+- **malware** — 676 notizie
 - **mobile** — 91 notizie
-- **network** — 204 notizie
+- **network** — 206 notizie
 - **ot** — 49 notizie
 - **policy** — 154 notizie
-- **redteam** — 631 notizie
+- **redteam** — 633 notizie
 - **ricerca** — 254 notizie
 - **supply** — 55 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 869 notizie
+- **vulnerabilita** — 871 notizie
 - **webapp** — 302 notizie
 
 ## Fonti
@@ -101,7 +101,7 @@
 - **cloudflareblog** — 15 notizie
 - **crowdstrike** — 12 notizie
 - **cyberscoop** — 23 notizie
-- **cybersecurity360** — 43 notizie
+- **cybersecurity360** — 44 notizie
 - **darkreading** — 70 notizie
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 35 notizie
@@ -130,7 +130,7 @@
 - **record** — 33 notizie
 - **sansisc** — 11 notizie
 - **securelist** — 14 notizie
-- **securityaffairs** — 57 notizie
+- **securityaffairs** — 59 notizie
 - **securityweek_gnews** — 153 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 21 notizie
@@ -302,7 +302,7 @@
 - **CVE-2026-138442** — 4 notizie
 - **CVE-2026-139910** — 1 notizie
 - **CVE-2026-139934** — 2 notizie
-- **CVE-2026-139968** — 2 notizie
+- **CVE-2026-139968** — 3 notizie
 - **CVE-2026-140097** — 2 notizie
 - **CVE-2026-140125** — 1 notizie
 - **CVE-2026-140322** — 1 notizie
@@ -373,7 +373,7 @@
 - **CVE-2026-151779** — 1 notizie
 - **CVE-2026-152070** — 1 notizie
 - **CVE-2026-152079** — 1 notizie
-- **CVE-2026-152654** — 3 notizie
+- **CVE-2026-152654** — 4 notizie
 - **CVE-2026-154269** — 1 notizie
 - **CVE-2026-154396** — 1 notizie
 - **CVE-2026-154397** — 1 notizie
@@ -416,7 +416,7 @@
 - **CVE-2026-160350** — 1 notizie
 - **CVE-2026-160589** — 1 notizie
 - **CVE-2026-160590** — 1 notizie
-- **CVE-2026-160591** — 1 notizie
+- **CVE-2026-160591** — 2 notizie
 - **CVE-2026-160616** — 1 notizie
 - **CVE-2026-160619** — 1 notizie
 - **CVE-2026-160620** — 1 notizie
@@ -474,6 +474,9 @@
 | --- | --- | --- | --- | --- |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thn | mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thn | What Happens When Security Teams Give AI a Goal Instead of a Task |
+| [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | securityaffairs | Vim Flaw Allows Command Execution When Opening Text Files |
+| [2026-12-29](2026-12-29.md) | Scartata | difesa | cybersecurity360 | VPN per navigare in sicurezza: Proton VPN protegge fino a 10 dispositivi e offre oltre 20.000 server in 140 Paesi |
+| [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | securityaffairs | U.S. CISA adds SonicWall SMA1000, Six Apart Movable Type, and Rocket flaws to its Known Exploited Vulnerabilities catalog |
 | [2026-12-29](2026-12-29.md) | Scartata | malware | wired | The Worst Hacks of 2026 |
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | osssec | Template-Toolkit versions before 3.107 for Perl (43 CVEs) |
 | [2026-12-29](2026-12-29.md) | Selezionata | altro | hackernews | Removing a fraud prevention test from Claude |
