@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-29T06:50:57.467997Z
-- Notizie: 2000 · selezionate: 1854 · scartate: 146
+- Snapshot: 2026-12-29T07:01:41.460065Z
+- Notizie: 2001 · selezionate: 1855 · scartate: 146
 - Notizie con PoC: 156 · link PoC archiviati: 5021
 - PoC locali: 1345
 
 ## Giorni
 
-- [2026-12-29](2026-12-29.md) — 19 notizie
+- [2026-12-29](2026-12-29.md) — 20 notizie
 - [2026-12-28](2026-12-28.md) — 116 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
@@ -67,7 +67,7 @@
 
 ## Categorie
 
-- **ai** — 474 notizie
+- **ai** — 475 notizie
 - **altro** — 80 notizie
 - **analisi** — 2 notizie
 - **breach** — 383 notizie
@@ -75,7 +75,7 @@
 - **crypto** — 123 notizie
 - **difesa** — 360 notizie
 - **identita** — 152 notizie
-- **malware** — 669 notizie
+- **malware** — 670 notizie
 - **mobile** — 90 notizie
 - **network** — 201 notizie
 - **ot** — 47 notizie
@@ -109,7 +109,7 @@
 - **hackernews** — 75 notizie
 - **hackread** — 35 notizie
 - **hackthebox** — 10 notizie
-- **helpnet** — 64 notizie
+- **helpnet** — 65 notizie
 - **helpnet_mobile** — 6 notizie
 - **infosecuritymag** — 235 notizie
 - **intruder** — 5 notizie
@@ -490,6 +490,7 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | helpnet | Automation overtakes humans in responding to high-impact security incidents |
 | [2026-12-29](2026-12-29.md) | Selezionata | mobile | thecyberexpress | Apple TLS Flaw Exposes iPhone and Mac Traffic to Interception |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | helpnet | AI is changing cybersecurity from the codebase to the factory floor |
+| [2026-12-29](2026-12-29.md) | Selezionata | malware | helpnet | AI agent attacks are noisy, predictable and beatable, says Defused CEO |
 | [2026-12-28](2026-12-28.md) | Scartata | vulnerabilita | osssec | librelp: librelp: a TLS certificate for another name can pass as a permitted peer in name authentication mode (GHSA-8g48-c54p-7hm7) |
 | [2026-12-28](2026-12-28.md) | Scartata | difesa | hackread | eCurrency (ECR) Wallets: How to Verify Official Apps and Protect Your Keys |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | osssec | [vim-security] security advisories for Vim |
