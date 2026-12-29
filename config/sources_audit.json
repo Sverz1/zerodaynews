@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T08:33:52Z",
+  "generatedAt": "2026-12-29T08:42:35Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 27.6,
@@ -857,15 +857,15 @@
       "weight": 72
     },
     "securityaffairs": {
-      "avg_score": 39.3,
+      "avg_score": 39.4,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 10,
       "discarded": 5,
       "hot": 6,
-      "items": 56,
-      "kept": 51,
-      "kept_ratio": 0.911,
+      "items": 57,
+      "kept": 52,
+      "kept_ratio": 0.912,
       "kind": "independent_press",
       "name": "Security Affairs",
       "poc_items": 10,
@@ -1142,15 +1142,15 @@
       "weight": 72
     },
     "welivesecurity": {
-      "avg_score": 27.9,
+      "avg_score": 28.1,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
       "discarded": 5,
       "hot": 0,
-      "items": 52,
-      "kept": 47,
-      "kept_ratio": 0.904,
+      "items": 53,
+      "kept": 48,
+      "kept_ratio": 0.906,
       "kind": "specialist_press",
       "name": "ESET WeLiveSecurity",
       "poc_items": 1,

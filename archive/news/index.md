@@ -1,14 +1,14 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-29T08:31:14.172083Z
-- Notizie: 2004 · selezionate: 1858 · scartate: 146
+- Snapshot: 2026-12-29T08:38:56.144814Z
+- Notizie: 2006 · selezionate: 1860 · scartate: 146
 - Notizie con PoC: 156 · link PoC archiviati: 5030
 - PoC locali: 1348
 
 ## Giorni
 
-- [2026-12-29](2026-12-29.md) — 23 notizie
-- [2026-12-28](2026-12-28.md) — 116 notizie
+- [2026-12-29](2026-12-29.md) — 24 notizie
+- [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
 - [2026-12-25](2026-12-25.md) — 34 notizie
@@ -67,16 +67,16 @@
 
 ## Categorie
 
-- **ai** — 477 notizie
+- **ai** — 478 notizie
 - **altro** — 81 notizie
 - **analisi** — 2 notizie
-- **breach** — 385 notizie
+- **breach** — 386 notizie
 - **cloud** — 208 notizie
-- **crypto** — 123 notizie
+- **crypto** — 124 notizie
 - **difesa** — 360 notizie
 - **identita** — 153 notizie
-- **malware** — 672 notizie
-- **mobile** — 90 notizie
+- **malware** — 674 notizie
+- **mobile** — 91 notizie
 - **network** — 202 notizie
 - **ot** — 47 notizie
 - **policy** — 154 notizie
@@ -130,7 +130,7 @@
 - **record** — 33 notizie
 - **sansisc** — 11 notizie
 - **securelist** — 14 notizie
-- **securityaffairs** — 56 notizie
+- **securityaffairs** — 57 notizie
 - **securityweek_gnews** — 151 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 21 notizie
@@ -145,7 +145,7 @@
 - **trailofbits** — 9 notizie
 - **unit42** — 20 notizie
 - **watchtowr** — 1 notizie
-- **welivesecurity** — 52 notizie
+- **welivesecurity** — 53 notizie
 - **wired** — 30 notizie
 - **wiz** — 49 notizie
 
@@ -485,6 +485,7 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | mobile | thn | Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | thn | Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thn | Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages |
+| [2026-12-29](2026-12-29.md) | Selezionata | mobile | securityaffairs | Hackers Breached Samsung Through a Vendor, South Korean Lawmaker Says |
 | [2026-12-29](2026-12-29.md) | Selezionata | mobile | thn | Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens |
 | [2026-12-29](2026-12-29.md) | Selezionata | altro | hackernews | Every "rogue AI" incident was prompted to go rogue |
 | [2026-12-29](2026-12-29.md) | Selezionata | breach | bleeping_gnews | Citrix discloses breach, urges customers to rotate credentials |
@@ -606,6 +607,7 @@
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | unit42 | Abuse with RMMs: The Needle in a Haystack |
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | unit42 | Abuse With RMMs: The Needle in a Haystack |
 | [2026-12-28](2026-12-28.md) | Selezionata | ricerca | hackread | AI threat detection: how it works and where it falls short for SOC teams |
+| [2026-12-28](2026-12-28.md) | Selezionata | malware | welivesecurity | AI needs security. Security needs AI. |
 | [2026-12-28](2026-12-28.md) | Scartata | malware | malwarebytes | A week in security (December 21 - December 27) |
 | [2026-12-28](2026-12-28.md) | Selezionata | altro | darkreading | A Tour of Hacktivism in the United States |
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | hackernews | A SpaceX Odyssey: Hacking the Starlink User Terminal |
