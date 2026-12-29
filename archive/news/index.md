@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-29T19:40:54.923018Z
-- Notizie: 2070 · selezionate: 1919 · scartate: 151
+- Snapshot: 2026-12-29T19:50:56.924990Z
+- Notizie: 2073 · selezionate: 1921 · scartate: 152
 - Notizie con PoC: 161 · link PoC archiviati: 5086
 - PoC locali: 1357
 
 ## Giorni
 
-- [2026-12-29](2026-12-29.md) — 89 notizie
+- [2026-12-29](2026-12-29.md) — 92 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
@@ -67,24 +67,24 @@
 
 ## Categorie
 
-- **ai** — 494 notizie
+- **ai** — 495 notizie
 - **altro** — 83 notizie
 - **analisi** — 2 notizie
-- **breach** — 396 notizie
+- **breach** — 397 notizie
 - **cloud** — 218 notizie
 - **crypto** — 126 notizie
-- **difesa** — 375 notizie
+- **difesa** — 376 notizie
 - **identita** — 158 notizie
-- **malware** — 690 notizie
+- **malware** — 691 notizie
 - **mobile** — 96 notizie
 - **network** — 216 notizie
 - **ot** — 49 notizie
-- **policy** — 156 notizie
-- **redteam** — 651 notizie
+- **policy** — 157 notizie
+- **redteam** — 652 notizie
 - **ricerca** — 255 notizie
 - **supply** — 56 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 896 notizie
+- **vulnerabilita** — 897 notizie
 - **webapp** — 307 notizie
 
 ## Fonti
@@ -106,7 +106,7 @@
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 35 notizie
 - **githubsecurity** — 5 notizie
-- **hackernews** — 77 notizie
+- **hackernews** — 78 notizie
 - **hackread** — 36 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 65 notizie
@@ -121,13 +121,13 @@
 - **metasploit_blog** — 4 notizie
 - **microsoft_security** — 17 notizie
 - **offsec** — 16 notizie
-- **osssec** — 121 notizie
+- **osssec** — 122 notizie
 - **portswiggerresearch** — 11 notizie
 - **projectdiscovery** — 1 notizie
 - **projectzero** — 5 notizie
 - **qualys** — 12 notizie
 - **rapid7** — 21 notizie
-- **record** — 38 notizie
+- **record** — 39 notizie
 - **sansisc** — 12 notizie
 - **securelist** — 14 notizie
 - **securityaffairs** — 60 notizie
@@ -405,7 +405,7 @@
 - **CVE-2026-156983** — 1 notizie
 - **CVE-2026-157519** — 1 notizie
 - **CVE-2026-157642** — 1 notizie
-- **CVE-2026-157840** — 1 notizie
+- **CVE-2026-157840** — 2 notizie
 - **CVE-2026-157853** — 1 notizie
 - **CVE-2026-157854** — 1 notizie
 - **CVE-2026-158426** — 1 notizie
@@ -490,6 +490,7 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thn | What Happens When Security Teams Give AI a Goal Instead of a Task |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | securityaffairs | Vim Flaw Allows Command Execution When Opening Text Files |
 | [2026-12-29](2026-12-29.md) | Scartata | difesa | cybersecurity360 | VPN per navigare in sicurezza: Proton VPN protegge fino a 10 dispositivi e offre oltre 20.000 server in 140 Paesi |
+| [2026-12-29](2026-12-29.md) | Selezionata | malware | hackernews | Unauthorized exfiltration from a testing environment |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | securityaffairs | U.S. CISA adds SonicWall SMA1000, Six Apart Movable Type, and Rocket flaws to its Known Exploited Vulnerabilities catalog |
 | [2026-12-29](2026-12-29.md) | Selezionata | breach | record | Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty |
 | [2026-12-29](2026-12-29.md) | Scartata | malware | wired | The Worst Hacks of 2026 |
@@ -497,10 +498,12 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | record | Testing environment for two AI models penetrated by attacker, Google says |
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | osssec | Template-Toolkit versions before 3.107 for Perl (43 CVEs) |
 | [2026-12-29](2026-12-29.md) | Scartata | policy | hackernews | Sony updates PlayStation privacy policy with AI rules users can't opt out of |
+| [2026-12-29](2026-12-29.md) | Scartata | policy | record | Sony notifies players their data may be used for AI training, months after changing privacy policy |
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | sansisc | Scan or Attack? 51 ToolShell Requests Hit My Honeypot [Guest Diary], (Tue, Dec 29th) |
 | [2026-12-29](2026-12-29.md) | Selezionata | breach | record | Russia arrests cybersecurity executive suspected of spying for Ukraine |
 | [2026-12-29](2026-12-29.md) | Selezionata | altro | hackernews | Removing a fraud prevention test from Claude |
 | [2026-12-29](2026-12-29.md) | Selezionata | mobile | bleeping_gnews | Red Hat takes Ansible Galaxy offline following security breach |
+| [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | osssec | Re: CVE-2026-157840 "ConfusedTCP": Linux remote kernel memory corruption on default configuration from v3.6 (2012-09-30) to v7.4 |
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | cybersecurity360 | Quali competenze servono oggi al CISO: tecnica o strategia di business? |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | thn | QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thecyberexpress | Poland’s Second-Largest City Goes Offline After Cyberattack on City Hall |
