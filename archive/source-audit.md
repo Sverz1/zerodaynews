@@ -1,14 +1,14 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-29T14:13:00Z
+Generated: 2026-12-29T14:23:53Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 235 | 233 | 2 | 0 | 1 | 2 | 32.4 | 12 |
 | BleepingComputer (bleeping_gnews) | aggregator | discovery | 191 | 174 | 17 | 0 | 0 | 0 | 28.2 | 32 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 155 | 146 | 9 | 0 | 0 | 0 | 28.1 | 20 |
-| The Hacker News (thn) | specialist_press | supplemental | 119 | 118 | 1 | 1 | 9 | 16 | 41.7 | 25 |
-| oss-sec (osssec) | community | supplemental | 114 | 111 | 3 | 0 | 0 | 4 | 44.2 | 4 |
+| The Hacker News (thn) | specialist_press | supplemental | 119 | 118 | 1 | 1 | 9 | 16 | 41.6 | 25 |
+| oss-sec (osssec) | community | supplemental | 114 | 111 | 3 | 0 | 0 | 4 | 44.1 | 4 |
 | CISA KEV (kev) | authority | core | 84 | 84 | 0 | 0 | 10 | 56 | 72.9 | 9 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 71 | 67 | 4 | 0 | 1 | 1 | 31.3 | 4 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 65 | 57 | 8 | 0 | 2 | 2 | 28.1 | 6 |
@@ -22,7 +22,7 @@ Generated: 2026-12-29T14:13:00Z
 | Full Disclosure (fulldisclosure) | community | supplemental | 35 | 35 | 0 | 0 | 0 | 0 | 28.8 | 2 |
 | CISA (cisa) | authority | core | 31 | 31 | 0 | 1 | 6 | 9 | 65.0 | 5 |
 | Hackread (hackread) | independent_press | supplemental | 35 | 28 | 7 | 0 | 0 | 1 | 27.4 | 3 |
-| Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 33 | 28 | 5 | 0 | 0 | 0 | 25.9 | 6 |
+| Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 33 | 28 | 5 | 0 | 0 | 0 | 25.8 | 6 |
 | Wired Security (wired) | independent_press | supplemental | 31 | 28 | 3 | 0 | 0 | 0 | 25.7 | 0 |
 | Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 27 | 27 | 0 | 0 | 0 | 0 | 28.2 | 2 |
 | Sysdig (sysdig) | commercial_research | supplemental | 29 | 27 | 2 | 0 | 0 | 4 | 33.1 | 4 |
