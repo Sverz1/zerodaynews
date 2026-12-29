@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-29T05:33:42Z
+Generated: 2026-12-29T05:43:23Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -11,12 +11,12 @@ Generated: 2026-12-29T05:33:42Z
 | oss-sec (osssec) | community | supplemental | 114 | 111 | 3 | 0 | 0 | 4 | 44.5 | 4 |
 | CISA KEV (kev) | authority | core | 84 | 84 | 0 | 0 | 13 | 56 | 72.9 | 9 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 70 | 66 | 4 | 0 | 1 | 1 | 31.3 | 4 |
-| Help Net Security (helpnet) | specialist_press | supplemental | 62 | 54 | 8 | 0 | 2 | 2 | 27.8 | 6 |
+| Help Net Security (helpnet) | specialist_press | supplemental | 63 | 55 | 8 | 0 | 2 | 2 | 27.9 | 6 |
 | Security Affairs (securityaffairs) | independent_press | supplemental | 56 | 51 | 5 | 0 | 6 | 10 | 39.4 | 13 |
 | The Register (theregister) | independent_press | supplemental | 55 | 50 | 5 | 0 | 2 | 3 | 32.8 | 9 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 52 | 47 | 5 | 0 | 0 | 1 | 27.9 | 6 |
 | Wiz (wiz) | commercial_research | supplemental | 49 | 42 | 7 | 0 | 2 | 5 | 31.7 | 4 |
-| Hacker News (hackernews) | aggregator | discovery | 73 | 39 | 34 | 0 | 0 | 0 | 14.3 | 5 |
+| Hacker News (hackernews) | aggregator | discovery | 74 | 40 | 34 | 0 | 0 | 0 | 14.5 | 5 |
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 41 | 36 | 5 | 0 | 0 | 0 | 28.3 | 2 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 35 | 35 | 0 | 0 | 0 | 0 | 29.0 | 2 |
 | The Record (record) | independent_press | supplemental | 33 | 33 | 0 | 0 | 0 | 1 | 33.4 | 6 |
