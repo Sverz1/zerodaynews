@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-29T14:47:34Z
+Generated: 2026-12-29T14:58:24Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -11,13 +11,13 @@ Generated: 2026-12-29T14:47:34Z
 | oss-sec (osssec) | community | supplemental | 114 | 111 | 3 | 0 | 0 | 4 | 44.3 | 4 |
 | CISA KEV (kev) | authority | core | 84 | 84 | 0 | 0 | 10 | 56 | 72.9 | 9 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 73 | 68 | 5 | 0 | 1 | 1 | 31.0 | 4 |
-| Help Net Security (helpnet) | specialist_press | supplemental | 65 | 57 | 8 | 0 | 2 | 2 | 28.1 | 6 |
+| Help Net Security (helpnet) | specialist_press | supplemental | 65 | 57 | 8 | 0 | 2 | 2 | 28.0 | 6 |
 | Security Affairs (securityaffairs) | independent_press | supplemental | 59 | 54 | 5 | 1 | 8 | 12 | 40.8 | 15 |
 | The Register (theregister) | independent_press | supplemental | 55 | 50 | 5 | 0 | 2 | 3 | 32.7 | 9 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 53 | 48 | 5 | 0 | 0 | 1 | 28.0 | 6 |
+| Hacker News (hackernews) | aggregator | discovery | 77 | 42 | 35 | 0 | 0 | 0 | 14.9 | 5 |
 | Wiz (wiz) | commercial_research | supplemental | 49 | 42 | 7 | 0 | 2 | 5 | 31.7 | 4 |
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 47 | 41 | 6 | 0 | 0 | 0 | 28.4 | 2 |
-| Hacker News (hackernews) | aggregator | discovery | 76 | 41 | 35 | 0 | 0 | 0 | 14.6 | 5 |
 | The Record (record) | independent_press | supplemental | 36 | 36 | 0 | 0 | 0 | 1 | 33.7 | 7 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 35 | 35 | 0 | 0 | 0 | 0 | 28.8 | 2 |
 | CISA (cisa) | authority | core | 31 | 31 | 0 | 1 | 6 | 9 | 65.0 | 5 |

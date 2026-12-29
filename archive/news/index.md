@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-29T14:41:12.358873Z
-- Notizie: 2041 · selezionate: 1891 · scartate: 150
+- Snapshot: 2026-12-29T14:50:59.735524Z
+- Notizie: 2042 · selezionate: 1892 · scartate: 150
 - Notizie con PoC: 158 · link PoC archiviati: 5039
 - PoC locali: 1349
 
 ## Giorni
 
-- [2026-12-29](2026-12-29.md) — 59 notizie
+- [2026-12-29](2026-12-29.md) — 60 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
@@ -67,8 +67,8 @@
 
 ## Categorie
 
-- **ai** — 486 notizie
-- **altro** — 82 notizie
+- **ai** — 487 notizie
+- **altro** — 83 notizie
 - **analisi** — 2 notizie
 - **breach** — 391 notizie
 - **cloud** — 211 notizie
@@ -106,7 +106,7 @@
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 35 notizie
 - **githubsecurity** — 4 notizie
-- **hackernews** — 76 notizie
+- **hackernews** — 77 notizie
 - **hackread** — 35 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 65 notizie
@@ -508,6 +508,7 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thn | Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages |
 | [2026-12-29](2026-12-29.md) | Selezionata | mobile | securityaffairs | Hackers Breached Samsung Through a Vendor, South Korean Lawmaker Says |
 | [2026-12-29](2026-12-29.md) | Selezionata | mobile | thn | Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens |
+| [2026-12-29](2026-12-29.md) | Selezionata | altro | hackernews | Google says attacker copied Gemini 4 Hydrogen and Carbon code |
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | agendadigitale | Fusioni e acquisizioni, la NIS2 cambia le regole della due diligence |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | certagid | Falsa attivazione SPID: un kit multi-banca con operatore ruba le credenziali di home banking |
 | [2026-12-29](2026-12-29.md) | Selezionata | altro | hackernews | Every "rogue AI" incident was prompted to go rogue |
