@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-29T04:44:20Z
+Generated: 2026-12-29T04:54:07Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -28,7 +28,7 @@ Generated: 2026-12-29T04:44:20Z
 | Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 25 | 25 | 0 | 0 | 0 | 0 | 27.6 | 2 |
 | CyberScoop (cyberscoop) | independent_press | supplemental | 23 | 23 | 0 | 0 | 0 | 0 | 30.3 | 2 |
 | The Cyber Express (thecyberexpress) | independent_press | supplemental | 20 | 19 | 1 | 1 | 3 | 4 | 40.6 | 6 |
-| Unit 42 (unit42) | commercial_research | supplemental | 20 | 19 | 1 | 0 | 1 | 2 | 35.2 | 3 |
+| Unit 42 (unit42) | commercial_research | supplemental | 20 | 19 | 1 | 0 | 1 | 2 | 35.1 | 3 |
 | Check Point Research (checkpoint) | commercial_research | supplemental | 18 | 18 | 0 | 0 | 1 | 2 | 33.2 | 1 |
 | Rapid7 (rapid7) | commercial_research | supplemental | 21 | 18 | 3 | 0 | 4 | 7 | 46.3 | 2 |
 | BleepingComputer Mobile (bleeping_mobile) | specialist_press | supplemental | 17 | 16 | 1 | 0 | 0 | 0 | 30.7 | 11 |
@@ -41,7 +41,7 @@ Generated: 2026-12-29T04:44:20Z
 | Citizen Lab (citizenlab) | research | supplemental | 12 | 12 | 0 | 0 | 0 | 0 | 29.1 | 0 |
 | Cloudflare Blog (cloudflareblog) | official_vendor | core | 15 | 12 | 3 | 0 | 0 | 0 | 27.7 | 1 |
 | Sonatype (sonatype) | commercial_research | supplemental | 12 | 12 | 0 | 0 | 1 | 2 | 38.0 | 1 |
-| Tenable (tenable) | commercial_research | supplemental | 14 | 12 | 2 | 1 | 3 | 5 | 44.2 | 4 |
+| Tenable (tenable) | commercial_research | supplemental | 14 | 12 | 2 | 0 | 3 | 5 | 43.8 | 4 |
 | CrowdStrike (crowdstrike) | commercial_research | supplemental | 12 | 11 | 1 | 0 | 2 | 2 | 35.5 | 0 |
 | KrebsOnSecurity (krebsonsecurity) | specialist_press | supplemental | 11 | 11 | 0 | 0 | 0 | 0 | 31.0 | 1 |
 | PortSwigger Research (portswiggerresearch) | research | supplemental | 11 | 11 | 0 | 0 | 0 | 0 | 32.7 | 0 |

@@ -1,9 +1,9 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-29T04:40:57.193329Z
+- Snapshot: 2026-12-29T04:50:54.124588Z
 - Notizie: 1993 · selezionate: 1847 · scartate: 146
-- Notizie con PoC: 156 · link PoC archiviati: 5026
-- PoC locali: 1344
+- Notizie con PoC: 156 · link PoC archiviati: 5021
+- PoC locali: 1345
 
 ## Giorni
 
@@ -158,10 +158,8 @@
 - **CVE-2022-0342** — 3 notizie
 - **CVE-2022-26771** — 3 notizie
 - **CVE-2022-32793** — 3 notizie
-- **CVE-2023-2533** — 1 notizie
 - **CVE-2023-25914** — 1 notizie
 - **CVE-2023-25915** — 1 notizie
-- **CVE-2023-27351** — 1 notizie
 - **CVE-2023-44487** — 1 notizie
 - **CVE-2023-45648** — 2 notizie
 - **CVE-2024-25420** — 1 notizie
@@ -419,6 +417,10 @@
 - **CVE-2026-160589** — 1 notizie
 - **CVE-2026-160590** — 1 notizie
 - **CVE-2026-160591** — 1 notizie
+- **CVE-2026-160616** — 1 notizie
+- **CVE-2026-160619** — 1 notizie
+- **CVE-2026-160620** — 1 notizie
+- **CVE-2026-160621** — 1 notizie
 - **CVE-2026-160917** — 1 notizie
 - **CVE-2026-161219** — 1 notizie
 - **CVE-2026-20961** — 1 notizie
@@ -446,8 +448,6 @@
 - **CVE-2026-81573** — 1 notizie
 - **CVE-2026-81574** — 1 notizie
 - **CVE-2026-81575** — 1 notizie
-- **CVE-2026-81578** — 1 notizie
-- **CVE-2026-82078** — 1 notizie
 - **CVE-2026-82384** — 1 notizie
 - **CVE-2026-86206** — 1 notizie
 - **CVE-2026-86207** — 1 notizie
