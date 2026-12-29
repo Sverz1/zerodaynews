@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-29T22:04:59Z
+Generated: 2026-12-29T22:13:10Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -12,14 +12,14 @@ Generated: 2026-12-29T22:04:59Z
 | CISA KEV (kev) | authority | core | 88 | 88 | 0 | 0 | 10 | 58 | 73.1 | 11 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 73 | 68 | 5 | 0 | 1 | 1 | 31.0 | 4 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 65 | 57 | 8 | 0 | 2 | 2 | 28.0 | 6 |
-| Security Affairs (securityaffairs) | independent_press | supplemental | 61 | 56 | 5 | 1 | 8 | 12 | 40.7 | 17 |
+| Security Affairs (securityaffairs) | independent_press | supplemental | 61 | 56 | 5 | 1 | 8 | 12 | 40.6 | 17 |
 | The Register (theregister) | independent_press | supplemental | 55 | 50 | 5 | 0 | 2 | 3 | 32.6 | 9 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 53 | 48 | 5 | 0 | 0 | 1 | 28.0 | 6 |
 | Hacker News (hackernews) | aggregator | discovery | 79 | 44 | 35 | 0 | 0 | 0 | 15.1 | 6 |
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 49 | 43 | 6 | 0 | 0 | 0 | 28.8 | 3 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 42 | 42 | 0 | 0 | 0 | 1 | 30.5 | 2 |
 | Wiz (wiz) | commercial_research | supplemental | 49 | 42 | 7 | 0 | 2 | 5 | 31.7 | 4 |
-| The Record (record) | independent_press | supplemental | 40 | 39 | 1 | 0 | 0 | 1 | 34.2 | 8 |
+| The Record (record) | independent_press | supplemental | 40 | 39 | 1 | 0 | 0 | 1 | 34.1 | 8 |
 | CISA (cisa) | authority | core | 31 | 31 | 0 | 2 | 6 | 9 | 65.3 | 5 |
 | Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 28 | 28 | 0 | 0 | 0 | 0 | 28.5 | 2 |
 | Hackread (hackread) | independent_press | supplemental | 36 | 28 | 8 | 0 | 0 | 1 | 26.6 | 3 |
