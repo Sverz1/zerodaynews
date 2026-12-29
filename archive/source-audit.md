@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-29T22:54:30Z
+Generated: 2026-12-29T23:05:08Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -28,7 +28,7 @@ Generated: 2026-12-29T22:54:30Z
 | CyberScoop (cyberscoop) | independent_press | supplemental | 27 | 27 | 0 | 0 | 0 | 0 | 31.6 | 3 |
 | Sysdig (sysdig) | commercial_research | supplemental | 29 | 27 | 2 | 0 | 0 | 4 | 33.1 | 4 |
 | The Cyber Express (thecyberexpress) | independent_press | supplemental | 24 | 23 | 1 | 1 | 3 | 4 | 40.4 | 7 |
-| Unit 42 (unit42) | commercial_research | supplemental | 20 | 19 | 1 | 0 | 1 | 2 | 35.0 | 3 |
+| Unit 42 (unit42) | commercial_research | supplemental | 20 | 19 | 1 | 0 | 1 | 2 | 34.9 | 3 |
 | Check Point Research (checkpoint) | commercial_research | supplemental | 18 | 18 | 0 | 0 | 1 | 2 | 33.0 | 1 |
 | Rapid7 (rapid7) | commercial_research | supplemental | 21 | 18 | 3 | 0 | 4 | 7 | 46.3 | 2 |
 | BleepingComputer Mobile (bleeping_mobile) | specialist_press | supplemental | 18 | 17 | 1 | 0 | 0 | 0 | 30.9 | 12 |
