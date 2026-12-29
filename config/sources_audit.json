@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T15:58:33Z",
+  "generatedAt": "2026-12-29T16:08:39Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.6,
@@ -781,14 +781,14 @@
       "weight": 72
     },
     "record": {
-      "avg_score": 33.7,
+      "avg_score": 33.9,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
       "discarded": 0,
       "hot": 0,
-      "items": 36,
-      "kept": 36,
+      "items": 37,
+      "kept": 37,
       "kept_ratio": 1.0,
       "kind": "independent_press",
       "name": "The Record",

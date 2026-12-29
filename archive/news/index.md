@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-29T15:50:57.382206Z
-- Notizie: 2047 · selezionate: 1897 · scartate: 150
+- Snapshot: 2026-12-29T16:01:23.228743Z
+- Notizie: 2048 · selezionate: 1898 · scartate: 150
 - Notizie con PoC: 158 · link PoC archiviati: 5058
 - PoC locali: 1352
 
 ## Giorni
 
-- [2026-12-29](2026-12-29.md) — 65 notizie
+- [2026-12-29](2026-12-29.md) — 66 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
@@ -67,24 +67,24 @@
 
 ## Categorie
 
-- **ai** — 489 notizie
+- **ai** — 490 notizie
 - **altro** — 83 notizie
 - **analisi** — 2 notizie
 - **breach** — 393 notizie
 - **cloud** — 212 notizie
 - **crypto** — 125 notizie
 - **difesa** — 374 notizie
-- **identita** — 156 notizie
+- **identita** — 157 notizie
 - **malware** — 685 notizie
 - **mobile** — 95 notizie
 - **network** — 214 notizie
 - **ot** — 49 notizie
 - **policy** — 155 notizie
-- **redteam** — 638 notizie
+- **redteam** — 639 notizie
 - **ricerca** — 255 notizie
 - **supply** — 56 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 880 notizie
+- **vulnerabilita** — 881 notizie
 - **webapp** — 306 notizie
 
 ## Fonti
@@ -127,7 +127,7 @@
 - **projectzero** — 5 notizie
 - **qualys** — 12 notizie
 - **rapid7** — 21 notizie
-- **record** — 36 notizie
+- **record** — 37 notizie
 - **sansisc** — 12 notizie
 - **securelist** — 14 notizie
 - **securityaffairs** — 59 notizie
@@ -480,6 +480,7 @@
 | [2026-12-29](2026-12-29.md) | Scartata | difesa | cybersecurity360 | VPN per navigare in sicurezza: Proton VPN protegge fino a 10 dispositivi e offre oltre 20.000 server in 140 Paesi |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | securityaffairs | U.S. CISA adds SonicWall SMA1000, Six Apart Movable Type, and Rocket flaws to its Known Exploited Vulnerabilities catalog |
 | [2026-12-29](2026-12-29.md) | Scartata | malware | wired | The Worst Hacks of 2026 |
+| [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | record | Testing environment for two AI models penetrated by attacker, Google says |
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | osssec | Template-Toolkit versions before 3.107 for Perl (43 CVEs) |
 | [2026-12-29](2026-12-29.md) | Scartata | policy | hackernews | Sony updates PlayStation privacy policy with AI rules users can't opt out of |
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | sansisc | Scan or Attack? 51 ToolShell Requests Hit My Honeypot [Guest Diary], (Tue, Dec 29th) |
