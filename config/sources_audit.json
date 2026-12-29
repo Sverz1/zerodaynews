@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T01:18:58Z",
+  "generatedAt": "2026-12-29T01:53:46Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 27.6,
@@ -667,14 +667,14 @@
       "weight": 84
     },
     "osssec": {
-      "avg_score": 44.3,
+      "avg_score": 44.5,
       "breaking": 0,
       "commercial_interest": false,
-      "cve_items": 84,
+      "cve_items": 86,
       "discarded": 3,
       "hot": 0,
-      "items": 111,
-      "kept": 108,
+      "items": 113,
+      "kept": 110,
       "kept_ratio": 0.973,
       "kind": "community",
       "name": "oss-sec",
@@ -781,7 +781,7 @@
       "weight": 72
     },
     "record": {
-      "avg_score": 33.5,
+      "avg_score": 33.4,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
@@ -1066,7 +1066,7 @@
       "weight": 82
     },
     "thn": {
-      "avg_score": 41.3,
+      "avg_score": 41.2,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 19,
@@ -1161,7 +1161,7 @@
       "weight": 78
     },
     "wired": {
-      "avg_score": 26.7,
+      "avg_score": 26.6,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,

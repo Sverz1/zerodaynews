@@ -1,12 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-29T01:10:58.264525Z
-- Notizie: 1981 · selezionate: 1835 · scartate: 146
-- Notizie con PoC: 155 · link PoC archiviati: 4997
-- PoC locali: 1342
+- Snapshot: 2026-12-29T01:51:11.947113Z
+- Notizie: 1983 · selezionate: 1837 · scartate: 146
+- Notizie con PoC: 155 · link PoC archiviati: 5003
+- PoC locali: 1344
 
 ## Giorni
 
+- [2026-12-29](2026-12-29.md) — 2 notizie
 - [2026-12-28](2026-12-28.md) — 116 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
@@ -70,21 +71,21 @@
 - **altro** — 77 notizie
 - **analisi** — 2 notizie
 - **breach** — 376 notizie
-- **cloud** — 204 notizie
+- **cloud** — 205 notizie
 - **crypto** — 122 notizie
 - **difesa** — 355 notizie
-- **identita** — 149 notizie
+- **identita** — 150 notizie
 - **malware** — 662 notizie
 - **mobile** — 87 notizie
 - **network** — 196 notizie
 - **ot** — 46 notizie
 - **policy** — 154 notizie
-- **redteam** — 620 notizie
+- **redteam** — 622 notizie
 - **ricerca** — 252 notizie
 - **supply** — 54 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 857 notizie
-- **webapp** — 294 notizie
+- **vulnerabilita** — 859 notizie
+- **webapp** — 296 notizie
 
 ## Fonti
 
@@ -120,7 +121,7 @@
 - **metasploit_blog** — 4 notizie
 - **microsoft_security** — 17 notizie
 - **offsec** — 16 notizie
-- **osssec** — 111 notizie
+- **osssec** — 113 notizie
 - **portswiggerresearch** — 11 notizie
 - **projectdiscovery** — 1 notizie
 - **projectzero** — 5 notizie
@@ -195,6 +196,9 @@
 - **CVE-2026-107919** — 1 notizie
 - **CVE-2026-109618** — 4 notizie
 - **CVE-2026-109619** — 3 notizie
+- **CVE-2026-110271** — 1 notizie
+- **CVE-2026-110274** — 1 notizie
+- **CVE-2026-110276** — 1 notizie
 - **CVE-2026-111182** — 1 notizie
 - **CVE-2026-111186** — 1 notizie
 - **CVE-2026-111189** — 1 notizie
@@ -412,6 +416,7 @@
 - **CVE-2026-160589** — 1 notizie
 - **CVE-2026-160590** — 1 notizie
 - **CVE-2026-160591** — 1 notizie
+- **CVE-2026-160917** — 1 notizie
 - **CVE-2026-161219** — 1 notizie
 - **CVE-2026-20961** — 1 notizie
 - **CVE-2026-23871** — 1 notizie
@@ -463,6 +468,8 @@
 
 | Data | Stato | Categoria | Fonte | Titolo |
 | --- | --- | --- | --- | --- |
+| [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | osssec | Mojolicious for Perl (12 CVEs) |
+| [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | osssec | CVE-2026-160917: Net::SAML2 versions from 0.86 before 0.91 for Perl allow SAML authentication bypass via an IdP-signed element nested in a forged Assertion when part of the Response is encrypted |
 | [2026-12-28](2026-12-28.md) | Scartata | vulnerabilita | osssec | librelp: librelp: a TLS certificate for another name can pass as a permitted peer in name authentication mode (GHSA-8g48-c54p-7hm7) |
 | [2026-12-28](2026-12-28.md) | Scartata | difesa | hackread | eCurrency (ECR) Wallets: How to Verify Official Apps and Protect Your Keys |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | osssec | [vim-security] security advisories for Vim |
