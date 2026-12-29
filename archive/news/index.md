@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-29T13:11:08.244105Z
-- Notizie: 2032 · selezionate: 1883 · scartate: 149
+- Snapshot: 2026-12-29T13:20:55.933535Z
+- Notizie: 2034 · selezionate: 1885 · scartate: 149
 - Notizie con PoC: 158 · link PoC archiviati: 5037
 - PoC locali: 1348
 
 ## Giorni
 
-- [2026-12-29](2026-12-29.md) — 50 notizie
+- [2026-12-29](2026-12-29.md) — 52 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
@@ -70,14 +70,14 @@
 - **ai** — 483 notizie
 - **altro** — 81 notizie
 - **analisi** — 2 notizie
-- **breach** — 387 notizie
+- **breach** — 389 notizie
 - **cloud** — 210 notizie
 - **crypto** — 124 notizie
 - **difesa** — 370 notizie
 - **identita** — 155 notizie
 - **malware** — 679 notizie
-- **mobile** — 93 notizie
-- **network** — 209 notizie
+- **mobile** — 94 notizie
+- **network** — 210 notizie
 - **ot** — 49 notizie
 - **policy** — 155 notizie
 - **redteam** — 637 notizie
@@ -91,7 +91,7 @@
 
 - **agendadigitale** — 27 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 190 notizie
+- **bleeping_gnews** — 191 notizie
 - **bleeping_mobile** — 18 notizie
 - **certagid** — 14 notizie
 - **checkpoint** — 18 notizie
@@ -127,7 +127,7 @@
 - **projectzero** — 5 notizie
 - **qualys** — 12 notizie
 - **rapid7** — 21 notizie
-- **record** — 33 notizie
+- **record** — 34 notizie
 - **sansisc** — 12 notizie
 - **securelist** — 14 notizie
 - **securityaffairs** — 59 notizie
@@ -482,7 +482,9 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | osssec | Template-Toolkit versions before 3.107 for Perl (43 CVEs) |
 | [2026-12-29](2026-12-29.md) | Scartata | policy | hackernews | Sony updates PlayStation privacy policy with AI rules users can't opt out of |
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | sansisc | Scan or Attack? 51 ToolShell Requests Hit My Honeypot [Guest Diary], (Tue, Dec 29th) |
+| [2026-12-29](2026-12-29.md) | Selezionata | breach | record | Russia arrests cybersecurity executive suspected of spying for Ukraine |
 | [2026-12-29](2026-12-29.md) | Selezionata | altro | hackernews | Removing a fraud prevention test from Claude |
+| [2026-12-29](2026-12-29.md) | Selezionata | mobile | bleeping_gnews | Red Hat takes Ansible Galaxy offline following security breach |
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | cybersecurity360 | Quali competenze servono oggi al CISO: tecnica o strategia di business? |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thecyberexpress | Poland’s Second-Largest City Goes Offline After Cyberattack on City Hall |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | thn | PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution |

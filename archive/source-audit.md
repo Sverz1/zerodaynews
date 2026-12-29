@@ -1,11 +1,11 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-29T13:16:41Z
+Generated: 2026-12-29T13:23:47Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 235 | 233 | 2 | 0 | 1 | 2 | 32.4 | 12 |
-| BleepingComputer (bleeping_gnews) | aggregator | discovery | 190 | 173 | 17 | 0 | 0 | 0 | 28.2 | 32 |
+| BleepingComputer (bleeping_gnews) | aggregator | discovery | 191 | 174 | 17 | 0 | 0 | 0 | 28.2 | 32 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 155 | 146 | 9 | 0 | 0 | 0 | 28.2 | 20 |
 | The Hacker News (thn) | specialist_press | supplemental | 119 | 118 | 1 | 1 | 9 | 16 | 41.7 | 25 |
 | oss-sec (osssec) | community | supplemental | 114 | 111 | 3 | 0 | 0 | 4 | 44.2 | 4 |
@@ -19,9 +19,9 @@ Generated: 2026-12-29T13:16:41Z
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 47 | 41 | 6 | 0 | 0 | 0 | 28.5 | 2 |
 | Hacker News (hackernews) | aggregator | discovery | 76 | 41 | 35 | 0 | 0 | 0 | 14.7 | 5 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 35 | 35 | 0 | 0 | 0 | 0 | 28.8 | 2 |
-| The Record (record) | independent_press | supplemental | 33 | 33 | 0 | 0 | 0 | 1 | 33.2 | 7 |
+| The Record (record) | independent_press | supplemental | 34 | 34 | 0 | 0 | 0 | 1 | 33.3 | 7 |
 | CISA (cisa) | authority | core | 31 | 31 | 0 | 1 | 6 | 9 | 65.0 | 5 |
-| Hackread (hackread) | independent_press | supplemental | 35 | 28 | 7 | 0 | 0 | 1 | 27.5 | 3 |
+| Hackread (hackread) | independent_press | supplemental | 35 | 28 | 7 | 0 | 0 | 1 | 27.4 | 3 |
 | Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 33 | 28 | 5 | 0 | 0 | 0 | 25.9 | 6 |
 | Wired Security (wired) | independent_press | supplemental | 31 | 28 | 3 | 0 | 0 | 0 | 25.7 | 0 |
 | Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 27 | 27 | 0 | 0 | 0 | 0 | 28.2 | 2 |
