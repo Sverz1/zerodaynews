@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-29T07:01:41.460065Z
-- Notizie: 2001 · selezionate: 1855 · scartate: 146
+- Snapshot: 2026-12-29T07:11:00.565969Z
+- Notizie: 2002 · selezionate: 1856 · scartate: 146
 - Notizie con PoC: 156 · link PoC archiviati: 5021
 - PoC locali: 1345
 
 ## Giorni
 
-- [2026-12-29](2026-12-29.md) — 20 notizie
+- [2026-12-29](2026-12-29.md) — 21 notizie
 - [2026-12-28](2026-12-28.md) — 116 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
@@ -67,15 +67,15 @@
 
 ## Categorie
 
-- **ai** — 475 notizie
+- **ai** — 476 notizie
 - **altro** — 80 notizie
 - **analisi** — 2 notizie
-- **breach** — 383 notizie
-- **cloud** — 208 notizie
+- **breach** — 384 notizie
+- **cloud** — 209 notizie
 - **crypto** — 123 notizie
 - **difesa** — 360 notizie
 - **identita** — 152 notizie
-- **malware** — 670 notizie
+- **malware** — 671 notizie
 - **mobile** — 90 notizie
 - **network** — 201 notizie
 - **ot** — 47 notizie
@@ -85,7 +85,7 @@
 - **supply** — 54 notizie
 - **threatintel** — 6 notizie
 - **vulnerabilita** — 866 notizie
-- **webapp** — 299 notizie
+- **webapp** — 300 notizie
 
 ## Fonti
 
@@ -138,7 +138,7 @@
 - **sysdig** — 29 notizie
 - **talos** — 15 notizie
 - **tenable** — 14 notizie
-- **thecyberexpress** — 22 notizie
+- **thecyberexpress** — 23 notizie
 - **thedfirreport** — 1 notizie
 - **theregister** — 55 notizie
 - **thn** — 114 notizie
@@ -477,6 +477,7 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | altro | hackernews | Removing a fraud prevention test from Claude |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thecyberexpress | Poland’s Second-Largest City Goes Offline After Cyberattack on City Hall |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | thn | PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution |
+| [2026-12-29](2026-12-29.md) | Selezionata | breach | thecyberexpress | Orlando Health Cyberattack Disrupts Epic Patient Records, Recovery Underway |
 | [2026-12-29](2026-12-29.md) | Selezionata | altro | hackernews | Not One Case: How Every Single "Rogue AI" Incident Was Prompted to Go Rogue |
 | [2026-12-29](2026-12-29.md) | Selezionata | breach | helpnet | Most public safety workers worry about colleagues snooping in sensitive records |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | osssec | Mojolicious for Perl (12 CVEs) |

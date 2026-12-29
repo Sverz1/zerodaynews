@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T07:07:16Z",
+  "generatedAt": "2026-12-29T07:18:25Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 27.6,
@@ -1015,9 +1015,9 @@
       "cve_items": 4,
       "discarded": 1,
       "hot": 3,
-      "items": 22,
-      "kept": 21,
-      "kept_ratio": 0.955,
+      "items": 23,
+      "kept": 22,
+      "kept_ratio": 0.957,
       "kind": "independent_press",
       "name": "The Cyber Express",
       "poc_items": 4,
@@ -1047,7 +1047,7 @@
       "weight": 78
     },
     "theregister": {
-      "avg_score": 32.8,
+      "avg_score": 32.7,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 3,
