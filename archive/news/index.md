@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-29T15:10:58.755093Z
-- Notizie: 2042 · selezionate: 1892 · scartate: 150
+- Snapshot: 2026-12-29T15:21:24.964330Z
+- Notizie: 2043 · selezionate: 1893 · scartate: 150
 - Notizie con PoC: 158 · link PoC archiviati: 5039
 - PoC locali: 1349
 
 ## Giorni
 
-- [2026-12-29](2026-12-29.md) — 60 notizie
+- [2026-12-29](2026-12-29.md) — 61 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
@@ -67,15 +67,15 @@
 
 ## Categorie
 
-- **ai** — 487 notizie
+- **ai** — 488 notizie
 - **altro** — 83 notizie
 - **analisi** — 2 notizie
-- **breach** — 391 notizie
+- **breach** — 392 notizie
 - **cloud** — 211 notizie
 - **crypto** — 125 notizie
 - **difesa** — 374 notizie
 - **identita** — 156 notizie
-- **malware** — 682 notizie
+- **malware** — 683 notizie
 - **mobile** — 94 notizie
 - **network** — 212 notizie
 - **ot** — 49 notizie
@@ -91,7 +91,7 @@
 
 - **agendadigitale** — 28 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 191 notizie
+- **bleeping_gnews** — 192 notizie
 - **bleeping_mobile** — 18 notizie
 - **certagid** — 15 notizie
 - **checkpoint** — 18 notizie
@@ -509,6 +509,7 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | mobile | securityaffairs | Hackers Breached Samsung Through a Vendor, South Korean Lawmaker Says |
 | [2026-12-29](2026-12-29.md) | Selezionata | mobile | thn | Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens |
 | [2026-12-29](2026-12-29.md) | Selezionata | altro | hackernews | Google says attacker copied Gemini 4 Hydrogen and Carbon code |
+| [2026-12-29](2026-12-29.md) | Selezionata | breach | bleeping_gnews | Google confirms hackers stole Gemini 4 AI model code in breach |
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | agendadigitale | Fusioni e acquisizioni, la NIS2 cambia le regole della due diligence |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | certagid | Falsa attivazione SPID: un kit multi-banca con operatore ruba le credenziali di home banking |
 | [2026-12-29](2026-12-29.md) | Selezionata | altro | hackernews | Every "rogue AI" incident was prompted to go rogue |
