@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-29T12:40:56.192820Z
-- Notizie: 2028 · selezionate: 1879 · scartate: 149
+- Snapshot: 2026-12-29T12:50:52.565684Z
+- Notizie: 2032 · selezionate: 1883 · scartate: 149
 - Notizie con PoC: 158 · link PoC archiviati: 5037
 - PoC locali: 1348
 
 ## Giorni
 
-- [2026-12-29](2026-12-29.md) — 46 notizie
+- [2026-12-29](2026-12-29.md) — 50 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
@@ -67,25 +67,25 @@
 
 ## Categorie
 
-- **ai** — 482 notizie
+- **ai** — 483 notizie
 - **altro** — 81 notizie
 - **analisi** — 2 notizie
 - **breach** — 387 notizie
-- **cloud** — 209 notizie
+- **cloud** — 210 notizie
 - **crypto** — 124 notizie
 - **difesa** — 370 notizie
 - **identita** — 155 notizie
-- **malware** — 678 notizie
-- **mobile** — 92 notizie
-- **network** — 207 notizie
+- **malware** — 679 notizie
+- **mobile** — 93 notizie
+- **network** — 209 notizie
 - **ot** — 49 notizie
 - **policy** — 155 notizie
-- **redteam** — 634 notizie
-- **ricerca** — 254 notizie
+- **redteam** — 637 notizie
+- **ricerca** — 255 notizie
 - **supply** — 56 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 875 notizie
-- **webapp** — 303 notizie
+- **vulnerabilita** — 878 notizie
+- **webapp** — 304 notizie
 
 ## Fonti
 
@@ -141,7 +141,7 @@
 - **thecyberexpress** — 23 notizie
 - **thedfirreport** — 1 notizie
 - **theregister** — 55 notizie
-- **thn** — 115 notizie
+- **thn** — 119 notizie
 - **trailofbits** — 9 notizie
 - **unit42** — 20 notizie
 - **watchtowr** — 1 notizie
@@ -401,6 +401,7 @@
 - **CVE-2026-156973** — 1 notizie
 - **CVE-2026-156983** — 1 notizie
 - **CVE-2026-157519** — 1 notizie
+- **CVE-2026-157642** — 1 notizie
 - **CVE-2026-157853** — 1 notizie
 - **CVE-2026-157854** — 1 notizie
 - **CVE-2026-158426** — 1 notizie
@@ -488,10 +489,12 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | securityweek_gnews | PaperCut Rolls Out Patches for Exploited Zero-Days |
 | [2026-12-29](2026-12-29.md) | Selezionata | breach | thecyberexpress | Orlando Health Cyberattack Disrupts Epic Patient Records, Recovery Underway |
 | [2026-12-29](2026-12-29.md) | Selezionata | altro | hackernews | Not One Case: How Every Single "Rogue AI" Incident Was Prompted to Go Rogue |
+| [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | thn | New "BunkerBuster" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules |
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | agendadigitale | NIS2 nella PA, chi decide e chi risponde della sicurezza digitale |
 | [2026-12-29](2026-12-29.md) | Selezionata | breach | helpnet | Most public safety workers worry about colleagues snooping in sensitive records |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | osssec | Mojolicious for Perl (12 CVEs) |
 | [2026-12-29](2026-12-29.md) | Selezionata | mobile | bleeping_gnews | Microsoft Defender fails to block malicious sites on iPhones |
+| [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | thn | Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code |
 | [2026-12-29](2026-12-29.md) | Selezionata | mobile | thn | Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One |
 | [2026-12-29](2026-12-29.md) | Selezionata | ot | securityweek_gnews | Industrial Automation Giant Phoenix Contact Hit by Cyberattack |
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | cyberscoop | In 2027, the hardest part of remediation will be the fix itself |
@@ -512,12 +515,14 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thecyberexpress | Christmas Eve Cyberattack Takes University of Arizona Offline, Delays Winter Classes |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | osssec | CVE-2026-160917: Net::SAML2 versions from 0.86 before 0.91 for Perl allow SAML authentication bypass via an IdP-signed element nested in a forged Assertion when part of the Response is encrypted |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | bleeping_gnews | CISA confirms SonicWall auth bypass now exploited in attacks |
+| [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | thn | CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws |
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | helpnet | Automation overtakes humans in responding to high-impact security incidents |
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | cybersecurity360 | Attacco a CSE, che cosa si sa del blocco su milioni di conti correnti |
 | [2026-12-29](2026-12-29.md) | Selezionata | mobile | thecyberexpress | Apple TLS Flaw Exposes iPhone and Mac Traffic to Interception |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | helpnet | AI is changing cybersecurity from the codebase to the factory floor |
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | cybersecurity360 | AI in azienda: il rischio cambia anche quando la licenza resta la stessa |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | helpnet | AI agent attacks are noisy, predictable and beatable, says Defused CEO |
+| [2026-12-29](2026-12-29.md) | Selezionata | malware | thn | A Defensive Framework to Mitigate Agentic Attacks |
 | [2026-12-28](2026-12-28.md) | Scartata | vulnerabilita | osssec | librelp: librelp: a TLS certificate for another name can pass as a permitted peer in name authentication mode (GHSA-8g48-c54p-7hm7) |
 | [2026-12-28](2026-12-28.md) | Scartata | difesa | hackread | eCurrency (ECR) Wallets: How to Verify Official Apps and Protect Your Keys |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | osssec | [vim-security] security advisories for Vim |
