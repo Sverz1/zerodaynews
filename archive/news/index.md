@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-29T21:01:36.997927Z
-- Notizie: 2081 · selezionate: 1929 · scartate: 152
+- Snapshot: 2026-12-29T21:11:01.451580Z
+- Notizie: 2082 · selezionate: 1930 · scartate: 152
 - Notizie con PoC: 162 · link PoC archiviati: 5087
 - PoC locali: 1358
 
 ## Giorni
 
-- [2026-12-29](2026-12-29.md) — 100 notizie
+- [2026-12-29](2026-12-29.md) — 101 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
@@ -74,7 +74,7 @@
 - **cloud** — 219 notizie
 - **crypto** — 126 notizie
 - **difesa** — 377 notizie
-- **identita** — 158 notizie
+- **identita** — 159 notizie
 - **malware** — 692 notizie
 - **mobile** — 97 notizie
 - **network** — 216 notizie
@@ -106,7 +106,7 @@
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 41 notizie
 - **githubsecurity** — 5 notizie
-- **hackernews** — 78 notizie
+- **hackernews** — 79 notizie
 - **hackread** — 36 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 65 notizie
@@ -581,6 +581,7 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | cybersecurity360 | AI in azienda: il rischio cambia anche quando la licenza resta la stessa |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | helpnet | AI agent attacks are noisy, predictable and beatable, says Defused CEO |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thn | A Defensive Framework to Mitigate Agentic Attacks |
+| [2026-12-29](2026-12-29.md) | Selezionata | identita | hackernews | A 26-year-old glibc bug that gives you root without a password |
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | darkreading | 3 AI Adoption Risks That Can Be Corrected - If You Act Now |
 | [2026-12-29](2026-12-29.md) | Scartata | difesa | darkreading | 3 AI Adoption Risks That Can Be Corrected - If You Act Now |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | fulldisclosure | 0day Rubbish batch 22 - 6 advisories (2 unauthenticated) in closed-source products |
