@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-29T09:51:53.734363Z
-- Notizie: 2010 · selezionate: 1864 · scartate: 146
+- Snapshot: 2026-12-29T10:01:21.878126Z
+- Notizie: 2012 · selezionate: 1866 · scartate: 146
 - Notizie con PoC: 156 · link PoC archiviati: 5030
 - PoC locali: 1348
 
 ## Giorni
 
-- [2026-12-29](2026-12-29.md) — 28 notizie
+- [2026-12-29](2026-12-29.md) — 30 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
@@ -77,21 +77,21 @@
 - **identita** — 154 notizie
 - **malware** — 674 notizie
 - **mobile** — 91 notizie
-- **network** — 203 notizie
+- **network** — 204 notizie
 - **ot** — 48 notizie
 - **policy** — 154 notizie
-- **redteam** — 629 notizie
+- **redteam** — 631 notizie
 - **ricerca** — 254 notizie
 - **supply** — 55 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 867 notizie
+- **vulnerabilita** — 869 notizie
 - **webapp** — 302 notizie
 
 ## Fonti
 
 - **agendadigitale** — 25 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 188 notizie
+- **bleeping_gnews** — 189 notizie
 - **bleeping_mobile** — 18 notizie
 - **certagid** — 14 notizie
 - **checkpoint** — 18 notizie
@@ -131,7 +131,7 @@
 - **sansisc** — 11 notizie
 - **securelist** — 14 notizie
 - **securityaffairs** — 57 notizie
-- **securityweek_gnews** — 152 notizie
+- **securityweek_gnews** — 153 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 21 notizie
 - **sonatype** — 12 notizie
@@ -479,6 +479,7 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | cybersecurity360 | Quali competenze servono oggi al CISO: tecnica o strategia di business? |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thecyberexpress | Poland’s Second-Largest City Goes Offline After Cyberattack on City Hall |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | thn | PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution |
+| [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | securityweek_gnews | PaperCut Rolls Out Patches for Exploited Zero-Days |
 | [2026-12-29](2026-12-29.md) | Selezionata | breach | thecyberexpress | Orlando Health Cyberattack Disrupts Epic Patient Records, Recovery Underway |
 | [2026-12-29](2026-12-29.md) | Selezionata | altro | hackernews | Not One Case: How Every Single "Rogue AI" Incident Was Prompted to Go Rogue |
 | [2026-12-29](2026-12-29.md) | Selezionata | breach | helpnet | Most public safety workers worry about colleagues snooping in sensitive records |
@@ -496,6 +497,7 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | breach | thn | Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thecyberexpress | Christmas Eve Cyberattack Takes University of Arizona Offline, Delays Winter Classes |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | osssec | CVE-2026-160917: Net::SAML2 versions from 0.86 before 0.91 for Perl allow SAML authentication bypass via an IdP-signed element nested in a forged Assertion when part of the Response is encrypted |
+| [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | bleeping_gnews | CISA confirms SonicWall auth bypass now exploited in attacks |
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | helpnet | Automation overtakes humans in responding to high-impact security incidents |
 | [2026-12-29](2026-12-29.md) | Selezionata | mobile | thecyberexpress | Apple TLS Flaw Exposes iPhone and Mac Traffic to Interception |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | helpnet | AI is changing cybersecurity from the codebase to the factory floor |

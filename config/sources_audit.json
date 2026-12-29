@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T09:55:10Z",
+  "generatedAt": "2026-12-29T10:04:26Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 27.6,
@@ -59,14 +59,14 @@
       "weight": 72
     },
     "bleeping_gnews": {
-      "avg_score": 28.1,
+      "avg_score": 28.2,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
       "discarded": 17,
       "hot": 0,
-      "items": 188,
-      "kept": 171,
+      "items": 189,
+      "kept": 172,
       "kept_ratio": 0.91,
       "kind": "aggregator",
       "name": "BleepingComputer",
@@ -882,16 +882,16 @@
       "cve_items": 0,
       "discarded": 9,
       "hot": 0,
-      "items": 152,
-      "kept": 143,
+      "items": 153,
+      "kept": 144,
       "kept_ratio": 0.941,
       "kind": "aggregator",
       "name": "SecurityWeek",
       "poc_items": 0,
-      "primary_stories": 10,
+      "primary_stories": 11,
       "role": "discovery",
       "status": "discovery",
-      "stories": 19,
+      "stories": 20,
       "weight": 48
     },
     "sentinellabs": {
