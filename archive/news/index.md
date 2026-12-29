@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-29T18:21:20.289671Z
-- Notizie: 2063 · selezionate: 1912 · scartate: 151
+- Snapshot: 2026-12-29T18:31:19.534721Z
+- Notizie: 2067 · selezionate: 1916 · scartate: 151
 - Notizie con PoC: 161 · link PoC archiviati: 5088
 - PoC locali: 1357
 
 ## Giorni
 
-- [2026-12-29](2026-12-29.md) — 81 notizie
+- [2026-12-29](2026-12-29.md) — 85 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
@@ -70,22 +70,22 @@
 - **ai** — 494 notizie
 - **altro** — 83 notizie
 - **analisi** — 2 notizie
-- **breach** — 395 notizie
-- **cloud** — 216 notizie
+- **breach** — 396 notizie
+- **cloud** — 217 notizie
 - **crypto** — 126 notizie
 - **difesa** — 375 notizie
 - **identita** — 158 notizie
-- **malware** — 688 notizie
+- **malware** — 689 notizie
 - **mobile** — 96 notizie
 - **network** — 215 notizie
 - **ot** — 49 notizie
 - **policy** — 156 notizie
-- **redteam** — 645 notizie
+- **redteam** — 649 notizie
 - **ricerca** — 255 notizie
 - **supply** — 56 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 890 notizie
-- **webapp** — 306 notizie
+- **vulnerabilita** — 894 notizie
+- **webapp** — 307 notizie
 
 ## Fonti
 
@@ -121,7 +121,7 @@
 - **metasploit_blog** — 4 notizie
 - **microsoft_security** — 17 notizie
 - **offsec** — 16 notizie
-- **osssec** — 116 notizie
+- **osssec** — 119 notizie
 - **portswiggerresearch** — 11 notizie
 - **projectdiscovery** — 1 notizie
 - **projectzero** — 5 notizie
@@ -138,7 +138,7 @@
 - **sysdig** — 29 notizie
 - **talos** — 15 notizie
 - **tenable** — 14 notizie
-- **thecyberexpress** — 23 notizie
+- **thecyberexpress** — 24 notizie
 - **thedfirreport** — 1 notizie
 - **theregister** — 55 notizie
 - **thn** — 123 notizie
@@ -428,6 +428,9 @@
 - **CVE-2026-160917** — 1 notizie
 - **CVE-2026-161211** — 1 notizie
 - **CVE-2026-161219** — 1 notizie
+- **CVE-2026-161366** — 1 notizie
+- **CVE-2026-161367** — 1 notizie
+- **CVE-2026-161368** — 1 notizie
 - **CVE-2026-20961** — 1 notizie
 - **CVE-2026-23871** — 1 notizie
 - **CVE-2026-33859** — 1 notizie
@@ -478,6 +481,7 @@
 
 | Data | Stato | Categoria | Fonte | Titolo |
 | --- | --- | --- | --- | --- |
+| [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | osssec | rsyslog: 5 security advisories published 2026-12-29 |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thn | mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server |
 | [2026-12-29](2026-12-29.md) | Selezionata | breach | record | Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | bleeping_gnews | Wyoming declares state of emergency after flood of cyberattacks |
@@ -526,12 +530,14 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | mobile | thn | Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens |
 | [2026-12-29](2026-12-29.md) | Selezionata | altro | hackernews | Google says attacker copied Gemini 4 Hydrogen and Carbon code |
 | [2026-12-29](2026-12-29.md) | Selezionata | breach | bleeping_gnews | Google confirms hackers stole Gemini 4 AI model code in breach |
+| [2026-12-29](2026-12-29.md) | Selezionata | malware | thecyberexpress | Google Gemini Hacked: Code for Two AI Models Stolen Over Christmas |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thn | Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack |
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | agendadigitale | Fusioni e acquisizioni, la NIS2 cambia le regole della due diligence |
 | [2026-12-29](2026-12-29.md) | Selezionata | policy | cyberscoop | Following outcry, Anthropic removes encrypted ‘fingerprinting’ feature for user devices |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | certagid | Falsa attivazione SPID: un kit multi-banca con operatore ruba le credenziali di home banking |
 | [2026-12-29](2026-12-29.md) | Selezionata | altro | hackernews | Every "rogue AI" incident was prompted to go rogue |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | cybersecurity360 | Effetto spettatore nei SOC: quando la responsabilità condivisa diventa una vulnerabilità |
+| [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | osssec | DateTime versions before 1.69 for Perl (2 CVEs) |
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | cybersecurity360 | DPIA, LIA e FRIA: quando servono, in quale ordine e come coordinarle |
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | agendadigitale | Claude Desktop troppo invadente sui PC: ecco cosa poteva leggere |
 | [2026-12-29](2026-12-29.md) | Selezionata | breach | record | Citrix says breach exposed customers’ device management credentials |
@@ -540,6 +546,7 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | breach | thn | Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | securityweek_gnews | Citrix Cloud Service Hacked via Known Apache Vulnerability |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thecyberexpress | Christmas Eve Cyberattack Takes University of Arizona Offline, Delays Winter Classes |
+| [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | osssec | CVE-2026-161366: MIME::Lite versions from 3.039 before 3.040 for Perl send mail to an address hidden after an escaped quote in a display name when Mail::Address is not installed |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | osssec | CVE-2026-160917: Net::SAML2 versions from 0.86 before 0.91 for Perl allow SAML authentication bypass via an IdP-signed element nested in a forged Assertion when part of the Response is encrypted |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | osssec | CVE-2026-144985: Tie::RangeHash versions through 1.05 for Perl return the value of an arbitrary range when a numeric range hash is given a NaN key |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | bleeping_gnews | CISA confirms SonicWall auth bypass now exploited in attacks |

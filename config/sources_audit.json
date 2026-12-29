@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T18:24:20Z",
+  "generatedAt": "2026-12-29T18:35:04Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.6,
@@ -249,7 +249,7 @@
       "weight": 82
     },
     "cybersecurity360": {
-      "avg_score": 28.7,
+      "avg_score": 28.6,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -670,19 +670,19 @@
       "avg_score": 45.0,
       "breaking": 0,
       "commercial_interest": false,
-      "cve_items": 88,
+      "cve_items": 90,
       "discarded": 3,
       "hot": 0,
-      "items": 116,
-      "kept": 113,
-      "kept_ratio": 0.974,
+      "items": 119,
+      "kept": 116,
+      "kept_ratio": 0.975,
       "kind": "community",
       "name": "oss-sec",
       "poc_items": 4,
-      "primary_stories": 2,
+      "primary_stories": 3,
       "role": "community",
       "status": "supplemental",
-      "stories": 4,
+      "stories": 5,
       "weight": 62
     },
     "portswiggerresearch": {
@@ -1009,15 +1009,15 @@
       "weight": 72
     },
     "thecyberexpress": {
-      "avg_score": 40.5,
+      "avg_score": 40.6,
       "breaking": 1,
       "commercial_interest": false,
       "cve_items": 4,
       "discarded": 1,
       "hot": 3,
-      "items": 23,
-      "kept": 22,
-      "kept_ratio": 0.957,
+      "items": 24,
+      "kept": 23,
+      "kept_ratio": 0.958,
       "kind": "independent_press",
       "name": "The Cyber Express",
       "poc_items": 4,
