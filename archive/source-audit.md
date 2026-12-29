@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-29T18:35:04Z
+Generated: 2026-12-29T18:43:47Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -8,11 +8,11 @@ Generated: 2026-12-29T18:35:04Z
 | BleepingComputer (bleeping_gnews) | aggregator | discovery | 194 | 177 | 17 | 0 | 0 | 0 | 28.3 | 32 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 155 | 146 | 9 | 0 | 0 | 0 | 28.1 | 20 |
 | The Hacker News (thn) | specialist_press | supplemental | 123 | 122 | 1 | 1 | 9 | 17 | 41.8 | 27 |
-| oss-sec (osssec) | community | supplemental | 119 | 116 | 3 | 0 | 0 | 4 | 45.0 | 5 |
+| oss-sec (osssec) | community | supplemental | 119 | 116 | 3 | 0 | 0 | 4 | 45.3 | 5 |
 | CISA KEV (kev) | authority | core | 88 | 88 | 0 | 0 | 10 | 58 | 73.2 | 9 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 73 | 68 | 5 | 0 | 1 | 1 | 31.0 | 4 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 65 | 57 | 8 | 0 | 2 | 2 | 28.0 | 6 |
-| Security Affairs (securityaffairs) | independent_press | supplemental | 59 | 54 | 5 | 1 | 8 | 12 | 40.7 | 15 |
+| Security Affairs (securityaffairs) | independent_press | supplemental | 60 | 55 | 5 | 1 | 8 | 12 | 40.7 | 15 |
 | The Register (theregister) | independent_press | supplemental | 55 | 50 | 5 | 0 | 2 | 3 | 32.6 | 9 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 53 | 48 | 5 | 0 | 0 | 1 | 28.0 | 6 |
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 48 | 42 | 6 | 0 | 0 | 0 | 28.6 | 2 |
@@ -31,7 +31,7 @@ Generated: 2026-12-29T18:35:04Z
 | Unit 42 (unit42) | commercial_research | supplemental | 20 | 19 | 1 | 0 | 1 | 2 | 35.0 | 3 |
 | Check Point Research (checkpoint) | commercial_research | supplemental | 18 | 18 | 0 | 0 | 1 | 2 | 33.1 | 1 |
 | Rapid7 (rapid7) | commercial_research | supplemental | 21 | 18 | 3 | 0 | 4 | 7 | 46.3 | 2 |
-| BleepingComputer Mobile (bleeping_mobile) | specialist_press | supplemental | 18 | 17 | 1 | 0 | 0 | 0 | 31.1 | 12 |
+| BleepingComputer Mobile (bleeping_mobile) | specialist_press | supplemental | 18 | 17 | 1 | 0 | 0 | 0 | 31.0 | 12 |
 | Microsoft Security (microsoft_security) | official_vendor | core | 17 | 16 | 1 | 0 | 1 | 2 | 36.8 | 1 |
 | Snyk (snyk) | commercial_research | supplemental | 21 | 16 | 5 | 0 | 0 | 1 | 25.2 | 1 |
 | CERT-AGID (certagid) | authority | core | 15 | 15 | 0 | 0 | 0 | 0 | 34.9 | 0 |

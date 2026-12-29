@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-29T18:31:19.534721Z
-- Notizie: 2067 · selezionate: 1916 · scartate: 151
+- Snapshot: 2026-12-29T18:40:52.665661Z
+- Notizie: 2068 · selezionate: 1917 · scartate: 151
 - Notizie con PoC: 161 · link PoC archiviati: 5088
 - PoC locali: 1357
 
 ## Giorni
 
-- [2026-12-29](2026-12-29.md) — 85 notizie
+- [2026-12-29](2026-12-29.md) — 86 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
@@ -75,7 +75,7 @@
 - **crypto** — 126 notizie
 - **difesa** — 375 notizie
 - **identita** — 158 notizie
-- **malware** — 689 notizie
+- **malware** — 690 notizie
 - **mobile** — 96 notizie
 - **network** — 215 notizie
 - **ot** — 49 notizie
@@ -130,7 +130,7 @@
 - **record** — 38 notizie
 - **sansisc** — 12 notizie
 - **securelist** — 14 notizie
-- **securityaffairs** — 59 notizie
+- **securityaffairs** — 60 notizie
 - **securityweek_gnews** — 155 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 21 notizie
@@ -537,6 +537,7 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | certagid | Falsa attivazione SPID: un kit multi-banca con operatore ruba le credenziali di home banking |
 | [2026-12-29](2026-12-29.md) | Selezionata | altro | hackernews | Every "rogue AI" incident was prompted to go rogue |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | cybersecurity360 | Effetto spettatore nei SOC: quando la responsabilità condivisa diventa una vulnerabilità |
+| [2026-12-29](2026-12-29.md) | Selezionata | malware | securityaffairs | Dutch Banks Face Cyber Threats as Customers Lose Online Access |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | osssec | DateTime versions before 1.69 for Perl (2 CVEs) |
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | cybersecurity360 | DPIA, LIA e FRIA: quando servono, in quale ordine e come coordinarle |
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | agendadigitale | Claude Desktop troppo invadente sui PC: ecco cosa poteva leggere |
