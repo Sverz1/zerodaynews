@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-29T16:40:57.231281Z
-- Notizie: 2049 · selezionate: 1899 · scartate: 150
+- Snapshot: 2026-12-29T16:46:11.134490Z
+- Notizie: 2052 · selezionate: 1902 · scartate: 150
 - Notizie con PoC: 159 · link PoC archiviati: 5086
 - PoC locali: 1355
 
 ## Giorni
 
-- [2026-12-29](2026-12-29.md) — 67 notizie
+- [2026-12-29](2026-12-29.md) — 70 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
@@ -67,24 +67,24 @@
 
 ## Categorie
 
-- **ai** — 491 notizie
+- **ai** — 492 notizie
 - **altro** — 83 notizie
 - **analisi** — 2 notizie
-- **breach** — 393 notizie
-- **cloud** — 213 notizie
+- **breach** — 394 notizie
+- **cloud** — 215 notizie
 - **crypto** — 125 notizie
 - **difesa** — 375 notizie
 - **identita** — 157 notizie
-- **malware** — 685 notizie
-- **mobile** — 95 notizie
+- **malware** — 686 notizie
+- **mobile** — 96 notizie
 - **network** — 214 notizie
 - **ot** — 49 notizie
 - **policy** — 155 notizie
-- **redteam** — 639 notizie
+- **redteam** — 640 notizie
 - **ricerca** — 255 notizie
 - **supply** — 56 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 881 notizie
+- **vulnerabilita** — 883 notizie
 - **webapp** — 306 notizie
 
 ## Fonti
@@ -141,7 +141,7 @@
 - **thecyberexpress** — 23 notizie
 - **thedfirreport** — 1 notizie
 - **theregister** — 55 notizie
-- **thn** — 120 notizie
+- **thn** — 123 notizie
 - **trailofbits** — 9 notizie
 - **unit42** — 20 notizie
 - **watchtowr** — 1 notizie
@@ -488,6 +488,7 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | altro | hackernews | Removing a fraud prevention test from Claude |
 | [2026-12-29](2026-12-29.md) | Selezionata | mobile | bleeping_gnews | Red Hat takes Ansible Galaxy offline following security breach |
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | cybersecurity360 | Quali competenze servono oggi al CISO: tecnica o strategia di business? |
+| [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | thn | QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thecyberexpress | Poland’s Second-Largest City Goes Offline After Cyberattack on City Hall |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | cybersecurity360 | Phishing SPID, la falsa riattivazione punta al conto corrente |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | thn | PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution |
@@ -515,6 +516,7 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | mobile | thn | Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens |
 | [2026-12-29](2026-12-29.md) | Selezionata | altro | hackernews | Google says attacker copied Gemini 4 Hydrogen and Carbon code |
 | [2026-12-29](2026-12-29.md) | Selezionata | breach | bleeping_gnews | Google confirms hackers stole Gemini 4 AI model code in breach |
+| [2026-12-29](2026-12-29.md) | Selezionata | malware | thn | Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack |
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | agendadigitale | Fusioni e acquisizioni, la NIS2 cambia le regole della due diligence |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | certagid | Falsa attivazione SPID: un kit multi-banca con operatore ruba le credenziali di home banking |
 | [2026-12-29](2026-12-29.md) | Selezionata | altro | hackernews | Every "rogue AI" incident was prompted to go rogue |
@@ -534,6 +536,7 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | helpnet | Automation overtakes humans in responding to high-impact security incidents |
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | cybersecurity360 | Attacco a CSE, che cosa si sa del blocco su milioni di conti correnti |
 | [2026-12-29](2026-12-29.md) | Selezionata | mobile | thecyberexpress | Apple TLS Flaw Exposes iPhone and Mac Traffic to Interception |
+| [2026-12-29](2026-12-29.md) | Selezionata | mobile | thn | Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | helpnet | AI is changing cybersecurity from the codebase to the factory floor |
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | cybersecurity360 | AI in azienda: il rischio cambia anche quando la licenza resta la stessa |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | helpnet | AI agent attacks are noisy, predictable and beatable, says Defused CEO |

@@ -3133,7 +3133,7 @@
     "last_checked": "2026-12-29",
     "local": "archive/pocs/Exploitspacks/CVE-2020-1472.md",
     "origin": "PoC-in-GitHub",
-    "remote_alive": true,
+    "remote_alive": false,
     "repo": "Exploitspacks/CVE-2020-1472",
     "size": 303,
     "snapshot_kind": "readme",
@@ -28584,7 +28584,7 @@
     "archive_uploaded_at": "2026-12-29T00:05:22Z",
     "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/5b77baef0f0e42019c8b43ed85f8a0b9.md",
     "captured_at": "2026-12-29",
-    "captured_time": "2026-12-29T16:43:05Z",
+    "captured_time": "2026-12-29T16:51:08Z",
     "cves": [
       "CVE-2020-1472"
     ],
