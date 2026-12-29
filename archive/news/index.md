@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-29T04:31:08.352981Z
-- Notizie: 1986 · selezionate: 1840 · scartate: 146
-- Notizie con PoC: 155 · link PoC archiviati: 5003
+- Snapshot: 2026-12-29T04:40:57.193329Z
+- Notizie: 1993 · selezionate: 1847 · scartate: 146
+- Notizie con PoC: 156 · link PoC archiviati: 5026
 - PoC locali: 1344
 
 ## Giorni
 
-- [2026-12-29](2026-12-29.md) — 5 notizie
+- [2026-12-29](2026-12-29.md) — 12 notizie
 - [2026-12-28](2026-12-28.md) — 116 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
@@ -70,22 +70,22 @@
 - **ai** — 471 notizie
 - **altro** — 78 notizie
 - **analisi** — 2 notizie
-- **breach** — 376 notizie
-- **cloud** — 206 notizie
+- **breach** — 381 notizie
+- **cloud** — 208 notizie
 - **crypto** — 122 notizie
-- **difesa** — 356 notizie
-- **identita** — 150 notizie
-- **malware** — 663 notizie
-- **mobile** — 87 notizie
-- **network** — 196 notizie
+- **difesa** — 357 notizie
+- **identita** — 151 notizie
+- **malware** — 666 notizie
+- **mobile** — 90 notizie
+- **network** — 199 notizie
 - **ot** — 46 notizie
 - **policy** — 154 notizie
-- **redteam** — 624 notizie
+- **redteam** — 627 notizie
 - **ricerca** — 252 notizie
 - **supply** — 54 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 861 notizie
-- **webapp** — 296 notizie
+- **vulnerabilita** — 865 notizie
+- **webapp** — 298 notizie
 
 ## Fonti
 
@@ -138,10 +138,10 @@
 - **sysdig** — 29 notizie
 - **talos** — 15 notizie
 - **tenable** — 14 notizie
-- **thecyberexpress** — 19 notizie
+- **thecyberexpress** — 20 notizie
 - **thedfirreport** — 1 notizie
 - **theregister** — 55 notizie
-- **thn** — 108 notizie
+- **thn** — 114 notizie
 - **trailofbits** — 9 notizie
 - **unit42** — 20 notizie
 - **watchtowr** — 1 notizie
@@ -209,7 +209,7 @@
 - **CVE-2026-113806** — 1 notizie
 - **CVE-2026-113807** — 1 notizie
 - **CVE-2026-113878** — 1 notizie
-- **CVE-2026-114015** — 1 notizie
+- **CVE-2026-114015** — 2 notizie
 - **CVE-2026-114938** — 3 notizie
 - **CVE-2026-115560** — 3 notizie
 - **CVE-2026-116606** — 1 notizie
@@ -322,7 +322,7 @@
 - **CVE-2026-144285** — 1 notizie
 - **CVE-2026-144435** — 1 notizie
 - **CVE-2026-144980** — 3 notizie
-- **CVE-2026-145459** — 5 notizie
+- **CVE-2026-145459** — 6 notizie
 - **CVE-2026-145693** — 2 notizie
 - **CVE-2026-145705** — 6 notizie
 - **CVE-2026-145717** — 1 notizie
@@ -472,10 +472,17 @@
 | Data | Stato | Categoria | Fonte | Titolo |
 | --- | --- | --- | --- | --- |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thn | mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server |
+| [2026-12-29](2026-12-29.md) | Selezionata | malware | thn | What Happens When Security Teams Give AI a Goal Instead of a Task |
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | osssec | Template-Toolkit versions before 3.107 for Perl (43 CVEs) |
 | [2026-12-29](2026-12-29.md) | Selezionata | altro | hackernews | Removing a fraud prevention test from Claude |
+| [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | thn | PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | osssec | Mojolicious for Perl (12 CVEs) |
+| [2026-12-29](2026-12-29.md) | Selezionata | mobile | thn | Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One |
+| [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | thn | Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers |
+| [2026-12-29](2026-12-29.md) | Selezionata | mobile | thn | Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens |
+| [2026-12-29](2026-12-29.md) | Selezionata | breach | thn | Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | osssec | CVE-2026-160917: Net::SAML2 versions from 0.86 before 0.91 for Perl allow SAML authentication bypass via an IdP-signed element nested in a forged Assertion when part of the Response is encrypted |
+| [2026-12-29](2026-12-29.md) | Selezionata | mobile | thecyberexpress | Apple TLS Flaw Exposes iPhone and Mac Traffic to Interception |
 | [2026-12-28](2026-12-28.md) | Scartata | vulnerabilita | osssec | librelp: librelp: a TLS certificate for another name can pass as a permitted peer in name authentication mode (GHSA-8g48-c54p-7hm7) |
 | [2026-12-28](2026-12-28.md) | Scartata | difesa | hackread | eCurrency (ECR) Wallets: How to Verify Official Apps and Protect Your Keys |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | osssec | [vim-security] security advisories for Vim |
