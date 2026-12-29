@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-29T11:01:22.810793Z
-- Notizie: 2018 · selezionate: 1870 · scartate: 148
+- Snapshot: 2026-12-29T11:11:13.088619Z
+- Notizie: 2020 · selezionate: 1872 · scartate: 148
 - Notizie con PoC: 158 · link PoC archiviati: 5037
 - PoC locali: 1348
 
 ## Giorni
 
-- [2026-12-29](2026-12-29.md) — 36 notizie
+- [2026-12-29](2026-12-29.md) — 38 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
@@ -67,25 +67,25 @@
 
 ## Categorie
 
-- **ai** — 480 notizie
+- **ai** — 481 notizie
 - **altro** — 81 notizie
 - **analisi** — 2 notizie
 - **breach** — 387 notizie
-- **cloud** — 208 notizie
+- **cloud** — 209 notizie
 - **crypto** — 124 notizie
-- **difesa** — 364 notizie
+- **difesa** — 365 notizie
 - **identita** — 155 notizie
 - **malware** — 676 notizie
 - **mobile** — 91 notizie
-- **network** — 206 notizie
+- **network** — 207 notizie
 - **ot** — 49 notizie
 - **policy** — 154 notizie
 - **redteam** — 634 notizie
 - **ricerca** — 254 notizie
-- **supply** — 55 notizie
+- **supply** — 56 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 872 notizie
-- **webapp** — 302 notizie
+- **vulnerabilita** — 874 notizie
+- **webapp** — 303 notizie
 
 ## Fonti
 
@@ -100,7 +100,7 @@
 - **citizenlab** — 12 notizie
 - **cloudflareblog** — 15 notizie
 - **crowdstrike** — 12 notizie
-- **cyberscoop** — 23 notizie
+- **cyberscoop** — 24 notizie
 - **cybersecurity360** — 45 notizie
 - **darkreading** — 70 notizie
 - **exploitdb** — 1 notizie
@@ -131,7 +131,7 @@
 - **sansisc** — 11 notizie
 - **securelist** — 14 notizie
 - **securityaffairs** — 59 notizie
-- **securityweek_gnews** — 154 notizie
+- **securityweek_gnews** — 155 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 21 notizie
 - **sonatype** — 12 notizie
@@ -490,6 +490,7 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | osssec | Mojolicious for Perl (12 CVEs) |
 | [2026-12-29](2026-12-29.md) | Selezionata | mobile | thn | Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One |
 | [2026-12-29](2026-12-29.md) | Selezionata | ot | securityweek_gnews | Industrial Automation Giant Phoenix Contact Hit by Cyberattack |
+| [2026-12-29](2026-12-29.md) | Selezionata | difesa | cyberscoop | In 2027, the hardest part of remediation will be the fix itself |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | securityweek_gnews | HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | thn | Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thn | Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages |
@@ -500,6 +501,7 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | breach | bleeping_mobile | Citrix discloses breach, urges customers to rotate credentials |
 | [2026-12-29](2026-12-29.md) | Selezionata | breach | bleeping_gnews | Citrix discloses breach, urges customers to rotate credentials |
 | [2026-12-29](2026-12-29.md) | Selezionata | breach | thn | Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation |
+| [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | securityweek_gnews | Citrix Cloud Service Hacked via Known Apache Vulnerability |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thecyberexpress | Christmas Eve Cyberattack Takes University of Arizona Offline, Delays Winter Classes |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | osssec | CVE-2026-160917: Net::SAML2 versions from 0.86 before 0.91 for Perl allow SAML authentication bypass via an IdP-signed element nested in a forged Assertion when part of the Response is encrypted |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | bleeping_gnews | CISA confirms SonicWall auth bypass now exploited in attacks |
