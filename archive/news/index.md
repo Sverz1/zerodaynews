@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-29T16:01:23.228743Z
-- Notizie: 2048 · selezionate: 1898 · scartate: 150
-- Notizie con PoC: 158 · link PoC archiviati: 5058
-- PoC locali: 1352
+- Snapshot: 2026-12-29T16:10:52.771310Z
+- Notizie: 2049 · selezionate: 1899 · scartate: 150
+- Notizie con PoC: 159 · link PoC archiviati: 5086
+- PoC locali: 1355
 
 ## Giorni
 
-- [2026-12-29](2026-12-29.md) — 66 notizie
+- [2026-12-29](2026-12-29.md) — 67 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
@@ -67,13 +67,13 @@
 
 ## Categorie
 
-- **ai** — 490 notizie
+- **ai** — 491 notizie
 - **altro** — 83 notizie
 - **analisi** — 2 notizie
 - **breach** — 393 notizie
-- **cloud** — 212 notizie
+- **cloud** — 213 notizie
 - **crypto** — 125 notizie
-- **difesa** — 374 notizie
+- **difesa** — 375 notizie
 - **identita** — 157 notizie
 - **malware** — 685 notizie
 - **mobile** — 95 notizie
@@ -105,7 +105,7 @@
 - **darkreading** — 73 notizie
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 35 notizie
-- **githubsecurity** — 4 notizie
+- **githubsecurity** — 5 notizie
 - **hackernews** — 77 notizie
 - **hackread** — 35 notizie
 - **hackthebox** — 10 notizie
@@ -495,6 +495,7 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | altro | darkreading | Panic, Prepare & Nothing Happens: The Paradox of Crisis Prevention |
 | [2026-12-29](2026-12-29.md) | Selezionata | breach | thecyberexpress | Orlando Health Cyberattack Disrupts Epic Patient Records, Recovery Underway |
 | [2026-12-29](2026-12-29.md) | Selezionata | altro | hackernews | Not One Case: How Every Single "Rogue AI" Incident Was Prompted to Go Rogue |
+| [2026-12-29](2026-12-29.md) | Selezionata | difesa | githubsecurity | Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | thn | New "BunkerBuster" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules |
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | agendadigitale | NIS2 nella PA, chi decide e chi risponde della sicurezza digitale |
 | [2026-12-29](2026-12-29.md) | Selezionata | breach | helpnet | Most public safety workers worry about colleagues snooping in sensitive records |

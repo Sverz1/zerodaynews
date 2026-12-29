@@ -1,13 +1,13 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-29T16:08:39Z
+Generated: 2026-12-29T16:18:31Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 235 | 233 | 2 | 0 | 1 | 2 | 32.4 | 12 |
 | BleepingComputer (bleeping_gnews) | aggregator | discovery | 193 | 176 | 17 | 0 | 0 | 0 | 28.3 | 32 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 155 | 146 | 9 | 0 | 0 | 0 | 28.1 | 20 |
-| The Hacker News (thn) | specialist_press | supplemental | 120 | 119 | 1 | 1 | 9 | 16 | 41.7 | 26 |
+| The Hacker News (thn) | specialist_press | supplemental | 120 | 119 | 1 | 1 | 9 | 17 | 41.8 | 26 |
 | oss-sec (osssec) | community | supplemental | 114 | 111 | 3 | 0 | 0 | 4 | 44.7 | 4 |
 | CISA KEV (kev) | authority | core | 84 | 84 | 0 | 0 | 10 | 56 | 72.9 | 9 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 73 | 68 | 5 | 0 | 1 | 1 | 31.0 | 4 |
@@ -55,9 +55,9 @@ Generated: 2026-12-29T16:08:39Z
 | Intruder (intruder) | commercial_research | supplemental | 5 | 5 | 0 | 0 | 0 | 1 | 39.5 | 0 |
 | Metasploit (metasploit) | commercial_research | supplemental | 7 | 5 | 2 | 0 | 0 | 0 | 17.9 | 0 |
 | Google Project Zero (projectzero) | research | supplemental | 5 | 5 | 0 | 0 | 0 | 1 | 39.8 | 1 |
+| GitHub Security (githubsecurity) | official_vendor | core | 5 | 4 | 1 | 0 | 0 | 0 | 31.0 | 0 |
 | Metasploit Blog (metasploit_blog) | commercial_research | supplemental | 4 | 4 | 0 | 0 | 0 | 1 | 41.3 | 0 |
 | Amnesty Security Lab (amnesty) | research | supplemental | 3 | 3 | 0 | 0 | 0 | 0 | 31.1 | 0 |
-| GitHub Security (githubsecurity) | official_vendor | core | 4 | 3 | 1 | 0 | 0 | 0 | 29.1 | 0 |
 | SentinelLabs (sentinellabs) | commercial_research | supplemental | 3 | 3 | 0 | 0 | 0 | 0 | 31.0 | 0 |
 | Exploit-DB (exploitdb) | reference_archive | supplemental | 1 | 1 | 0 | 0 | 0 | 0 | 30.1 | 0 |
 | ProjectDiscovery (projectdiscovery) | commercial_research | supplemental | 1 | 1 | 0 | 0 | 0 | 0 | 28.8 | 0 |

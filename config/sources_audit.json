@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T16:08:39Z",
+  "generatedAt": "2026-12-29T16:18:31Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.6,
@@ -325,15 +325,15 @@
       "weight": 62
     },
     "githubsecurity": {
-      "avg_score": 29.1,
+      "avg_score": 31.0,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
       "discarded": 1,
       "hot": 0,
-      "items": 4,
-      "kept": 3,
-      "kept_ratio": 0.75,
+      "items": 5,
+      "kept": 4,
+      "kept_ratio": 0.8,
       "kind": "official_vendor",
       "name": "GitHub Security",
       "poc_items": 0,
@@ -1066,7 +1066,7 @@
       "weight": 82
     },
     "thn": {
-      "avg_score": 41.7,
+      "avg_score": 41.8,
       "breaking": 1,
       "commercial_interest": false,
       "cve_items": 21,
@@ -1077,7 +1077,7 @@
       "kept_ratio": 0.992,
       "kind": "specialist_press",
       "name": "The Hacker News",
-      "poc_items": 16,
+      "poc_items": 17,
       "primary_stories": 16,
       "role": "reporting",
       "status": "supplemental",
