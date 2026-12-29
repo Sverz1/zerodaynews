@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-29T12:13:26Z
+Generated: 2026-12-29T12:24:20Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -24,9 +24,9 @@ Generated: 2026-12-29T12:13:26Z
 | Hackread (hackread) | independent_press | supplemental | 35 | 28 | 7 | 0 | 0 | 1 | 27.5 | 3 |
 | Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 33 | 28 | 5 | 0 | 0 | 0 | 25.9 | 6 |
 | Wired Security (wired) | independent_press | supplemental | 31 | 28 | 3 | 0 | 0 | 0 | 25.8 | 0 |
-| Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 27 | 27 | 0 | 0 | 0 | 0 | 28.3 | 2 |
+| Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 27 | 27 | 0 | 0 | 0 | 0 | 28.2 | 2 |
 | Sysdig (sysdig) | commercial_research | supplemental | 29 | 27 | 2 | 0 | 0 | 4 | 33.1 | 4 |
-| CyberScoop (cyberscoop) | independent_press | supplemental | 24 | 24 | 0 | 0 | 0 | 0 | 30.6 | 2 |
+| CyberScoop (cyberscoop) | independent_press | supplemental | 24 | 24 | 0 | 0 | 0 | 0 | 30.5 | 2 |
 | The Cyber Express (thecyberexpress) | independent_press | supplemental | 23 | 22 | 1 | 1 | 3 | 4 | 40.6 | 7 |
 | Unit 42 (unit42) | commercial_research | supplemental | 20 | 19 | 1 | 0 | 1 | 2 | 35.1 | 3 |
 | Check Point Research (checkpoint) | commercial_research | supplemental | 18 | 18 | 0 | 0 | 1 | 2 | 33.1 | 1 |
