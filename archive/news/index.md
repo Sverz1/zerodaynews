@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-29T09:31:13.353423Z
-- Notizie: 2009 · selezionate: 1863 · scartate: 146
+- Snapshot: 2026-12-29T09:41:09.944895Z
+- Notizie: 2010 · selezionate: 1864 · scartate: 146
 - Notizie con PoC: 156 · link PoC archiviati: 5030
 - PoC locali: 1348
 
 ## Giorni
 
-- [2026-12-29](2026-12-29.md) — 27 notizie
+- [2026-12-29](2026-12-29.md) — 28 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
@@ -73,7 +73,7 @@
 - **breach** — 387 notizie
 - **cloud** — 208 notizie
 - **crypto** — 124 notizie
-- **difesa** — 361 notizie
+- **difesa** — 362 notizie
 - **identita** — 154 notizie
 - **malware** — 674 notizie
 - **mobile** — 91 notizie
@@ -101,7 +101,7 @@
 - **cloudflareblog** — 15 notizie
 - **crowdstrike** — 12 notizie
 - **cyberscoop** — 23 notizie
-- **cybersecurity360** — 42 notizie
+- **cybersecurity360** — 43 notizie
 - **darkreading** — 70 notizie
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 35 notizie
@@ -476,6 +476,7 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thn | What Happens When Security Teams Give AI a Goal Instead of a Task |
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | osssec | Template-Toolkit versions before 3.107 for Perl (43 CVEs) |
 | [2026-12-29](2026-12-29.md) | Selezionata | altro | hackernews | Removing a fraud prevention test from Claude |
+| [2026-12-29](2026-12-29.md) | Selezionata | difesa | cybersecurity360 | Quali competenze servono oggi al CISO: tecnica o strategia di business? |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thecyberexpress | Poland’s Second-Largest City Goes Offline After Cyberattack on City Hall |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | thn | PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution |
 | [2026-12-29](2026-12-29.md) | Selezionata | breach | thecyberexpress | Orlando Health Cyberattack Disrupts Epic Patient Records, Recovery Underway |
