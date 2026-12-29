@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-29T11:40:54.606159Z
-- Notizie: 2024 · selezionate: 1876 · scartate: 148
+- Snapshot: 2026-12-29T11:50:59.399281Z
+- Notizie: 2025 · selezionate: 1877 · scartate: 148
 - Notizie con PoC: 158 · link PoC archiviati: 5037
 - PoC locali: 1348
 
 ## Giorni
 
-- [2026-12-29](2026-12-29.md) — 42 notizie
+- [2026-12-29](2026-12-29.md) — 43 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
@@ -75,8 +75,8 @@
 - **crypto** — 124 notizie
 - **difesa** — 369 notizie
 - **identita** — 155 notizie
-- **malware** — 676 notizie
-- **mobile** — 91 notizie
+- **malware** — 677 notizie
+- **mobile** — 92 notizie
 - **network** — 207 notizie
 - **ot** — 49 notizie
 - **policy** — 154 notizie
@@ -91,7 +91,7 @@
 
 - **agendadigitale** — 27 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 189 notizie
+- **bleeping_gnews** — 190 notizie
 - **bleeping_mobile** — 18 notizie
 - **certagid** — 14 notizie
 - **checkpoint** — 18 notizie
@@ -490,6 +490,7 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | agendadigitale | NIS2 nella PA, chi decide e chi risponde della sicurezza digitale |
 | [2026-12-29](2026-12-29.md) | Selezionata | breach | helpnet | Most public safety workers worry about colleagues snooping in sensitive records |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | osssec | Mojolicious for Perl (12 CVEs) |
+| [2026-12-29](2026-12-29.md) | Selezionata | mobile | bleeping_gnews | Microsoft Defender fails to block malicious sites on iPhones |
 | [2026-12-29](2026-12-29.md) | Selezionata | mobile | thn | Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One |
 | [2026-12-29](2026-12-29.md) | Selezionata | ot | securityweek_gnews | Industrial Automation Giant Phoenix Contact Hit by Cyberattack |
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | cyberscoop | In 2027, the hardest part of remediation will be the fix itself |
