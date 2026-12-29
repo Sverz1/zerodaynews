@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-29T13:43:41Z
+Generated: 2026-12-29T13:53:32Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -18,7 +18,7 @@ Generated: 2026-12-29T13:43:41Z
 | Wiz (wiz) | commercial_research | supplemental | 49 | 42 | 7 | 0 | 2 | 5 | 31.7 | 4 |
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 47 | 41 | 6 | 0 | 0 | 0 | 28.5 | 2 |
 | Hacker News (hackernews) | aggregator | discovery | 76 | 41 | 35 | 0 | 0 | 0 | 14.7 | 5 |
-| The Record (record) | independent_press | supplemental | 36 | 36 | 0 | 0 | 0 | 1 | 33.8 | 7 |
+| The Record (record) | independent_press | supplemental | 36 | 36 | 0 | 0 | 0 | 1 | 33.7 | 7 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 35 | 35 | 0 | 0 | 0 | 0 | 28.8 | 2 |
 | CISA (cisa) | authority | core | 31 | 31 | 0 | 1 | 6 | 9 | 65.0 | 5 |
 | Hackread (hackread) | independent_press | supplemental | 35 | 28 | 7 | 0 | 0 | 1 | 27.4 | 3 |
@@ -28,7 +28,7 @@ Generated: 2026-12-29T13:43:41Z
 | Sysdig (sysdig) | commercial_research | supplemental | 29 | 27 | 2 | 0 | 0 | 4 | 33.1 | 4 |
 | CyberScoop (cyberscoop) | independent_press | supplemental | 24 | 24 | 0 | 0 | 0 | 0 | 30.5 | 2 |
 | The Cyber Express (thecyberexpress) | independent_press | supplemental | 23 | 22 | 1 | 1 | 3 | 4 | 40.6 | 7 |
-| Unit 42 (unit42) | commercial_research | supplemental | 20 | 19 | 1 | 0 | 1 | 2 | 35.1 | 3 |
+| Unit 42 (unit42) | commercial_research | supplemental | 20 | 19 | 1 | 0 | 1 | 2 | 35.0 | 3 |
 | Check Point Research (checkpoint) | commercial_research | supplemental | 18 | 18 | 0 | 0 | 1 | 2 | 33.1 | 1 |
 | Rapid7 (rapid7) | commercial_research | supplemental | 21 | 18 | 3 | 0 | 4 | 7 | 46.3 | 2 |
 | BleepingComputer Mobile (bleeping_mobile) | specialist_press | supplemental | 18 | 17 | 1 | 0 | 0 | 0 | 31.2 | 12 |
