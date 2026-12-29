@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-29T16:57:09.609311Z
-- Notizie: 2052 · selezionate: 1902 · scartate: 150
+- Snapshot: 2026-12-29T17:26:57.750868Z
+- Notizie: 2055 · selezionate: 1904 · scartate: 151
 - Notizie con PoC: 159 · link PoC archiviati: 5086
 - PoC locali: 1355
 
 ## Giorni
 
-- [2026-12-29](2026-12-29.md) — 70 notizie
+- [2026-12-29](2026-12-29.md) — 73 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
@@ -70,28 +70,28 @@
 - **ai** — 492 notizie
 - **altro** — 83 notizie
 - **analisi** — 2 notizie
-- **breach** — 394 notizie
-- **cloud** — 215 notizie
+- **breach** — 395 notizie
+- **cloud** — 216 notizie
 - **crypto** — 125 notizie
 - **difesa** — 375 notizie
-- **identita** — 157 notizie
-- **malware** — 686 notizie
+- **identita** — 158 notizie
+- **malware** — 687 notizie
 - **mobile** — 96 notizie
 - **network** — 214 notizie
 - **ot** — 49 notizie
 - **policy** — 155 notizie
-- **redteam** — 640 notizie
+- **redteam** — 641 notizie
 - **ricerca** — 255 notizie
 - **supply** — 56 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 883 notizie
+- **vulnerabilita** — 884 notizie
 - **webapp** — 306 notizie
 
 ## Fonti
 
 - **agendadigitale** — 28 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 193 notizie
+- **bleeping_gnews** — 194 notizie
 - **bleeping_mobile** — 18 notizie
 - **certagid** — 15 notizie
 - **checkpoint** — 18 notizie
@@ -107,7 +107,7 @@
 - **fulldisclosure** — 35 notizie
 - **githubsecurity** — 5 notizie
 - **hackernews** — 77 notizie
-- **hackread** — 35 notizie
+- **hackread** — 36 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 65 notizie
 - **helpnet_mobile** — 6 notizie
@@ -127,7 +127,7 @@
 - **projectzero** — 5 notizie
 - **qualys** — 12 notizie
 - **rapid7** — 21 notizie
-- **record** — 37 notizie
+- **record** — 38 notizie
 - **sansisc** — 12 notizie
 - **securelist** — 14 notizie
 - **securityaffairs** — 59 notizie
@@ -475,11 +475,14 @@
 | --- | --- | --- | --- | --- |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thn | mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server |
 | [2026-12-29](2026-12-29.md) | Selezionata | breach | record | Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach |
+| [2026-12-29](2026-12-29.md) | Selezionata | malware | bleeping_gnews | Wyoming declares state of emergency after flood of cyberattacks |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thn | What Happens When Security Teams Give AI a Goal Instead of a Task |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | securityaffairs | Vim Flaw Allows Command Execution When Opening Text Files |
 | [2026-12-29](2026-12-29.md) | Scartata | difesa | cybersecurity360 | VPN per navigare in sicurezza: Proton VPN protegge fino a 10 dispositivi e offre oltre 20.000 server in 140 Paesi |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | securityaffairs | U.S. CISA adds SonicWall SMA1000, Six Apart Movable Type, and Rocket flaws to its Known Exploited Vulnerabilities catalog |
+| [2026-12-29](2026-12-29.md) | Selezionata | breach | record | Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty |
 | [2026-12-29](2026-12-29.md) | Scartata | malware | wired | The Worst Hacks of 2026 |
+| [2026-12-29](2026-12-29.md) | Scartata | cloud | hackread | The Best Cloud Container Runtime Protection Tools (and How Each Responds to Threats) |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | record | Testing environment for two AI models penetrated by attacker, Google says |
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | osssec | Template-Toolkit versions before 3.107 for Perl (43 CVEs) |
 | [2026-12-29](2026-12-29.md) | Scartata | policy | hackernews | Sony updates PlayStation privacy policy with AI rules users can't opt out of |

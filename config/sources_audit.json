@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T17:00:35Z",
+  "generatedAt": "2026-12-29T17:30:10Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.6,
@@ -65,8 +65,8 @@
       "cve_items": 0,
       "discarded": 17,
       "hot": 0,
-      "items": 193,
-      "kept": 176,
+      "items": 194,
+      "kept": 177,
       "kept_ratio": 0.912,
       "kind": "aggregator",
       "name": "BleepingComputer",
@@ -382,15 +382,15 @@
       "weight": 48
     },
     "hackread": {
-      "avg_score": 27.4,
+      "avg_score": 26.7,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
-      "discarded": 7,
+      "discarded": 8,
       "hot": 0,
-      "items": 35,
+      "items": 36,
       "kept": 28,
-      "kept_ratio": 0.8,
+      "kept_ratio": 0.778,
       "kind": "independent_press",
       "name": "Hackread",
       "poc_items": 1,
@@ -781,14 +781,14 @@
       "weight": 72
     },
     "record": {
-      "avg_score": 33.9,
+      "avg_score": 34.0,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
       "discarded": 0,
       "hot": 0,
-      "items": 37,
-      "kept": 37,
+      "items": 38,
+      "kept": 38,
       "kept_ratio": 1.0,
       "kind": "independent_press",
       "name": "The Record",
