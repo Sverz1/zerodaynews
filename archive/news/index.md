@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-29T08:20:52.487970Z
-- Notizie: 2003 · selezionate: 1857 · scartate: 146
+- Snapshot: 2026-12-29T08:31:14.172083Z
+- Notizie: 2004 · selezionate: 1858 · scartate: 146
 - Notizie con PoC: 156 · link PoC archiviati: 5030
 - PoC locali: 1348
 
 ## Giorni
 
-- [2026-12-29](2026-12-29.md) — 22 notizie
+- [2026-12-29](2026-12-29.md) — 23 notizie
 - [2026-12-28](2026-12-28.md) — 116 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
@@ -70,14 +70,14 @@
 - **ai** — 477 notizie
 - **altro** — 81 notizie
 - **analisi** — 2 notizie
-- **breach** — 384 notizie
+- **breach** — 385 notizie
 - **cloud** — 208 notizie
 - **crypto** — 123 notizie
 - **difesa** — 360 notizie
-- **identita** — 152 notizie
+- **identita** — 153 notizie
 - **malware** — 672 notizie
 - **mobile** — 90 notizie
-- **network** — 201 notizie
+- **network** — 202 notizie
 - **ot** — 47 notizie
 - **policy** — 154 notizie
 - **redteam** — 629 notizie
@@ -85,13 +85,13 @@
 - **supply** — 55 notizie
 - **threatintel** — 6 notizie
 - **vulnerabilita** — 867 notizie
-- **webapp** — 300 notizie
+- **webapp** — 301 notizie
 
 ## Fonti
 
 - **agendadigitale** — 25 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 187 notizie
+- **bleeping_gnews** — 188 notizie
 - **bleeping_mobile** — 17 notizie
 - **certagid** — 14 notizie
 - **checkpoint** — 18 notizie
@@ -487,6 +487,7 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thn | Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages |
 | [2026-12-29](2026-12-29.md) | Selezionata | mobile | thn | Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens |
 | [2026-12-29](2026-12-29.md) | Selezionata | altro | hackernews | Every "rogue AI" incident was prompted to go rogue |
+| [2026-12-29](2026-12-29.md) | Selezionata | breach | bleeping_gnews | Citrix discloses breach, urges customers to rotate credentials |
 | [2026-12-29](2026-12-29.md) | Selezionata | breach | thn | Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thecyberexpress | Christmas Eve Cyberattack Takes University of Arizona Offline, Delays Winter Classes |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | osssec | CVE-2026-160917: Net::SAML2 versions from 0.86 before 0.91 for Perl allow SAML authentication bypass via an IdP-signed element nested in a forged Assertion when part of the Response is encrypted |
