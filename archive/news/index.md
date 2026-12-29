@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-29T03:11:19.927935Z
-- Notizie: 1984 · selezionate: 1838 · scartate: 146
+- Snapshot: 2026-12-29T03:20:57.812707Z
+- Notizie: 1986 · selezionate: 1840 · scartate: 146
 - Notizie con PoC: 155 · link PoC archiviati: 5003
 - PoC locali: 1344
 
 ## Giorni
 
-- [2026-12-29](2026-12-29.md) — 3 notizie
+- [2026-12-29](2026-12-29.md) — 5 notizie
 - [2026-12-28](2026-12-28.md) — 116 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
@@ -67,24 +67,24 @@
 
 ## Categorie
 
-- **ai** — 470 notizie
-- **altro** — 77 notizie
+- **ai** — 471 notizie
+- **altro** — 78 notizie
 - **analisi** — 2 notizie
 - **breach** — 376 notizie
-- **cloud** — 205 notizie
+- **cloud** — 206 notizie
 - **crypto** — 122 notizie
 - **difesa** — 356 notizie
 - **identita** — 150 notizie
-- **malware** — 662 notizie
+- **malware** — 663 notizie
 - **mobile** — 87 notizie
 - **network** — 196 notizie
 - **ot** — 46 notizie
 - **policy** — 154 notizie
-- **redteam** — 623 notizie
+- **redteam** — 624 notizie
 - **ricerca** — 252 notizie
 - **supply** — 54 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 860 notizie
+- **vulnerabilita** — 861 notizie
 - **webapp** — 296 notizie
 
 ## Fonti
@@ -106,7 +106,7 @@
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 35 notizie
 - **githubsecurity** — 4 notizie
-- **hackernews** — 72 notizie
+- **hackernews** — 73 notizie
 - **hackread** — 35 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 61 notizie
@@ -141,7 +141,7 @@
 - **thecyberexpress** — 19 notizie
 - **thedfirreport** — 1 notizie
 - **theregister** — 55 notizie
-- **thn** — 107 notizie
+- **thn** — 108 notizie
 - **trailofbits** — 9 notizie
 - **unit42** — 20 notizie
 - **watchtowr** — 1 notizie
@@ -471,7 +471,9 @@
 
 | Data | Stato | Categoria | Fonte | Titolo |
 | --- | --- | --- | --- | --- |
+| [2026-12-29](2026-12-29.md) | Selezionata | malware | thn | mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server |
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | osssec | Template-Toolkit versions before 3.107 for Perl (43 CVEs) |
+| [2026-12-29](2026-12-29.md) | Selezionata | altro | hackernews | Removing a fraud prevention test from Claude |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | osssec | Mojolicious for Perl (12 CVEs) |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | osssec | CVE-2026-160917: Net::SAML2 versions from 0.86 before 0.91 for Perl allow SAML authentication bypass via an IdP-signed element nested in a forged Assertion when part of the Response is encrypted |
 | [2026-12-28](2026-12-28.md) | Scartata | vulnerabilita | osssec | librelp: librelp: a TLS certificate for another name can pass as a permitted peer in name authentication mode (GHSA-8g48-c54p-7hm7) |
