@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-29T22:31:20.888299Z
-- Notizie: 2088 · selezionate: 1936 · scartate: 152
+- Snapshot: 2026-12-29T22:40:57.977253Z
+- Notizie: 2089 · selezionate: 1937 · scartate: 152
 - Notizie con PoC: 162 · link PoC archiviati: 5087
 - PoC locali: 1358
 
 ## Giorni
 
-- [2026-12-29](2026-12-29.md) — 107 notizie
+- [2026-12-29](2026-12-29.md) — 108 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
@@ -79,7 +79,7 @@
 - **mobile** — 97 notizie
 - **network** — 217 notizie
 - **ot** — 49 notizie
-- **policy** — 157 notizie
+- **policy** — 158 notizie
 - **redteam** — 663 notizie
 - **ricerca** — 258 notizie
 - **supply** — 56 notizie
@@ -106,7 +106,7 @@
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 42 notizie
 - **githubsecurity** — 5 notizie
-- **hackernews** — 79 notizie
+- **hackernews** — 80 notizie
 - **hackread** — 36 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 65 notizie
@@ -494,6 +494,7 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | bleeping_gnews | Wyoming declares state of emergency after flood of cyberattacks |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | fulldisclosure | WinBtrfs - Stack-Based Buffer Overflow in mkbtrfs.exe |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thn | What Happens When Security Teams Give AI a Goal Instead of a Task |
+| [2026-12-29](2026-12-29.md) | Selezionata | policy | hackernews | We have forgotten that privacy is a means, not a goal [video] |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | securityaffairs | Vim Flaw Allows Command Execution When Opening Text Files |
 | [2026-12-29](2026-12-29.md) | Scartata | difesa | cybersecurity360 | VPN per navigare in sicurezza: Proton VPN protegge fino a 10 dispositivi e offre oltre 20.000 server in 140 Paesi |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | hackernews | Unauthorized exfiltration from a testing environment |
