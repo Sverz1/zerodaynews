@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-29T23:10:51.796783Z
-- Notizie: 2089 · selezionate: 1937 · scartate: 152
+- Snapshot: 2026-12-29T23:20:55.882248Z
+- Notizie: 2090 · selezionate: 1937 · scartate: 153
 - Notizie con PoC: 162 · link PoC archiviati: 5087
 - PoC locali: 1358
 
 ## Giorni
 
-- [2026-12-29](2026-12-29.md) — 108 notizie
+- [2026-12-29](2026-12-29.md) — 109 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
@@ -75,7 +75,7 @@
 - **crypto** — 127 notizie
 - **difesa** — 377 notizie
 - **identita** — 159 notizie
-- **malware** — 694 notizie
+- **malware** — 695 notizie
 - **mobile** — 97 notizie
 - **network** — 217 notizie
 - **ot** — 49 notizie
@@ -115,7 +115,7 @@
 - **intruder** — 5 notizie
 - **jfrog** — 10 notizie
 - **kev** — 88 notizie
-- **krebsonsecurity** — 11 notizie
+- **krebsonsecurity** — 12 notizie
 - **malwarebytes** — 33 notizie
 - **metasploit** — 7 notizie
 - **metasploit_blog** — 4 notizie
@@ -540,6 +540,7 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | malwarebytes | If your phone is lost or stolen, do these 5 things first |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | osssec | IO-Socket-SSL versions before 2.100 for Perl (3 CVEs) |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | bleeping_gnews | Hidden Claude Code data collector used on less than 10% of users |
+| [2026-12-29](2026-12-29.md) | Scartata | malware | krebsonsecurity | Happy 17th Birthday to KrebsOnSecurity.com |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | securityweek_gnews | HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | thn | Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | cyberscoop | Hackers made off with Google’s AI code, company says in SEC disclosure |

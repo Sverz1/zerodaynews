@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T23:15:03Z",
+  "generatedAt": "2026-12-29T23:23:31Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.5,
@@ -249,7 +249,7 @@
       "weight": 82
     },
     "cybersecurity360": {
-      "avg_score": 28.8,
+      "avg_score": 28.7,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -534,15 +534,15 @@
       "weight": 100
     },
     "krebsonsecurity": {
-      "avg_score": 31.0,
+      "avg_score": 28.4,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
-      "discarded": 0,
+      "discarded": 1,
       "hot": 0,
-      "items": 11,
+      "items": 12,
       "kept": 11,
-      "kept_ratio": 1.0,
+      "kept_ratio": 0.917,
       "kind": "specialist_press",
       "name": "KrebsOnSecurity",
       "poc_items": 0,
@@ -667,7 +667,7 @@
       "weight": 84
     },
     "osssec": {
-      "avg_score": 47.8,
+      "avg_score": 47.7,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 94,
