@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T05:43:23Z",
+  "generatedAt": "2026-12-29T06:04:03Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 27.6,
@@ -781,7 +781,7 @@
       "weight": 72
     },
     "record": {
-      "avg_score": 33.4,
+      "avg_score": 33.3,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
@@ -793,10 +793,10 @@
       "kind": "independent_press",
       "name": "The Record",
       "poc_items": 1,
-      "primary_stories": 2,
+      "primary_stories": 3,
       "role": "reporting",
       "status": "supplemental",
-      "stories": 6,
+      "stories": 7,
       "weight": 82
     },
     "ret2": {
@@ -819,7 +819,7 @@
       "weight": 84
     },
     "sansisc": {
-      "avg_score": 25.0,
+      "avg_score": 24.9,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -1009,22 +1009,22 @@
       "weight": 72
     },
     "thecyberexpress": {
-      "avg_score": 40.6,
+      "avg_score": 40.7,
       "breaking": 1,
       "commercial_interest": false,
       "cve_items": 4,
       "discarded": 1,
       "hot": 3,
-      "items": 21,
-      "kept": 20,
-      "kept_ratio": 0.952,
+      "items": 22,
+      "kept": 21,
+      "kept_ratio": 0.955,
       "kind": "independent_press",
       "name": "The Cyber Express",
       "poc_items": 4,
       "primary_stories": 2,
       "role": "reporting",
       "status": "supplemental",
-      "stories": 6,
+      "stories": 7,
       "weight": 82
     },
     "thedfirreport": {

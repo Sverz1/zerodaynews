@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-29T05:40:54.569706Z
-- Notizie: 1997 · selezionate: 1851 · scartate: 146
+- Snapshot: 2026-12-29T06:01:18.987631Z
+- Notizie: 1998 · selezionate: 1852 · scartate: 146
 - Notizie con PoC: 156 · link PoC archiviati: 5021
 - PoC locali: 1345
 
 ## Giorni
 
-- [2026-12-29](2026-12-29.md) — 16 notizie
+- [2026-12-29](2026-12-29.md) — 17 notizie
 - [2026-12-28](2026-12-28.md) — 116 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
@@ -73,11 +73,11 @@
 - **breach** — 383 notizie
 - **cloud** — 208 notizie
 - **crypto** — 123 notizie
-- **difesa** — 359 notizie
-- **identita** — 151 notizie
-- **malware** — 668 notizie
+- **difesa** — 360 notizie
+- **identita** — 152 notizie
+- **malware** — 669 notizie
 - **mobile** — 90 notizie
-- **network** — 200 notizie
+- **network** — 201 notizie
 - **ot** — 46 notizie
 - **policy** — 154 notizie
 - **redteam** — 627 notizie
@@ -85,7 +85,7 @@
 - **supply** — 54 notizie
 - **threatintel** — 6 notizie
 - **vulnerabilita** — 865 notizie
-- **webapp** — 298 notizie
+- **webapp** — 299 notizie
 
 ## Fonti
 
@@ -138,7 +138,7 @@
 - **sysdig** — 29 notizie
 - **talos** — 15 notizie
 - **tenable** — 14 notizie
-- **thecyberexpress** — 21 notizie
+- **thecyberexpress** — 22 notizie
 - **thedfirreport** — 1 notizie
 - **theregister** — 55 notizie
 - **thn** — 114 notizie
@@ -484,6 +484,7 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | thn | Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers |
 | [2026-12-29](2026-12-29.md) | Selezionata | mobile | thn | Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens |
 | [2026-12-29](2026-12-29.md) | Selezionata | breach | thn | Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation |
+| [2026-12-29](2026-12-29.md) | Selezionata | malware | thecyberexpress | Christmas Eve Cyberattack Takes University of Arizona Offline, Delays Winter Classes |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | osssec | CVE-2026-160917: Net::SAML2 versions from 0.86 before 0.91 for Perl allow SAML authentication bypass via an IdP-signed element nested in a forged Assertion when part of the Response is encrypted |
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | helpnet | Automation overtakes humans in responding to high-impact security incidents |
 | [2026-12-29](2026-12-29.md) | Selezionata | mobile | thecyberexpress | Apple TLS Flaw Exposes iPhone and Mac Traffic to Interception |

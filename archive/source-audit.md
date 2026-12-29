@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-29T05:43:23Z
+Generated: 2026-12-29T06:04:03Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -19,7 +19,7 @@ Generated: 2026-12-29T05:43:23Z
 | Hacker News (hackernews) | aggregator | discovery | 74 | 40 | 34 | 0 | 0 | 0 | 14.5 | 5 |
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 41 | 36 | 5 | 0 | 0 | 0 | 28.3 | 2 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 35 | 35 | 0 | 0 | 0 | 0 | 29.0 | 2 |
-| The Record (record) | independent_press | supplemental | 33 | 33 | 0 | 0 | 0 | 1 | 33.4 | 6 |
+| The Record (record) | independent_press | supplemental | 33 | 33 | 0 | 0 | 0 | 1 | 33.3 | 7 |
 | CISA (cisa) | authority | core | 31 | 31 | 0 | 1 | 6 | 9 | 65.0 | 5 |
 | Hackread (hackread) | independent_press | supplemental | 35 | 28 | 7 | 0 | 0 | 1 | 27.6 | 3 |
 | Wired Security (wired) | independent_press | supplemental | 30 | 28 | 2 | 0 | 0 | 0 | 26.6 | 0 |
@@ -27,7 +27,7 @@ Generated: 2026-12-29T05:43:23Z
 | Sysdig (sysdig) | commercial_research | supplemental | 29 | 27 | 2 | 0 | 0 | 4 | 33.1 | 4 |
 | Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 25 | 25 | 0 | 0 | 0 | 0 | 27.6 | 2 |
 | CyberScoop (cyberscoop) | independent_press | supplemental | 23 | 23 | 0 | 0 | 0 | 0 | 30.3 | 2 |
-| The Cyber Express (thecyberexpress) | independent_press | supplemental | 21 | 20 | 1 | 1 | 3 | 4 | 40.6 | 6 |
+| The Cyber Express (thecyberexpress) | independent_press | supplemental | 22 | 21 | 1 | 1 | 3 | 4 | 40.7 | 7 |
 | Unit 42 (unit42) | commercial_research | supplemental | 20 | 19 | 1 | 0 | 1 | 2 | 35.1 | 3 |
 | Check Point Research (checkpoint) | commercial_research | supplemental | 18 | 18 | 0 | 0 | 1 | 2 | 33.2 | 1 |
 | Rapid7 (rapid7) | commercial_research | supplemental | 21 | 18 | 3 | 0 | 4 | 7 | 46.3 | 2 |
@@ -46,7 +46,7 @@ Generated: 2026-12-29T05:43:23Z
 | KrebsOnSecurity (krebsonsecurity) | specialist_press | supplemental | 11 | 11 | 0 | 0 | 0 | 0 | 31.0 | 1 |
 | PortSwigger Research (portswiggerresearch) | research | supplemental | 11 | 11 | 0 | 0 | 0 | 0 | 32.7 | 0 |
 | Qualys (qualys) | commercial_research | supplemental | 12 | 11 | 1 | 0 | 0 | 2 | 33.6 | 1 |
-| SANS ISC (sansisc) | research | supplemental | 11 | 11 | 0 | 0 | 0 | 0 | 25.0 | 0 |
+| SANS ISC (sansisc) | research | supplemental | 11 | 11 | 0 | 0 | 0 | 0 | 24.9 | 0 |
 | JFrog (jfrog) | commercial_research | supplemental | 10 | 10 | 0 | 0 | 0 | 0 | 29.4 | 0 |
 | Hack The Box (hackthebox) | commercial_research | supplemental | 10 | 9 | 1 | 0 | 1 | 1 | 31.2 | 1 |
 | Trail of Bits (trailofbits) | research | supplemental | 9 | 9 | 0 | 0 | 0 | 2 | 40.0 | 2 |
