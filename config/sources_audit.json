@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T15:44:14Z",
+  "generatedAt": "2026-12-30T15:54:33Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.8,
@@ -59,14 +59,14 @@
       "weight": 72
     },
     "bleeping_gnews": {
-      "avg_score": 28.3,
+      "avg_score": 28.4,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
       "discarded": 17,
       "hot": 0,
-      "items": 200,
-      "kept": 183,
+      "items": 201,
+      "kept": 184,
       "kept_ratio": 0.915,
       "kind": "aggregator",
       "name": "BleepingComputer",
@@ -116,7 +116,7 @@
       "weight": 100
     },
     "checkpoint": {
-      "avg_score": 33.0,
+      "avg_score": 32.9,
       "breaking": 0,
       "commercial_interest": true,
       "cve_items": 2,
@@ -819,15 +819,15 @@
       "weight": 84
     },
     "sansisc": {
-      "avg_score": 25.4,
+      "avg_score": 23.5,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
-      "discarded": 0,
+      "discarded": 1,
       "hot": 0,
-      "items": 12,
+      "items": 13,
       "kept": 12,
-      "kept_ratio": 1.0,
+      "kept_ratio": 0.923,
       "kind": "research",
       "name": "SANS ISC",
       "poc_items": 0,

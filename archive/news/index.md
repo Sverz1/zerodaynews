@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-30T15:40:56.049537Z
-- Notizie: 2130 · selezionate: 1973 · scartate: 157
+- Snapshot: 2026-12-30T15:50:55.200030Z
+- Notizie: 2132 · selezionate: 1974 · scartate: 158
 - Notizie con PoC: 164 · link PoC archiviati: 4791
 - PoC locali: 1371
 
 ## Giorni
 
-- [2026-12-30](2026-12-30.md) — 43 notizie
+- [2026-12-30](2026-12-30.md) — 45 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
@@ -67,21 +67,21 @@
 
 ## Categorie
 
-- **ai** — 512 notizie
+- **ai** — 513 notizie
 - **altro** — 87 notizie
 - **analisi** — 2 notizie
 - **breach** — 409 notizie
-- **cloud** — 221 notizie
+- **cloud** — 222 notizie
 - **crypto** — 132 notizie
 - **difesa** — 381 notizie
 - **identita** — 166 notizie
-- **malware** — 713 notizie
+- **malware** — 714 notizie
 - **mobile** — 101 notizie
 - **network** — 222 notizie
 - **ot** — 50 notizie
 - **policy** — 162 notizie
 - **redteam** — 671 notizie
-- **ricerca** — 261 notizie
+- **ricerca** — 262 notizie
 - **supply** — 57 notizie
 - **threatintel** — 6 notizie
 - **vulnerabilita** — 916 notizie
@@ -91,7 +91,7 @@
 
 - **agendadigitale** — 30 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 200 notizie
+- **bleeping_gnews** — 201 notizie
 - **bleeping_mobile** — 22 notizie
 - **certagid** — 16 notizie
 - **checkpoint** — 18 notizie
@@ -128,7 +128,7 @@
 - **qualys** — 12 notizie
 - **rapid7** — 21 notizie
 - **record** — 42 notizie
-- **sansisc** — 12 notizie
+- **sansisc** — 13 notizie
 - **securelist** — 14 notizie
 - **securityaffairs** — 65 notizie
 - **securityweek_gnews** — 158 notizie
@@ -506,6 +506,7 @@
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | Re: [musl] CVE-2026-107891: musl libc: multiple integer overflow in regcomp, possibly leading to incorrect allocation sizes and out-of-bounds heap writes |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | Re: CVE-2026-157840 "ConfusedTCP": Linux remote kernel memory corruption on default configuration from v3.6 (2012-09-30) to v7.4 |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | helpnet | Phishers favor free services provided by Google and Cloudflare |
+| [2026-12-30](2026-12-30.md) | Scartata | ricerca | sansisc | People Remember how you Make them Feel, (Wed, Dec 30th) |
 | [2026-12-30](2026-12-30.md) | Selezionata | mobile | securityaffairs | P7 iPhone Stealer Hides C2 Servers Inside Nike, Facebook and Telegram Logos |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | OVE-20261229-0001: musl libc: elevation from CAP_NET_ADMIN to code execution in processes using if_nameindex/getifaddrs |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | thn | New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions |
@@ -520,6 +521,7 @@
 | [2026-12-30](2026-12-30.md) | Selezionata | policy | cyberscoop | How AI can help federal cyber defenders outpace adversaries |
 | [2026-12-30](2026-12-30.md) | Scartata | difesa | helpnet | Hottest cybersecurity open-source tools of the month: December 2026 |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | thn | Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds |
+| [2026-12-30](2026-12-30.md) | Selezionata | cloud | bleeping_gnews | Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes |
 | [2026-12-30](2026-12-30.md) | Selezionata | breach | securityaffairs | Cybercrime in 2026: An Industry That Keeps Breaking Records |
 | [2026-12-30](2026-12-30.md) | Selezionata | difesa | cybersecurity360 | Cyber security in Europa: cosa cambia tra CSA, RED e CRA |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | thecyberexpress | Cyber Incidents at RBI-Regulated Entities More Than Double to 384 in 2026 as Losses Hit ₹419 Crore |
