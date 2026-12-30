@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-30T21:41:12.286475Z
-- Notizie: 2153 · selezionate: 1993 · scartate: 160
+- Snapshot: 2026-12-30T21:50:56.854424Z
+- Notizie: 2158 · selezionate: 1998 · scartate: 160
 - Notizie con PoC: 168 · link PoC archiviati: 4806
 - PoC locali: 1377
 
 ## Giorni
 
-- [2026-12-30](2026-12-30.md) — 67 notizie
+- [2026-12-30](2026-12-30.md) — 72 notizie
 - [2026-12-29](2026-12-29.md) — 115 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
@@ -67,25 +67,25 @@
 
 ## Categorie
 
-- **ai** — 517 notizie
+- **ai** — 518 notizie
 - **altro** — 87 notizie
 - **analisi** — 2 notizie
 - **breach** — 413 notizie
-- **cloud** — 222 notizie
+- **cloud** — 223 notizie
 - **crypto** — 132 notizie
-- **difesa** — 383 notizie
+- **difesa** — 384 notizie
 - **identita** — 166 notizie
 - **malware** — 719 notizie
 - **mobile** — 101 notizie
-- **network** — 222 notizie
+- **network** — 223 notizie
 - **ot** — 50 notizie
 - **policy** — 167 notizie
-- **redteam** — 676 notizie
-- **ricerca** — 261 notizie
+- **redteam** — 681 notizie
+- **ricerca** — 262 notizie
 - **supply** — 57 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 929 notizie
-- **webapp** — 310 notizie
+- **vulnerabilita** — 933 notizie
+- **webapp** — 311 notizie
 
 ## Fonti
 
@@ -99,7 +99,7 @@
 - **cisanews** — 4 notizie
 - **citizenlab** — 12 notizie
 - **cloudflareblog** — 15 notizie
-- **crowdstrike** — 12 notizie
+- **crowdstrike** — 13 notizie
 - **cyberscoop** — 28 notizie
 - **cybersecurity360** — 56 notizie
 - **darkreading** — 75 notizie
@@ -121,7 +121,7 @@
 - **metasploit_blog** — 4 notizie
 - **microsoft_security** — 18 notizie
 - **offsec** — 16 notizie
-- **osssec** — 128 notizie
+- **osssec** — 132 notizie
 - **portswiggerresearch** — 11 notizie
 - **projectdiscovery** — 1 notizie
 - **projectzero** — 5 notizie
@@ -195,6 +195,7 @@
 - **CVE-2026-107760** — 1 notizie
 - **CVE-2026-107891** — 1 notizie
 - **CVE-2026-107919** — 1 notizie
+- **CVE-2026-108692** — 1 notizie
 - **CVE-2026-109618** — 2 notizie
 - **CVE-2026-109619** — 1 notizie
 - **CVE-2026-110271** — 1 notizie
@@ -322,6 +323,7 @@
 - **CVE-2026-141098** — 1 notizie
 - **CVE-2026-141110** — 1 notizie
 - **CVE-2026-141361** — 1 notizie
+- **CVE-2026-141983** — 1 notizie
 - **CVE-2026-142119** — 1 notizie
 - **CVE-2026-142383** — 3 notizie
 - **CVE-2026-142467** — 1 notizie
@@ -438,6 +440,7 @@
 - **CVE-2026-160619** — 2 notizie
 - **CVE-2026-160620** — 1 notizie
 - **CVE-2026-160621** — 1 notizie
+- **CVE-2026-160795** — 1 notizie
 - **CVE-2026-160917** — 1 notizie
 - **CVE-2026-161211** — 2 notizie
 - **CVE-2026-161219** — 1 notizie
@@ -462,8 +465,10 @@
 - **CVE-2026-50057** — 1 notizie
 - **CVE-2026-52728** — 2 notizie
 - **CVE-2026-52910** — 1 notizie
+- **CVE-2026-56780** — 1 notizie
 - **CVE-2026-58072** — 1 notizie
 - **CVE-2026-58073** — 1 notizie
+- **CVE-2026-58167** — 1 notizie
 - **CVE-2026-61500** — 1 notizie
 - **CVE-2026-65320** — 1 notizie
 - **CVE-2026-65321** — 1 notizie
@@ -509,23 +514,26 @@
 | [2026-12-30](2026-12-30.md) | Scartata | difesa | microsoft_security | Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks |
 | [2026-12-30](2026-12-30.md) | Selezionata | mobile | thn | Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos |
 | [2026-12-30](2026-12-30.md) | Scartata | ricerca | snyk | The Proof Is in the Pudding: The Best of Snyk Content in 2026 |
+| [2026-12-30](2026-12-30.md) | Scartata | difesa | crowdstrike | Stop Agentic Offensive Frameworks with the Falcon Platform |
 | [2026-12-30](2026-12-30.md) | Selezionata | breach | record | Snap to pay $350 million and make sweeping changes in deal over child safety harms |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | record | Slovakia confirms cyberattack on government systems |
 | [2026-12-30](2026-12-30.md) | Selezionata | breach | record | Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | helpnet | Security teams rate human threat hunters above LLMs for catching new attacks |
 | [2026-12-30](2026-12-30.md) | Selezionata | policy | record | Rhode Island cancels New Year court dates after cyberattack |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | Re: [musl] CVE-2026-107891: musl libc: multiple integer overflow in regcomp, possibly leading to incorrect allocation sizes and out-of-bounds heap writes |
-| [2026-12-30](2026-12-30.md) | Scartata | vulnerabilita | osssec | Re: The GNU C Library security advisories update for 2026-12-08 |
+| [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | Re: The GNU C Library security advisories update for 2026-12-08 |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | Re: CVE-2026-157840 "ConfusedTCP": Linux remote kernel memory corruption on default configuration from v3.6 (2012-09-30) to v7.4 |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | bleeping_gnews | Princess Cruises phishing emails use real customer booking data |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | helpnet | Phishers favor free services provided by Google and Cloudflare |
 | [2026-12-30](2026-12-30.md) | Scartata | ricerca | sansisc | People Remember how you Make them Feel, (Wed, Dec 30th) |
 | [2026-12-30](2026-12-30.md) | Selezionata | mobile | securityaffairs | P7 iPhone Stealer Hides C2 Servers Inside Nike, Facebook and Telegram Logos |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | OVE-20261229-0001: musl libc: elevation from CAP_NET_ADMIN to code execution in processes using if_nameindex/getifaddrs |
+| [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | Nightingale <= v9.3.0: unauthenticated OpenSearch proxy routes and dashboard annotations (vciy-2026-0004) |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | thn | New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | bleeping_gnews | New BunkerBuster Linux kernel flaw lets attackers bypass firewalls |
 | [2026-12-30](2026-12-30.md) | Selezionata | cloud | cybersecurity360 | NIS2 e supply chain: il framework per valutare i fornitori critici |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | Mojolicious for Perl (69 CVEs) |
+| [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | Modoboa < 2.12.0: incomplete CVE-2026-56780 fix (vciy-2026-0005) |
 | [2026-12-30](2026-12-30.md) | Selezionata | breach | securityaffairs | Leaked.cx shuts down after massive data breach exposed 325,000 accounts |
 | [2026-12-30](2026-12-30.md) | Selezionata | difesa | agendadigitale | LLMjacking, il furto che fa pagare alle imprese l’AI usata dai criminali |
 | [2026-12-30](2026-12-30.md) | Selezionata | breach | thecyberexpress | Japan’s My Number Portal Breach May Have Exposed 300,000 People’s Data |
@@ -545,6 +553,8 @@
 | [2026-12-30](2026-12-30.md) | Selezionata | mobile | bleeping_mobile | Coinbase says Christmas Day hack didn't affect customer funds |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | bleeping_gnews | Coinbase says Christmas Day hack didn't affect customer funds |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | unit42 | Clear Rules, Creative Excuses: What Using ARTEX Teaches Us About Guardrails |
+| [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | CVE-2026-160795 SOGo/SOPE web server path traversal allows unauthenticated file read |
+| [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | CVE-2026-141983: CordysCRM <= v1.9.7: incomplete CVE-2026-108692 fix in ModuleFieldController (vciy-2026-0006) |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | CVE-2026-114632: Audio::Scan versions before 1.15 for Perl read out of bounds when scanning a file with a crafted APE tag |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | securityweek_gnews | CISA Urges Immediate Patching of Seven Exploited Vulnerabilities |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | kev | CISA KEV: Trellix Trellix HX Console - CVE-2026-13403 |
@@ -1246,8 +1256,8 @@
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | helpnet | Your browser tabs can spy on each other through the GPU |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | thn | Your Post-Quantum Migration Needs Five Deadlines |
 | [2026-12-21](2026-12-21.md) | Selezionata | ricerca | sysdig | Your AI agents are grading their own homework |
-| [2026-12-21](2026-12-21.md) | Selezionata | breach | bleeping_gnews | Yazio data breach exposes personal data of 26.5 million users |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | bleeping_mobile | Yazio data breach exposes personal data of 26.5 million users |
+| [2026-12-21](2026-12-21.md) | Selezionata | breach | bleeping_gnews | Yazio data breach exposes personal data of 26.5 million users |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | helpnet | Why fake a customer when you can hijack a real one? |
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | bleeping_gnews | Why Infostealer-Stolen Passwords Outlive the Infection |
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | hackread | What Happens to Agentic AI Security When Nobody Owns the Agent? |
