@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-30T17:23:47Z
+Generated: 2026-12-30T17:34:41Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -25,7 +25,7 @@ Generated: 2026-12-30T17:23:47Z
 | Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 34 | 29 | 5 | 0 | 0 | 0 | 25.1 | 6 |
 | Wired Security (wired) | independent_press | supplemental | 32 | 29 | 3 | 0 | 0 | 0 | 25.7 | 0 |
 | CyberScoop (cyberscoop) | independent_press | supplemental | 28 | 28 | 0 | 0 | 0 | 0 | 31.4 | 3 |
-| Hackread (hackread) | independent_press | supplemental | 36 | 28 | 8 | 0 | 0 | 1 | 26.3 | 3 |
+| Hackread (hackread) | independent_press | supplemental | 36 | 28 | 8 | 0 | 0 | 1 | 26.2 | 3 |
 | Sysdig (sysdig) | commercial_research | supplemental | 29 | 27 | 2 | 0 | 0 | 4 | 33.1 | 4 |
 | The Cyber Express (thecyberexpress) | independent_press | supplemental | 26 | 25 | 1 | 1 | 3 | 4 | 40.0 | 7 |
 | BleepingComputer Mobile (bleeping_mobile) | specialist_press | supplemental | 23 | 22 | 1 | 0 | 0 | 0 | 32.5 | 15 |
