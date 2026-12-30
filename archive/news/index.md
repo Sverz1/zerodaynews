@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-30T03:20:51.997535Z
-- Notizie: 2088 · selezionate: 1934 · scartate: 154
+- Snapshot: 2026-12-30T03:31:12.910922Z
+- Notizie: 2089 · selezionate: 1935 · scartate: 154
 - Notizie con PoC: 160 · link PoC archiviati: 4756
 - PoC locali: 1362
 
 ## Giorni
 
-- [2026-12-30](2026-12-30.md) — 5 notizie
+- [2026-12-30](2026-12-30.md) — 6 notizie
 - [2026-12-29](2026-12-29.md) — 113 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
@@ -70,11 +70,11 @@
 - **ai** — 499 notizie
 - **altro** — 87 notizie
 - **analisi** — 2 notizie
-- **breach** — 397 notizie
+- **breach** — 398 notizie
 - **cloud** — 218 notizie
 - **crypto** — 127 notizie
 - **difesa** — 374 notizie
-- **identita** — 158 notizie
+- **identita** — 159 notizie
 - **malware** — 694 notizie
 - **mobile** — 97 notizie
 - **network** — 218 notizie
@@ -85,7 +85,7 @@
 - **supply** — 55 notizie
 - **threatintel** — 6 notizie
 - **vulnerabilita** — 906 notizie
-- **webapp** — 304 notizie
+- **webapp** — 305 notizie
 
 ## Fonti
 
@@ -141,7 +141,7 @@
 - **thecyberexpress** — 24 notizie
 - **thedfirreport** — 1 notizie
 - **theregister** — 55 notizie
-- **thn** — 123 notizie
+- **thn** — 124 notizie
 - **trailofbits** — 9 notizie
 - **unit42** — 20 notizie
 - **watchtowr** — 1 notizie
@@ -497,6 +497,7 @@
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | OVE-20261229-0001: musl libc: elevation from CAP_NET_ADMIN to code execution in processes using if_nameindex/getifaddrs |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | Mojolicious for Perl (69 CVEs) |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | CVE-2026-114632: Audio::Scan versions before 1.15 for Perl read out of bounds when scanning a file with a crafted APE tag |
+| [2026-12-30](2026-12-30.md) | Selezionata | breach | thn | Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | osssec | rsyslog: 5 security advisories published 2026-12-29 |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thn | mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server |
 | [2026-12-29](2026-12-29.md) | Selezionata | breach | record | Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach |
