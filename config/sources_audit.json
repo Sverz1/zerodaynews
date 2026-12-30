@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T05:41:42Z",
+  "generatedAt": "2026-12-30T05:45:23Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.4,
@@ -420,15 +420,15 @@
       "weight": 72
     },
     "helpnet": {
-      "avg_score": 28.0,
+      "avg_score": 27.7,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 2,
-      "discarded": 8,
+      "discarded": 9,
       "hot": 2,
-      "items": 66,
+      "items": 67,
       "kept": 58,
-      "kept_ratio": 0.879,
+      "kept_ratio": 0.866,
       "kind": "specialist_press",
       "name": "Help Net Security",
       "poc_items": 2,
@@ -1047,7 +1047,7 @@
       "weight": 78
     },
     "theregister": {
-      "avg_score": 32.5,
+      "avg_score": 32.6,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 3,
