@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-30T08:10:58.375360Z
-- Notizie: 2099 · selezionate: 1944 · scartate: 155
+- Snapshot: 2026-12-30T08:20:54.852697Z
+- Notizie: 2100 · selezionate: 1945 · scartate: 155
 - Notizie con PoC: 163 · link PoC archiviati: 4761
 - PoC locali: 1364
 
 ## Giorni
 
-- [2026-12-30](2026-12-30.md) — 14 notizie
+- [2026-12-30](2026-12-30.md) — 15 notizie
 - [2026-12-29](2026-12-29.md) — 114 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
@@ -72,15 +72,15 @@
 - **analisi** — 2 notizie
 - **breach** — 401 notizie
 - **cloud** — 220 notizie
-- **crypto** — 127 notizie
+- **crypto** — 128 notizie
 - **difesa** — 375 notizie
-- **identita** — 160 notizie
-- **malware** — 699 notizie
-- **mobile** — 97 notizie
+- **identita** — 161 notizie
+- **malware** — 700 notizie
+- **mobile** — 98 notizie
 - **network** — 219 notizie
 - **ot** — 49 notizie
 - **policy** — 158 notizie
-- **redteam** — 666 notizie
+- **redteam** — 667 notizie
 - **ricerca** — 257 notizie
 - **supply** — 55 notizie
 - **threatintel** — 6 notizie
@@ -141,7 +141,7 @@
 - **thecyberexpress** — 24 notizie
 - **thedfirreport** — 1 notizie
 - **theregister** — 55 notizie
-- **thn** — 125 notizie
+- **thn** — 126 notizie
 - **trailofbits** — 9 notizie
 - **unit42** — 20 notizie
 - **watchtowr** — 1 notizie
@@ -494,6 +494,7 @@
 | --- | --- | --- | --- | --- |
 | [2026-12-30](2026-12-30.md) | Selezionata | breach | securityweek_gnews | ezTaxReturn Data Breach Impacts 2.6 Million People |
 | [2026-12-30](2026-12-30.md) | Selezionata | altro | darkreading | Why One-Size-Fits-All AI Governance Fails in APAC |
+| [2026-12-30](2026-12-30.md) | Selezionata | mobile | thn | Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | helpnet | Security teams rate human threat hunters above LLMs for catching new attacks |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | Re: [musl] CVE-2026-107891: musl libc: multiple integer overflow in regcomp, possibly leading to incorrect allocation sizes and out-of-bounds heap writes |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | Re: CVE-2026-157840 "ConfusedTCP": Linux remote kernel memory corruption on default configuration from v3.6 (2012-09-30) to v7.4 |
