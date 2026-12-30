@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-30T13:20:57.325341Z
-- Notizie: 2117 · selezionate: 1960 · scartate: 157
+- Snapshot: 2026-12-30T13:31:33.730435Z
+- Notizie: 2120 · selezionate: 1963 · scartate: 157
 - Notizie con PoC: 163 · link PoC archiviati: 4761
 - PoC locali: 1364
 
 ## Giorni
 
-- [2026-12-30](2026-12-30.md) — 30 notizie
+- [2026-12-30](2026-12-30.md) — 33 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
@@ -75,7 +75,7 @@
 - **crypto** — 132 notizie
 - **difesa** — 379 notizie
 - **identita** — 164 notizie
-- **malware** — 706 notizie
+- **malware** — 709 notizie
 - **mobile** — 100 notizie
 - **network** — 220 notizie
 - **ot** — 49 notizie
@@ -84,14 +84,14 @@
 - **ricerca** — 261 notizie
 - **supply** — 56 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 911 notizie
+- **vulnerabilita** — 912 notizie
 - **webapp** — 306 notizie
 
 ## Fonti
 
 - **agendadigitale** — 30 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 197 notizie
+- **bleeping_gnews** — 198 notizie
 - **bleeping_mobile** — 21 notizie
 - **certagid** — 16 notizie
 - **checkpoint** — 18 notizie
@@ -116,7 +116,7 @@
 - **jfrog** — 10 notizie
 - **kev** — 88 notizie
 - **krebsonsecurity** — 12 notizie
-- **malwarebytes** — 33 notizie
+- **malwarebytes** — 34 notizie
 - **metasploit** — 7 notizie
 - **metasploit_blog** — 4 notizie
 - **microsoft_security** — 17 notizie
@@ -127,7 +127,7 @@
 - **projectzero** — 5 notizie
 - **qualys** — 12 notizie
 - **rapid7** — 21 notizie
-- **record** — 41 notizie
+- **record** — 42 notizie
 - **sansisc** — 12 notizie
 - **securelist** — 14 notizie
 - **securityaffairs** — 64 notizie
@@ -497,6 +497,7 @@
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | securityaffairs | Two Students Hack Starlink Dishes Without Physical Access |
 | [2026-12-30](2026-12-30.md) | Selezionata | mobile | thn | Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos |
 | [2026-12-30](2026-12-30.md) | Scartata | ricerca | snyk | The Proof Is in the Pudding: The Best of Snyk Content in 2026 |
+| [2026-12-30](2026-12-30.md) | Selezionata | malware | record | Slovakia confirms cyberattack on government systems |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | helpnet | Security teams rate human threat hunters above LLMs for catching new attacks |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | Re: [musl] CVE-2026-107891: musl libc: multiple integer overflow in regcomp, possibly leading to incorrect allocation sizes and out-of-bounds heap writes |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | Re: CVE-2026-157840 "ConfusedTCP": Linux remote kernel memory corruption on default configuration from v3.6 (2012-09-30) to v7.4 |
@@ -522,6 +523,8 @@
 | [2026-12-30](2026-12-30.md) | Selezionata | breach | thn | Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials |
 | [2026-12-30](2026-12-30.md) | Selezionata | breach | record | AI agents breached dozens of systems in Uzbekistan hacking campaign |
 | [2026-12-30](2026-12-30.md) | Selezionata | policy | wired | AI Agents Are Destroying Online Privacy in Entirely New Ways |
+| [2026-12-30](2026-12-30.md) | Selezionata | malware | malwarebytes | 5 hard lessons in cybersecurity from 2026 |
+| [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | bleeping_gnews | 26-year-old Linux glibc flaw gives hackers root on most distros |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | osssec | rsyslog: 5 security advisories published 2026-12-29 |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thn | mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server |
 | [2026-12-29](2026-12-29.md) | Selezionata | breach | record | Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach |
