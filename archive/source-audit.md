@@ -1,20 +1,20 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-30T05:23:12Z
+Generated: 2026-12-30T05:41:42Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 229 | 227 | 2 | 0 | 1 | 1 | 32.2 | 11 |
 | BleepingComputer (bleeping_gnews) | aggregator | discovery | 196 | 179 | 17 | 0 | 0 | 0 | 28.3 | 32 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 155 | 146 | 9 | 0 | 0 | 0 | 28.0 | 20 |
-| oss-sec (osssec) | community | supplemental | 128 | 125 | 3 | 0 | 0 | 4 | 47.7 | 6 |
-| The Hacker News (thn) | specialist_press | supplemental | 124 | 123 | 1 | 1 | 9 | 18 | 41.6 | 28 |
-| CISA KEV (kev) | authority | core | 88 | 88 | 0 | 0 | 11 | 58 | 73.1 | 11 |
+| oss-sec (osssec) | community | supplemental | 128 | 125 | 3 | 0 | 0 | 4 | 47.6 | 6 |
+| The Hacker News (thn) | specialist_press | supplemental | 125 | 124 | 1 | 2 | 10 | 19 | 42.0 | 28 |
+| CISA KEV (kev) | authority | core | 88 | 88 | 0 | 0 | 10 | 58 | 73.1 | 11 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 74 | 69 | 5 | 0 | 1 | 1 | 30.9 | 4 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 66 | 58 | 8 | 0 | 2 | 2 | 28.0 | 6 |
 | Security Affairs (securityaffairs) | independent_press | supplemental | 61 | 56 | 5 | 1 | 7 | 12 | 40.4 | 17 |
 | The Register (theregister) | independent_press | supplemental | 55 | 50 | 5 | 0 | 2 | 3 | 32.5 | 9 |
-| Hacker News (hackernews) | aggregator | discovery | 83 | 47 | 36 | 0 | 0 | 0 | 15.3 | 6 |
+| Hacker News (hackernews) | aggregator | discovery | 83 | 47 | 36 | 0 | 0 | 0 | 14.9 | 6 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 51 | 46 | 5 | 0 | 0 | 0 | 27.1 | 5 |
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 49 | 43 | 6 | 0 | 0 | 0 | 28.6 | 3 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 42 | 42 | 0 | 0 | 0 | 1 | 30.2 | 2 |

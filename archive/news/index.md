@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-30T05:20:56.701215Z
-- Notizie: 2090 · selezionate: 1936 · scartate: 154
-- Notizie con PoC: 160 · link PoC archiviati: 4756
+- Snapshot: 2026-12-30T05:31:36.374025Z
+- Notizie: 2091 · selezionate: 1937 · scartate: 154
+- Notizie con PoC: 161 · link PoC archiviati: 4757
 - PoC locali: 1362
 
 ## Giorni
 
-- [2026-12-30](2026-12-30.md) — 7 notizie
+- [2026-12-30](2026-12-30.md) — 8 notizie
 - [2026-12-29](2026-12-29.md) — 113 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
@@ -70,7 +70,7 @@
 - **ai** — 500 notizie
 - **altro** — 87 notizie
 - **analisi** — 2 notizie
-- **breach** — 398 notizie
+- **breach** — 399 notizie
 - **cloud** — 218 notizie
 - **crypto** — 127 notizie
 - **difesa** — 374 notizie
@@ -80,11 +80,11 @@
 - **network** — 218 notizie
 - **ot** — 49 notizie
 - **policy** — 158 notizie
-- **redteam** — 665 notizie
+- **redteam** — 666 notizie
 - **ricerca** — 257 notizie
 - **supply** — 55 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 906 notizie
+- **vulnerabilita** — 907 notizie
 - **webapp** — 305 notizie
 
 ## Fonti
@@ -141,7 +141,7 @@
 - **thecyberexpress** — 24 notizie
 - **thedfirreport** — 1 notizie
 - **theregister** — 55 notizie
-- **thn** — 124 notizie
+- **thn** — 125 notizie
 - **trailofbits** — 9 notizie
 - **unit42** — 20 notizie
 - **watchtowr** — 1 notizie
@@ -154,7 +154,7 @@
 - **CVE-2007-4559** — 1 notizie
 - **CVE-2017-10271** — 1 notizie
 - **CVE-2020-1472** — 1 notizie
-- **CVE-2020-15175** — 2 notizie
+- **CVE-2020-15175** — 3 notizie
 - **CVE-2021-4483** — 1 notizie
 - **CVE-2022-0342** — 3 notizie
 - **CVE-2022-26771** — 3 notizie
@@ -498,6 +498,7 @@
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | OVE-20261229-0001: musl libc: elevation from CAP_NET_ADMIN to code execution in processes using if_nameindex/getifaddrs |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | Mojolicious for Perl (69 CVEs) |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | CVE-2026-114632: Audio::Scan versions before 1.15 for Perl read out of bounds when scanning a file with a crafted APE tag |
+| [2026-12-30](2026-12-30.md) | Selezionata | breach | thn | CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach |
 | [2026-12-30](2026-12-30.md) | Selezionata | breach | thn | Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | osssec | rsyslog: 5 security advisories published 2026-12-29 |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thn | mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server |

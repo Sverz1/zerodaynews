@@ -2668,7 +2668,7 @@
     "last_checked": "2026-12-30",
     "local": "archive/pocs/DANO-AMP/CVE-2024-3094.md",
     "origin": "PoC-in-GitHub",
-    "remote_alive": true,
+    "remote_alive": false,
     "repo": "DANO-AMP/CVE-2024-3094",
     "size": 293,
     "snapshot_kind": "readme",
@@ -6760,7 +6760,7 @@
     "last_checked": "2026-12-30",
     "local": "archive/pocs/Nostraxiten/CVE-2026-61500.md",
     "origin": "PoC-in-GitHub",
-    "remote_alive": true,
+    "remote_alive": false,
     "repo": "Nostraxiten/CVE-2026-61500",
     "size": 301,
     "snapshot_kind": "readme",
@@ -28734,7 +28734,7 @@
     "archive_uploaded_at": "2026-12-30T00:07:18Z",
     "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/5b77baef0f0e42019c8b43ed85f8a0b9.md",
     "captured_at": "2026-12-30",
-    "captured_time": "2026-12-30T05:23:04Z",
+    "captured_time": "2026-12-30T05:36:25Z",
     "cves": [
       "CVE-2020-1472"
     ],
