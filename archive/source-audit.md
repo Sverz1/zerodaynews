@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-30T16:13:28Z
+Generated: 2026-12-30T16:24:23Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -40,7 +40,7 @@ Generated: 2026-12-30T16:13:28Z
 | Securelist (securelist) | commercial_research | supplemental | 14 | 14 | 0 | 0 | 1 | 1 | 34.5 | 0 |
 | Citizen Lab (citizenlab) | research | supplemental | 12 | 12 | 0 | 0 | 0 | 0 | 29.1 | 0 |
 | Cloudflare Blog (cloudflareblog) | official_vendor | core | 15 | 12 | 3 | 0 | 0 | 0 | 27.7 | 1 |
-| SANS ISC (sansisc) | research | supplemental | 13 | 12 | 1 | 0 | 0 | 0 | 23.5 | 0 |
+| SANS ISC (sansisc) | research | supplemental | 13 | 12 | 1 | 0 | 0 | 0 | 23.4 | 0 |
 | Sonatype (sonatype) | commercial_research | supplemental | 12 | 12 | 0 | 0 | 1 | 2 | 38.0 | 0 |
 | Tenable (tenable) | commercial_research | supplemental | 14 | 12 | 2 | 0 | 4 | 5 | 44.3 | 4 |
 | CrowdStrike (crowdstrike) | commercial_research | supplemental | 12 | 11 | 1 | 0 | 2 | 2 | 35.5 | 0 |
