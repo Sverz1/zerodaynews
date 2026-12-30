@@ -1,11 +1,11 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-30T16:48:11Z
+Generated: 2026-12-30T16:53:26Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 229 | 227 | 2 | 0 | 1 | 1 | 32.2 | 11 |
-| BleepingComputer (bleeping_gnews) | aggregator | discovery | 201 | 184 | 17 | 0 | 0 | 0 | 28.4 | 35 |
+| BleepingComputer (bleeping_gnews) | aggregator | discovery | 201 | 184 | 17 | 0 | 0 | 0 | 28.3 | 35 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 158 | 149 | 9 | 0 | 0 | 0 | 28.1 | 21 |
 | The Hacker News (thn) | specialist_press | supplemental | 129 | 128 | 1 | 3 | 11 | 20 | 42.4 | 29 |
 | oss-sec (osssec) | community | supplemental | 128 | 125 | 3 | 0 | 0 | 6 | 47.6 | 6 |
@@ -27,7 +27,7 @@ Generated: 2026-12-30T16:48:11Z
 | CyberScoop (cyberscoop) | independent_press | supplemental | 28 | 28 | 0 | 0 | 0 | 0 | 31.4 | 3 |
 | Hackread (hackread) | independent_press | supplemental | 36 | 28 | 8 | 0 | 0 | 1 | 26.3 | 3 |
 | Sysdig (sysdig) | commercial_research | supplemental | 29 | 27 | 2 | 0 | 0 | 4 | 33.1 | 4 |
-| The Cyber Express (thecyberexpress) | independent_press | supplemental | 26 | 25 | 1 | 1 | 3 | 4 | 40.1 | 7 |
+| The Cyber Express (thecyberexpress) | independent_press | supplemental | 26 | 25 | 1 | 1 | 3 | 4 | 40.0 | 7 |
 | BleepingComputer Mobile (bleeping_mobile) | specialist_press | supplemental | 23 | 22 | 1 | 0 | 0 | 0 | 32.5 | 15 |
 | Unit 42 (unit42) | commercial_research | supplemental | 20 | 19 | 1 | 0 | 1 | 2 | 34.8 | 3 |
 | Check Point Research (checkpoint) | commercial_research | supplemental | 18 | 18 | 0 | 0 | 1 | 2 | 32.9 | 1 |
