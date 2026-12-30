@@ -1,14 +1,14 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-30T08:01:25.857512Z
-- Notizie: 2097 · selezionate: 1942 · scartate: 155
+- Snapshot: 2026-12-30T08:10:58.375360Z
+- Notizie: 2099 · selezionate: 1944 · scartate: 155
 - Notizie con PoC: 163 · link PoC archiviati: 4761
 - PoC locali: 1364
 
 ## Giorni
 
-- [2026-12-30](2026-12-30.md) — 13 notizie
-- [2026-12-29](2026-12-29.md) — 113 notizie
+- [2026-12-30](2026-12-30.md) — 14 notizie
+- [2026-12-29](2026-12-29.md) — 114 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
@@ -67,15 +67,15 @@
 
 ## Categorie
 
-- **ai** — 502 notizie
+- **ai** — 503 notizie
 - **altro** — 87 notizie
 - **analisi** — 2 notizie
 - **breach** — 401 notizie
 - **cloud** — 220 notizie
 - **crypto** — 127 notizie
-- **difesa** — 374 notizie
+- **difesa** — 375 notizie
 - **identita** — 160 notizie
-- **malware** — 698 notizie
+- **malware** — 699 notizie
 - **mobile** — 97 notizie
 - **network** — 219 notizie
 - **ot** — 49 notizie
@@ -89,10 +89,10 @@
 
 ## Fonti
 
-- **agendadigitale** — 28 notizie
+- **agendadigitale** — 29 notizie
 - **amnesty** — 3 notizie
 - **bleeping_gnews** — 196 notizie
-- **bleeping_mobile** — 20 notizie
+- **bleeping_mobile** — 21 notizie
 - **certagid** — 15 notizie
 - **checkpoint** — 18 notizie
 - **cisa** — 31 notizie
@@ -500,6 +500,7 @@
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | helpnet | Phishers favor free services provided by Google and Cloudflare |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | OVE-20261229-0001: musl libc: elevation from CAP_NET_ADMIN to code execution in processes using if_nameindex/getifaddrs |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | Mojolicious for Perl (69 CVEs) |
+| [2026-12-30](2026-12-30.md) | Selezionata | difesa | agendadigitale | LLMjacking, il furto che fa pagare alle imprese l’AI usata dai criminali |
 | [2026-12-30](2026-12-30.md) | Scartata | difesa | helpnet | Hottest cybersecurity open-source tools of the month: December 2026 |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | helpnet | Companies gave AI agents power they’re struggling to take back |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | CVE-2026-114632: Audio::Scan versions before 1.15 for Perl read out of bounds when scanning a file with a crafted APE tag |
@@ -509,6 +510,7 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thn | mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server |
 | [2026-12-29](2026-12-29.md) | Selezionata | breach | record | Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | record | Wyoming latest state to declare state of emergency after series of cyber intrusions |
+| [2026-12-29](2026-12-29.md) | Selezionata | malware | bleeping_mobile | Wyoming declares state of emergency after flood of cyberattacks |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | bleeping_gnews | Wyoming declares state of emergency after flood of cyberattacks |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | fulldisclosure | WinBtrfs - Stack-Based Buffer Overflow in mkbtrfs.exe |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thn | What Happens When Security Teams Give AI a Goal Instead of a Task |
@@ -586,8 +588,8 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | cybersecurity360 | Codice di Gemini 4 Carbon copiato: che cosa rivelano le carte di Google |
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | agendadigitale | Claude Desktop troppo invadente sui PC: ecco cosa poteva leggere |
 | [2026-12-29](2026-12-29.md) | Selezionata | breach | record | Citrix says breach exposed customers’ device management credentials |
-| [2026-12-29](2026-12-29.md) | Selezionata | breach | bleeping_mobile | Citrix discloses breach, urges customers to rotate credentials |
 | [2026-12-29](2026-12-29.md) | Selezionata | breach | bleeping_gnews | Citrix discloses breach, urges customers to rotate credentials |
+| [2026-12-29](2026-12-29.md) | Selezionata | breach | bleeping_mobile | Citrix discloses breach, urges customers to rotate credentials |
 | [2026-12-29](2026-12-29.md) | Selezionata | breach | thn | Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | securityweek_gnews | Citrix Cloud Service Hacked via Known Apache Vulnerability |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thecyberexpress | Christmas Eve Cyberattack Takes University of Arizona Offline, Delays Winter Classes |

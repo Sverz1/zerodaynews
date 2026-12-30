@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-30T08:04:49Z",
+  "generatedAt": "2026-12-30T08:14:01Z",
   "sources": {
     "agendadigitale": {
-      "avg_score": 28.4,
+      "avg_score": 28.7,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
       "discarded": 0,
       "hot": 0,
-      "items": 28,
-      "kept": 28,
+      "items": 29,
+      "kept": 29,
       "kept_ratio": 1.0,
       "kind": "specialist_press",
       "name": "Agenda Digitale Sicurezza",
@@ -71,29 +71,29 @@
       "kind": "aggregator",
       "name": "BleepingComputer",
       "poc_items": 0,
-      "primary_stories": 28,
+      "primary_stories": 29,
       "role": "discovery",
       "status": "discovery",
-      "stories": 32,
+      "stories": 33,
       "weight": 48
     },
     "bleeping_mobile": {
-      "avg_score": 31.8,
+      "avg_score": 32.1,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
       "discarded": 1,
       "hot": 0,
-      "items": 20,
-      "kept": 19,
-      "kept_ratio": 0.95,
+      "items": 21,
+      "kept": 20,
+      "kept_ratio": 0.952,
       "kind": "specialist_press",
       "name": "BleepingComputer Mobile",
       "poc_items": 0,
       "primary_stories": 0,
       "role": "reporting",
       "status": "supplemental",
-      "stories": 12,
+      "stories": 13,
       "weight": 78
     },
     "certagid": {
@@ -363,7 +363,7 @@
       "weight": 90
     },
     "hackernews": {
-      "avg_score": 15.2,
+      "avg_score": 14.8,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -667,7 +667,7 @@
       "weight": 84
     },
     "osssec": {
-      "avg_score": 47.8,
+      "avg_score": 47.7,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 97,
@@ -819,7 +819,7 @@
       "weight": 84
     },
     "sansisc": {
-      "avg_score": 25.6,
+      "avg_score": 25.5,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -1066,7 +1066,7 @@
       "weight": 82
     },
     "thn": {
-      "avg_score": 42.0,
+      "avg_score": 41.9,
       "breaking": 2,
       "commercial_interest": false,
       "cve_items": 22,
