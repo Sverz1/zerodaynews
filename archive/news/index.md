@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-30T18:31:17.786477Z
-- Notizie: 2145 · selezionate: 1987 · scartate: 158
+- Snapshot: 2026-12-30T18:40:52.319365Z
+- Notizie: 2146 · selezionate: 1988 · scartate: 158
 - Notizie con PoC: 167 · link PoC archiviati: 4797
 - PoC locali: 1374
 
 ## Giorni
 
-- [2026-12-30](2026-12-30.md) — 58 notizie
+- [2026-12-30](2026-12-30.md) — 59 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
@@ -70,7 +70,7 @@
 - **ai** — 515 notizie
 - **altro** — 87 notizie
 - **analisi** — 2 notizie
-- **breach** — 409 notizie
+- **breach** — 410 notizie
 - **cloud** — 222 notizie
 - **crypto** — 132 notizie
 - **difesa** — 381 notizie
@@ -127,7 +127,7 @@
 - **projectzero** — 5 notizie
 - **qualys** — 12 notizie
 - **rapid7** — 21 notizie
-- **record** — 42 notizie
+- **record** — 43 notizie
 - **sansisc** — 13 notizie
 - **securelist** — 14 notizie
 - **securityaffairs** — 65 notizie
@@ -507,6 +507,7 @@
 | [2026-12-30](2026-12-30.md) | Selezionata | mobile | thn | Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos |
 | [2026-12-30](2026-12-30.md) | Scartata | ricerca | snyk | The Proof Is in the Pudding: The Best of Snyk Content in 2026 |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | record | Slovakia confirms cyberattack on government systems |
+| [2026-12-30](2026-12-30.md) | Selezionata | breach | record | Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | helpnet | Security teams rate human threat hunters above LLMs for catching new attacks |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | Re: [musl] CVE-2026-107891: musl libc: multiple integer overflow in regcomp, possibly leading to incorrect allocation sizes and out-of-bounds heap writes |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | Re: CVE-2026-157840 "ConfusedTCP": Linux remote kernel memory corruption on default configuration from v3.6 (2012-09-30) to v7.4 |
