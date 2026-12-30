@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-30T15:50:55.200030Z
-- Notizie: 2132 · selezionate: 1974 · scartate: 158
-- Notizie con PoC: 164 · link PoC archiviati: 4791
-- PoC locali: 1371
+- Snapshot: 2026-12-30T16:01:31.049867Z
+- Notizie: 2140 · selezionate: 1982 · scartate: 158
+- Notizie con PoC: 166 · link PoC archiviati: 4795
+- PoC locali: 1373
 
 ## Giorni
 
-- [2026-12-30](2026-12-30.md) — 45 notizie
+- [2026-12-30](2026-12-30.md) — 53 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
@@ -80,11 +80,11 @@
 - **network** — 222 notizie
 - **ot** — 50 notizie
 - **policy** — 162 notizie
-- **redteam** — 671 notizie
+- **redteam** — 673 notizie
 - **ricerca** — 262 notizie
 - **supply** — 57 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 916 notizie
+- **vulnerabilita** — 924 notizie
 - **webapp** — 309 notizie
 
 ## Fonti
@@ -114,7 +114,7 @@
 - **infosecuritymag** — 229 notizie
 - **intruder** — 5 notizie
 - **jfrog** — 10 notizie
-- **kev** — 88 notizie
+- **kev** — 96 notizie
 - **krebsonsecurity** — 12 notizie
 - **malwarebytes** — 34 notizie
 - **metasploit** — 7 notizie
@@ -187,7 +187,8 @@
 - **CVE-2026-103406** — 1 notizie
 - **CVE-2026-103861** — 1 notizie
 - **CVE-2026-105519** — 7 notizie
-- **CVE-2026-107101** — 1 notizie
+- **CVE-2026-107101** — 4 notizie
+- **CVE-2026-107105** — 3 notizie
 - **CVE-2026-107234** — 1 notizie
 - **CVE-2026-107235** — 1 notizie
 - **CVE-2026-107749** — 1 notizie
@@ -287,6 +288,7 @@
 - **CVE-2026-133324** — 1 notizie
 - **CVE-2026-133469** — 1 notizie
 - **CVE-2026-133968** — 1 notizie
+- **CVE-2026-13403** — 3 notizie
 - **CVE-2026-134590** — 1 notizie
 - **CVE-2026-134624** — 1 notizie
 - **CVE-2026-134905** — 1 notizie
@@ -362,6 +364,7 @@
 - **CVE-2026-149377** — 1 notizie
 - **CVE-2026-149378** — 1 notizie
 - **CVE-2026-149556** — 1 notizie
+- **CVE-2026-149566** — 1 notizie
 - **CVE-2026-149590** — 1 notizie
 - **CVE-2026-149701** — 1 notizie
 - **CVE-2026-149784** — 1 notizie
@@ -427,8 +430,9 @@
 - **CVE-2026-160589** — 1 notizie
 - **CVE-2026-160590** — 1 notizie
 - **CVE-2026-160591** — 2 notizie
-- **CVE-2026-160616** — 1 notizie
-- **CVE-2026-160619** — 1 notizie
+- **CVE-2026-160616** — 2 notizie
+- **CVE-2026-160618** — 1 notizie
+- **CVE-2026-160619** — 2 notizie
 - **CVE-2026-160620** — 1 notizie
 - **CVE-2026-160621** — 1 notizie
 - **CVE-2026-160917** — 1 notizie
@@ -487,6 +491,7 @@
 - **CVE-2026-93644** — 1 notizie
 - **CVE-2026-93645** — 1 notizie
 - **CVE-2026-93646** — 1 notizie
+- **CVE-2026-94182** — 1 notizie
 - **CVE-2026-95690** — 1 notizie
 - **CVE-2026-98432** — 2 notizie
 
@@ -531,6 +536,14 @@
 | [2026-12-30](2026-12-30.md) | Selezionata | mobile | bleeping_mobile | Coinbase says Christmas Day hack didn't affect customer funds |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | bleeping_gnews | Coinbase says Christmas Day hack didn't affect customer funds |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | CVE-2026-114632: Audio::Scan versions before 1.15 for Perl read out of bounds when scanning a file with a crafted APE tag |
+| [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | kev | CISA KEV: Trellix Trellix HX Console - CVE-2026-13403 |
+| [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | kev | CISA KEV: Trellix Trellix HX Console - CVE-2026-107105 |
+| [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | kev | CISA KEV: Trellix Trellix HX Console - CVE-2026-107101 |
+| [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | kev | CISA KEV: PaperCut PaperCut NG/MF - CVE-2026-94182 |
+| [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | kev | CISA KEV: PaperCut PaperCut NG/MF - CVE-2026-160616 |
+| [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | kev | CISA KEV: PaperCut NG/MF - CVE-2026-160618 |
+| [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | kev | CISA KEV: PaperCut MF - CVE-2026-160619 |
+| [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | kev | CISA KEV: Broadcom VMware vCenter - CVE-2026-149566 |
 | [2026-12-30](2026-12-30.md) | Selezionata | breach | thn | CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach |
 | [2026-12-30](2026-12-30.md) | Selezionata | breach | bleeping_gnews | Apache Software Foundation discloses breach, resets credentials |
 | [2026-12-30](2026-12-30.md) | Selezionata | breach | thn | Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials |

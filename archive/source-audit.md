@@ -1,15 +1,15 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-30T15:54:33Z
+Generated: 2026-12-30T16:05:00Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 229 | 227 | 2 | 0 | 1 | 1 | 32.2 | 11 |
 | BleepingComputer (bleeping_gnews) | aggregator | discovery | 201 | 184 | 17 | 0 | 0 | 0 | 28.4 | 34 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 158 | 149 | 9 | 0 | 0 | 0 | 28.1 | 21 |
-| The Hacker News (thn) | specialist_press | supplemental | 129 | 128 | 1 | 3 | 11 | 20 | 42.4 | 28 |
+| The Hacker News (thn) | specialist_press | supplemental | 129 | 128 | 1 | 3 | 11 | 20 | 42.4 | 29 |
 | oss-sec (osssec) | community | supplemental | 128 | 125 | 3 | 0 | 0 | 6 | 47.7 | 6 |
-| CISA KEV (kev) | authority | core | 88 | 88 | 0 | 0 | 9 | 58 | 73.0 | 11 |
+| CISA KEV (kev) | authority | core | 96 | 96 | 0 | 0 | 8 | 60 | 73.7 | 13 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 75 | 70 | 5 | 0 | 1 | 1 | 30.9 | 4 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 69 | 60 | 9 | 0 | 2 | 2 | 27.9 | 6 |
 | Security Affairs (securityaffairs) | independent_press | supplemental | 65 | 60 | 5 | 1 | 7 | 12 | 39.7 | 17 |
@@ -42,7 +42,7 @@ Generated: 2026-12-30T15:54:33Z
 | Cloudflare Blog (cloudflareblog) | official_vendor | core | 15 | 12 | 3 | 0 | 0 | 0 | 27.7 | 1 |
 | SANS ISC (sansisc) | research | supplemental | 13 | 12 | 1 | 0 | 0 | 0 | 23.5 | 0 |
 | Sonatype (sonatype) | commercial_research | supplemental | 12 | 12 | 0 | 0 | 1 | 2 | 38.0 | 0 |
-| Tenable (tenable) | commercial_research | supplemental | 14 | 12 | 2 | 0 | 3 | 5 | 43.8 | 4 |
+| Tenable (tenable) | commercial_research | supplemental | 14 | 12 | 2 | 0 | 4 | 5 | 44.3 | 4 |
 | CrowdStrike (crowdstrike) | commercial_research | supplemental | 12 | 11 | 1 | 0 | 2 | 2 | 35.5 | 0 |
 | KrebsOnSecurity (krebsonsecurity) | specialist_press | supplemental | 12 | 11 | 1 | 0 | 0 | 0 | 28.4 | 1 |
 | PortSwigger Research (portswiggerresearch) | research | supplemental | 11 | 11 | 0 | 0 | 0 | 0 | 32.7 | 0 |

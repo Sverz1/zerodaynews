@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T15:54:33Z",
+  "generatedAt": "2026-12-30T16:05:00Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.8,
@@ -71,7 +71,7 @@
       "kind": "aggregator",
       "name": "BleepingComputer",
       "poc_items": 0,
-      "primary_stories": 30,
+      "primary_stories": 29,
       "role": "discovery",
       "status": "discovery",
       "stories": 34,
@@ -515,22 +515,22 @@
       "weight": 72
     },
     "kev": {
-      "avg_score": 73.0,
+      "avg_score": 73.7,
       "breaking": 0,
       "commercial_interest": false,
-      "cve_items": 88,
+      "cve_items": 96,
       "discarded": 0,
-      "hot": 9,
-      "items": 88,
-      "kept": 88,
+      "hot": 8,
+      "items": 96,
+      "kept": 96,
       "kept_ratio": 1.0,
       "kind": "authority",
       "name": "CISA KEV",
-      "poc_items": 58,
-      "primary_stories": 1,
+      "poc_items": 60,
+      "primary_stories": 3,
       "role": "primary_evidence",
       "status": "core",
-      "stories": 11,
+      "stories": 13,
       "weight": 100
     },
     "krebsonsecurity": {
@@ -990,12 +990,12 @@
       "weight": 72
     },
     "tenable": {
-      "avg_score": 43.8,
+      "avg_score": 44.3,
       "breaking": 0,
       "commercial_interest": true,
       "cve_items": 5,
       "discarded": 2,
-      "hot": 3,
+      "hot": 4,
       "items": 14,
       "kept": 12,
       "kept_ratio": 0.857,
@@ -1081,7 +1081,7 @@
       "primary_stories": 20,
       "role": "reporting",
       "status": "supplemental",
-      "stories": 28,
+      "stories": 29,
       "weight": 78
     },
     "trailofbits": {
