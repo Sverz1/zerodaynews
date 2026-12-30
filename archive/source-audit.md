@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-30T03:01:21Z
+Generated: 2026-12-30T03:09:12Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -16,7 +16,7 @@ Generated: 2026-12-30T03:01:21Z
 | The Register (theregister) | independent_press | supplemental | 55 | 50 | 5 | 0 | 2 | 3 | 32.6 | 9 |
 | Hacker News (hackernews) | aggregator | discovery | 83 | 47 | 36 | 0 | 0 | 0 | 15.3 | 6 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 51 | 46 | 5 | 0 | 0 | 0 | 27.1 | 5 |
-| Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 49 | 43 | 6 | 0 | 0 | 0 | 28.7 | 3 |
+| Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 49 | 43 | 6 | 0 | 0 | 0 | 28.6 | 3 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 42 | 42 | 0 | 0 | 0 | 1 | 30.3 | 2 |
 | Wiz (wiz) | commercial_research | supplemental | 48 | 41 | 7 | 0 | 2 | 5 | 31.7 | 4 |
 | The Record (record) | independent_press | supplemental | 40 | 39 | 1 | 0 | 0 | 1 | 34.0 | 8 |
@@ -55,7 +55,7 @@ Generated: 2026-12-30T03:01:21Z
 | Metasploit (metasploit) | commercial_research | supplemental | 7 | 5 | 2 | 0 | 0 | 0 | 17.9 | 0 |
 | Google Project Zero (projectzero) | research | supplemental | 5 | 5 | 0 | 0 | 0 | 1 | 39.8 | 1 |
 | CISA News (cisanews) | authority | core | 4 | 4 | 0 | 0 | 0 | 0 | 33.7 | 1 |
-| GitHub Security (githubsecurity) | official_vendor | core | 5 | 4 | 1 | 0 | 0 | 0 | 30.8 | 0 |
+| GitHub Security (githubsecurity) | official_vendor | core | 5 | 4 | 1 | 0 | 0 | 0 | 30.7 | 0 |
 | Metasploit Blog (metasploit_blog) | commercial_research | supplemental | 4 | 4 | 0 | 0 | 0 | 1 | 41.3 | 0 |
 | Amnesty Security Lab (amnesty) | research | supplemental | 3 | 3 | 0 | 0 | 0 | 0 | 31.1 | 0 |
 | SentinelLabs (sentinellabs) | commercial_research | supplemental | 3 | 3 | 0 | 0 | 0 | 0 | 31.0 | 0 |
