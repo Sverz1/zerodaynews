@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-30T02:34:53Z
+Generated: 2026-12-30T02:48:20Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -14,7 +14,7 @@ Generated: 2026-12-30T02:34:53Z
 | Help Net Security (helpnet) | specialist_press | supplemental | 65 | 57 | 8 | 0 | 2 | 2 | 27.9 | 6 |
 | Security Affairs (securityaffairs) | independent_press | supplemental | 61 | 56 | 5 | 1 | 8 | 12 | 40.5 | 17 |
 | The Register (theregister) | independent_press | supplemental | 55 | 50 | 5 | 0 | 2 | 3 | 32.6 | 9 |
-| Hacker News (hackernews) | aggregator | discovery | 83 | 47 | 36 | 0 | 0 | 0 | 15.4 | 6 |
+| Hacker News (hackernews) | aggregator | discovery | 83 | 47 | 36 | 0 | 0 | 0 | 15.3 | 6 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 51 | 46 | 5 | 0 | 0 | 0 | 27.1 | 5 |
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 49 | 43 | 6 | 0 | 0 | 0 | 28.7 | 3 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 42 | 42 | 0 | 0 | 0 | 1 | 30.3 | 2 |
@@ -40,7 +40,7 @@ Generated: 2026-12-30T02:34:53Z
 | Securelist (securelist) | commercial_research | supplemental | 14 | 14 | 0 | 0 | 1 | 1 | 34.5 | 0 |
 | Citizen Lab (citizenlab) | research | supplemental | 12 | 12 | 0 | 0 | 0 | 0 | 29.1 | 0 |
 | Cloudflare Blog (cloudflareblog) | official_vendor | core | 15 | 12 | 3 | 0 | 0 | 0 | 27.7 | 1 |
-| SANS ISC (sansisc) | research | supplemental | 12 | 12 | 0 | 0 | 0 | 0 | 25.7 | 0 |
+| SANS ISC (sansisc) | research | supplemental | 12 | 12 | 0 | 0 | 0 | 0 | 25.6 | 0 |
 | Sonatype (sonatype) | commercial_research | supplemental | 12 | 12 | 0 | 0 | 1 | 2 | 38.0 | 0 |
 | Tenable (tenable) | commercial_research | supplemental | 14 | 12 | 2 | 0 | 3 | 5 | 43.8 | 4 |
 | CrowdStrike (crowdstrike) | commercial_research | supplemental | 12 | 11 | 1 | 0 | 2 | 2 | 35.5 | 0 |
