@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-30T10:31:14.137024Z
-- Notizie: 2107 · selezionate: 1951 · scartate: 156
+- Snapshot: 2026-12-30T10:40:52.513252Z
+- Notizie: 2108 · selezionate: 1952 · scartate: 156
 - Notizie con PoC: 163 · link PoC archiviati: 4761
 - PoC locali: 1364
 
 ## Giorni
 
-- [2026-12-30](2026-12-30.md) — 21 notizie
+- [2026-12-30](2026-12-30.md) — 22 notizie
 - [2026-12-29](2026-12-29.md) — 115 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
@@ -72,15 +72,15 @@
 - **analisi** — 2 notizie
 - **breach** — 404 notizie
 - **cloud** — 220 notizie
-- **crypto** — 130 notizie
+- **crypto** — 131 notizie
 - **difesa** — 378 notizie
-- **identita** — 163 notizie
-- **malware** — 702 notizie
-- **mobile** — 98 notizie
+- **identita** — 164 notizie
+- **malware** — 703 notizie
+- **mobile** — 99 notizie
 - **network** — 220 notizie
 - **ot** — 49 notizie
 - **policy** — 159 notizie
-- **redteam** — 667 notizie
+- **redteam** — 668 notizie
 - **ricerca** — 258 notizie
 - **supply** — 56 notizie
 - **threatintel** — 6 notizie
@@ -130,7 +130,7 @@
 - **record** — 40 notizie
 - **sansisc** — 12 notizie
 - **securelist** — 14 notizie
-- **securityaffairs** — 62 notizie
+- **securityaffairs** — 63 notizie
 - **securityweek_gnews** — 157 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 20 notizie
@@ -499,6 +499,7 @@
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | Re: [musl] CVE-2026-107891: musl libc: multiple integer overflow in regcomp, possibly leading to incorrect allocation sizes and out-of-bounds heap writes |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | Re: CVE-2026-157840 "ConfusedTCP": Linux remote kernel memory corruption on default configuration from v3.6 (2012-09-30) to v7.4 |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | helpnet | Phishers favor free services provided by Google and Cloudflare |
+| [2026-12-30](2026-12-30.md) | Selezionata | mobile | securityaffairs | P7 iPhone Stealer Hides C2 Servers Inside Nike, Facebook and Telegram Logos |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | OVE-20261229-0001: musl libc: elevation from CAP_NET_ADMIN to code execution in processes using if_nameindex/getifaddrs |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | bleeping_gnews | New BunkerBuster Linux kernel flaw lets attackers bypass firewalls |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | Mojolicious for Perl (69 CVEs) |
