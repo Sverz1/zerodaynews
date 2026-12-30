@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-30T22:01:21.315835Z
-- Notizie: 2160 · selezionate: 1999 · scartate: 161
+- Snapshot: 2026-12-30T22:10:54.847910Z
+- Notizie: 2163 · selezionate: 2002 · scartate: 161
 - Notizie con PoC: 168 · link PoC archiviati: 4806
 - PoC locali: 1377
 
 ## Giorni
 
-- [2026-12-30](2026-12-30.md) — 74 notizie
+- [2026-12-30](2026-12-30.md) — 77 notizie
 - [2026-12-29](2026-12-29.md) — 115 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
@@ -72,8 +72,8 @@
 - **analisi** — 2 notizie
 - **breach** — 413 notizie
 - **cloud** — 223 notizie
-- **crypto** — 132 notizie
-- **difesa** — 384 notizie
+- **crypto** — 135 notizie
+- **difesa** — 386 notizie
 - **identita** — 166 notizie
 - **malware** — 719 notizie
 - **mobile** — 101 notizie
@@ -81,10 +81,10 @@
 - **ot** — 50 notizie
 - **policy** — 167 notizie
 - **redteam** — 683 notizie
-- **ricerca** — 264 notizie
+- **ricerca** — 266 notizie
 - **supply** — 57 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 935 notizie
+- **vulnerabilita** — 936 notizie
 - **webapp** — 311 notizie
 
 ## Fonti
@@ -96,11 +96,11 @@
 - **certagid** — 16 notizie
 - **checkpoint** — 18 notizie
 - **cisa** — 32 notizie
-- **cisanews** — 4 notizie
+- **cisanews** — 5 notizie
 - **citizenlab** — 12 notizie
 - **cloudflareblog** — 15 notizie
 - **crowdstrike** — 13 notizie
-- **cyberscoop** — 28 notizie
+- **cyberscoop** — 29 notizie
 - **cybersecurity360** — 56 notizie
 - **darkreading** — 75 notizie
 - **exploitdb** — 1 notizie
@@ -127,7 +127,7 @@
 - **projectzero** — 5 notizie
 - **qualys** — 12 notizie
 - **rapid7** — 21 notizie
-- **record** — 45 notizie
+- **record** — 46 notizie
 - **sansisc** — 13 notizie
 - **securelist** — 14 notizie
 - **securityaffairs** — 66 notizie
@@ -514,11 +514,13 @@
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | cybersecurity360 | Worm basati sull’AI: le potenzialità e i tempi per prepararsi all’ultima minaccia |
 | [2026-12-30](2026-12-30.md) | Selezionata | altro | darkreading | Why One-Size-Fits-All AI Governance Fails in APAC |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | thn | Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls |
+| [2026-12-30](2026-12-30.md) | Selezionata | difesa | cisanews | USG Follow-Up Joint Statement on Post Quantum Cryptography |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | securityaffairs | Two Students Hack Starlink Dishes Without Physical Access |
 | [2026-12-30](2026-12-30.md) | Scartata | difesa | microsoft_security | Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks |
 | [2026-12-30](2026-12-30.md) | Selezionata | mobile | thn | Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos |
 | [2026-12-30](2026-12-30.md) | Scartata | ricerca | snyk | The Proof Is in the Pudding: The Best of Snyk Content in 2026 |
 | [2026-12-30](2026-12-30.md) | Scartata | difesa | crowdstrike | Stop Agentic Offensive Frameworks with the Falcon Platform |
+| [2026-12-30](2026-12-30.md) | Selezionata | ricerca | cyberscoop | Some encryption algorithms need to be mitigated ‘immediately,’ federal agencies warn |
 | [2026-12-30](2026-12-30.md) | Selezionata | breach | record | Snap to pay $350 million and make sweeping changes in deal over child safety harms |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | record | Slovakia confirms cyberattack on government systems |
 | [2026-12-30](2026-12-30.md) | Selezionata | breach | record | Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand |
@@ -541,6 +543,7 @@
 | [2026-12-30](2026-12-30.md) | Selezionata | breach | securityaffairs | Leaked.cx shuts down after massive data breach exposed 325,000 accounts |
 | [2026-12-30](2026-12-30.md) | Selezionata | difesa | agendadigitale | LLMjacking, il furto che fa pagare alle imprese l’AI usata dai criminali |
 | [2026-12-30](2026-12-30.md) | Selezionata | breach | thecyberexpress | Japan’s My Number Portal Breach May Have Exposed 300,000 People’s Data |
+| [2026-12-30](2026-12-30.md) | Selezionata | ricerca | record | Intelligence and security agencies specify four cryptologic algorithms that need attention now |
 | [2026-12-30](2026-12-30.md) | Selezionata | difesa | cybersecurity360 | Il CISO e i primi 5 secondi davanti al Cda: dalla competenza tecnica alla leadership strategica |
 | [2026-12-30](2026-12-30.md) | Selezionata | difesa | agendadigitale | I nostri dati usati per addestrare l’AI, regalo alle big tech: come opporsi |
 | [2026-12-30](2026-12-30.md) | Selezionata | policy | cyberscoop | How AI can help federal cyber defenders outpace adversaries |
