@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T23:34:34Z",
+  "generatedAt": "2026-12-30T23:43:56Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 29.0,
@@ -74,7 +74,7 @@
       "primary_stories": 30,
       "role": "discovery",
       "status": "discovery",
-      "stories": 35,
+      "stories": 34,
       "weight": 48
     },
     "bleeping_mobile": {
@@ -520,17 +520,17 @@
       "commercial_interest": false,
       "cve_items": 96,
       "discarded": 0,
-      "hot": 8,
+      "hot": 7,
       "items": 96,
       "kept": 96,
       "kept_ratio": 1.0,
       "kind": "authority",
       "name": "CISA KEV",
       "poc_items": 61,
-      "primary_stories": 2,
+      "primary_stories": 1,
       "role": "primary_evidence",
       "status": "core",
-      "stories": 11,
+      "stories": 10,
       "weight": 100
     },
     "krebsonsecurity": {
@@ -857,18 +857,18 @@
       "weight": 72
     },
     "securityaffairs": {
-      "avg_score": 39.5,
-      "breaking": 1,
+      "avg_score": 40.3,
+      "breaking": 2,
       "commercial_interest": false,
-      "cve_items": 12,
+      "cve_items": 13,
       "discarded": 5,
-      "hot": 7,
-      "items": 66,
-      "kept": 61,
-      "kept_ratio": 0.924,
+      "hot": 8,
+      "items": 67,
+      "kept": 62,
+      "kept_ratio": 0.925,
       "kind": "independent_press",
       "name": "Security Affairs",
-      "poc_items": 12,
+      "poc_items": 13,
       "primary_stories": 5,
       "role": "reporting",
       "status": "supplemental",
@@ -1005,7 +1005,7 @@
       "primary_stories": 0,
       "role": "research",
       "status": "supplemental",
-      "stories": 4,
+      "stories": 3,
       "weight": 72
     },
     "thecyberexpress": {

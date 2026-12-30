@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-30T23:31:17.717753Z
-- Notizie: 2166 · selezionate: 2004 · scartate: 162
-- Notizie con PoC: 168 · link PoC archiviati: 4806
+- Snapshot: 2026-12-30T23:40:54.779127Z
+- Notizie: 2167 · selezionate: 2005 · scartate: 162
+- Notizie con PoC: 169 · link PoC archiviati: 4809
 - PoC locali: 1377
 
 ## Giorni
 
-- [2026-12-30](2026-12-30.md) — 80 notizie
+- [2026-12-30](2026-12-30.md) — 81 notizie
 - [2026-12-29](2026-12-29.md) — 115 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
@@ -80,11 +80,11 @@
 - **network** — 223 notizie
 - **ot** — 50 notizie
 - **policy** — 167 notizie
-- **redteam** — 684 notizie
+- **redteam** — 685 notizie
 - **ricerca** — 266 notizie
 - **supply** — 57 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 937 notizie
+- **vulnerabilita** — 938 notizie
 - **webapp** — 311 notizie
 
 ## Fonti
@@ -130,7 +130,7 @@
 - **record** — 46 notizie
 - **sansisc** — 13 notizie
 - **securelist** — 14 notizie
-- **securityaffairs** — 66 notizie
+- **securityaffairs** — 67 notizie
 - **securityweek_gnews** — 160 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 21 notizie
@@ -154,7 +154,7 @@
 - **CVE-2007-4559** — 1 notizie
 - **CVE-2017-10271** — 1 notizie
 - **CVE-2020-1472** — 1 notizie
-- **CVE-2020-15175** — 3 notizie
+- **CVE-2020-15175** — 4 notizie
 - **CVE-2021-4483** — 1 notizie
 - **CVE-2022-0342** — 3 notizie
 - **CVE-2022-26771** — 3 notizie
@@ -437,10 +437,8 @@
 - **CVE-2026-160590** — 1 notizie
 - **CVE-2026-160591** — 2 notizie
 - **CVE-2026-160616** — 2 notizie
-- **CVE-2026-160618** — 1 notizie
+- **CVE-2026-160618** — 2 notizie
 - **CVE-2026-160619** — 2 notizie
-- **CVE-2026-160620** — 1 notizie
-- **CVE-2026-160621** — 1 notizie
 - **CVE-2026-160795** — 1 notizie
 - **CVE-2026-160917** — 1 notizie
 - **CVE-2026-161211** — 2 notizie
@@ -465,7 +463,7 @@
 - **CVE-2026-50054** — 1 notizie
 - **CVE-2026-50056** — 1 notizie
 - **CVE-2026-50057** — 1 notizie
-- **CVE-2026-52728** — 2 notizie
+- **CVE-2026-52728** — 3 notizie
 - **CVE-2026-52910** — 1 notizie
 - **CVE-2026-56780** — 1 notizie
 - **CVE-2026-58072** — 1 notizie
@@ -500,7 +498,7 @@
 - **CVE-2026-93644** — 1 notizie
 - **CVE-2026-93645** — 1 notizie
 - **CVE-2026-93646** — 1 notizie
-- **CVE-2026-94182** — 2 notizie
+- **CVE-2026-94182** — 3 notizie
 - **CVE-2026-95690** — 1 notizie
 - **CVE-2026-98432** — 2 notizie
 
@@ -515,6 +513,7 @@
 | [2026-12-30](2026-12-30.md) | Selezionata | altro | darkreading | Why One-Size-Fits-All AI Governance Fails in APAC |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | thn | Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls |
 | [2026-12-30](2026-12-30.md) | Selezionata | difesa | cisanews | USG Follow-Up Joint Statement on Post Quantum Cryptography |
+| [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | securityaffairs | U.S. CISA adds Validator, pluginsGLPI GenericObject, CAREL boss supervisors, and Teclib GLPI flaws to its Known Exploited Vulnerabilities catalog |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | securityaffairs | Two Students Hack Starlink Dishes Without Physical Access |
 | [2026-12-30](2026-12-30.md) | Scartata | difesa | microsoft_security | Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks |
 | [2026-12-30](2026-12-30.md) | Selezionata | mobile | thn | Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos |
