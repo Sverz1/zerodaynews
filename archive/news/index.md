@@ -1,8 +1,8 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-29T23:50:51.589491Z
-- Notizie: 2090 · selezionate: 1937 · scartate: 153
-- Notizie con PoC: 162 · link PoC archiviati: 5087
+- Snapshot: 2026-12-30T00:01:49.224993Z
+- Notizie: 2079 · selezionate: 1926 · scartate: 153
+- Notizie con PoC: 159 · link PoC archiviati: 4749
 - PoC locali: 1358
 
 ## Giorni
@@ -63,29 +63,28 @@
 - [2026-10-29](2026-10-29.md) — 8 notizie
 - [2026-10-28](2026-10-28.md) — 11 notizie
 - [2026-10-27](2026-10-27.md) — 15 notizie
-- [2026-10-26](2026-10-26.md) — 11 notizie
 
 ## Categorie
 
 - **ai** — 498 notizie
 - **altro** — 83 notizie
 - **analisi** — 2 notizie
-- **breach** — 398 notizie
-- **cloud** — 220 notizie
+- **breach** — 397 notizie
+- **cloud** — 217 notizie
 - **crypto** — 127 notizie
-- **difesa** — 377 notizie
-- **identita** — 159 notizie
-- **malware** — 695 notizie
+- **difesa** — 373 notizie
+- **identita** — 158 notizie
+- **malware** — 694 notizie
 - **mobile** — 97 notizie
 - **network** — 217 notizie
 - **ot** — 49 notizie
 - **policy** — 158 notizie
-- **redteam** — 663 notizie
-- **ricerca** — 258 notizie
-- **supply** — 56 notizie
+- **redteam** — 659 notizie
+- **ricerca** — 257 notizie
+- **supply** — 55 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 907 notizie
-- **webapp** — 307 notizie
+- **vulnerabilita** — 901 notizie
+- **webapp** — 304 notizie
 
 ## Fonti
 
@@ -96,7 +95,7 @@
 - **certagid** — 15 notizie
 - **checkpoint** — 18 notizie
 - **cisa** — 31 notizie
-- **cisanews** — 5 notizie
+- **cisanews** — 4 notizie
 - **citizenlab** — 12 notizie
 - **cloudflareblog** — 15 notizie
 - **crowdstrike** — 12 notizie
@@ -111,7 +110,7 @@
 - **hackthebox** — 10 notizie
 - **helpnet** — 65 notizie
 - **helpnet_mobile** — 6 notizie
-- **infosecuritymag** — 235 notizie
+- **infosecuritymag** — 229 notizie
 - **intruder** — 5 notizie
 - **jfrog** — 10 notizie
 - **kev** — 88 notizie
@@ -133,7 +132,7 @@
 - **securityaffairs** — 61 notizie
 - **securityweek_gnews** — 155 notizie
 - **sentinellabs** — 3 notizie
-- **snyk** — 21 notizie
+- **snyk** — 20 notizie
 - **sonatype** — 12 notizie
 - **sysdig** — 29 notizie
 - **talos** — 15 notizie
@@ -145,9 +144,9 @@
 - **trailofbits** — 9 notizie
 - **unit42** — 20 notizie
 - **watchtowr** — 1 notizie
-- **welivesecurity** — 53 notizie
+- **welivesecurity** — 51 notizie
 - **wired** — 31 notizie
-- **wiz** — 49 notizie
+- **wiz** — 48 notizie
 
 ## CVE
 
@@ -193,8 +192,8 @@
 - **CVE-2026-107749** — 1 notizie
 - **CVE-2026-107760** — 1 notizie
 - **CVE-2026-107919** — 1 notizie
-- **CVE-2026-109618** — 4 notizie
-- **CVE-2026-109619** — 3 notizie
+- **CVE-2026-109618** — 2 notizie
+- **CVE-2026-109619** — 1 notizie
 - **CVE-2026-110271** — 1 notizie
 - **CVE-2026-110274** — 1 notizie
 - **CVE-2026-110276** — 1 notizie
@@ -210,7 +209,7 @@
 - **CVE-2026-113878** — 1 notizie
 - **CVE-2026-114015** — 2 notizie
 - **CVE-2026-114938** — 3 notizie
-- **CVE-2026-115560** — 3 notizie
+- **CVE-2026-115560** — 1 notizie
 - **CVE-2026-116606** — 1 notizie
 - **CVE-2026-118506** — 1 notizie
 - **CVE-2026-118507** — 1 notizie
@@ -2566,14 +2565,3 @@
 | [2026-10-27](2026-10-27.md) | Selezionata | malware | infosecuritymag | Cyber Incident Forces UNM Health to Cancel Surgeries, Divert Ambulances |
 | [2026-10-27](2026-10-27.md) | Selezionata | breach | infosecuritymag | Copenhagen University Breach Compromises Data on Half a Million People |
 | [2026-10-27](2026-10-27.md) | Selezionata | breach | infosecuritymag | Attackers Exploit Teams External Chat to Breach Organizations in Under 15 Minutes |
-| [2026-10-26](2026-10-26.md) | Selezionata | cloud | welivesecurity | What is air-gapping, and why is it important for critical infrastructure? |
-| [2026-10-26](2026-10-26.md) | Selezionata | cloud | wiz | The Pwn Request Reckoning: What Still Works Against GitHub Actions |
-| [2026-10-26](2026-10-26.md) | Selezionata | vulnerabilita | welivesecurity | PHP2Shell: What to know about two critical PHP flaws |
-| [2026-10-26](2026-10-26.md) | Selezionata | difesa | infosecuritymag | PHP Publishes Mitigation Advice for New RCE Flaw |
-| [2026-10-26](2026-10-26.md) | Selezionata | vulnerabilita | snyk | PHP Patches Two Critical Unauthenticated RCEs (CVE-2026-109618, CVE-2026-109619): [Updated for CVE-2026-115560] |
-| [2026-10-26](2026-10-26.md) | Selezionata | vulnerabilita | infosecuritymag | Microsoft Issues Emergency Patch Update for Critical .NET Buffer Overflow Flaw |
-| [2026-10-26](2026-10-26.md) | Selezionata | breach | infosecuritymag | Linux Flaws Exposed Before Fixes as Root Exploit Goes Public |
-| [2026-10-26](2026-10-26.md) | Selezionata | cloud | infosecuritymag | Gheist Attackers Stumble in Attempt to Abuse GitHub Tokens |
-| [2026-10-26](2026-10-26.md) | Selezionata | difesa | cisanews | CISA Unveils New Strategy to Strengthen National Cyber Defense and Critical Infrastructure Security |
-| [2026-10-26](2026-10-26.md) | Selezionata | difesa | infosecuritymag | CISA 2030 Sets Out ‘Aggressive, Anticipatory’ Cyber Defense Strategy for Critical Infrastructure |
-| [2026-10-26](2026-10-26.md) | Selezionata | vulnerabilita | infosecuritymag | Blue Initiative Offers Maritime Sector Dedicated Vulnerability Database |
