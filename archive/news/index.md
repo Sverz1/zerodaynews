@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-30T13:50:53.406440Z
-- Notizie: 2122 · selezionate: 1965 · scartate: 157
+- Snapshot: 2026-12-30T14:01:28.338974Z
+- Notizie: 2123 · selezionate: 1966 · scartate: 157
 - Notizie con PoC: 163 · link PoC archiviati: 4787
 - PoC locali: 1367
 
 ## Giorni
 
-- [2026-12-30](2026-12-30.md) — 35 notizie
+- [2026-12-30](2026-12-30.md) — 36 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
@@ -73,7 +73,7 @@
 - **breach** — 407 notizie
 - **cloud** — 220 notizie
 - **crypto** — 132 notizie
-- **difesa** — 380 notizie
+- **difesa** — 381 notizie
 - **identita** — 164 notizie
 - **malware** — 710 notizie
 - **mobile** — 100 notizie
@@ -102,7 +102,7 @@
 - **crowdstrike** — 12 notizie
 - **cyberscoop** — 28 notizie
 - **cybersecurity360** — 52 notizie
-- **darkreading** — 74 notizie
+- **darkreading** — 75 notizie
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 42 notizie
 - **githubsecurity** — 5 notizie
@@ -523,6 +523,7 @@
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | CVE-2026-114632: Audio::Scan versions before 1.15 for Perl read out of bounds when scanning a file with a crafted APE tag |
 | [2026-12-30](2026-12-30.md) | Selezionata | breach | thn | CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach |
 | [2026-12-30](2026-12-30.md) | Selezionata | breach | thn | Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials |
+| [2026-12-30](2026-12-30.md) | Selezionata | difesa | darkreading | Africa, Latin America Face Cyber-Risks as Digital Transformation Accelerates |
 | [2026-12-30](2026-12-30.md) | Selezionata | breach | record | AI agents breached dozens of systems in Uzbekistan hacking campaign |
 | [2026-12-30](2026-12-30.md) | Selezionata | policy | wired | AI Agents Are Destroying Online Privacy in Entirely New Ways |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | malwarebytes | 5 hard lessons in cybersecurity from 2026 |
