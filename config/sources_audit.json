@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T11:53:16Z",
+  "generatedAt": "2026-12-30T12:04:28Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.6,
@@ -97,7 +97,7 @@
       "weight": 78
     },
     "certagid": {
-      "avg_score": 35.1,
+      "avg_score": 35.0,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -325,7 +325,7 @@
       "weight": 62
     },
     "githubsecurity": {
-      "avg_score": 30.6,
+      "avg_score": 30.5,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -382,7 +382,7 @@
       "weight": 48
     },
     "hackread": {
-      "avg_score": 26.4,
+      "avg_score": 26.3,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
@@ -882,8 +882,8 @@
       "cve_items": 0,
       "discarded": 9,
       "hot": 0,
-      "items": 157,
-      "kept": 148,
+      "items": 158,
+      "kept": 149,
       "kept_ratio": 0.943,
       "kind": "aggregator",
       "name": "SecurityWeek",
@@ -1072,8 +1072,8 @@
       "cve_items": 22,
       "discarded": 1,
       "hot": 10,
-      "items": 126,
-      "kept": 125,
+      "items": 127,
+      "kept": 126,
       "kept_ratio": 0.992,
       "kind": "specialist_press",
       "name": "The Hacker News",

@@ -1,14 +1,14 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-30T11:50:53.276929Z
-- Notizie: 2111 · selezionate: 1955 · scartate: 156
+- Snapshot: 2026-12-30T12:01:26.638906Z
+- Notizie: 2113 · selezionate: 1957 · scartate: 156
 - Notizie con PoC: 163 · link PoC archiviati: 4761
 - PoC locali: 1364
 
 ## Giorni
 
-- [2026-12-30](2026-12-30.md) — 25 notizie
-- [2026-12-29](2026-12-29.md) — 115 notizie
+- [2026-12-30](2026-12-30.md) — 26 notizie
+- [2026-12-29](2026-12-29.md) — 116 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
@@ -67,16 +67,16 @@
 
 ## Categorie
 
-- **ai** — 506 notizie
+- **ai** — 507 notizie
 - **altro** — 87 notizie
 - **analisi** — 2 notizie
-- **breach** — 404 notizie
+- **breach** — 405 notizie
 - **cloud** — 220 notizie
-- **crypto** — 131 notizie
+- **crypto** — 132 notizie
 - **difesa** — 378 notizie
 - **identita** — 164 notizie
-- **malware** — 704 notizie
-- **mobile** — 99 notizie
+- **malware** — 705 notizie
+- **mobile** — 100 notizie
 - **network** — 220 notizie
 - **ot** — 49 notizie
 - **policy** — 161 notizie
@@ -85,7 +85,7 @@
 - **supply** — 56 notizie
 - **threatintel** — 6 notizie
 - **vulnerabilita** — 910 notizie
-- **webapp** — 305 notizie
+- **webapp** — 306 notizie
 
 ## Fonti
 
@@ -131,7 +131,7 @@
 - **sansisc** — 12 notizie
 - **securelist** — 14 notizie
 - **securityaffairs** — 63 notizie
-- **securityweek_gnews** — 157 notizie
+- **securityweek_gnews** — 158 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 20 notizie
 - **sonatype** — 12 notizie
@@ -141,7 +141,7 @@
 - **thecyberexpress** — 25 notizie
 - **thedfirreport** — 1 notizie
 - **theregister** — 55 notizie
-- **thn** — 126 notizie
+- **thn** — 127 notizie
 - **trailofbits** — 9 notizie
 - **unit42** — 20 notizie
 - **watchtowr** — 1 notizie
@@ -501,6 +501,7 @@
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | helpnet | Phishers favor free services provided by Google and Cloudflare |
 | [2026-12-30](2026-12-30.md) | Selezionata | mobile | securityaffairs | P7 iPhone Stealer Hides C2 Servers Inside Nike, Facebook and Telegram Logos |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | OVE-20261229-0001: musl libc: elevation from CAP_NET_ADMIN to code execution in processes using if_nameindex/getifaddrs |
+| [2026-12-30](2026-12-30.md) | Selezionata | malware | thn | New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | bleeping_gnews | New BunkerBuster Linux kernel flaw lets attackers bypass firewalls |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | Mojolicious for Perl (69 CVEs) |
 | [2026-12-30](2026-12-30.md) | Selezionata | breach | securityaffairs | Leaked.cx shuts down after massive data breach exposed 325,000 accounts |
@@ -546,6 +547,7 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | breach | record | Russia arrests cybersecurity executive suspected of spying for Ukraine |
 | [2026-12-29](2026-12-29.md) | Selezionata | altro | hackernews | Removing a fraud prevention test from Claude |
 | [2026-12-29](2026-12-29.md) | Selezionata | mobile | bleeping_gnews | Red Hat takes Ansible Galaxy offline following security breach |
+| [2026-12-29](2026-12-29.md) | Selezionata | mobile | securityweek_gnews | Red Hat Investigating Ansible Galaxy Hack |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | osssec | Re: The GNU C Library security advisories update for 2026-12-08 |
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | cybersecurity360 | Quali competenze servono oggi al CISO: tecnica o strategia di business? |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | thn | QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough |
