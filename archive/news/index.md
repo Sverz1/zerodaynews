@@ -1,14 +1,14 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-30T06:20:55.178702Z
-- Notizie: 2094 · selezionate: 1939 · scartate: 155
+- Snapshot: 2026-12-30T06:31:11.521908Z
+- Notizie: 2095 · selezionate: 1940 · scartate: 155
 - Notizie con PoC: 161 · link PoC archiviati: 4757
 - PoC locali: 1362
 
 ## Giorni
 
 - [2026-12-30](2026-12-30.md) — 11 notizie
-- [2026-12-29](2026-12-29.md) — 112 notizie
+- [2026-12-29](2026-12-29.md) — 113 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
@@ -67,7 +67,7 @@
 
 ## Categorie
 
-- **ai** — 500 notizie
+- **ai** — 501 notizie
 - **altro** — 87 notizie
 - **analisi** — 2 notizie
 - **breach** — 400 notizie
@@ -84,7 +84,7 @@
 - **ricerca** — 257 notizie
 - **supply** — 55 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 907 notizie
+- **vulnerabilita** — 908 notizie
 - **webapp** — 305 notizie
 
 ## Fonti
@@ -131,7 +131,7 @@
 - **sansisc** — 12 notizie
 - **securelist** — 14 notizie
 - **securityaffairs** — 61 notizie
-- **securityweek_gnews** — 155 notizie
+- **securityweek_gnews** — 156 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 20 notizie
 - **sonatype** — 12 notizie
@@ -570,6 +570,7 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | breach | securityaffairs | Hackers Breach Google Testing Environment and Steal Gemini Code |
 | [2026-12-29](2026-12-29.md) | Selezionata | altro | hackernews | Google says attacker copied Gemini 4 Hydrogen and Carbon code |
 | [2026-12-29](2026-12-29.md) | Selezionata | breach | bleeping_gnews | Google confirms hackers stole Gemini 4 AI model code in breach |
+| [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | securityweek_gnews | Google Working to Identify Hacker Who Stole Gemini AI Code |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thecyberexpress | Google Gemini Hacked: Code for Two AI Models Stolen Over Christmas |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thn | Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack |
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | agendadigitale | Fusioni e acquisizioni, la NIS2 cambia le regole della due diligence |
