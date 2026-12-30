@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-30T10:10:59.326463Z
-- Notizie: 2106 · selezionate: 1950 · scartate: 156
+- Snapshot: 2026-12-30T10:14:31.823640Z
+- Notizie: 2107 · selezionate: 1951 · scartate: 156
 - Notizie con PoC: 163 · link PoC archiviati: 4761
 - PoC locali: 1364
 
 ## Giorni
 
-- [2026-12-30](2026-12-30.md) — 20 notizie
+- [2026-12-30](2026-12-30.md) — 21 notizie
 - [2026-12-29](2026-12-29.md) — 115 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
@@ -79,7 +79,7 @@
 - **mobile** — 98 notizie
 - **network** — 220 notizie
 - **ot** — 49 notizie
-- **policy** — 158 notizie
+- **policy** — 159 notizie
 - **redteam** — 667 notizie
 - **ricerca** — 258 notizie
 - **supply** — 56 notizie
@@ -101,7 +101,7 @@
 - **cloudflareblog** — 15 notizie
 - **crowdstrike** — 12 notizie
 - **cyberscoop** — 27 notizie
-- **cybersecurity360** — 51 notizie
+- **cybersecurity360** — 52 notizie
 - **darkreading** — 74 notizie
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 42 notizie
@@ -508,6 +508,7 @@
 | [2026-12-30](2026-12-30.md) | Selezionata | difesa | cybersecurity360 | Il CISO e i primi 5 secondi davanti al Cda: dalla competenza tecnica alla leadership strategica |
 | [2026-12-30](2026-12-30.md) | Scartata | difesa | helpnet | Hottest cybersecurity open-source tools of the month: December 2026 |
 | [2026-12-30](2026-12-30.md) | Selezionata | difesa | cybersecurity360 | Cyber security in Europa: cosa cambia tra CSA, RED e CRA |
+| [2026-12-30](2026-12-30.md) | Selezionata | policy | cybersecurity360 | Compliance GDPR e business: non percorsi paralleli, ma convergenti |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | helpnet | Companies gave AI agents power they’re struggling to take back |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | CVE-2026-114632: Audio::Scan versions before 1.15 for Perl read out of bounds when scanning a file with a crafted APE tag |
 | [2026-12-30](2026-12-30.md) | Selezionata | breach | thn | CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach |

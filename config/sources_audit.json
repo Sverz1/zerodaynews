@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T10:14:06Z",
+  "generatedAt": "2026-12-30T10:17:19Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.7,
@@ -249,15 +249,15 @@
       "weight": 82
     },
     "cybersecurity360": {
-      "avg_score": 28.8,
+      "avg_score": 28.9,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
       "discarded": 6,
       "hot": 0,
-      "items": 51,
-      "kept": 45,
-      "kept_ratio": 0.882,
+      "items": 52,
+      "kept": 46,
+      "kept_ratio": 0.885,
       "kind": "specialist_press",
       "name": "Cybersecurity360",
       "poc_items": 0,
@@ -667,7 +667,7 @@
       "weight": 84
     },
     "osssec": {
-      "avg_score": 47.7,
+      "avg_score": 47.6,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 97,
