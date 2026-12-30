@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-30T23:43:56Z
+Generated: 2026-12-30T23:53:38Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -15,7 +15,7 @@ Generated: 2026-12-30T23:43:56Z
 | Help Net Security (helpnet) | specialist_press | supplemental | 69 | 60 | 9 | 0 | 2 | 2 | 27.7 | 6 |
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 56 | 50 | 6 | 0 | 0 | 0 | 29.2 | 3 |
 | The Register (theregister) | independent_press | supplemental | 55 | 50 | 5 | 0 | 2 | 3 | 32.4 | 9 |
-| Hacker News (hackernews) | aggregator | discovery | 83 | 47 | 36 | 0 | 0 | 0 | 14.4 | 6 |
+| Hacker News (hackernews) | aggregator | discovery | 85 | 49 | 36 | 0 | 0 | 0 | 14.8 | 6 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 52 | 46 | 6 | 0 | 0 | 0 | 26.5 | 5 |
 | The Record (record) | independent_press | supplemental | 46 | 45 | 1 | 0 | 0 | 1 | 34.1 | 9 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 42 | 42 | 0 | 0 | 0 | 1 | 29.5 | 2 |
@@ -51,7 +51,7 @@ Generated: 2026-12-30T23:43:56Z
 | Hack The Box (hackthebox) | commercial_research | supplemental | 10 | 9 | 1 | 0 | 1 | 1 | 31.2 | 1 |
 | Trail of Bits (trailofbits) | research | supplemental | 9 | 9 | 0 | 0 | 0 | 2 | 40.0 | 2 |
 | Help Net Security Mobile (helpnet_mobile) | specialist_press | supplemental | 6 | 6 | 0 | 0 | 0 | 0 | 30.2 | 0 |
-| CISA News (cisanews) | authority | core | 5 | 5 | 0 | 0 | 0 | 0 | 35.8 | 1 |
+| CISA News (cisanews) | authority | core | 5 | 5 | 0 | 0 | 0 | 0 | 35.7 | 1 |
 | Intruder (intruder) | commercial_research | supplemental | 5 | 5 | 0 | 0 | 0 | 1 | 39.5 | 0 |
 | Metasploit (metasploit) | commercial_research | supplemental | 7 | 5 | 2 | 0 | 0 | 0 | 17.9 | 0 |
 | Google Project Zero (projectzero) | research | supplemental | 5 | 5 | 0 | 0 | 0 | 1 | 39.8 | 1 |

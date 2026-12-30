@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-30T23:40:54.779127Z
-- Notizie: 2167 · selezionate: 2005 · scartate: 162
+- Snapshot: 2026-12-30T23:51:13.301378Z
+- Notizie: 2169 · selezionate: 2007 · scartate: 162
 - Notizie con PoC: 169 · link PoC archiviati: 4809
 - PoC locali: 1377
 
 ## Giorni
 
-- [2026-12-30](2026-12-30.md) — 81 notizie
+- [2026-12-30](2026-12-30.md) — 83 notizie
 - [2026-12-29](2026-12-29.md) — 115 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
@@ -72,8 +72,8 @@
 - **analisi** — 2 notizie
 - **breach** — 414 notizie
 - **cloud** — 223 notizie
-- **crypto** — 136 notizie
-- **difesa** — 387 notizie
+- **crypto** — 138 notizie
+- **difesa** — 388 notizie
 - **identita** — 166 notizie
 - **malware** — 719 notizie
 - **mobile** — 101 notizie
@@ -81,7 +81,7 @@
 - **ot** — 50 notizie
 - **policy** — 167 notizie
 - **redteam** — 685 notizie
-- **ricerca** — 266 notizie
+- **ricerca** — 267 notizie
 - **supply** — 57 notizie
 - **threatintel** — 6 notizie
 - **vulnerabilita** — 938 notizie
@@ -106,7 +106,7 @@
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 42 notizie
 - **githubsecurity** — 5 notizie
-- **hackernews** — 83 notizie
+- **hackernews** — 85 notizie
 - **hackread** — 36 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 69 notizie
@@ -512,6 +512,7 @@
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | cybersecurity360 | Worm basati sull’AI: le potenzialità e i tempi per prepararsi all’ultima minaccia |
 | [2026-12-30](2026-12-30.md) | Selezionata | altro | darkreading | Why One-Size-Fits-All AI Governance Fails in APAC |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | thn | Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls |
+| [2026-12-30](2026-12-30.md) | Selezionata | difesa | hackernews | USG Follow-Up Joint Statement on Post Quantum Cryptography |
 | [2026-12-30](2026-12-30.md) | Selezionata | difesa | cisanews | USG Follow-Up Joint Statement on Post Quantum Cryptography |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | securityaffairs | U.S. CISA adds Validator, pluginsGLPI GenericObject, CAREL boss supervisors, and Teclib GLPI flaws to its Known Exploited Vulnerabilities catalog |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | securityaffairs | Two Students Hack Starlink Dishes Without Physical Access |
@@ -538,6 +539,7 @@
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | thn | New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | bleeping_gnews | New BunkerBuster Linux kernel flaw lets attackers bypass firewalls |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | bleeping_gnews | NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography |
+| [2026-12-30](2026-12-30.md) | Selezionata | ricerca | hackernews | NIST - Cryptographic Algorithm Transitions |
 | [2026-12-30](2026-12-30.md) | Selezionata | cloud | cybersecurity360 | NIS2 e supply chain: il framework per valutare i fornitori critici |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | Mojolicious for Perl (69 CVEs) |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | Modoboa < 2.12.0: incomplete CVE-2026-56780 fix (vciy-2026-0005) |
