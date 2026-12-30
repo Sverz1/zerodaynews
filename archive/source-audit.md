@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-30T06:13:10Z
+Generated: 2026-12-30T06:23:17Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -14,7 +14,7 @@ Generated: 2026-12-30T06:13:10Z
 | Help Net Security (helpnet) | specialist_press | supplemental | 68 | 59 | 9 | 0 | 2 | 2 | 27.8 | 6 |
 | Security Affairs (securityaffairs) | independent_press | supplemental | 61 | 56 | 5 | 1 | 7 | 12 | 40.4 | 17 |
 | The Register (theregister) | independent_press | supplemental | 55 | 50 | 5 | 0 | 2 | 3 | 32.6 | 9 |
-| Hacker News (hackernews) | aggregator | discovery | 83 | 47 | 36 | 0 | 0 | 0 | 14.9 | 6 |
+| Hacker News (hackernews) | aggregator | discovery | 83 | 47 | 36 | 0 | 0 | 0 | 15.2 | 6 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 51 | 46 | 5 | 0 | 0 | 0 | 27.1 | 5 |
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 49 | 43 | 6 | 0 | 0 | 0 | 28.6 | 3 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 42 | 42 | 0 | 0 | 0 | 1 | 30.2 | 2 |
@@ -28,7 +28,7 @@ Generated: 2026-12-30T06:13:10Z
 | CyberScoop (cyberscoop) | independent_press | supplemental | 27 | 27 | 0 | 0 | 0 | 0 | 31.5 | 3 |
 | Sysdig (sysdig) | commercial_research | supplemental | 29 | 27 | 2 | 0 | 0 | 4 | 33.1 | 4 |
 | The Cyber Express (thecyberexpress) | independent_press | supplemental | 24 | 23 | 1 | 1 | 3 | 4 | 40.2 | 7 |
-| BleepingComputer Mobile (bleeping_mobile) | specialist_press | supplemental | 20 | 19 | 1 | 0 | 0 | 0 | 31.9 | 12 |
+| BleepingComputer Mobile (bleeping_mobile) | specialist_press | supplemental | 20 | 19 | 1 | 0 | 0 | 0 | 31.8 | 12 |
 | Unit 42 (unit42) | commercial_research | supplemental | 20 | 19 | 1 | 0 | 1 | 2 | 34.9 | 3 |
 | Check Point Research (checkpoint) | commercial_research | supplemental | 18 | 18 | 0 | 0 | 1 | 2 | 33.0 | 1 |
 | Rapid7 (rapid7) | commercial_research | supplemental | 21 | 18 | 3 | 0 | 4 | 7 | 46.3 | 2 |

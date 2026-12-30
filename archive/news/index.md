@@ -1,14 +1,14 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-30T06:10:58.134535Z
+- Snapshot: 2026-12-30T06:20:55.178702Z
 - Notizie: 2094 · selezionate: 1939 · scartate: 155
 - Notizie con PoC: 161 · link PoC archiviati: 4757
 - PoC locali: 1362
 
 ## Giorni
 
-- [2026-12-30](2026-12-30.md) — 10 notizie
-- [2026-12-29](2026-12-29.md) — 113 notizie
+- [2026-12-30](2026-12-30.md) — 11 notizie
+- [2026-12-29](2026-12-29.md) — 112 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
@@ -73,11 +73,11 @@
 - **breach** — 400 notizie
 - **cloud** — 219 notizie
 - **crypto** — 127 notizie
-- **difesa** — 375 notizie
+- **difesa** — 374 notizie
 - **identita** — 160 notizie
 - **malware** — 697 notizie
 - **mobile** — 97 notizie
-- **network** — 218 notizie
+- **network** — 219 notizie
 - **ot** — 49 notizie
 - **policy** — 158 notizie
 - **redteam** — 666 notizie
@@ -495,6 +495,7 @@
 | [2026-12-30](2026-12-30.md) | Selezionata | altro | darkreading | Why One-Size-Fits-All AI Governance Fails in APAC |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | helpnet | Security teams rate human threat hunters above LLMs for catching new attacks |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | Re: [musl] CVE-2026-107891: musl libc: multiple integer overflow in regcomp, possibly leading to incorrect allocation sizes and out-of-bounds heap writes |
+| [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | Re: CVE-2026-157840 "ConfusedTCP": Linux remote kernel memory corruption on default configuration from v3.6 (2012-09-30) to v7.4 |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | helpnet | Phishers favor free services provided by Google and Cloudflare |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | OVE-20261229-0001: musl libc: elevation from CAP_NET_ADMIN to code execution in processes using if_nameindex/getifaddrs |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | Mojolicious for Perl (69 CVEs) |
@@ -530,7 +531,6 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | altro | hackernews | Removing a fraud prevention test from Claude |
 | [2026-12-29](2026-12-29.md) | Selezionata | mobile | bleeping_gnews | Red Hat takes Ansible Galaxy offline following security breach |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | osssec | Re: The GNU C Library security advisories update for 2026-12-08 |
-| [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | osssec | Re: CVE-2026-157840 "ConfusedTCP": Linux remote kernel memory corruption on default configuration from v3.6 (2012-09-30) to v7.4 |
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | cybersecurity360 | Quali competenze servono oggi al CISO: tecnica o strategia di business? |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | thn | QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thecyberexpress | Poland’s Second-Largest City Goes Offline After Cyberattack on City Hall |
