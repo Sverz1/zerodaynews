@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-30T21:10:54.731859Z
-- Notizie: 2152 · selezionate: 1994 · scartate: 158
+- Snapshot: 2026-12-30T21:20:56.561290Z
+- Notizie: 2153 · selezionate: 1994 · scartate: 159
 - Notizie con PoC: 168 · link PoC archiviati: 4806
 - PoC locali: 1377
 
 ## Giorni
 
-- [2026-12-30](2026-12-30.md) — 65 notizie
+- [2026-12-30](2026-12-30.md) — 66 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
@@ -67,13 +67,13 @@
 
 ## Categorie
 
-- **ai** — 516 notizie
+- **ai** — 517 notizie
 - **altro** — 87 notizie
 - **analisi** — 2 notizie
 - **breach** — 413 notizie
 - **cloud** — 222 notizie
 - **crypto** — 132 notizie
-- **difesa** — 382 notizie
+- **difesa** — 383 notizie
 - **identita** — 166 notizie
 - **malware** — 719 notizie
 - **mobile** — 101 notizie
@@ -119,7 +119,7 @@
 - **malwarebytes** — 34 notizie
 - **metasploit** — 7 notizie
 - **metasploit_blog** — 4 notizie
-- **microsoft_security** — 17 notizie
+- **microsoft_security** — 18 notizie
 - **offsec** — 16 notizie
 - **osssec** — 128 notizie
 - **portswiggerresearch** — 11 notizie
@@ -506,6 +506,7 @@
 | [2026-12-30](2026-12-30.md) | Selezionata | altro | darkreading | Why One-Size-Fits-All AI Governance Fails in APAC |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | thn | Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | securityaffairs | Two Students Hack Starlink Dishes Without Physical Access |
+| [2026-12-30](2026-12-30.md) | Scartata | difesa | microsoft_security | Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks |
 | [2026-12-30](2026-12-30.md) | Selezionata | mobile | thn | Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos |
 | [2026-12-30](2026-12-30.md) | Scartata | ricerca | snyk | The Proof Is in the Pudding: The Best of Snyk Content in 2026 |
 | [2026-12-30](2026-12-30.md) | Selezionata | breach | record | Snap to pay $350 million and make sweeping changes in deal over child safety harms |

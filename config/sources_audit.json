@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T21:13:18Z",
+  "generatedAt": "2026-12-30T21:28:32Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 29.1,
@@ -610,15 +610,15 @@
       "weight": 72
     },
     "microsoft_security": {
-      "avg_score": 36.8,
+      "avg_score": 35.1,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 2,
-      "discarded": 1,
+      "discarded": 2,
       "hot": 1,
-      "items": 17,
+      "items": 18,
       "kept": 16,
-      "kept_ratio": 0.941,
+      "kept_ratio": 0.889,
       "kind": "official_vendor",
       "name": "Microsoft Security",
       "poc_items": 2,
