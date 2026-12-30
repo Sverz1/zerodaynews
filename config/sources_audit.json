@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T09:54:35Z",
+  "generatedAt": "2026-12-30T10:04:36Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.7,
@@ -249,15 +249,15 @@
       "weight": 82
     },
     "cybersecurity360": {
-      "avg_score": 28.7,
+      "avg_score": 28.8,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
       "discarded": 6,
       "hot": 0,
-      "items": 50,
-      "kept": 44,
-      "kept_ratio": 0.88,
+      "items": 51,
+      "kept": 45,
+      "kept_ratio": 0.882,
       "kind": "specialist_press",
       "name": "Cybersecurity360",
       "poc_items": 0,
@@ -306,7 +306,7 @@
       "weight": 68
     },
     "fulldisclosure": {
-      "avg_score": 30.1,
+      "avg_score": 30.0,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
@@ -363,7 +363,7 @@
       "weight": 90
     },
     "hackernews": {
-      "avg_score": 15.1,
+      "avg_score": 14.8,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,

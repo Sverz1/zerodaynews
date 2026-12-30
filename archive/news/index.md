@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-30T09:50:52.805784Z
-- Notizie: 2105 · selezionate: 1949 · scartate: 156
+- Snapshot: 2026-12-30T10:01:23.736445Z
+- Notizie: 2106 · selezionate: 1950 · scartate: 156
 - Notizie con PoC: 163 · link PoC archiviati: 4761
 - PoC locali: 1364
 
 ## Giorni
 
-- [2026-12-30](2026-12-30.md) — 19 notizie
+- [2026-12-30](2026-12-30.md) — 20 notizie
 - [2026-12-29](2026-12-29.md) — 115 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
@@ -73,7 +73,7 @@
 - **breach** — 404 notizie
 - **cloud** — 220 notizie
 - **crypto** — 130 notizie
-- **difesa** — 377 notizie
+- **difesa** — 378 notizie
 - **identita** — 163 notizie
 - **malware** — 702 notizie
 - **mobile** — 98 notizie
@@ -101,7 +101,7 @@
 - **cloudflareblog** — 15 notizie
 - **crowdstrike** — 12 notizie
 - **cyberscoop** — 27 notizie
-- **cybersecurity360** — 50 notizie
+- **cybersecurity360** — 51 notizie
 - **darkreading** — 74 notizie
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 42 notizie
@@ -505,6 +505,7 @@
 | [2026-12-30](2026-12-30.md) | Selezionata | breach | securityaffairs | Leaked.cx shuts down after massive data breach exposed 325,000 accounts |
 | [2026-12-30](2026-12-30.md) | Selezionata | difesa | agendadigitale | LLMjacking, il furto che fa pagare alle imprese l’AI usata dai criminali |
 | [2026-12-30](2026-12-30.md) | Selezionata | breach | thecyberexpress | Japan’s My Number Portal Breach May Have Exposed 300,000 People’s Data |
+| [2026-12-30](2026-12-30.md) | Selezionata | difesa | cybersecurity360 | Il CISO e i primi 5 secondi davanti al Cda: dalla competenza tecnica alla leadership strategica |
 | [2026-12-30](2026-12-30.md) | Scartata | difesa | helpnet | Hottest cybersecurity open-source tools of the month: December 2026 |
 | [2026-12-30](2026-12-30.md) | Selezionata | difesa | cybersecurity360 | Cyber security in Europa: cosa cambia tra CSA, RED e CRA |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | helpnet | Companies gave AI agents power they’re struggling to take back |
