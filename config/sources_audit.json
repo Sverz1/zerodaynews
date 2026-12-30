@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T04:04:40Z",
+  "generatedAt": "2026-12-30T04:13:54Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.4,
@@ -78,7 +78,7 @@
       "weight": 48
     },
     "bleeping_mobile": {
-      "avg_score": 32.0,
+      "avg_score": 31.9,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -363,7 +363,7 @@
       "weight": 90
     },
     "hackernews": {
-      "avg_score": 15.3,
+      "avg_score": 15.4,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -515,12 +515,12 @@
       "weight": 72
     },
     "kev": {
-      "avg_score": 73.1,
+      "avg_score": 73.0,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 88,
       "discarded": 0,
-      "hot": 10,
+      "hot": 13,
       "items": 88,
       "kept": 88,
       "kept_ratio": 1.0,
@@ -862,14 +862,14 @@
       "commercial_interest": false,
       "cve_items": 12,
       "discarded": 5,
-      "hot": 8,
+      "hot": 7,
       "items": 61,
       "kept": 56,
       "kept_ratio": 0.918,
       "kind": "independent_press",
       "name": "Security Affairs",
       "poc_items": 12,
-      "primary_stories": 6,
+      "primary_stories": 5,
       "role": "reporting",
       "status": "supplemental",
       "stories": 17,
@@ -1047,12 +1047,12 @@
       "weight": 78
     },
     "theregister": {
-      "avg_score": 32.6,
+      "avg_score": 32.5,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 3,
       "discarded": 5,
-      "hot": 2,
+      "hot": 1,
       "items": 55,
       "kept": 50,
       "kept_ratio": 0.909,
@@ -1066,19 +1066,19 @@
       "weight": 82
     },
     "thn": {
-      "avg_score": 41.7,
+      "avg_score": 41.6,
       "breaking": 1,
       "commercial_interest": false,
       "cve_items": 21,
       "discarded": 1,
-      "hot": 9,
+      "hot": 8,
       "items": 124,
       "kept": 123,
       "kept_ratio": 0.992,
       "kind": "specialist_press",
       "name": "The Hacker News",
       "poc_items": 18,
-      "primary_stories": 18,
+      "primary_stories": 19,
       "role": "reporting",
       "status": "supplemental",
       "stories": 28,
