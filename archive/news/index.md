@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-30T17:40:56.843429Z
-- Notizie: 2142 · selezionate: 1984 · scartate: 158
+- Snapshot: 2026-12-30T17:44:51.443944Z
+- Notizie: 2143 · selezionate: 1985 · scartate: 158
 - Notizie con PoC: 166 · link PoC archiviati: 4796
 - PoC locali: 1374
 
 ## Giorni
 
-- [2026-12-30](2026-12-30.md) — 55 notizie
+- [2026-12-30](2026-12-30.md) — 56 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
@@ -67,7 +67,7 @@
 
 ## Categorie
 
-- **ai** — 513 notizie
+- **ai** — 514 notizie
 - **altro** — 87 notizie
 - **analisi** — 2 notizie
 - **breach** — 409 notizie
@@ -84,12 +84,12 @@
 - **ricerca** — 262 notizie
 - **supply** — 57 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 925 notizie
+- **vulnerabilita** — 926 notizie
 - **webapp** — 309 notizie
 
 ## Fonti
 
-- **agendadigitale** — 30 notizie
+- **agendadigitale** — 31 notizie
 - **amnesty** — 3 notizie
 - **bleeping_gnews** — 202 notizie
 - **bleeping_mobile** — 23 notizie
@@ -546,6 +546,7 @@
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | kev | CISA KEV: PaperCut MF - CVE-2026-160619 |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | kev | CISA KEV: Broadcom VMware vCenter - CVE-2026-149566 |
 | [2026-12-30](2026-12-30.md) | Selezionata | breach | thn | CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach |
+| [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | agendadigitale | Attacchi cyber in Italia aumentati dieci volte in un anno |
 | [2026-12-30](2026-12-30.md) | Selezionata | breach | bleeping_gnews | Apache Software Foundation discloses breach, resets credentials |
 | [2026-12-30](2026-12-30.md) | Selezionata | breach | thn | Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials |
 | [2026-12-30](2026-12-30.md) | Selezionata | difesa | darkreading | Africa, Latin America Face Cyber-Risks as Digital Transformation Accelerates |
