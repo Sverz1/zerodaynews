@@ -1,13 +1,13 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-30T17:54:21Z
+Generated: 2026-12-30T18:03:56Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 229 | 227 | 2 | 0 | 1 | 1 | 32.2 | 11 |
 | BleepingComputer (bleeping_gnews) | aggregator | discovery | 202 | 185 | 17 | 0 | 0 | 0 | 28.4 | 35 |
-| SecurityWeek (securityweek_gnews) | aggregator | discovery | 158 | 149 | 9 | 0 | 0 | 0 | 28.1 | 21 |
-| The Hacker News (thn) | specialist_press | supplemental | 129 | 128 | 1 | 3 | 11 | 20 | 42.4 | 29 |
+| SecurityWeek (securityweek_gnews) | aggregator | discovery | 159 | 150 | 9 | 0 | 0 | 0 | 28.1 | 21 |
+| The Hacker News (thn) | specialist_press | supplemental | 129 | 128 | 1 | 3 | 11 | 20 | 42.3 | 29 |
 | oss-sec (osssec) | community | supplemental | 128 | 125 | 3 | 0 | 0 | 6 | 47.7 | 6 |
 | CISA KEV (kev) | authority | core | 96 | 96 | 0 | 0 | 8 | 60 | 73.7 | 13 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 75 | 70 | 5 | 0 | 1 | 1 | 30.9 | 4 |

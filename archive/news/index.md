@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-30T17:50:55.768252Z
-- Notizie: 2143 · selezionate: 1985 · scartate: 158
+- Snapshot: 2026-12-30T18:01:24.462526Z
+- Notizie: 2144 · selezionate: 1986 · scartate: 158
 - Notizie con PoC: 166 · link PoC archiviati: 4796
 - PoC locali: 1374
 
 ## Giorni
 
-- [2026-12-30](2026-12-30.md) — 56 notizie
+- [2026-12-30](2026-12-30.md) — 57 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
@@ -80,11 +80,11 @@
 - **network** — 222 notizie
 - **ot** — 50 notizie
 - **policy** — 163 notizie
-- **redteam** — 673 notizie
+- **redteam** — 674 notizie
 - **ricerca** — 262 notizie
 - **supply** — 57 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 926 notizie
+- **vulnerabilita** — 927 notizie
 - **webapp** — 309 notizie
 
 ## Fonti
@@ -131,7 +131,7 @@
 - **sansisc** — 13 notizie
 - **securelist** — 14 notizie
 - **securityaffairs** — 65 notizie
-- **securityweek_gnews** — 158 notizie
+- **securityweek_gnews** — 159 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 21 notizie
 - **sonatype** — 12 notizie
@@ -537,6 +537,7 @@
 | [2026-12-30](2026-12-30.md) | Selezionata | mobile | bleeping_mobile | Coinbase says Christmas Day hack didn't affect customer funds |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | bleeping_gnews | Coinbase says Christmas Day hack didn't affect customer funds |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | CVE-2026-114632: Audio::Scan versions before 1.15 for Perl read out of bounds when scanning a file with a crafted APE tag |
+| [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | securityweek_gnews | CISA Urges Immediate Patching of Seven Exploited Vulnerabilities |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | kev | CISA KEV: Trellix Trellix HX Console - CVE-2026-13403 |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | kev | CISA KEV: Trellix Trellix HX Console - CVE-2026-107105 |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | kev | CISA KEV: Trellix Trellix HX Console - CVE-2026-107101 |
