@@ -1,14 +1,14 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-30T01:40:58.932623Z
-- Notizie: 2083 · selezionate: 1930 · scartate: 153
-- Notizie con PoC: 159 · link PoC archiviati: 4753
-- PoC locali: 1360
+- Snapshot: 2026-12-30T01:50:52.054676Z
+- Notizie: 2084 · selezionate: 1930 · scartate: 154
+- Notizie con PoC: 160 · link PoC archiviati: 4756
+- PoC locali: 1362
 
 ## Giorni
 
 - [2026-12-30](2026-12-30.md) — 3 notizie
-- [2026-12-29](2026-12-29.md) — 110 notizie
+- [2026-12-29](2026-12-29.md) — 111 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
@@ -68,7 +68,7 @@
 ## Categorie
 
 - **ai** — 498 notizie
-- **altro** — 84 notizie
+- **altro** — 85 notizie
 - **analisi** — 2 notizie
 - **breach** — 397 notizie
 - **cloud** — 218 notizie
@@ -80,7 +80,7 @@
 - **network** — 217 notizie
 - **ot** — 49 notizie
 - **policy** — 158 notizie
-- **redteam** — 662 notizie
+- **redteam** — 663 notizie
 - **ricerca** — 257 notizie
 - **supply** — 55 notizie
 - **threatintel** — 6 notizie
@@ -106,7 +106,7 @@
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 42 notizie
 - **githubsecurity** — 5 notizie
-- **hackernews** — 81 notizie
+- **hackernews** — 82 notizie
 - **hackread** — 36 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 65 notizie
@@ -546,6 +546,7 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | malwarebytes | If your phone is lost or stolen, do these 5 things first |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | osssec | IO-Socket-SSL versions before 2.100 for Perl (3 CVEs) |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | bleeping_gnews | Hidden Claude Code data collector used on less than 10% of users |
+| [2026-12-29](2026-12-29.md) | Scartata | altro | hackernews | Happy 17th Birthday to Krebsonsecurity.com |
 | [2026-12-29](2026-12-29.md) | Scartata | malware | krebsonsecurity | Happy 17th Birthday to KrebsOnSecurity.com |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | securityweek_gnews | HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | thn | Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers |
