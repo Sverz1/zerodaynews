@@ -1,11 +1,11 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-30T19:43:57Z
+Generated: 2026-12-30T19:53:10Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 229 | 227 | 2 | 0 | 1 | 1 | 32.2 | 11 |
-| BleepingComputer (bleeping_gnews) | aggregator | discovery | 202 | 185 | 17 | 0 | 0 | 0 | 28.4 | 35 |
+| BleepingComputer (bleeping_gnews) | aggregator | discovery | 202 | 185 | 17 | 0 | 0 | 0 | 28.3 | 35 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 159 | 150 | 9 | 0 | 0 | 0 | 28.1 | 21 |
 | The Hacker News (thn) | specialist_press | supplemental | 129 | 128 | 1 | 3 | 11 | 20 | 42.3 | 28 |
 | oss-sec (osssec) | community | supplemental | 128 | 125 | 3 | 0 | 0 | 6 | 47.7 | 6 |
@@ -20,7 +20,7 @@ Generated: 2026-12-30T19:43:57Z
 | Full Disclosure (fulldisclosure) | community | supplemental | 42 | 42 | 0 | 0 | 0 | 1 | 29.7 | 2 |
 | The Record (record) | independent_press | supplemental | 43 | 42 | 1 | 0 | 0 | 1 | 33.9 | 8 |
 | Wiz (wiz) | commercial_research | supplemental | 48 | 41 | 7 | 0 | 2 | 5 | 31.7 | 4 |
-| CISA (cisa) | authority | core | 32 | 32 | 0 | 3 | 7 | 10 | 66.3 | 5 |
+| CISA (cisa) | authority | core | 32 | 32 | 0 | 3 | 7 | 10 | 66.1 | 5 |
 | Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 31 | 31 | 0 | 0 | 0 | 0 | 29.1 | 2 |
 | Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 34 | 29 | 5 | 0 | 0 | 0 | 25.1 | 6 |
 | Wired Security (wired) | independent_press | supplemental | 32 | 29 | 3 | 0 | 0 | 0 | 25.7 | 0 |
