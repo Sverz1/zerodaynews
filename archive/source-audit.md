@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-30T04:43:29Z
+Generated: 2026-12-30T05:03:51Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -17,7 +17,7 @@ Generated: 2026-12-30T04:43:29Z
 | Hacker News (hackernews) | aggregator | discovery | 83 | 47 | 36 | 0 | 0 | 0 | 15.3 | 6 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 51 | 46 | 5 | 0 | 0 | 0 | 27.1 | 5 |
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 49 | 43 | 6 | 0 | 0 | 0 | 28.6 | 3 |
-| Full Disclosure (fulldisclosure) | community | supplemental | 42 | 42 | 0 | 0 | 0 | 1 | 30.3 | 2 |
+| Full Disclosure (fulldisclosure) | community | supplemental | 42 | 42 | 0 | 0 | 0 | 1 | 30.2 | 2 |
 | Wiz (wiz) | commercial_research | supplemental | 48 | 41 | 7 | 0 | 2 | 5 | 31.7 | 4 |
 | The Record (record) | independent_press | supplemental | 40 | 39 | 1 | 0 | 0 | 1 | 33.9 | 8 |
 | CISA (cisa) | authority | core | 31 | 31 | 0 | 2 | 6 | 9 | 65.3 | 5 |
