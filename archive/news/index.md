@@ -1,14 +1,14 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-30T01:31:17.832840Z
-- Notizie: 2082 · selezionate: 1929 · scartate: 153
-- Notizie con PoC: 159 · link PoC archiviati: 4749
-- PoC locali: 1358
+- Snapshot: 2026-12-30T01:40:58.932623Z
+- Notizie: 2083 · selezionate: 1930 · scartate: 153
+- Notizie con PoC: 159 · link PoC archiviati: 4753
+- PoC locali: 1360
 
 ## Giorni
 
 - [2026-12-30](2026-12-30.md) — 3 notizie
-- [2026-12-29](2026-12-29.md) — 109 notizie
+- [2026-12-29](2026-12-29.md) — 110 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
@@ -68,7 +68,7 @@
 ## Categorie
 
 - **ai** — 498 notizie
-- **altro** — 83 notizie
+- **altro** — 84 notizie
 - **analisi** — 2 notizie
 - **breach** — 397 notizie
 - **cloud** — 218 notizie
@@ -106,7 +106,7 @@
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 42 notizie
 - **githubsecurity** — 5 notizie
-- **hackernews** — 80 notizie
+- **hackernews** — 81 notizie
 - **hackread** — 36 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 65 notizie
@@ -506,6 +506,7 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | fulldisclosure | Unauthenticated launch chains in diagnostic imaging media handed to patients: four packaging kits (GCVE-128-2026-0002, -0003, -0004) |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | securityaffairs | U.S. CISA adds SonicWall SMA1000, Six Apart Movable Type, and Rocket flaws to its Known Exploited Vulnerabilities catalog |
 | [2026-12-29](2026-12-29.md) | Selezionata | breach | record | Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty |
+| [2026-12-29](2026-12-29.md) | Selezionata | altro | hackernews | Troomi: "Military-grade security" for kids, zero-grade security in practice |
 | [2026-12-29](2026-12-29.md) | Scartata | malware | wired | The Worst Hacks of 2026 |
 | [2026-12-29](2026-12-29.md) | Scartata | cloud | hackread | The Best Cloud Container Runtime Protection Tools (and How Each Responds to Threats) |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | record | Testing environment for two AI models penetrated by attacker, Google says |
