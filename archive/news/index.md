@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-30T22:40:53.777488Z
-- Notizie: 2163 · selezionate: 2002 · scartate: 161
+- Snapshot: 2026-12-30T22:50:58.654359Z
+- Notizie: 2164 · selezionate: 2002 · scartate: 162
 - Notizie con PoC: 168 · link PoC archiviati: 4806
 - PoC locali: 1377
 
 ## Giorni
 
-- [2026-12-30](2026-12-30.md) — 77 notizie
+- [2026-12-30](2026-12-30.md) — 78 notizie
 - [2026-12-29](2026-12-29.md) — 115 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
@@ -67,20 +67,20 @@
 
 ## Categorie
 
-- **ai** — 518 notizie
+- **ai** — 519 notizie
 - **altro** — 87 notizie
 - **analisi** — 2 notizie
 - **breach** — 413 notizie
 - **cloud** — 223 notizie
 - **crypto** — 135 notizie
-- **difesa** — 386 notizie
+- **difesa** — 387 notizie
 - **identita** — 166 notizie
 - **malware** — 719 notizie
 - **mobile** — 101 notizie
 - **network** — 223 notizie
 - **ot** — 50 notizie
 - **policy** — 167 notizie
-- **redteam** — 683 notizie
+- **redteam** — 684 notizie
 - **ricerca** — 266 notizie
 - **supply** — 57 notizie
 - **threatintel** — 6 notizie
@@ -99,7 +99,7 @@
 - **cisanews** — 5 notizie
 - **citizenlab** — 12 notizie
 - **cloudflareblog** — 15 notizie
-- **crowdstrike** — 13 notizie
+- **crowdstrike** — 14 notizie
 - **cyberscoop** — 29 notizie
 - **cybersecurity360** — 56 notizie
 - **darkreading** — 75 notizie
@@ -551,6 +551,7 @@
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | thn | Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds |
 | [2026-12-30](2026-12-30.md) | Selezionata | policy | cybersecurity360 | Fine anno da brividi per la finanza italiana: tre fronti di rischio cyber |
 | [2026-12-30](2026-12-30.md) | Selezionata | cloud | bleeping_gnews | Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes |
+| [2026-12-30](2026-12-30.md) | Scartata | difesa | crowdstrike | Defend Against Agentic Offensive Frameworks with the Falcon Platform |
 | [2026-12-30](2026-12-30.md) | Selezionata | breach | securityaffairs | Cybercrime in 2026: An Industry That Keeps Breaking Records |
 | [2026-12-30](2026-12-30.md) | Selezionata | difesa | cybersecurity360 | Cyber security in Europa: cosa cambia tra CSA, RED e CRA |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | thecyberexpress | Cyber Incidents at RBI-Regulated Entities More Than Double to 384 in 2026 as Losses Hit ₹419 Crore |

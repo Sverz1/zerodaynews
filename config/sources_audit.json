@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T22:43:27Z",
+  "generatedAt": "2026-12-30T22:53:59Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 29.0,
@@ -211,15 +211,15 @@
       "weight": 90
     },
     "crowdstrike": {
-      "avg_score": 32.7,
+      "avg_score": 30.4,
       "breaking": 0,
       "commercial_interest": true,
       "cve_items": 2,
-      "discarded": 2,
+      "discarded": 3,
       "hot": 2,
-      "items": 13,
+      "items": 14,
       "kept": 11,
-      "kept_ratio": 0.846,
+      "kept_ratio": 0.786,
       "kind": "commercial_research",
       "name": "CrowdStrike",
       "poc_items": 2,
@@ -382,7 +382,7 @@
       "weight": 48
     },
     "hackread": {
-      "avg_score": 26.2,
+      "avg_score": 26.1,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
@@ -420,7 +420,7 @@
       "weight": 72
     },
     "helpnet": {
-      "avg_score": 27.8,
+      "avg_score": 27.7,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 2,
