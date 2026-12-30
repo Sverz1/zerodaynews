@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T22:13:36Z",
+  "generatedAt": "2026-12-30T22:23:22Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 29.0,
@@ -363,7 +363,7 @@
       "weight": 90
     },
     "hackernews": {
-      "avg_score": 14.5,
+      "avg_score": 14.4,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -515,7 +515,7 @@
       "weight": 72
     },
     "kev": {
-      "avg_score": 73.6,
+      "avg_score": 73.7,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 96,
@@ -781,7 +781,7 @@
       "weight": 72
     },
     "record": {
-      "avg_score": 34.2,
+      "avg_score": 34.1,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
@@ -1047,7 +1047,7 @@
       "weight": 78
     },
     "theregister": {
-      "avg_score": 32.4,
+      "avg_score": 32.5,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 3,
