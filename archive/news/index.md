@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-30T16:31:24.990877Z
-- Notizie: 2140 · selezionate: 1982 · scartate: 158
+- Snapshot: 2026-12-30T16:44:48.187563Z
+- Notizie: 2141 · selezionate: 1983 · scartate: 158
 - Notizie con PoC: 166 · link PoC archiviati: 4795
 - PoC locali: 1373
 
 ## Giorni
 
-- [2026-12-30](2026-12-30.md) — 53 notizie
+- [2026-12-30](2026-12-30.md) — 54 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
@@ -75,7 +75,7 @@
 - **crypto** — 132 notizie
 - **difesa** — 381 notizie
 - **identita** — 166 notizie
-- **malware** — 714 notizie
+- **malware** — 715 notizie
 - **mobile** — 101 notizie
 - **network** — 222 notizie
 - **ot** — 50 notizie
@@ -84,7 +84,7 @@
 - **ricerca** — 262 notizie
 - **supply** — 57 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 924 notizie
+- **vulnerabilita** — 925 notizie
 - **webapp** — 309 notizie
 
 ## Fonti
@@ -92,7 +92,7 @@
 - **agendadigitale** — 30 notizie
 - **amnesty** — 3 notizie
 - **bleeping_gnews** — 201 notizie
-- **bleeping_mobile** — 22 notizie
+- **bleeping_mobile** — 23 notizie
 - **certagid** — 16 notizie
 - **checkpoint** — 18 notizie
 - **cisa** — 31 notizie
@@ -551,13 +551,14 @@
 | [2026-12-30](2026-12-30.md) | Selezionata | breach | record | AI agents breached dozens of systems in Uzbekistan hacking campaign |
 | [2026-12-30](2026-12-30.md) | Selezionata | policy | wired | AI Agents Are Destroying Online Privacy in Entirely New Ways |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | malwarebytes | 5 hard lessons in cybersecurity from 2026 |
+| [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | bleeping_mobile | 26-year-old Linux glibc flaw gives hackers root on most distros |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | bleeping_gnews | 26-year-old Linux glibc flaw gives hackers root on most distros |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | osssec | rsyslog: 5 security advisories published 2026-12-29 |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thn | mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server |
 | [2026-12-29](2026-12-29.md) | Selezionata | breach | record | Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | record | Wyoming latest state to declare state of emergency after series of cyber intrusions |
-| [2026-12-29](2026-12-29.md) | Selezionata | malware | bleeping_mobile | Wyoming declares state of emergency after flood of cyberattacks |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | bleeping_gnews | Wyoming declares state of emergency after flood of cyberattacks |
+| [2026-12-29](2026-12-29.md) | Selezionata | malware | bleeping_mobile | Wyoming declares state of emergency after flood of cyberattacks |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | fulldisclosure | WinBtrfs - Stack-Based Buffer Overflow in mkbtrfs.exe |
 | [2026-12-29](2026-12-29.md) | Scartata | breach | welivesecurity | What is a data breach? Costs, causes and how to respond |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thn | What Happens When Security Teams Give AI a Goal Instead of a Task |

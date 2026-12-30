@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T16:42:02Z",
+  "generatedAt": "2026-12-30T16:48:11Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.8,
@@ -71,29 +71,29 @@
       "kind": "aggregator",
       "name": "BleepingComputer",
       "poc_items": 0,
-      "primary_stories": 29,
+      "primary_stories": 30,
       "role": "discovery",
       "status": "discovery",
-      "stories": 34,
+      "stories": 35,
       "weight": 48
     },
     "bleeping_mobile": {
-      "avg_score": 32.1,
+      "avg_score": 32.5,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
       "discarded": 1,
       "hot": 0,
-      "items": 22,
-      "kept": 21,
-      "kept_ratio": 0.955,
+      "items": 23,
+      "kept": 22,
+      "kept_ratio": 0.957,
       "kind": "specialist_press",
       "name": "BleepingComputer Mobile",
       "poc_items": 0,
       "primary_stories": 0,
       "role": "reporting",
       "status": "supplemental",
-      "stories": 14,
+      "stories": 15,
       "weight": 78
     },
     "certagid": {
@@ -325,7 +325,7 @@
       "weight": 62
     },
     "githubsecurity": {
-      "avg_score": 30.5,
+      "avg_score": 30.4,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -363,7 +363,7 @@
       "weight": 90
     },
     "hackernews": {
-      "avg_score": 14.9,
+      "avg_score": 14.6,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -420,7 +420,7 @@
       "weight": 72
     },
     "helpnet": {
-      "avg_score": 27.9,
+      "avg_score": 27.8,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 2,
@@ -667,7 +667,7 @@
       "weight": 84
     },
     "osssec": {
-      "avg_score": 47.7,
+      "avg_score": 47.6,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 97,
