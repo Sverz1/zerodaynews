@@ -1,14 +1,14 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-30T08:20:54.852697Z
-- Notizie: 2100 · selezionate: 1945 · scartate: 155
+- Snapshot: 2026-12-30T08:31:14.872737Z
+- Notizie: 2101 · selezionate: 1945 · scartate: 156
 - Notizie con PoC: 163 · link PoC archiviati: 4761
 - PoC locali: 1364
 
 ## Giorni
 
 - [2026-12-30](2026-12-30.md) — 15 notizie
-- [2026-12-29](2026-12-29.md) — 114 notizie
+- [2026-12-29](2026-12-29.md) — 115 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
@@ -70,10 +70,10 @@
 - **ai** — 503 notizie
 - **altro** — 87 notizie
 - **analisi** — 2 notizie
-- **breach** — 401 notizie
+- **breach** — 402 notizie
 - **cloud** — 220 notizie
 - **crypto** — 128 notizie
-- **difesa** — 375 notizie
+- **difesa** — 376 notizie
 - **identita** — 161 notizie
 - **malware** — 700 notizie
 - **mobile** — 98 notizie
@@ -145,7 +145,7 @@
 - **trailofbits** — 9 notizie
 - **unit42** — 20 notizie
 - **watchtowr** — 1 notizie
-- **welivesecurity** — 51 notizie
+- **welivesecurity** — 52 notizie
 - **wired** — 31 notizie
 - **wiz** — 48 notizie
 
@@ -514,6 +514,7 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | bleeping_mobile | Wyoming declares state of emergency after flood of cyberattacks |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | bleeping_gnews | Wyoming declares state of emergency after flood of cyberattacks |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | fulldisclosure | WinBtrfs - Stack-Based Buffer Overflow in mkbtrfs.exe |
+| [2026-12-29](2026-12-29.md) | Scartata | breach | welivesecurity | What is a data breach? Costs, causes and how to respond |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thn | What Happens When Security Teams Give AI a Goal Instead of a Task |
 | [2026-12-29](2026-12-29.md) | Selezionata | policy | hackernews | We have forgotten that privacy is a means, not a goal [video] |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | securityaffairs | Vim Flaw Allows Command Execution When Opening Text Files |
