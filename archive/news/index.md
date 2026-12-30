@@ -1,6 +1,6 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-30T20:21:03.312778Z
+- Snapshot: 2026-12-30T20:31:13.076739Z
 - Notizie: 2150 · selezionate: 1992 · scartate: 158
 - Notizie con PoC: 168 · link PoC archiviati: 4806
 - PoC locali: 1377
@@ -1243,8 +1243,8 @@
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | helpnet | Your browser tabs can spy on each other through the GPU |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | thn | Your Post-Quantum Migration Needs Five Deadlines |
 | [2026-12-21](2026-12-21.md) | Selezionata | ricerca | sysdig | Your AI agents are grading their own homework |
-| [2026-12-21](2026-12-21.md) | Selezionata | breach | bleeping_mobile | Yazio data breach exposes personal data of 26.5 million users |
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | bleeping_gnews | Yazio data breach exposes personal data of 26.5 million users |
+| [2026-12-21](2026-12-21.md) | Selezionata | breach | bleeping_mobile | Yazio data breach exposes personal data of 26.5 million users |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | helpnet | Why fake a customer when you can hijack a real one? |
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | bleeping_gnews | Why Infostealer-Stolen Passwords Outlive the Infection |
 | [2026-12-21](2026-12-21.md) | Selezionata | malware | hackread | What Happens to Agentic AI Security When Nobody Owns the Agent? |
