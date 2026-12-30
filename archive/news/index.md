@@ -1,14 +1,14 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-30T21:20:56.561290Z
-- Notizie: 2153 · selezionate: 1994 · scartate: 159
+- Snapshot: 2026-12-30T21:31:13.346407Z
+- Notizie: 2153 · selezionate: 1993 · scartate: 160
 - Notizie con PoC: 168 · link PoC archiviati: 4806
 - PoC locali: 1377
 
 ## Giorni
 
-- [2026-12-30](2026-12-30.md) — 66 notizie
-- [2026-12-29](2026-12-29.md) — 116 notizie
+- [2026-12-30](2026-12-30.md) — 67 notizie
+- [2026-12-29](2026-12-29.md) — 115 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
@@ -81,7 +81,7 @@
 - **ot** — 50 notizie
 - **policy** — 167 notizie
 - **redteam** — 676 notizie
-- **ricerca** — 262 notizie
+- **ricerca** — 261 notizie
 - **supply** — 57 notizie
 - **threatintel** — 6 notizie
 - **vulnerabilita** — 929 notizie
@@ -515,6 +515,7 @@
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | helpnet | Security teams rate human threat hunters above LLMs for catching new attacks |
 | [2026-12-30](2026-12-30.md) | Selezionata | policy | record | Rhode Island cancels New Year court dates after cyberattack |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | Re: [musl] CVE-2026-107891: musl libc: multiple integer overflow in regcomp, possibly leading to incorrect allocation sizes and out-of-bounds heap writes |
+| [2026-12-30](2026-12-30.md) | Scartata | vulnerabilita | osssec | Re: The GNU C Library security advisories update for 2026-12-08 |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | Re: CVE-2026-157840 "ConfusedTCP": Linux remote kernel memory corruption on default configuration from v3.6 (2012-09-30) to v7.4 |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | bleeping_gnews | Princess Cruises phishing emails use real customer booking data |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | helpnet | Phishers favor free services provided by Google and Cloudflare |
@@ -596,7 +597,6 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | altro | hackernews | Removing a fraud prevention test from Claude |
 | [2026-12-29](2026-12-29.md) | Selezionata | mobile | bleeping_gnews | Red Hat takes Ansible Galaxy offline following security breach |
 | [2026-12-29](2026-12-29.md) | Selezionata | mobile | securityweek_gnews | Red Hat Investigating Ansible Galaxy Hack |
-| [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | osssec | Re: The GNU C Library security advisories update for 2026-12-08 |
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | cybersecurity360 | Quali competenze servono oggi al CISO: tecnica o strategia di business? |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | thn | QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thecyberexpress | Poland’s Second-Largest City Goes Offline After Cyberattack on City Hall |
