@@ -1,6 +1,6 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-30T02:10:56.149434Z
+- Snapshot: 2026-12-30T02:20:53.310464Z
 - Notizie: 2087 · selezionate: 1933 · scartate: 154
 - Notizie con PoC: 160 · link PoC archiviati: 4756
 - PoC locali: 1362
@@ -2184,8 +2184,8 @@
 | [2026-12-02](2026-12-02.md) | Selezionata | ricerca | unit42 | Perspectives on the Cryptographic Threat Horizon |
 | [2026-12-02](2026-12-02.md) | Selezionata | breach | bleeping_gnews | Osaic Wealth data breach impacts personal info of 3.3 million people |
 | [2026-12-02](2026-12-02.md) | Selezionata | breach | securityweek_gnews | Osaic Wealth Data Breach Affects 3.3 Million Individuals |
-| [2026-12-02](2026-12-02.md) | Selezionata | mobile | bleeping_mobile | New TZRat Android malware silently livestreams victims’ screens |
 | [2026-12-02](2026-12-02.md) | Selezionata | mobile | bleeping_gnews | New TZRat Android malware silently livestreams victims’ screens |
+| [2026-12-02](2026-12-02.md) | Selezionata | mobile | bleeping_mobile | New TZRat Android malware silently livestreams victims’ screens |
 | [2026-12-02](2026-12-02.md) | Selezionata | ot | unit42 | Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems |
 | [2026-12-02](2026-12-02.md) | Selezionata | policy | krebsonsecurity | Lawmakers Probe Data Security at ID Verification Firms |
 | [2026-12-02](2026-12-02.md) | Selezionata | ricerca | cisanews | Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities |
