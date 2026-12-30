@@ -1,7 +1,7 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-30T05:50:51.427673Z
-- Notizie: 2092 · selezionate: 1937 · scartate: 155
+- Snapshot: 2026-12-30T06:01:25.363514Z
+- Notizie: 2093 · selezionate: 1938 · scartate: 155
 - Notizie con PoC: 161 · link PoC archiviati: 4757
 - PoC locali: 1362
 
@@ -12,7 +12,7 @@
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
-- [2026-12-25](2026-12-25.md) — 34 notizie
+- [2026-12-25](2026-12-25.md) — 35 notizie
 - [2026-12-24](2026-12-24.md) — 76 notizie
 - [2026-12-23](2026-12-23.md) — 106 notizie
 - [2026-12-22](2026-12-22.md) — 172 notizie
@@ -75,7 +75,7 @@
 - **crypto** — 127 notizie
 - **difesa** — 375 notizie
 - **identita** — 160 notizie
-- **malware** — 695 notizie
+- **malware** — 696 notizie
 - **mobile** — 97 notizie
 - **network** — 218 notizie
 - **ot** — 49 notizie
@@ -92,7 +92,7 @@
 - **agendadigitale** — 28 notizie
 - **amnesty** — 3 notizie
 - **bleeping_gnews** — 196 notizie
-- **bleeping_mobile** — 19 notizie
+- **bleeping_mobile** — 20 notizie
 - **certagid** — 15 notizie
 - **checkpoint** — 18 notizie
 - **cisa** — 31 notizie
@@ -733,8 +733,8 @@
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | malwarebytes | 2026: The year cybercriminals hired an AI workforce |
 | [2026-12-27](2026-12-27.md) | Selezionata | vulnerabilita | sansisc | Wireshark 5.0.1 Released, (Sun, Dec 27th) |
 | [2026-12-27](2026-12-27.md) | Selezionata | breach | hackernews | Windows 3.1 source code leaked |
-| [2026-12-27](2026-12-27.md) | Selezionata | breach | bleeping_gnews | Vodafone data breach exposes banking details of some UK customers |
 | [2026-12-27](2026-12-27.md) | Selezionata | breach | bleeping_mobile | Vodafone data breach exposes banking details of some UK customers |
+| [2026-12-27](2026-12-27.md) | Selezionata | breach | bleeping_gnews | Vodafone data breach exposes banking details of some UK customers |
 | [2026-12-27](2026-12-27.md) | Selezionata | malware | securityaffairs | Vodafone UK Contacts 25,000 Customers After Cyberattack |
 | [2026-12-27](2026-12-27.md) | Selezionata | policy | wired | Trump’s Feds Have Been Overusing Specialized Subpoenas. Now Congress Gets Its Turn |
 | [2026-12-27](2026-12-27.md) | Scartata | vulnerabilita | securityaffairs | Security Affairs newsletter Round 610 by Pierluigi Paganini - INTERNATIONAL EDITION |
@@ -766,14 +766,14 @@
 | [2026-12-26](2026-12-26.md) | Selezionata | vulnerabilita | securityaffairs | Linux TCP Exploit Chains Two Old Kernel Bugs to Gain Remote Root Access |
 | [2026-12-26](2026-12-26.md) | Scartata | vulnerabilita | bleeping_gnews | Learn Claude and ChatGPT in one $19.97 training bundle |
 | [2026-12-26](2026-12-26.md) | Selezionata | malware | securityaffairs | Lazarus Rewrites BLINDINGCAN Backdoor After Intrusion in Japan |
-| [2026-12-26](2026-12-26.md) | Selezionata | cloud | bleeping_gnews | Kali Linux 2026.4 released with 5 new tools, GNOME 51 |
 | [2026-12-26](2026-12-26.md) | Selezionata | cloud | bleeping_mobile | Kali Linux 2026.4 released with 5 new tools, GNOME 51 |
+| [2026-12-26](2026-12-26.md) | Selezionata | cloud | bleeping_gnews | Kali Linux 2026.4 released with 5 new tools, GNOME 51 |
 | [2026-12-26](2026-12-26.md) | Selezionata | altro | hackernews | Global Blackboard service outage due to security incident |
 | [2026-12-26](2026-12-26.md) | Selezionata | vulnerabilita | osssec | Email-MIME-ContentType versions before 1.029 for Perl (2 CVEs) |
 | [2026-12-26](2026-12-26.md) | Selezionata | vulnerabilita | osssec | Email-MIME versions before 1.955 for Perl (11 CVEs) |
 | [2026-12-26](2026-12-26.md) | Scartata | altro | hackernews | Dolphin Progress Release 2612 |
-| [2026-12-26](2026-12-26.md) | Selezionata | vulnerabilita | bleeping_gnews | Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals |
 | [2026-12-26](2026-12-26.md) | Selezionata | vulnerabilita | bleeping_mobile | Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals |
+| [2026-12-26](2026-12-26.md) | Selezionata | vulnerabilita | bleeping_gnews | Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals |
 | [2026-12-26](2026-12-26.md) | Selezionata | breach | osssec | CVE-2026-160301: Catalyst::Plugin::CSRFToken versions from 1.001 before 1.100 for Perl expose a stable CSRF token to a BREACH compression oracle |
 | [2026-12-26](2026-12-26.md) | Selezionata | malware | securityaffairs | CVE-2026-159651: Google Uncovers Hidden Root Backdoor in Linux Anacron |
 | [2026-12-26](2026-12-26.md) | Selezionata | vulnerabilita | osssec | CVE-2026-147699: Apache MINA SSHD: Improper client-side authentication |
@@ -803,6 +803,7 @@
 | [2026-12-25](2026-12-25.md) | Selezionata | vulnerabilita | securityweek_gnews | In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw |
 | [2026-12-25](2026-12-25.md) | Selezionata | malware | thn | INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects |
 | [2026-12-25](2026-12-25.md) | Selezionata | malware | thn | Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds |
+| [2026-12-25](2026-12-25.md) | Selezionata | malware | bleeping_mobile | Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux |
 | [2026-12-25](2026-12-25.md) | Selezionata | malware | bleeping_gnews | Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux |
 | [2026-12-25](2026-12-25.md) | Selezionata | malware | thn | Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian |
 | [2026-12-25](2026-12-25.md) | Selezionata | malware | securityaffairs | From the Russian Business Network to Modern Cybercrime Empires |
@@ -853,8 +854,8 @@
 | [2026-12-24](2026-12-24.md) | Scartata | malware | malwarebytes | Malwarebytes earns top certification in all 6 MRG Effitas tests of 2026 |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | Lemonldap-NG-Portal for Perl (14 CVEs) |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | Lemonldap-NG-Common for Perl (2 CVEs) |
-| [2026-12-24](2026-12-24.md) | Selezionata | breach | bleeping_gnews | KFC Japan warns of data breach affecting up to 17.45 million customers |
 | [2026-12-24](2026-12-24.md) | Selezionata | breach | bleeping_mobile | KFC Japan warns of data breach affecting up to 17.45 million customers |
+| [2026-12-24](2026-12-24.md) | Selezionata | breach | bleeping_gnews | KFC Japan warns of data breach affecting up to 17.45 million customers |
 | [2026-12-24](2026-12-24.md) | Selezionata | breach | securityaffairs | KFC Japan Data Breach May Expose Personal Information of 17.45 Million Users |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | JSON-Schema-Validate versions before 0.9.3 for Perl (5 CVEs) |
 | [2026-12-24](2026-12-24.md) | Selezionata | difesa | malwarebytes | How to set up your new phone safely this Christmas |
@@ -1140,8 +1141,8 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | helpnet | Approving AI requests all day? The fix is fewer approvals, not more attention |
 | [2026-12-22](2026-12-22.md) | Selezionata | mobile | theregister | Apple wraps up another iPhone zero-day just in time for Christmas |
 | [2026-12-22](2026-12-22.md) | Selezionata | mobile | cyberscoop | Apple patches iPhone flaws, including one suspected in targeted attacks |
-| [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | bleeping_gnews | Apple patches MobileBackup zero-day flaw exploited in attacks |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | bleeping_mobile | Apple patches MobileBackup zero-day flaw exploited in attacks |
+| [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | bleeping_gnews | Apple patches MobileBackup zero-day flaw exploited in attacks |
 | [2026-12-22](2026-12-22.md) | Selezionata | mobile | securityweek_gnews | Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack |
 | [2026-12-22](2026-12-22.md) | Selezionata | mobile | thn | Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks |
 | [2026-12-22](2026-12-22.md) | Selezionata | mobile | securityaffairs | Apple Fixes Exploited iPhone Zero-Day and Serious TLS Security Flaw |
