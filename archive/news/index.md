@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-30T08:50:55.636134Z
-- Notizie: 2102 · selezionate: 1946 · scartate: 156
+- Snapshot: 2026-12-30T09:01:31.945263Z
+- Notizie: 2103 · selezionate: 1947 · scartate: 156
 - Notizie con PoC: 163 · link PoC archiviati: 4761
 - PoC locali: 1364
 
 ## Giorni
 
-- [2026-12-30](2026-12-30.md) — 16 notizie
+- [2026-12-30](2026-12-30.md) — 17 notizie
 - [2026-12-29](2026-12-29.md) — 115 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
@@ -77,21 +77,21 @@
 - **identita** — 162 notizie
 - **malware** — 701 notizie
 - **mobile** — 98 notizie
-- **network** — 219 notizie
+- **network** — 220 notizie
 - **ot** — 49 notizie
 - **policy** — 158 notizie
 - **redteam** — 667 notizie
 - **ricerca** — 257 notizie
 - **supply** — 56 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 909 notizie
+- **vulnerabilita** — 910 notizie
 - **webapp** — 305 notizie
 
 ## Fonti
 
 - **agendadigitale** — 29 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 196 notizie
+- **bleeping_gnews** — 197 notizie
 - **bleeping_mobile** — 21 notizie
 - **certagid** — 15 notizie
 - **checkpoint** — 18 notizie
@@ -500,6 +500,7 @@
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | Re: CVE-2026-157840 "ConfusedTCP": Linux remote kernel memory corruption on default configuration from v3.6 (2012-09-30) to v7.4 |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | helpnet | Phishers favor free services provided by Google and Cloudflare |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | OVE-20261229-0001: musl libc: elevation from CAP_NET_ADMIN to code execution in processes using if_nameindex/getifaddrs |
+| [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | bleeping_gnews | New BunkerBuster Linux kernel flaw lets attackers bypass firewalls |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | Mojolicious for Perl (69 CVEs) |
 | [2026-12-30](2026-12-30.md) | Selezionata | breach | securityaffairs | Leaked.cx shuts down after massive data breach exposed 325,000 accounts |
 | [2026-12-30](2026-12-30.md) | Selezionata | difesa | agendadigitale | LLMjacking, il furto che fa pagare alle imprese l’AI usata dai criminali |
