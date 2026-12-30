@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T01:53:57Z",
+  "generatedAt": "2026-12-30T02:04:20Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.5,
@@ -97,7 +97,7 @@
       "weight": 78
     },
     "certagid": {
-      "avg_score": 34.9,
+      "avg_score": 34.8,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -268,14 +268,14 @@
       "weight": 78
     },
     "darkreading": {
-      "avg_score": 30.9,
+      "avg_score": 31.0,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
       "discarded": 5,
       "hot": 1,
-      "items": 73,
-      "kept": 68,
+      "items": 74,
+      "kept": 69,
       "kept_ratio": 0.932,
       "kind": "specialist_press",
       "name": "Dark Reading",
@@ -382,7 +382,7 @@
       "weight": 48
     },
     "hackread": {
-      "avg_score": 26.6,
+      "avg_score": 26.5,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
@@ -670,12 +670,12 @@
       "avg_score": 47.8,
       "breaking": 0,
       "commercial_interest": false,
-      "cve_items": 96,
+      "cve_items": 97,
       "discarded": 3,
       "hot": 0,
-      "items": 127,
-      "kept": 124,
-      "kept_ratio": 0.976,
+      "items": 128,
+      "kept": 125,
+      "kept_ratio": 0.977,
       "kind": "community",
       "name": "oss-sec",
       "poc_items": 4,

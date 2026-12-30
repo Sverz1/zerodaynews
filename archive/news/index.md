@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-30T01:50:52.054676Z
-- Notizie: 2084 · selezionate: 1930 · scartate: 154
+- Snapshot: 2026-12-30T02:01:20.529091Z
+- Notizie: 2086 · selezionate: 1932 · scartate: 154
 - Notizie con PoC: 160 · link PoC archiviati: 4756
 - PoC locali: 1362
 
 ## Giorni
 
-- [2026-12-30](2026-12-30.md) — 3 notizie
+- [2026-12-30](2026-12-30.md) — 5 notizie
 - [2026-12-29](2026-12-29.md) — 111 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
@@ -67,24 +67,24 @@
 
 ## Categorie
 
-- **ai** — 498 notizie
-- **altro** — 85 notizie
+- **ai** — 499 notizie
+- **altro** — 86 notizie
 - **analisi** — 2 notizie
 - **breach** — 397 notizie
 - **cloud** — 218 notizie
 - **crypto** — 127 notizie
-- **difesa** — 373 notizie
+- **difesa** — 374 notizie
 - **identita** — 158 notizie
 - **malware** — 694 notizie
 - **mobile** — 97 notizie
 - **network** — 217 notizie
 - **ot** — 49 notizie
 - **policy** — 158 notizie
-- **redteam** — 663 notizie
+- **redteam** — 664 notizie
 - **ricerca** — 257 notizie
 - **supply** — 55 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 904 notizie
+- **vulnerabilita** — 905 notizie
 - **webapp** — 304 notizie
 
 ## Fonti
@@ -102,7 +102,7 @@
 - **crowdstrike** — 12 notizie
 - **cyberscoop** — 27 notizie
 - **cybersecurity360** — 49 notizie
-- **darkreading** — 73 notizie
+- **darkreading** — 74 notizie
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 42 notizie
 - **githubsecurity** — 5 notizie
@@ -121,7 +121,7 @@
 - **metasploit_blog** — 4 notizie
 - **microsoft_security** — 17 notizie
 - **offsec** — 16 notizie
-- **osssec** — 127 notizie
+- **osssec** — 128 notizie
 - **portswiggerresearch** — 11 notizie
 - **projectdiscovery** — 1 notizie
 - **projectzero** — 5 notizie
@@ -197,6 +197,7 @@
 - **CVE-2026-109618** — 2 notizie
 - **CVE-2026-109619** — 1 notizie
 - **CVE-2026-110271** — 1 notizie
+- **CVE-2026-110272** — 1 notizie
 - **CVE-2026-110274** — 1 notizie
 - **CVE-2026-110276** — 1 notizie
 - **CVE-2026-111182** — 1 notizie
@@ -332,6 +333,7 @@
 - **CVE-2026-145781** — 1 notizie
 - **CVE-2026-145930** — 2 notizie
 - **CVE-2026-146410** — 1 notizie
+- **CVE-2026-146561** — 1 notizie
 - **CVE-2026-146700** — 1 notizie
 - **CVE-2026-146782** — 1 notizie
 - **CVE-2026-146833** — 1 notizie
@@ -438,6 +440,7 @@
 - **CVE-2026-161366** — 1 notizie
 - **CVE-2026-161367** — 1 notizie
 - **CVE-2026-161368** — 1 notizie
+- **CVE-2026-16483** — 1 notizie
 - **CVE-2026-20961** — 1 notizie
 - **CVE-2026-23871** — 1 notizie
 - **CVE-2026-33859** — 1 notizie
@@ -489,8 +492,10 @@
 
 | Data | Stato | Categoria | Fonte | Titolo |
 | --- | --- | --- | --- | --- |
+| [2026-12-30](2026-12-30.md) | Selezionata | altro | darkreading | Why One-Size-Fits-All AI Governance Fails in APAC |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | Re: [musl] CVE-2026-107891: musl libc: multiple integer overflow in regcomp, possibly leading to incorrect allocation sizes and out-of-bounds heap writes |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | OVE-20261229-0001: musl libc: elevation from CAP_NET_ADMIN to code execution in processes using if_nameindex/getifaddrs |
+| [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | Mojolicious for Perl (69 CVEs) |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | CVE-2026-114632: Audio::Scan versions before 1.15 for Perl read out of bounds when scanning a file with a crafted APE tag |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | osssec | rsyslog: 5 security advisories published 2026-12-29 |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thn | mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server |
