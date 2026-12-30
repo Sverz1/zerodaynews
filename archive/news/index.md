@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-30T15:31:13.395123Z
-- Notizie: 2127 · selezionate: 1970 · scartate: 157
-- Notizie con PoC: 163 · link PoC archiviati: 4787
-- PoC locali: 1367
+- Snapshot: 2026-12-30T15:40:56.049537Z
+- Notizie: 2130 · selezionate: 1973 · scartate: 157
+- Notizie con PoC: 164 · link PoC archiviati: 4791
+- PoC locali: 1371
 
 ## Giorni
 
-- [2026-12-30](2026-12-30.md) — 40 notizie
+- [2026-12-30](2026-12-30.md) — 43 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
@@ -67,25 +67,25 @@
 
 ## Categorie
 
-- **ai** — 511 notizie
+- **ai** — 512 notizie
 - **altro** — 87 notizie
 - **analisi** — 2 notizie
-- **breach** — 408 notizie
+- **breach** — 409 notizie
 - **cloud** — 221 notizie
 - **crypto** — 132 notizie
 - **difesa** — 381 notizie
-- **identita** — 165 notizie
-- **malware** — 711 notizie
+- **identita** — 166 notizie
+- **malware** — 713 notizie
 - **mobile** — 101 notizie
-- **network** — 220 notizie
-- **ot** — 49 notizie
+- **network** — 222 notizie
+- **ot** — 50 notizie
 - **policy** — 162 notizie
-- **redteam** — 669 notizie
+- **redteam** — 671 notizie
 - **ricerca** — 261 notizie
 - **supply** — 57 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 914 notizie
-- **webapp** — 308 notizie
+- **vulnerabilita** — 916 notizie
+- **webapp** — 309 notizie
 
 ## Fonti
 
@@ -130,7 +130,7 @@
 - **record** — 42 notizie
 - **sansisc** — 12 notizie
 - **securelist** — 14 notizie
-- **securityaffairs** — 64 notizie
+- **securityaffairs** — 65 notizie
 - **securityweek_gnews** — 158 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 21 notizie
@@ -141,7 +141,7 @@
 - **thecyberexpress** — 26 notizie
 - **thedfirreport** — 1 notizie
 - **theregister** — 55 notizie
-- **thn** — 127 notizie
+- **thn** — 129 notizie
 - **trailofbits** — 9 notizie
 - **unit42** — 20 notizie
 - **watchtowr** — 1 notizie
@@ -440,7 +440,9 @@
 - **CVE-2026-161366** — 1 notizie
 - **CVE-2026-161367** — 1 notizie
 - **CVE-2026-161368** — 1 notizie
+- **CVE-2026-162355** — 1 notizie
 - **CVE-2026-16483** — 1 notizie
+- **CVE-2026-19490** — 1 notizie
 - **CVE-2026-20961** — 1 notizie
 - **CVE-2026-23871** — 1 notizie
 - **CVE-2026-33859** — 1 notizie
@@ -495,6 +497,7 @@
 | [2026-12-30](2026-12-30.md) | Selezionata | breach | securityweek_gnews | ezTaxReturn Data Breach Impacts 2.6 Million People |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | cybersecurity360 | Worm basati sull’AI: le potenzialità e i tempi per prepararsi all’ultima minaccia |
 | [2026-12-30](2026-12-30.md) | Selezionata | altro | darkreading | Why One-Size-Fits-All AI Governance Fails in APAC |
+| [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | thn | Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | securityaffairs | Two Students Hack Starlink Dishes Without Physical Access |
 | [2026-12-30](2026-12-30.md) | Selezionata | mobile | thn | Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos |
 | [2026-12-30](2026-12-30.md) | Scartata | ricerca | snyk | The Proof Is in the Pudding: The Best of Snyk Content in 2026 |
@@ -516,6 +519,8 @@
 | [2026-12-30](2026-12-30.md) | Selezionata | difesa | agendadigitale | I nostri dati usati per addestrare l’AI, regalo alle big tech: come opporsi |
 | [2026-12-30](2026-12-30.md) | Selezionata | policy | cyberscoop | How AI can help federal cyber defenders outpace adversaries |
 | [2026-12-30](2026-12-30.md) | Scartata | difesa | helpnet | Hottest cybersecurity open-source tools of the month: December 2026 |
+| [2026-12-30](2026-12-30.md) | Selezionata | malware | thn | Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds |
+| [2026-12-30](2026-12-30.md) | Selezionata | breach | securityaffairs | Cybercrime in 2026: An Industry That Keeps Breaking Records |
 | [2026-12-30](2026-12-30.md) | Selezionata | difesa | cybersecurity360 | Cyber security in Europa: cosa cambia tra CSA, RED e CRA |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | thecyberexpress | Cyber Incidents at RBI-Regulated Entities More Than Double to 384 in 2026 as Losses Hit ₹419 Crore |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | certagid | Contrasto comportamentale agli attacchi agentici |
