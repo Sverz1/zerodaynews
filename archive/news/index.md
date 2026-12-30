@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-30T14:32:24.631895Z
-- Notizie: 2125 · selezionate: 1968 · scartate: 157
+- Snapshot: 2026-12-30T14:40:51.095888Z
+- Notizie: 2126 · selezionate: 1969 · scartate: 157
 - Notizie con PoC: 163 · link PoC archiviati: 4787
 - PoC locali: 1367
 
 ## Giorni
 
-- [2026-12-30](2026-12-30.md) — 38 notizie
+- [2026-12-30](2026-12-30.md) — 39 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
@@ -71,7 +71,7 @@
 - **altro** — 87 notizie
 - **analisi** — 2 notizie
 - **breach** — 408 notizie
-- **cloud** — 220 notizie
+- **cloud** — 221 notizie
 - **crypto** — 132 notizie
 - **difesa** — 381 notizie
 - **identita** — 165 notizie
@@ -82,7 +82,7 @@
 - **policy** — 162 notizie
 - **redteam** — 669 notizie
 - **ricerca** — 261 notizie
-- **supply** — 56 notizie
+- **supply** — 57 notizie
 - **threatintel** — 6 notizie
 - **vulnerabilita** — 914 notizie
 - **webapp** — 308 notizie
@@ -101,7 +101,7 @@
 - **cloudflareblog** — 15 notizie
 - **crowdstrike** — 12 notizie
 - **cyberscoop** — 28 notizie
-- **cybersecurity360** — 53 notizie
+- **cybersecurity360** — 54 notizie
 - **darkreading** — 75 notizie
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 42 notizie
@@ -507,6 +507,7 @@
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | OVE-20261229-0001: musl libc: elevation from CAP_NET_ADMIN to code execution in processes using if_nameindex/getifaddrs |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | thn | New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | bleeping_gnews | New BunkerBuster Linux kernel flaw lets attackers bypass firewalls |
+| [2026-12-30](2026-12-30.md) | Selezionata | cloud | cybersecurity360 | NIS2 e supply chain: il framework per valutare i fornitori critici |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | Mojolicious for Perl (69 CVEs) |
 | [2026-12-30](2026-12-30.md) | Selezionata | breach | securityaffairs | Leaked.cx shuts down after massive data breach exposed 325,000 accounts |
 | [2026-12-30](2026-12-30.md) | Selezionata | difesa | agendadigitale | LLMjacking, il furto che fa pagare alle imprese l’AI usata dai criminali |
