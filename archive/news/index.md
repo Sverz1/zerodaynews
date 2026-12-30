@@ -1,12 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-30T00:40:54.739334Z
-- Notizie: 2079 · selezionate: 1926 · scartate: 153
+- Snapshot: 2026-12-30T00:50:56.918071Z
+- Notizie: 2082 · selezionate: 1929 · scartate: 153
 - Notizie con PoC: 159 · link PoC archiviati: 4749
 - PoC locali: 1358
 
 ## Giorni
 
+- [2026-12-30](2026-12-30.md) — 3 notizie
 - [2026-12-29](2026-12-29.md) — 109 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
@@ -70,7 +71,7 @@
 - **altro** — 83 notizie
 - **analisi** — 2 notizie
 - **breach** — 397 notizie
-- **cloud** — 217 notizie
+- **cloud** — 218 notizie
 - **crypto** — 127 notizie
 - **difesa** — 373 notizie
 - **identita** — 158 notizie
@@ -79,11 +80,11 @@
 - **network** — 217 notizie
 - **ot** — 49 notizie
 - **policy** — 158 notizie
-- **redteam** — 659 notizie
+- **redteam** — 662 notizie
 - **ricerca** — 257 notizie
 - **supply** — 55 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 901 notizie
+- **vulnerabilita** — 904 notizie
 - **webapp** — 304 notizie
 
 ## Fonti
@@ -120,7 +121,7 @@
 - **metasploit_blog** — 4 notizie
 - **microsoft_security** — 17 notizie
 - **offsec** — 16 notizie
-- **osssec** — 124 notizie
+- **osssec** — 127 notizie
 - **portswiggerresearch** — 11 notizie
 - **projectdiscovery** — 1 notizie
 - **projectzero** — 5 notizie
@@ -191,6 +192,7 @@
 - **CVE-2026-107235** — 1 notizie
 - **CVE-2026-107749** — 1 notizie
 - **CVE-2026-107760** — 1 notizie
+- **CVE-2026-107891** — 1 notizie
 - **CVE-2026-107919** — 1 notizie
 - **CVE-2026-109618** — 2 notizie
 - **CVE-2026-109619** — 1 notizie
@@ -208,6 +210,7 @@
 - **CVE-2026-113807** — 1 notizie
 - **CVE-2026-113878** — 1 notizie
 - **CVE-2026-114015** — 2 notizie
+- **CVE-2026-114632** — 1 notizie
 - **CVE-2026-114938** — 3 notizie
 - **CVE-2026-115560** — 1 notizie
 - **CVE-2026-116606** — 1 notizie
@@ -486,6 +489,9 @@
 
 | Data | Stato | Categoria | Fonte | Titolo |
 | --- | --- | --- | --- | --- |
+| [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | Re: [musl] CVE-2026-107891: musl libc: multiple integer overflow in regcomp, possibly leading to incorrect allocation sizes and out-of-bounds heap writes |
+| [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | OVE-20261229-0001: musl libc: elevation from CAP_NET_ADMIN to code execution in processes using if_nameindex/getifaddrs |
+| [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | CVE-2026-114632: Audio::Scan versions before 1.15 for Perl read out of bounds when scanning a file with a crafted APE tag |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | osssec | rsyslog: 5 security advisories published 2026-12-29 |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thn | mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server |
 | [2026-12-29](2026-12-29.md) | Selezionata | breach | record | Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach |
