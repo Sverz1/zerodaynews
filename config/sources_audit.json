@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T20:58:48Z",
+  "generatedAt": "2026-12-30T21:05:07Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 29.1,
@@ -787,9 +787,9 @@
       "cve_items": 1,
       "discarded": 1,
       "hot": 0,
-      "items": 44,
-      "kept": 43,
-      "kept_ratio": 0.977,
+      "items": 45,
+      "kept": 44,
+      "kept_ratio": 0.978,
       "kind": "independent_press",
       "name": "The Record",
       "poc_items": 1,

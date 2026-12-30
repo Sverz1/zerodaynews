@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-30T20:50:56.328246Z
-- Notizie: 2150 · selezionate: 1992 · scartate: 158
+- Snapshot: 2026-12-30T21:01:23.371620Z
+- Notizie: 2151 · selezionate: 1993 · scartate: 158
 - Notizie con PoC: 168 · link PoC archiviati: 4806
 - PoC locali: 1377
 
 ## Giorni
 
-- [2026-12-30](2026-12-30.md) — 63 notizie
+- [2026-12-30](2026-12-30.md) — 64 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
@@ -70,7 +70,7 @@
 - **ai** — 516 notizie
 - **altro** — 87 notizie
 - **analisi** — 2 notizie
-- **breach** — 412 notizie
+- **breach** — 413 notizie
 - **cloud** — 222 notizie
 - **crypto** — 132 notizie
 - **difesa** — 382 notizie
@@ -79,7 +79,7 @@
 - **mobile** — 101 notizie
 - **network** — 222 notizie
 - **ot** — 50 notizie
-- **policy** — 166 notizie
+- **policy** — 167 notizie
 - **redteam** — 676 notizie
 - **ricerca** — 262 notizie
 - **supply** — 57 notizie
@@ -127,7 +127,7 @@
 - **projectzero** — 5 notizie
 - **qualys** — 12 notizie
 - **rapid7** — 21 notizie
-- **record** — 44 notizie
+- **record** — 45 notizie
 - **sansisc** — 13 notizie
 - **securelist** — 14 notizie
 - **securityaffairs** — 66 notizie
@@ -508,6 +508,7 @@
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | securityaffairs | Two Students Hack Starlink Dishes Without Physical Access |
 | [2026-12-30](2026-12-30.md) | Selezionata | mobile | thn | Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos |
 | [2026-12-30](2026-12-30.md) | Scartata | ricerca | snyk | The Proof Is in the Pudding: The Best of Snyk Content in 2026 |
+| [2026-12-30](2026-12-30.md) | Selezionata | breach | record | Snap to pay $350 million and make sweeping changes in deal over child safety harms |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | record | Slovakia confirms cyberattack on government systems |
 | [2026-12-30](2026-12-30.md) | Selezionata | breach | record | Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | helpnet | Security teams rate human threat hunters above LLMs for catching new attacks |
