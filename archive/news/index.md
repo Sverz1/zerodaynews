@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-30T09:10:59.204445Z
-- Notizie: 2103 · selezionate: 1947 · scartate: 156
+- Snapshot: 2026-12-30T09:20:51.378175Z
+- Notizie: 2104 · selezionate: 1948 · scartate: 156
 - Notizie con PoC: 163 · link PoC archiviati: 4761
 - PoC locali: 1364
 
 ## Giorni
 
-- [2026-12-30](2026-12-30.md) — 17 notizie
+- [2026-12-30](2026-12-30.md) — 18 notizie
 - [2026-12-29](2026-12-29.md) — 115 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
@@ -70,18 +70,18 @@
 - **ai** — 503 notizie
 - **altro** — 87 notizie
 - **analisi** — 2 notizie
-- **breach** — 403 notizie
+- **breach** — 404 notizie
 - **cloud** — 220 notizie
-- **crypto** — 129 notizie
+- **crypto** — 130 notizie
 - **difesa** — 376 notizie
-- **identita** — 162 notizie
-- **malware** — 701 notizie
+- **identita** — 163 notizie
+- **malware** — 702 notizie
 - **mobile** — 98 notizie
 - **network** — 220 notizie
 - **ot** — 49 notizie
 - **policy** — 158 notizie
 - **redteam** — 667 notizie
-- **ricerca** — 257 notizie
+- **ricerca** — 258 notizie
 - **supply** — 56 notizie
 - **threatintel** — 6 notizie
 - **vulnerabilita** — 910 notizie
@@ -138,7 +138,7 @@
 - **sysdig** — 29 notizie
 - **talos** — 15 notizie
 - **tenable** — 14 notizie
-- **thecyberexpress** — 24 notizie
+- **thecyberexpress** — 25 notizie
 - **thedfirreport** — 1 notizie
 - **theregister** — 55 notizie
 - **thn** — 126 notizie
@@ -504,6 +504,7 @@
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | Mojolicious for Perl (69 CVEs) |
 | [2026-12-30](2026-12-30.md) | Selezionata | breach | securityaffairs | Leaked.cx shuts down after massive data breach exposed 325,000 accounts |
 | [2026-12-30](2026-12-30.md) | Selezionata | difesa | agendadigitale | LLMjacking, il furto che fa pagare alle imprese l’AI usata dai criminali |
+| [2026-12-30](2026-12-30.md) | Selezionata | breach | thecyberexpress | Japan’s My Number Portal Breach May Have Exposed 300,000 People’s Data |
 | [2026-12-30](2026-12-30.md) | Scartata | difesa | helpnet | Hottest cybersecurity open-source tools of the month: December 2026 |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | helpnet | Companies gave AI agents power they’re struggling to take back |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | CVE-2026-114632: Audio::Scan versions before 1.15 for Perl read out of bounds when scanning a file with a crafted APE tag |
@@ -513,8 +514,8 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thn | mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server |
 | [2026-12-29](2026-12-29.md) | Selezionata | breach | record | Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | record | Wyoming latest state to declare state of emergency after series of cyber intrusions |
-| [2026-12-29](2026-12-29.md) | Selezionata | malware | bleeping_mobile | Wyoming declares state of emergency after flood of cyberattacks |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | bleeping_gnews | Wyoming declares state of emergency after flood of cyberattacks |
+| [2026-12-29](2026-12-29.md) | Selezionata | malware | bleeping_mobile | Wyoming declares state of emergency after flood of cyberattacks |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | fulldisclosure | WinBtrfs - Stack-Based Buffer Overflow in mkbtrfs.exe |
 | [2026-12-29](2026-12-29.md) | Scartata | breach | welivesecurity | What is a data breach? Costs, causes and how to respond |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thn | What Happens When Security Teams Give AI a Goal Instead of a Task |
@@ -601,8 +602,8 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | osssec | CVE-2026-160917: Net::SAML2 versions from 0.86 before 0.91 for Perl allow SAML authentication bypass via an IdP-signed element nested in a forged Assertion when part of the Response is encrypted |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | osssec | CVE-2026-157840 "ConfusedTCP": Linux remote kernel memory corruption on default configuration from v3.6 (2012-09-30) to v7.4 |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | osssec | CVE-2026-144985: Tie::RangeHash versions through 1.05 for Perl return the value of an arbitrary range when a numeric range hash is given a NaN key |
-| [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | bleeping_mobile | CISA confirms SonicWall auth bypass now exploited in attacks |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | bleeping_gnews | CISA confirms SonicWall auth bypass now exploited in attacks |
+| [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | bleeping_mobile | CISA confirms SonicWall auth bypass now exploited in attacks |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | thn | CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | thn | CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | kev | CISA KEV: pluginsGLPI GenericObject - CVE-2026-52728 |
