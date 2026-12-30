@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-30T23:10:55.031433Z
-- Notizie: 2165 · selezionate: 2003 · scartate: 162
+- Snapshot: 2026-12-30T23:20:57.169910Z
+- Notizie: 2166 · selezionate: 2004 · scartate: 162
 - Notizie con PoC: 168 · link PoC archiviati: 4806
 - PoC locali: 1377
 
 ## Giorni
 
-- [2026-12-30](2026-12-30.md) — 79 notizie
+- [2026-12-30](2026-12-30.md) — 80 notizie
 - [2026-12-29](2026-12-29.md) — 115 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
@@ -72,7 +72,7 @@
 - **analisi** — 2 notizie
 - **breach** — 414 notizie
 - **cloud** — 223 notizie
-- **crypto** — 135 notizie
+- **crypto** — 136 notizie
 - **difesa** — 387 notizie
 - **identita** — 166 notizie
 - **malware** — 719 notizie
@@ -84,14 +84,14 @@
 - **ricerca** — 266 notizie
 - **supply** — 57 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 936 notizie
+- **vulnerabilita** — 937 notizie
 - **webapp** — 311 notizie
 
 ## Fonti
 
 - **agendadigitale** — 31 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 202 notizie
+- **bleeping_gnews** — 203 notizie
 - **bleeping_mobile** — 23 notizie
 - **certagid** — 16 notizie
 - **checkpoint** — 18 notizie
@@ -538,6 +538,7 @@
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | Nightingale <= v9.3.0: unauthenticated OpenSearch proxy routes and dashboard annotations (vciy-2026-0004) |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | thn | New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | bleeping_gnews | New BunkerBuster Linux kernel flaw lets attackers bypass firewalls |
+| [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | bleeping_gnews | NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography |
 | [2026-12-30](2026-12-30.md) | Selezionata | cloud | cybersecurity360 | NIS2 e supply chain: il framework per valutare i fornitori critici |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | Mojolicious for Perl (69 CVEs) |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | Modoboa < 2.12.0: incomplete CVE-2026-56780 fix (vciy-2026-0005) |
