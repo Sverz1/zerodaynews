@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-30T19:31:12.132983Z
-- Notizie: 2147 · selezionate: 1989 · scartate: 158
-- Notizie con PoC: 167 · link PoC archiviati: 4797
+- Snapshot: 2026-12-30T19:40:49.917775Z
+- Notizie: 2149 · selezionate: 1991 · scartate: 158
+- Notizie con PoC: 168 · link PoC archiviati: 4800
 - PoC locali: 1374
 
 ## Giorni
 
-- [2026-12-30](2026-12-30.md) — 60 notizie
+- [2026-12-30](2026-12-30.md) — 62 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
@@ -67,24 +67,24 @@
 
 ## Categorie
 
-- **ai** — 515 notizie
+- **ai** — 516 notizie
 - **altro** — 87 notizie
 - **analisi** — 2 notizie
-- **breach** — 410 notizie
+- **breach** — 412 notizie
 - **cloud** — 222 notizie
 - **crypto** — 132 notizie
-- **difesa** — 381 notizie
+- **difesa** — 382 notizie
 - **identita** — 166 notizie
-- **malware** — 716 notizie
+- **malware** — 718 notizie
 - **mobile** — 101 notizie
 - **network** — 222 notizie
 - **ot** — 50 notizie
 - **policy** — 165 notizie
-- **redteam** — 675 notizie
+- **redteam** — 676 notizie
 - **ricerca** — 262 notizie
 - **supply** — 57 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 928 notizie
+- **vulnerabilita** — 929 notizie
 - **webapp** — 309 notizie
 
 ## Fonti
@@ -95,7 +95,7 @@
 - **bleeping_mobile** — 23 notizie
 - **certagid** — 16 notizie
 - **checkpoint** — 18 notizie
-- **cisa** — 31 notizie
+- **cisa** — 32 notizie
 - **cisanews** — 4 notizie
 - **citizenlab** — 12 notizie
 - **cloudflareblog** — 15 notizie
@@ -130,7 +130,7 @@
 - **record** — 43 notizie
 - **sansisc** — 13 notizie
 - **securelist** — 14 notizie
-- **securityaffairs** — 65 notizie
+- **securityaffairs** — 66 notizie
 - **securityweek_gnews** — 159 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 21 notizie
@@ -187,8 +187,8 @@
 - **CVE-2026-103406** — 1 notizie
 - **CVE-2026-103861** — 1 notizie
 - **CVE-2026-105519** — 7 notizie
-- **CVE-2026-107101** — 4 notizie
-- **CVE-2026-107105** — 3 notizie
+- **CVE-2026-107101** — 5 notizie
+- **CVE-2026-107105** — 4 notizie
 - **CVE-2026-107234** — 1 notizie
 - **CVE-2026-107235** — 1 notizie
 - **CVE-2026-107749** — 1 notizie
@@ -279,6 +279,7 @@
 - **CVE-2026-132165** — 1 notizie
 - **CVE-2026-132224** — 1 notizie
 - **CVE-2026-132613** — 1 notizie
+- **CVE-2026-133110** — 1 notizie
 - **CVE-2026-133125** — 1 notizie
 - **CVE-2026-133146** — 3 notizie
 - **CVE-2026-133275** — 1 notizie
@@ -288,7 +289,7 @@
 - **CVE-2026-133324** — 1 notizie
 - **CVE-2026-133469** — 1 notizie
 - **CVE-2026-133968** — 1 notizie
-- **CVE-2026-13403** — 3 notizie
+- **CVE-2026-13403** — 4 notizie
 - **CVE-2026-134590** — 1 notizie
 - **CVE-2026-134624** — 1 notizie
 - **CVE-2026-134905** — 1 notizie
@@ -298,8 +299,10 @@
 - **CVE-2026-135312** — 1 notizie
 - **CVE-2026-135460** — 1 notizie
 - **CVE-2026-135461** — 1 notizie
+- **CVE-2026-135681** — 1 notizie
 - **CVE-2026-136161** — 1 notizie
 - **CVE-2026-136162** — 1 notizie
+- **CVE-2026-136204** — 1 notizie
 - **CVE-2026-136716** — 1 notizie
 - **CVE-2026-136858** — 1 notizie
 - **CVE-2026-137445** — 1 notizie
@@ -462,8 +465,6 @@
 - **CVE-2026-58072** — 1 notizie
 - **CVE-2026-58073** — 1 notizie
 - **CVE-2026-61500** — 1 notizie
-- **CVE-2026-64978** — 1 notizie
-- **CVE-2026-64979** — 1 notizie
 - **CVE-2026-65320** — 1 notizie
 - **CVE-2026-65321** — 1 notizie
 - **CVE-2026-68766** — 1 notizie
@@ -491,7 +492,7 @@
 - **CVE-2026-93644** — 1 notizie
 - **CVE-2026-93645** — 1 notizie
 - **CVE-2026-93646** — 1 notizie
-- **CVE-2026-94182** — 1 notizie
+- **CVE-2026-94182** — 2 notizie
 - **CVE-2026-95690** — 1 notizie
 - **CVE-2026-98432** — 2 notizie
 
@@ -500,6 +501,7 @@
 | Data | Stato | Categoria | Fonte | Titolo |
 | --- | --- | --- | --- | --- |
 | [2026-12-30](2026-12-30.md) | Selezionata | breach | securityweek_gnews | ezTaxReturn Data Breach Impacts 2.6 Million People |
+| [2026-12-30](2026-12-30.md) | Selezionata | malware | securityaffairs | Wyoming Declares Cyber Emergency After Wave of Attacks on State Systems |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | cybersecurity360 | Worm basati sull’AI: le potenzialità e i tempi per prepararsi all’ultima minaccia |
 | [2026-12-30](2026-12-30.md) | Selezionata | altro | darkreading | Why One-Size-Fits-All AI Governance Fails in APAC |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | thn | Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls |
@@ -549,6 +551,7 @@
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | kev | CISA KEV: PaperCut MF - CVE-2026-160619 |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | kev | CISA KEV: Broadcom VMware vCenter - CVE-2026-149566 |
 | [2026-12-30](2026-12-30.md) | Selezionata | breach | thn | CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach |
+| [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | cisa | CISA Adds Eight Known Exploited Vulnerabilities to Catalog |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | cybersecurity360 | Attacchi cyber in Italia aumentati dieci volte in un anno |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | agendadigitale | Attacchi cyber in Italia aumentati dieci volte in un anno |
 | [2026-12-30](2026-12-30.md) | Selezionata | breach | bleeping_gnews | Apache Software Foundation discloses breach, resets credentials |
