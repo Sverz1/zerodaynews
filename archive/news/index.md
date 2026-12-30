@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-30T12:31:15.459494Z
-- Notizie: 2113 · selezionate: 1957 · scartate: 156
+- Snapshot: 2026-12-30T12:40:52.253627Z
+- Notizie: 2114 · selezionate: 1958 · scartate: 156
 - Notizie con PoC: 163 · link PoC archiviati: 4761
 - PoC locali: 1364
 
 ## Giorni
 
-- [2026-12-30](2026-12-30.md) — 26 notizie
+- [2026-12-30](2026-12-30.md) — 27 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
@@ -80,11 +80,11 @@
 - **network** — 220 notizie
 - **ot** — 49 notizie
 - **policy** — 161 notizie
-- **redteam** — 668 notizie
-- **ricerca** — 258 notizie
+- **redteam** — 669 notizie
+- **ricerca** — 259 notizie
 - **supply** — 56 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 910 notizie
+- **vulnerabilita** — 911 notizie
 - **webapp** — 306 notizie
 
 ## Fonti
@@ -130,7 +130,7 @@
 - **record** — 40 notizie
 - **sansisc** — 12 notizie
 - **securelist** — 14 notizie
-- **securityaffairs** — 63 notizie
+- **securityaffairs** — 64 notizie
 - **securityweek_gnews** — 158 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 20 notizie
@@ -494,6 +494,7 @@
 | --- | --- | --- | --- | --- |
 | [2026-12-30](2026-12-30.md) | Selezionata | breach | securityweek_gnews | ezTaxReturn Data Breach Impacts 2.6 Million People |
 | [2026-12-30](2026-12-30.md) | Selezionata | altro | darkreading | Why One-Size-Fits-All AI Governance Fails in APAC |
+| [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | securityaffairs | Two Students Hack Starlink Dishes Without Physical Access |
 | [2026-12-30](2026-12-30.md) | Selezionata | mobile | thn | Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | helpnet | Security teams rate human threat hunters above LLMs for catching new attacks |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | Re: [musl] CVE-2026-107891: musl libc: multiple integer overflow in regcomp, possibly leading to incorrect allocation sizes and out-of-bounds heap writes |
