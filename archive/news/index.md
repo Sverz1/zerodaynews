@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-30T06:31:11.521908Z
-- Notizie: 2095 · selezionate: 1940 · scartate: 155
+- Snapshot: 2026-12-30T06:40:54.008401Z
+- Notizie: 2096 · selezionate: 1941 · scartate: 155
 - Notizie con PoC: 161 · link PoC archiviati: 4757
 - PoC locali: 1362
 
 ## Giorni
 
-- [2026-12-30](2026-12-30.md) — 11 notizie
+- [2026-12-30](2026-12-30.md) — 12 notizie
 - [2026-12-29](2026-12-29.md) — 113 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
@@ -67,15 +67,15 @@
 
 ## Categorie
 
-- **ai** — 501 notizie
+- **ai** — 502 notizie
 - **altro** — 87 notizie
 - **analisi** — 2 notizie
 - **breach** — 400 notizie
-- **cloud** — 219 notizie
+- **cloud** — 220 notizie
 - **crypto** — 127 notizie
 - **difesa** — 374 notizie
 - **identita** — 160 notizie
-- **malware** — 697 notizie
+- **malware** — 698 notizie
 - **mobile** — 97 notizie
 - **network** — 219 notizie
 - **ot** — 49 notizie
@@ -84,7 +84,7 @@
 - **ricerca** — 257 notizie
 - **supply** — 55 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 908 notizie
+- **vulnerabilita** — 909 notizie
 - **webapp** — 305 notizie
 
 ## Fonti
@@ -109,7 +109,7 @@
 - **hackernews** — 83 notizie
 - **hackread** — 36 notizie
 - **hackthebox** — 10 notizie
-- **helpnet** — 68 notizie
+- **helpnet** — 69 notizie
 - **helpnet_mobile** — 6 notizie
 - **infosecuritymag** — 229 notizie
 - **intruder** — 5 notizie
@@ -500,6 +500,7 @@
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | OVE-20261229-0001: musl libc: elevation from CAP_NET_ADMIN to code execution in processes using if_nameindex/getifaddrs |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | Mojolicious for Perl (69 CVEs) |
 | [2026-12-30](2026-12-30.md) | Scartata | difesa | helpnet | Hottest cybersecurity open-source tools of the month: December 2026 |
+| [2026-12-30](2026-12-30.md) | Selezionata | malware | helpnet | Companies gave AI agents power they’re struggling to take back |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | CVE-2026-114632: Audio::Scan versions before 1.15 for Perl read out of bounds when scanning a file with a crafted APE tag |
 | [2026-12-30](2026-12-30.md) | Selezionata | breach | thn | CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach |
 | [2026-12-30](2026-12-30.md) | Selezionata | breach | thn | Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials |
