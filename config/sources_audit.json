@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T05:14:25Z",
+  "generatedAt": "2026-12-30T05:23:12Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.4,
@@ -363,7 +363,7 @@
       "weight": 90
     },
     "hackernews": {
-      "avg_score": 14.9,
+      "avg_score": 15.3,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -553,7 +553,7 @@
       "weight": 78
     },
     "malwarebytes": {
-      "avg_score": 25.8,
+      "avg_score": 25.7,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
