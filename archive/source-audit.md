@@ -1,11 +1,11 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-30T13:06:17Z
+Generated: 2026-12-30T13:18:14Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 229 | 227 | 2 | 0 | 1 | 1 | 32.2 | 11 |
-| BleepingComputer (bleeping_gnews) | aggregator | discovery | 197 | 180 | 17 | 0 | 0 | 0 | 28.3 | 33 |
+| BleepingComputer (bleeping_gnews) | aggregator | discovery | 197 | 180 | 17 | 0 | 0 | 0 | 28.2 | 33 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 158 | 149 | 9 | 0 | 0 | 0 | 28.1 | 21 |
 | The Hacker News (thn) | specialist_press | supplemental | 127 | 126 | 1 | 2 | 10 | 19 | 41.8 | 28 |
 | oss-sec (osssec) | community | supplemental | 128 | 125 | 3 | 0 | 0 | 6 | 47.5 | 6 |
@@ -19,9 +19,9 @@ Generated: 2026-12-30T13:06:17Z
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 52 | 46 | 6 | 0 | 0 | 0 | 26.6 | 5 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 42 | 42 | 0 | 0 | 0 | 1 | 29.9 | 2 |
 | Wiz (wiz) | commercial_research | supplemental | 48 | 41 | 7 | 0 | 2 | 5 | 31.7 | 4 |
-| The Record (record) | independent_press | supplemental | 40 | 39 | 1 | 0 | 0 | 1 | 33.6 | 8 |
+| The Record (record) | independent_press | supplemental | 41 | 40 | 1 | 0 | 0 | 1 | 33.8 | 8 |
 | CISA (cisa) | authority | core | 31 | 31 | 0 | 2 | 6 | 9 | 65.2 | 5 |
-| Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 29 | 29 | 0 | 0 | 0 | 0 | 28.6 | 2 |
+| Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 30 | 30 | 0 | 0 | 0 | 0 | 28.9 | 2 |
 | Wired Security (wired) | independent_press | supplemental | 32 | 29 | 3 | 0 | 0 | 0 | 25.7 | 0 |
 | CyberScoop (cyberscoop) | independent_press | supplemental | 28 | 28 | 0 | 0 | 0 | 0 | 31.5 | 3 |
 | Hackread (hackread) | independent_press | supplemental | 36 | 28 | 8 | 0 | 0 | 1 | 26.3 | 3 |
@@ -34,7 +34,7 @@ Generated: 2026-12-30T13:06:17Z
 | Rapid7 (rapid7) | commercial_research | supplemental | 21 | 18 | 3 | 0 | 4 | 7 | 46.3 | 2 |
 | CERT-AGID (certagid) | authority | core | 16 | 16 | 0 | 0 | 0 | 0 | 35.0 | 0 |
 | Microsoft Security (microsoft_security) | official_vendor | core | 17 | 16 | 1 | 0 | 1 | 2 | 36.8 | 1 |
-| Snyk (snyk) | commercial_research | supplemental | 20 | 15 | 5 | 0 | 0 | 0 | 22.6 | 1 |
+| Snyk (snyk) | commercial_research | supplemental | 21 | 15 | 6 | 0 | 0 | 0 | 21.5 | 1 |
 | Cisco Talos (talos) | commercial_research | supplemental | 15 | 15 | 0 | 0 | 1 | 2 | 36.5 | 0 |
 | OffSec (offsec) | research | supplemental | 16 | 14 | 2 | 0 | 0 | 1 | 29.8 | 1 |
 | Securelist (securelist) | commercial_research | supplemental | 14 | 14 | 0 | 0 | 1 | 1 | 34.5 | 0 |

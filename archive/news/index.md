@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-30T13:01:37.638443Z
-- Notizie: 2114 · selezionate: 1958 · scartate: 156
+- Snapshot: 2026-12-30T13:10:55.035446Z
+- Notizie: 2117 · selezionate: 1960 · scartate: 157
 - Notizie con PoC: 163 · link PoC archiviati: 4761
 - PoC locali: 1364
 
 ## Giorni
 
-- [2026-12-30](2026-12-30.md) — 27 notizie
+- [2026-12-30](2026-12-30.md) — 30 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
@@ -67,21 +67,21 @@
 
 ## Categorie
 
-- **ai** — 507 notizie
+- **ai** — 510 notizie
 - **altro** — 87 notizie
 - **analisi** — 2 notizie
-- **breach** — 405 notizie
+- **breach** — 406 notizie
 - **cloud** — 220 notizie
 - **crypto** — 132 notizie
-- **difesa** — 378 notizie
+- **difesa** — 379 notizie
 - **identita** — 164 notizie
-- **malware** — 705 notizie
+- **malware** — 706 notizie
 - **mobile** — 100 notizie
 - **network** — 220 notizie
 - **ot** — 49 notizie
-- **policy** — 161 notizie
+- **policy** — 162 notizie
 - **redteam** — 669 notizie
-- **ricerca** — 259 notizie
+- **ricerca** — 261 notizie
 - **supply** — 56 notizie
 - **threatintel** — 6 notizie
 - **vulnerabilita** — 911 notizie
@@ -89,7 +89,7 @@
 
 ## Fonti
 
-- **agendadigitale** — 29 notizie
+- **agendadigitale** — 30 notizie
 - **amnesty** — 3 notizie
 - **bleeping_gnews** — 197 notizie
 - **bleeping_mobile** — 21 notizie
@@ -127,13 +127,13 @@
 - **projectzero** — 5 notizie
 - **qualys** — 12 notizie
 - **rapid7** — 21 notizie
-- **record** — 40 notizie
+- **record** — 41 notizie
 - **sansisc** — 12 notizie
 - **securelist** — 14 notizie
 - **securityaffairs** — 64 notizie
 - **securityweek_gnews** — 158 notizie
 - **sentinellabs** — 3 notizie
-- **snyk** — 20 notizie
+- **snyk** — 21 notizie
 - **sonatype** — 12 notizie
 - **sysdig** — 29 notizie
 - **talos** — 15 notizie
@@ -496,6 +496,7 @@
 | [2026-12-30](2026-12-30.md) | Selezionata | altro | darkreading | Why One-Size-Fits-All AI Governance Fails in APAC |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | securityaffairs | Two Students Hack Starlink Dishes Without Physical Access |
 | [2026-12-30](2026-12-30.md) | Selezionata | mobile | thn | Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos |
+| [2026-12-30](2026-12-30.md) | Scartata | ricerca | snyk | The Proof Is in the Pudding: The Best of Snyk Content in 2026 |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | helpnet | Security teams rate human threat hunters above LLMs for catching new attacks |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | Re: [musl] CVE-2026-107891: musl libc: multiple integer overflow in regcomp, possibly leading to incorrect allocation sizes and out-of-bounds heap writes |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | Re: CVE-2026-157840 "ConfusedTCP": Linux remote kernel memory corruption on default configuration from v3.6 (2012-09-30) to v7.4 |
@@ -509,6 +510,7 @@
 | [2026-12-30](2026-12-30.md) | Selezionata | difesa | agendadigitale | LLMjacking, il furto che fa pagare alle imprese l’AI usata dai criminali |
 | [2026-12-30](2026-12-30.md) | Selezionata | breach | thecyberexpress | Japan’s My Number Portal Breach May Have Exposed 300,000 People’s Data |
 | [2026-12-30](2026-12-30.md) | Selezionata | difesa | cybersecurity360 | Il CISO e i primi 5 secondi davanti al Cda: dalla competenza tecnica alla leadership strategica |
+| [2026-12-30](2026-12-30.md) | Selezionata | difesa | agendadigitale | I nostri dati usati per addestrare l’AI, regalo alle big tech: come opporsi |
 | [2026-12-30](2026-12-30.md) | Selezionata | policy | cyberscoop | How AI can help federal cyber defenders outpace adversaries |
 | [2026-12-30](2026-12-30.md) | Scartata | difesa | helpnet | Hottest cybersecurity open-source tools of the month: December 2026 |
 | [2026-12-30](2026-12-30.md) | Selezionata | difesa | cybersecurity360 | Cyber security in Europa: cosa cambia tra CSA, RED e CRA |
@@ -518,6 +520,7 @@
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | CVE-2026-114632: Audio::Scan versions before 1.15 for Perl read out of bounds when scanning a file with a crafted APE tag |
 | [2026-12-30](2026-12-30.md) | Selezionata | breach | thn | CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach |
 | [2026-12-30](2026-12-30.md) | Selezionata | breach | thn | Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials |
+| [2026-12-30](2026-12-30.md) | Selezionata | breach | record | AI agents breached dozens of systems in Uzbekistan hacking campaign |
 | [2026-12-30](2026-12-30.md) | Selezionata | policy | wired | AI Agents Are Destroying Online Privacy in Entirely New Ways |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | osssec | rsyslog: 5 security advisories published 2026-12-29 |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thn | mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server |
