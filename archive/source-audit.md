@@ -1,11 +1,11 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-30T15:13:42Z
+Generated: 2026-12-30T15:23:26Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 229 | 227 | 2 | 0 | 1 | 1 | 32.2 | 11 |
-| BleepingComputer (bleeping_gnews) | aggregator | discovery | 200 | 183 | 17 | 0 | 0 | 0 | 28.3 | 33 |
+| BleepingComputer (bleeping_gnews) | aggregator | discovery | 200 | 183 | 17 | 0 | 0 | 0 | 28.3 | 34 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 158 | 149 | 9 | 0 | 0 | 0 | 28.1 | 21 |
 | The Hacker News (thn) | specialist_press | supplemental | 127 | 126 | 1 | 2 | 10 | 19 | 41.8 | 28 |
 | oss-sec (osssec) | community | supplemental | 128 | 125 | 3 | 0 | 0 | 6 | 47.7 | 6 |
@@ -15,7 +15,7 @@ Generated: 2026-12-30T15:13:42Z
 | Security Affairs (securityaffairs) | independent_press | supplemental | 64 | 59 | 5 | 1 | 7 | 12 | 40.2 | 17 |
 | The Register (theregister) | independent_press | supplemental | 55 | 50 | 5 | 0 | 2 | 3 | 32.5 | 9 |
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 54 | 48 | 6 | 0 | 0 | 0 | 29.1 | 3 |
-| Hacker News (hackernews) | aggregator | discovery | 83 | 47 | 36 | 0 | 0 | 0 | 15.0 | 6 |
+| Hacker News (hackernews) | aggregator | discovery | 83 | 47 | 36 | 0 | 0 | 0 | 14.6 | 6 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 52 | 46 | 6 | 0 | 0 | 0 | 26.6 | 5 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 42 | 42 | 0 | 0 | 0 | 1 | 29.8 | 2 |
 | The Record (record) | independent_press | supplemental | 42 | 41 | 1 | 0 | 0 | 1 | 33.9 | 8 |
@@ -28,7 +28,7 @@ Generated: 2026-12-30T15:13:42Z
 | Hackread (hackread) | independent_press | supplemental | 36 | 28 | 8 | 0 | 0 | 1 | 26.3 | 3 |
 | Sysdig (sysdig) | commercial_research | supplemental | 29 | 27 | 2 | 0 | 0 | 4 | 33.1 | 4 |
 | The Cyber Express (thecyberexpress) | independent_press | supplemental | 26 | 25 | 1 | 1 | 3 | 4 | 40.1 | 7 |
-| BleepingComputer Mobile (bleeping_mobile) | specialist_press | supplemental | 21 | 20 | 1 | 0 | 0 | 0 | 31.9 | 13 |
+| BleepingComputer Mobile (bleeping_mobile) | specialist_press | supplemental | 22 | 21 | 1 | 0 | 0 | 0 | 32.1 | 14 |
 | Unit 42 (unit42) | commercial_research | supplemental | 20 | 19 | 1 | 0 | 1 | 2 | 34.8 | 3 |
 | Check Point Research (checkpoint) | commercial_research | supplemental | 18 | 18 | 0 | 0 | 1 | 2 | 33.0 | 1 |
 | Rapid7 (rapid7) | commercial_research | supplemental | 21 | 18 | 3 | 0 | 4 | 7 | 46.3 | 2 |
