@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-30T07:40:58.531270Z
-- Notizie: 2096 · selezionate: 1941 · scartate: 155
-- Notizie con PoC: 161 · link PoC archiviati: 4757
-- PoC locali: 1362
+- Snapshot: 2026-12-30T07:50:52.299013Z
+- Notizie: 2097 · selezionate: 1942 · scartate: 155
+- Notizie con PoC: 163 · link PoC archiviati: 4761
+- PoC locali: 1364
 
 ## Giorni
 
-- [2026-12-30](2026-12-30.md) — 12 notizie
+- [2026-12-30](2026-12-30.md) — 13 notizie
 - [2026-12-29](2026-12-29.md) — 113 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
@@ -70,7 +70,7 @@
 - **ai** — 502 notizie
 - **altro** — 87 notizie
 - **analisi** — 2 notizie
-- **breach** — 400 notizie
+- **breach** — 401 notizie
 - **cloud** — 220 notizie
 - **crypto** — 127 notizie
 - **difesa** — 374 notizie
@@ -131,7 +131,7 @@
 - **sansisc** — 12 notizie
 - **securelist** — 14 notizie
 - **securityaffairs** — 61 notizie
-- **securityweek_gnews** — 156 notizie
+- **securityweek_gnews** — 157 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 20 notizie
 - **sonatype** — 12 notizie
@@ -492,6 +492,7 @@
 
 | Data | Stato | Categoria | Fonte | Titolo |
 | --- | --- | --- | --- | --- |
+| [2026-12-30](2026-12-30.md) | Selezionata | breach | securityweek_gnews | ezTaxReturn Data Breach Impacts 2.6 Million People |
 | [2026-12-30](2026-12-30.md) | Selezionata | altro | darkreading | Why One-Size-Fits-All AI Governance Fails in APAC |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | helpnet | Security teams rate human threat hunters above LLMs for catching new attacks |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | Re: [musl] CVE-2026-107891: musl libc: multiple integer overflow in regcomp, possibly leading to incorrect allocation sizes and out-of-bounds heap writes |
