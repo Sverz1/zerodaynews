@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-30T19:01:28.523986Z
-- Notizie: 2146 · selezionate: 1988 · scartate: 158
+- Snapshot: 2026-12-30T19:11:15.951791Z
+- Notizie: 2147 · selezionate: 1989 · scartate: 158
 - Notizie con PoC: 167 · link PoC archiviati: 4797
 - PoC locali: 1374
 
 ## Giorni
 
-- [2026-12-30](2026-12-30.md) — 59 notizie
+- [2026-12-30](2026-12-30.md) — 60 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
@@ -79,7 +79,7 @@
 - **mobile** — 101 notizie
 - **network** — 222 notizie
 - **ot** — 50 notizie
-- **policy** — 164 notizie
+- **policy** — 165 notizie
 - **redteam** — 675 notizie
 - **ricerca** — 262 notizie
 - **supply** — 57 notizie
@@ -101,7 +101,7 @@
 - **cloudflareblog** — 15 notizie
 - **crowdstrike** — 12 notizie
 - **cyberscoop** — 28 notizie
-- **cybersecurity360** — 55 notizie
+- **cybersecurity360** — 56 notizie
 - **darkreading** — 75 notizie
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 42 notizie
@@ -528,6 +528,7 @@
 | [2026-12-30](2026-12-30.md) | Selezionata | policy | cyberscoop | How AI can help federal cyber defenders outpace adversaries |
 | [2026-12-30](2026-12-30.md) | Scartata | difesa | helpnet | Hottest cybersecurity open-source tools of the month: December 2026 |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | thn | Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds |
+| [2026-12-30](2026-12-30.md) | Selezionata | policy | cybersecurity360 | Fine anno da brividi per la finanza italiana: tre fronti di rischio cyber |
 | [2026-12-30](2026-12-30.md) | Selezionata | cloud | bleeping_gnews | Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes |
 | [2026-12-30](2026-12-30.md) | Selezionata | breach | securityaffairs | Cybercrime in 2026: An Industry That Keeps Breaking Records |
 | [2026-12-30](2026-12-30.md) | Selezionata | difesa | cybersecurity360 | Cyber security in Europa: cosa cambia tra CSA, RED e CRA |
