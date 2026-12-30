@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-30T10:50:56.099961Z
-- Notizie: 2108 · selezionate: 1952 · scartate: 156
+- Snapshot: 2026-12-30T11:27:09.367449Z
+- Notizie: 2111 · selezionate: 1955 · scartate: 156
 - Notizie con PoC: 163 · link PoC archiviati: 4761
 - PoC locali: 1364
 
 ## Giorni
 
-- [2026-12-30](2026-12-30.md) — 22 notizie
+- [2026-12-30](2026-12-30.md) — 25 notizie
 - [2026-12-29](2026-12-29.md) — 115 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
@@ -67,7 +67,7 @@
 
 ## Categorie
 
-- **ai** — 503 notizie
+- **ai** — 506 notizie
 - **altro** — 87 notizie
 - **analisi** — 2 notizie
 - **breach** — 404 notizie
@@ -75,11 +75,11 @@
 - **crypto** — 131 notizie
 - **difesa** — 378 notizie
 - **identita** — 164 notizie
-- **malware** — 703 notizie
+- **malware** — 704 notizie
 - **mobile** — 99 notizie
 - **network** — 220 notizie
 - **ot** — 49 notizie
-- **policy** — 159 notizie
+- **policy** — 161 notizie
 - **redteam** — 668 notizie
 - **ricerca** — 258 notizie
 - **supply** — 56 notizie
@@ -93,14 +93,14 @@
 - **amnesty** — 3 notizie
 - **bleeping_gnews** — 197 notizie
 - **bleeping_mobile** — 21 notizie
-- **certagid** — 15 notizie
+- **certagid** — 16 notizie
 - **checkpoint** — 18 notizie
 - **cisa** — 31 notizie
 - **cisanews** — 4 notizie
 - **citizenlab** — 12 notizie
 - **cloudflareblog** — 15 notizie
 - **crowdstrike** — 12 notizie
-- **cyberscoop** — 27 notizie
+- **cyberscoop** — 28 notizie
 - **cybersecurity360** — 52 notizie
 - **darkreading** — 74 notizie
 - **exploitdb** — 1 notizie
@@ -146,7 +146,7 @@
 - **unit42** — 20 notizie
 - **watchtowr** — 1 notizie
 - **welivesecurity** — 52 notizie
-- **wired** — 31 notizie
+- **wired** — 32 notizie
 - **wiz** — 48 notizie
 
 ## CVE
@@ -507,13 +507,16 @@
 | [2026-12-30](2026-12-30.md) | Selezionata | difesa | agendadigitale | LLMjacking, il furto che fa pagare alle imprese l’AI usata dai criminali |
 | [2026-12-30](2026-12-30.md) | Selezionata | breach | thecyberexpress | Japan’s My Number Portal Breach May Have Exposed 300,000 People’s Data |
 | [2026-12-30](2026-12-30.md) | Selezionata | difesa | cybersecurity360 | Il CISO e i primi 5 secondi davanti al Cda: dalla competenza tecnica alla leadership strategica |
+| [2026-12-30](2026-12-30.md) | Selezionata | policy | cyberscoop | How AI can help federal cyber defenders outpace adversaries |
 | [2026-12-30](2026-12-30.md) | Scartata | difesa | helpnet | Hottest cybersecurity open-source tools of the month: December 2026 |
 | [2026-12-30](2026-12-30.md) | Selezionata | difesa | cybersecurity360 | Cyber security in Europa: cosa cambia tra CSA, RED e CRA |
+| [2026-12-30](2026-12-30.md) | Selezionata | malware | certagid | Contrasto comportamentale agli attacchi agentici |
 | [2026-12-30](2026-12-30.md) | Selezionata | policy | cybersecurity360 | Compliance GDPR e business: non percorsi paralleli, ma convergenti |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | helpnet | Companies gave AI agents power they’re struggling to take back |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | CVE-2026-114632: Audio::Scan versions before 1.15 for Perl read out of bounds when scanning a file with a crafted APE tag |
 | [2026-12-30](2026-12-30.md) | Selezionata | breach | thn | CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach |
 | [2026-12-30](2026-12-30.md) | Selezionata | breach | thn | Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials |
+| [2026-12-30](2026-12-30.md) | Selezionata | policy | wired | AI Agents Are Destroying Online Privacy in Entirely New Ways |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | osssec | rsyslog: 5 security advisories published 2026-12-29 |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thn | mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server |
 | [2026-12-29](2026-12-29.md) | Selezionata | breach | record | Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach |
