@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-30T23:01:24.946959Z
-- Notizie: 2164 · selezionate: 2002 · scartate: 162
+- Snapshot: 2026-12-30T23:10:55.031433Z
+- Notizie: 2165 · selezionate: 2003 · scartate: 162
 - Notizie con PoC: 168 · link PoC archiviati: 4806
 - PoC locali: 1377
 
 ## Giorni
 
-- [2026-12-30](2026-12-30.md) — 78 notizie
+- [2026-12-30](2026-12-30.md) — 79 notizie
 - [2026-12-29](2026-12-29.md) — 115 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
@@ -70,7 +70,7 @@
 - **ai** — 519 notizie
 - **altro** — 87 notizie
 - **analisi** — 2 notizie
-- **breach** — 413 notizie
+- **breach** — 414 notizie
 - **cloud** — 223 notizie
 - **crypto** — 135 notizie
 - **difesa** — 387 notizie
@@ -131,7 +131,7 @@
 - **sansisc** — 13 notizie
 - **securelist** — 14 notizie
 - **securityaffairs** — 66 notizie
-- **securityweek_gnews** — 159 notizie
+- **securityweek_gnews** — 160 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 21 notizie
 - **sonatype** — 12 notizie
@@ -533,6 +533,7 @@
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | helpnet | Phishers favor free services provided by Google and Cloudflare |
 | [2026-12-30](2026-12-30.md) | Scartata | ricerca | sansisc | People Remember how you Make them Feel, (Wed, Dec 30th) |
 | [2026-12-30](2026-12-30.md) | Selezionata | mobile | securityaffairs | P7 iPhone Stealer Hides C2 Servers Inside Nike, Facebook and Telegram Logos |
+| [2026-12-30](2026-12-30.md) | Selezionata | breach | securityweek_gnews | Oscar Health Data Breaches Impact 8.1 Million People |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | OVE-20261229-0001: musl libc: elevation from CAP_NET_ADMIN to code execution in processes using if_nameindex/getifaddrs |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | Nightingale <= v9.3.0: unauthenticated OpenSearch proxy routes and dashboard annotations (vciy-2026-0004) |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | thn | New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions |
