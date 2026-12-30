@@ -17712,7 +17712,7 @@
     "last_checked": "2026-12-30",
     "local": "archive/pocs/hadhub/ad-scanner.md",
     "origin": "PoC-in-GitHub",
-    "remote_alive": true,
+    "remote_alive": false,
     "repo": "hadhub/ad-scanner",
     "size": 283,
     "snapshot_kind": "readme",
@@ -18096,7 +18096,7 @@
     "last_checked": "2026-12-30",
     "local": "archive/pocs/hed1ad/CVE-2025-29927.md",
     "origin": "PoC-in-GitHub",
-    "remote_alive": true,
+    "remote_alive": false,
     "repo": "hed1ad/CVE-2025-29927",
     "size": 291,
     "snapshot_kind": "readme",
@@ -28734,7 +28734,7 @@
     "archive_uploaded_at": "2026-12-30T00:07:18Z",
     "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/5b77baef0f0e42019c8b43ed85f8a0b9.md",
     "captured_at": "2026-12-30",
-    "captured_time": "2026-12-30T02:04:07Z",
+    "captured_time": "2026-12-30T02:12:58Z",
     "cves": [
       "CVE-2020-1472"
     ],
