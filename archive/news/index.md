@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-30T17:31:18.371670Z
-- Notizie: 2141 · selezionate: 1983 · scartate: 158
+- Snapshot: 2026-12-30T17:40:56.843429Z
+- Notizie: 2142 · selezionate: 1984 · scartate: 158
 - Notizie con PoC: 166 · link PoC archiviati: 4796
 - PoC locali: 1374
 
 ## Giorni
 
-- [2026-12-30](2026-12-30.md) — 54 notizie
+- [2026-12-30](2026-12-30.md) — 55 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
@@ -75,7 +75,7 @@
 - **crypto** — 132 notizie
 - **difesa** — 381 notizie
 - **identita** — 166 notizie
-- **malware** — 715 notizie
+- **malware** — 716 notizie
 - **mobile** — 101 notizie
 - **network** — 222 notizie
 - **ot** — 50 notizie
@@ -91,7 +91,7 @@
 
 - **agendadigitale** — 30 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 201 notizie
+- **bleeping_gnews** — 202 notizie
 - **bleeping_mobile** — 23 notizie
 - **certagid** — 16 notizie
 - **checkpoint** — 18 notizie
@@ -510,6 +510,7 @@
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | helpnet | Security teams rate human threat hunters above LLMs for catching new attacks |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | Re: [musl] CVE-2026-107891: musl libc: multiple integer overflow in regcomp, possibly leading to incorrect allocation sizes and out-of-bounds heap writes |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | Re: CVE-2026-157840 "ConfusedTCP": Linux remote kernel memory corruption on default configuration from v3.6 (2012-09-30) to v7.4 |
+| [2026-12-30](2026-12-30.md) | Selezionata | malware | bleeping_gnews | Princess Cruises phishing emails use real customer booking data |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | helpnet | Phishers favor free services provided by Google and Cloudflare |
 | [2026-12-30](2026-12-30.md) | Scartata | ricerca | sansisc | People Remember how you Make them Feel, (Wed, Dec 30th) |
 | [2026-12-30](2026-12-30.md) | Selezionata | mobile | securityaffairs | P7 iPhone Stealer Hides C2 Servers Inside Nike, Facebook and Telegram Logos |
