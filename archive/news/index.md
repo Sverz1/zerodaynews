@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-30T13:31:33.730435Z
-- Notizie: 2120 · selezionate: 1963 · scartate: 157
+- Snapshot: 2026-12-30T13:41:01.260688Z
+- Notizie: 2122 · selezionate: 1965 · scartate: 157
 - Notizie con PoC: 163 · link PoC archiviati: 4761
 - PoC locali: 1364
 
 ## Giorni
 
-- [2026-12-30](2026-12-30.md) — 33 notizie
+- [2026-12-30](2026-12-30.md) — 35 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
@@ -70,12 +70,12 @@
 - **ai** — 510 notizie
 - **altro** — 87 notizie
 - **analisi** — 2 notizie
-- **breach** — 406 notizie
+- **breach** — 407 notizie
 - **cloud** — 220 notizie
 - **crypto** — 132 notizie
-- **difesa** — 379 notizie
+- **difesa** — 380 notizie
 - **identita** — 164 notizie
-- **malware** — 709 notizie
+- **malware** — 710 notizie
 - **mobile** — 100 notizie
 - **network** — 220 notizie
 - **ot** — 49 notizie
@@ -84,14 +84,14 @@
 - **ricerca** — 261 notizie
 - **supply** — 56 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 912 notizie
-- **webapp** — 306 notizie
+- **vulnerabilita** — 914 notizie
+- **webapp** — 307 notizie
 
 ## Fonti
 
 - **agendadigitale** — 30 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 198 notizie
+- **bleeping_gnews** — 199 notizie
 - **bleeping_mobile** — 21 notizie
 - **certagid** — 16 notizie
 - **checkpoint** — 18 notizie
@@ -138,7 +138,7 @@
 - **sysdig** — 29 notizie
 - **talos** — 15 notizie
 - **tenable** — 14 notizie
-- **thecyberexpress** — 25 notizie
+- **thecyberexpress** — 26 notizie
 - **thedfirreport** — 1 notizie
 - **theregister** — 55 notizie
 - **thn** — 127 notizie
@@ -515,9 +515,11 @@
 | [2026-12-30](2026-12-30.md) | Selezionata | policy | cyberscoop | How AI can help federal cyber defenders outpace adversaries |
 | [2026-12-30](2026-12-30.md) | Scartata | difesa | helpnet | Hottest cybersecurity open-source tools of the month: December 2026 |
 | [2026-12-30](2026-12-30.md) | Selezionata | difesa | cybersecurity360 | Cyber security in Europa: cosa cambia tra CSA, RED e CRA |
+| [2026-12-30](2026-12-30.md) | Selezionata | malware | thecyberexpress | Cyber Incidents at RBI-Regulated Entities More Than Double to 384 in 2026 as Losses Hit ₹419 Crore |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | certagid | Contrasto comportamentale agli attacchi agentici |
 | [2026-12-30](2026-12-30.md) | Selezionata | policy | cybersecurity360 | Compliance GDPR e business: non percorsi paralleli, ma convergenti |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | helpnet | Companies gave AI agents power they’re struggling to take back |
+| [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | bleeping_gnews | Coinbase says Christmas Day hack didn't affect customer funds |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | CVE-2026-114632: Audio::Scan versions before 1.15 for Perl read out of bounds when scanning a file with a crafted APE tag |
 | [2026-12-30](2026-12-30.md) | Selezionata | breach | thn | CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach |
 | [2026-12-30](2026-12-30.md) | Selezionata | breach | thn | Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials |

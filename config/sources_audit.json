@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T13:37:17Z",
+  "generatedAt": "2026-12-30T13:44:32Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.9,
@@ -65,9 +65,9 @@
       "cve_items": 0,
       "discarded": 17,
       "hot": 0,
-      "items": 198,
-      "kept": 181,
-      "kept_ratio": 0.914,
+      "items": 199,
+      "kept": 182,
+      "kept_ratio": 0.915,
       "kind": "aggregator",
       "name": "BleepingComputer",
       "poc_items": 0,
@@ -781,7 +781,7 @@
       "weight": 72
     },
     "record": {
-      "avg_score": 34.0,
+      "avg_score": 33.9,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
@@ -819,7 +819,7 @@
       "weight": 84
     },
     "sansisc": {
-      "avg_score": 25.5,
+      "avg_score": 25.4,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -1009,15 +1009,15 @@
       "weight": 72
     },
     "thecyberexpress": {
-      "avg_score": 40.2,
+      "avg_score": 40.1,
       "breaking": 1,
       "commercial_interest": false,
       "cve_items": 4,
       "discarded": 1,
       "hot": 3,
-      "items": 25,
-      "kept": 24,
-      "kept_ratio": 0.96,
+      "items": 26,
+      "kept": 25,
+      "kept_ratio": 0.962,
       "kind": "independent_press",
       "name": "The Cyber Express",
       "poc_items": 4,
