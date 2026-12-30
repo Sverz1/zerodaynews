@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-30T06:03:43Z
+Generated: 2026-12-30T06:13:10Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -11,7 +11,7 @@ Generated: 2026-12-30T06:03:43Z
 | The Hacker News (thn) | specialist_press | supplemental | 125 | 124 | 1 | 2 | 10 | 19 | 42.0 | 28 |
 | CISA KEV (kev) | authority | core | 88 | 88 | 0 | 0 | 10 | 58 | 73.1 | 11 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 74 | 69 | 5 | 0 | 1 | 1 | 30.9 | 4 |
-| Help Net Security (helpnet) | specialist_press | supplemental | 67 | 58 | 9 | 0 | 2 | 2 | 27.7 | 6 |
+| Help Net Security (helpnet) | specialist_press | supplemental | 68 | 59 | 9 | 0 | 2 | 2 | 27.8 | 6 |
 | Security Affairs (securityaffairs) | independent_press | supplemental | 61 | 56 | 5 | 1 | 7 | 12 | 40.4 | 17 |
 | The Register (theregister) | independent_press | supplemental | 55 | 50 | 5 | 0 | 2 | 3 | 32.6 | 9 |
 | Hacker News (hackernews) | aggregator | discovery | 83 | 47 | 36 | 0 | 0 | 0 | 14.9 | 6 |
@@ -27,7 +27,7 @@ Generated: 2026-12-30T06:03:43Z
 | Wired Security (wired) | independent_press | supplemental | 31 | 28 | 3 | 0 | 0 | 0 | 25.5 | 0 |
 | CyberScoop (cyberscoop) | independent_press | supplemental | 27 | 27 | 0 | 0 | 0 | 0 | 31.5 | 3 |
 | Sysdig (sysdig) | commercial_research | supplemental | 29 | 27 | 2 | 0 | 0 | 4 | 33.1 | 4 |
-| The Cyber Express (thecyberexpress) | independent_press | supplemental | 24 | 23 | 1 | 1 | 3 | 4 | 40.3 | 7 |
+| The Cyber Express (thecyberexpress) | independent_press | supplemental | 24 | 23 | 1 | 1 | 3 | 4 | 40.2 | 7 |
 | BleepingComputer Mobile (bleeping_mobile) | specialist_press | supplemental | 20 | 19 | 1 | 0 | 0 | 0 | 31.9 | 12 |
 | Unit 42 (unit42) | commercial_research | supplemental | 20 | 19 | 1 | 0 | 1 | 2 | 34.9 | 3 |
 | Check Point Research (checkpoint) | commercial_research | supplemental | 18 | 18 | 0 | 0 | 1 | 2 | 33.0 | 1 |

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T06:03:43Z",
+  "generatedAt": "2026-12-30T06:13:10Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.4,
@@ -420,15 +420,15 @@
       "weight": 72
     },
     "helpnet": {
-      "avg_score": 27.7,
+      "avg_score": 27.8,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 2,
       "discarded": 9,
       "hot": 2,
-      "items": 67,
-      "kept": 58,
-      "kept_ratio": 0.866,
+      "items": 68,
+      "kept": 59,
+      "kept_ratio": 0.868,
       "kind": "specialist_press",
       "name": "Help Net Security",
       "poc_items": 2,
@@ -1009,7 +1009,7 @@
       "weight": 72
     },
     "thecyberexpress": {
-      "avg_score": 40.3,
+      "avg_score": 40.2,
       "breaking": 1,
       "commercial_interest": false,
       "cve_items": 4,
