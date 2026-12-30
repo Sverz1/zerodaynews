@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-30T04:50:56.150271Z
-- Notizie: 2089 · selezionate: 1935 · scartate: 154
+- Snapshot: 2026-12-30T05:04:33.117677Z
+- Notizie: 2090 · selezionate: 1936 · scartate: 154
 - Notizie con PoC: 160 · link PoC archiviati: 4756
 - PoC locali: 1362
 
 ## Giorni
 
-- [2026-12-30](2026-12-30.md) — 6 notizie
+- [2026-12-30](2026-12-30.md) — 7 notizie
 - [2026-12-29](2026-12-29.md) — 113 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
@@ -67,7 +67,7 @@
 
 ## Categorie
 
-- **ai** — 499 notizie
+- **ai** — 500 notizie
 - **altro** — 87 notizie
 - **analisi** — 2 notizie
 - **breach** — 398 notizie
@@ -75,7 +75,7 @@
 - **crypto** — 127 notizie
 - **difesa** — 374 notizie
 - **identita** — 159 notizie
-- **malware** — 694 notizie
+- **malware** — 695 notizie
 - **mobile** — 97 notizie
 - **network** — 218 notizie
 - **ot** — 49 notizie
@@ -109,7 +109,7 @@
 - **hackernews** — 83 notizie
 - **hackread** — 36 notizie
 - **hackthebox** — 10 notizie
-- **helpnet** — 65 notizie
+- **helpnet** — 66 notizie
 - **helpnet_mobile** — 6 notizie
 - **infosecuritymag** — 229 notizie
 - **intruder** — 5 notizie
@@ -493,6 +493,7 @@
 | Data | Stato | Categoria | Fonte | Titolo |
 | --- | --- | --- | --- | --- |
 | [2026-12-30](2026-12-30.md) | Selezionata | altro | darkreading | Why One-Size-Fits-All AI Governance Fails in APAC |
+| [2026-12-30](2026-12-30.md) | Selezionata | malware | helpnet | Security teams rate human threat hunters above LLMs for catching new attacks |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | Re: [musl] CVE-2026-107891: musl libc: multiple integer overflow in regcomp, possibly leading to incorrect allocation sizes and out-of-bounds heap writes |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | OVE-20261229-0001: musl libc: elevation from CAP_NET_ADMIN to code execution in processes using if_nameindex/getifaddrs |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | Mojolicious for Perl (69 CVEs) |
