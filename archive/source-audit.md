@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-30T21:05:07Z
+Generated: 2026-12-30T21:13:18Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -29,7 +29,7 @@ Generated: 2026-12-30T21:05:07Z
 | Sysdig (sysdig) | commercial_research | supplemental | 29 | 27 | 2 | 0 | 0 | 4 | 33.1 | 4 |
 | The Cyber Express (thecyberexpress) | independent_press | supplemental | 26 | 25 | 1 | 1 | 3 | 4 | 39.9 | 7 |
 | BleepingComputer Mobile (bleeping_mobile) | specialist_press | supplemental | 23 | 22 | 1 | 0 | 0 | 0 | 32.4 | 15 |
-| Unit 42 (unit42) | commercial_research | supplemental | 20 | 19 | 1 | 0 | 1 | 2 | 34.7 | 3 |
+| Unit 42 (unit42) | commercial_research | supplemental | 21 | 20 | 1 | 0 | 1 | 2 | 34.9 | 3 |
 | Check Point Research (checkpoint) | commercial_research | supplemental | 18 | 18 | 0 | 0 | 1 | 2 | 32.9 | 1 |
 | Rapid7 (rapid7) | commercial_research | supplemental | 21 | 18 | 3 | 0 | 4 | 7 | 46.3 | 2 |
 | CERT-AGID (certagid) | authority | core | 16 | 16 | 0 | 0 | 0 | 0 | 34.9 | 0 |
@@ -55,7 +55,7 @@ Generated: 2026-12-30T21:05:07Z
 | Metasploit (metasploit) | commercial_research | supplemental | 7 | 5 | 2 | 0 | 0 | 0 | 17.9 | 0 |
 | Google Project Zero (projectzero) | research | supplemental | 5 | 5 | 0 | 0 | 0 | 1 | 39.8 | 1 |
 | CISA News (cisanews) | authority | core | 4 | 4 | 0 | 0 | 0 | 0 | 33.7 | 1 |
-| GitHub Security (githubsecurity) | official_vendor | core | 5 | 4 | 1 | 0 | 0 | 0 | 30.4 | 0 |
+| GitHub Security (githubsecurity) | official_vendor | core | 5 | 4 | 1 | 0 | 0 | 0 | 30.3 | 0 |
 | Metasploit Blog (metasploit_blog) | commercial_research | supplemental | 4 | 4 | 0 | 0 | 0 | 1 | 41.3 | 0 |
 | Amnesty Security Lab (amnesty) | research | supplemental | 3 | 3 | 0 | 0 | 0 | 0 | 31.1 | 0 |
 | SentinelLabs (sentinellabs) | commercial_research | supplemental | 3 | 3 | 0 | 0 | 0 | 0 | 31.0 | 0 |

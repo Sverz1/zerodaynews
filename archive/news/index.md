@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-30T21:01:23.371620Z
-- Notizie: 2151 · selezionate: 1993 · scartate: 158
+- Snapshot: 2026-12-30T21:10:54.731859Z
+- Notizie: 2152 · selezionate: 1994 · scartate: 158
 - Notizie con PoC: 168 · link PoC archiviati: 4806
 - PoC locali: 1377
 
 ## Giorni
 
-- [2026-12-30](2026-12-30.md) — 64 notizie
+- [2026-12-30](2026-12-30.md) — 65 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
@@ -75,7 +75,7 @@
 - **crypto** — 132 notizie
 - **difesa** — 382 notizie
 - **identita** — 166 notizie
-- **malware** — 718 notizie
+- **malware** — 719 notizie
 - **mobile** — 101 notizie
 - **network** — 222 notizie
 - **ot** — 50 notizie
@@ -85,7 +85,7 @@
 - **supply** — 57 notizie
 - **threatintel** — 6 notizie
 - **vulnerabilita** — 929 notizie
-- **webapp** — 309 notizie
+- **webapp** — 310 notizie
 
 ## Fonti
 
@@ -143,7 +143,7 @@
 - **theregister** — 55 notizie
 - **thn** — 129 notizie
 - **trailofbits** — 9 notizie
-- **unit42** — 20 notizie
+- **unit42** — 21 notizie
 - **watchtowr** — 1 notizie
 - **welivesecurity** — 52 notizie
 - **wired** — 32 notizie
@@ -542,6 +542,7 @@
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | helpnet | Companies gave AI agents power they’re struggling to take back |
 | [2026-12-30](2026-12-30.md) | Selezionata | mobile | bleeping_mobile | Coinbase says Christmas Day hack didn't affect customer funds |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | bleeping_gnews | Coinbase says Christmas Day hack didn't affect customer funds |
+| [2026-12-30](2026-12-30.md) | Selezionata | malware | unit42 | Clear Rules, Creative Excuses: What Using ARTEX Teaches Us About Guardrails |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | CVE-2026-114632: Audio::Scan versions before 1.15 for Perl read out of bounds when scanning a file with a crafted APE tag |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | securityweek_gnews | CISA Urges Immediate Patching of Seven Exploited Vulnerabilities |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | kev | CISA KEV: Trellix Trellix HX Console - CVE-2026-13403 |
