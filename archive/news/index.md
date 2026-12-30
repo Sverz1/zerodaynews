@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-30T14:10:57.510448Z
-- Notizie: 2123 · selezionate: 1966 · scartate: 157
+- Snapshot: 2026-12-30T14:21:23.782585Z
+- Notizie: 2125 · selezionate: 1968 · scartate: 157
 - Notizie con PoC: 163 · link PoC archiviati: 4787
 - PoC locali: 1367
 
 ## Giorni
 
-- [2026-12-30](2026-12-30.md) — 36 notizie
+- [2026-12-30](2026-12-30.md) — 38 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
@@ -67,15 +67,15 @@
 
 ## Categorie
 
-- **ai** — 510 notizie
+- **ai** — 511 notizie
 - **altro** — 87 notizie
 - **analisi** — 2 notizie
-- **breach** — 407 notizie
+- **breach** — 408 notizie
 - **cloud** — 220 notizie
 - **crypto** — 132 notizie
 - **difesa** — 381 notizie
-- **identita** — 164 notizie
-- **malware** — 710 notizie
+- **identita** — 165 notizie
+- **malware** — 711 notizie
 - **mobile** — 100 notizie
 - **network** — 220 notizie
 - **ot** — 49 notizie
@@ -85,13 +85,13 @@
 - **supply** — 56 notizie
 - **threatintel** — 6 notizie
 - **vulnerabilita** — 914 notizie
-- **webapp** — 307 notizie
+- **webapp** — 308 notizie
 
 ## Fonti
 
 - **agendadigitale** — 30 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 199 notizie
+- **bleeping_gnews** — 200 notizie
 - **bleeping_mobile** — 21 notizie
 - **certagid** — 16 notizie
 - **checkpoint** — 18 notizie
@@ -101,7 +101,7 @@
 - **cloudflareblog** — 15 notizie
 - **crowdstrike** — 12 notizie
 - **cyberscoop** — 28 notizie
-- **cybersecurity360** — 52 notizie
+- **cybersecurity360** — 53 notizie
 - **darkreading** — 75 notizie
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 42 notizie
@@ -493,6 +493,7 @@
 | Data | Stato | Categoria | Fonte | Titolo |
 | --- | --- | --- | --- | --- |
 | [2026-12-30](2026-12-30.md) | Selezionata | breach | securityweek_gnews | ezTaxReturn Data Breach Impacts 2.6 Million People |
+| [2026-12-30](2026-12-30.md) | Selezionata | malware | cybersecurity360 | Worm basati sull’AI: le potenzialità e i tempi per prepararsi all’ultima minaccia |
 | [2026-12-30](2026-12-30.md) | Selezionata | altro | darkreading | Why One-Size-Fits-All AI Governance Fails in APAC |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | securityaffairs | Two Students Hack Starlink Dishes Without Physical Access |
 | [2026-12-30](2026-12-30.md) | Selezionata | mobile | thn | Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos |
@@ -522,6 +523,7 @@
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | bleeping_gnews | Coinbase says Christmas Day hack didn't affect customer funds |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | CVE-2026-114632: Audio::Scan versions before 1.15 for Perl read out of bounds when scanning a file with a crafted APE tag |
 | [2026-12-30](2026-12-30.md) | Selezionata | breach | thn | CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach |
+| [2026-12-30](2026-12-30.md) | Selezionata | breach | bleeping_gnews | Apache Software Foundation discloses breach, resets credentials |
 | [2026-12-30](2026-12-30.md) | Selezionata | breach | thn | Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials |
 | [2026-12-30](2026-12-30.md) | Selezionata | difesa | darkreading | Africa, Latin America Face Cyber-Risks as Digital Transformation Accelerates |
 | [2026-12-30](2026-12-30.md) | Selezionata | breach | record | AI agents breached dozens of systems in Uzbekistan hacking campaign |

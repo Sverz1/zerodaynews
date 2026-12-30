@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T14:13:17Z",
+  "generatedAt": "2026-12-30T14:28:14Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.9,
@@ -65,8 +65,8 @@
       "cve_items": 0,
       "discarded": 17,
       "hot": 0,
-      "items": 199,
-      "kept": 182,
+      "items": 200,
+      "kept": 183,
       "kept_ratio": 0.915,
       "kind": "aggregator",
       "name": "BleepingComputer",
@@ -249,15 +249,15 @@
       "weight": 82
     },
     "cybersecurity360": {
-      "avg_score": 28.8,
+      "avg_score": 28.9,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
       "discarded": 6,
       "hot": 0,
-      "items": 52,
-      "kept": 46,
-      "kept_ratio": 0.885,
+      "items": 53,
+      "kept": 47,
+      "kept_ratio": 0.887,
       "kind": "specialist_press",
       "name": "Cybersecurity360",
       "poc_items": 0,
@@ -363,7 +363,7 @@
       "weight": 90
     },
     "hackernews": {
-      "avg_score": 15.0,
+      "avg_score": 14.7,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,

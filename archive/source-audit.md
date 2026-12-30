@@ -1,11 +1,11 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-30T14:13:17Z
+Generated: 2026-12-30T14:28:14Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 229 | 227 | 2 | 0 | 1 | 1 | 32.2 | 11 |
-| BleepingComputer (bleeping_gnews) | aggregator | discovery | 199 | 182 | 17 | 0 | 0 | 0 | 28.3 | 33 |
+| BleepingComputer (bleeping_gnews) | aggregator | discovery | 200 | 183 | 17 | 0 | 0 | 0 | 28.3 | 33 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 158 | 149 | 9 | 0 | 0 | 0 | 28.1 | 21 |
 | The Hacker News (thn) | specialist_press | supplemental | 127 | 126 | 1 | 2 | 10 | 19 | 41.8 | 28 |
 | oss-sec (osssec) | community | supplemental | 128 | 125 | 3 | 0 | 0 | 6 | 47.7 | 6 |
@@ -14,8 +14,8 @@ Generated: 2026-12-30T14:13:17Z
 | Help Net Security (helpnet) | specialist_press | supplemental | 69 | 60 | 9 | 0 | 2 | 2 | 27.9 | 6 |
 | Security Affairs (securityaffairs) | independent_press | supplemental | 64 | 59 | 5 | 1 | 7 | 12 | 40.3 | 17 |
 | The Register (theregister) | independent_press | supplemental | 55 | 50 | 5 | 0 | 2 | 3 | 32.5 | 9 |
-| Hacker News (hackernews) | aggregator | discovery | 83 | 47 | 36 | 0 | 0 | 0 | 15.0 | 6 |
-| Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 52 | 46 | 6 | 0 | 0 | 0 | 28.8 | 3 |
+| Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 53 | 47 | 6 | 0 | 0 | 0 | 28.9 | 3 |
+| Hacker News (hackernews) | aggregator | discovery | 83 | 47 | 36 | 0 | 0 | 0 | 14.7 | 6 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 52 | 46 | 6 | 0 | 0 | 0 | 26.6 | 5 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 42 | 42 | 0 | 0 | 0 | 1 | 29.9 | 2 |
 | The Record (record) | independent_press | supplemental | 42 | 41 | 1 | 0 | 0 | 1 | 33.9 | 8 |
