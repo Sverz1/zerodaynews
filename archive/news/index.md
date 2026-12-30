@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-30T08:31:14.872737Z
-- Notizie: 2101 · selezionate: 1945 · scartate: 156
+- Snapshot: 2026-12-30T08:41:05.767569Z
+- Notizie: 2102 · selezionate: 1946 · scartate: 156
 - Notizie con PoC: 163 · link PoC archiviati: 4761
 - PoC locali: 1364
 
 ## Giorni
 
-- [2026-12-30](2026-12-30.md) — 15 notizie
+- [2026-12-30](2026-12-30.md) — 16 notizie
 - [2026-12-29](2026-12-29.md) — 115 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
@@ -70,19 +70,19 @@
 - **ai** — 503 notizie
 - **altro** — 87 notizie
 - **analisi** — 2 notizie
-- **breach** — 402 notizie
+- **breach** — 403 notizie
 - **cloud** — 220 notizie
-- **crypto** — 128 notizie
+- **crypto** — 129 notizie
 - **difesa** — 376 notizie
-- **identita** — 161 notizie
-- **malware** — 700 notizie
+- **identita** — 162 notizie
+- **malware** — 701 notizie
 - **mobile** — 98 notizie
 - **network** — 219 notizie
 - **ot** — 49 notizie
 - **policy** — 158 notizie
 - **redteam** — 667 notizie
 - **ricerca** — 257 notizie
-- **supply** — 55 notizie
+- **supply** — 56 notizie
 - **threatintel** — 6 notizie
 - **vulnerabilita** — 909 notizie
 - **webapp** — 305 notizie
@@ -130,7 +130,7 @@
 - **record** — 40 notizie
 - **sansisc** — 12 notizie
 - **securelist** — 14 notizie
-- **securityaffairs** — 61 notizie
+- **securityaffairs** — 62 notizie
 - **securityweek_gnews** — 157 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 20 notizie
@@ -501,6 +501,7 @@
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | helpnet | Phishers favor free services provided by Google and Cloudflare |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | OVE-20261229-0001: musl libc: elevation from CAP_NET_ADMIN to code execution in processes using if_nameindex/getifaddrs |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | Mojolicious for Perl (69 CVEs) |
+| [2026-12-30](2026-12-30.md) | Selezionata | breach | securityaffairs | Leaked.cx shuts down after massive data breach exposed 325,000 accounts |
 | [2026-12-30](2026-12-30.md) | Selezionata | difesa | agendadigitale | LLMjacking, il furto che fa pagare alle imprese l’AI usata dai criminali |
 | [2026-12-30](2026-12-30.md) | Scartata | difesa | helpnet | Hottest cybersecurity open-source tools of the month: December 2026 |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | helpnet | Companies gave AI agents power they’re struggling to take back |
