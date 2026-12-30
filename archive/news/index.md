@@ -1,8 +1,8 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-30T18:10:57.665918Z
+- Snapshot: 2026-12-30T18:20:57.571152Z
 - Notizie: 2144 · selezionate: 1986 · scartate: 158
-- Notizie con PoC: 166 · link PoC archiviati: 4796
+- Notizie con PoC: 167 · link PoC archiviati: 4797
 - PoC locali: 1374
 
 ## Giorni
@@ -80,7 +80,7 @@
 - **network** — 222 notizie
 - **ot** — 50 notizie
 - **policy** — 163 notizie
-- **redteam** — 674 notizie
+- **redteam** — 675 notizie
 - **ricerca** — 262 notizie
 - **supply** — 57 notizie
 - **threatintel** — 6 notizie

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T18:14:20Z",
+  "generatedAt": "2026-12-30T18:24:45Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 29.1,
@@ -515,7 +515,7 @@
       "weight": 72
     },
     "kev": {
-      "avg_score": 73.7,
+      "avg_score": 73.8,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 96,
@@ -526,7 +526,7 @@
       "kept_ratio": 1.0,
       "kind": "authority",
       "name": "CISA KEV",
-      "poc_items": 60,
+      "poc_items": 61,
       "primary_stories": 3,
       "role": "primary_evidence",
       "status": "core",
