@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-30T20:43:09Z
+Generated: 2026-12-30T20:58:48Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -8,7 +8,7 @@ Generated: 2026-12-30T20:43:09Z
 | BleepingComputer (bleeping_gnews) | aggregator | discovery | 202 | 185 | 17 | 0 | 0 | 0 | 28.3 | 35 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 159 | 150 | 9 | 0 | 0 | 0 | 28.1 | 21 |
 | The Hacker News (thn) | specialist_press | supplemental | 129 | 128 | 1 | 3 | 11 | 20 | 42.3 | 28 |
-| oss-sec (osssec) | community | supplemental | 128 | 125 | 3 | 0 | 0 | 6 | 47.7 | 6 |
+| oss-sec (osssec) | community | supplemental | 128 | 125 | 3 | 0 | 0 | 6 | 47.9 | 6 |
 | CISA KEV (kev) | authority | core | 96 | 96 | 0 | 0 | 8 | 61 | 73.7 | 11 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 75 | 70 | 5 | 0 | 1 | 1 | 30.9 | 4 |
 | Security Affairs (securityaffairs) | independent_press | supplemental | 66 | 61 | 5 | 1 | 7 | 12 | 39.6 | 17 |
@@ -23,7 +23,7 @@ Generated: 2026-12-30T20:43:09Z
 | CISA (cisa) | authority | core | 32 | 32 | 0 | 3 | 7 | 10 | 66.3 | 5 |
 | Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 31 | 31 | 0 | 0 | 0 | 0 | 29.1 | 2 |
 | Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 34 | 29 | 5 | 0 | 0 | 0 | 25.1 | 6 |
-| Wired Security (wired) | independent_press | supplemental | 32 | 29 | 3 | 0 | 0 | 0 | 25.7 | 0 |
+| Wired Security (wired) | independent_press | supplemental | 32 | 29 | 3 | 0 | 0 | 0 | 25.6 | 0 |
 | CyberScoop (cyberscoop) | independent_press | supplemental | 28 | 28 | 0 | 0 | 0 | 0 | 31.3 | 3 |
 | Hackread (hackread) | independent_press | supplemental | 36 | 28 | 8 | 0 | 0 | 1 | 26.2 | 3 |
 | Sysdig (sysdig) | commercial_research | supplemental | 29 | 27 | 2 | 0 | 0 | 4 | 33.1 | 4 |
