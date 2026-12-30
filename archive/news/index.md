@@ -1,14 +1,14 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-30T03:01:50.836528Z
-- Notizie: 2087 · selezionate: 1933 · scartate: 154
+- Snapshot: 2026-12-30T03:10:58.737727Z
+- Notizie: 2088 · selezionate: 1934 · scartate: 154
 - Notizie con PoC: 160 · link PoC archiviati: 4756
 - PoC locali: 1362
 
 ## Giorni
 
 - [2026-12-30](2026-12-30.md) — 5 notizie
-- [2026-12-29](2026-12-29.md) — 112 notizie
+- [2026-12-29](2026-12-29.md) — 113 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
@@ -77,14 +77,14 @@
 - **identita** — 158 notizie
 - **malware** — 694 notizie
 - **mobile** — 97 notizie
-- **network** — 217 notizie
+- **network** — 218 notizie
 - **ot** — 49 notizie
 - **policy** — 158 notizie
-- **redteam** — 664 notizie
+- **redteam** — 665 notizie
 - **ricerca** — 257 notizie
 - **supply** — 55 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 905 notizie
+- **vulnerabilita** — 906 notizie
 - **webapp** — 304 notizie
 
 ## Fonti
@@ -92,7 +92,7 @@
 - **agendadigitale** — 28 notizie
 - **amnesty** — 3 notizie
 - **bleeping_gnews** — 196 notizie
-- **bleeping_mobile** — 18 notizie
+- **bleeping_mobile** — 19 notizie
 - **certagid** — 15 notizie
 - **checkpoint** — 18 notizie
 - **cisa** — 31 notizie
@@ -587,6 +587,7 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | osssec | CVE-2026-160917: Net::SAML2 versions from 0.86 before 0.91 for Perl allow SAML authentication bypass via an IdP-signed element nested in a forged Assertion when part of the Response is encrypted |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | osssec | CVE-2026-157840 "ConfusedTCP": Linux remote kernel memory corruption on default configuration from v3.6 (2012-09-30) to v7.4 |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | osssec | CVE-2026-144985: Tie::RangeHash versions through 1.05 for Perl return the value of an arbitrary range when a numeric range hash is given a NaN key |
+| [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | bleeping_mobile | CISA confirms SonicWall auth bypass now exploited in attacks |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | bleeping_gnews | CISA confirms SonicWall auth bypass now exploited in attacks |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | thn | CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | thn | CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws |
@@ -728,8 +729,8 @@
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | malwarebytes | 2026: The year cybercriminals hired an AI workforce |
 | [2026-12-27](2026-12-27.md) | Selezionata | vulnerabilita | sansisc | Wireshark 5.0.1 Released, (Sun, Dec 27th) |
 | [2026-12-27](2026-12-27.md) | Selezionata | breach | hackernews | Windows 3.1 source code leaked |
-| [2026-12-27](2026-12-27.md) | Selezionata | breach | bleeping_mobile | Vodafone data breach exposes banking details of some UK customers |
 | [2026-12-27](2026-12-27.md) | Selezionata | breach | bleeping_gnews | Vodafone data breach exposes banking details of some UK customers |
+| [2026-12-27](2026-12-27.md) | Selezionata | breach | bleeping_mobile | Vodafone data breach exposes banking details of some UK customers |
 | [2026-12-27](2026-12-27.md) | Selezionata | malware | securityaffairs | Vodafone UK Contacts 25,000 Customers After Cyberattack |
 | [2026-12-27](2026-12-27.md) | Selezionata | policy | wired | Trump’s Feds Have Been Overusing Specialized Subpoenas. Now Congress Gets Its Turn |
 | [2026-12-27](2026-12-27.md) | Scartata | vulnerabilita | securityaffairs | Security Affairs newsletter Round 610 by Pierluigi Paganini - INTERNATIONAL EDITION |
