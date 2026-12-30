@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-30T21:50:56.854424Z
-- Notizie: 2158 · selezionate: 1998 · scartate: 160
+- Snapshot: 2026-12-30T22:01:21.315835Z
+- Notizie: 2160 · selezionate: 1999 · scartate: 161
 - Notizie con PoC: 168 · link PoC archiviati: 4806
 - PoC locali: 1377
 
 ## Giorni
 
-- [2026-12-30](2026-12-30.md) — 72 notizie
+- [2026-12-30](2026-12-30.md) — 74 notizie
 - [2026-12-29](2026-12-29.md) — 115 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
@@ -80,11 +80,11 @@
 - **network** — 223 notizie
 - **ot** — 50 notizie
 - **policy** — 167 notizie
-- **redteam** — 681 notizie
-- **ricerca** — 262 notizie
+- **redteam** — 683 notizie
+- **ricerca** — 264 notizie
 - **supply** — 57 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 933 notizie
+- **vulnerabilita** — 935 notizie
 - **webapp** — 311 notizie
 
 ## Fonti
@@ -121,7 +121,7 @@
 - **metasploit_blog** — 4 notizie
 - **microsoft_security** — 18 notizie
 - **offsec** — 16 notizie
-- **osssec** — 132 notizie
+- **osssec** — 134 notizie
 - **portswiggerresearch** — 11 notizie
 - **projectdiscovery** — 1 notizie
 - **projectzero** — 5 notizie
@@ -255,6 +255,7 @@
 - **CVE-2026-125428** — 1 notizie
 - **CVE-2026-125615** — 2 notizie
 - **CVE-2026-125958** — 1 notizie
+- **CVE-2026-126372** — 1 notizie
 - **CVE-2026-127148** — 1 notizie
 - **CVE-2026-127506** — 2 notizie
 - **CVE-2026-127507** — 2 notizie
@@ -459,6 +460,7 @@
 - **CVE-2026-33860** — 1 notizie
 - **CVE-2026-33861** — 1 notizie
 - **CVE-2026-41225** — 1 notizie
+- **CVE-2026-41934** — 1 notizie
 - **CVE-2026-44031** — 1 notizie
 - **CVE-2026-50054** — 1 notizie
 - **CVE-2026-50056** — 1 notizie
@@ -486,6 +488,7 @@
 - **CVE-2026-86207** — 1 notizie
 - **CVE-2026-86934** — 1 notizie
 - **CVE-2026-87887** — 1 notizie
+- **CVE-2026-90774** — 1 notizie
 - **CVE-2026-92292** — 1 notizie
 - **CVE-2026-93392** — 1 notizie
 - **CVE-2026-93627** — 1 notizie
@@ -505,6 +508,7 @@
 
 | Data | Stato | Categoria | Fonte | Titolo |
 | --- | --- | --- | --- | --- |
+| [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | rustypaste <= 0.18.1: incomplete fix for CVE-2026-90774 and sibling path traversal (fixed in v0.18.2, vciy-2026-0001) |
 | [2026-12-30](2026-12-30.md) | Selezionata | breach | securityweek_gnews | ezTaxReturn Data Breach Impacts 2.6 Million People |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | securityaffairs | Wyoming Declares Cyber Emergency After Wave of Attacks on State Systems |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | cybersecurity360 | Worm basati sull’AI: le potenzialità e i tempi per prepararsi all’ultima minaccia |
@@ -521,7 +525,7 @@
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | helpnet | Security teams rate human threat hunters above LLMs for catching new attacks |
 | [2026-12-30](2026-12-30.md) | Selezionata | policy | record | Rhode Island cancels New Year court dates after cyberattack |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | Re: [musl] CVE-2026-107891: musl libc: multiple integer overflow in regcomp, possibly leading to incorrect allocation sizes and out-of-bounds heap writes |
-| [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | Re: The GNU C Library security advisories update for 2026-12-08 |
+| [2026-12-30](2026-12-30.md) | Scartata | vulnerabilita | osssec | Re: The GNU C Library security advisories update for 2026-12-08 |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | Re: CVE-2026-157840 "ConfusedTCP": Linux remote kernel memory corruption on default configuration from v3.6 (2012-09-30) to v7.4 |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | bleeping_gnews | Princess Cruises phishing emails use real customer booking data |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | helpnet | Phishers favor free services provided by Google and Cloudflare |
@@ -555,6 +559,7 @@
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | unit42 | Clear Rules, Creative Excuses: What Using ARTEX Teaches Us About Guardrails |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | CVE-2026-160795 SOGo/SOPE web server path traversal allows unauthenticated file read |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | CVE-2026-141983: CordysCRM <= v1.9.7: incomplete CVE-2026-108692 fix in ModuleFieldController (vciy-2026-0006) |
+| [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | CVE-2026-126372: Vvveb <= 1.0.8.6: incomplete CVE-2026-41934 fix (vciy-2026-0009) |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | CVE-2026-114632: Audio::Scan versions before 1.15 for Perl read out of bounds when scanning a file with a crafted APE tag |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | securityweek_gnews | CISA Urges Immediate Patching of Seven Exploited Vulnerabilities |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | kev | CISA KEV: Trellix Trellix HX Console - CVE-2026-13403 |
