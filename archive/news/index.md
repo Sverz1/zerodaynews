@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-31T14:40:54.242933Z
-- Notizie: 2210 · selezionate: 2043 · scartate: 167
+- Snapshot: 2026-12-31T14:51:13.296485Z
+- Notizie: 2211 · selezionate: 2044 · scartate: 167
 - Notizie con PoC: 174 · link PoC archiviati: 4893
 - PoC locali: 1424
 
 ## Giorni
 
-- [2026-12-31](2026-12-31.md) — 48 notizie
+- [2026-12-31](2026-12-31.md) — 49 notizie
 - [2026-12-30](2026-12-30.md) — 88 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
@@ -70,12 +70,12 @@
 - **ai** — 534 notizie
 - **altro** — 91 notizie
 - **analisi** — 2 notizie
-- **breach** — 420 notizie
+- **breach** — 421 notizie
 - **cloud** — 231 notizie
 - **crypto** — 151 notizie
 - **difesa** — 395 notizie
 - **identita** — 173 notizie
-- **malware** — 728 notizie
+- **malware** — 729 notizie
 - **mobile** — 105 notizie
 - **network** — 226 notizie
 - **ot** — 50 notizie
@@ -127,7 +127,7 @@
 - **projectzero** — 4 notizie
 - **qualys** — 13 notizie
 - **rapid7** — 21 notizie
-- **record** — 49 notizie
+- **record** — 50 notizie
 - **sansisc** — 14 notizie
 - **securelist** — 14 notizie
 - **securityaffairs** — 68 notizie
@@ -540,6 +540,7 @@
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | bleeping_gnews | New Vim flaw allows Linux, macOS command execution when opening files |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | hackread | New RPG Stealer Mac Malware Disguises Itself as Google Chrome Updates |
 | [2026-12-31](2026-12-31.md) | Selezionata | ricerca | thn | NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries |
+| [2026-12-31](2026-12-31.md) | Selezionata | breach | record | Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | securityweek_gnews | In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | cyberscoop | How to decide what to patch in a same-day exploitation era |
 | [2026-12-31](2026-12-31.md) | Selezionata | mobile | thn | Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices |
