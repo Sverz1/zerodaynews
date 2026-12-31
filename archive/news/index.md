@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-31T06:01:28.665428Z
-- Notizie: 2168 · selezionate: 2005 · scartate: 163
-- Notizie con PoC: 171 · link PoC archiviati: 4833
-- PoC locali: 1394
+- Snapshot: 2026-12-31T06:10:59.389977Z
+- Notizie: 2170 · selezionate: 2007 · scartate: 163
+- Notizie con PoC: 172 · link PoC archiviati: 4848
+- PoC locali: 1409
 
 ## Giorni
 
-- [2026-12-31](2026-12-31.md) — 11 notizie
+- [2026-12-31](2026-12-31.md) — 13 notizie
 - [2026-12-30](2026-12-30.md) — 85 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
@@ -67,25 +67,25 @@
 
 ## Categorie
 
-- **ai** — 518 notizie
+- **ai** — 519 notizie
 - **altro** — 89 notizie
 - **analisi** — 2 notizie
-- **breach** — 413 notizie
+- **breach** — 414 notizie
 - **cloud** — 225 notizie
 - **crypto** — 141 notizie
-- **difesa** — 386 notizie
-- **identita** — 170 notizie
-- **malware** — 719 notizie
+- **difesa** — 387 notizie
+- **identita** — 171 notizie
+- **malware** — 720 notizie
 - **mobile** — 100 notizie
-- **network** — 223 notizie
+- **network** — 224 notizie
 - **ot** — 50 notizie
 - **policy** — 167 notizie
-- **redteam** — 685 notizie
+- **redteam** — 686 notizie
 - **ricerca** — 264 notizie
 - **supply** — 56 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 933 notizie
-- **webapp** — 312 notizie
+- **vulnerabilita** — 934 notizie
+- **webapp** — 314 notizie
 
 ## Fonti
 
@@ -109,7 +109,7 @@
 - **hackernews** — 87 notizie
 - **hackread** — 39 notizie
 - **hackthebox** — 10 notizie
-- **helpnet** — 71 notizie
+- **helpnet** — 72 notizie
 - **helpnet_mobile** — 6 notizie
 - **infosecuritymag** — 221 notizie
 - **intruder** — 5 notizie
@@ -138,7 +138,7 @@
 - **sysdig** — 26 notizie
 - **talos** — 15 notizie
 - **tenable** — 15 notizie
-- **thecyberexpress** — 26 notizie
+- **thecyberexpress** — 27 notizie
 - **thedfirreport** — 1 notizie
 - **theregister** — 55 notizie
 - **thn** — 132 notizie
@@ -155,10 +155,12 @@
 - **CVE-2017-10271** — 1 notizie
 - **CVE-2020-1472** — 1 notizie
 - **CVE-2020-15175** — 4 notizie
+- **CVE-2021-40539** — 1 notizie
 - **CVE-2021-4483** — 1 notizie
 - **CVE-2022-0342** — 3 notizie
 - **CVE-2022-26771** — 3 notizie
 - **CVE-2022-32793** — 3 notizie
+- **CVE-2022-47966** — 1 notizie
 - **CVE-2023-25914** — 1 notizie
 - **CVE-2023-25915** — 1 notizie
 - **CVE-2023-44487** — 1 notizie
@@ -512,6 +514,7 @@
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | osssec | lz4 1.12.0 released with security fixes |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | tenable | glib*hit, ConfusedTCP, BunkerBuster and RootRelic: Frequently asked questions about four Linux vulnerabilities |
 | [2026-12-31](2026-12-31.md) | Selezionata | breach | thn | Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts |
+| [2026-12-31](2026-12-31.md) | Selezionata | breach | thecyberexpress | Zoho Confirms Customer Data Exposure, Says Passwords and Application Data Are Safe |
 | [2026-12-31](2026-12-31.md) | Selezionata | difesa | helpnet | Your AI agent just went rogue, and there’s probably no incident plan |
 | [2026-12-31](2026-12-31.md) | Selezionata | identita | helpnet | The identity security blind spots attackers are counting on |
 | [2026-12-31](2026-12-31.md) | Scartata | vulnerabilita | osssec | Re: The GNU C Library security advisories update for 2026-12-08 |
@@ -519,6 +522,7 @@
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | hackread | New RPG Stealer Mac Malware Disguises Itself as Google Chrome Updates |
 | [2026-12-31](2026-12-31.md) | Selezionata | ricerca | thn | NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | hackread | Google Confirms Hackers Stole Code From Two Gemini 4 AI Models |
+| [2026-12-31](2026-12-31.md) | Selezionata | difesa | helpnet | Chicane: Open-source deception proxy for AI attackers |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | thn | AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | rustypaste <= 0.18.1: incomplete fix for CVE-2026-90774 and sibling path traversal (fixed in v0.18.2, vciy-2026-0001) |
 | [2026-12-30](2026-12-30.md) | Selezionata | breach | securityweek_gnews | ezTaxReturn Data Breach Impacts 2.6 Million People |

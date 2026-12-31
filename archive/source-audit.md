@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-31T06:04:19Z
+Generated: 2026-12-31T06:14:51Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -8,10 +8,10 @@ Generated: 2026-12-31T06:04:19Z
 | BleepingComputer (bleeping_gnews) | aggregator | discovery | 203 | 186 | 17 | 0 | 0 | 0 | 28.2 | 34 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 161 | 152 | 9 | 0 | 0 | 0 | 28.1 | 22 |
 | oss-sec (osssec) | community | supplemental | 136 | 132 | 4 | 0 | 0 | 7 | 48.2 | 6 |
-| The Hacker News (thn) | specialist_press | supplemental | 132 | 131 | 1 | 3 | 11 | 20 | 42.0 | 30 |
-| CISA KEV (kev) | authority | core | 96 | 96 | 0 | 0 | 6 | 61 | 73.6 | 10 |
+| The Hacker News (thn) | specialist_press | supplemental | 132 | 131 | 1 | 3 | 11 | 20 | 42.0 | 31 |
+| CISA KEV (kev) | authority | core | 96 | 96 | 0 | 0 | 5 | 61 | 73.5 | 10 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 75 | 70 | 5 | 0 | 1 | 1 | 30.8 | 4 |
-| Help Net Security (helpnet) | specialist_press | supplemental | 71 | 62 | 9 | 0 | 2 | 2 | 27.9 | 6 |
+| Help Net Security (helpnet) | specialist_press | supplemental | 72 | 63 | 9 | 0 | 2 | 2 | 28.0 | 6 |
 | Security Affairs (securityaffairs) | independent_press | supplemental | 67 | 62 | 5 | 2 | 8 | 13 | 40.1 | 18 |
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 56 | 50 | 6 | 0 | 0 | 0 | 29.0 | 3 |
 | Hacker News (hackernews) | aggregator | discovery | 87 | 50 | 37 | 0 | 0 | 0 | 14.6 | 6 |
@@ -26,7 +26,7 @@ Generated: 2026-12-31T06:04:19Z
 | CyberScoop (cyberscoop) | independent_press | supplemental | 29 | 29 | 0 | 0 | 0 | 0 | 31.4 | 4 |
 | Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 34 | 29 | 5 | 0 | 0 | 0 | 25.0 | 6 |
 | Wired Security (wired) | independent_press | supplemental | 32 | 29 | 3 | 0 | 0 | 0 | 25.6 | 0 |
-| The Cyber Express (thecyberexpress) | independent_press | supplemental | 26 | 25 | 1 | 1 | 3 | 4 | 39.6 | 7 |
+| The Cyber Express (thecyberexpress) | independent_press | supplemental | 27 | 26 | 1 | 1 | 4 | 5 | 41.3 | 8 |
 | Sysdig (sysdig) | commercial_research | supplemental | 26 | 24 | 2 | 0 | 0 | 4 | 33.5 | 4 |
 | BleepingComputer Mobile (bleeping_mobile) | specialist_press | supplemental | 23 | 22 | 1 | 0 | 0 | 0 | 32.1 | 15 |
 | Unit 42 (unit42) | commercial_research | supplemental | 21 | 20 | 1 | 0 | 1 | 2 | 34.8 | 3 |
@@ -54,7 +54,7 @@ Generated: 2026-12-31T06:04:19Z
 | CISA News (cisanews) | authority | core | 5 | 5 | 0 | 0 | 0 | 0 | 35.6 | 1 |
 | Intruder (intruder) | commercial_research | supplemental | 5 | 5 | 0 | 0 | 0 | 1 | 39.5 | 0 |
 | Metasploit (metasploit) | commercial_research | supplemental | 7 | 5 | 2 | 0 | 0 | 0 | 17.9 | 0 |
-| GitHub Security (githubsecurity) | official_vendor | core | 5 | 4 | 1 | 0 | 0 | 0 | 30.2 | 0 |
+| GitHub Security (githubsecurity) | official_vendor | core | 5 | 4 | 1 | 0 | 0 | 0 | 30.1 | 0 |
 | Metasploit Blog (metasploit_blog) | commercial_research | supplemental | 4 | 4 | 0 | 0 | 0 | 1 | 41.3 | 0 |
 | Google Project Zero (projectzero) | research | supplemental | 4 | 4 | 0 | 0 | 0 | 1 | 41.2 | 1 |
 | Amnesty Security Lab (amnesty) | research | supplemental | 3 | 3 | 0 | 0 | 0 | 0 | 31.1 | 0 |

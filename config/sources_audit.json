@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T06:04:19Z",
+  "generatedAt": "2026-12-31T06:14:51Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.9,
@@ -325,7 +325,7 @@
       "weight": 62
     },
     "githubsecurity": {
-      "avg_score": 30.2,
+      "avg_score": 30.1,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -420,15 +420,15 @@
       "weight": 72
     },
     "helpnet": {
-      "avg_score": 27.9,
+      "avg_score": 28.0,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 2,
       "discarded": 9,
       "hot": 2,
-      "items": 71,
-      "kept": 62,
-      "kept_ratio": 0.873,
+      "items": 72,
+      "kept": 63,
+      "kept_ratio": 0.875,
       "kind": "specialist_press",
       "name": "Help Net Security",
       "poc_items": 2,
@@ -515,12 +515,12 @@
       "weight": 72
     },
     "kev": {
-      "avg_score": 73.6,
+      "avg_score": 73.5,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 96,
       "discarded": 0,
-      "hot": 6,
+      "hot": 5,
       "items": 96,
       "kept": 96,
       "kept_ratio": 1.0,
@@ -1009,22 +1009,22 @@
       "weight": 72
     },
     "thecyberexpress": {
-      "avg_score": 39.6,
+      "avg_score": 41.3,
       "breaking": 1,
       "commercial_interest": false,
-      "cve_items": 4,
+      "cve_items": 5,
       "discarded": 1,
-      "hot": 3,
-      "items": 26,
-      "kept": 25,
-      "kept_ratio": 0.962,
+      "hot": 4,
+      "items": 27,
+      "kept": 26,
+      "kept_ratio": 0.963,
       "kind": "independent_press",
       "name": "The Cyber Express",
-      "poc_items": 4,
+      "poc_items": 5,
       "primary_stories": 2,
       "role": "reporting",
       "status": "supplemental",
-      "stories": 7,
+      "stories": 8,
       "weight": 82
     },
     "thedfirreport": {
@@ -1078,10 +1078,10 @@
       "kind": "specialist_press",
       "name": "The Hacker News",
       "poc_items": 20,
-      "primary_stories": 21,
+      "primary_stories": 22,
       "role": "reporting",
       "status": "supplemental",
-      "stories": 30,
+      "stories": 31,
       "weight": 78
     },
     "trailofbits": {
