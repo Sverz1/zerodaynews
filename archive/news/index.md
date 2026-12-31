@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-31T11:01:37.895436Z
-- Notizie: 2194 · selezionate: 2030 · scartate: 164
+- Snapshot: 2026-12-31T11:10:50.721260Z
+- Notizie: 2196 · selezionate: 2032 · scartate: 164
 - Notizie con PoC: 172 · link PoC archiviati: 4874
 - PoC locali: 1417
 
 ## Giorni
 
-- [2026-12-31](2026-12-31.md) — 33 notizie
+- [2026-12-31](2026-12-31.md) — 35 notizie
 - [2026-12-30](2026-12-30.md) — 88 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
@@ -67,13 +67,13 @@
 
 ## Categorie
 
-- **ai** — 528 notizie
+- **ai** — 529 notizie
 - **altro** — 89 notizie
 - **analisi** — 2 notizie
 - **breach** — 418 notizie
 - **cloud** — 230 notizie
-- **crypto** — 149 notizie
-- **difesa** — 391 notizie
+- **crypto** — 150 notizie
+- **difesa** — 393 notizie
 - **identita** — 173 notizie
 - **malware** — 723 notizie
 - **mobile** — 105 notizie
@@ -84,7 +84,7 @@
 - **ricerca** — 266 notizie
 - **supply** — 56 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 942 notizie
+- **vulnerabilita** — 943 notizie
 - **webapp** — 316 notizie
 
 ## Fonti
@@ -100,8 +100,8 @@
 - **citizenlab** — 12 notizie
 - **cloudflareblog** — 15 notizie
 - **crowdstrike** — 14 notizie
-- **cyberscoop** — 29 notizie
-- **cybersecurity360** — 59 notizie
+- **cyberscoop** — 30 notizie
+- **cybersecurity360** — 60 notizie
 - **darkreading** — 75 notizie
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 42 notizie
@@ -525,6 +525,7 @@
 | [2026-12-31](2026-12-31.md) | Selezionata | difesa | securityaffairs | US Warns of New AI-Driven Risks to Encryption and Urges Faster Post-Quantum Migration |
 | [2026-12-31](2026-12-31.md) | Selezionata | ricerca | securityweek_gnews | US Government Names Crypto Algorithms at Risk From AI Discoveries |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | securityweek_gnews | Third VMware vCenter Flaw Flagged as Exploited in Two Months |
+| [2026-12-31](2026-12-31.md) | Selezionata | difesa | cyberscoop | The velocity gap: AI’s cybersecurity risk is hiding in plain sight |
 | [2026-12-31](2026-12-31.md) | Selezionata | identita | helpnet | The identity security blind spots attackers are counting on |
 | [2026-12-31](2026-12-31.md) | Selezionata | policy | wired | The QR Code Backlash Is Back |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | osssec | Re: The GNU C Library security advisories update for 2026-12-08 |
@@ -540,6 +541,7 @@
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | cybersecurity360 | DORA: quali test fare, con quali priorità e periodicità |
 | [2026-12-31](2026-12-31.md) | Selezionata | difesa | helpnet | Chicane: Open-source deception proxy for AI attackers |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | thn | CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut |
+| [2026-12-31](2026-12-31.md) | Selezionata | difesa | cybersecurity360 | Attacco ad Alpitour, il falso hotel conosce i dettagli della vacanza |
 | [2026-12-31](2026-12-31.md) | Selezionata | breach | thecyberexpress | Anthropic Cyberattack Fails Day After Google Gemini Breach, Says Dario Amodei |
 | [2026-12-31](2026-12-31.md) | Selezionata | policy | hackernews | Anthropic Claude Desktop Privacy Class Action Complaint |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | thn | Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft |
