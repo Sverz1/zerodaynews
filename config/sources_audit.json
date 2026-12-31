@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T04:13:26Z",
+  "generatedAt": "2026-12-31T04:26:54Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.9,
@@ -520,7 +520,7 @@
       "commercial_interest": false,
       "cve_items": 96,
       "discarded": 0,
-      "hot": 7,
+      "hot": 6,
       "items": 96,
       "kept": 96,
       "kept_ratio": 1.0,
@@ -679,7 +679,7 @@
       "kind": "community",
       "name": "oss-sec",
       "poc_items": 6,
-      "primary_stories": 4,
+      "primary_stories": 3,
       "role": "community",
       "status": "supplemental",
       "stories": 6,
@@ -990,22 +990,22 @@
       "weight": 72
     },
     "tenable": {
-      "avg_score": 44.3,
-      "breaking": 0,
+      "avg_score": 47.2,
+      "breaking": 1,
       "commercial_interest": true,
-      "cve_items": 5,
+      "cve_items": 6,
       "discarded": 2,
-      "hot": 3,
-      "items": 14,
-      "kept": 12,
-      "kept_ratio": 0.857,
+      "hot": 4,
+      "items": 15,
+      "kept": 13,
+      "kept_ratio": 0.867,
       "kind": "commercial_research",
       "name": "Tenable",
-      "poc_items": 5,
-      "primary_stories": 0,
+      "poc_items": 6,
+      "primary_stories": 1,
       "role": "research",
       "status": "supplemental",
-      "stories": 3,
+      "stories": 4,
       "weight": 72
     },
     "thecyberexpress": {
@@ -1081,7 +1081,7 @@
       "primary_stories": 21,
       "role": "reporting",
       "status": "supplemental",
-      "stories": 29,
+      "stories": 30,
       "weight": 78
     },
     "trailofbits": {

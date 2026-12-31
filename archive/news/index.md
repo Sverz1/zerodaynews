@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-31T04:10:54.895966Z
-- Notizie: 2162 · selezionate: 1999 · scartate: 163
-- Notizie con PoC: 169 · link PoC archiviati: 4809
-- PoC locali: 1377
+- Snapshot: 2026-12-31T04:21:12.670372Z
+- Notizie: 2163 · selezionate: 2000 · scartate: 163
+- Notizie con PoC: 170 · link PoC archiviati: 4825
+- PoC locali: 1389
 
 ## Giorni
 
-- [2026-12-31](2026-12-31.md) — 6 notizie
+- [2026-12-31](2026-12-31.md) — 7 notizie
 - [2026-12-30](2026-12-30.md) — 84 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
@@ -70,8 +70,8 @@
 - **ai** — 516 notizie
 - **altro** — 89 notizie
 - **analisi** — 2 notizie
-- **breach** — 412 notizie
-- **cloud** — 224 notizie
+- **breach** — 413 notizie
+- **cloud** — 225 notizie
 - **crypto** — 141 notizie
 - **difesa** — 383 notizie
 - **identita** — 169 notizie
@@ -80,12 +80,12 @@
 - **network** — 223 notizie
 - **ot** — 50 notizie
 - **policy** — 167 notizie
-- **redteam** — 682 notizie
+- **redteam** — 683 notizie
 - **ricerca** — 264 notizie
 - **supply** — 56 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 929 notizie
-- **webapp** — 310 notizie
+- **vulnerabilita** — 930 notizie
+- **webapp** — 311 notizie
 
 ## Fonti
 
@@ -137,7 +137,7 @@
 - **sonatype** — 12 notizie
 - **sysdig** — 26 notizie
 - **talos** — 15 notizie
-- **tenable** — 14 notizie
+- **tenable** — 15 notizie
 - **thecyberexpress** — 26 notizie
 - **thedfirreport** — 1 notizie
 - **theregister** — 55 notizie
@@ -305,6 +305,7 @@
 - **CVE-2026-136161** — 1 notizie
 - **CVE-2026-136162** — 1 notizie
 - **CVE-2026-136204** — 1 notizie
+- **CVE-2026-136270** — 1 notizie
 - **CVE-2026-136716** — 1 notizie
 - **CVE-2026-136858** — 1 notizie
 - **CVE-2026-137445** — 1 notizie
@@ -383,6 +384,7 @@
 - **CVE-2026-149935** — 1 notizie
 - **CVE-2026-151084** — 1 notizie
 - **CVE-2026-151086** — 1 notizie
+- **CVE-2026-151656** — 1 notizie
 - **CVE-2026-151663** — 1 notizie
 - **CVE-2026-151692** — 1 notizie
 - **CVE-2026-151754** — 3 notizie
@@ -418,8 +420,8 @@
 - **CVE-2026-156973** — 1 notizie
 - **CVE-2026-156983** — 1 notizie
 - **CVE-2026-157519** — 1 notizie
-- **CVE-2026-157642** — 1 notizie
-- **CVE-2026-157840** — 2 notizie
+- **CVE-2026-157642** — 2 notizie
+- **CVE-2026-157840** — 3 notizie
 - **CVE-2026-157853** — 1 notizie
 - **CVE-2026-157854** — 1 notizie
 - **CVE-2026-158426** — 1 notizie
@@ -506,6 +508,7 @@
 
 | Data | Stato | Categoria | Fonte | Titolo |
 | --- | --- | --- | --- | --- |
+| [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | tenable | glib*hit, ConfusedTCP, BunkerBuster and RootRelic: Frequently asked questions about four Linux vulnerabilities |
 | [2026-12-31](2026-12-31.md) | Selezionata | breach | thn | Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts |
 | [2026-12-31](2026-12-31.md) | Scartata | vulnerabilita | osssec | Re: The GNU C Library security advisories update for 2026-12-08 |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | hackread | New RPG Stealer Mac Malware Disguises Itself as Google Chrome Updates |
