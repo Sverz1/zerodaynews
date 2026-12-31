@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T00:44:09Z",
+  "generatedAt": "2026-12-31T00:53:27Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 29.0,
@@ -520,7 +520,7 @@
       "commercial_interest": false,
       "cve_items": 96,
       "discarded": 0,
-      "hot": 7,
+      "hot": 8,
       "items": 96,
       "kept": 96,
       "kept_ratio": 1.0,
@@ -857,7 +857,7 @@
       "weight": 72
     },
     "securityaffairs": {
-      "avg_score": 40.3,
+      "avg_score": 40.2,
       "breaking": 2,
       "commercial_interest": false,
       "cve_items": 13,
@@ -995,7 +995,7 @@
       "commercial_interest": true,
       "cve_items": 5,
       "discarded": 2,
-      "hot": 3,
+      "hot": 4,
       "items": 14,
       "kept": 12,
       "kept_ratio": 0.857,
@@ -1047,12 +1047,12 @@
       "weight": 78
     },
     "theregister": {
-      "avg_score": 32.4,
+      "avg_score": 32.3,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 3,
       "discarded": 5,
-      "hot": 2,
+      "hot": 1,
       "items": 55,
       "kept": 50,
       "kept_ratio": 0.909,
@@ -1066,12 +1066,12 @@
       "weight": 82
     },
     "thn": {
-      "avg_score": 42.2,
+      "avg_score": 42.1,
       "breaking": 3,
       "commercial_interest": false,
       "cve_items": 24,
       "discarded": 1,
-      "hot": 11,
+      "hot": 10,
       "items": 129,
       "kept": 128,
       "kept_ratio": 0.992,
