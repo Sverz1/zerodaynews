@@ -1,18 +1,18 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-31T10:53:39Z
+Generated: 2026-12-31T11:06:21Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 221 | 219 | 2 | 0 | 1 | 1 | 32.2 | 11 |
 | BleepingComputer (bleeping_gnews) | aggregator | discovery | 205 | 188 | 17 | 0 | 0 | 0 | 28.1 | 34 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 165 | 156 | 9 | 0 | 0 | 0 | 28.3 | 22 |
-| The Hacker News (thn) | specialist_press | supplemental | 135 | 134 | 1 | 3 | 12 | 20 | 42.2 | 31 |
+| The Hacker News (thn) | specialist_press | supplemental | 135 | 134 | 1 | 3 | 11 | 20 | 42.1 | 31 |
 | oss-sec (osssec) | community | supplemental | 136 | 133 | 3 | 0 | 0 | 7 | 48.2 | 6 |
-| CISA KEV (kev) | authority | core | 96 | 96 | 0 | 0 | 4 | 61 | 73.4 | 10 |
+| CISA KEV (kev) | authority | core | 96 | 96 | 0 | 0 | 4 | 61 | 73.5 | 10 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 75 | 70 | 5 | 0 | 1 | 1 | 30.7 | 4 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 72 | 63 | 9 | 0 | 2 | 2 | 27.9 | 6 |
-| Security Affairs (securityaffairs) | independent_press | supplemental | 68 | 63 | 5 | 2 | 8 | 13 | 40.0 | 18 |
+| Security Affairs (securityaffairs) | independent_press | supplemental | 68 | 63 | 5 | 2 | 8 | 13 | 39.9 | 18 |
 | Hacker News (hackernews) | aggregator | discovery | 91 | 53 | 38 | 0 | 0 | 0 | 14.5 | 7 |
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 59 | 52 | 7 | 0 | 0 | 0 | 28.6 | 3 |
 | The Register (theregister) | independent_press | supplemental | 56 | 51 | 5 | 0 | 2 | 3 | 32.5 | 9 |
@@ -38,7 +38,7 @@ Generated: 2026-12-31T10:53:39Z
 | Cisco Talos (talos) | commercial_research | supplemental | 15 | 15 | 0 | 0 | 1 | 2 | 36.5 | 0 |
 | OffSec (offsec) | research | supplemental | 16 | 14 | 2 | 0 | 0 | 1 | 29.8 | 1 |
 | Securelist (securelist) | commercial_research | supplemental | 14 | 14 | 0 | 0 | 1 | 1 | 34.5 | 0 |
-| Tenable (tenable) | commercial_research | supplemental | 15 | 13 | 2 | 1 | 4 | 6 | 47.1 | 4 |
+| Tenable (tenable) | commercial_research | supplemental | 15 | 13 | 2 | 1 | 5 | 6 | 47.1 | 4 |
 | Citizen Lab (citizenlab) | research | supplemental | 12 | 12 | 0 | 0 | 0 | 0 | 29.1 | 0 |
 | Cloudflare Blog (cloudflareblog) | official_vendor | core | 15 | 12 | 3 | 0 | 0 | 0 | 27.7 | 1 |
 | SANS ISC (sansisc) | research | supplemental | 13 | 12 | 1 | 0 | 0 | 0 | 23.2 | 0 |
