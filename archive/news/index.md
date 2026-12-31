@@ -1,14 +1,14 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-31T02:20:54.755393Z
-- Notizie: 2160 · selezionate: 1997 · scartate: 163
+- Snapshot: 2026-12-31T02:56:51.819416Z
+- Notizie: 2162 · selezionate: 1999 · scartate: 163
 - Notizie con PoC: 169 · link PoC archiviati: 4809
 - PoC locali: 1377
 
 ## Giorni
 
-- [2026-12-31](2026-12-31.md) — 3 notizie
-- [2026-12-30](2026-12-30.md) — 85 notizie
+- [2026-12-31](2026-12-31.md) — 6 notizie
+- [2026-12-30](2026-12-30.md) — 84 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
@@ -67,25 +67,25 @@
 
 ## Categorie
 
-- **ai** — 515 notizie
+- **ai** — 516 notizie
 - **altro** — 89 notizie
 - **analisi** — 2 notizie
-- **breach** — 411 notizie
+- **breach** — 412 notizie
 - **cloud** — 224 notizie
-- **crypto** — 140 notizie
+- **crypto** — 141 notizie
 - **difesa** — 383 notizie
-- **identita** — 168 notizie
-- **malware** — 718 notizie
+- **identita** — 169 notizie
+- **malware** — 719 notizie
 - **mobile** — 100 notizie
 - **network** — 223 notizie
 - **ot** — 50 notizie
 - **policy** — 167 notizie
 - **redteam** — 682 notizie
-- **ricerca** — 263 notizie
+- **ricerca** — 264 notizie
 - **supply** — 56 notizie
 - **threatintel** — 6 notizie
 - **vulnerabilita** — 929 notizie
-- **webapp** — 309 notizie
+- **webapp** — 310 notizie
 
 ## Fonti
 
@@ -141,7 +141,7 @@
 - **thecyberexpress** — 26 notizie
 - **thedfirreport** — 1 notizie
 - **theregister** — 55 notizie
-- **thn** — 130 notizie
+- **thn** — 132 notizie
 - **trailofbits** — 9 notizie
 - **unit42** — 21 notizie
 - **watchtowr** — 1 notizie
@@ -506,7 +506,10 @@
 
 | Data | Stato | Categoria | Fonte | Titolo |
 | --- | --- | --- | --- | --- |
+| [2026-12-31](2026-12-31.md) | Selezionata | breach | thn | Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts |
+| [2026-12-31](2026-12-31.md) | Scartata | vulnerabilita | osssec | Re: The GNU C Library security advisories update for 2026-12-08 |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | hackread | New RPG Stealer Mac Malware Disguises Itself as Google Chrome Updates |
+| [2026-12-31](2026-12-31.md) | Selezionata | ricerca | thn | NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | hackread | Google Confirms Hackers Stole Code From Two Gemini 4 AI Models |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | thn | AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | rustypaste <= 0.18.1: incomplete fix for CVE-2026-90774 and sibling path traversal (fixed in v0.18.2, vciy-2026-0001) |
@@ -531,7 +534,6 @@
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | helpnet | Security teams rate human threat hunters above LLMs for catching new attacks |
 | [2026-12-30](2026-12-30.md) | Selezionata | policy | record | Rhode Island cancels New Year court dates after cyberattack |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | Re: [musl] CVE-2026-107891: musl libc: multiple integer overflow in regcomp, possibly leading to incorrect allocation sizes and out-of-bounds heap writes |
-| [2026-12-30](2026-12-30.md) | Scartata | vulnerabilita | osssec | Re: The GNU C Library security advisories update for 2026-12-08 |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | Re: CVE-2026-157840 "ConfusedTCP": Linux remote kernel memory corruption on default configuration from v3.6 (2012-09-30) to v7.4 |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | bleeping_gnews | Princess Cruises phishing emails use real customer booking data |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | helpnet | Phishers favor free services provided by Google and Cloudflare |
