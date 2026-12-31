@@ -1,13 +1,13 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-31T15:43:24Z
+Generated: 2026-12-31T15:53:53Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 221 | 219 | 2 | 0 | 1 | 1 | 32.2 | 11 |
 | BleepingComputer (bleeping_gnews) | aggregator | discovery | 208 | 191 | 17 | 0 | 0 | 0 | 28.1 | 35 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 166 | 157 | 9 | 0 | 0 | 0 | 28.1 | 22 |
-| The Hacker News (thn) | specialist_press | supplemental | 136 | 135 | 1 | 3 | 12 | 21 | 42.1 | 31 |
+| The Hacker News (thn) | specialist_press | supplemental | 136 | 135 | 1 | 3 | 12 | 21 | 42.0 | 31 |
 | oss-sec (osssec) | community | supplemental | 136 | 133 | 3 | 0 | 0 | 7 | 48.0 | 6 |
 | CISA KEV (kev) | authority | core | 96 | 96 | 0 | 0 | 3 | 62 | 73.4 | 10 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 77 | 71 | 6 | 0 | 1 | 1 | 30.4 | 4 |
@@ -22,7 +22,7 @@ Generated: 2026-12-31T15:43:24Z
 | Wiz (wiz) | commercial_research | supplemental | 47 | 41 | 6 | 0 | 2 | 5 | 31.5 | 4 |
 | CISA (cisa) | authority | core | 32 | 32 | 0 | 3 | 7 | 10 | 66.1 | 5 |
 | Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 31 | 31 | 0 | 0 | 0 | 0 | 28.7 | 2 |
-| CyberScoop (cyberscoop) | independent_press | supplemental | 31 | 31 | 0 | 0 | 0 | 0 | 31.8 | 4 |
+| CyberScoop (cyberscoop) | independent_press | supplemental | 31 | 31 | 0 | 0 | 0 | 0 | 31.7 | 4 |
 | Hackread (hackread) | independent_press | supplemental | 40 | 31 | 9 | 0 | 0 | 1 | 26.4 | 5 |
 | Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 35 | 30 | 5 | 0 | 0 | 0 | 25.2 | 6 |
 | Wired Security (wired) | independent_press | supplemental | 33 | 30 | 3 | 0 | 0 | 0 | 25.8 | 0 |
