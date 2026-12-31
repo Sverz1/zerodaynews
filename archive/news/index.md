@@ -1,8 +1,8 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-31T08:11:00.699616Z
+- Snapshot: 2026-12-31T08:20:53.099603Z
 - Notizie: 2177 · selezionate: 2013 · scartate: 164
-- Notizie con PoC: 172 · link PoC archiviati: 4878
+- Notizie con PoC: 172 · link PoC archiviati: 4874
 - PoC locali: 1417
 
 ## Giorni
@@ -423,7 +423,7 @@
 - **CVE-2026-156983** — 1 notizie
 - **CVE-2026-157519** — 1 notizie
 - **CVE-2026-157642** — 2 notizie
-- **CVE-2026-157840** — 4 notizie
+- **CVE-2026-157840** — 3 notizie
 - **CVE-2026-157853** — 1 notizie
 - **CVE-2026-157854** — 1 notizie
 - **CVE-2026-158426** — 1 notizie
