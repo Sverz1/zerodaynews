@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-31T12:20:58.808558Z
-- Notizie: 2198 · selezionate: 2035 · scartate: 163
+- Snapshot: 2026-12-31T12:41:08.910898Z
+- Notizie: 2200 · selezionate: 2036 · scartate: 164
 - Notizie con PoC: 172 · link PoC archiviati: 4874
 - PoC locali: 1417
 
 ## Giorni
 
-- [2026-12-31](2026-12-31.md) — 37 notizie
+- [2026-12-31](2026-12-31.md) — 39 notizie
 - [2026-12-30](2026-12-30.md) — 88 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
@@ -70,21 +70,21 @@
 - **ai** — 530 notizie
 - **altro** — 89 notizie
 - **analisi** — 2 notizie
-- **breach** — 418 notizie
-- **cloud** — 230 notizie
+- **breach** — 419 notizie
+- **cloud** — 231 notizie
 - **crypto** — 150 notizie
 - **difesa** — 393 notizie
 - **identita** — 173 notizie
-- **malware** — 724 notizie
+- **malware** — 725 notizie
 - **mobile** — 105 notizie
 - **network** — 226 notizie
 - **ot** — 50 notizie
 - **policy** — 171 notizie
 - **redteam** — 689 notizie
-- **ricerca** — 266 notizie
-- **supply** — 56 notizie
+- **ricerca** — 267 notizie
+- **supply** — 57 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 944 notizie
+- **vulnerabilita** — 945 notizie
 - **webapp** — 316 notizie
 
 ## Fonti
@@ -128,7 +128,7 @@
 - **qualys** — 12 notizie
 - **rapid7** — 21 notizie
 - **record** — 47 notizie
-- **sansisc** — 13 notizie
+- **sansisc** — 14 notizie
 - **securelist** — 14 notizie
 - **securityaffairs** — 68 notizie
 - **securityweek_gnews** — 166 notizie
@@ -141,7 +141,7 @@
 - **thecyberexpress** — 29 notizie
 - **thedfirreport** — 1 notizie
 - **theregister** — 56 notizie
-- **thn** — 135 notizie
+- **thn** — 136 notizie
 - **trailofbits** — 9 notizie
 - **unit42** — 21 notizie
 - **watchtowr** — 1 notizie
@@ -528,6 +528,7 @@
 | [2026-12-31](2026-12-31.md) | Selezionata | difesa | cyberscoop | The velocity gap: AI’s cybersecurity risk is hiding in plain sight |
 | [2026-12-31](2026-12-31.md) | Selezionata | identita | helpnet | The identity security blind spots attackers are counting on |
 | [2026-12-31](2026-12-31.md) | Selezionata | policy | wired | The QR Code Backlash Is Back |
+| [2026-12-31](2026-12-31.md) | Scartata | ricerca | sansisc | SANS Wouldn't Fire Me, So I Fired Myself, (Thu, Dec 31st) |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | osssec | Re: The GNU C Library security advisories update for 2026-12-08 |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | osssec | Re: NoisyTCP - CVE-2026-99288 (Was Re: [oss-security] Backports available - cBPF JIT spray hardening) |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | theregister | Phishers created fake video conference to fool CEO into giving up his password |
@@ -538,6 +539,7 @@
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | securityweek_gnews | In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor |
 | [2026-12-31](2026-12-31.md) | Selezionata | mobile | thn | Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | hackread | Google Confirms Hackers Stole Code From Two Gemini 4 AI Models |
+| [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | thn | GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions |
 | [2026-12-31](2026-12-31.md) | Selezionata | policy | record | European banks shut off online services as cyberattacks surge |
 | [2026-12-31](2026-12-31.md) | Selezionata | difesa | malwarebytes | Encryption in 2027: How safe is your data? |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | cybersecurity360 | DORA: quali test fare, con quali priorità e periodicità |
