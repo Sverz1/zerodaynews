@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-31T01:41:22.539248Z
-- Notizie: 2159 · selezionate: 1996 · scartate: 163
+- Snapshot: 2026-12-31T01:50:56.144920Z
+- Notizie: 2160 · selezionate: 1997 · scartate: 163
 - Notizie con PoC: 169 · link PoC archiviati: 4809
 - PoC locali: 1377
 
 ## Giorni
 
-- [2026-12-31](2026-12-31.md) — 2 notizie
+- [2026-12-31](2026-12-31.md) — 3 notizie
 - [2026-12-30](2026-12-30.md) — 85 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
@@ -72,10 +72,10 @@
 - **analisi** — 2 notizie
 - **breach** — 411 notizie
 - **cloud** — 224 notizie
-- **crypto** — 139 notizie
+- **crypto** — 140 notizie
 - **difesa** — 383 notizie
-- **identita** — 167 notizie
-- **malware** — 717 notizie
+- **identita** — 168 notizie
+- **malware** — 718 notizie
 - **mobile** — 100 notizie
 - **network** — 223 notizie
 - **ot** — 50 notizie
@@ -85,7 +85,7 @@
 - **supply** — 56 notizie
 - **threatintel** — 6 notizie
 - **vulnerabilita** — 929 notizie
-- **webapp** — 308 notizie
+- **webapp** — 309 notizie
 
 ## Fonti
 
@@ -107,7 +107,7 @@
 - **fulldisclosure** — 42 notizie
 - **githubsecurity** — 5 notizie
 - **hackernews** — 87 notizie
-- **hackread** — 38 notizie
+- **hackread** — 39 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 69 notizie
 - **helpnet_mobile** — 6 notizie
@@ -506,6 +506,7 @@
 
 | Data | Stato | Categoria | Fonte | Titolo |
 | --- | --- | --- | --- | --- |
+| [2026-12-31](2026-12-31.md) | Selezionata | malware | hackread | New RPG Stealer Mac Malware Disguises Itself as Google Chrome Updates |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | hackread | Google Confirms Hackers Stole Code From Two Gemini 4 AI Models |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | thn | AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | rustypaste <= 0.18.1: incomplete fix for CVE-2026-90774 and sibling path traversal (fixed in v0.18.2, vciy-2026-0001) |

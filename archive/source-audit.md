@@ -1,14 +1,14 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-31T01:49:03Z
+Generated: 2026-12-31T01:53:44Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 221 | 219 | 2 | 0 | 1 | 1 | 32.2 | 11 |
 | BleepingComputer (bleeping_gnews) | aggregator | discovery | 203 | 186 | 17 | 0 | 0 | 0 | 28.3 | 34 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 160 | 151 | 9 | 0 | 0 | 0 | 28.1 | 21 |
-| oss-sec (osssec) | community | supplemental | 134 | 130 | 4 | 0 | 0 | 6 | 48.3 | 6 |
-| The Hacker News (thn) | specialist_press | supplemental | 130 | 129 | 1 | 3 | 11 | 20 | 42.1 | 28 |
+| oss-sec (osssec) | community | supplemental | 134 | 130 | 4 | 0 | 0 | 6 | 48.2 | 6 |
+| The Hacker News (thn) | specialist_press | supplemental | 130 | 129 | 1 | 3 | 11 | 20 | 42.1 | 29 |
 | CISA KEV (kev) | authority | core | 96 | 96 | 0 | 0 | 7 | 61 | 73.6 | 10 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 75 | 70 | 5 | 0 | 1 | 1 | 30.8 | 4 |
 | Security Affairs (securityaffairs) | independent_press | supplemental | 67 | 62 | 5 | 2 | 8 | 13 | 40.2 | 17 |
@@ -22,8 +22,8 @@ Generated: 2026-12-31T01:49:03Z
 | Wiz (wiz) | commercial_research | supplemental | 47 | 41 | 6 | 0 | 2 | 5 | 31.5 | 4 |
 | CISA (cisa) | authority | core | 32 | 32 | 0 | 3 | 7 | 10 | 66.3 | 5 |
 | Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 31 | 31 | 0 | 0 | 0 | 0 | 29.0 | 2 |
+| Hackread (hackread) | independent_press | supplemental | 39 | 30 | 9 | 0 | 0 | 1 | 26.3 | 5 |
 | CyberScoop (cyberscoop) | independent_press | supplemental | 29 | 29 | 0 | 0 | 0 | 0 | 31.5 | 4 |
-| Hackread (hackread) | independent_press | supplemental | 38 | 29 | 9 | 0 | 0 | 1 | 25.8 | 4 |
 | Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 34 | 29 | 5 | 0 | 0 | 0 | 25.0 | 6 |
 | Wired Security (wired) | independent_press | supplemental | 32 | 29 | 3 | 0 | 0 | 0 | 25.6 | 0 |
 | The Cyber Express (thecyberexpress) | independent_press | supplemental | 26 | 25 | 1 | 1 | 3 | 4 | 39.7 | 7 |
