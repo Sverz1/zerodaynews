@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-31T08:50:56.136812Z
-- Notizie: 2178 · selezionate: 2014 · scartate: 164
+- Snapshot: 2026-12-31T09:01:25.771094Z
+- Notizie: 2184 · selezionate: 2021 · scartate: 163
 - Notizie con PoC: 172 · link PoC archiviati: 4874
 - PoC locali: 1417
 
 ## Giorni
 
-- [2026-12-31](2026-12-31.md) — 19 notizie
+- [2026-12-31](2026-12-31.md) — 25 notizie
 - [2026-12-30](2026-12-30.md) — 87 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
@@ -67,25 +67,25 @@
 
 ## Categorie
 
-- **ai** — 522 notizie
+- **ai** — 524 notizie
 - **altro** — 89 notizie
 - **analisi** — 2 notizie
-- **breach** — 416 notizie
-- **cloud** — 228 notizie
-- **crypto** — 142 notizie
-- **difesa** — 388 notizie
+- **breach** — 417 notizie
+- **cloud** — 229 notizie
+- **crypto** — 144 notizie
+- **difesa** — 389 notizie
 - **identita** — 173 notizie
-- **malware** — 722 notizie
-- **mobile** — 101 notizie
-- **network** — 225 notizie
+- **malware** — 723 notizie
+- **mobile** — 103 notizie
+- **network** — 226 notizie
 - **ot** — 50 notizie
 - **policy** — 169 notizie
-- **redteam** — 687 notizie
-- **ricerca** — 265 notizie
+- **redteam** — 688 notizie
+- **ricerca** — 266 notizie
 - **supply** — 56 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 937 notizie
-- **webapp** — 315 notizie
+- **vulnerabilita** — 939 notizie
+- **webapp** — 316 notizie
 
 ## Fonti
 
@@ -101,12 +101,12 @@
 - **cloudflareblog** — 15 notizie
 - **crowdstrike** — 14 notizie
 - **cyberscoop** — 29 notizie
-- **cybersecurity360** — 58 notizie
+- **cybersecurity360** — 59 notizie
 - **darkreading** — 75 notizie
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 42 notizie
 - **githubsecurity** — 5 notizie
-- **hackernews** — 89 notizie
+- **hackernews** — 90 notizie
 - **hackread** — 39 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 72 notizie
@@ -131,7 +131,7 @@
 - **sansisc** — 13 notizie
 - **securelist** — 14 notizie
 - **securityaffairs** — 67 notizie
-- **securityweek_gnews** — 162 notizie
+- **securityweek_gnews** — 163 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 21 notizie
 - **sonatype** — 12 notizie
@@ -141,7 +141,7 @@
 - **thecyberexpress** — 29 notizie
 - **thedfirreport** — 1 notizie
 - **theregister** — 56 notizie
-- **thn** — 132 notizie
+- **thn** — 135 notizie
 - **trailofbits** — 9 notizie
 - **unit42** — 21 notizie
 - **watchtowr** — 1 notizie
@@ -189,7 +189,7 @@
 - **CVE-2026-103406** — 1 notizie
 - **CVE-2026-103861** — 1 notizie
 - **CVE-2026-105519** — 7 notizie
-- **CVE-2026-107101** — 5 notizie
+- **CVE-2026-107101** — 6 notizie
 - **CVE-2026-107105** — 4 notizie
 - **CVE-2026-107234** — 1 notizie
 - **CVE-2026-107235** — 1 notizie
@@ -517,7 +517,9 @@
 | [2026-12-31](2026-12-31.md) | Selezionata | breach | thecyberexpress | Zoho Confirms Customer Data Exposure, Says Passwords and Application Data Are Safe |
 | [2026-12-31](2026-12-31.md) | Selezionata | difesa | helpnet | Your AI agent just went rogue, and there’s probably no incident plan |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | thecyberexpress | Woolworths Cyberattack Costs Retailer A$1 Billion in Lost Sales |
+| [2026-12-31](2026-12-31.md) | Selezionata | mobile | hackernews | WhatsApp's Metadata Collection Undermines End-to-End Encryption |
 | [2026-12-31](2026-12-31.md) | Scartata | difesa | cybersecurity360 | VPN economica, Surfshark parte da 2,09 euro al mese: offerta invernale fino al 4 gennaio 2027 |
+| [2026-12-31](2026-12-31.md) | Selezionata | ricerca | securityweek_gnews | US Government Names Crypto Algorithms at Risk From AI Discoveries |
 | [2026-12-31](2026-12-31.md) | Selezionata | identita | helpnet | The identity security blind spots attackers are counting on |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | osssec | Re: The GNU C Library security advisories update for 2026-12-08 |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | osssec | Re: NoisyTCP - CVE-2026-99288 (Was Re: [oss-security] Backports available - cBPF JIT spray hardening) |
@@ -525,10 +527,14 @@
 | [2026-12-31](2026-12-31.md) | Selezionata | policy | cybersecurity360 | Omnibus IV e GDPR: meno adempimenti e stessa accountability, cosa cambia per le aziende |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | hackread | New RPG Stealer Mac Malware Disguises Itself as Google Chrome Updates |
 | [2026-12-31](2026-12-31.md) | Selezionata | ricerca | thn | NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries |
+| [2026-12-31](2026-12-31.md) | Selezionata | mobile | thn | Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | hackread | Google Confirms Hackers Stole Code From Two Gemini 4 AI Models |
+| [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | cybersecurity360 | DORA: quali test fare, con quali priorità e periodicità |
 | [2026-12-31](2026-12-31.md) | Selezionata | difesa | helpnet | Chicane: Open-source deception proxy for AI attackers |
+| [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | thn | CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut |
 | [2026-12-31](2026-12-31.md) | Selezionata | breach | thecyberexpress | Anthropic Cyberattack Fails Day After Google Gemini Breach, Says Dario Amodei |
 | [2026-12-31](2026-12-31.md) | Selezionata | policy | hackernews | Anthropic Claude Desktop Privacy Class Action Complaint |
+| [2026-12-31](2026-12-31.md) | Selezionata | malware | thn | Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | thn | AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | rustypaste <= 0.18.1: incomplete fix for CVE-2026-90774 and sibling path traversal (fixed in v0.18.2, vciy-2026-0001) |
 | [2026-12-30](2026-12-30.md) | Selezionata | breach | securityweek_gnews | ezTaxReturn Data Breach Impacts 2.6 Million People |
@@ -584,7 +590,7 @@
 | [2026-12-30](2026-12-30.md) | Selezionata | difesa | cybersecurity360 | Cyber security in Europa: cosa cambia tra CSA, RED e CRA |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | thecyberexpress | Cyber Incidents at RBI-Regulated Entities More Than Double to 384 in 2026 as Losses Hit ₹419 Crore |
 | [2026-12-30](2026-12-30.md) | Selezionata | altro | hackernews | Cryptography's Main-Character-Syndrome Problem |
-| [2026-12-30](2026-12-30.md) | Scartata | ricerca | hackernews | Cryptographic Algorithm Transitions |
+| [2026-12-30](2026-12-30.md) | Selezionata | ricerca | hackernews | Cryptographic Algorithm Transitions |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | securityweek_gnews | Critical ByteDance AI Agent Vulnerability Exploited in Attacks |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | certagid | Contrasto comportamentale agli attacchi agentici |
 | [2026-12-30](2026-12-30.md) | Selezionata | policy | cybersecurity360 | Compliance GDPR e business: non percorsi paralleli, ma convergenti |
