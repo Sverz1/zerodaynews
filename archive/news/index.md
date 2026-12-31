@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-31T05:31:14.327991Z
-- Notizie: 2167 · selezionate: 2004 · scartate: 163
+- Snapshot: 2026-12-31T05:40:56.769440Z
+- Notizie: 2168 · selezionate: 2005 · scartate: 163
 - Notizie con PoC: 171 · link PoC archiviati: 4833
 - PoC locali: 1394
 
 ## Giorni
 
-- [2026-12-31](2026-12-31.md) — 10 notizie
+- [2026-12-31](2026-12-31.md) — 11 notizie
 - [2026-12-30](2026-12-30.md) — 85 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
@@ -67,14 +67,14 @@
 
 ## Categorie
 
-- **ai** — 517 notizie
+- **ai** — 518 notizie
 - **altro** — 89 notizie
 - **analisi** — 2 notizie
 - **breach** — 413 notizie
 - **cloud** — 225 notizie
 - **crypto** — 141 notizie
 - **difesa** — 386 notizie
-- **identita** — 169 notizie
+- **identita** — 170 notizie
 - **malware** — 719 notizie
 - **mobile** — 100 notizie
 - **network** — 223 notizie
@@ -109,7 +109,7 @@
 - **hackernews** — 87 notizie
 - **hackread** — 39 notizie
 - **hackthebox** — 10 notizie
-- **helpnet** — 70 notizie
+- **helpnet** — 71 notizie
 - **helpnet_mobile** — 6 notizie
 - **infosecuritymag** — 221 notizie
 - **intruder** — 5 notizie
@@ -513,6 +513,7 @@
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | tenable | glib*hit, ConfusedTCP, BunkerBuster and RootRelic: Frequently asked questions about four Linux vulnerabilities |
 | [2026-12-31](2026-12-31.md) | Selezionata | breach | thn | Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts |
 | [2026-12-31](2026-12-31.md) | Selezionata | difesa | helpnet | Your AI agent just went rogue, and there’s probably no incident plan |
+| [2026-12-31](2026-12-31.md) | Selezionata | identita | helpnet | The identity security blind spots attackers are counting on |
 | [2026-12-31](2026-12-31.md) | Scartata | vulnerabilita | osssec | Re: The GNU C Library security advisories update for 2026-12-08 |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | osssec | Re: NoisyTCP - CVE-2026-99288 (Was Re: [oss-security] Backports available - cBPF JIT spray hardening) |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | hackread | New RPG Stealer Mac Malware Disguises Itself as Google Chrome Updates |
