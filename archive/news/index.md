@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-31T00:50:51.033774Z
-- Notizie: 2155 · selezionate: 1994 · scartate: 161
+- Snapshot: 2026-12-31T01:01:16.630750Z
+- Notizie: 2156 · selezionate: 1994 · scartate: 162
 - Notizie con PoC: 169 · link PoC archiviati: 4809
 - PoC locali: 1377
 
 ## Giorni
 
-- [2026-12-30](2026-12-30.md) — 84 notizie
+- [2026-12-30](2026-12-30.md) — 85 notizie
 - [2026-12-29](2026-12-29.md) — 115 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
@@ -67,7 +67,7 @@
 ## Categorie
 
 - **ai** — 513 notizie
-- **altro** — 88 notizie
+- **altro** — 89 notizie
 - **analisi** — 2 notizie
 - **breach** — 411 notizie
 - **cloud** — 223 notizie
@@ -105,7 +105,7 @@
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 42 notizie
 - **githubsecurity** — 5 notizie
-- **hackernews** — 86 notizie
+- **hackernews** — 87 notizie
 - **hackread** — 36 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 69 notizie
@@ -518,6 +518,7 @@
 | [2026-12-30](2026-12-30.md) | Scartata | difesa | microsoft_security | Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks |
 | [2026-12-30](2026-12-30.md) | Selezionata | mobile | thn | Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos |
 | [2026-12-30](2026-12-30.md) | Scartata | ricerca | snyk | The Proof Is in the Pudding: The Best of Snyk Content in 2026 |
+| [2026-12-30](2026-12-30.md) | Scartata | altro | hackernews | Terminal Graphics Kit |
 | [2026-12-30](2026-12-30.md) | Scartata | difesa | crowdstrike | Stop Agentic Offensive Frameworks with the Falcon Platform |
 | [2026-12-30](2026-12-30.md) | Selezionata | ricerca | cyberscoop | Some encryption algorithms need to be mitigated ‘immediately,’ federal agencies warn |
 | [2026-12-30](2026-12-30.md) | Selezionata | breach | record | Snap to pay $350 million and make sweeping changes in deal over child safety harms |

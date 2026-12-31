@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-31T00:53:27Z
+Generated: 2026-12-31T01:04:18Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -8,14 +8,14 @@ Generated: 2026-12-31T00:53:27Z
 | BleepingComputer (bleeping_gnews) | aggregator | discovery | 203 | 186 | 17 | 0 | 0 | 0 | 28.3 | 34 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 160 | 151 | 9 | 0 | 0 | 0 | 28.1 | 21 |
 | oss-sec (osssec) | community | supplemental | 134 | 130 | 4 | 0 | 0 | 6 | 48.3 | 6 |
-| The Hacker News (thn) | specialist_press | supplemental | 129 | 128 | 1 | 3 | 10 | 20 | 42.1 | 28 |
-| CISA KEV (kev) | authority | core | 96 | 96 | 0 | 0 | 8 | 61 | 73.6 | 10 |
+| The Hacker News (thn) | specialist_press | supplemental | 129 | 128 | 1 | 3 | 11 | 20 | 42.2 | 28 |
+| CISA KEV (kev) | authority | core | 96 | 96 | 0 | 0 | 7 | 61 | 73.6 | 10 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 75 | 70 | 5 | 0 | 1 | 1 | 30.8 | 4 |
 | Security Affairs (securityaffairs) | independent_press | supplemental | 67 | 62 | 5 | 2 | 8 | 13 | 40.2 | 17 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 69 | 60 | 9 | 0 | 2 | 2 | 27.7 | 6 |
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 56 | 50 | 6 | 0 | 0 | 0 | 29.2 | 3 |
-| Hacker News (hackernews) | aggregator | discovery | 86 | 50 | 36 | 0 | 0 | 0 | 15.0 | 6 |
-| The Register (theregister) | independent_press | supplemental | 55 | 50 | 5 | 0 | 1 | 3 | 32.3 | 9 |
+| Hacker News (hackernews) | aggregator | discovery | 87 | 50 | 37 | 0 | 0 | 0 | 14.8 | 6 |
+| The Register (theregister) | independent_press | supplemental | 55 | 50 | 5 | 0 | 2 | 3 | 32.4 | 9 |
 | The Record (record) | independent_press | supplemental | 46 | 45 | 1 | 0 | 0 | 1 | 34.0 | 9 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 51 | 45 | 6 | 0 | 0 | 0 | 26.5 | 5 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 42 | 42 | 0 | 0 | 0 | 1 | 29.5 | 2 |
@@ -42,7 +42,7 @@ Generated: 2026-12-31T00:53:27Z
 | Cloudflare Blog (cloudflareblog) | official_vendor | core | 15 | 12 | 3 | 0 | 0 | 0 | 27.7 | 1 |
 | SANS ISC (sansisc) | research | supplemental | 13 | 12 | 1 | 0 | 0 | 0 | 23.3 | 0 |
 | Sonatype (sonatype) | commercial_research | supplemental | 12 | 12 | 0 | 0 | 1 | 2 | 38.0 | 0 |
-| Tenable (tenable) | commercial_research | supplemental | 14 | 12 | 2 | 0 | 4 | 5 | 44.3 | 3 |
+| Tenable (tenable) | commercial_research | supplemental | 14 | 12 | 2 | 0 | 3 | 5 | 44.3 | 3 |
 | CrowdStrike (crowdstrike) | commercial_research | supplemental | 14 | 11 | 3 | 0 | 2 | 2 | 30.4 | 0 |
 | KrebsOnSecurity (krebsonsecurity) | specialist_press | supplemental | 12 | 11 | 1 | 0 | 0 | 0 | 28.4 | 1 |
 | Qualys (qualys) | commercial_research | supplemental | 12 | 11 | 1 | 0 | 0 | 2 | 33.6 | 1 |
