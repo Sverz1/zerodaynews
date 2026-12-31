@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-31T06:50:51.058581Z
-- Notizie: 2172 · selezionate: 2009 · scartate: 163
+- Snapshot: 2026-12-31T07:01:23.316597Z
+- Notizie: 2173 · selezionate: 2010 · scartate: 163
 - Notizie con PoC: 172 · link PoC archiviati: 4848
 - PoC locali: 1409
 
 ## Giorni
 
-- [2026-12-31](2026-12-31.md) — 15 notizie
+- [2026-12-31](2026-12-31.md) — 16 notizie
 - [2026-12-30](2026-12-30.md) — 85 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
@@ -67,14 +67,14 @@
 
 ## Categorie
 
-- **ai** — 520 notizie
+- **ai** — 521 notizie
 - **altro** — 89 notizie
 - **analisi** — 2 notizie
-- **breach** — 414 notizie
-- **cloud** — 226 notizie
+- **breach** — 415 notizie
+- **cloud** — 227 notizie
 - **crypto** — 141 notizie
 - **difesa** — 388 notizie
-- **identita** — 171 notizie
+- **identita** — 172 notizie
 - **malware** — 720 notizie
 - **mobile** — 100 notizie
 - **network** — 225 notizie
@@ -84,7 +84,7 @@
 - **ricerca** — 264 notizie
 - **supply** — 56 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 934 notizie
+- **vulnerabilita** — 935 notizie
 - **webapp** — 314 notizie
 
 ## Fonti
@@ -138,7 +138,7 @@
 - **sysdig** — 26 notizie
 - **talos** — 15 notizie
 - **tenable** — 15 notizie
-- **thecyberexpress** — 27 notizie
+- **thecyberexpress** — 28 notizie
 - **thedfirreport** — 1 notizie
 - **theregister** — 55 notizie
 - **thn** — 132 notizie
@@ -524,6 +524,7 @@
 | [2026-12-31](2026-12-31.md) | Selezionata | ricerca | thn | NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | hackread | Google Confirms Hackers Stole Code From Two Gemini 4 AI Models |
 | [2026-12-31](2026-12-31.md) | Selezionata | difesa | helpnet | Chicane: Open-source deception proxy for AI attackers |
+| [2026-12-31](2026-12-31.md) | Selezionata | breach | thecyberexpress | Anthropic Cyberattack Fails Day After Google Gemini Breach, Says Dario Amodei |
 | [2026-12-31](2026-12-31.md) | Selezionata | policy | hackernews | Anthropic Claude Desktop Privacy Class Action Complaint |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | thn | AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | rustypaste <= 0.18.1: incomplete fix for CVE-2026-90774 and sibling path traversal (fixed in v0.18.2, vciy-2026-0001) |
