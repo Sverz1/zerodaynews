@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-31T11:10:50.721260Z
-- Notizie: 2196 · selezionate: 2032 · scartate: 164
+- Snapshot: 2026-12-31T11:18:24.160363Z
+- Notizie: 2197 · selezionate: 2034 · scartate: 163
 - Notizie con PoC: 172 · link PoC archiviati: 4874
 - PoC locali: 1417
 
 ## Giorni
 
-- [2026-12-31](2026-12-31.md) — 35 notizie
+- [2026-12-31](2026-12-31.md) — 36 notizie
 - [2026-12-30](2026-12-30.md) — 88 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
@@ -67,7 +67,7 @@
 
 ## Categorie
 
-- **ai** — 529 notizie
+- **ai** — 530 notizie
 - **altro** — 89 notizie
 - **analisi** — 2 notizie
 - **breach** — 418 notizie
@@ -75,7 +75,7 @@
 - **crypto** — 150 notizie
 - **difesa** — 393 notizie
 - **identita** — 173 notizie
-- **malware** — 723 notizie
+- **malware** — 724 notizie
 - **mobile** — 105 notizie
 - **network** — 226 notizie
 - **ot** — 50 notizie
@@ -131,7 +131,7 @@
 - **sansisc** — 13 notizie
 - **securelist** — 14 notizie
 - **securityaffairs** — 68 notizie
-- **securityweek_gnews** — 165 notizie
+- **securityweek_gnews** — 166 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 21 notizie
 - **sonatype** — 12 notizie
@@ -534,6 +534,7 @@
 | [2026-12-31](2026-12-31.md) | Selezionata | policy | cybersecurity360 | Omnibus IV e GDPR: meno adempimenti e stessa accountability, cosa cambia per le aziende |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | hackread | New RPG Stealer Mac Malware Disguises Itself as Google Chrome Updates |
 | [2026-12-31](2026-12-31.md) | Selezionata | ricerca | thn | NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries |
+| [2026-12-31](2026-12-31.md) | Selezionata | malware | securityweek_gnews | In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor |
 | [2026-12-31](2026-12-31.md) | Selezionata | mobile | thn | Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | hackread | Google Confirms Hackers Stole Code From Two Gemini 4 AI Models |
 | [2026-12-31](2026-12-31.md) | Selezionata | policy | record | European banks shut off online services as cyberattacks surge |
@@ -601,7 +602,7 @@
 | [2026-12-30](2026-12-30.md) | Selezionata | difesa | cybersecurity360 | Cyber security in Europa: cosa cambia tra CSA, RED e CRA |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | thecyberexpress | Cyber Incidents at RBI-Regulated Entities More Than Double to 384 in 2026 as Losses Hit ₹419 Crore |
 | [2026-12-30](2026-12-30.md) | Selezionata | altro | hackernews | Cryptography's Main-Character-Syndrome Problem |
-| [2026-12-30](2026-12-30.md) | Scartata | ricerca | hackernews | Cryptographic Algorithm Transitions |
+| [2026-12-30](2026-12-30.md) | Selezionata | ricerca | hackernews | Cryptographic Algorithm Transitions |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | securityweek_gnews | Critical ByteDance AI Agent Vulnerability Exploited in Attacks |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | certagid | Contrasto comportamentale agli attacchi agentici |
 | [2026-12-30](2026-12-30.md) | Selezionata | policy | cybersecurity360 | Compliance GDPR e business: non percorsi paralleli, ma convergenti |
