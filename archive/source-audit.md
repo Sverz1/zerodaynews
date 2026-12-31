@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-31T10:28:35Z
+Generated: 2026-12-31T10:34:10Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -11,12 +11,12 @@ Generated: 2026-12-31T10:28:35Z
 | oss-sec (osssec) | community | supplemental | 136 | 133 | 3 | 0 | 0 | 7 | 48.2 | 6 |
 | CISA KEV (kev) | authority | core | 96 | 96 | 0 | 0 | 4 | 61 | 73.5 | 10 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 75 | 70 | 5 | 0 | 1 | 1 | 30.7 | 4 |
-| Help Net Security (helpnet) | specialist_press | supplemental | 72 | 63 | 9 | 0 | 2 | 2 | 28.0 | 6 |
+| Help Net Security (helpnet) | specialist_press | supplemental | 72 | 63 | 9 | 0 | 2 | 2 | 27.9 | 6 |
 | Security Affairs (securityaffairs) | independent_press | supplemental | 67 | 62 | 5 | 2 | 8 | 13 | 40.0 | 18 |
 | Hacker News (hackernews) | aggregator | discovery | 91 | 54 | 37 | 0 | 0 | 0 | 14.5 | 7 |
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 59 | 52 | 7 | 0 | 0 | 0 | 28.6 | 3 |
 | The Register (theregister) | independent_press | supplemental | 56 | 51 | 5 | 0 | 2 | 3 | 32.5 | 9 |
-| The Record (record) | independent_press | supplemental | 46 | 45 | 1 | 0 | 0 | 1 | 33.6 | 9 |
+| The Record (record) | independent_press | supplemental | 47 | 46 | 1 | 0 | 0 | 1 | 33.7 | 9 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 51 | 45 | 6 | 0 | 0 | 0 | 26.5 | 5 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 42 | 42 | 0 | 0 | 0 | 1 | 29.1 | 2 |
 | Wiz (wiz) | commercial_research | supplemental | 47 | 41 | 6 | 0 | 2 | 5 | 31.5 | 4 |
@@ -24,7 +24,7 @@ Generated: 2026-12-31T10:28:35Z
 | Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 31 | 31 | 0 | 0 | 0 | 0 | 28.8 | 2 |
 | Hackread (hackread) | independent_press | supplemental | 39 | 30 | 9 | 0 | 0 | 1 | 26.1 | 5 |
 | Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 35 | 30 | 5 | 0 | 0 | 0 | 25.3 | 6 |
-| Wired Security (wired) | independent_press | supplemental | 33 | 30 | 3 | 0 | 0 | 0 | 25.9 | 0 |
+| Wired Security (wired) | independent_press | supplemental | 33 | 30 | 3 | 0 | 0 | 0 | 25.8 | 0 |
 | CyberScoop (cyberscoop) | independent_press | supplemental | 29 | 29 | 0 | 0 | 0 | 0 | 31.3 | 4 |
 | The Cyber Express (thecyberexpress) | independent_press | supplemental | 29 | 28 | 1 | 1 | 4 | 5 | 41.0 | 8 |
 | Sysdig (sysdig) | commercial_research | supplemental | 26 | 24 | 2 | 0 | 0 | 4 | 33.5 | 4 |

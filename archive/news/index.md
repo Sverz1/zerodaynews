@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-31T10:20:56.472172Z
-- Notizie: 2188 · selezionate: 2025 · scartate: 163
+- Snapshot: 2026-12-31T10:31:09.498640Z
+- Notizie: 2189 · selezionate: 2026 · scartate: 163
 - Notizie con PoC: 172 · link PoC archiviati: 4874
 - PoC locali: 1417
 
 ## Giorni
 
-- [2026-12-31](2026-12-31.md) — 28 notizie
+- [2026-12-31](2026-12-31.md) — 29 notizie
 - [2026-12-30](2026-12-30.md) — 87 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
@@ -67,7 +67,7 @@
 
 ## Categorie
 
-- **ai** — 526 notizie
+- **ai** — 527 notizie
 - **altro** — 89 notizie
 - **analisi** — 2 notizie
 - **breach** — 417 notizie
@@ -79,7 +79,7 @@
 - **mobile** — 104 notizie
 - **network** — 226 notizie
 - **ot** — 50 notizie
-- **policy** — 170 notizie
+- **policy** — 171 notizie
 - **redteam** — 688 notizie
 - **ricerca** — 266 notizie
 - **supply** — 56 notizie
@@ -127,7 +127,7 @@
 - **projectzero** — 4 notizie
 - **qualys** — 12 notizie
 - **rapid7** — 21 notizie
-- **record** — 46 notizie
+- **record** — 47 notizie
 - **sansisc** — 13 notizie
 - **securelist** — 14 notizie
 - **securityaffairs** — 67 notizie
@@ -531,6 +531,7 @@
 | [2026-12-31](2026-12-31.md) | Selezionata | ricerca | thn | NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries |
 | [2026-12-31](2026-12-31.md) | Selezionata | mobile | thn | Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | hackread | Google Confirms Hackers Stole Code From Two Gemini 4 AI Models |
+| [2026-12-31](2026-12-31.md) | Selezionata | policy | record | European banks shut off online services as cyberattacks surge |
 | [2026-12-31](2026-12-31.md) | Selezionata | difesa | malwarebytes | Encryption in 2027: How safe is your data? |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | cybersecurity360 | DORA: quali test fare, con quali priorità e periodicità |
 | [2026-12-31](2026-12-31.md) | Selezionata | difesa | helpnet | Chicane: Open-source deception proxy for AI attackers |
