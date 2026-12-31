@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T14:04:06Z",
+  "generatedAt": "2026-12-31T14:13:18Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.7,
@@ -65,9 +65,9 @@
       "cve_items": 0,
       "discarded": 17,
       "hot": 0,
-      "items": 206,
-      "kept": 189,
-      "kept_ratio": 0.917,
+      "items": 207,
+      "kept": 190,
+      "kept_ratio": 0.918,
       "kind": "aggregator",
       "name": "BleepingComputer",
       "poc_items": 0,
@@ -230,14 +230,14 @@
       "weight": 72
     },
     "cyberscoop": {
-      "avg_score": 31.5,
+      "avg_score": 31.8,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
       "discarded": 0,
       "hot": 0,
-      "items": 30,
-      "kept": 30,
+      "items": 31,
+      "kept": 31,
       "kept_ratio": 1.0,
       "kind": "independent_press",
       "name": "CyberScoop",

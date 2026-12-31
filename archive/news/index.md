@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-31T14:01:21.049236Z
-- Notizie: 2204 · selezionate: 2037 · scartate: 167
+- Snapshot: 2026-12-31T14:10:49.878951Z
+- Notizie: 2206 · selezionate: 2039 · scartate: 167
 - Notizie con PoC: 174 · link PoC archiviati: 4893
 - PoC locali: 1424
 
 ## Giorni
 
-- [2026-12-31](2026-12-31.md) — 43 notizie
+- [2026-12-31](2026-12-31.md) — 44 notizie
 - [2026-12-30](2026-12-30.md) — 88 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
@@ -34,7 +34,7 @@
 - [2026-12-07](2026-12-07.md) — 35 notizie
 - [2026-12-06](2026-12-06.md) — 5 notizie
 - [2026-12-05](2026-12-05.md) — 5 notizie
-- [2026-12-04](2026-12-04.md) — 29 notizie
+- [2026-12-04](2026-12-04.md) — 30 notizie
 - [2026-12-03](2026-12-03.md) — 38 notizie
 - [2026-12-02](2026-12-02.md) — 38 notizie
 - [2026-12-01](2026-12-01.md) — 28 notizie
@@ -72,26 +72,26 @@
 - **analisi** — 2 notizie
 - **breach** — 419 notizie
 - **cloud** — 231 notizie
-- **crypto** — 150 notizie
-- **difesa** — 394 notizie
+- **crypto** — 151 notizie
+- **difesa** — 395 notizie
 - **identita** — 173 notizie
 - **malware** — 726 notizie
 - **mobile** — 105 notizie
 - **network** — 226 notizie
 - **ot** — 50 notizie
 - **policy** — 171 notizie
-- **redteam** — 690 notizie
+- **redteam** — 691 notizie
 - **ricerca** — 267 notizie
 - **supply** — 57 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 947 notizie
-- **webapp** — 316 notizie
+- **vulnerabilita** — 949 notizie
+- **webapp** — 317 notizie
 
 ## Fonti
 
 - **agendadigitale** — 31 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 206 notizie
+- **bleeping_gnews** — 207 notizie
 - **bleeping_mobile** — 24 notizie
 - **certagid** — 16 notizie
 - **checkpoint** — 18 notizie
@@ -100,7 +100,7 @@
 - **citizenlab** — 12 notizie
 - **cloudflareblog** — 15 notizie
 - **crowdstrike** — 14 notizie
-- **cyberscoop** — 30 notizie
+- **cyberscoop** — 31 notizie
 - **cybersecurity360** — 61 notizie
 - **darkreading** — 76 notizie
 - **exploitdb** — 1 notizie
@@ -540,6 +540,7 @@
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | hackread | New RPG Stealer Mac Malware Disguises Itself as Google Chrome Updates |
 | [2026-12-31](2026-12-31.md) | Selezionata | ricerca | thn | NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | securityweek_gnews | In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor |
+| [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | cyberscoop | How to decide what to patch in a same-day exploitation era |
 | [2026-12-31](2026-12-31.md) | Selezionata | mobile | thn | Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | hackread | Google Confirms Hackers Stole Code From Two Gemini 4 AI Models |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | thn | GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions |
@@ -2269,6 +2270,7 @@
 | [2026-12-04](2026-12-04.md) | Selezionata | malware | checkpoint | Hidden Infostealers in Browser Extensions: A YouTube Campaign Targeting Roblox Players |
 | [2026-12-04](2026-12-04.md) | Selezionata | malware | bleeping_gnews | Hackers now exploiting critical Veeam flaws patched in August |
 | [2026-12-04](2026-12-04.md) | Selezionata | malware | bleeping_gnews | Hackers exploit new Acronis Backup vulnerability in the wild |
+| [2026-12-04](2026-12-04.md) | Selezionata | vulnerabilita | bleeping_gnews | Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings |
 | [2026-12-04](2026-12-04.md) | Selezionata | cloud | wiz | Fast, Governed Cloud Response: Wiz Cloud Remediation and Response Is Now Generally Available |
 | [2026-12-04](2026-12-04.md) | Selezionata | vulnerabilita | securityweek_gnews | F5 Bets $700 Million on AI Agent Security With Zenity Deal |
 | [2026-12-04](2026-12-04.md) | Selezionata | vulnerabilita | infosecuritymag | ENISA Joins CISA and MITRE As Top-Level Root in the CVE Program |
