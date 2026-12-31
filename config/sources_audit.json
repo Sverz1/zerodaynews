@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T23:34:08Z",
+  "generatedAt": "2026-12-31T23:43:14Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.5,
@@ -78,7 +78,7 @@
       "weight": 48
     },
     "bleeping_mobile": {
-      "avg_score": 32.6,
+      "avg_score": 32.5,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -876,7 +876,7 @@
       "weight": 82
     },
     "securityweek_gnews": {
-      "avg_score": 28.0,
+      "avg_score": 27.9,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -990,7 +990,7 @@
       "weight": 72
     },
     "tenable": {
-      "avg_score": 47.1,
+      "avg_score": 47.0,
       "breaking": 1,
       "commercial_interest": true,
       "cve_items": 6,
