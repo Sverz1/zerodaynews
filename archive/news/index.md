@@ -1,7 +1,7 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-31T07:10:51.918058Z
-- Notizie: 2176 · selezionate: 2013 · scartate: 163
+- Snapshot: 2026-12-31T07:20:55.104360Z
+- Notizie: 2176 · selezionate: 2012 · scartate: 164
 - Notizie con PoC: 172 · link PoC archiviati: 4848
 - PoC locali: 1409
 
@@ -17,8 +17,8 @@
 - [2026-12-24](2026-12-24.md) — 76 notizie
 - [2026-12-23](2026-12-23.md) — 106 notizie
 - [2026-12-22](2026-12-22.md) — 172 notizie
-- [2026-12-21](2026-12-21.md) — 125 notizie
-- [2026-12-20](2026-12-20.md) — 18 notizie
+- [2026-12-21](2026-12-21.md) — 124 notizie
+- [2026-12-20](2026-12-20.md) — 19 notizie
 - [2026-12-19](2026-12-19.md) — 26 notizie
 - [2026-12-18](2026-12-18.md) — 123 notizie
 - [2026-12-17](2026-12-17.md) — 132 notizie
@@ -582,7 +582,7 @@
 | [2026-12-30](2026-12-30.md) | Selezionata | difesa | cybersecurity360 | Cyber security in Europa: cosa cambia tra CSA, RED e CRA |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | thecyberexpress | Cyber Incidents at RBI-Regulated Entities More Than Double to 384 in 2026 as Losses Hit ₹419 Crore |
 | [2026-12-30](2026-12-30.md) | Selezionata | altro | hackernews | Cryptography's Main-Character-Syndrome Problem |
-| [2026-12-30](2026-12-30.md) | Selezionata | ricerca | hackernews | Cryptographic Algorithm Transitions |
+| [2026-12-30](2026-12-30.md) | Scartata | ricerca | hackernews | Cryptographic Algorithm Transitions |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | securityweek_gnews | Critical ByteDance AI Agent Vulnerability Exploited in Attacks |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | certagid | Contrasto comportamentale agli attacchi agentici |
 | [2026-12-30](2026-12-30.md) | Selezionata | policy | cybersecurity360 | Compliance GDPR e business: non percorsi paralleli, ma convergenti |
@@ -1382,7 +1382,6 @@
 | [2026-12-21](2026-12-21.md) | Selezionata | breach | helpnet | Cyberattacks hit two Polish energy firms, causing service disruptions and possible data theft |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | cybersecurity360 | Cyber Solidarity Act, la risposta agli attacchi informatici diventa una responsabilità condivisa |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | cybersecurity360 | Crittografia post quantica, perché le banche non possono più aspettare |
-| [2026-12-21](2026-12-21.md) | Selezionata | identita | bleeping_gnews | Critical Keycloak flaw reportedly exploited to hijack accounts |
 | [2026-12-21](2026-12-21.md) | Selezionata | policy | wired | Credit Card Skimmer Attacks on Ecommerce Are Back in a Big Way |
 | [2026-12-21](2026-12-21.md) | Selezionata | difesa | agendadigitale | Conservazione dei documenti HR: il nodo dei dati particolari |
 | [2026-12-21](2026-12-21.md) | Selezionata | policy | securityweek_gnews | Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations |
@@ -1426,6 +1425,7 @@
 | [2026-12-20](2026-12-20.md) | Selezionata | altro | hackernews | Hacks went exponential in 2026 - CVEs hit a 32x pace |
 | [2026-12-20](2026-12-20.md) | Selezionata | ot | bleeping_gnews | Hacker sentenced for Russian-backed attacks on U.S. energy sector |
 | [2026-12-20](2026-12-20.md) | Selezionata | policy | record | Cyber czar nominee in jeopardy as lawmakers adjourn for the year |
+| [2026-12-20](2026-12-20.md) | Selezionata | identita | bleeping_gnews | Critical Keycloak flaw reportedly exploited to hijack accounts |
 | [2026-12-20](2026-12-20.md) | Scartata | altro | hackernews | Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash - 812 token/s |
 | [2026-12-20](2026-12-20.md) | Selezionata | vulnerabilita | osssec | CVE-2026-151779: Cache::FileCache versions before 2.00 for Perl allow local users to run shell commands as the cache's user via file names planted in the cache directory |
 | [2026-12-20](2026-12-20.md) | Selezionata | mobile | securityaffairs | Bot Farm Used US Residential IPs to Run 330,000 Fake iPhone Giveaway Scams |
