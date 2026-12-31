@@ -1,7 +1,7 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-31T19:10:57.576041Z
-- Notizie: 2231 · selezionate: 2060 · scartate: 171
+- Snapshot: 2026-12-31T19:20:57.205617Z
+- Notizie: 2231 · selezionate: 2061 · scartate: 170
 - Notizie con PoC: 177 · link PoC archiviati: 4900
 - PoC locali: 1426
 
@@ -71,7 +71,7 @@
 - **altro** — 94 notizie
 - **analisi** — 2 notizie
 - **breach** — 429 notizie
-- **cloud** — 232 notizie
+- **cloud** — 233 notizie
 - **crypto** — 153 notizie
 - **difesa** — 399 notizie
 - **identita** — 175 notizie
@@ -636,7 +636,7 @@
 | [2026-12-30](2026-12-30.md) | Selezionata | difesa | cybersecurity360 | Cyber security in Europa: cosa cambia tra CSA, RED e CRA |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | thecyberexpress | Cyber Incidents at RBI-Regulated Entities More Than Double to 384 in 2026 as Losses Hit ₹419 Crore |
 | [2026-12-30](2026-12-30.md) | Selezionata | altro | hackernews | Cryptography's Main-Character-Syndrome Problem |
-| [2026-12-30](2026-12-30.md) | Scartata | ricerca | hackernews | Cryptographic Algorithm Transitions |
+| [2026-12-30](2026-12-30.md) | Selezionata | ricerca | hackernews | Cryptographic Algorithm Transitions |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | securityweek_gnews | Critical ByteDance AI Agent Vulnerability Exploited in Attacks |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | certagid | Contrasto comportamentale agli attacchi agentici |
 | [2026-12-30](2026-12-30.md) | Selezionata | policy | cybersecurity360 | Compliance GDPR e business: non percorsi paralleli, ma convergenti |
