@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T01:04:18Z",
+  "generatedAt": "2026-12-31T01:13:19Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 29.0,
@@ -306,7 +306,7 @@
       "weight": 68
     },
     "fulldisclosure": {
-      "avg_score": 29.5,
+      "avg_score": 29.4,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
@@ -382,22 +382,22 @@
       "weight": 48
     },
     "hackread": {
-      "avg_score": 26.1,
+      "avg_score": 26.5,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
       "discarded": 8,
       "hot": 0,
-      "items": 36,
-      "kept": 28,
-      "kept_ratio": 0.778,
+      "items": 37,
+      "kept": 29,
+      "kept_ratio": 0.784,
       "kind": "independent_press",
       "name": "Hackread",
       "poc_items": 1,
       "primary_stories": 1,
       "role": "reporting",
       "status": "supplemental",
-      "stories": 3,
+      "stories": 4,
       "weight": 82
     },
     "hackthebox": {
