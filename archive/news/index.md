@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-31T18:54:08.696057Z
-- Notizie: 2230 · selezionate: 2059 · scartate: 171
-- Notizie con PoC: 176 · link PoC archiviati: 4898
+- Snapshot: 2026-12-31T19:01:53.581555Z
+- Notizie: 2231 · selezionate: 2060 · scartate: 171
+- Notizie con PoC: 177 · link PoC archiviati: 4900
 - PoC locali: 1426
 
 ## Giorni
 
-- [2026-12-31](2026-12-31.md) — 68 notizie
+- [2026-12-31](2026-12-31.md) — 69 notizie
 - [2026-12-30](2026-12-30.md) — 88 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
@@ -70,21 +70,21 @@
 - **ai** — 539 notizie
 - **altro** — 94 notizie
 - **analisi** — 2 notizie
-- **breach** — 428 notizie
+- **breach** — 429 notizie
 - **cloud** — 232 notizie
 - **crypto** — 153 notizie
-- **difesa** — 398 notizie
+- **difesa** — 399 notizie
 - **identita** — 175 notizie
-- **malware** — 735 notizie
+- **malware** — 736 notizie
 - **mobile** — 106 notizie
 - **network** — 228 notizie
 - **ot** — 50 notizie
 - **policy** — 172 notizie
-- **redteam** — 696 notizie
+- **redteam** — 697 notizie
 - **ricerca** — 271 notizie
 - **supply** — 58 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 955 notizie
+- **vulnerabilita** — 956 notizie
 - **webapp** — 318 notizie
 
 ## Fonti
@@ -95,7 +95,7 @@
 - **bleeping_mobile** — 26 notizie
 - **certagid** — 16 notizie
 - **checkpoint** — 18 notizie
-- **cisa** — 32 notizie
+- **cisa** — 33 notizie
 - **cisanews** — 5 notizie
 - **citizenlab** — 12 notizie
 - **cloudflareblog** — 15 notizie
@@ -443,7 +443,7 @@
 - **CVE-2026-160616** — 2 notizie
 - **CVE-2026-160618** — 2 notizie
 - **CVE-2026-160619** — 2 notizie
-- **CVE-2026-160777** — 1 notizie
+- **CVE-2026-160777** — 2 notizie
 - **CVE-2026-160795** — 1 notizie
 - **CVE-2026-160917** — 1 notizie
 - **CVE-2026-161211** — 2 notizie
@@ -569,6 +569,7 @@
 | [2026-12-31](2026-12-31.md) | Selezionata | altro | hackernews | ChatGPT Desktop uploads local code with training and analytics off |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | kev | CISA KEV: Halo Service Solutions HaloPSA - CVE-2026-160777 |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | thn | CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut |
+| [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | cisa | CISA Adds One Known Exploited Vulnerability to Catalog |
 | [2026-12-31](2026-12-31.md) | Selezionata | difesa | cybersecurity360 | Attacco ad Alpitour, il falso hotel conosce i dettagli della vacanza |
 | [2026-12-31](2026-12-31.md) | Selezionata | breach | bleeping_mobile | Anthropic confirms failed cyberattacks amid Google AI breach |
 | [2026-12-31](2026-12-31.md) | Selezionata | breach | bleeping_gnews | Anthropic confirms failed cyberattacks amid Google AI breach |

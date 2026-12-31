@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T18:56:57Z",
+  "generatedAt": "2026-12-31T19:07:28Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.6,
@@ -135,22 +135,22 @@
       "weight": 72
     },
     "cisa": {
-      "avg_score": 66.1,
-      "breaking": 3,
+      "avg_score": 67.0,
+      "breaking": 4,
       "commercial_interest": false,
-      "cve_items": 32,
+      "cve_items": 33,
       "discarded": 0,
-      "hot": 7,
-      "items": 32,
-      "kept": 32,
+      "hot": 8,
+      "items": 33,
+      "kept": 33,
       "kept_ratio": 1.0,
       "kind": "authority",
       "name": "CISA",
-      "poc_items": 10,
-      "primary_stories": 2,
+      "poc_items": 11,
+      "primary_stories": 3,
       "role": "primary_evidence",
       "status": "core",
-      "stories": 5,
+      "stories": 6,
       "weight": 100
     },
     "cisanews": {
@@ -306,7 +306,7 @@
       "weight": 68
     },
     "fulldisclosure": {
-      "avg_score": 28.8,
+      "avg_score": 28.7,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
@@ -515,7 +515,7 @@
       "weight": 72
     },
     "kev": {
-      "avg_score": 73.6,
+      "avg_score": 73.5,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 97,
@@ -530,7 +530,7 @@
       "primary_stories": 1,
       "role": "primary_evidence",
       "status": "core",
-      "stories": 10,
+      "stories": 11,
       "weight": 100
     },
     "krebsonsecurity": {
@@ -781,7 +781,7 @@
       "weight": 72
     },
     "record": {
-      "avg_score": 33.8,
+      "avg_score": 33.7,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
@@ -995,7 +995,7 @@
       "commercial_interest": true,
       "cve_items": 6,
       "discarded": 2,
-      "hot": 4,
+      "hot": 3,
       "items": 15,
       "kept": 13,
       "kept_ratio": 0.867,
@@ -1067,7 +1067,7 @@
     },
     "thn": {
       "avg_score": 42.0,
-      "breaking": 3,
+      "breaking": 2,
       "commercial_interest": false,
       "cve_items": 25,
       "discarded": 1,
