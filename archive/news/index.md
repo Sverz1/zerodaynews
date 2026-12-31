@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-31T15:01:24.349228Z
-- Notizie: 2212 · selezionate: 2045 · scartate: 167
+- Snapshot: 2026-12-31T15:11:17.507429Z
+- Notizie: 2214 · selezionate: 2046 · scartate: 168
 - Notizie con PoC: 174 · link PoC archiviati: 4893
 - PoC locali: 1424
 
 ## Giorni
 
-- [2026-12-31](2026-12-31.md) — 50 notizie
+- [2026-12-31](2026-12-31.md) — 52 notizie
 - [2026-12-30](2026-12-30.md) — 88 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
@@ -72,15 +72,15 @@
 - **analisi** — 2 notizie
 - **breach** — 422 notizie
 - **cloud** — 231 notizie
-- **crypto** — 151 notizie
-- **difesa** — 395 notizie
+- **crypto** — 152 notizie
+- **difesa** — 397 notizie
 - **identita** — 173 notizie
-- **malware** — 730 notizie
+- **malware** — 731 notizie
 - **mobile** — 105 notizie
-- **network** — 226 notizie
+- **network** — 227 notizie
 - **ot** — 50 notizie
 - **policy** — 171 notizie
-- **redteam** — 691 notizie
+- **redteam** — 692 notizie
 - **ricerca** — 267 notizie
 - **supply** — 57 notizie
 - **threatintel** — 6 notizie
@@ -106,7 +106,7 @@
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 42 notizie
 - **githubsecurity** — 5 notizie
-- **hackernews** — 92 notizie
+- **hackernews** — 93 notizie
 - **hackread** — 40 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 72 notizie
@@ -143,7 +143,7 @@
 - **theregister** — 56 notizie
 - **thn** — 136 notizie
 - **trailofbits** — 9 notizie
-- **unit42** — 21 notizie
+- **unit42** — 22 notizie
 - **watchtowr** — 1 notizie
 - **welivesecurity** — 51 notizie
 - **wired** — 33 notizie
@@ -532,6 +532,7 @@
 | [2026-12-31](2026-12-31.md) | Selezionata | policy | wired | The QR Code Backlash Is Back |
 | [2026-12-31](2026-12-31.md) | Scartata | vulnerabilita | darkreading | The Good News: Cybersecurity's Bright Spots in 2026 |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | record | Spanish soccer federation hit by cyberattack ahead of winter transfer window |
+| [2026-12-31](2026-12-31.md) | Selezionata | malware | unit42 | Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns |
 | [2026-12-31](2026-12-31.md) | Scartata | ricerca | sansisc | SANS Wouldn't Fire Me, So I Fired Myself, (Thu, Dec 31st) |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | osssec | Re: The GNU C Library security advisories update for 2026-12-08 |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | osssec | Re: NoisyTCP - CVE-2026-99288 (Was Re: [oss-security] Backports available - cBPF JIT spray hardening) |
@@ -558,6 +559,7 @@
 | [2026-12-31](2026-12-31.md) | Selezionata | breach | thecyberexpress | Anthropic Cyberattack Fails Day After Google Gemini Breach, Says Dario Amodei |
 | [2026-12-31](2026-12-31.md) | Selezionata | policy | hackernews | Anthropic Claude Desktop Privacy Class Action Complaint |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | thn | Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft |
+| [2026-12-31](2026-12-31.md) | Scartata | difesa | hackernews | ARTEX attacks and how to stop them |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | hackread | ARTEX Cyberattack Disrupts IT Systems at 28 Orlando Health Hospitals |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | thn | AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure |
 | [2026-12-31](2026-12-31.md) | Scartata | altro | hackernews | 4chan has now banned real pornography site-wide |
