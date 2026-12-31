@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-31T10:01:21.844733Z
-- Notizie: 2186 · selezionate: 2023 · scartate: 163
+- Snapshot: 2026-12-31T10:10:54.167115Z
+- Notizie: 2188 · selezionate: 2025 · scartate: 163
 - Notizie con PoC: 172 · link PoC archiviati: 4874
 - PoC locali: 1417
 
 ## Giorni
 
-- [2026-12-31](2026-12-31.md) — 26 notizie
+- [2026-12-31](2026-12-31.md) — 28 notizie
 - [2026-12-30](2026-12-30.md) — 87 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
@@ -67,19 +67,19 @@
 
 ## Categorie
 
-- **ai** — 525 notizie
+- **ai** — 526 notizie
 - **altro** — 89 notizie
 - **analisi** — 2 notizie
 - **breach** — 417 notizie
 - **cloud** — 229 notizie
-- **crypto** — 146 notizie
-- **difesa** — 389 notizie
+- **crypto** — 147 notizie
+- **difesa** — 390 notizie
 - **identita** — 173 notizie
 - **malware** — 723 notizie
 - **mobile** — 104 notizie
 - **network** — 226 notizie
 - **ot** — 50 notizie
-- **policy** — 169 notizie
+- **policy** — 170 notizie
 - **redteam** — 688 notizie
 - **ricerca** — 266 notizie
 - **supply** — 56 notizie
@@ -116,7 +116,7 @@
 - **jfrog** — 10 notizie
 - **kev** — 96 notizie
 - **krebsonsecurity** — 12 notizie
-- **malwarebytes** — 34 notizie
+- **malwarebytes** — 35 notizie
 - **metasploit** — 7 notizie
 - **metasploit_blog** — 4 notizie
 - **microsoft_security** — 18 notizie
@@ -146,7 +146,7 @@
 - **unit42** — 21 notizie
 - **watchtowr** — 1 notizie
 - **welivesecurity** — 51 notizie
-- **wired** — 32 notizie
+- **wired** — 33 notizie
 - **wiz** — 47 notizie
 
 ## CVE
@@ -522,6 +522,7 @@
 | [2026-12-31](2026-12-31.md) | Scartata | difesa | cybersecurity360 | VPN economica, Surfshark parte da 2,09 euro al mese: offerta invernale fino al 4 gennaio 2027 |
 | [2026-12-31](2026-12-31.md) | Selezionata | ricerca | securityweek_gnews | US Government Names Crypto Algorithms at Risk From AI Discoveries |
 | [2026-12-31](2026-12-31.md) | Selezionata | identita | helpnet | The identity security blind spots attackers are counting on |
+| [2026-12-31](2026-12-31.md) | Selezionata | policy | wired | The QR Code Backlash Is Back |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | osssec | Re: The GNU C Library security advisories update for 2026-12-08 |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | osssec | Re: NoisyTCP - CVE-2026-99288 (Was Re: [oss-security] Backports available - cBPF JIT spray hardening) |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | theregister | Phishers created fake video conference to fool CEO into giving up his password |
@@ -530,6 +531,7 @@
 | [2026-12-31](2026-12-31.md) | Selezionata | ricerca | thn | NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries |
 | [2026-12-31](2026-12-31.md) | Selezionata | mobile | thn | Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | hackread | Google Confirms Hackers Stole Code From Two Gemini 4 AI Models |
+| [2026-12-31](2026-12-31.md) | Selezionata | difesa | malwarebytes | Encryption in 2027: How safe is your data? |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | cybersecurity360 | DORA: quali test fare, con quali priorità e periodicità |
 | [2026-12-31](2026-12-31.md) | Selezionata | difesa | helpnet | Chicane: Open-source deception proxy for AI attackers |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | thn | CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut |
