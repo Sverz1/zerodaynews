@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-31T18:31:21.745489Z
-- Notizie: 2228 · selezionate: 2058 · scartate: 170
+- Snapshot: 2026-12-31T18:40:53.228698Z
+- Notizie: 2230 · selezionate: 2060 · scartate: 170
 - Notizie con PoC: 176 · link PoC archiviati: 4898
 - PoC locali: 1426
 
 ## Giorni
 
-- [2026-12-31](2026-12-31.md) — 66 notizie
+- [2026-12-31](2026-12-31.md) — 68 notizie
 - [2026-12-30](2026-12-30.md) — 88 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
@@ -67,24 +67,24 @@
 
 ## Categorie
 
-- **ai** — 538 notizie
+- **ai** — 539 notizie
 - **altro** — 94 notizie
 - **analisi** — 2 notizie
-- **breach** — 427 notizie
+- **breach** — 428 notizie
 - **cloud** — 232 notizie
 - **crypto** — 153 notizie
 - **difesa** — 398 notizie
 - **identita** — 175 notizie
-- **malware** — 733 notizie
-- **mobile** — 105 notizie
+- **malware** — 735 notizie
+- **mobile** — 106 notizie
 - **network** — 228 notizie
 - **ot** — 50 notizie
 - **policy** — 172 notizie
-- **redteam** — 695 notizie
-- **ricerca** — 270 notizie
+- **redteam** — 696 notizie
+- **ricerca** — 271 notizie
 - **supply** — 58 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 954 notizie
+- **vulnerabilita** — 955 notizie
 - **webapp** — 318 notizie
 
 ## Fonti
@@ -100,7 +100,7 @@
 - **citizenlab** — 12 notizie
 - **cloudflareblog** — 15 notizie
 - **crowdstrike** — 14 notizie
-- **cyberscoop** — 31 notizie
+- **cyberscoop** — 32 notizie
 - **cybersecurity360** — 61 notizie
 - **darkreading** — 77 notizie
 - **exploitdb** — 1 notizie
@@ -130,7 +130,7 @@
 - **record** — 50 notizie
 - **sansisc** — 14 notizie
 - **securelist** — 14 notizie
-- **securityaffairs** — 69 notizie
+- **securityaffairs** — 70 notizie
 - **securityweek_gnews** — 166 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 21 notizie
@@ -560,6 +560,7 @@
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | hackread | Google Confirms Hackers Stole Code From Two Gemini 4 AI Models |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | thn | GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | record | France pulls the plug on state websites amid ‘unprecedented’ hacks |
+| [2026-12-31](2026-12-31.md) | Selezionata | mobile | cyberscoop | First-known exploit chain against Apple’s iOS 27 has some unusual features |
 | [2026-12-31](2026-12-31.md) | Selezionata | policy | record | European banks shut off online services as cyberattacks surge |
 | [2026-12-31](2026-12-31.md) | Selezionata | difesa | malwarebytes | Encryption in 2027: How safe is your data? |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | cybersecurity360 | DORA: quali test fare, con quali priorità e periodicità |
@@ -577,6 +578,7 @@
 | [2026-12-31](2026-12-31.md) | Scartata | difesa | hackernews | ARTEX attacks and how to stop them |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | hackread | ARTEX Cyberattack Disrupts IT Systems at 28 Orlando Health Hospitals |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | thn | AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure |
+| [2026-12-31](2026-12-31.md) | Selezionata | breach | securityaffairs | AI Giants Under Attack: Google Suffers Data Theft, Anthropic Stops Intrusion |
 | [2026-12-31](2026-12-31.md) | Scartata | altro | hackernews | 4chan has now banned real pornography site-wide |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | rustypaste <= 0.18.1: incomplete fix for CVE-2026-90774 and sibling path traversal (fixed in v0.18.2, vciy-2026-0001) |
 | [2026-12-30](2026-12-30.md) | Selezionata | breach | securityweek_gnews | ezTaxReturn Data Breach Impacts 2.6 Million People |
