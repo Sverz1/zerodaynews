@@ -1,14 +1,14 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-31T10:40:51.310329Z
-- Notizie: 2190 · selezionate: 2026 · scartate: 164
+- Snapshot: 2026-12-31T10:50:58.243687Z
+- Notizie: 2194 · selezionate: 2030 · scartate: 164
 - Notizie con PoC: 172 · link PoC archiviati: 4874
 - PoC locali: 1417
 
 ## Giorni
 
-- [2026-12-31](2026-12-31.md) — 30 notizie
-- [2026-12-30](2026-12-30.md) — 87 notizie
+- [2026-12-31](2026-12-31.md) — 33 notizie
+- [2026-12-30](2026-12-30.md) — 88 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
@@ -70,29 +70,29 @@
 - **ai** — 528 notizie
 - **altro** — 89 notizie
 - **analisi** — 2 notizie
-- **breach** — 417 notizie
-- **cloud** — 229 notizie
-- **crypto** — 148 notizie
+- **breach** — 418 notizie
+- **cloud** — 230 notizie
+- **crypto** — 149 notizie
 - **difesa** — 391 notizie
 - **identita** — 173 notizie
 - **malware** — 723 notizie
-- **mobile** — 104 notizie
+- **mobile** — 105 notizie
 - **network** — 226 notizie
 - **ot** — 50 notizie
 - **policy** — 171 notizie
-- **redteam** — 688 notizie
+- **redteam** — 689 notizie
 - **ricerca** — 266 notizie
 - **supply** — 56 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 940 notizie
+- **vulnerabilita** — 942 notizie
 - **webapp** — 316 notizie
 
 ## Fonti
 
 - **agendadigitale** — 31 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 204 notizie
-- **bleeping_mobile** — 23 notizie
+- **bleeping_gnews** — 205 notizie
+- **bleeping_mobile** — 24 notizie
 - **certagid** — 16 notizie
 - **checkpoint** — 18 notizie
 - **cisa** — 32 notizie
@@ -131,7 +131,7 @@
 - **sansisc** — 13 notizie
 - **securelist** — 14 notizie
 - **securityaffairs** — 68 notizie
-- **securityweek_gnews** — 163 notizie
+- **securityweek_gnews** — 165 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 21 notizie
 - **sonatype** — 12 notizie
@@ -513,15 +513,18 @@
 | --- | --- | --- | --- | --- |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | osssec | lz4 1.12.0 released with security fixes |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | tenable | glib*hit, ConfusedTCP, BunkerBuster and RootRelic: Frequently asked questions about four Linux vulnerabilities |
+| [2026-12-31](2026-12-31.md) | Selezionata | breach | securityweek_gnews | Zoho Customer Data Exfiltrated in Social Engineering Attack |
 | [2026-12-31](2026-12-31.md) | Selezionata | breach | thn | Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts |
 | [2026-12-31](2026-12-31.md) | Selezionata | breach | thecyberexpress | Zoho Confirms Customer Data Exposure, Says Passwords and Application Data Are Safe |
 | [2026-12-31](2026-12-31.md) | Selezionata | difesa | helpnet | Your AI agent just went rogue, and there’s probably no incident plan |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | thecyberexpress | Woolworths Cyberattack Costs Retailer A$1 Billion in Lost Sales |
 | [2026-12-31](2026-12-31.md) | Selezionata | mobile | hackernews | WhatsApp's metadata collection undermines end-to-end encryption |
 | [2026-12-31](2026-12-31.md) | Selezionata | mobile | hackernews | WhatsApp's Metadata Collection Undermines End-to-End Encryption |
+| [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | bleeping_gnews | Vim flaw lets a crafted text file run commands when opened |
 | [2026-12-31](2026-12-31.md) | Scartata | difesa | cybersecurity360 | VPN economica, Surfshark parte da 2,09 euro al mese: offerta invernale fino al 4 gennaio 2027 |
 | [2026-12-31](2026-12-31.md) | Selezionata | difesa | securityaffairs | US Warns of New AI-Driven Risks to Encryption and Urges Faster Post-Quantum Migration |
 | [2026-12-31](2026-12-31.md) | Selezionata | ricerca | securityweek_gnews | US Government Names Crypto Algorithms at Risk From AI Discoveries |
+| [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | securityweek_gnews | Third VMware vCenter Flaw Flagged as Exploited in Two Months |
 | [2026-12-31](2026-12-31.md) | Selezionata | identita | helpnet | The identity security blind spots attackers are counting on |
 | [2026-12-31](2026-12-31.md) | Selezionata | policy | wired | The QR Code Backlash Is Back |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | osssec | Re: The GNU C Library security advisories update for 2026-12-08 |
@@ -574,6 +577,7 @@
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | Nightingale <= v9.3.0: unauthenticated OpenSearch proxy routes and dashboard annotations (vciy-2026-0004) |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | thn | New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | bleeping_gnews | New BunkerBuster Linux kernel flaw lets attackers bypass firewalls |
+| [2026-12-30](2026-12-30.md) | Selezionata | mobile | bleeping_mobile | NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | bleeping_gnews | NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography |
 | [2026-12-30](2026-12-30.md) | Selezionata | ricerca | hackernews | NIST - Cryptographic Algorithm Transitions |
 | [2026-12-30](2026-12-30.md) | Selezionata | cloud | cybersecurity360 | NIS2 e supply chain: il framework per valutare i fornitori critici |
@@ -600,8 +604,8 @@
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | certagid | Contrasto comportamentale agli attacchi agentici |
 | [2026-12-30](2026-12-30.md) | Selezionata | policy | cybersecurity360 | Compliance GDPR e business: non percorsi paralleli, ma convergenti |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | helpnet | Companies gave AI agents power they’re struggling to take back |
-| [2026-12-30](2026-12-30.md) | Selezionata | mobile | bleeping_mobile | Coinbase says Christmas Day hack didn't affect customer funds |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | bleeping_gnews | Coinbase says Christmas Day hack didn't affect customer funds |
+| [2026-12-30](2026-12-30.md) | Selezionata | mobile | bleeping_mobile | Coinbase says Christmas Day hack didn't affect customer funds |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | unit42 | Clear Rules, Creative Excuses: What Using ARTEX Teaches Us About Guardrails |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | CVE-2026-160795 SOGo/SOPE web server path traversal allows unauthenticated file read |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | CVE-2026-141983: CordysCRM <= v1.9.7: incomplete CVE-2026-108692 fix in ModuleFieldController (vciy-2026-0006) |

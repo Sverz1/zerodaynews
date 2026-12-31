@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T10:43:39Z",
+  "generatedAt": "2026-12-31T10:53:39Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.8,
@@ -65,8 +65,8 @@
       "cve_items": 0,
       "discarded": 17,
       "hot": 0,
-      "items": 204,
-      "kept": 187,
+      "items": 205,
+      "kept": 188,
       "kept_ratio": 0.917,
       "kind": "aggregator",
       "name": "BleepingComputer",
@@ -78,15 +78,15 @@
       "weight": 48
     },
     "bleeping_mobile": {
-      "avg_score": 32.0,
+      "avg_score": 32.3,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
       "discarded": 1,
       "hot": 0,
-      "items": 23,
-      "kept": 22,
-      "kept_ratio": 0.957,
+      "items": 24,
+      "kept": 23,
+      "kept_ratio": 0.958,
       "kind": "specialist_press",
       "name": "BleepingComputer Mobile",
       "poc_items": 0,
@@ -325,7 +325,7 @@
       "weight": 62
     },
     "githubsecurity": {
-      "avg_score": 30.1,
+      "avg_score": 30.0,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -515,7 +515,7 @@
       "weight": 72
     },
     "kev": {
-      "avg_score": 73.5,
+      "avg_score": 73.4,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 96,
@@ -876,14 +876,14 @@
       "weight": 82
     },
     "securityweek_gnews": {
-      "avg_score": 28.2,
+      "avg_score": 28.3,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
       "discarded": 9,
       "hot": 0,
-      "items": 163,
-      "kept": 154,
+      "items": 165,
+      "kept": 156,
       "kept_ratio": 0.945,
       "kind": "aggregator",
       "name": "SecurityWeek",
