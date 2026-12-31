@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-31T10:31:09.498640Z
-- Notizie: 2189 · selezionate: 2026 · scartate: 163
+- Snapshot: 2026-12-31T10:40:51.310329Z
+- Notizie: 2190 · selezionate: 2026 · scartate: 164
 - Notizie con PoC: 172 · link PoC archiviati: 4874
 - PoC locali: 1417
 
 ## Giorni
 
-- [2026-12-31](2026-12-31.md) — 29 notizie
+- [2026-12-31](2026-12-31.md) — 30 notizie
 - [2026-12-30](2026-12-30.md) — 87 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
@@ -67,13 +67,13 @@
 
 ## Categorie
 
-- **ai** — 527 notizie
+- **ai** — 528 notizie
 - **altro** — 89 notizie
 - **analisi** — 2 notizie
 - **breach** — 417 notizie
 - **cloud** — 229 notizie
-- **crypto** — 147 notizie
-- **difesa** — 390 notizie
+- **crypto** — 148 notizie
+- **difesa** — 391 notizie
 - **identita** — 173 notizie
 - **malware** — 723 notizie
 - **mobile** — 104 notizie
@@ -130,7 +130,7 @@
 - **record** — 47 notizie
 - **sansisc** — 13 notizie
 - **securelist** — 14 notizie
-- **securityaffairs** — 67 notizie
+- **securityaffairs** — 68 notizie
 - **securityweek_gnews** — 163 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 21 notizie
@@ -520,6 +520,7 @@
 | [2026-12-31](2026-12-31.md) | Selezionata | mobile | hackernews | WhatsApp's metadata collection undermines end-to-end encryption |
 | [2026-12-31](2026-12-31.md) | Selezionata | mobile | hackernews | WhatsApp's Metadata Collection Undermines End-to-End Encryption |
 | [2026-12-31](2026-12-31.md) | Scartata | difesa | cybersecurity360 | VPN economica, Surfshark parte da 2,09 euro al mese: offerta invernale fino al 4 gennaio 2027 |
+| [2026-12-31](2026-12-31.md) | Selezionata | difesa | securityaffairs | US Warns of New AI-Driven Risks to Encryption and Urges Faster Post-Quantum Migration |
 | [2026-12-31](2026-12-31.md) | Selezionata | ricerca | securityweek_gnews | US Government Names Crypto Algorithms at Risk From AI Discoveries |
 | [2026-12-31](2026-12-31.md) | Selezionata | identita | helpnet | The identity security blind spots attackers are counting on |
 | [2026-12-31](2026-12-31.md) | Selezionata | policy | wired | The QR Code Backlash Is Back |
@@ -594,7 +595,7 @@
 | [2026-12-30](2026-12-30.md) | Selezionata | difesa | cybersecurity360 | Cyber security in Europa: cosa cambia tra CSA, RED e CRA |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | thecyberexpress | Cyber Incidents at RBI-Regulated Entities More Than Double to 384 in 2026 as Losses Hit ₹419 Crore |
 | [2026-12-30](2026-12-30.md) | Selezionata | altro | hackernews | Cryptography's Main-Character-Syndrome Problem |
-| [2026-12-30](2026-12-30.md) | Selezionata | ricerca | hackernews | Cryptographic Algorithm Transitions |
+| [2026-12-30](2026-12-30.md) | Scartata | ricerca | hackernews | Cryptographic Algorithm Transitions |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | securityweek_gnews | Critical ByteDance AI Agent Vulnerability Exploited in Attacks |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | certagid | Contrasto comportamentale agli attacchi agentici |
 | [2026-12-30](2026-12-30.md) | Selezionata | policy | cybersecurity360 | Compliance GDPR e business: non percorsi paralleli, ma convergenti |
