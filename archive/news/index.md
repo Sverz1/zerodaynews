@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-31T14:51:13.296485Z
-- Notizie: 2211 · selezionate: 2044 · scartate: 167
+- Snapshot: 2026-12-31T15:01:24.349228Z
+- Notizie: 2212 · selezionate: 2045 · scartate: 167
 - Notizie con PoC: 174 · link PoC archiviati: 4893
 - PoC locali: 1424
 
 ## Giorni
 
-- [2026-12-31](2026-12-31.md) — 49 notizie
+- [2026-12-31](2026-12-31.md) — 50 notizie
 - [2026-12-30](2026-12-30.md) — 88 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
@@ -70,12 +70,12 @@
 - **ai** — 534 notizie
 - **altro** — 91 notizie
 - **analisi** — 2 notizie
-- **breach** — 421 notizie
+- **breach** — 422 notizie
 - **cloud** — 231 notizie
 - **crypto** — 151 notizie
 - **difesa** — 395 notizie
 - **identita** — 173 notizie
-- **malware** — 729 notizie
+- **malware** — 730 notizie
 - **mobile** — 105 notizie
 - **network** — 226 notizie
 - **ot** — 50 notizie
@@ -91,7 +91,7 @@
 
 - **agendadigitale** — 31 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 207 notizie
+- **bleeping_gnews** — 208 notizie
 - **bleeping_mobile** — 24 notizie
 - **certagid** — 16 notizie
 - **checkpoint** — 18 notizie
@@ -513,6 +513,7 @@
 | --- | --- | --- | --- | --- |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | osssec | lz4 1.12.0 released with security fixes |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | tenable | glib*hit, ConfusedTCP, BunkerBuster and RootRelic: Frequently asked questions about four Linux vulnerabilities |
+| [2026-12-31](2026-12-31.md) | Selezionata | breach | bleeping_gnews | Zoho confirms data breach after hackers compromise employee accounts |
 | [2026-12-31](2026-12-31.md) | Selezionata | breach | securityweek_gnews | Zoho Customer Data Exfiltrated in Social Engineering Attack |
 | [2026-12-31](2026-12-31.md) | Selezionata | breach | thn | Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts |
 | [2026-12-31](2026-12-31.md) | Selezionata | breach | thecyberexpress | Zoho Confirms Customer Data Exposure, Says Passwords and Application Data Are Safe |
