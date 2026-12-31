@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-31T12:01:27.376264Z
-- Notizie: 2197 · selezionate: 2033 · scartate: 164
+- Snapshot: 2026-12-31T12:10:55.028303Z
+- Notizie: 2198 · selezionate: 2034 · scartate: 164
 - Notizie con PoC: 172 · link PoC archiviati: 4874
 - PoC locali: 1417
 
 ## Giorni
 
-- [2026-12-31](2026-12-31.md) — 36 notizie
+- [2026-12-31](2026-12-31.md) — 37 notizie
 - [2026-12-30](2026-12-30.md) — 88 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
@@ -84,14 +84,14 @@
 - **ricerca** — 266 notizie
 - **supply** — 56 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 943 notizie
+- **vulnerabilita** — 944 notizie
 - **webapp** — 316 notizie
 
 ## Fonti
 
 - **agendadigitale** — 31 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 205 notizie
+- **bleeping_gnews** — 206 notizie
 - **bleeping_mobile** — 24 notizie
 - **certagid** — 16 notizie
 - **checkpoint** — 18 notizie
@@ -532,6 +532,7 @@
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | osssec | Re: NoisyTCP - CVE-2026-99288 (Was Re: [oss-security] Backports available - cBPF JIT spray hardening) |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | theregister | Phishers created fake video conference to fool CEO into giving up his password |
 | [2026-12-31](2026-12-31.md) | Selezionata | policy | cybersecurity360 | Omnibus IV e GDPR: meno adempimenti e stessa accountability, cosa cambia per le aziende |
+| [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | bleeping_gnews | New Vim flaw allows Linux, macOS command execution when opening files |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | hackread | New RPG Stealer Mac Malware Disguises Itself as Google Chrome Updates |
 | [2026-12-31](2026-12-31.md) | Selezionata | ricerca | thn | NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | securityweek_gnews | In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor |
