@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-31T05:01:22.682955Z
-- Notizie: 2166 · selezionate: 2003 · scartate: 163
+- Snapshot: 2026-12-31T05:10:58.121728Z
+- Notizie: 2167 · selezionate: 2004 · scartate: 163
 - Notizie con PoC: 171 · link PoC archiviati: 4833
 - PoC locali: 1394
 
 ## Giorni
 
-- [2026-12-31](2026-12-31.md) — 9 notizie
+- [2026-12-31](2026-12-31.md) — 10 notizie
 - [2026-12-30](2026-12-30.md) — 85 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
@@ -67,13 +67,13 @@
 
 ## Categorie
 
-- **ai** — 516 notizie
+- **ai** — 517 notizie
 - **altro** — 89 notizie
 - **analisi** — 2 notizie
 - **breach** — 413 notizie
 - **cloud** — 226 notizie
 - **crypto** — 141 notizie
-- **difesa** — 384 notizie
+- **difesa** — 385 notizie
 - **identita** — 169 notizie
 - **malware** — 719 notizie
 - **mobile** — 100 notizie
@@ -85,7 +85,7 @@
 - **supply** — 56 notizie
 - **threatintel** — 6 notizie
 - **vulnerabilita** — 933 notizie
-- **webapp** — 311 notizie
+- **webapp** — 312 notizie
 
 ## Fonti
 
@@ -109,7 +109,7 @@
 - **hackernews** — 87 notizie
 - **hackread** — 39 notizie
 - **hackthebox** — 10 notizie
-- **helpnet** — 69 notizie
+- **helpnet** — 70 notizie
 - **helpnet_mobile** — 6 notizie
 - **infosecuritymag** — 221 notizie
 - **intruder** — 5 notizie
@@ -512,6 +512,7 @@
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | osssec | lz4 1.12.0 released with security fixes |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | tenable | glib*hit, ConfusedTCP, BunkerBuster and RootRelic: Frequently asked questions about four Linux vulnerabilities |
 | [2026-12-31](2026-12-31.md) | Selezionata | breach | thn | Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts |
+| [2026-12-31](2026-12-31.md) | Selezionata | difesa | helpnet | Your AI agent just went rogue, and there’s probably no incident plan |
 | [2026-12-31](2026-12-31.md) | Scartata | vulnerabilita | osssec | Re: The GNU C Library security advisories update for 2026-12-08 |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | osssec | Re: NoisyTCP - CVE-2026-99288 (Was Re: [oss-security] Backports available - cBPF JIT spray hardening) |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | hackread | New RPG Stealer Mac Malware Disguises Itself as Google Chrome Updates |
