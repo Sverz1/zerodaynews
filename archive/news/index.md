@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-31T16:40:52.415041Z
-- Notizie: 2218 · selezionate: 2049 · scartate: 169
+- Snapshot: 2026-12-31T16:51:09.382623Z
+- Notizie: 2220 · selezionate: 2052 · scartate: 168
 - Notizie con PoC: 176 · link PoC archiviati: 4898
 - PoC locali: 1426
 
 ## Giorni
 
-- [2026-12-31](2026-12-31.md) — 56 notizie
+- [2026-12-31](2026-12-31.md) — 58 notizie
 - [2026-12-30](2026-12-30.md) — 88 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
@@ -67,22 +67,22 @@
 
 ## Categorie
 
-- **ai** — 535 notizie
+- **ai** — 536 notizie
 - **altro** — 92 notizie
 - **analisi** — 2 notizie
-- **breach** — 423 notizie
+- **breach** — 424 notizie
 - **cloud** — 232 notizie
 - **crypto** — 152 notizie
-- **difesa** — 397 notizie
+- **difesa** — 398 notizie
 - **identita** — 174 notizie
 - **malware** — 731 notizie
 - **mobile** — 105 notizie
 - **network** — 228 notizie
 - **ot** — 50 notizie
-- **policy** — 171 notizie
+- **policy** — 172 notizie
 - **redteam** — 694 notizie
-- **ricerca** — 268 notizie
-- **supply** — 57 notizie
+- **ricerca** — 269 notizie
+- **supply** — 58 notizie
 - **threatintel** — 6 notizie
 - **vulnerabilita** — 952 notizie
 - **webapp** — 317 notizie
@@ -91,7 +91,7 @@
 
 - **agendadigitale** — 31 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 208 notizie
+- **bleeping_gnews** — 209 notizie
 - **bleeping_mobile** — 24 notizie
 - **certagid** — 16 notizie
 - **checkpoint** — 18 notizie
@@ -134,7 +134,7 @@
 - **securityweek_gnews** — 166 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 21 notizie
-- **sonatype** — 12 notizie
+- **sonatype** — 13 notizie
 - **sysdig** — 26 notizie
 - **talos** — 15 notizie
 - **tenable** — 15 notizie
@@ -535,6 +535,7 @@
 | [2026-12-31](2026-12-31.md) | Selezionata | policy | wired | The QR Code Backlash Is Back |
 | [2026-12-31](2026-12-31.md) | Scartata | vulnerabilita | darkreading | The Good News: Cybersecurity's Bright Spots in 2026 |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | record | Spanish soccer federation hit by cyberattack ahead of winter transfer window |
+| [2026-12-31](2026-12-31.md) | Selezionata | ricerca | sonatype | Software Composition Across Drone Dominance Production |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | unit42 | Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns |
 | [2026-12-31](2026-12-31.md) | Scartata | ricerca | sansisc | SANS Wouldn't Fire Me, So I Fired Myself, (Thu, Dec 31st) |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | osssec | Re: The GNU C Library security advisories update for 2026-12-08 |
@@ -561,6 +562,7 @@
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | kev | CISA KEV: Halo Service Solutions HaloPSA - CVE-2026-160777 |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | thn | CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut |
 | [2026-12-31](2026-12-31.md) | Selezionata | difesa | cybersecurity360 | Attacco ad Alpitour, il falso hotel conosce i dettagli della vacanza |
+| [2026-12-31](2026-12-31.md) | Selezionata | breach | bleeping_gnews | Anthropic confirms failed cyberattacks amid Google AI breach |
 | [2026-12-31](2026-12-31.md) | Selezionata | breach | thecyberexpress | Anthropic Cyberattack Fails Day After Google Gemini Breach, Says Dario Amodei |
 | [2026-12-31](2026-12-31.md) | Selezionata | policy | hackernews | Anthropic Claude Desktop Privacy Class Action Complaint |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | thn | Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft |
@@ -623,7 +625,7 @@
 | [2026-12-30](2026-12-30.md) | Selezionata | difesa | cybersecurity360 | Cyber security in Europa: cosa cambia tra CSA, RED e CRA |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | thecyberexpress | Cyber Incidents at RBI-Regulated Entities More Than Double to 384 in 2026 as Losses Hit ₹419 Crore |
 | [2026-12-30](2026-12-30.md) | Selezionata | altro | hackernews | Cryptography's Main-Character-Syndrome Problem |
-| [2026-12-30](2026-12-30.md) | Scartata | ricerca | hackernews | Cryptographic Algorithm Transitions |
+| [2026-12-30](2026-12-30.md) | Selezionata | ricerca | hackernews | Cryptographic Algorithm Transitions |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | securityweek_gnews | Critical ByteDance AI Agent Vulnerability Exploited in Attacks |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | certagid | Contrasto comportamentale agli attacchi agentici |
 | [2026-12-30](2026-12-30.md) | Selezionata | policy | cybersecurity360 | Compliance GDPR e business: non percorsi paralleli, ma convergenti |
