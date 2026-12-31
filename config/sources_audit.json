@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T06:43:43Z",
+  "generatedAt": "2026-12-31T06:53:06Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.9,
@@ -363,15 +363,15 @@
       "weight": 90
     },
     "hackernews": {
-      "avg_score": 14.6,
+      "avg_score": 14.8,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
       "discarded": 37,
       "hot": 0,
-      "items": 87,
-      "kept": 50,
-      "kept_ratio": 0.575,
+      "items": 88,
+      "kept": 51,
+      "kept_ratio": 0.58,
       "kind": "aggregator",
       "name": "Hacker News",
       "poc_items": 0,
@@ -667,15 +667,15 @@
       "weight": 84
     },
     "osssec": {
-      "avg_score": 48.2,
+      "avg_score": 48.4,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 104,
-      "discarded": 4,
+      "discarded": 3,
       "hot": 0,
       "items": 136,
-      "kept": 132,
-      "kept_ratio": 0.971,
+      "kept": 133,
+      "kept_ratio": 0.978,
       "kind": "community",
       "name": "oss-sec",
       "poc_items": 7,
@@ -1104,7 +1104,7 @@
       "weight": 84
     },
     "unit42": {
-      "avg_score": 34.8,
+      "avg_score": 34.7,
       "breaking": 0,
       "commercial_interest": true,
       "cve_items": 2,
@@ -1161,7 +1161,7 @@
       "weight": 78
     },
     "wired": {
-      "avg_score": 25.6,
+      "avg_score": 25.5,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,

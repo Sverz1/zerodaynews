@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-31T06:40:50.958714Z
-- Notizie: 2171 · selezionate: 2007 · scartate: 164
+- Snapshot: 2026-12-31T06:50:51.058581Z
+- Notizie: 2172 · selezionate: 2009 · scartate: 163
 - Notizie con PoC: 172 · link PoC archiviati: 4848
 - PoC locali: 1409
 
 ## Giorni
 
-- [2026-12-31](2026-12-31.md) — 14 notizie
+- [2026-12-31](2026-12-31.md) — 15 notizie
 - [2026-12-30](2026-12-30.md) — 85 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
@@ -67,11 +67,11 @@
 
 ## Categorie
 
-- **ai** — 519 notizie
+- **ai** — 520 notizie
 - **altro** — 89 notizie
 - **analisi** — 2 notizie
 - **breach** — 414 notizie
-- **cloud** — 225 notizie
+- **cloud** — 226 notizie
 - **crypto** — 141 notizie
 - **difesa** — 388 notizie
 - **identita** — 171 notizie
@@ -79,7 +79,7 @@
 - **mobile** — 100 notizie
 - **network** — 225 notizie
 - **ot** — 50 notizie
-- **policy** — 167 notizie
+- **policy** — 168 notizie
 - **redteam** — 686 notizie
 - **ricerca** — 264 notizie
 - **supply** — 56 notizie
@@ -106,7 +106,7 @@
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 42 notizie
 - **githubsecurity** — 5 notizie
-- **hackernews** — 87 notizie
+- **hackernews** — 88 notizie
 - **hackread** — 39 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 72 notizie
@@ -518,12 +518,13 @@
 | [2026-12-31](2026-12-31.md) | Selezionata | difesa | helpnet | Your AI agent just went rogue, and there’s probably no incident plan |
 | [2026-12-31](2026-12-31.md) | Scartata | difesa | cybersecurity360 | VPN economica, Surfshark parte da 2,09 euro al mese: offerta invernale fino al 4 gennaio 2027 |
 | [2026-12-31](2026-12-31.md) | Selezionata | identita | helpnet | The identity security blind spots attackers are counting on |
-| [2026-12-31](2026-12-31.md) | Scartata | vulnerabilita | osssec | Re: The GNU C Library security advisories update for 2026-12-08 |
+| [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | osssec | Re: The GNU C Library security advisories update for 2026-12-08 |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | osssec | Re: NoisyTCP - CVE-2026-99288 (Was Re: [oss-security] Backports available - cBPF JIT spray hardening) |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | hackread | New RPG Stealer Mac Malware Disguises Itself as Google Chrome Updates |
 | [2026-12-31](2026-12-31.md) | Selezionata | ricerca | thn | NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | hackread | Google Confirms Hackers Stole Code From Two Gemini 4 AI Models |
 | [2026-12-31](2026-12-31.md) | Selezionata | difesa | helpnet | Chicane: Open-source deception proxy for AI attackers |
+| [2026-12-31](2026-12-31.md) | Selezionata | policy | hackernews | Anthropic Claude Desktop Privacy Class Action Complaint |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | thn | AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | rustypaste <= 0.18.1: incomplete fix for CVE-2026-90774 and sibling path traversal (fixed in v0.18.2, vciy-2026-0001) |
 | [2026-12-30](2026-12-30.md) | Selezionata | breach | securityweek_gnews | ezTaxReturn Data Breach Impacts 2.6 Million People |
