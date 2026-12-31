@@ -1,7 +1,7 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-31T09:20:54.967881Z
-- Notizie: 2185 · selezionate: 2022 · scartate: 163
+- Snapshot: 2026-12-31T09:56:53.765009Z
+- Notizie: 2186 · selezionate: 2023 · scartate: 163
 - Notizie con PoC: 172 · link PoC archiviati: 4874
 - PoC locali: 1417
 
@@ -37,7 +37,7 @@
 - [2026-12-04](2026-12-04.md) — 29 notizie
 - [2026-12-03](2026-12-03.md) — 38 notizie
 - [2026-12-02](2026-12-02.md) — 38 notizie
-- [2026-12-01](2026-12-01.md) — 27 notizie
+- [2026-12-01](2026-12-01.md) — 28 notizie
 - [2026-11-30](2026-11-30.md) — 28 notizie
 - [2026-11-29](2026-11-29.md) — 1 notizie
 - [2026-11-27](2026-11-27.md) — 10 notizie
@@ -67,12 +67,12 @@
 
 ## Categorie
 
-- **ai** — 524 notizie
+- **ai** — 525 notizie
 - **altro** — 89 notizie
 - **analisi** — 2 notizie
 - **breach** — 417 notizie
 - **cloud** — 229 notizie
-- **crypto** — 145 notizie
+- **crypto** — 146 notizie
 - **difesa** — 389 notizie
 - **identita** — 173 notizie
 - **malware** — 723 notizie
@@ -84,14 +84,14 @@
 - **ricerca** — 266 notizie
 - **supply** — 56 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 939 notizie
+- **vulnerabilita** — 940 notizie
 - **webapp** — 316 notizie
 
 ## Fonti
 
 - **agendadigitale** — 31 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 203 notizie
+- **bleeping_gnews** — 204 notizie
 - **bleeping_mobile** — 23 notizie
 - **certagid** — 16 notizie
 - **checkpoint** — 18 notizie
@@ -2364,6 +2364,7 @@
 | [2026-12-01](2026-12-01.md) | Selezionata | malware | bleeping_gnews | Docker Sandboxes bug could leak AI API keys via malicious updates |
 | [2026-12-01](2026-12-01.md) | Selezionata | vulnerabilita | securityweek_gnews | Critical WordPress WP Rocket Vulnerability Exploited Days After Patching |
 | [2026-12-01](2026-12-01.md) | Selezionata | vulnerabilita | infosecuritymag | Canada Detects Suspected AI-Enabled Intrusions in Government Networks |
+| [2026-12-01](2026-12-01.md) | Selezionata | vulnerabilita | bleeping_gnews | Anthropic cryptography disclosure draws backlash after RSA panic |
 | [2026-12-01](2026-12-01.md) | Selezionata | ricerca | trailofbits | Answering your questions about Anthropic's lattice cryptography results |
 | [2026-12-01](2026-12-01.md) | Selezionata | difesa | securityweek_gnews | Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC |
 | [2026-11-30](2026-11-30.md) | Selezionata | vulnerabilita | securityweek_gnews | ‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks |
