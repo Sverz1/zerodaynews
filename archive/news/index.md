@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-31T21:40:49.285924Z
-- Notizie: 2242 · selezionate: 2070 · scartate: 172
+- Snapshot: 2026-12-31T21:50:54.210732Z
+- Notizie: 2246 · selezionate: 2074 · scartate: 172
 - Notizie con PoC: 177 · link PoC archiviati: 4900
 - PoC locali: 1426
 
 ## Giorni
 
-- [2026-12-31](2026-12-31.md) — 79 notizie
+- [2026-12-31](2026-12-31.md) — 83 notizie
 - [2026-12-30](2026-12-30.md) — 89 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
@@ -72,19 +72,19 @@
 - **analisi** — 2 notizie
 - **breach** — 429 notizie
 - **cloud** — 233 notizie
-- **crypto** — 155 notizie
+- **crypto** — 156 notizie
 - **difesa** — 399 notizie
 - **identita** — 175 notizie
-- **malware** — 739 notizie
+- **malware** — 740 notizie
 - **mobile** — 106 notizie
-- **network** — 229 notizie
+- **network** — 231 notizie
 - **ot** — 50 notizie
 - **policy** — 172 notizie
-- **redteam** — 704 notizie
+- **redteam** — 708 notizie
 - **ricerca** — 273 notizie
 - **supply** — 58 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 964 notizie
+- **vulnerabilita** — 968 notizie
 - **webapp** — 318 notizie
 
 ## Fonti
@@ -121,7 +121,7 @@
 - **metasploit_blog** — 4 notizie
 - **microsoft_security** — 19 notizie
 - **offsec** — 16 notizie
-- **osssec** — 144 notizie
+- **osssec** — 148 notizie
 - **portswiggerresearch** — 10 notizie
 - **projectdiscovery** — 1 notizie
 - **projectzero** — 4 notizie
@@ -277,6 +277,9 @@
 - **CVE-2026-129497** — 1 notizie
 - **CVE-2026-129498** — 1 notizie
 - **CVE-2026-130487** — 1 notizie
+- **CVE-2026-130881** — 1 notizie
+- **CVE-2026-130882** — 1 notizie
+- **CVE-2026-130883** — 1 notizie
 - **CVE-2026-131060** — 1 notizie
 - **CVE-2026-131524** — 6 notizie
 - **CVE-2026-131525** — 2 notizie
@@ -524,6 +527,7 @@
 | --- | --- | --- | --- | --- |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | osssec | lz4 1.12.0 released with security fixes |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | osssec | libnet for Perl (6 CVEs) |
+| [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | osssec | gst123 0.1.3 through 0.5.0: stack-based buffer overflow in HTTP playlist handling |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | tenable | glib*hit, ConfusedTCP, BunkerBuster and RootRelic: Frequently asked questions about four Linux vulnerabilities |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | osssec | [NotCVE-2026-0022] oFono 1.22 through 2.19 MBIM command_read_handler Heap-based Buffer Overflow Allows Code Execution via Malicious MBIM Device |
 | [2026-12-31](2026-12-31.md) | Selezionata | breach | bleeping_mobile | Zoho confirms data breach after hackers compromise employee accounts |
@@ -559,6 +563,7 @@
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | osssec | Re: NoisyTCP - CVE-2026-99288 (Was Re: [oss-security] Backports available - cBPF JIT spray hardening) |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | osssec | Re: CVE-2026-162488: Time::Local versions before 1.37 for Perl return a wrong epoch for a valid date after a call with an out-of-range or fractional year poisons the day count cache |
 | [2026-12-31](2026-12-31.md) | Scartata | vulnerabilita | qualys | Qualys Leads the Inaugural Frost Radar™ for Exposure Assessment and Prioritization |
+| [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | osssec | Qt 5.9 to 6.12.1: TLS certificate check can be bypassed for IPv6 addresses |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | theregister | Phishers created fake video conference to fool CEO into giving up his password |
 | [2026-12-31](2026-12-31.md) | Selezionata | policy | cybersecurity360 | Omnibus IV e GDPR: meno adempimenti e stessa accountability, cosa cambia per le aziende |
 | [2026-12-31](2026-12-31.md) | Scartata | altro | hackernews | Niri 26.12 Released |
@@ -575,12 +580,14 @@
 | [2026-12-31](2026-12-31.md) | Selezionata | mobile | thn | Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | hackread | Google Confirms Hackers Stole Code From Two Gemini 4 AI Models |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | thn | GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions |
+| [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | osssec | Fwd: Security vulnerabilities fixed in WeeChat 4.10.7 |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | record | France pulls the plug on state websites amid ‘unprecedented’ hacks |
 | [2026-12-31](2026-12-31.md) | Selezionata | mobile | cyberscoop | First-known exploit chain against Apple’s iOS 27 has some unusual features |
 | [2026-12-31](2026-12-31.md) | Selezionata | policy | record | European banks shut off online services as cyberattacks surge |
 | [2026-12-31](2026-12-31.md) | Selezionata | difesa | malwarebytes | Encryption in 2027: How safe is your data? |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | cybersecurity360 | DORA: quali test fare, con quali priorità e periodicità |
 | [2026-12-31](2026-12-31.md) | Selezionata | difesa | cybersecurity360 | Crittografia post-quantistica, il Nist accorcia i tempi per le imprese |
+| [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | osssec | Cpanel-JSON-XS for Perl (23 CVEs) |
 | [2026-12-31](2026-12-31.md) | Selezionata | altro | hackernews | Claude Sift Beacon Evidence |
 | [2026-12-31](2026-12-31.md) | Selezionata | difesa | helpnet | Chicane: Open-source deception proxy for AI attackers |
 | [2026-12-31](2026-12-31.md) | Selezionata | altro | hackernews | ChatGPT Desktop uploads local code with training and analytics off |
