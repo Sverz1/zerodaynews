@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-31T09:59:44Z
+Generated: 2026-12-31T10:03:54Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -38,7 +38,7 @@ Generated: 2026-12-31T09:59:44Z
 | Cisco Talos (talos) | commercial_research | supplemental | 15 | 15 | 0 | 0 | 1 | 2 | 36.5 | 0 |
 | OffSec (offsec) | research | supplemental | 16 | 14 | 2 | 0 | 0 | 1 | 29.8 | 1 |
 | Securelist (securelist) | commercial_research | supplemental | 14 | 14 | 0 | 0 | 1 | 1 | 34.5 | 0 |
-| Tenable (tenable) | commercial_research | supplemental | 15 | 13 | 2 | 1 | 4 | 6 | 47.2 | 4 |
+| Tenable (tenable) | commercial_research | supplemental | 15 | 13 | 2 | 1 | 4 | 6 | 47.1 | 4 |
 | Citizen Lab (citizenlab) | research | supplemental | 12 | 12 | 0 | 0 | 0 | 0 | 29.1 | 0 |
 | Cloudflare Blog (cloudflareblog) | official_vendor | core | 15 | 12 | 3 | 0 | 0 | 0 | 27.7 | 1 |
 | SANS ISC (sansisc) | research | supplemental | 13 | 12 | 1 | 0 | 0 | 0 | 23.2 | 0 |
