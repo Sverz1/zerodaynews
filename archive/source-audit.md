@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-31T15:34:29Z
+Generated: 2026-12-31T15:43:24Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -9,12 +9,12 @@ Generated: 2026-12-31T15:34:29Z
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 166 | 157 | 9 | 0 | 0 | 0 | 28.1 | 22 |
 | The Hacker News (thn) | specialist_press | supplemental | 136 | 135 | 1 | 3 | 12 | 21 | 42.1 | 31 |
 | oss-sec (osssec) | community | supplemental | 136 | 133 | 3 | 0 | 0 | 7 | 48.0 | 6 |
-| CISA KEV (kev) | authority | core | 96 | 96 | 0 | 0 | 4 | 62 | 73.4 | 10 |
+| CISA KEV (kev) | authority | core | 96 | 96 | 0 | 0 | 3 | 62 | 73.4 | 10 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 77 | 71 | 6 | 0 | 1 | 1 | 30.4 | 4 |
+| Security Affairs (securityaffairs) | independent_press | supplemental | 69 | 64 | 5 | 3 | 9 | 14 | 40.6 | 18 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 72 | 63 | 9 | 0 | 2 | 2 | 27.8 | 6 |
-| Security Affairs (securityaffairs) | independent_press | supplemental | 68 | 63 | 5 | 2 | 8 | 13 | 39.8 | 18 |
+| Hacker News (hackernews) | aggregator | discovery | 94 | 55 | 39 | 0 | 0 | 0 | 14.3 | 7 |
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 61 | 54 | 7 | 0 | 0 | 0 | 28.8 | 3 |
-| Hacker News (hackernews) | aggregator | discovery | 93 | 54 | 39 | 0 | 0 | 0 | 14.1 | 7 |
 | The Register (theregister) | independent_press | supplemental | 56 | 51 | 5 | 0 | 2 | 3 | 32.5 | 9 |
 | The Record (record) | independent_press | supplemental | 50 | 49 | 1 | 0 | 0 | 1 | 33.9 | 9 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 51 | 45 | 6 | 0 | 0 | 0 | 26.4 | 5 |
@@ -26,7 +26,7 @@ Generated: 2026-12-31T15:34:29Z
 | Hackread (hackread) | independent_press | supplemental | 40 | 31 | 9 | 0 | 0 | 1 | 26.4 | 5 |
 | Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 35 | 30 | 5 | 0 | 0 | 0 | 25.2 | 6 |
 | Wired Security (wired) | independent_press | supplemental | 33 | 30 | 3 | 0 | 0 | 0 | 25.8 | 0 |
-| The Cyber Express (thecyberexpress) | independent_press | supplemental | 29 | 28 | 1 | 1 | 3 | 5 | 40.8 | 7 |
+| The Cyber Express (thecyberexpress) | independent_press | supplemental | 29 | 28 | 1 | 0 | 3 | 5 | 40.8 | 7 |
 | Sysdig (sysdig) | commercial_research | supplemental | 26 | 24 | 2 | 0 | 0 | 4 | 33.5 | 4 |
 | BleepingComputer Mobile (bleeping_mobile) | specialist_press | supplemental | 24 | 23 | 1 | 0 | 0 | 0 | 32.1 | 15 |
 | Unit 42 (unit42) | commercial_research | supplemental | 22 | 21 | 1 | 0 | 1 | 2 | 34.8 | 3 |

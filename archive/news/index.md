@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-31T15:31:11.444383Z
-- Notizie: 2214 · selezionate: 2046 · scartate: 168
-- Notizie con PoC: 174 · link PoC archiviati: 4893
+- Snapshot: 2026-12-31T15:40:52.309079Z
+- Notizie: 2216 · selezionate: 2048 · scartate: 168
+- Notizie con PoC: 175 · link PoC archiviati: 4896
 - PoC locali: 1424
 
 ## Giorni
 
-- [2026-12-31](2026-12-31.md) — 52 notizie
+- [2026-12-31](2026-12-31.md) — 54 notizie
 - [2026-12-30](2026-12-30.md) — 88 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
@@ -67,24 +67,24 @@
 
 ## Categorie
 
-- **ai** — 534 notizie
-- **altro** — 91 notizie
+- **ai** — 535 notizie
+- **altro** — 92 notizie
 - **analisi** — 2 notizie
 - **breach** — 422 notizie
-- **cloud** — 231 notizie
+- **cloud** — 232 notizie
 - **crypto** — 152 notizie
 - **difesa** — 397 notizie
-- **identita** — 173 notizie
+- **identita** — 174 notizie
 - **malware** — 731 notizie
 - **mobile** — 105 notizie
 - **network** — 227 notizie
 - **ot** — 50 notizie
 - **policy** — 171 notizie
-- **redteam** — 692 notizie
+- **redteam** — 693 notizie
 - **ricerca** — 267 notizie
 - **supply** — 57 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 949 notizie
+- **vulnerabilita** — 950 notizie
 - **webapp** — 317 notizie
 
 ## Fonti
@@ -106,7 +106,7 @@
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 42 notizie
 - **githubsecurity** — 5 notizie
-- **hackernews** — 93 notizie
+- **hackernews** — 94 notizie
 - **hackread** — 40 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 72 notizie
@@ -130,7 +130,7 @@
 - **record** — 50 notizie
 - **sansisc** — 14 notizie
 - **securelist** — 14 notizie
-- **securityaffairs** — 68 notizie
+- **securityaffairs** — 69 notizie
 - **securityweek_gnews** — 166 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 21 notizie
@@ -189,7 +189,7 @@
 - **CVE-2026-103406** — 1 notizie
 - **CVE-2026-103861** — 1 notizie
 - **CVE-2026-105519** — 7 notizie
-- **CVE-2026-107101** — 6 notizie
+- **CVE-2026-107101** — 7 notizie
 - **CVE-2026-107105** — 4 notizie
 - **CVE-2026-107234** — 1 notizie
 - **CVE-2026-107235** — 1 notizie
@@ -293,7 +293,7 @@
 - **CVE-2026-133324** — 1 notizie
 - **CVE-2026-133469** — 1 notizie
 - **CVE-2026-133968** — 1 notizie
-- **CVE-2026-13403** — 4 notizie
+- **CVE-2026-13403** — 5 notizie
 - **CVE-2026-134590** — 1 notizie
 - **CVE-2026-134624** — 1 notizie
 - **CVE-2026-134905** — 1 notizie
@@ -502,7 +502,7 @@
 - **CVE-2026-93644** — 1 notizie
 - **CVE-2026-93645** — 1 notizie
 - **CVE-2026-93646** — 1 notizie
-- **CVE-2026-94182** — 3 notizie
+- **CVE-2026-94182** — 4 notizie
 - **CVE-2026-95690** — 1 notizie
 - **CVE-2026-98432** — 2 notizie
 - **CVE-2026-99288** — 1 notizie
@@ -526,6 +526,7 @@
 | [2026-12-31](2026-12-31.md) | Scartata | difesa | cybersecurity360 | VPN economica, Surfshark parte da 2,09 euro al mese: offerta invernale fino al 4 gennaio 2027 |
 | [2026-12-31](2026-12-31.md) | Selezionata | difesa | securityaffairs | US Warns of New AI-Driven Risks to Encryption and Urges Faster Post-Quantum Migration |
 | [2026-12-31](2026-12-31.md) | Selezionata | ricerca | securityweek_gnews | US Government Names Crypto Algorithms at Risk From AI Discoveries |
+| [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | securityaffairs | U.S. CISA adds Trellix, PaperCut, and VMware vCenter flaws to its Known Exploited Vulnerabilities catalog |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | securityweek_gnews | Third VMware vCenter Flaw Flagged as Exploited in Two Months |
 | [2026-12-31](2026-12-31.md) | Selezionata | difesa | cyberscoop | The velocity gap: AI’s cybersecurity risk is hiding in plain sight |
 | [2026-12-31](2026-12-31.md) | Selezionata | identita | helpnet | The identity security blind spots attackers are counting on |
@@ -554,6 +555,7 @@
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | cybersecurity360 | DORA: quali test fare, con quali priorità e periodicità |
 | [2026-12-31](2026-12-31.md) | Selezionata | difesa | cybersecurity360 | Crittografia post-quantistica, il Nist accorcia i tempi per le imprese |
 | [2026-12-31](2026-12-31.md) | Selezionata | difesa | helpnet | Chicane: Open-source deception proxy for AI attackers |
+| [2026-12-31](2026-12-31.md) | Selezionata | altro | hackernews | ChatGPT Desktop uploads local code with training and analytics off |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | thn | CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut |
 | [2026-12-31](2026-12-31.md) | Selezionata | difesa | cybersecurity360 | Attacco ad Alpitour, il falso hotel conosce i dettagli della vacanza |
 | [2026-12-31](2026-12-31.md) | Selezionata | breach | thecyberexpress | Anthropic Cyberattack Fails Day After Google Gemini Breach, Says Dario Amodei |
