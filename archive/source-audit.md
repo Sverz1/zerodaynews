@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-31T18:43:37Z
+Generated: 2026-12-31T18:53:43Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -11,10 +11,10 @@ Generated: 2026-12-31T18:43:37Z
 | oss-sec (osssec) | community | supplemental | 137 | 134 | 3 | 0 | 0 | 7 | 47.8 | 6 |
 | CISA KEV (kev) | authority | core | 97 | 97 | 0 | 0 | 4 | 63 | 73.6 | 10 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 77 | 71 | 6 | 0 | 1 | 1 | 30.4 | 4 |
-| Security Affairs (securityaffairs) | independent_press | supplemental | 70 | 65 | 5 | 3 | 9 | 14 | 40.6 | 18 |
+| Security Affairs (securityaffairs) | independent_press | supplemental | 70 | 65 | 5 | 3 | 9 | 14 | 40.5 | 18 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 72 | 63 | 9 | 0 | 2 | 2 | 27.8 | 6 |
-| Hacker News (hackernews) | aggregator | discovery | 95 | 55 | 40 | 0 | 0 | 0 | 14.1 | 7 |
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 61 | 54 | 7 | 0 | 0 | 0 | 28.7 | 3 |
+| Hacker News (hackernews) | aggregator | discovery | 95 | 54 | 41 | 0 | 0 | 0 | 14.0 | 7 |
 | The Register (theregister) | independent_press | supplemental | 57 | 52 | 5 | 0 | 2 | 3 | 32.5 | 9 |
 | The Record (record) | independent_press | supplemental | 50 | 49 | 1 | 0 | 0 | 1 | 33.8 | 9 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 51 | 45 | 6 | 0 | 0 | 0 | 26.4 | 5 |
@@ -29,7 +29,7 @@ Generated: 2026-12-31T18:43:37Z
 | The Cyber Express (thecyberexpress) | independent_press | supplemental | 29 | 28 | 1 | 0 | 3 | 5 | 40.6 | 7 |
 | BleepingComputer Mobile (bleeping_mobile) | specialist_press | supplemental | 26 | 25 | 1 | 0 | 0 | 0 | 32.7 | 16 |
 | Sysdig (sysdig) | commercial_research | supplemental | 26 | 24 | 2 | 0 | 0 | 4 | 33.5 | 4 |
-| Unit 42 (unit42) | commercial_research | supplemental | 22 | 21 | 1 | 0 | 1 | 2 | 34.8 | 3 |
+| Unit 42 (unit42) | commercial_research | supplemental | 22 | 21 | 1 | 0 | 1 | 2 | 34.7 | 3 |
 | Check Point Research (checkpoint) | commercial_research | supplemental | 18 | 18 | 0 | 0 | 1 | 2 | 32.8 | 1 |
 | Rapid7 (rapid7) | commercial_research | supplemental | 21 | 18 | 3 | 0 | 4 | 7 | 46.3 | 2 |
 | CERT-AGID (certagid) | authority | core | 16 | 16 | 0 | 0 | 0 | 0 | 34.6 | 0 |
