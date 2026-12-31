@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-31T09:01:25.771094Z
-- Notizie: 2184 · selezionate: 2021 · scartate: 163
+- Snapshot: 2026-12-31T09:10:49.771335Z
+- Notizie: 2185 · selezionate: 2022 · scartate: 163
 - Notizie con PoC: 172 · link PoC archiviati: 4874
 - PoC locali: 1417
 
 ## Giorni
 
-- [2026-12-31](2026-12-31.md) — 25 notizie
+- [2026-12-31](2026-12-31.md) — 26 notizie
 - [2026-12-30](2026-12-30.md) — 87 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
@@ -72,11 +72,11 @@
 - **analisi** — 2 notizie
 - **breach** — 417 notizie
 - **cloud** — 229 notizie
-- **crypto** — 144 notizie
+- **crypto** — 145 notizie
 - **difesa** — 389 notizie
 - **identita** — 173 notizie
 - **malware** — 723 notizie
-- **mobile** — 103 notizie
+- **mobile** — 104 notizie
 - **network** — 226 notizie
 - **ot** — 50 notizie
 - **policy** — 169 notizie
@@ -106,7 +106,7 @@
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 42 notizie
 - **githubsecurity** — 5 notizie
-- **hackernews** — 90 notizie
+- **hackernews** — 91 notizie
 - **hackread** — 39 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 72 notizie
@@ -517,6 +517,7 @@
 | [2026-12-31](2026-12-31.md) | Selezionata | breach | thecyberexpress | Zoho Confirms Customer Data Exposure, Says Passwords and Application Data Are Safe |
 | [2026-12-31](2026-12-31.md) | Selezionata | difesa | helpnet | Your AI agent just went rogue, and there’s probably no incident plan |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | thecyberexpress | Woolworths Cyberattack Costs Retailer A$1 Billion in Lost Sales |
+| [2026-12-31](2026-12-31.md) | Selezionata | mobile | hackernews | WhatsApp's metadata collection undermines end-to-end encryption |
 | [2026-12-31](2026-12-31.md) | Selezionata | mobile | hackernews | WhatsApp's Metadata Collection Undermines End-to-End Encryption |
 | [2026-12-31](2026-12-31.md) | Scartata | difesa | cybersecurity360 | VPN economica, Surfshark parte da 2,09 euro al mese: offerta invernale fino al 4 gennaio 2027 |
 | [2026-12-31](2026-12-31.md) | Selezionata | ricerca | securityweek_gnews | US Government Names Crypto Algorithms at Risk From AI Discoveries |
