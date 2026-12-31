@@ -1,14 +1,14 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-31T07:01:23.316597Z
-- Notizie: 2173 · selezionate: 2010 · scartate: 163
+- Snapshot: 2026-12-31T07:10:51.918058Z
+- Notizie: 2176 · selezionate: 2013 · scartate: 163
 - Notizie con PoC: 172 · link PoC archiviati: 4848
 - PoC locali: 1409
 
 ## Giorni
 
-- [2026-12-31](2026-12-31.md) — 16 notizie
-- [2026-12-30](2026-12-30.md) — 85 notizie
+- [2026-12-31](2026-12-31.md) — 17 notizie
+- [2026-12-30](2026-12-30.md) — 87 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
@@ -67,24 +67,24 @@
 
 ## Categorie
 
-- **ai** — 521 notizie
+- **ai** — 522 notizie
 - **altro** — 89 notizie
 - **analisi** — 2 notizie
 - **breach** — 415 notizie
 - **cloud** — 227 notizie
-- **crypto** — 141 notizie
+- **crypto** — 142 notizie
 - **difesa** — 388 notizie
 - **identita** — 172 notizie
 - **malware** — 720 notizie
 - **mobile** — 100 notizie
 - **network** — 225 notizie
 - **ot** — 50 notizie
-- **policy** — 168 notizie
-- **redteam** — 686 notizie
-- **ricerca** — 264 notizie
+- **policy** — 169 notizie
+- **redteam** — 687 notizie
+- **ricerca** — 265 notizie
 - **supply** — 56 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 935 notizie
+- **vulnerabilita** — 936 notizie
 - **webapp** — 314 notizie
 
 ## Fonti
@@ -101,12 +101,12 @@
 - **cloudflareblog** — 15 notizie
 - **crowdstrike** — 14 notizie
 - **cyberscoop** — 29 notizie
-- **cybersecurity360** — 57 notizie
+- **cybersecurity360** — 58 notizie
 - **darkreading** — 75 notizie
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 42 notizie
 - **githubsecurity** — 5 notizie
-- **hackernews** — 88 notizie
+- **hackernews** — 89 notizie
 - **hackread** — 39 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 72 notizie
@@ -131,7 +131,7 @@
 - **sansisc** — 13 notizie
 - **securelist** — 14 notizie
 - **securityaffairs** — 67 notizie
-- **securityweek_gnews** — 161 notizie
+- **securityweek_gnews** — 162 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 21 notizie
 - **sonatype** — 12 notizie
@@ -520,6 +520,7 @@
 | [2026-12-31](2026-12-31.md) | Selezionata | identita | helpnet | The identity security blind spots attackers are counting on |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | osssec | Re: The GNU C Library security advisories update for 2026-12-08 |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | osssec | Re: NoisyTCP - CVE-2026-99288 (Was Re: [oss-security] Backports available - cBPF JIT spray hardening) |
+| [2026-12-31](2026-12-31.md) | Selezionata | policy | cybersecurity360 | Omnibus IV e GDPR: meno adempimenti e stessa accountability, cosa cambia per le aziende |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | hackread | New RPG Stealer Mac Malware Disguises Itself as Google Chrome Updates |
 | [2026-12-31](2026-12-31.md) | Selezionata | ricerca | thn | NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | hackread | Google Confirms Hackers Stole Code From Two Gemini 4 AI Models |
@@ -581,6 +582,8 @@
 | [2026-12-30](2026-12-30.md) | Selezionata | difesa | cybersecurity360 | Cyber security in Europa: cosa cambia tra CSA, RED e CRA |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | thecyberexpress | Cyber Incidents at RBI-Regulated Entities More Than Double to 384 in 2026 as Losses Hit ₹419 Crore |
 | [2026-12-30](2026-12-30.md) | Selezionata | altro | hackernews | Cryptography's Main-Character-Syndrome Problem |
+| [2026-12-30](2026-12-30.md) | Selezionata | ricerca | hackernews | Cryptographic Algorithm Transitions |
+| [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | securityweek_gnews | Critical ByteDance AI Agent Vulnerability Exploited in Attacks |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | certagid | Contrasto comportamentale agli attacchi agentici |
 | [2026-12-30](2026-12-30.md) | Selezionata | policy | cybersecurity360 | Compliance GDPR e business: non percorsi paralleli, ma convergenti |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | helpnet | Companies gave AI agents power they’re struggling to take back |
