@@ -1,6 +1,6 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-31T18:01:26.032866Z
+- Snapshot: 2026-12-31T18:10:57.503854Z
 - Notizie: 2225 · selezionate: 2056 · scartate: 169
 - Notizie con PoC: 176 · link PoC archiviati: 4898
 - PoC locali: 1426
@@ -566,8 +566,8 @@
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | kev | CISA KEV: Halo Service Solutions HaloPSA - CVE-2026-160777 |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | thn | CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut |
 | [2026-12-31](2026-12-31.md) | Selezionata | difesa | cybersecurity360 | Attacco ad Alpitour, il falso hotel conosce i dettagli della vacanza |
-| [2026-12-31](2026-12-31.md) | Selezionata | breach | bleeping_mobile | Anthropic confirms failed cyberattacks amid Google AI breach |
 | [2026-12-31](2026-12-31.md) | Selezionata | breach | bleeping_gnews | Anthropic confirms failed cyberattacks amid Google AI breach |
+| [2026-12-31](2026-12-31.md) | Selezionata | breach | bleeping_mobile | Anthropic confirms failed cyberattacks amid Google AI breach |
 | [2026-12-31](2026-12-31.md) | Selezionata | breach | thecyberexpress | Anthropic Cyberattack Fails Day After Google Gemini Breach, Says Dario Amodei |
 | [2026-12-31](2026-12-31.md) | Selezionata | policy | hackernews | Anthropic Claude Desktop Privacy Class Action Complaint |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | thn | Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft |
@@ -608,8 +608,8 @@
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | Nightingale <= v9.3.0: unauthenticated OpenSearch proxy routes and dashboard annotations (vciy-2026-0004) |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | thn | New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | bleeping_gnews | New BunkerBuster Linux kernel flaw lets attackers bypass firewalls |
-| [2026-12-30](2026-12-30.md) | Selezionata | mobile | bleeping_mobile | NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | bleeping_gnews | NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography |
+| [2026-12-30](2026-12-30.md) | Selezionata | mobile | bleeping_mobile | NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography |
 | [2026-12-30](2026-12-30.md) | Selezionata | ricerca | hackernews | NIST - Cryptographic Algorithm Transitions |
 | [2026-12-30](2026-12-30.md) | Selezionata | cloud | cybersecurity360 | NIS2 e supply chain: il framework per valutare i fornitori critici |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | Mojolicious for Perl (69 CVEs) |
