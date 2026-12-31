@@ -4985,7 +4985,7 @@
     "last_checked": "2026-12-31",
     "local": "archive/pocs/Jonathan1010/CVE-2026-102764.md",
     "origin": "PoC-in-GitHub",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "Jonathan1010/CVE-2026-102764",
     "size": 305,
     "snapshot_kind": "readme",
@@ -30062,7 +30062,7 @@
     "archive_uploaded_at": "2026-12-31T00:04:00Z",
     "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/5b77baef0f0e42019c8b43ed85f8a0b9.md",
     "captured_at": "2026-12-31",
-    "captured_time": "2026-12-31T17:36:31Z",
+    "captured_time": "2026-12-31T17:44:54Z",
     "cves": [
       "CVE-2020-1472"
     ],
