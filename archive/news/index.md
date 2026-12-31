@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-31T18:20:52.654588Z
-- Notizie: 2226 · selezionate: 2057 · scartate: 169
+- Snapshot: 2026-12-31T18:31:21.745489Z
+- Notizie: 2228 · selezionate: 2058 · scartate: 170
 - Notizie con PoC: 176 · link PoC archiviati: 4898
 - PoC locali: 1426
 
 ## Giorni
 
-- [2026-12-31](2026-12-31.md) — 64 notizie
+- [2026-12-31](2026-12-31.md) — 66 notizie
 - [2026-12-30](2026-12-30.md) — 88 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
@@ -72,7 +72,7 @@
 - **analisi** — 2 notizie
 - **breach** — 427 notizie
 - **cloud** — 232 notizie
-- **crypto** — 152 notizie
+- **crypto** — 153 notizie
 - **difesa** — 398 notizie
 - **identita** — 175 notizie
 - **malware** — 733 notizie
@@ -80,18 +80,18 @@
 - **network** — 228 notizie
 - **ot** — 50 notizie
 - **policy** — 172 notizie
-- **redteam** — 694 notizie
-- **ricerca** — 269 notizie
+- **redteam** — 695 notizie
+- **ricerca** — 270 notizie
 - **supply** — 58 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 952 notizie
+- **vulnerabilita** — 954 notizie
 - **webapp** — 318 notizie
 
 ## Fonti
 
 - **agendadigitale** — 31 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 210 notizie
+- **bleeping_gnews** — 211 notizie
 - **bleeping_mobile** — 26 notizie
 - **certagid** — 16 notizie
 - **checkpoint** — 18 notizie
@@ -121,7 +121,7 @@
 - **metasploit_blog** — 4 notizie
 - **microsoft_security** — 18 notizie
 - **offsec** — 16 notizie
-- **osssec** — 136 notizie
+- **osssec** — 137 notizie
 - **portswiggerresearch** — 10 notizie
 - **projectdiscovery** — 1 notizie
 - **projectzero** — 4 notizie
@@ -529,6 +529,7 @@
 | [2026-12-31](2026-12-31.md) | Selezionata | breach | bleeping_gnews | Vail Resorts data breach exposed personal info of 8.9 million guests |
 | [2026-12-31](2026-12-31.md) | Scartata | difesa | cybersecurity360 | VPN economica, Surfshark parte da 2,09 euro al mese: offerta invernale fino al 4 gennaio 2027 |
 | [2026-12-31](2026-12-31.md) | Selezionata | difesa | securityaffairs | US Warns of New AI-Driven Risks to Encryption and Urges Faster Post-Quantum Migration |
+| [2026-12-31](2026-12-31.md) | Selezionata | ricerca | osssec | US Government advisory on cryptographic algorithms |
 | [2026-12-31](2026-12-31.md) | Selezionata | ricerca | securityweek_gnews | US Government Names Crypto Algorithms at Risk From AI Discoveries |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | securityaffairs | U.S. CISA adds Trellix, PaperCut, and VMware vCenter flaws to its Known Exploited Vulnerabilities catalog |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | securityweek_gnews | Third VMware vCenter Flaw Flagged as Exploited in Two Months |
@@ -553,6 +554,7 @@
 | [2026-12-31](2026-12-31.md) | Selezionata | breach | record | Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | securityweek_gnews | In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | cyberscoop | How to decide what to patch in a same-day exploitation era |
+| [2026-12-31](2026-12-31.md) | Scartata | vulnerabilita | bleeping_gnews | Hello all. Learning about dev, ai, security and found bleepingcomputer - Introductions |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | hackread | Hackers Use Fake Microsoft Updates to Install Data-Stealing Browser Extensions |
 | [2026-12-31](2026-12-31.md) | Selezionata | mobile | thn | Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | hackread | Google Confirms Hackers Stole Code From Two Gemini 4 AI Models |
