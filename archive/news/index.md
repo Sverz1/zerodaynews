@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-31T06:20:59.391886Z
-- Notizie: 2170 · selezionate: 2007 · scartate: 163
+- Snapshot: 2026-12-31T06:31:13.383811Z
+- Notizie: 2171 · selezionate: 2007 · scartate: 164
 - Notizie con PoC: 172 · link PoC archiviati: 4848
 - PoC locali: 1409
 
 ## Giorni
 
-- [2026-12-31](2026-12-31.md) — 13 notizie
+- [2026-12-31](2026-12-31.md) — 14 notizie
 - [2026-12-30](2026-12-30.md) — 85 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
@@ -73,11 +73,11 @@
 - **breach** — 414 notizie
 - **cloud** — 225 notizie
 - **crypto** — 141 notizie
-- **difesa** — 387 notizie
+- **difesa** — 388 notizie
 - **identita** — 171 notizie
 - **malware** — 720 notizie
 - **mobile** — 100 notizie
-- **network** — 224 notizie
+- **network** — 225 notizie
 - **ot** — 50 notizie
 - **policy** — 167 notizie
 - **redteam** — 686 notizie
@@ -101,7 +101,7 @@
 - **cloudflareblog** — 15 notizie
 - **crowdstrike** — 14 notizie
 - **cyberscoop** — 29 notizie
-- **cybersecurity360** — 56 notizie
+- **cybersecurity360** — 57 notizie
 - **darkreading** — 75 notizie
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 42 notizie
@@ -516,6 +516,7 @@
 | [2026-12-31](2026-12-31.md) | Selezionata | breach | thn | Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts |
 | [2026-12-31](2026-12-31.md) | Selezionata | breach | thecyberexpress | Zoho Confirms Customer Data Exposure, Says Passwords and Application Data Are Safe |
 | [2026-12-31](2026-12-31.md) | Selezionata | difesa | helpnet | Your AI agent just went rogue, and there’s probably no incident plan |
+| [2026-12-31](2026-12-31.md) | Scartata | difesa | cybersecurity360 | VPN economica, Surfshark parte da 2,09 euro al mese: offerta invernale fino al 4 gennaio 2027 |
 | [2026-12-31](2026-12-31.md) | Selezionata | identita | helpnet | The identity security blind spots attackers are counting on |
 | [2026-12-31](2026-12-31.md) | Scartata | vulnerabilita | osssec | Re: The GNU C Library security advisories update for 2026-12-08 |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | osssec | Re: NoisyTCP - CVE-2026-99288 (Was Re: [oss-security] Backports available - cBPF JIT spray hardening) |
