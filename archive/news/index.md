@@ -1,7 +1,7 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-31T22:23:46.809742Z
-- Notizie: 2246 · selezionate: 2074 · scartate: 172
+- Snapshot: 2026-12-31T22:31:03.919082Z
+- Notizie: 2247 · selezionate: 2075 · scartate: 172
 - Notizie con PoC: 177 · link PoC archiviati: 4900
 - PoC locali: 1426
 
@@ -10,7 +10,7 @@
 - [2026-12-31](2026-12-31.md) — 83 notizie
 - [2026-12-30](2026-12-30.md) — 89 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
-- [2026-12-28](2026-12-28.md) — 117 notizie
+- [2026-12-28](2026-12-28.md) — 118 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
 - [2026-12-25](2026-12-25.md) — 35 notizie
@@ -72,11 +72,11 @@
 - **analisi** — 2 notizie
 - **breach** — 429 notizie
 - **cloud** — 233 notizie
-- **crypto** — 156 notizie
+- **crypto** — 157 notizie
 - **difesa** — 399 notizie
 - **identita** — 175 notizie
 - **malware** — 740 notizie
-- **mobile** — 106 notizie
+- **mobile** — 107 notizie
 - **network** — 231 notizie
 - **ot** — 50 notizie
 - **policy** — 172 notizie
@@ -106,7 +106,7 @@
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 42 notizie
 - **githubsecurity** — 5 notizie
-- **hackernews** — 96 notizie
+- **hackernews** — 97 notizie
 - **hackread** — 41 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 72 notizie
@@ -870,6 +870,7 @@
 | [2026-12-28](2026-12-28.md) | Selezionata | policy | record | French law firm whose clients include Telegram’s Durov confirms cyberattack |
 | [2026-12-28](2026-12-28.md) | Selezionata | cloud | helpnet | Free open-source scanner finds AWS roles that can make themselves admin |
 | [2026-12-28](2026-12-28.md) | Scartata | altro | hackernews | Fraude - Anthropic Wall of Shame |
+| [2026-12-28](2026-12-28.md) | Selezionata | mobile | hackernews | End-to-End Encryption Is Not the End of the Story: Signal, WhatsApp [video] |
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | securityaffairs | EZTV Hacked: Hundreds of TV Downloads Swapped for Windows Malware |
 | [2026-12-28](2026-12-28.md) | Selezionata | policy | securityweek_gnews | Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns |
 | [2026-12-28](2026-12-28.md) | Selezionata | difesa | cybersecurity360 | Dall’automobile alla rete elettrica, i rischi cyber nascosti nelle colonnine di ricarica |
