@@ -1,7 +1,7 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-30T23:51:13.301378Z
-- Notizie: 2169 · selezionate: 2007 · scartate: 162
+- Snapshot: 2026-12-31T00:01:25.405777Z
+- Notizie: 2154 · selezionate: 1993 · scartate: 161
 - Notizie con PoC: 169 · link PoC archiviati: 4809
 - PoC locali: 1377
 
@@ -63,29 +63,28 @@
 - [2026-10-30](2026-10-30.md) — 6 notizie
 - [2026-10-29](2026-10-29.md) — 8 notizie
 - [2026-10-28](2026-10-28.md) — 11 notizie
-- [2026-10-27](2026-10-27.md) — 15 notizie
 
 ## Categorie
 
-- **ai** — 519 notizie
+- **ai** — 513 notizie
 - **altro** — 87 notizie
 - **analisi** — 2 notizie
-- **breach** — 414 notizie
+- **breach** — 411 notizie
 - **cloud** — 223 notizie
 - **crypto** — 138 notizie
-- **difesa** — 388 notizie
+- **difesa** — 382 notizie
 - **identita** — 166 notizie
-- **malware** — 719 notizie
-- **mobile** — 101 notizie
+- **malware** — 715 notizie
+- **mobile** — 100 notizie
 - **network** — 223 notizie
 - **ot** — 50 notizie
 - **policy** — 167 notizie
-- **redteam** — 685 notizie
-- **ricerca** — 267 notizie
-- **supply** — 57 notizie
+- **redteam** — 681 notizie
+- **ricerca** — 263 notizie
+- **supply** — 56 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 938 notizie
-- **webapp** — 311 notizie
+- **vulnerabilita** — 928 notizie
+- **webapp** — 308 notizie
 
 ## Fonti
 
@@ -111,7 +110,7 @@
 - **hackthebox** — 10 notizie
 - **helpnet** — 69 notizie
 - **helpnet_mobile** — 6 notizie
-- **infosecuritymag** — 229 notizie
+- **infosecuritymag** — 221 notizie
 - **intruder** — 5 notizie
 - **jfrog** — 10 notizie
 - **kev** — 96 notizie
@@ -122,9 +121,9 @@
 - **microsoft_security** — 18 notizie
 - **offsec** — 16 notizie
 - **osssec** — 134 notizie
-- **portswiggerresearch** — 11 notizie
+- **portswiggerresearch** — 10 notizie
 - **projectdiscovery** — 1 notizie
-- **projectzero** — 5 notizie
+- **projectzero** — 4 notizie
 - **qualys** — 12 notizie
 - **rapid7** — 21 notizie
 - **record** — 46 notizie
@@ -135,7 +134,7 @@
 - **sentinellabs** — 3 notizie
 - **snyk** — 21 notizie
 - **sonatype** — 12 notizie
-- **sysdig** — 29 notizie
+- **sysdig** — 26 notizie
 - **talos** — 15 notizie
 - **tenable** — 14 notizie
 - **thecyberexpress** — 26 notizie
@@ -145,9 +144,9 @@
 - **trailofbits** — 9 notizie
 - **unit42** — 21 notizie
 - **watchtowr** — 1 notizie
-- **welivesecurity** — 52 notizie
+- **welivesecurity** — 51 notizie
 - **wired** — 32 notizie
-- **wiz** — 48 notizie
+- **wiz** — 47 notizie
 
 ## CVE
 
@@ -2660,18 +2659,3 @@
 | [2026-10-28](2026-10-28.md) | Selezionata | malware | infosecuritymag | Attackers Hide Malware Behind Signed ChatGPT and Claude Binaries |
 | [2026-10-28](2026-10-28.md) | Selezionata | difesa | welivesecurity | AI-aided scams are here. And ESET comes up with tools to stop them |
 | [2026-10-28](2026-10-28.md) | Selezionata | difesa | infosecuritymag | AI Is Turning CISOs Into Business-Risk Translators, Says Nvidia’s Head of Cyber |
-| [2026-10-27](2026-10-27.md) | Selezionata | vulnerabilita | infosecuritymag | Watchdog Urges Police and Fire Service to Improve Cybersecurity |
-| [2026-10-27](2026-10-27.md) | Selezionata | difesa | sysdig | Three layers of open source defense for AI coding agents: OpenShell, Prempti, and Falco |
-| [2026-10-27](2026-10-27.md) | Selezionata | ricerca | portswiggerresearch | Scalable Vector Grief |
-| [2026-10-27](2026-10-27.md) | Scartata | vulnerabilita | wiz | PHP2Shell: Exploitation Attempts and Remediation Trends |
-| [2026-10-27](2026-10-27.md) | Selezionata | breach | infosecuritymag | OpenAI Compaction Flaw Exposed AI Reasoning to Researchers |
-| [2026-10-27](2026-10-27.md) | Selezionata | vulnerabilita | sysdig | Mythos access is expanding: what this means for vulnerability management |
-| [2026-10-27](2026-10-27.md) | Selezionata | difesa | welivesecurity | Is Temu legit? How to shop safely and avoid scams |
-| [2026-10-27](2026-10-27.md) | Selezionata | difesa | sysdig | In a pickle: Why every pickle defense in machine learning is bypassed the same way |
-| [2026-10-27](2026-10-27.md) | Selezionata | vulnerabilita | infosecuritymag | ISC2 Launches Cyber-AI Workforce Coalition to Address the Future of AI Security Jobs |
-| [2026-10-27](2026-10-27.md) | Selezionata | difesa | infosecuritymag | Hackers Infect 953 Online Stores With Scanner-Evading Code |
-| [2026-10-27](2026-10-27.md) | Selezionata | ricerca | projectzero | Fuzzers vs. AI: Comparing Fuzzilli and BigSleep on JavaScript Engines |
-| [2026-10-27](2026-10-27.md) | Selezionata | vulnerabilita | infosecuritymag | First ISC2 AI Security Certification Expected for Early 2027 |
-| [2026-10-27](2026-10-27.md) | Selezionata | malware | infosecuritymag | Cyber Incident Forces UNM Health to Cancel Surgeries, Divert Ambulances |
-| [2026-10-27](2026-10-27.md) | Selezionata | breach | infosecuritymag | Copenhagen University Breach Compromises Data on Half a Million People |
-| [2026-10-27](2026-10-27.md) | Selezionata | breach | infosecuritymag | Attackers Exploit Teams External Chat to Breach Organizations in Under 15 Minutes |
