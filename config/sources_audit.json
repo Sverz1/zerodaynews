@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T13:59:50Z",
+  "generatedAt": "2026-12-31T14:04:06Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.7,
@@ -268,15 +268,15 @@
       "weight": 78
     },
     "darkreading": {
-      "avg_score": 30.7,
+      "avg_score": 30.4,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
-      "discarded": 5,
+      "discarded": 6,
       "hot": 1,
-      "items": 75,
+      "items": 76,
       "kept": 70,
-      "kept_ratio": 0.933,
+      "kept_ratio": 0.921,
       "kind": "specialist_press",
       "name": "Dark Reading",
       "poc_items": 1,
@@ -1009,7 +1009,7 @@
       "weight": 72
     },
     "thecyberexpress": {
-      "avg_score": 40.9,
+      "avg_score": 40.8,
       "breaking": 1,
       "commercial_interest": false,
       "cve_items": 5,

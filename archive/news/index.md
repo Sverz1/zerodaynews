@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-31T13:56:39.025488Z
-- Notizie: 2203 · selezionate: 2037 · scartate: 166
+- Snapshot: 2026-12-31T14:01:21.049236Z
+- Notizie: 2204 · selezionate: 2037 · scartate: 167
 - Notizie con PoC: 174 · link PoC archiviati: 4893
 - PoC locali: 1424
 
 ## Giorni
 
-- [2026-12-31](2026-12-31.md) — 42 notizie
+- [2026-12-31](2026-12-31.md) — 43 notizie
 - [2026-12-30](2026-12-30.md) — 88 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
@@ -67,7 +67,7 @@
 
 ## Categorie
 
-- **ai** — 530 notizie
+- **ai** — 531 notizie
 - **altro** — 89 notizie
 - **analisi** — 2 notizie
 - **breach** — 419 notizie
@@ -84,7 +84,7 @@
 - **ricerca** — 267 notizie
 - **supply** — 57 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 946 notizie
+- **vulnerabilita** — 947 notizie
 - **webapp** — 316 notizie
 
 ## Fonti
@@ -102,7 +102,7 @@
 - **crowdstrike** — 14 notizie
 - **cyberscoop** — 30 notizie
 - **cybersecurity360** — 61 notizie
-- **darkreading** — 75 notizie
+- **darkreading** — 76 notizie
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 42 notizie
 - **githubsecurity** — 5 notizie
@@ -528,6 +528,7 @@
 | [2026-12-31](2026-12-31.md) | Selezionata | difesa | cyberscoop | The velocity gap: AI’s cybersecurity risk is hiding in plain sight |
 | [2026-12-31](2026-12-31.md) | Selezionata | identita | helpnet | The identity security blind spots attackers are counting on |
 | [2026-12-31](2026-12-31.md) | Selezionata | policy | wired | The QR Code Backlash Is Back |
+| [2026-12-31](2026-12-31.md) | Scartata | vulnerabilita | darkreading | The Good News: Cybersecurity's Bright Spots in 2026 |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | record | Spanish soccer federation hit by cyberattack ahead of winter transfer window |
 | [2026-12-31](2026-12-31.md) | Scartata | ricerca | sansisc | SANS Wouldn't Fire Me, So I Fired Myself, (Thu, Dec 31st) |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | osssec | Re: The GNU C Library security advisories update for 2026-12-08 |
