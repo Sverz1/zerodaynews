@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-31T01:24:49Z
+Generated: 2026-12-31T01:34:14Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -8,7 +8,7 @@ Generated: 2026-12-31T01:24:49Z
 | BleepingComputer (bleeping_gnews) | aggregator | discovery | 203 | 186 | 17 | 0 | 0 | 0 | 28.3 | 34 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 160 | 151 | 9 | 0 | 0 | 0 | 28.1 | 21 |
 | oss-sec (osssec) | community | supplemental | 134 | 130 | 4 | 0 | 0 | 6 | 48.3 | 6 |
-| The Hacker News (thn) | specialist_press | supplemental | 130 | 129 | 1 | 3 | 11 | 20 | 42.2 | 28 |
+| The Hacker News (thn) | specialist_press | supplemental | 130 | 129 | 1 | 3 | 11 | 20 | 42.1 | 28 |
 | CISA KEV (kev) | authority | core | 96 | 96 | 0 | 0 | 7 | 61 | 73.6 | 10 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 75 | 70 | 5 | 0 | 1 | 1 | 30.8 | 4 |
 | Security Affairs (securityaffairs) | independent_press | supplemental | 67 | 62 | 5 | 2 | 8 | 13 | 40.2 | 17 |
@@ -26,7 +26,7 @@ Generated: 2026-12-31T01:24:49Z
 | Hackread (hackread) | independent_press | supplemental | 38 | 29 | 9 | 0 | 0 | 1 | 25.8 | 4 |
 | Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 34 | 29 | 5 | 0 | 0 | 0 | 25.0 | 6 |
 | Wired Security (wired) | independent_press | supplemental | 32 | 29 | 3 | 0 | 0 | 0 | 25.6 | 0 |
-| The Cyber Express (thecyberexpress) | independent_press | supplemental | 26 | 25 | 1 | 1 | 3 | 4 | 39.8 | 7 |
+| The Cyber Express (thecyberexpress) | independent_press | supplemental | 26 | 25 | 1 | 1 | 3 | 4 | 39.7 | 7 |
 | Sysdig (sysdig) | commercial_research | supplemental | 26 | 24 | 2 | 0 | 0 | 4 | 33.5 | 4 |
 | BleepingComputer Mobile (bleeping_mobile) | specialist_press | supplemental | 23 | 22 | 1 | 0 | 0 | 0 | 32.3 | 15 |
 | Unit 42 (unit42) | commercial_research | supplemental | 21 | 20 | 1 | 0 | 1 | 2 | 34.8 | 3 |
