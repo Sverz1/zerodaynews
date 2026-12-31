@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-31T16:20:50.409727Z
-- Notizie: 2217 · selezionate: 2048 · scartate: 169
-- Notizie con PoC: 175 · link PoC archiviati: 4896
-- PoC locali: 1424
+- Snapshot: 2026-12-31T16:31:10.686525Z
+- Notizie: 2218 · selezionate: 2049 · scartate: 169
+- Notizie con PoC: 176 · link PoC archiviati: 4898
+- PoC locali: 1426
 
 ## Giorni
 
-- [2026-12-31](2026-12-31.md) — 55 notizie
+- [2026-12-31](2026-12-31.md) — 56 notizie
 - [2026-12-30](2026-12-30.md) — 88 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
@@ -80,11 +80,11 @@
 - **network** — 228 notizie
 - **ot** — 50 notizie
 - **policy** — 171 notizie
-- **redteam** — 693 notizie
+- **redteam** — 694 notizie
 - **ricerca** — 268 notizie
 - **supply** — 57 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 951 notizie
+- **vulnerabilita** — 952 notizie
 - **webapp** — 317 notizie
 
 ## Fonti
@@ -114,7 +114,7 @@
 - **infosecuritymag** — 221 notizie
 - **intruder** — 5 notizie
 - **jfrog** — 10 notizie
-- **kev** — 96 notizie
+- **kev** — 97 notizie
 - **krebsonsecurity** — 12 notizie
 - **malwarebytes** — 35 notizie
 - **metasploit** — 7 notizie
@@ -443,6 +443,7 @@
 - **CVE-2026-160616** — 2 notizie
 - **CVE-2026-160618** — 2 notizie
 - **CVE-2026-160619** — 2 notizie
+- **CVE-2026-160777** — 1 notizie
 - **CVE-2026-160795** — 1 notizie
 - **CVE-2026-160917** — 1 notizie
 - **CVE-2026-161211** — 2 notizie
@@ -557,6 +558,7 @@
 | [2026-12-31](2026-12-31.md) | Selezionata | difesa | cybersecurity360 | Crittografia post-quantistica, il Nist accorcia i tempi per le imprese |
 | [2026-12-31](2026-12-31.md) | Selezionata | difesa | helpnet | Chicane: Open-source deception proxy for AI attackers |
 | [2026-12-31](2026-12-31.md) | Selezionata | altro | hackernews | ChatGPT Desktop uploads local code with training and analytics off |
+| [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | kev | CISA KEV: Halo Service Solutions HaloPSA - CVE-2026-160777 |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | thn | CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut |
 | [2026-12-31](2026-12-31.md) | Selezionata | difesa | cybersecurity360 | Attacco ad Alpitour, il falso hotel conosce i dettagli della vacanza |
 | [2026-12-31](2026-12-31.md) | Selezionata | breach | thecyberexpress | Anthropic Cyberattack Fails Day After Google Gemini Breach, Says Dario Amodei |
