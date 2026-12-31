@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-31T12:41:08.910898Z
-- Notizie: 2200 · selezionate: 2036 · scartate: 164
+- Snapshot: 2026-12-31T12:50:54.672093Z
+- Notizie: 2201 · selezionate: 2037 · scartate: 164
 - Notizie con PoC: 172 · link PoC archiviati: 4874
 - PoC locali: 1417
 
 ## Giorni
 
-- [2026-12-31](2026-12-31.md) — 39 notizie
+- [2026-12-31](2026-12-31.md) — 40 notizie
 - [2026-12-30](2026-12-30.md) — 88 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
@@ -73,7 +73,7 @@
 - **breach** — 419 notizie
 - **cloud** — 231 notizie
 - **crypto** — 150 notizie
-- **difesa** — 393 notizie
+- **difesa** — 394 notizie
 - **identita** — 173 notizie
 - **malware** — 725 notizie
 - **mobile** — 105 notizie
@@ -101,7 +101,7 @@
 - **cloudflareblog** — 15 notizie
 - **crowdstrike** — 14 notizie
 - **cyberscoop** — 30 notizie
-- **cybersecurity360** — 60 notizie
+- **cybersecurity360** — 61 notizie
 - **darkreading** — 75 notizie
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 42 notizie
@@ -543,6 +543,7 @@
 | [2026-12-31](2026-12-31.md) | Selezionata | policy | record | European banks shut off online services as cyberattacks surge |
 | [2026-12-31](2026-12-31.md) | Selezionata | difesa | malwarebytes | Encryption in 2027: How safe is your data? |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | cybersecurity360 | DORA: quali test fare, con quali priorità e periodicità |
+| [2026-12-31](2026-12-31.md) | Selezionata | difesa | cybersecurity360 | Crittografia post-quantistica, il Nist accorcia i tempi per le imprese |
 | [2026-12-31](2026-12-31.md) | Selezionata | difesa | helpnet | Chicane: Open-source deception proxy for AI attackers |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | thn | CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut |
 | [2026-12-31](2026-12-31.md) | Selezionata | difesa | cybersecurity360 | Attacco ad Alpitour, il falso hotel conosce i dettagli della vacanza |
