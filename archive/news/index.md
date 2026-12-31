@@ -1,9 +1,9 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-31T07:40:58.035935Z
-- Notizie: 2177 · selezionate: 2014 · scartate: 163
-- Notizie con PoC: 172 · link PoC archiviati: 4848
-- PoC locali: 1409
+- Snapshot: 2026-12-31T07:50:57.635595Z
+- Notizie: 2177 · selezionate: 2013 · scartate: 164
+- Notizie con PoC: 172 · link PoC archiviati: 4878
+- PoC locali: 1417
 
 ## Giorni
 
@@ -583,7 +583,7 @@
 | [2026-12-30](2026-12-30.md) | Selezionata | difesa | cybersecurity360 | Cyber security in Europa: cosa cambia tra CSA, RED e CRA |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | thecyberexpress | Cyber Incidents at RBI-Regulated Entities More Than Double to 384 in 2026 as Losses Hit ₹419 Crore |
 | [2026-12-30](2026-12-30.md) | Selezionata | altro | hackernews | Cryptography's Main-Character-Syndrome Problem |
-| [2026-12-30](2026-12-30.md) | Selezionata | ricerca | hackernews | Cryptographic Algorithm Transitions |
+| [2026-12-30](2026-12-30.md) | Scartata | ricerca | hackernews | Cryptographic Algorithm Transitions |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | securityweek_gnews | Critical ByteDance AI Agent Vulnerability Exploited in Attacks |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | certagid | Contrasto comportamentale agli attacchi agentici |
 | [2026-12-30](2026-12-30.md) | Selezionata | policy | cybersecurity360 | Compliance GDPR e business: non percorsi paralleli, ma convergenti |
