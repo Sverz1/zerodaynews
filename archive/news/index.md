@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-31T14:10:49.878951Z
-- Notizie: 2206 · selezionate: 2039 · scartate: 167
+- Snapshot: 2026-12-31T14:20:51.624499Z
+- Notizie: 2207 · selezionate: 2039 · scartate: 168
 - Notizie con PoC: 174 · link PoC archiviati: 4893
 - PoC locali: 1424
 
 ## Giorni
 
-- [2026-12-31](2026-12-31.md) — 44 notizie
+- [2026-12-31](2026-12-31.md) — 45 notizie
 - [2026-12-30](2026-12-30.md) — 88 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
@@ -67,8 +67,8 @@
 
 ## Categorie
 
-- **ai** — 531 notizie
-- **altro** — 89 notizie
+- **ai** — 532 notizie
+- **altro** — 90 notizie
 - **analisi** — 2 notizie
 - **breach** — 419 notizie
 - **cloud** — 231 notizie
@@ -106,7 +106,7 @@
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 42 notizie
 - **githubsecurity** — 5 notizie
-- **hackernews** — 91 notizie
+- **hackernews** — 92 notizie
 - **hackread** — 39 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 72 notizie
@@ -555,6 +555,7 @@
 | [2026-12-31](2026-12-31.md) | Selezionata | policy | hackernews | Anthropic Claude Desktop Privacy Class Action Complaint |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | thn | Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | thn | AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure |
+| [2026-12-31](2026-12-31.md) | Scartata | altro | hackernews | 4chan has now banned real pornography site-wide |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | rustypaste <= 0.18.1: incomplete fix for CVE-2026-90774 and sibling path traversal (fixed in v0.18.2, vciy-2026-0001) |
 | [2026-12-30](2026-12-30.md) | Selezionata | breach | securityweek_gnews | ezTaxReturn Data Breach Impacts 2.6 Million People |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | securityaffairs | Wyoming Declares Cyber Emergency After Wave of Attacks on State Systems |

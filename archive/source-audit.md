@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-31T14:13:18Z
+Generated: 2026-12-31T14:23:43Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -12,9 +12,9 @@ Generated: 2026-12-31T14:13:18Z
 | CISA KEV (kev) | authority | core | 96 | 96 | 0 | 0 | 4 | 62 | 73.5 | 10 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 76 | 70 | 6 | 0 | 1 | 1 | 30.4 | 4 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 72 | 63 | 9 | 0 | 2 | 2 | 27.9 | 6 |
-| Security Affairs (securityaffairs) | independent_press | supplemental | 68 | 63 | 5 | 2 | 8 | 13 | 39.9 | 18 |
+| Security Affairs (securityaffairs) | independent_press | supplemental | 68 | 63 | 5 | 2 | 8 | 13 | 39.8 | 18 |
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 61 | 54 | 7 | 0 | 0 | 0 | 28.9 | 3 |
-| Hacker News (hackernews) | aggregator | discovery | 91 | 53 | 38 | 0 | 0 | 0 | 14.4 | 7 |
+| Hacker News (hackernews) | aggregator | discovery | 92 | 53 | 39 | 0 | 0 | 0 | 14.3 | 7 |
 | The Register (theregister) | independent_press | supplemental | 56 | 51 | 5 | 0 | 2 | 3 | 32.5 | 9 |
 | The Record (record) | independent_press | supplemental | 48 | 47 | 1 | 0 | 0 | 1 | 33.7 | 9 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 51 | 45 | 6 | 0 | 0 | 0 | 26.4 | 5 |
