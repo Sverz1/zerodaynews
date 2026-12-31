@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T01:13:19Z",
+  "generatedAt": "2026-12-31T01:24:49Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 29.0,
@@ -382,15 +382,15 @@
       "weight": 48
     },
     "hackread": {
-      "avg_score": 26.5,
+      "avg_score": 25.8,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
-      "discarded": 8,
+      "discarded": 9,
       "hot": 0,
-      "items": 37,
+      "items": 38,
       "kept": 29,
-      "kept_ratio": 0.784,
+      "kept_ratio": 0.763,
       "kind": "independent_press",
       "name": "Hackread",
       "poc_items": 1,
@@ -1072,8 +1072,8 @@
       "cve_items": 24,
       "discarded": 1,
       "hot": 11,
-      "items": 129,
-      "kept": 128,
+      "items": 130,
+      "kept": 129,
       "kept_ratio": 0.992,
       "kind": "specialist_press",
       "name": "The Hacker News",

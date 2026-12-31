@@ -1,15 +1,15 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-31T01:10:58.903621Z
-- Notizie: 2157 · selezionate: 1995 · scartate: 162
+- Snapshot: 2026-12-31T01:20:59.684557Z
+- Notizie: 2159 · selezionate: 1996 · scartate: 163
 - Notizie con PoC: 169 · link PoC archiviati: 4809
 - PoC locali: 1377
 
 ## Giorni
 
-- [2026-12-31](2026-12-31.md) — 1 notizie
+- [2026-12-31](2026-12-31.md) — 2 notizie
 - [2026-12-30](2026-12-30.md) — 85 notizie
-- [2026-12-29](2026-12-29.md) — 115 notizie
+- [2026-12-29](2026-12-29.md) — 116 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
@@ -67,15 +67,15 @@
 
 ## Categorie
 
-- **ai** — 514 notizie
+- **ai** — 515 notizie
 - **altro** — 89 notizie
 - **analisi** — 2 notizie
 - **breach** — 411 notizie
-- **cloud** — 223 notizie
+- **cloud** — 224 notizie
 - **crypto** — 139 notizie
-- **difesa** — 382 notizie
+- **difesa** — 383 notizie
 - **identita** — 167 notizie
-- **malware** — 716 notizie
+- **malware** — 717 notizie
 - **mobile** — 100 notizie
 - **network** — 223 notizie
 - **ot** — 50 notizie
@@ -107,7 +107,7 @@
 - **fulldisclosure** — 42 notizie
 - **githubsecurity** — 5 notizie
 - **hackernews** — 87 notizie
-- **hackread** — 37 notizie
+- **hackread** — 38 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 69 notizie
 - **helpnet_mobile** — 6 notizie
@@ -141,7 +141,7 @@
 - **thecyberexpress** — 26 notizie
 - **thedfirreport** — 1 notizie
 - **theregister** — 55 notizie
-- **thn** — 129 notizie
+- **thn** — 130 notizie
 - **trailofbits** — 9 notizie
 - **unit42** — 21 notizie
 - **watchtowr** — 1 notizie
@@ -507,6 +507,7 @@
 | Data | Stato | Categoria | Fonte | Titolo |
 | --- | --- | --- | --- | --- |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | hackread | Google Confirms Hackers Stole Code From Two Gemini 4 AI Models |
+| [2026-12-31](2026-12-31.md) | Selezionata | malware | thn | AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | rustypaste <= 0.18.1: incomplete fix for CVE-2026-90774 and sibling path traversal (fixed in v0.18.2, vciy-2026-0001) |
 | [2026-12-30](2026-12-30.md) | Selezionata | breach | securityweek_gnews | ezTaxReturn Data Breach Impacts 2.6 Million People |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | securityaffairs | Wyoming Declares Cyber Emergency After Wave of Attacks on State Systems |
@@ -612,6 +613,7 @@
 | [2026-12-29](2026-12-29.md) | Selezionata | altro | hackernews | Troomi: "Military-grade security" for kids, zero-grade security in practice |
 | [2026-12-29](2026-12-29.md) | Scartata | malware | wired | The Worst Hacks of 2026 |
 | [2026-12-29](2026-12-29.md) | Scartata | cloud | hackread | The Best Cloud Container Runtime Protection Tools (and How Each Responds to Threats) |
+| [2026-12-29](2026-12-29.md) | Scartata | cloud | hackread | The Best Cloud Container Runtime Protection Tools (How Each Responds to Threats) |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | record | Testing environment for two AI models penetrated by attacker, Google says |
 | [2026-12-29](2026-12-29.md) | Selezionata | difesa | osssec | Template-Toolkit versions before 3.107 for Perl (43 CVEs) |
 | [2026-12-29](2026-12-29.md) | Selezionata | mobile | fulldisclosure | Telegram for iOS 13.5/13.5.1: MP4 reachability and stock-client impact of FFmpeg CVE-2026-131060 |
