@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T08:46:39Z",
+  "generatedAt": "2026-12-31T08:54:29Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.8,
@@ -268,7 +268,7 @@
       "weight": 78
     },
     "darkreading": {
-      "avg_score": 30.8,
+      "avg_score": 30.7,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
@@ -306,7 +306,7 @@
       "weight": 68
     },
     "fulldisclosure": {
-      "avg_score": 29.2,
+      "avg_score": 29.1,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
@@ -610,7 +610,7 @@
       "weight": 72
     },
     "microsoft_security": {
-      "avg_score": 35.1,
+      "avg_score": 35.0,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 2,
