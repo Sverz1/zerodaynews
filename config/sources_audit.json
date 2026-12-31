@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-31T21:24:24Z",
+  "generatedAt": "2026-12-31T21:35:33Z",
   "sources": {
     "agendadigitale": {
-      "avg_score": 28.6,
+      "avg_score": 28.5,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -59,15 +59,15 @@
       "weight": 72
     },
     "bleeping_gnews": {
-      "avg_score": 27.8,
+      "avg_score": 27.9,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
       "discarded": 19,
       "hot": 0,
-      "items": 212,
-      "kept": 193,
-      "kept_ratio": 0.91,
+      "items": 213,
+      "kept": 194,
+      "kept_ratio": 0.911,
       "kind": "aggregator",
       "name": "BleepingComputer",
       "poc_items": 0,
@@ -667,22 +667,22 @@
       "weight": 84
     },
     "osssec": {
-      "avg_score": 47.7,
+      "avg_score": 47.6,
       "breaking": 0,
       "commercial_interest": false,
-      "cve_items": 104,
+      "cve_items": 110,
       "discarded": 3,
       "hot": 0,
-      "items": 137,
-      "kept": 134,
-      "kept_ratio": 0.978,
+      "items": 144,
+      "kept": 141,
+      "kept_ratio": 0.979,
       "kind": "community",
       "name": "oss-sec",
       "poc_items": 7,
-      "primary_stories": 3,
+      "primary_stories": 4,
       "role": "community",
       "status": "supplemental",
-      "stories": 6,
+      "stories": 7,
       "weight": 62
     },
     "portswiggerresearch": {
