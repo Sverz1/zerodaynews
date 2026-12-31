@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-31T00:20:49.394230Z
-- Notizie: 2154 · selezionate: 1993 · scartate: 161
+- Snapshot: 2026-12-31T00:31:10.649593Z
+- Notizie: 2155 · selezionate: 1994 · scartate: 161
 - Notizie con PoC: 169 · link PoC archiviati: 4809
 - PoC locali: 1377
 
 ## Giorni
 
-- [2026-12-30](2026-12-30.md) — 83 notizie
+- [2026-12-30](2026-12-30.md) — 84 notizie
 - [2026-12-29](2026-12-29.md) — 115 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
@@ -67,11 +67,11 @@
 ## Categorie
 
 - **ai** — 513 notizie
-- **altro** — 87 notizie
+- **altro** — 88 notizie
 - **analisi** — 2 notizie
 - **breach** — 411 notizie
 - **cloud** — 223 notizie
-- **crypto** — 138 notizie
+- **crypto** — 139 notizie
 - **difesa** — 382 notizie
 - **identita** — 166 notizie
 - **malware** — 715 notizie
@@ -105,7 +105,7 @@
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 42 notizie
 - **githubsecurity** — 5 notizie
-- **hackernews** — 85 notizie
+- **hackernews** — 86 notizie
 - **hackread** — 36 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 69 notizie
@@ -557,6 +557,7 @@
 | [2026-12-30](2026-12-30.md) | Selezionata | breach | securityaffairs | Cybercrime in 2026: An Industry That Keeps Breaking Records |
 | [2026-12-30](2026-12-30.md) | Selezionata | difesa | cybersecurity360 | Cyber security in Europa: cosa cambia tra CSA, RED e CRA |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | thecyberexpress | Cyber Incidents at RBI-Regulated Entities More Than Double to 384 in 2026 as Losses Hit ₹419 Crore |
+| [2026-12-30](2026-12-30.md) | Selezionata | altro | hackernews | Cryptography's Main-Character-Syndrome Problem |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | certagid | Contrasto comportamentale agli attacchi agentici |
 | [2026-12-30](2026-12-30.md) | Selezionata | policy | cybersecurity360 | Compliance GDPR e business: non percorsi paralleli, ma convergenti |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | helpnet | Companies gave AI agents power they’re struggling to take back |
