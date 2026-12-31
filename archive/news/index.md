@@ -1,14 +1,14 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-31T04:31:16.305713Z
-- Notizie: 2163 · selezionate: 2000 · scartate: 163
+- Snapshot: 2026-12-31T04:40:51.577835Z
+- Notizie: 2164 · selezionate: 2001 · scartate: 163
 - Notizie con PoC: 170 · link PoC archiviati: 4825
 - PoC locali: 1389
 
 ## Giorni
 
 - [2026-12-31](2026-12-31.md) — 7 notizie
-- [2026-12-30](2026-12-30.md) — 84 notizie
+- [2026-12-30](2026-12-30.md) — 85 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
@@ -84,7 +84,7 @@
 - **ricerca** — 264 notizie
 - **supply** — 56 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 930 notizie
+- **vulnerabilita** — 931 notizie
 - **webapp** — 311 notizie
 
 ## Fonti
@@ -131,7 +131,7 @@
 - **sansisc** — 13 notizie
 - **securelist** — 14 notizie
 - **securityaffairs** — 67 notizie
-- **securityweek_gnews** — 160 notizie
+- **securityweek_gnews** — 161 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 21 notizie
 - **sonatype** — 12 notizie
@@ -518,6 +518,7 @@
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | rustypaste <= 0.18.1: incomplete fix for CVE-2026-90774 and sibling path traversal (fixed in v0.18.2, vciy-2026-0001) |
 | [2026-12-30](2026-12-30.md) | Selezionata | breach | securityweek_gnews | ezTaxReturn Data Breach Impacts 2.6 Million People |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | securityaffairs | Wyoming Declares Cyber Emergency After Wave of Attacks on State Systems |
+| [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | securityweek_gnews | Wyoming Becomes Fourth State to Declare Cyber Emergency in December |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | cybersecurity360 | Worm basati sull’AI: le potenzialità e i tempi per prepararsi all’ultima minaccia |
 | [2026-12-30](2026-12-30.md) | Selezionata | altro | darkreading | Why One-Size-Fits-All AI Governance Fails in APAC |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | thn | Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls |

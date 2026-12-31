@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T04:33:49Z",
+  "generatedAt": "2026-12-31T04:43:18Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.9,
@@ -872,7 +872,7 @@
       "primary_stories": 5,
       "role": "reporting",
       "status": "supplemental",
-      "stories": 17,
+      "stories": 18,
       "weight": 82
     },
     "securityweek_gnews": {
@@ -882,16 +882,16 @@
       "cve_items": 0,
       "discarded": 9,
       "hot": 0,
-      "items": 160,
-      "kept": 151,
+      "items": 161,
+      "kept": 152,
       "kept_ratio": 0.944,
       "kind": "aggregator",
       "name": "SecurityWeek",
       "poc_items": 0,
-      "primary_stories": 11,
+      "primary_stories": 12,
       "role": "discovery",
       "status": "discovery",
-      "stories": 21,
+      "stories": 22,
       "weight": 48
     },
     "sentinellabs": {
@@ -1009,7 +1009,7 @@
       "weight": 72
     },
     "thecyberexpress": {
-      "avg_score": 39.7,
+      "avg_score": 39.6,
       "breaking": 1,
       "commercial_interest": false,
       "cve_items": 4,
