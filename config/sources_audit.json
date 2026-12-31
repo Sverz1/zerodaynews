@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T04:43:18Z",
+  "generatedAt": "2026-12-31T04:53:31Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.9,
@@ -249,7 +249,7 @@
       "weight": 82
     },
     "cybersecurity360": {
-      "avg_score": 29.1,
+      "avg_score": 29.0,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -667,18 +667,18 @@
       "weight": 84
     },
     "osssec": {
-      "avg_score": 48.2,
+      "avg_score": 48.3,
       "breaking": 0,
       "commercial_interest": false,
-      "cve_items": 103,
+      "cve_items": 104,
       "discarded": 4,
       "hot": 0,
-      "items": 134,
-      "kept": 130,
-      "kept_ratio": 0.97,
+      "items": 136,
+      "kept": 132,
+      "kept_ratio": 0.971,
       "kind": "community",
       "name": "oss-sec",
-      "poc_items": 6,
+      "poc_items": 7,
       "primary_stories": 3,
       "role": "community",
       "status": "supplemental",

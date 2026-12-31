@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-31T04:40:51.577835Z
-- Notizie: 2164 · selezionate: 2001 · scartate: 163
-- Notizie con PoC: 170 · link PoC archiviati: 4825
-- PoC locali: 1389
+- Snapshot: 2026-12-31T04:50:52.615799Z
+- Notizie: 2166 · selezionate: 2003 · scartate: 163
+- Notizie con PoC: 171 · link PoC archiviati: 4833
+- PoC locali: 1394
 
 ## Giorni
 
-- [2026-12-31](2026-12-31.md) — 7 notizie
+- [2026-12-31](2026-12-31.md) — 9 notizie
 - [2026-12-30](2026-12-30.md) — 85 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
@@ -71,20 +71,20 @@
 - **altro** — 89 notizie
 - **analisi** — 2 notizie
 - **breach** — 413 notizie
-- **cloud** — 225 notizie
+- **cloud** — 226 notizie
 - **crypto** — 141 notizie
-- **difesa** — 383 notizie
+- **difesa** — 384 notizie
 - **identita** — 169 notizie
 - **malware** — 719 notizie
 - **mobile** — 100 notizie
 - **network** — 223 notizie
 - **ot** — 50 notizie
 - **policy** — 167 notizie
-- **redteam** — 683 notizie
+- **redteam** — 685 notizie
 - **ricerca** — 264 notizie
 - **supply** — 56 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 931 notizie
+- **vulnerabilita** — 933 notizie
 - **webapp** — 311 notizie
 
 ## Fonti
@@ -121,7 +121,7 @@
 - **metasploit_blog** — 4 notizie
 - **microsoft_security** — 18 notizie
 - **offsec** — 16 notizie
-- **osssec** — 134 notizie
+- **osssec** — 136 notizie
 - **portswiggerresearch** — 10 notizie
 - **projectdiscovery** — 1 notizie
 - **projectzero** — 4 notizie
@@ -421,7 +421,7 @@
 - **CVE-2026-156983** — 1 notizie
 - **CVE-2026-157519** — 1 notizie
 - **CVE-2026-157642** — 2 notizie
-- **CVE-2026-157840** — 3 notizie
+- **CVE-2026-157840** — 4 notizie
 - **CVE-2026-157853** — 1 notizie
 - **CVE-2026-157854** — 1 notizie
 - **CVE-2026-158426** — 1 notizie
@@ -503,14 +503,17 @@
 - **CVE-2026-94182** — 3 notizie
 - **CVE-2026-95690** — 1 notizie
 - **CVE-2026-98432** — 2 notizie
+- **CVE-2026-99288** — 1 notizie
 
 ## Indice notizie
 
 | Data | Stato | Categoria | Fonte | Titolo |
 | --- | --- | --- | --- | --- |
+| [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | osssec | lz4 1.12.0 released with security fixes |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | tenable | glib*hit, ConfusedTCP, BunkerBuster and RootRelic: Frequently asked questions about four Linux vulnerabilities |
 | [2026-12-31](2026-12-31.md) | Selezionata | breach | thn | Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts |
 | [2026-12-31](2026-12-31.md) | Scartata | vulnerabilita | osssec | Re: The GNU C Library security advisories update for 2026-12-08 |
+| [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | osssec | Re: NoisyTCP - CVE-2026-99288 (Was Re: [oss-security] Backports available - cBPF JIT spray hardening) |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | hackread | New RPG Stealer Mac Malware Disguises Itself as Google Chrome Updates |
 | [2026-12-31](2026-12-31.md) | Selezionata | ricerca | thn | NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | hackread | Google Confirms Hackers Stole Code From Two Gemini 4 AI Models |
