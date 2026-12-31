@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-31T20:44:28Z
+Generated: 2026-12-31T20:53:35Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -12,7 +12,7 @@ Generated: 2026-12-31T20:44:28Z
 | CISA KEV (kev) | authority | core | 97 | 97 | 0 | 0 | 4 | 63 | 73.5 | 11 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 77 | 71 | 6 | 0 | 1 | 1 | 30.3 | 4 |
 | Security Affairs (securityaffairs) | independent_press | supplemental | 70 | 65 | 5 | 3 | 9 | 14 | 40.5 | 18 |
-| Help Net Security (helpnet) | specialist_press | supplemental | 72 | 63 | 9 | 0 | 2 | 2 | 27.8 | 6 |
+| Help Net Security (helpnet) | specialist_press | supplemental | 72 | 63 | 9 | 0 | 2 | 2 | 27.7 | 6 |
 | Hacker News (hackernews) | aggregator | discovery | 96 | 56 | 40 | 0 | 0 | 0 | 14.2 | 7 |
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 61 | 54 | 7 | 0 | 0 | 0 | 28.6 | 3 |
 | The Register (theregister) | independent_press | supplemental | 57 | 52 | 5 | 0 | 2 | 3 | 32.5 | 9 |
@@ -21,7 +21,7 @@ Generated: 2026-12-31T20:44:28Z
 | Full Disclosure (fulldisclosure) | community | supplemental | 42 | 42 | 0 | 0 | 0 | 1 | 28.7 | 2 |
 | Wiz (wiz) | commercial_research | supplemental | 47 | 41 | 6 | 0 | 2 | 5 | 31.5 | 4 |
 | CISA (cisa) | authority | core | 33 | 33 | 0 | 4 | 8 | 11 | 67.0 | 6 |
-| CyberScoop (cyberscoop) | independent_press | supplemental | 32 | 32 | 0 | 0 | 0 | 0 | 32.0 | 4 |
+| CyberScoop (cyberscoop) | independent_press | supplemental | 32 | 32 | 0 | 0 | 0 | 0 | 31.9 | 4 |
 | Hackread (hackread) | independent_press | supplemental | 41 | 32 | 9 | 0 | 0 | 1 | 26.7 | 5 |
 | Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 31 | 31 | 0 | 0 | 0 | 0 | 28.6 | 2 |
 | Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 35 | 30 | 5 | 0 | 0 | 0 | 25.1 | 6 |
@@ -33,7 +33,7 @@ Generated: 2026-12-31T20:44:28Z
 | Check Point Research (checkpoint) | commercial_research | supplemental | 18 | 18 | 0 | 0 | 1 | 2 | 32.8 | 1 |
 | Rapid7 (rapid7) | commercial_research | supplemental | 21 | 18 | 3 | 0 | 4 | 7 | 46.3 | 2 |
 | CERT-AGID (certagid) | authority | core | 16 | 16 | 0 | 0 | 0 | 0 | 34.6 | 0 |
-| Microsoft Security (microsoft_security) | official_vendor | core | 18 | 16 | 2 | 0 | 1 | 2 | 35.0 | 1 |
+| Microsoft Security (microsoft_security) | official_vendor | core | 19 | 16 | 3 | 0 | 1 | 2 | 33.3 | 1 |
 | Snyk (snyk) | commercial_research | supplemental | 21 | 15 | 6 | 0 | 0 | 0 | 21.5 | 1 |
 | Cisco Talos (talos) | commercial_research | supplemental | 15 | 15 | 0 | 0 | 1 | 2 | 36.5 | 0 |
 | OffSec (offsec) | research | supplemental | 16 | 14 | 2 | 0 | 0 | 1 | 29.8 | 1 |

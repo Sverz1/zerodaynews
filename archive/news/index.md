@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-31T20:41:04.073861Z
-- Notizie: 2233 · selezionate: 2062 · scartate: 171
+- Snapshot: 2026-12-31T20:50:47.838297Z
+- Notizie: 2234 · selezionate: 2062 · scartate: 172
 - Notizie con PoC: 177 · link PoC archiviati: 4900
 - PoC locali: 1426
 
 ## Giorni
 
-- [2026-12-31](2026-12-31.md) — 70 notizie
+- [2026-12-31](2026-12-31.md) — 71 notizie
 - [2026-12-30](2026-12-30.md) — 89 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
@@ -67,7 +67,7 @@
 
 ## Categorie
 
-- **ai** — 540 notizie
+- **ai** — 541 notizie
 - **altro** — 95 notizie
 - **analisi** — 2 notizie
 - **breach** — 429 notizie
@@ -75,7 +75,7 @@
 - **crypto** — 153 notizie
 - **difesa** — 399 notizie
 - **identita** — 175 notizie
-- **malware** — 736 notizie
+- **malware** — 737 notizie
 - **mobile** — 106 notizie
 - **network** — 228 notizie
 - **ot** — 50 notizie
@@ -84,7 +84,7 @@
 - **ricerca** — 272 notizie
 - **supply** — 58 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 956 notizie
+- **vulnerabilita** — 957 notizie
 - **webapp** — 318 notizie
 
 ## Fonti
@@ -119,7 +119,7 @@
 - **malwarebytes** — 35 notizie
 - **metasploit** — 7 notizie
 - **metasploit_blog** — 4 notizie
-- **microsoft_security** — 18 notizie
+- **microsoft_security** — 19 notizie
 - **offsec** — 16 notizie
 - **osssec** — 137 notizie
 - **portswiggerresearch** — 10 notizie
@@ -568,6 +568,7 @@
 | [2026-12-31](2026-12-31.md) | Selezionata | altro | hackernews | Claude Sift Beacon Evidence |
 | [2026-12-31](2026-12-31.md) | Selezionata | difesa | helpnet | Chicane: Open-source deception proxy for AI attackers |
 | [2026-12-31](2026-12-31.md) | Selezionata | altro | hackernews | ChatGPT Desktop uploads local code with training and analytics off |
+| [2026-12-31](2026-12-31.md) | Scartata | malware | microsoft_security | Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | kev | CISA KEV: Halo Service Solutions HaloPSA - CVE-2026-160777 |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | thn | CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | cisa | CISA Adds One Known Exploited Vulnerability to Catalog |
