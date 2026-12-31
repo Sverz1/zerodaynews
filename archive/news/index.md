@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-31T14:20:51.624499Z
-- Notizie: 2207 · selezionate: 2039 · scartate: 168
+- Snapshot: 2026-12-31T14:31:18.803864Z
+- Notizie: 2210 · selezionate: 2042 · scartate: 168
 - Notizie con PoC: 174 · link PoC archiviati: 4893
 - PoC locali: 1424
 
 ## Giorni
 
-- [2026-12-31](2026-12-31.md) — 45 notizie
+- [2026-12-31](2026-12-31.md) — 48 notizie
 - [2026-12-30](2026-12-30.md) — 88 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
@@ -67,15 +67,15 @@
 
 ## Categorie
 
-- **ai** — 532 notizie
-- **altro** — 90 notizie
+- **ai** — 534 notizie
+- **altro** — 91 notizie
 - **analisi** — 2 notizie
-- **breach** — 419 notizie
+- **breach** — 420 notizie
 - **cloud** — 231 notizie
 - **crypto** — 151 notizie
 - **difesa** — 395 notizie
 - **identita** — 173 notizie
-- **malware** — 726 notizie
+- **malware** — 728 notizie
 - **mobile** — 105 notizie
 - **network** — 226 notizie
 - **ot** — 50 notizie
@@ -102,12 +102,12 @@
 - **crowdstrike** — 14 notizie
 - **cyberscoop** — 31 notizie
 - **cybersecurity360** — 61 notizie
-- **darkreading** — 76 notizie
+- **darkreading** — 77 notizie
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 42 notizie
 - **githubsecurity** — 5 notizie
 - **hackernews** — 92 notizie
-- **hackread** — 39 notizie
+- **hackread** — 40 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 72 notizie
 - **helpnet_mobile** — 6 notizie
@@ -127,7 +127,7 @@
 - **projectzero** — 4 notizie
 - **qualys** — 13 notizie
 - **rapid7** — 21 notizie
-- **record** — 48 notizie
+- **record** — 49 notizie
 - **sansisc** — 14 notizie
 - **securelist** — 14 notizie
 - **securityaffairs** — 68 notizie
@@ -516,6 +516,7 @@
 | [2026-12-31](2026-12-31.md) | Selezionata | breach | securityweek_gnews | Zoho Customer Data Exfiltrated in Social Engineering Attack |
 | [2026-12-31](2026-12-31.md) | Selezionata | breach | thn | Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts |
 | [2026-12-31](2026-12-31.md) | Selezionata | breach | thecyberexpress | Zoho Confirms Customer Data Exposure, Says Passwords and Application Data Are Safe |
+| [2026-12-31](2026-12-31.md) | Selezionata | altro | darkreading | Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security |
 | [2026-12-31](2026-12-31.md) | Selezionata | difesa | helpnet | Your AI agent just went rogue, and there’s probably no incident plan |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | thecyberexpress | Woolworths Cyberattack Costs Retailer A$1 Billion in Lost Sales |
 | [2026-12-31](2026-12-31.md) | Selezionata | mobile | hackernews | WhatsApp's metadata collection undermines end-to-end encryption |
@@ -544,6 +545,7 @@
 | [2026-12-31](2026-12-31.md) | Selezionata | mobile | thn | Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | hackread | Google Confirms Hackers Stole Code From Two Gemini 4 AI Models |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | thn | GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions |
+| [2026-12-31](2026-12-31.md) | Selezionata | malware | record | France pulls the plug on state websites amid ‘unprecedented’ hacks |
 | [2026-12-31](2026-12-31.md) | Selezionata | policy | record | European banks shut off online services as cyberattacks surge |
 | [2026-12-31](2026-12-31.md) | Selezionata | difesa | malwarebytes | Encryption in 2027: How safe is your data? |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | cybersecurity360 | DORA: quali test fare, con quali priorità e periodicità |
@@ -554,6 +556,7 @@
 | [2026-12-31](2026-12-31.md) | Selezionata | breach | thecyberexpress | Anthropic Cyberattack Fails Day After Google Gemini Breach, Says Dario Amodei |
 | [2026-12-31](2026-12-31.md) | Selezionata | policy | hackernews | Anthropic Claude Desktop Privacy Class Action Complaint |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | thn | Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft |
+| [2026-12-31](2026-12-31.md) | Selezionata | malware | hackread | ARTEX Cyberattack Disrupts IT Systems at 28 Orlando Health Hospitals |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | thn | AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure |
 | [2026-12-31](2026-12-31.md) | Scartata | altro | hackernews | 4chan has now banned real pornography site-wide |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | osssec | rustypaste <= 0.18.1: incomplete fix for CVE-2026-90774 and sibling path traversal (fixed in v0.18.2, vciy-2026-0001) |
