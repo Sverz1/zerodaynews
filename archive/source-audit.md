@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-31T02:04:11Z
+Generated: 2026-12-31T02:13:29Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -13,7 +13,7 @@ Generated: 2026-12-31T02:04:11Z
 | Dark Reading (darkreading) | specialist_press | supplemental | 75 | 70 | 5 | 0 | 1 | 1 | 30.8 | 4 |
 | Security Affairs (securityaffairs) | independent_press | supplemental | 67 | 62 | 5 | 2 | 8 | 13 | 40.2 | 17 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 69 | 60 | 9 | 0 | 2 | 2 | 27.7 | 6 |
-| Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 56 | 50 | 6 | 0 | 0 | 0 | 29.2 | 3 |
+| Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 56 | 50 | 6 | 0 | 0 | 0 | 29.1 | 3 |
 | Hacker News (hackernews) | aggregator | discovery | 87 | 50 | 37 | 0 | 0 | 0 | 14.8 | 6 |
 | The Register (theregister) | independent_press | supplemental | 55 | 50 | 5 | 0 | 2 | 3 | 32.4 | 9 |
 | The Record (record) | independent_press | supplemental | 46 | 45 | 1 | 0 | 0 | 1 | 34.0 | 9 |
