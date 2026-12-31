@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T08:29:11Z",
+  "generatedAt": "2026-12-31T08:34:55Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.8,
@@ -59,7 +59,7 @@
       "weight": 72
     },
     "bleeping_gnews": {
-      "avg_score": 28.2,
+      "avg_score": 28.1,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -553,7 +553,7 @@
       "weight": 78
     },
     "malwarebytes": {
-      "avg_score": 25.0,
+      "avg_score": 24.9,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -1047,15 +1047,15 @@
       "weight": 78
     },
     "theregister": {
-      "avg_score": 32.4,
+      "avg_score": 32.5,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 3,
       "discarded": 5,
       "hot": 2,
-      "items": 55,
-      "kept": 50,
-      "kept_ratio": 0.909,
+      "items": 56,
+      "kept": 51,
+      "kept_ratio": 0.911,
       "kind": "independent_press",
       "name": "The Register",
       "poc_items": 3,

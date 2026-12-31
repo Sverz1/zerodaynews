@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-31T08:20:53.099603Z
-- Notizie: 2177 · selezionate: 2013 · scartate: 164
+- Snapshot: 2026-12-31T08:31:13.973391Z
+- Notizie: 2178 · selezionate: 2014 · scartate: 164
 - Notizie con PoC: 172 · link PoC archiviati: 4874
 - PoC locali: 1417
 
 ## Giorni
 
-- [2026-12-31](2026-12-31.md) — 18 notizie
+- [2026-12-31](2026-12-31.md) — 19 notizie
 - [2026-12-30](2026-12-30.md) — 87 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
@@ -74,9 +74,9 @@
 - **cloud** — 228 notizie
 - **crypto** — 142 notizie
 - **difesa** — 388 notizie
-- **identita** — 172 notizie
-- **malware** — 721 notizie
-- **mobile** — 100 notizie
+- **identita** — 173 notizie
+- **malware** — 722 notizie
+- **mobile** — 101 notizie
 - **network** — 225 notizie
 - **ot** — 50 notizie
 - **policy** — 169 notizie
@@ -140,7 +140,7 @@
 - **tenable** — 15 notizie
 - **thecyberexpress** — 29 notizie
 - **thedfirreport** — 1 notizie
-- **theregister** — 55 notizie
+- **theregister** — 56 notizie
 - **thn** — 132 notizie
 - **trailofbits** — 9 notizie
 - **unit42** — 21 notizie
@@ -521,6 +521,7 @@
 | [2026-12-31](2026-12-31.md) | Selezionata | identita | helpnet | The identity security blind spots attackers are counting on |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | osssec | Re: The GNU C Library security advisories update for 2026-12-08 |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | osssec | Re: NoisyTCP - CVE-2026-99288 (Was Re: [oss-security] Backports available - cBPF JIT spray hardening) |
+| [2026-12-31](2026-12-31.md) | Selezionata | malware | theregister | Phishers created fake video conference to fool CEO into giving up his password |
 | [2026-12-31](2026-12-31.md) | Selezionata | policy | cybersecurity360 | Omnibus IV e GDPR: meno adempimenti e stessa accountability, cosa cambia per le aziende |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | hackread | New RPG Stealer Mac Malware Disguises Itself as Google Chrome Updates |
 | [2026-12-31](2026-12-31.md) | Selezionata | ricerca | thn | NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries |
