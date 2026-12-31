@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-31T07:31:12.804296Z
-- Notizie: 2176 · selezionate: 2012 · scartate: 164
+- Snapshot: 2026-12-31T07:40:58.035935Z
+- Notizie: 2177 · selezionate: 2014 · scartate: 163
 - Notizie con PoC: 172 · link PoC archiviati: 4848
 - PoC locali: 1409
 
 ## Giorni
 
-- [2026-12-31](2026-12-31.md) — 17 notizie
+- [2026-12-31](2026-12-31.md) — 18 notizie
 - [2026-12-30](2026-12-30.md) — 87 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
@@ -70,12 +70,12 @@
 - **ai** — 522 notizie
 - **altro** — 89 notizie
 - **analisi** — 2 notizie
-- **breach** — 415 notizie
-- **cloud** — 227 notizie
+- **breach** — 416 notizie
+- **cloud** — 228 notizie
 - **crypto** — 142 notizie
 - **difesa** — 388 notizie
 - **identita** — 172 notizie
-- **malware** — 720 notizie
+- **malware** — 721 notizie
 - **mobile** — 100 notizie
 - **network** — 225 notizie
 - **ot** — 50 notizie
@@ -84,8 +84,8 @@
 - **ricerca** — 265 notizie
 - **supply** — 56 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 936 notizie
-- **webapp** — 314 notizie
+- **vulnerabilita** — 937 notizie
+- **webapp** — 315 notizie
 
 ## Fonti
 
@@ -138,7 +138,7 @@
 - **sysdig** — 26 notizie
 - **talos** — 15 notizie
 - **tenable** — 15 notizie
-- **thecyberexpress** — 28 notizie
+- **thecyberexpress** — 29 notizie
 - **thedfirreport** — 1 notizie
 - **theregister** — 55 notizie
 - **thn** — 132 notizie
@@ -516,6 +516,7 @@
 | [2026-12-31](2026-12-31.md) | Selezionata | breach | thn | Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts |
 | [2026-12-31](2026-12-31.md) | Selezionata | breach | thecyberexpress | Zoho Confirms Customer Data Exposure, Says Passwords and Application Data Are Safe |
 | [2026-12-31](2026-12-31.md) | Selezionata | difesa | helpnet | Your AI agent just went rogue, and there’s probably no incident plan |
+| [2026-12-31](2026-12-31.md) | Selezionata | malware | thecyberexpress | Woolworths Cyberattack Costs Retailer A$1 Billion in Lost Sales |
 | [2026-12-31](2026-12-31.md) | Scartata | difesa | cybersecurity360 | VPN economica, Surfshark parte da 2,09 euro al mese: offerta invernale fino al 4 gennaio 2027 |
 | [2026-12-31](2026-12-31.md) | Selezionata | identita | helpnet | The identity security blind spots attackers are counting on |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | osssec | Re: The GNU C Library security advisories update for 2026-12-08 |
@@ -582,7 +583,7 @@
 | [2026-12-30](2026-12-30.md) | Selezionata | difesa | cybersecurity360 | Cyber security in Europa: cosa cambia tra CSA, RED e CRA |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | thecyberexpress | Cyber Incidents at RBI-Regulated Entities More Than Double to 384 in 2026 as Losses Hit ₹419 Crore |
 | [2026-12-30](2026-12-30.md) | Selezionata | altro | hackernews | Cryptography's Main-Character-Syndrome Problem |
-| [2026-12-30](2026-12-30.md) | Scartata | ricerca | hackernews | Cryptographic Algorithm Transitions |
+| [2026-12-30](2026-12-30.md) | Selezionata | ricerca | hackernews | Cryptographic Algorithm Transitions |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | securityweek_gnews | Critical ByteDance AI Agent Vulnerability Exploited in Attacks |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | certagid | Contrasto comportamentale agli attacchi agentici |
 | [2026-12-30](2026-12-30.md) | Selezionata | policy | cybersecurity360 | Compliance GDPR e business: non percorsi paralleli, ma convergenti |
