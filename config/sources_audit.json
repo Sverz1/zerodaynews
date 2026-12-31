@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T11:34:31Z",
+  "generatedAt": "2026-12-31T11:43:22Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.8,
@@ -515,7 +515,7 @@
       "weight": 72
     },
     "kev": {
-      "avg_score": 73.5,
+      "avg_score": 73.4,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 96,
@@ -553,7 +553,7 @@
       "weight": 78
     },
     "malwarebytes": {
-      "avg_score": 25.3,
+      "avg_score": 25.2,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,

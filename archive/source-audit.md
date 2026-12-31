@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-31T11:34:31Z
+Generated: 2026-12-31T11:43:22Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -9,7 +9,7 @@ Generated: 2026-12-31T11:34:31Z
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 166 | 157 | 9 | 0 | 0 | 0 | 28.1 | 22 |
 | The Hacker News (thn) | specialist_press | supplemental | 135 | 134 | 1 | 3 | 12 | 20 | 42.1 | 31 |
 | oss-sec (osssec) | community | supplemental | 136 | 133 | 3 | 0 | 0 | 7 | 48.2 | 6 |
-| CISA KEV (kev) | authority | core | 96 | 96 | 0 | 0 | 4 | 61 | 73.5 | 10 |
+| CISA KEV (kev) | authority | core | 96 | 96 | 0 | 0 | 4 | 61 | 73.4 | 10 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 75 | 70 | 5 | 0 | 1 | 1 | 30.7 | 4 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 72 | 63 | 9 | 0 | 2 | 2 | 27.9 | 6 |
 | Security Affairs (securityaffairs) | independent_press | supplemental | 68 | 63 | 5 | 2 | 8 | 13 | 39.9 | 18 |
@@ -24,7 +24,7 @@ Generated: 2026-12-31T11:34:31Z
 | Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 31 | 31 | 0 | 0 | 0 | 0 | 28.8 | 2 |
 | CyberScoop (cyberscoop) | independent_press | supplemental | 30 | 30 | 0 | 0 | 0 | 0 | 31.6 | 4 |
 | Hackread (hackread) | independent_press | supplemental | 39 | 30 | 9 | 0 | 0 | 1 | 26.1 | 5 |
-| Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 35 | 30 | 5 | 0 | 0 | 0 | 25.3 | 6 |
+| Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 35 | 30 | 5 | 0 | 0 | 0 | 25.2 | 6 |
 | Wired Security (wired) | independent_press | supplemental | 33 | 30 | 3 | 0 | 0 | 0 | 25.8 | 0 |
 | The Cyber Express (thecyberexpress) | independent_press | supplemental | 29 | 28 | 1 | 1 | 4 | 5 | 41.0 | 8 |
 | Sysdig (sysdig) | commercial_research | supplemental | 26 | 24 | 2 | 0 | 0 | 4 | 33.5 | 4 |
