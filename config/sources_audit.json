@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T17:06:12Z",
+  "generatedAt": "2026-12-31T17:13:30Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.6,
@@ -59,14 +59,14 @@
       "weight": 72
     },
     "bleeping_gnews": {
-      "avg_score": 28.1,
+      "avg_score": 28.2,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
       "discarded": 17,
       "hot": 0,
-      "items": 209,
-      "kept": 192,
+      "items": 210,
+      "kept": 193,
       "kept_ratio": 0.919,
       "kind": "aggregator",
       "name": "BleepingComputer",
@@ -97,7 +97,7 @@
       "weight": 78
     },
     "certagid": {
-      "avg_score": 34.7,
+      "avg_score": 34.6,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -781,7 +781,7 @@
       "weight": 72
     },
     "record": {
-      "avg_score": 33.9,
+      "avg_score": 33.8,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
@@ -1047,7 +1047,7 @@
       "weight": 78
     },
     "theregister": {
-      "avg_score": 32.5,
+      "avg_score": 32.4,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 3,

@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-31T17:01:35.849068Z
-- Notizie: 2220 · selezionate: 2051 · scartate: 169
+- Snapshot: 2026-12-31T17:10:54.547098Z
+- Notizie: 2221 · selezionate: 2052 · scartate: 169
 - Notizie con PoC: 176 · link PoC archiviati: 4898
 - PoC locali: 1426
 
 ## Giorni
 
-- [2026-12-31](2026-12-31.md) — 58 notizie
+- [2026-12-31](2026-12-31.md) — 59 notizie
 - [2026-12-30](2026-12-30.md) — 88 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
@@ -70,7 +70,7 @@
 - **ai** — 536 notizie
 - **altro** — 92 notizie
 - **analisi** — 2 notizie
-- **breach** — 424 notizie
+- **breach** — 425 notizie
 - **cloud** — 232 notizie
 - **crypto** — 152 notizie
 - **difesa** — 398 notizie
@@ -91,7 +91,7 @@
 
 - **agendadigitale** — 31 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 209 notizie
+- **bleeping_gnews** — 210 notizie
 - **bleeping_mobile** — 24 notizie
 - **certagid** — 16 notizie
 - **checkpoint** — 18 notizie
@@ -525,6 +525,7 @@
 | [2026-12-31](2026-12-31.md) | Selezionata | mobile | hackernews | WhatsApp's metadata collection undermines end-to-end encryption |
 | [2026-12-31](2026-12-31.md) | Selezionata | mobile | hackernews | WhatsApp's Metadata Collection Undermines End-to-End Encryption |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | bleeping_gnews | Vim flaw lets a crafted text file run commands when opened |
+| [2026-12-31](2026-12-31.md) | Selezionata | breach | bleeping_gnews | Vail Resorts data breach exposed personal info of 8.9 million guests |
 | [2026-12-31](2026-12-31.md) | Scartata | difesa | cybersecurity360 | VPN economica, Surfshark parte da 2,09 euro al mese: offerta invernale fino al 4 gennaio 2027 |
 | [2026-12-31](2026-12-31.md) | Selezionata | difesa | securityaffairs | US Warns of New AI-Driven Risks to Encryption and Urges Faster Post-Quantum Migration |
 | [2026-12-31](2026-12-31.md) | Selezionata | ricerca | securityweek_gnews | US Government Names Crypto Algorithms at Risk From AI Discoveries |
