@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-31T17:10:54.547098Z
-- Notizie: 2221 · selezionate: 2052 · scartate: 169
+- Snapshot: 2026-12-31T17:20:50.072713Z
+- Notizie: 2224 · selezionate: 2056 · scartate: 168
 - Notizie con PoC: 176 · link PoC archiviati: 4898
 - PoC locali: 1426
 
 ## Giorni
 
-- [2026-12-31](2026-12-31.md) — 59 notizie
+- [2026-12-31](2026-12-31.md) — 62 notizie
 - [2026-12-30](2026-12-30.md) — 88 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
@@ -67,15 +67,15 @@
 
 ## Categorie
 
-- **ai** — 536 notizie
-- **altro** — 92 notizie
+- **ai** — 538 notizie
+- **altro** — 93 notizie
 - **analisi** — 2 notizie
-- **breach** — 425 notizie
+- **breach** — 426 notizie
 - **cloud** — 232 notizie
 - **crypto** — 152 notizie
 - **difesa** — 398 notizie
-- **identita** — 174 notizie
-- **malware** — 731 notizie
+- **identita** — 175 notizie
+- **malware** — 732 notizie
 - **mobile** — 105 notizie
 - **network** — 228 notizie
 - **ot** — 50 notizie
@@ -85,14 +85,14 @@
 - **supply** — 58 notizie
 - **threatintel** — 6 notizie
 - **vulnerabilita** — 952 notizie
-- **webapp** — 317 notizie
+- **webapp** — 318 notizie
 
 ## Fonti
 
 - **agendadigitale** — 31 notizie
 - **amnesty** — 3 notizie
 - **bleeping_gnews** — 210 notizie
-- **bleeping_mobile** — 24 notizie
+- **bleeping_mobile** — 25 notizie
 - **certagid** — 16 notizie
 - **checkpoint** — 18 notizie
 - **cisa** — 32 notizie
@@ -107,7 +107,7 @@
 - **fulldisclosure** — 42 notizie
 - **githubsecurity** — 5 notizie
 - **hackernews** — 94 notizie
-- **hackread** — 40 notizie
+- **hackread** — 41 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 72 notizie
 - **helpnet_mobile** — 6 notizie
@@ -140,7 +140,7 @@
 - **tenable** — 15 notizie
 - **thecyberexpress** — 29 notizie
 - **thedfirreport** — 1 notizie
-- **theregister** — 56 notizie
+- **theregister** — 57 notizie
 - **thn** — 137 notizie
 - **trailofbits** — 9 notizie
 - **unit42** — 22 notizie
@@ -547,9 +547,11 @@
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | bleeping_gnews | New Vim flaw allows Linux, macOS command execution when opening files |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | hackread | New RPG Stealer Mac Malware Disguises Itself as Google Chrome Updates |
 | [2026-12-31](2026-12-31.md) | Selezionata | ricerca | thn | NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries |
+| [2026-12-31](2026-12-31.md) | Selezionata | altro | theregister | NSA names the crypto algos AI has weakened, ruins NYE plans everywhere |
 | [2026-12-31](2026-12-31.md) | Selezionata | breach | record | Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | securityweek_gnews | In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | cyberscoop | How to decide what to patch in a same-day exploitation era |
+| [2026-12-31](2026-12-31.md) | Selezionata | malware | hackread | Hackers Use Fake Microsoft Updates to Install Data-Stealing Browser Extensions |
 | [2026-12-31](2026-12-31.md) | Selezionata | mobile | thn | Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | hackread | Google Confirms Hackers Stole Code From Two Gemini 4 AI Models |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | thn | GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions |
@@ -563,6 +565,7 @@
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | kev | CISA KEV: Halo Service Solutions HaloPSA - CVE-2026-160777 |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | thn | CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut |
 | [2026-12-31](2026-12-31.md) | Selezionata | difesa | cybersecurity360 | Attacco ad Alpitour, il falso hotel conosce i dettagli della vacanza |
+| [2026-12-31](2026-12-31.md) | Selezionata | breach | bleeping_mobile | Anthropic confirms failed cyberattacks amid Google AI breach |
 | [2026-12-31](2026-12-31.md) | Selezionata | breach | bleeping_gnews | Anthropic confirms failed cyberattacks amid Google AI breach |
 | [2026-12-31](2026-12-31.md) | Selezionata | breach | thecyberexpress | Anthropic Cyberattack Fails Day After Google Gemini Breach, Says Dario Amodei |
 | [2026-12-31](2026-12-31.md) | Selezionata | policy | hackernews | Anthropic Claude Desktop Privacy Class Action Complaint |
@@ -626,7 +629,7 @@
 | [2026-12-30](2026-12-30.md) | Selezionata | difesa | cybersecurity360 | Cyber security in Europa: cosa cambia tra CSA, RED e CRA |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | thecyberexpress | Cyber Incidents at RBI-Regulated Entities More Than Double to 384 in 2026 as Losses Hit ₹419 Crore |
 | [2026-12-30](2026-12-30.md) | Selezionata | altro | hackernews | Cryptography's Main-Character-Syndrome Problem |
-| [2026-12-30](2026-12-30.md) | Scartata | ricerca | hackernews | Cryptographic Algorithm Transitions |
+| [2026-12-30](2026-12-30.md) | Selezionata | ricerca | hackernews | Cryptographic Algorithm Transitions |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | securityweek_gnews | Critical ByteDance AI Agent Vulnerability Exploited in Attacks |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | certagid | Contrasto comportamentale agli attacchi agentici |
 | [2026-12-30](2026-12-30.md) | Selezionata | policy | cybersecurity360 | Compliance GDPR e business: non percorsi paralleli, ma convergenti |
@@ -657,8 +660,8 @@
 | [2026-12-30](2026-12-30.md) | Selezionata | breach | record | AI agents breached dozens of systems in Uzbekistan hacking campaign |
 | [2026-12-30](2026-12-30.md) | Selezionata | policy | wired | AI Agents Are Destroying Online Privacy in Entirely New Ways |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | malwarebytes | 5 hard lessons in cybersecurity from 2026 |
-| [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | bleeping_mobile | 26-year-old Linux glibc flaw gives hackers root on most distros |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | bleeping_gnews | 26-year-old Linux glibc flaw gives hackers root on most distros |
+| [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | bleeping_mobile | 26-year-old Linux glibc flaw gives hackers root on most distros |
 | [2026-12-29](2026-12-29.md) | Selezionata | vulnerabilita | osssec | rsyslog: 5 security advisories published 2026-12-29 |
 | [2026-12-29](2026-12-29.md) | Selezionata | malware | thn | mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server |
 | [2026-12-29](2026-12-29.md) | Selezionata | breach | record | Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach |
