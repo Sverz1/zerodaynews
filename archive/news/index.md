@@ -1,14 +1,14 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-31T19:40:57.119578Z
-- Notizie: 2231 · selezionate: 2061 · scartate: 170
+- Snapshot: 2026-12-31T19:50:48.230712Z
+- Notizie: 2233 · selezionate: 2062 · scartate: 171
 - Notizie con PoC: 177 · link PoC archiviati: 4900
 - PoC locali: 1426
 
 ## Giorni
 
-- [2026-12-31](2026-12-31.md) — 69 notizie
-- [2026-12-30](2026-12-30.md) — 88 notizie
+- [2026-12-31](2026-12-31.md) — 70 notizie
+- [2026-12-30](2026-12-30.md) — 89 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
@@ -67,8 +67,8 @@
 
 ## Categorie
 
-- **ai** — 539 notizie
-- **altro** — 94 notizie
+- **ai** — 540 notizie
+- **altro** — 95 notizie
 - **analisi** — 2 notizie
 - **breach** — 429 notizie
 - **cloud** — 233 notizie
@@ -81,7 +81,7 @@
 - **ot** — 50 notizie
 - **policy** — 172 notizie
 - **redteam** — 697 notizie
-- **ricerca** — 271 notizie
+- **ricerca** — 272 notizie
 - **supply** — 58 notizie
 - **threatintel** — 6 notizie
 - **vulnerabilita** — 956 notizie
@@ -91,7 +91,7 @@
 
 - **agendadigitale** — 31 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 211 notizie
+- **bleeping_gnews** — 212 notizie
 - **bleeping_mobile** — 26 notizie
 - **certagid** — 16 notizie
 - **checkpoint** — 18 notizie
@@ -106,7 +106,7 @@
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 42 notizie
 - **githubsecurity** — 5 notizie
-- **hackernews** — 95 notizie
+- **hackernews** — 96 notizie
 - **hackread** — 41 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 72 notizie
@@ -565,6 +565,7 @@
 | [2026-12-31](2026-12-31.md) | Selezionata | difesa | malwarebytes | Encryption in 2027: How safe is your data? |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | cybersecurity360 | DORA: quali test fare, con quali priorità e periodicità |
 | [2026-12-31](2026-12-31.md) | Selezionata | difesa | cybersecurity360 | Crittografia post-quantistica, il Nist accorcia i tempi per le imprese |
+| [2026-12-31](2026-12-31.md) | Selezionata | altro | hackernews | Claude Sift Beacon Evidence |
 | [2026-12-31](2026-12-31.md) | Selezionata | difesa | helpnet | Chicane: Open-source deception proxy for AI attackers |
 | [2026-12-31](2026-12-31.md) | Selezionata | altro | hackernews | ChatGPT Desktop uploads local code with training and analytics off |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | kev | CISA KEV: Halo Service Solutions HaloPSA - CVE-2026-160777 |
@@ -596,6 +597,7 @@
 | [2026-12-30](2026-12-30.md) | Selezionata | mobile | thn | Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos |
 | [2026-12-30](2026-12-30.md) | Scartata | ricerca | snyk | The Proof Is in the Pudding: The Best of Snyk Content in 2026 |
 | [2026-12-30](2026-12-30.md) | Scartata | altro | hackernews | Terminal Graphics Kit |
+| [2026-12-30](2026-12-30.md) | Scartata | ricerca | bleeping_gnews | Study all eight CISSP domains with this $14.97 training bundle |
 | [2026-12-30](2026-12-30.md) | Scartata | difesa | crowdstrike | Stop Agentic Offensive Frameworks with the Falcon Platform |
 | [2026-12-30](2026-12-30.md) | Selezionata | ricerca | cyberscoop | Some encryption algorithms need to be mitigated ‘immediately,’ federal agencies warn |
 | [2026-12-30](2026-12-30.md) | Selezionata | breach | record | Snap to pay $350 million and make sweeping changes in deal over child safety harms |
