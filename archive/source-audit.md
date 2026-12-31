@@ -1,20 +1,20 @@
 # 0DayNews · Source audit
 
-Generated: 2026-12-31T15:53:53Z
+Generated: 2026-12-31T16:03:57Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 221 | 219 | 2 | 0 | 1 | 1 | 32.2 | 11 |
 | BleepingComputer (bleeping_gnews) | aggregator | discovery | 208 | 191 | 17 | 0 | 0 | 0 | 28.1 | 35 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 166 | 157 | 9 | 0 | 0 | 0 | 28.1 | 22 |
-| The Hacker News (thn) | specialist_press | supplemental | 136 | 135 | 1 | 3 | 12 | 21 | 42.0 | 31 |
+| The Hacker News (thn) | specialist_press | supplemental | 137 | 136 | 1 | 3 | 12 | 21 | 42.0 | 31 |
 | oss-sec (osssec) | community | supplemental | 136 | 133 | 3 | 0 | 0 | 7 | 48.0 | 6 |
 | CISA KEV (kev) | authority | core | 96 | 96 | 0 | 0 | 3 | 62 | 73.4 | 10 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 77 | 71 | 6 | 0 | 1 | 1 | 30.4 | 4 |
 | Security Affairs (securityaffairs) | independent_press | supplemental | 69 | 64 | 5 | 3 | 9 | 14 | 40.6 | 18 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 72 | 63 | 9 | 0 | 2 | 2 | 27.8 | 6 |
-| Hacker News (hackernews) | aggregator | discovery | 94 | 55 | 39 | 0 | 0 | 0 | 14.3 | 7 |
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 61 | 54 | 7 | 0 | 0 | 0 | 28.8 | 3 |
+| Hacker News (hackernews) | aggregator | discovery | 94 | 54 | 40 | 0 | 0 | 0 | 14.3 | 7 |
 | The Register (theregister) | independent_press | supplemental | 56 | 51 | 5 | 0 | 2 | 3 | 32.5 | 9 |
 | The Record (record) | independent_press | supplemental | 50 | 49 | 1 | 0 | 0 | 1 | 33.9 | 9 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 51 | 45 | 6 | 0 | 0 | 0 | 26.4 | 5 |
@@ -41,7 +41,7 @@ Generated: 2026-12-31T15:53:53Z
 | Tenable (tenable) | commercial_research | supplemental | 15 | 13 | 2 | 1 | 5 | 6 | 47.1 | 4 |
 | Citizen Lab (citizenlab) | research | supplemental | 12 | 12 | 0 | 0 | 0 | 0 | 29.1 | 0 |
 | Cloudflare Blog (cloudflareblog) | official_vendor | core | 15 | 12 | 3 | 0 | 0 | 0 | 27.7 | 1 |
-| SANS ISC (sansisc) | research | supplemental | 14 | 12 | 2 | 0 | 0 | 0 | 21.6 | 0 |
+| SANS ISC (sansisc) | research | supplemental | 14 | 12 | 2 | 0 | 0 | 0 | 21.5 | 0 |
 | Sonatype (sonatype) | commercial_research | supplemental | 12 | 12 | 0 | 0 | 1 | 2 | 38.0 | 0 |
 | CrowdStrike (crowdstrike) | commercial_research | supplemental | 14 | 11 | 3 | 0 | 2 | 2 | 30.4 | 0 |
 | KrebsOnSecurity (krebsonsecurity) | specialist_press | supplemental | 12 | 11 | 1 | 0 | 0 | 0 | 28.4 | 1 |

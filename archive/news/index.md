@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-31T15:50:46.540810Z
-- Notizie: 2216 · selezionate: 2048 · scartate: 168
+- Snapshot: 2026-12-31T16:01:23.937374Z
+- Notizie: 2217 · selezionate: 2048 · scartate: 169
 - Notizie con PoC: 175 · link PoC archiviati: 4896
 - PoC locali: 1424
 
 ## Giorni
 
-- [2026-12-31](2026-12-31.md) — 54 notizie
+- [2026-12-31](2026-12-31.md) — 55 notizie
 - [2026-12-30](2026-12-30.md) — 88 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
@@ -70,21 +70,21 @@
 - **ai** — 535 notizie
 - **altro** — 92 notizie
 - **analisi** — 2 notizie
-- **breach** — 422 notizie
+- **breach** — 423 notizie
 - **cloud** — 232 notizie
 - **crypto** — 152 notizie
 - **difesa** — 397 notizie
 - **identita** — 174 notizie
 - **malware** — 731 notizie
 - **mobile** — 105 notizie
-- **network** — 227 notizie
+- **network** — 228 notizie
 - **ot** — 50 notizie
 - **policy** — 171 notizie
 - **redteam** — 693 notizie
-- **ricerca** — 267 notizie
+- **ricerca** — 268 notizie
 - **supply** — 57 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 950 notizie
+- **vulnerabilita** — 951 notizie
 - **webapp** — 317 notizie
 
 ## Fonti
@@ -141,7 +141,7 @@
 - **thecyberexpress** — 29 notizie
 - **thedfirreport** — 1 notizie
 - **theregister** — 56 notizie
-- **thn** — 136 notizie
+- **thn** — 137 notizie
 - **trailofbits** — 9 notizie
 - **unit42** — 22 notizie
 - **watchtowr** — 1 notizie
@@ -517,6 +517,7 @@
 | [2026-12-31](2026-12-31.md) | Selezionata | breach | securityweek_gnews | Zoho Customer Data Exfiltrated in Social Engineering Attack |
 | [2026-12-31](2026-12-31.md) | Selezionata | breach | thn | Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts |
 | [2026-12-31](2026-12-31.md) | Selezionata | breach | thecyberexpress | Zoho Confirms Customer Data Exposure, Says Passwords and Application Data Are Safe |
+| [2026-12-31](2026-12-31.md) | Selezionata | breach | thn | ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks |
 | [2026-12-31](2026-12-31.md) | Selezionata | altro | darkreading | Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security |
 | [2026-12-31](2026-12-31.md) | Selezionata | difesa | helpnet | Your AI agent just went rogue, and there’s probably no incident plan |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | thecyberexpress | Woolworths Cyberattack Costs Retailer A$1 Billion in Lost Sales |
@@ -620,7 +621,7 @@
 | [2026-12-30](2026-12-30.md) | Selezionata | difesa | cybersecurity360 | Cyber security in Europa: cosa cambia tra CSA, RED e CRA |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | thecyberexpress | Cyber Incidents at RBI-Regulated Entities More Than Double to 384 in 2026 as Losses Hit ₹419 Crore |
 | [2026-12-30](2026-12-30.md) | Selezionata | altro | hackernews | Cryptography's Main-Character-Syndrome Problem |
-| [2026-12-30](2026-12-30.md) | Selezionata | ricerca | hackernews | Cryptographic Algorithm Transitions |
+| [2026-12-30](2026-12-30.md) | Scartata | ricerca | hackernews | Cryptographic Algorithm Transitions |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | securityweek_gnews | Critical ByteDance AI Agent Vulnerability Exploited in Attacks |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | certagid | Contrasto comportamentale agli attacchi agentici |
 | [2026-12-30](2026-12-30.md) | Selezionata | policy | cybersecurity360 | Compliance GDPR e business: non percorsi paralleli, ma convergenti |
