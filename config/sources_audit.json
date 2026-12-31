@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T13:24:12Z",
+  "generatedAt": "2026-12-31T13:59:50Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.7,
@@ -135,7 +135,7 @@
       "weight": 72
     },
     "cisa": {
-      "avg_score": 66.2,
+      "avg_score": 66.1,
       "breaking": 3,
       "commercial_interest": false,
       "cve_items": 32,
@@ -154,7 +154,7 @@
       "weight": 100
     },
     "cisanews": {
-      "avg_score": 35.5,
+      "avg_score": 35.4,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -306,7 +306,7 @@
       "weight": 68
     },
     "fulldisclosure": {
-      "avg_score": 29.0,
+      "avg_score": 28.9,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
@@ -363,15 +363,15 @@
       "weight": 90
     },
     "hackernews": {
-      "avg_score": 14.5,
+      "avg_score": 14.4,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
-      "discarded": 37,
+      "discarded": 38,
       "hot": 0,
       "items": 91,
-      "kept": 54,
-      "kept_ratio": 0.593,
+      "kept": 53,
+      "kept_ratio": 0.582,
       "kind": "aggregator",
       "name": "Hacker News",
       "poc_items": 0,
@@ -515,7 +515,7 @@
       "weight": 72
     },
     "kev": {
-      "avg_score": 73.4,
+      "avg_score": 73.5,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 96,
@@ -526,7 +526,7 @@
       "kept_ratio": 1.0,
       "kind": "authority",
       "name": "CISA KEV",
-      "poc_items": 61,
+      "poc_items": 62,
       "primary_stories": 1,
       "role": "primary_evidence",
       "status": "core",
@@ -781,14 +781,14 @@
       "weight": 72
     },
     "record": {
-      "avg_score": 33.6,
+      "avg_score": 33.7,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
       "discarded": 1,
       "hot": 0,
-      "items": 47,
-      "kept": 46,
+      "items": 48,
+      "kept": 47,
       "kept_ratio": 0.979,
       "kind": "independent_press",
       "name": "The Record",
@@ -995,7 +995,7 @@
       "commercial_interest": true,
       "cve_items": 6,
       "discarded": 2,
-      "hot": 4,
+      "hot": 5,
       "items": 15,
       "kept": 13,
       "kept_ratio": 0.867,
@@ -1014,7 +1014,7 @@
       "commercial_interest": false,
       "cve_items": 5,
       "discarded": 1,
-      "hot": 4,
+      "hot": 3,
       "items": 29,
       "kept": 28,
       "kept_ratio": 0.966,
@@ -1024,7 +1024,7 @@
       "primary_stories": 2,
       "role": "reporting",
       "status": "supplemental",
-      "stories": 8,
+      "stories": 7,
       "weight": 82
     },
     "thedfirreport": {
@@ -1077,7 +1077,7 @@
       "kept_ratio": 0.993,
       "kind": "specialist_press",
       "name": "The Hacker News",
-      "poc_items": 20,
+      "poc_items": 21,
       "primary_stories": 22,
       "role": "reporting",
       "status": "supplemental",

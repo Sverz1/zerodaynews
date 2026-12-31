@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-31T13:20:53.383295Z
-- Notizie: 2202 · selezionate: 2037 · scartate: 165
-- Notizie con PoC: 172 · link PoC archiviati: 4874
-- PoC locali: 1417
+- Snapshot: 2026-12-31T13:56:39.025488Z
+- Notizie: 2203 · selezionate: 2037 · scartate: 166
+- Notizie con PoC: 174 · link PoC archiviati: 4893
+- PoC locali: 1424
 
 ## Giorni
 
-- [2026-12-31](2026-12-31.md) — 41 notizie
+- [2026-12-31](2026-12-31.md) — 42 notizie
 - [2026-12-30](2026-12-30.md) — 88 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
@@ -75,12 +75,12 @@
 - **crypto** — 150 notizie
 - **difesa** — 394 notizie
 - **identita** — 173 notizie
-- **malware** — 725 notizie
+- **malware** — 726 notizie
 - **mobile** — 105 notizie
 - **network** — 226 notizie
 - **ot** — 50 notizie
 - **policy** — 171 notizie
-- **redteam** — 689 notizie
+- **redteam** — 690 notizie
 - **ricerca** — 267 notizie
 - **supply** — 57 notizie
 - **threatintel** — 6 notizie
@@ -127,7 +127,7 @@
 - **projectzero** — 4 notizie
 - **qualys** — 13 notizie
 - **rapid7** — 21 notizie
-- **record** — 47 notizie
+- **record** — 48 notizie
 - **sansisc** — 14 notizie
 - **securelist** — 14 notizie
 - **securityaffairs** — 68 notizie
@@ -528,6 +528,7 @@
 | [2026-12-31](2026-12-31.md) | Selezionata | difesa | cyberscoop | The velocity gap: AI’s cybersecurity risk is hiding in plain sight |
 | [2026-12-31](2026-12-31.md) | Selezionata | identita | helpnet | The identity security blind spots attackers are counting on |
 | [2026-12-31](2026-12-31.md) | Selezionata | policy | wired | The QR Code Backlash Is Back |
+| [2026-12-31](2026-12-31.md) | Selezionata | malware | record | Spanish soccer federation hit by cyberattack ahead of winter transfer window |
 | [2026-12-31](2026-12-31.md) | Scartata | ricerca | sansisc | SANS Wouldn't Fire Me, So I Fired Myself, (Thu, Dec 31st) |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | osssec | Re: The GNU C Library security advisories update for 2026-12-08 |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | osssec | Re: NoisyTCP - CVE-2026-99288 (Was Re: [oss-security] Backports available - cBPF JIT spray hardening) |
@@ -607,7 +608,7 @@
 | [2026-12-30](2026-12-30.md) | Selezionata | difesa | cybersecurity360 | Cyber security in Europa: cosa cambia tra CSA, RED e CRA |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | thecyberexpress | Cyber Incidents at RBI-Regulated Entities More Than Double to 384 in 2026 as Losses Hit ₹419 Crore |
 | [2026-12-30](2026-12-30.md) | Selezionata | altro | hackernews | Cryptography's Main-Character-Syndrome Problem |
-| [2026-12-30](2026-12-30.md) | Selezionata | ricerca | hackernews | Cryptographic Algorithm Transitions |
+| [2026-12-30](2026-12-30.md) | Scartata | ricerca | hackernews | Cryptographic Algorithm Transitions |
 | [2026-12-30](2026-12-30.md) | Selezionata | vulnerabilita | securityweek_gnews | Critical ByteDance AI Agent Vulnerability Exploited in Attacks |
 | [2026-12-30](2026-12-30.md) | Selezionata | malware | certagid | Contrasto comportamentale agli attacchi agentici |
 | [2026-12-30](2026-12-30.md) | Selezionata | policy | cybersecurity360 | Compliance GDPR e business: non percorsi paralleli, ma convergenti |
