@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-31T12:50:54.672093Z
-- Notizie: 2201 · selezionate: 2037 · scartate: 164
+- Snapshot: 2026-12-31T13:01:27.996755Z
+- Notizie: 2202 · selezionate: 2037 · scartate: 165
 - Notizie con PoC: 172 · link PoC archiviati: 4874
 - PoC locali: 1417
 
 ## Giorni
 
-- [2026-12-31](2026-12-31.md) — 40 notizie
+- [2026-12-31](2026-12-31.md) — 41 notizie
 - [2026-12-30](2026-12-30.md) — 88 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
 - [2026-12-28](2026-12-28.md) — 117 notizie
@@ -84,7 +84,7 @@
 - **ricerca** — 267 notizie
 - **supply** — 57 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 945 notizie
+- **vulnerabilita** — 946 notizie
 - **webapp** — 316 notizie
 
 ## Fonti
@@ -125,7 +125,7 @@
 - **portswiggerresearch** — 10 notizie
 - **projectdiscovery** — 1 notizie
 - **projectzero** — 4 notizie
-- **qualys** — 12 notizie
+- **qualys** — 13 notizie
 - **rapid7** — 21 notizie
 - **record** — 47 notizie
 - **sansisc** — 14 notizie
@@ -531,6 +531,7 @@
 | [2026-12-31](2026-12-31.md) | Scartata | ricerca | sansisc | SANS Wouldn't Fire Me, So I Fired Myself, (Thu, Dec 31st) |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | osssec | Re: The GNU C Library security advisories update for 2026-12-08 |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | osssec | Re: NoisyTCP - CVE-2026-99288 (Was Re: [oss-security] Backports available - cBPF JIT spray hardening) |
+| [2026-12-31](2026-12-31.md) | Scartata | vulnerabilita | qualys | Qualys Leads the Inaugural Frost Radar™ for Exposure Assessment and Prioritization |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | theregister | Phishers created fake video conference to fool CEO into giving up his password |
 | [2026-12-31](2026-12-31.md) | Selezionata | policy | cybersecurity360 | Omnibus IV e GDPR: meno adempimenti e stessa accountability, cosa cambia per le aziende |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | bleeping_gnews | New Vim flaw allows Linux, macOS command execution when opening files |

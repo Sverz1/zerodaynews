@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T12:53:41Z",
+  "generatedAt": "2026-12-31T13:04:11Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.7,
@@ -743,15 +743,15 @@
       "weight": 84
     },
     "qualys": {
-      "avg_score": 33.6,
+      "avg_score": 31.0,
       "breaking": 0,
       "commercial_interest": true,
       "cve_items": 2,
-      "discarded": 1,
+      "discarded": 2,
       "hot": 0,
-      "items": 12,
+      "items": 13,
       "kept": 11,
-      "kept_ratio": 0.917,
+      "kept_ratio": 0.846,
       "kind": "commercial_research",
       "name": "Qualys",
       "poc_items": 2,
