@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2027-01-01T13:43:18Z
+Generated: 2027-01-01T14:01:30Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -8,9 +8,9 @@ Generated: 2027-01-01T13:43:18Z
 | BleepingComputer (bleeping_gnews) | aggregator | discovery | 213 | 194 | 19 | 0 | 0 | 0 | 27.6 | 36 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 166 | 157 | 9 | 0 | 0 | 0 | 27.8 | 22 |
 | oss-sec (osssec) | community | supplemental | 149 | 146 | 3 | 0 | 0 | 7 | 46.5 | 7 |
-| The Hacker News (thn) | specialist_press | supplemental | 143 | 142 | 1 | 3 | 13 | 22 | 41.8 | 33 |
+| The Hacker News (thn) | specialist_press | supplemental | 143 | 142 | 1 | 3 | 13 | 22 | 41.7 | 33 |
 | CISA KEV (kev) | authority | core | 97 | 97 | 0 | 0 | 4 | 63 | 73.5 | 11 |
-| Dark Reading (darkreading) | specialist_press | supplemental | 77 | 71 | 6 | 0 | 1 | 1 | 30.2 | 4 |
+| Dark Reading (darkreading) | specialist_press | supplemental | 77 | 71 | 6 | 0 | 1 | 1 | 30.1 | 4 |
 | Security Affairs (securityaffairs) | independent_press | supplemental | 72 | 67 | 5 | 3 | 9 | 14 | 40.0 | 19 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 72 | 63 | 9 | 0 | 2 | 2 | 27.5 | 6 |
 | Hacker News (hackernews) | aggregator | discovery | 99 | 59 | 40 | 0 | 0 | 0 | 14.2 | 7 |
