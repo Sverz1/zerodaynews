@@ -1,14 +1,14 @@
 # 0DayNews · Source audit
 
-Generated: 2027-01-01T06:13:49Z
+Generated: 2027-01-01T06:23:58Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 217 | 215 | 2 | 0 | 1 | 1 | 32.2 | 11 |
 | BleepingComputer (bleeping_gnews) | aggregator | discovery | 213 | 194 | 19 | 0 | 0 | 0 | 27.7 | 36 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 166 | 157 | 9 | 0 | 0 | 0 | 27.9 | 22 |
-| oss-sec (osssec) | community | supplemental | 148 | 145 | 3 | 0 | 0 | 7 | 47.1 | 7 |
-| The Hacker News (thn) | specialist_press | supplemental | 137 | 136 | 1 | 2 | 12 | 21 | 41.6 | 31 |
+| oss-sec (osssec) | community | supplemental | 149 | 146 | 3 | 0 | 0 | 7 | 46.8 | 7 |
+| The Hacker News (thn) | specialist_press | supplemental | 138 | 137 | 1 | 3 | 13 | 22 | 42.0 | 32 |
 | CISA KEV (kev) | authority | core | 97 | 97 | 0 | 0 | 4 | 63 | 73.3 | 11 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 77 | 71 | 6 | 0 | 1 | 1 | 30.2 | 4 |
 | Security Affairs (securityaffairs) | independent_press | supplemental | 70 | 65 | 5 | 3 | 9 | 14 | 40.2 | 18 |
@@ -20,7 +20,7 @@ Generated: 2027-01-01T06:13:49Z
 | Full Disclosure (fulldisclosure) | community | supplemental | 42 | 42 | 0 | 0 | 0 | 1 | 28.5 | 2 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 48 | 42 | 6 | 0 | 0 | 0 | 26.2 | 5 |
 | Wiz (wiz) | commercial_research | supplemental | 47 | 41 | 6 | 0 | 2 | 5 | 31.5 | 4 |
-| CISA (cisa) | authority | core | 33 | 33 | 0 | 4 | 8 | 11 | 66.9 | 6 |
+| CISA (cisa) | authority | core | 33 | 33 | 0 | 4 | 7 | 11 | 66.9 | 6 |
 | CyberScoop (cyberscoop) | independent_press | supplemental | 32 | 32 | 0 | 0 | 0 | 0 | 31.6 | 4 |
 | Hackread (hackread) | independent_press | supplemental | 41 | 32 | 9 | 0 | 0 | 1 | 26.4 | 5 |
 | Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 31 | 31 | 0 | 0 | 0 | 0 | 28.4 | 2 |
@@ -39,7 +39,7 @@ Generated: 2027-01-01T06:13:49Z
 | Securelist (securelist) | commercial_research | supplemental | 14 | 14 | 0 | 0 | 1 | 1 | 34.5 | 0 |
 | Snyk (snyk) | commercial_research | supplemental | 20 | 14 | 6 | 0 | 0 | 0 | 21.1 | 0 |
 | Sonatype (sonatype) | commercial_research | supplemental | 13 | 13 | 0 | 0 | 1 | 2 | 37.7 | 0 |
-| Tenable (tenable) | commercial_research | supplemental | 15 | 13 | 2 | 1 | 3 | 6 | 47.0 | 4 |
+| Tenable (tenable) | commercial_research | supplemental | 15 | 13 | 2 | 0 | 3 | 6 | 47.0 | 4 |
 | Citizen Lab (citizenlab) | research | supplemental | 12 | 12 | 0 | 0 | 0 | 0 | 29.1 | 0 |
 | Cloudflare Blog (cloudflareblog) | official_vendor | core | 15 | 12 | 3 | 0 | 0 | 0 | 27.7 | 1 |
 | SANS ISC (sansisc) | research | supplemental | 14 | 12 | 2 | 0 | 0 | 0 | 21.4 | 0 |

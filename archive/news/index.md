@@ -1,13 +1,14 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2027-01-01T06:11:14.605327Z
-- Notizie: 2238 · selezionate: 2066 · scartate: 172
-- Notizie con PoC: 175 · link PoC archiviati: 4652
+- Snapshot: 2027-01-01T06:20:47.503144Z
+- Notizie: 2240 · selezionate: 2068 · scartate: 172
+- Notizie con PoC: 176 · link PoC archiviati: 4654
 - PoC locali: 1426
 
 ## Giorni
 
-- [2026-12-31](2026-12-31.md) — 85 notizie
+- [2027-01-01](2027-01-01.md) — 3 notizie
+- [2026-12-31](2026-12-31.md) — 84 notizie
 - [2026-12-30](2026-12-30.md) — 89 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
 - [2026-12-28](2026-12-28.md) — 118 notizie
@@ -66,25 +67,25 @@
 
 ## Categorie
 
-- **ai** — 540 notizie
+- **ai** — 541 notizie
 - **altro** — 95 notizie
 - **analisi** — 2 notizie
 - **breach** — 427 notizie
-- **cloud** — 233 notizie
+- **cloud** — 234 notizie
 - **crypto** — 157 notizie
-- **difesa** — 397 notizie
+- **difesa** — 398 notizie
 - **identita** — 175 notizie
-- **malware** — 738 notizie
+- **malware** — 739 notizie
 - **mobile** — 107 notizie
 - **network** — 231 notizie
 - **ot** — 50 notizie
 - **policy** — 172 notizie
-- **redteam** — 706 notizie
+- **redteam** — 708 notizie
 - **ricerca** — 273 notizie
-- **supply** — 57 notizie
+- **supply** — 58 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 963 notizie
-- **webapp** — 315 notizie
+- **vulnerabilita** — 964 notizie
+- **webapp** — 316 notizie
 
 ## Fonti
 
@@ -120,7 +121,7 @@
 - **metasploit_blog** — 4 notizie
 - **microsoft_security** — 19 notizie
 - **offsec** — 16 notizie
-- **osssec** — 148 notizie
+- **osssec** — 149 notizie
 - **portswiggerresearch** — 10 notizie
 - **projectdiscovery** — 1 notizie
 - **projectzero** — 4 notizie
@@ -140,7 +141,7 @@
 - **thecyberexpress** — 29 notizie
 - **thedfirreport** — 1 notizie
 - **theregister** — 57 notizie
-- **thn** — 137 notizie
+- **thn** — 138 notizie
 - **trailofbits** — 9 notizie
 - **unit42** — 22 notizie
 - **watchtowr** — 1 notizie
@@ -449,7 +450,7 @@
 - **CVE-2026-160616** — 2 notizie
 - **CVE-2026-160618** — 2 notizie
 - **CVE-2026-160619** — 2 notizie
-- **CVE-2026-160777** — 2 notizie
+- **CVE-2026-160777** — 3 notizie
 - **CVE-2026-160795** — 1 notizie
 - **CVE-2026-160808** — 1 notizie
 - **CVE-2026-160809** — 1 notizie
@@ -523,6 +524,9 @@
 
 | Data | Stato | Categoria | Fonte | Titolo |
 | --- | --- | --- | --- | --- |
+| [2027-01-01](2027-01-01.md) | Selezionata | ricerca | osssec | Re: US Government advisory on cryptographic algorithms |
+| [2027-01-01](2027-01-01.md) | Selezionata | cloud | osssec | Northstar, abuse of supply chain infrastructure, and social engineering tactics against multiple Linux distributions |
+| [2027-01-01](2027-01-01.md) | Selezionata | vulnerabilita | thn | CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | osssec | lz4 1.12.0 released with security fixes |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | osssec | libnet for Perl (6 CVEs) |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | osssec | gst123 0.1.3 through 0.5.0: stack-based buffer overflow in HTTP playlist handling |
@@ -557,7 +561,6 @@
 | [2026-12-31](2026-12-31.md) | Selezionata | ricerca | sonatype | Software Composition Across Drone Dominance Production |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | unit42 | Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns |
 | [2026-12-31](2026-12-31.md) | Scartata | ricerca | sansisc | SANS Wouldn't Fire Me, So I Fired Myself, (Thu, Dec 31st) |
-| [2026-12-31](2026-12-31.md) | Selezionata | ricerca | osssec | Re: US Government advisory on cryptographic algorithms |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | osssec | Re: The GNU C Library security advisories update for 2026-12-08 |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | osssec | Re: NoisyTCP - CVE-2026-99288 (Was Re: [oss-security] Backports available - cBPF JIT spray hardening) |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | osssec | Re: CVE-2026-162488: Time::Local versions before 1.37 for Perl return a wrong epoch for a valid date after a call with an out-of-range or fractional year poisons the day count cache |
