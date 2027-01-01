@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2027-01-01T12:25:21.893433Z
-- Notizie: 2249 · selezionate: 2076 · scartate: 173
+- Snapshot: 2027-01-01T12:37:23.617706Z
+- Notizie: 2250 · selezionate: 2076 · scartate: 174
 - Notizie con PoC: 176 · link PoC archiviati: 4658
 - PoC locali: 1428
 
 ## Giorni
 
-- [2027-01-01](2027-01-01.md) — 12 notizie
+- [2027-01-01](2027-01-01.md) — 13 notizie
 - [2026-12-31](2026-12-31.md) — 84 notizie
 - [2026-12-30](2026-12-30.md) — 89 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
@@ -75,7 +75,7 @@
 - **crypto** — 157 notizie
 - **difesa** — 400 notizie
 - **identita** — 178 notizie
-- **malware** — 741 notizie
+- **malware** — 742 notizie
 - **mobile** — 107 notizie
 - **network** — 231 notizie
 - **ot** — 50 notizie
@@ -116,7 +116,7 @@
 - **jfrog** — 10 notizie
 - **kev** — 97 notizie
 - **krebsonsecurity** — 12 notizie
-- **malwarebytes** — 35 notizie
+- **malwarebytes** — 36 notizie
 - **metasploit** — 7 notizie
 - **metasploit_blog** — 4 notizie
 - **microsoft_security** — 19 notizie
@@ -525,6 +525,7 @@
 | Data | Stato | Categoria | Fonte | Titolo |
 | --- | --- | --- | --- | --- |
 | [2027-01-01](2027-01-01.md) | Selezionata | breach | thn | Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens |
+| [2027-01-01](2027-01-01.md) | Scartata | malware | malwarebytes | The 30-minute New Year security reset |
 | [2027-01-01](2027-01-01.md) | Selezionata | ricerca | osssec | Re: US Government advisory on cryptographic algorithms |
 | [2027-01-01](2027-01-01.md) | Selezionata | identita | thn | ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates |
 | [2027-01-01](2027-01-01.md) | Selezionata | cloud | osssec | Northstar, abuse of supply chain infrastructure, and social engineering tactics against multiple Linux distributions |
