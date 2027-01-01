@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2027-01-01T11:31:05.910524Z
-- Notizie: 2246 · selezionate: 2073 · scartate: 173
+- Snapshot: 2027-01-01T11:40:49.138754Z
+- Notizie: 2248 · selezionate: 2075 · scartate: 173
 - Notizie con PoC: 176 · link PoC archiviati: 4658
 - PoC locali: 1428
 
 ## Giorni
 
-- [2027-01-01](2027-01-01.md) — 9 notizie
+- [2027-01-01](2027-01-01.md) — 11 notizie
 - [2026-12-31](2026-12-31.md) — 84 notizie
 - [2026-12-30](2026-12-30.md) — 89 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
@@ -67,24 +67,24 @@
 
 ## Categorie
 
-- **ai** — 542 notizie
+- **ai** — 544 notizie
 - **altro** — 96 notizie
 - **analisi** — 2 notizie
 - **breach** — 429 notizie
 - **cloud** — 235 notizie
 - **crypto** — 157 notizie
 - **difesa** — 400 notizie
-- **identita** — 177 notizie
-- **malware** — 740 notizie
+- **identita** — 178 notizie
+- **malware** — 741 notizie
 - **mobile** — 107 notizie
 - **network** — 231 notizie
 - **ot** — 50 notizie
 - **policy** — 173 notizie
-- **redteam** — 709 notizie
+- **redteam** — 711 notizie
 - **ricerca** — 274 notizie
 - **supply** — 58 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 965 notizie
+- **vulnerabilita** — 967 notizie
 - **webapp** — 316 notizie
 
 ## Fonti
@@ -141,7 +141,7 @@
 - **thecyberexpress** — 29 notizie
 - **thedfirreport** — 1 notizie
 - **theregister** — 57 notizie
-- **thn** — 141 notizie
+- **thn** — 143 notizie
 - **trailofbits** — 9 notizie
 - **unit42** — 22 notizie
 - **watchtowr** — 1 notizie
@@ -526,6 +526,7 @@
 | --- | --- | --- | --- | --- |
 | [2027-01-01](2027-01-01.md) | Selezionata | breach | thn | Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens |
 | [2027-01-01](2027-01-01.md) | Selezionata | ricerca | osssec | Re: US Government advisory on cryptographic algorithms |
+| [2027-01-01](2027-01-01.md) | Selezionata | identita | thn | ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates |
 | [2027-01-01](2027-01-01.md) | Selezionata | cloud | osssec | Northstar, abuse of supply chain infrastructure, and social engineering tactics against multiple Linux distributions |
 | [2027-01-01](2027-01-01.md) | Selezionata | difesa | agendadigitale | NIS2, quali incidenti segnalare dal 1° gennaio e come evitare sanzioni |
 | [2027-01-01](2027-01-01.md) | Selezionata | breach | thn | Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets |
@@ -533,6 +534,7 @@
 | [2027-01-01](2027-01-01.md) | Scartata | cloud | cybersecurity360 | Cloud storage a vita Internxt: prezzi, spazio e funzioni dei piani disponibili |
 | [2027-01-01](2027-01-01.md) | Selezionata | vulnerabilita | thn | CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation |
 | [2027-01-01](2027-01-01.md) | Selezionata | ricerca | thn | Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years |
+| [2027-01-01](2027-01-01.md) | Selezionata | vulnerabilita | thn | AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | osssec | lz4 1.12.0 released with security fixes |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | osssec | libnet for Perl (6 CVEs) |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | osssec | gst123 0.1.3 through 0.5.0: stack-based buffer overflow in HTTP playlist handling |
