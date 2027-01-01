@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2027-01-01T20:04:35Z
+Generated: 2027-01-01T20:13:09Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -21,12 +21,12 @@ Generated: 2027-01-01T20:04:35Z
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 48 | 42 | 6 | 0 | 0 | 0 | 26.2 | 5 |
 | Wiz (wiz) | commercial_research | supplemental | 47 | 41 | 6 | 0 | 2 | 5 | 31.5 | 4 |
 | Hackread (hackread) | independent_press | supplemental | 44 | 35 | 9 | 0 | 0 | 1 | 27.2 | 5 |
-| CISA (cisa) | authority | core | 33 | 33 | 0 | 3 | 7 | 11 | 66.7 | 6 |
+| CISA (cisa) | authority | core | 33 | 33 | 0 | 3 | 8 | 11 | 66.7 | 6 |
 | Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 32 | 32 | 0 | 0 | 0 | 0 | 28.4 | 2 |
 | CyberScoop (cyberscoop) | independent_press | supplemental | 32 | 32 | 0 | 0 | 0 | 0 | 31.2 | 4 |
 | Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 36 | 30 | 6 | 0 | 0 | 0 | 24.2 | 6 |
 | Wired Security (wired) | independent_press | supplemental | 33 | 30 | 3 | 0 | 0 | 0 | 25.5 | 0 |
-| The Cyber Express (thecyberexpress) | independent_press | supplemental | 30 | 29 | 1 | 0 | 3 | 6 | 39.8 | 7 |
+| The Cyber Express (thecyberexpress) | independent_press | supplemental | 30 | 29 | 1 | 0 | 2 | 6 | 39.8 | 7 |
 | BleepingComputer Mobile (bleeping_mobile) | specialist_press | supplemental | 28 | 27 | 1 | 0 | 0 | 0 | 32.4 | 16 |
 | Sysdig (sysdig) | commercial_research | supplemental | 23 | 21 | 2 | 0 | 0 | 2 | 29.8 | 2 |
 | Unit 42 (unit42) | commercial_research | supplemental | 22 | 21 | 1 | 0 | 1 | 2 | 34.3 | 3 |
