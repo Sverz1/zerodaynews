@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2027-01-01T22:50:57.371975Z
-- Notizie: 2270 · selezionate: 2092 · scartate: 178
+- Snapshot: 2027-01-01T23:01:38.771834Z
+- Notizie: 2272 · selezionate: 2093 · scartate: 179
 - Notizie con PoC: 179 · link PoC archiviati: 4705
 - PoC locali: 1444
 
 ## Giorni
 
-- [2027-01-01](2027-01-01.md) — 33 notizie
+- [2027-01-01](2027-01-01.md) — 35 notizie
 - [2026-12-31](2026-12-31.md) — 84 notizie
 - [2026-12-30](2026-12-30.md) — 89 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
@@ -67,25 +67,25 @@
 
 ## Categorie
 
-- **ai** — 547 notizie
+- **ai** — 548 notizie
 - **altro** — 98 notizie
 - **analisi** — 2 notizie
 - **breach** — 434 notizie
 - **cloud** — 235 notizie
-- **crypto** — 160 notizie
+- **crypto** — 161 notizie
 - **difesa** — 402 notizie
 - **identita** — 180 notizie
 - **malware** — 749 notizie
 - **mobile** — 109 notizie
-- **network** — 233 notizie
+- **network** — 234 notizie
 - **ot** — 50 notizie
 - **policy** — 175 notizie
-- **redteam** — 721 notizie
+- **redteam** — 723 notizie
 - **ricerca** — 276 notizie
 - **supply** — 58 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 978 notizie
-- **webapp** — 321 notizie
+- **vulnerabilita** — 980 notizie
+- **webapp** — 322 notizie
 
 ## Fonti
 
@@ -122,7 +122,7 @@
 - **microsoft_security** — 19 notizie
 - **nuclei** — 1 notizie
 - **offsec** — 16 notizie
-- **osssec** — 155 notizie
+- **osssec** — 157 notizie
 - **portswiggerresearch** — 10 notizie
 - **projectdiscovery** — 1 notizie
 - **projectzero** — 4 notizie
@@ -536,6 +536,7 @@
 | [2027-01-01](2027-01-01.md) | Selezionata | malware | thecyberexpress | The Cyber Express Weekly Roundup: Coinbase Theft, Woolworths’ A$1 Billion Loss, and More |
 | [2027-01-01](2027-01-01.md) | Scartata | malware | malwarebytes | The 30-minute New Year security reset |
 | [2027-01-01](2027-01-01.md) | Selezionata | ricerca | osssec | Re: US Government advisory on cryptographic algorithms |
+| [2027-01-01](2027-01-01.md) | Selezionata | vulnerabilita | osssec | Re: Qt 5.9 to 6.12.1: TLS certificate check can be bypassed for IPv6 addresses |
 | [2027-01-01](2027-01-01.md) | Scartata | vulnerabilita | osssec | Re: Northstar web browser |
 | [2027-01-01](2027-01-01.md) | Selezionata | identita | thn | ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates |
 | [2027-01-01](2027-01-01.md) | Selezionata | cloud | osssec | Northstar, abuse of supply chain infrastructure, and social engineering tactics against multiple Linux distributions |
@@ -546,6 +547,7 @@
 | [2027-01-01](2027-01-01.md) | Selezionata | ricerca | hackread | NSA and CISA Identify 4 Cryptographic Algorithm Groups for Priority Replacement |
 | [2027-01-01](2027-01-01.md) | Selezionata | difesa | agendadigitale | NIS2, quali incidenti segnalare dal 1° gennaio e come evitare sanzioni |
 | [2027-01-01](2027-01-01.md) | Selezionata | malware | securityaffairs | Linux/VC2: A New IoT Botnet Combines DDoS Attacks, Proxy Abuse and Remote Control |
+| [2027-01-01](2027-01-01.md) | Scartata | vulnerabilita | osssec | LLMs reviewing LLM authored code and security gates (was: Northstar web browser) |
 | [2027-01-01](2027-01-01.md) | Selezionata | altro | hackernews | How not to release historic source code (2024) |
 | [2027-01-01](2027-01-01.md) | Selezionata | malware | hackread | German Police Hunt Russian Hacker Olga Evstratova Linked to NoName057(16) |
 | [2027-01-01](2027-01-01.md) | Selezionata | malware | hackread | German Police Hunt Russian Hacker Linked to NoName057(16) |
