@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2027-01-01T06:41:01.283259Z
-- Notizie: 2240 · selezionate: 2068 · scartate: 172
+- Snapshot: 2027-01-01T06:51:58.592446Z
+- Notizie: 2241 · selezionate: 2069 · scartate: 172
 - Notizie con PoC: 176 · link PoC archiviati: 4654
 - PoC locali: 1426
 
 ## Giorni
 
-- [2027-01-01](2027-01-01.md) — 3 notizie
+- [2027-01-01](2027-01-01.md) — 4 notizie
 - [2026-12-31](2026-12-31.md) — 84 notizie
 - [2026-12-30](2026-12-30.md) — 89 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
@@ -73,7 +73,7 @@
 - **breach** — 427 notizie
 - **cloud** — 234 notizie
 - **crypto** — 157 notizie
-- **difesa** — 398 notizie
+- **difesa** — 399 notizie
 - **identita** — 175 notizie
 - **malware** — 739 notizie
 - **mobile** — 107 notizie
@@ -89,7 +89,7 @@
 
 ## Fonti
 
-- **agendadigitale** — 31 notizie
+- **agendadigitale** — 32 notizie
 - **amnesty** — 3 notizie
 - **bleeping_gnews** — 213 notizie
 - **bleeping_mobile** — 27 notizie
@@ -526,6 +526,7 @@
 | --- | --- | --- | --- | --- |
 | [2027-01-01](2027-01-01.md) | Selezionata | ricerca | osssec | Re: US Government advisory on cryptographic algorithms |
 | [2027-01-01](2027-01-01.md) | Selezionata | cloud | osssec | Northstar, abuse of supply chain infrastructure, and social engineering tactics against multiple Linux distributions |
+| [2027-01-01](2027-01-01.md) | Selezionata | difesa | agendadigitale | NIS2, quali incidenti segnalare dal 1° gennaio e come evitare sanzioni |
 | [2027-01-01](2027-01-01.md) | Selezionata | vulnerabilita | thn | CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | osssec | lz4 1.12.0 released with security fixes |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | osssec | libnet for Perl (6 CVEs) |

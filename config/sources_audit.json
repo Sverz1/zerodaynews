@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2027-01-01T06:49:09Z",
+  "generatedAt": "2027-01-01T06:54:29Z",
   "sources": {
     "agendadigitale": {
-      "avg_score": 28.4,
+      "avg_score": 28.7,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
       "discarded": 0,
       "hot": 0,
-      "items": 31,
-      "kept": 31,
+      "items": 32,
+      "kept": 32,
       "kept_ratio": 1.0,
       "kind": "specialist_press",
       "name": "Agenda Digitale Sicurezza",
