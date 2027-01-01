@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T23:59:22Z",
+  "generatedAt": "2027-01-01T00:04:45Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.5,
@@ -128,10 +128,10 @@
       "kind": "commercial_research",
       "name": "Check Point Research",
       "poc_items": 2,
-      "primary_stories": 1,
+      "primary_stories": 0,
       "role": "research",
       "status": "supplemental",
-      "stories": 1,
+      "stories": 0,
       "weight": 72
     },
     "cisa": {
@@ -464,8 +464,8 @@
       "cve_items": 1,
       "discarded": 2,
       "hot": 1,
-      "items": 221,
-      "kept": 219,
+      "items": 217,
+      "kept": 215,
       "kept_ratio": 0.991,
       "kind": "independent_press",
       "name": "Infosecurity Magazine",
@@ -914,22 +914,22 @@
       "weight": 72
     },
     "snyk": {
-      "avg_score": 21.5,
+      "avg_score": 21.1,
       "breaking": 0,
       "commercial_interest": true,
       "cve_items": 0,
       "discarded": 6,
       "hot": 0,
-      "items": 21,
-      "kept": 15,
-      "kept_ratio": 0.714,
+      "items": 20,
+      "kept": 14,
+      "kept_ratio": 0.7,
       "kind": "commercial_research",
       "name": "Snyk",
       "poc_items": 0,
       "primary_stories": 0,
       "role": "research",
       "status": "supplemental",
-      "stories": 1,
+      "stories": 0,
       "weight": 72
     },
     "sonatype": {
@@ -952,22 +952,22 @@
       "weight": 72
     },
     "sysdig": {
-      "avg_score": 33.5,
+      "avg_score": 29.8,
       "breaking": 0,
       "commercial_interest": true,
-      "cve_items": 4,
+      "cve_items": 2,
       "discarded": 2,
       "hot": 0,
-      "items": 26,
-      "kept": 24,
-      "kept_ratio": 0.923,
+      "items": 23,
+      "kept": 21,
+      "kept_ratio": 0.913,
       "kind": "commercial_research",
       "name": "Sysdig",
-      "poc_items": 4,
+      "poc_items": 2,
       "primary_stories": 1,
       "role": "research",
       "status": "supplemental",
-      "stories": 4,
+      "stories": 2,
       "weight": 72
     },
     "talos": {
@@ -1142,15 +1142,15 @@
       "weight": 72
     },
     "welivesecurity": {
-      "avg_score": 26.4,
+      "avg_score": 26.2,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
       "discarded": 6,
       "hot": 0,
-      "items": 51,
-      "kept": 45,
-      "kept_ratio": 0.882,
+      "items": 48,
+      "kept": 42,
+      "kept_ratio": 0.875,
       "kind": "specialist_press",
       "name": "ESET WeLiveSecurity",
       "poc_items": 0,

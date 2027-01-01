@@ -1,8 +1,8 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2026-12-31T23:55:35.602063Z
-- Notizie: 2247 · selezionate: 2075 · scartate: 172
-- Notizie con PoC: 177 · link PoC archiviati: 4900
+- Snapshot: 2027-01-01T00:01:20.411068Z
+- Notizie: 2236 · selezionate: 2064 · scartate: 172
+- Notizie con PoC: 175 · link PoC archiviati: 4652
 - PoC locali: 1426
 
 ## Giorni
@@ -63,29 +63,28 @@
 - [2026-11-02](2026-11-02.md) — 9 notizie
 - [2026-10-30](2026-10-30.md) — 6 notizie
 - [2026-10-29](2026-10-29.md) — 8 notizie
-- [2026-10-28](2026-10-28.md) — 11 notizie
 
 ## Categorie
 
-- **ai** — 542 notizie
+- **ai** — 538 notizie
 - **altro** — 95 notizie
 - **analisi** — 2 notizie
-- **breach** — 429 notizie
+- **breach** — 427 notizie
 - **cloud** — 233 notizie
 - **crypto** — 157 notizie
-- **difesa** — 399 notizie
+- **difesa** — 397 notizie
 - **identita** — 175 notizie
-- **malware** — 740 notizie
+- **malware** — 737 notizie
 - **mobile** — 107 notizie
 - **network** — 231 notizie
 - **ot** — 50 notizie
 - **policy** — 172 notizie
-- **redteam** — 708 notizie
-- **ricerca** — 273 notizie
-- **supply** — 58 notizie
+- **redteam** — 706 notizie
+- **ricerca** — 272 notizie
+- **supply** — 57 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 968 notizie
-- **webapp** — 318 notizie
+- **vulnerabilita** — 963 notizie
+- **webapp** — 315 notizie
 
 ## Fonti
 
@@ -111,7 +110,7 @@
 - **hackthebox** — 10 notizie
 - **helpnet** — 72 notizie
 - **helpnet_mobile** — 6 notizie
-- **infosecuritymag** — 221 notizie
+- **infosecuritymag** — 217 notizie
 - **intruder** — 5 notizie
 - **jfrog** — 10 notizie
 - **kev** — 97 notizie
@@ -133,9 +132,9 @@
 - **securityaffairs** — 70 notizie
 - **securityweek_gnews** — 166 notizie
 - **sentinellabs** — 3 notizie
-- **snyk** — 21 notizie
+- **snyk** — 20 notizie
 - **sonatype** — 13 notizie
-- **sysdig** — 26 notizie
+- **sysdig** — 23 notizie
 - **talos** — 15 notizie
 - **tenable** — 15 notizie
 - **thecyberexpress** — 29 notizie
@@ -145,7 +144,7 @@
 - **trailofbits** — 9 notizie
 - **unit42** — 22 notizie
 - **watchtowr** — 1 notizie
-- **welivesecurity** — 51 notizie
+- **welivesecurity** — 48 notizie
 - **wired** — 33 notizie
 - **wiz** — 47 notizie
 
@@ -199,8 +198,7 @@
 - **CVE-2026-107891** — 1 notizie
 - **CVE-2026-107919** — 1 notizie
 - **CVE-2026-108692** — 1 notizie
-- **CVE-2026-109618** — 2 notizie
-- **CVE-2026-109619** — 1 notizie
+- **CVE-2026-109618** — 1 notizie
 - **CVE-2026-110271** — 1 notizie
 - **CVE-2026-110272** — 1 notizie
 - **CVE-2026-110274** — 1 notizie
@@ -208,7 +206,7 @@
 - **CVE-2026-111182** — 1 notizie
 - **CVE-2026-111186** — 1 notizie
 - **CVE-2026-111189** — 1 notizie
-- **CVE-2026-111497** — 3 notizie
+- **CVE-2026-111497** — 2 notizie
 - **CVE-2026-111560** — 1 notizie
 - **CVE-2026-111799** — 1 notizie
 - **CVE-2026-113805** — 1 notizie
@@ -1341,8 +1339,8 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | helpnet | Approving AI requests all day? The fix is fewer approvals, not more attention |
 | [2026-12-22](2026-12-22.md) | Selezionata | mobile | theregister | Apple wraps up another iPhone zero-day just in time for Christmas |
 | [2026-12-22](2026-12-22.md) | Selezionata | mobile | cyberscoop | Apple patches iPhone flaws, including one suspected in targeted attacks |
-| [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | bleeping_gnews | Apple patches MobileBackup zero-day flaw exploited in attacks |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | bleeping_mobile | Apple patches MobileBackup zero-day flaw exploited in attacks |
+| [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | bleeping_gnews | Apple patches MobileBackup zero-day flaw exploited in attacks |
 | [2026-12-22](2026-12-22.md) | Selezionata | mobile | securityweek_gnews | Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack |
 | [2026-12-22](2026-12-22.md) | Selezionata | mobile | thn | Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks |
 | [2026-12-22](2026-12-22.md) | Selezionata | mobile | securityaffairs | Apple Fixes Exploited iPhone Zero-Day and Serious TLS Security Flaw |
@@ -2761,14 +2759,3 @@
 | [2026-10-29](2026-10-29.md) | Selezionata | breach | infosecuritymag | ICO Reprimands Staffordshire Police After Domestic Abuse Breach |
 | [2026-10-29](2026-10-29.md) | Scartata | vulnerabilita | infosecuritymag | CREST Urges Whole-Ecosystem Approach to Financial Cyber Resilience |
 | [2026-10-29](2026-10-29.md) | Selezionata | malware | welivesecurity | Amatera: How the prolific infostealer works and spreads |
-| [2026-10-28](2026-10-28.md) | Selezionata | vulnerabilita | snyk | PHP2Shell Won't Be the Last. Here's Where the Next One Will Show Up First. |
-| [2026-10-28](2026-10-28.md) | Selezionata | vulnerabilita | sysdig | PHP2Shell (CVE-2026-109618 and CVE-2026-109619): Detecting unauthenticated remote code execution in PHP core |
-| [2026-10-28](2026-10-28.md) | Selezionata | vulnerabilita | sysdig | Node2Shell (CVE-2026-111497): Detecting the Node.js Brotli RCE |
-| [2026-10-28](2026-10-28.md) | Selezionata | vulnerabilita | welivesecurity | Lessons from cybersecurity Black Week |
-| [2026-10-28](2026-10-28.md) | Selezionata | malware | infosecuritymag | Japan’s GMO Internet Urges Customers to Disconnect PCs |
-| [2026-10-28](2026-10-28.md) | Selezionata | breach | infosecuritymag | Energy Giant Engie Notifies Customers of Supply Chain Breach |
-| [2026-10-28](2026-10-28.md) | Selezionata | malware | welivesecurity | ESET APT Activity Report Q2 2026, Q3 2026 |
-| [2026-10-28](2026-10-28.md) | Selezionata | vulnerabilita | sysdig | Detecting and mitigating ZDI-CAN-33367 and five other Linux flaws |
-| [2026-10-28](2026-10-28.md) | Selezionata | malware | infosecuritymag | Attackers Hide Malware Behind Signed ChatGPT and Claude Binaries |
-| [2026-10-28](2026-10-28.md) | Selezionata | difesa | welivesecurity | AI-aided scams are here. And ESET comes up with tools to stop them |
-| [2026-10-28](2026-10-28.md) | Selezionata | difesa | infosecuritymag | AI Is Turning CISOs Into Business-Risk Translators, Says Nvidia’s Head of Cyber |
