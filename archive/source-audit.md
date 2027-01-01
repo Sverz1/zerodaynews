@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2027-01-01T15:54:29Z
+Generated: 2027-01-01T16:04:10Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -20,7 +20,7 @@ Generated: 2027-01-01T15:54:29Z
 | Full Disclosure (fulldisclosure) | community | supplemental | 42 | 42 | 0 | 0 | 0 | 1 | 28.3 | 2 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 48 | 42 | 6 | 0 | 0 | 0 | 26.2 | 5 |
 | Wiz (wiz) | commercial_research | supplemental | 47 | 41 | 6 | 0 | 2 | 5 | 31.5 | 4 |
-| CISA (cisa) | authority | core | 33 | 33 | 0 | 3 | 7 | 11 | 66.8 | 6 |
+| CISA (cisa) | authority | core | 33 | 33 | 0 | 3 | 7 | 11 | 66.7 | 6 |
 | Hackread (hackread) | independent_press | supplemental | 42 | 33 | 9 | 0 | 0 | 1 | 26.6 | 5 |
 | Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 32 | 32 | 0 | 0 | 0 | 0 | 28.5 | 2 |
 | CyberScoop (cyberscoop) | independent_press | supplemental | 32 | 32 | 0 | 0 | 0 | 0 | 31.3 | 4 |
@@ -60,10 +60,10 @@ Generated: 2027-01-01T15:54:29Z
 | Amnesty Security Lab (amnesty) | research | supplemental | 3 | 3 | 0 | 0 | 0 | 0 | 31.1 | 0 |
 | SentinelLabs (sentinellabs) | commercial_research | supplemental | 3 | 3 | 0 | 0 | 0 | 0 | 31.0 | 0 |
 | Exploit-DB (exploitdb) | reference_archive | supplemental | 1 | 1 | 0 | 0 | 0 | 0 | 30.1 | 0 |
+| ProjectDiscovery Nuclei (nuclei) | commercial_research | supplemental | 1 | 1 | 0 | 0 | 0 | 1 | 59.9 | 0 |
 | ProjectDiscovery (projectdiscovery) | commercial_research | supplemental | 1 | 1 | 0 | 0 | 0 | 0 | 28.8 | 0 |
 | The DFIR Report (thedfirreport) | specialist_press | core | 1 | 1 | 0 | 0 | 0 | 1 | 78.1 | 0 |
 | watchTowr Labs (watchtowr) | commercial_research | core | 1 | 1 | 0 | 0 | 0 | 1 | 77.3 | 0 |
 | Aqua Security (aqua) | commercial_research | unused | 0 | 0 | 0 | 0 | 0 | 0 | 0.0 | 0 |
 | Google Online Security (google_online_security) | official_vendor | unused | 0 | 0 | 0 | 0 | 0 | 0 | 0.0 | 0 |
-| ProjectDiscovery Nuclei (nuclei) | commercial_research | unused | 0 | 0 | 0 | 0 | 0 | 0 | 0.0 | 0 |
 | ret2 Systems (ret2) | research | unused | 0 | 0 | 0 | 0 | 0 | 0 | 0.0 | 0 |
