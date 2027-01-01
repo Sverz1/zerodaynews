@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2027-01-01T07:10:49.301333Z
-- Notizie: 2243 · selezionate: 2071 · scartate: 172
+- Snapshot: 2027-01-01T07:20:54.747906Z
+- Notizie: 2244 · selezionate: 2071 · scartate: 173
 - Notizie con PoC: 176 · link PoC archiviati: 4654
 - PoC locali: 1426
 
 ## Giorni
 
-- [2027-01-01](2027-01-01.md) — 6 notizie
+- [2027-01-01](2027-01-01.md) — 7 notizie
 - [2026-12-31](2026-12-31.md) — 84 notizie
 - [2026-12-30](2026-12-30.md) — 89 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
@@ -71,7 +71,7 @@
 - **altro** — 95 notizie
 - **analisi** — 2 notizie
 - **breach** — 429 notizie
-- **cloud** — 234 notizie
+- **cloud** — 235 notizie
 - **crypto** — 157 notizie
 - **difesa** — 399 notizie
 - **identita** — 177 notizie
@@ -79,7 +79,7 @@
 - **mobile** — 107 notizie
 - **network** — 231 notizie
 - **ot** — 50 notizie
-- **policy** — 172 notizie
+- **policy** — 173 notizie
 - **redteam** — 709 notizie
 - **ricerca** — 273 notizie
 - **supply** — 58 notizie
@@ -101,7 +101,7 @@
 - **cloudflareblog** — 15 notizie
 - **crowdstrike** — 14 notizie
 - **cyberscoop** — 32 notizie
-- **cybersecurity360** — 61 notizie
+- **cybersecurity360** — 62 notizie
 - **darkreading** — 77 notizie
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 42 notizie
@@ -529,6 +529,7 @@
 | [2027-01-01](2027-01-01.md) | Selezionata | cloud | osssec | Northstar, abuse of supply chain infrastructure, and social engineering tactics against multiple Linux distributions |
 | [2027-01-01](2027-01-01.md) | Selezionata | difesa | agendadigitale | NIS2, quali incidenti segnalare dal 1° gennaio e come evitare sanzioni |
 | [2027-01-01](2027-01-01.md) | Selezionata | breach | thn | Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets |
+| [2027-01-01](2027-01-01.md) | Scartata | cloud | cybersecurity360 | Cloud storage a vita Internxt: prezzi, spazio e funzioni dei piani disponibili |
 | [2027-01-01](2027-01-01.md) | Selezionata | vulnerabilita | thn | CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | osssec | lz4 1.12.0 released with security fixes |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | osssec | libnet for Perl (6 CVEs) |
