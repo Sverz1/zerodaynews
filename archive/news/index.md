@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2027-01-01T20:40:45.673071Z
-- Notizie: 2267 · selezionate: 2091 · scartate: 176
+- Snapshot: 2027-01-01T20:51:16.739671Z
+- Notizie: 2268 · selezionate: 2091 · scartate: 177
 - Notizie con PoC: 179 · link PoC archiviati: 4705
 - PoC locali: 1444
 
 ## Giorni
 
-- [2027-01-01](2027-01-01.md) — 30 notizie
+- [2027-01-01](2027-01-01.md) — 31 notizie
 - [2026-12-31](2026-12-31.md) — 84 notizie
 - [2026-12-30](2026-12-30.md) — 89 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
@@ -80,12 +80,12 @@
 - **network** — 233 notizie
 - **ot** — 50 notizie
 - **policy** — 175 notizie
-- **redteam** — 719 notizie
+- **redteam** — 720 notizie
 - **ricerca** — 276 notizie
 - **supply** — 58 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 976 notizie
-- **webapp** — 319 notizie
+- **vulnerabilita** — 977 notizie
+- **webapp** — 320 notizie
 
 ## Fonti
 
@@ -122,7 +122,7 @@
 - **microsoft_security** — 19 notizie
 - **nuclei** — 1 notizie
 - **offsec** — 16 notizie
-- **osssec** — 153 notizie
+- **osssec** — 154 notizie
 - **portswiggerresearch** — 10 notizie
 - **projectdiscovery** — 1 notizie
 - **projectzero** — 4 notizie
@@ -537,6 +537,7 @@
 | [2027-01-01](2027-01-01.md) | Selezionata | ricerca | osssec | Re: US Government advisory on cryptographic algorithms |
 | [2027-01-01](2027-01-01.md) | Selezionata | identita | thn | ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates |
 | [2027-01-01](2027-01-01.md) | Selezionata | cloud | osssec | Northstar, abuse of supply chain infrastructure, and social engineering tactics against multiple Linux distributions |
+| [2027-01-01](2027-01-01.md) | Scartata | vulnerabilita | osssec | Northstar web browser |
 | [2027-01-01](2027-01-01.md) | Scartata | vulnerabilita | osssec | Northstar etc. |
 | [2027-01-01](2027-01-01.md) | Selezionata | malware | securityaffairs | North Korea, Where Cybercrime Pays the State’s Bills |
 | [2027-01-01](2027-01-01.md) | Selezionata | mobile | bleeping_mobile | New iOS exploit kit "d0wnp0ur" targets iPhones to steal session cookies |
