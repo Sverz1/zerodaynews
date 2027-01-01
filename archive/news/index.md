@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2027-01-01T17:24:24.659322Z
-- Notizie: 2257 · selezionate: 2083 · scartate: 174
+- Snapshot: 2027-01-01T17:37:51.154423Z
+- Notizie: 2258 · selezionate: 2084 · scartate: 174
 - Notizie con PoC: 178 · link PoC archiviati: 4703
 - PoC locali: 1444
 
 ## Giorni
 
-- [2027-01-01](2027-01-01.md) — 20 notizie
+- [2027-01-01](2027-01-01.md) — 21 notizie
 - [2026-12-31](2026-12-31.md) — 84 notizie
 - [2026-12-30](2026-12-30.md) — 89 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
@@ -75,7 +75,7 @@
 - **crypto** — 158 notizie
 - **difesa** — 402 notizie
 - **identita** — 178 notizie
-- **malware** — 746 notizie
+- **malware** — 747 notizie
 - **mobile** — 109 notizie
 - **network** — 231 notizie
 - **ot** — 50 notizie
@@ -107,7 +107,7 @@
 - **fulldisclosure** — 42 notizie
 - **githubsecurity** — 5 notizie
 - **hackernews** — 99 notizie
-- **hackread** — 43 notizie
+- **hackread** — 44 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 72 notizie
 - **helpnet_mobile** — 6 notizie
@@ -536,6 +536,7 @@
 | [2027-01-01](2027-01-01.md) | Selezionata | mobile | bleeping_mobile | New iOS exploit kit "d0wnp0ur" targets iPhones to steal session cookies |
 | [2027-01-01](2027-01-01.md) | Selezionata | ricerca | hackread | NSA and CISA Identify 4 Cryptographic Algorithm Groups for Priority Replacement |
 | [2027-01-01](2027-01-01.md) | Selezionata | difesa | agendadigitale | NIS2, quali incidenti segnalare dal 1° gennaio e come evitare sanzioni |
+| [2027-01-01](2027-01-01.md) | Selezionata | malware | hackread | German Police Hunt Russian Hacker Olga Evstratova Linked to NoName057(16) |
 | [2027-01-01](2027-01-01.md) | Selezionata | malware | hackread | German Police Hunt Russian Hacker Linked to NoName057(16) |
 | [2027-01-01](2027-01-01.md) | Selezionata | breach | thn | Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets |
 | [2027-01-01](2027-01-01.md) | Selezionata | policy | securityaffairs | Cyberattacks Disrupt Services of European Banks |
