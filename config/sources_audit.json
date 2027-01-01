@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T22:43:47Z",
+  "generatedAt": "2027-01-01T22:58:35Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.3,
@@ -667,7 +667,7 @@
       "weight": 84
     },
     "osssec": {
-      "avg_score": 45.4,
+      "avg_score": 45.6,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 114,
