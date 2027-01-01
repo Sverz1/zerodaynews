@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T03:34:10Z",
+  "generatedAt": "2027-01-01T03:43:35Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.4,
@@ -553,7 +553,7 @@
       "weight": 78
     },
     "malwarebytes": {
-      "avg_score": 25.1,
+      "avg_score": 25.0,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
