@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2027-01-01T19:10:48.557302Z
-- Notizie: 2261 · selezionate: 2087 · scartate: 174
+- Snapshot: 2027-01-01T19:20:49.632490Z
+- Notizie: 2262 · selezionate: 2087 · scartate: 175
 - Notizie con PoC: 179 · link PoC archiviati: 4705
 - PoC locali: 1444
 
 ## Giorni
 
-- [2027-01-01](2027-01-01.md) — 24 notizie
+- [2027-01-01](2027-01-01.md) — 25 notizie
 - [2026-12-31](2026-12-31.md) — 84 notizie
 - [2026-12-30](2026-12-30.md) — 89 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
@@ -68,7 +68,7 @@
 ## Categorie
 
 - **ai** — 547 notizie
-- **altro** — 97 notizie
+- **altro** — 98 notizie
 - **analisi** — 2 notizie
 - **breach** — 432 notizie
 - **cloud** — 235 notizie
@@ -106,7 +106,7 @@
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 42 notizie
 - **githubsecurity** — 5 notizie
-- **hackernews** — 100 notizie
+- **hackernews** — 101 notizie
 - **hackread** — 44 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 72 notizie
@@ -545,6 +545,7 @@
 | [2027-01-01](2027-01-01.md) | Selezionata | policy | securityaffairs | Cyberattacks Disrupt Services of European Banks |
 | [2027-01-01](2027-01-01.md) | Selezionata | altro | hackernews | Codex Desktop sends raw Git diffs to analytics with analytics disabled |
 | [2027-01-01](2027-01-01.md) | Scartata | cloud | cybersecurity360 | Cloud storage a vita Internxt: prezzi, spazio e funzioni dei piani disponibili |
+| [2027-01-01](2027-01-01.md) | Scartata | altro | hackernews | Chongqing on Cyberpunk 35mm |
 | [2027-01-01](2027-01-01.md) | Selezionata | vulnerabilita | thn | CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation |
 | [2027-01-01](2027-01-01.md) | Selezionata | ricerca | securityaffairs | Anthropic Admits Sharing Claude Users’ Chat Titles and Location Data With Fraud Detection Vendor |
 | [2027-01-01](2027-01-01.md) | Selezionata | ricerca | thn | Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years |
