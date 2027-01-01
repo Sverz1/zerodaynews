@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2027-01-01T07:01:20.199206Z
-- Notizie: 2241 · selezionate: 2069 · scartate: 172
+- Snapshot: 2027-01-01T07:10:49.301333Z
+- Notizie: 2243 · selezionate: 2071 · scartate: 172
 - Notizie con PoC: 176 · link PoC archiviati: 4654
 - PoC locali: 1426
 
 ## Giorni
 
-- [2027-01-01](2027-01-01.md) — 4 notizie
+- [2027-01-01](2027-01-01.md) — 6 notizie
 - [2026-12-31](2026-12-31.md) — 84 notizie
 - [2026-12-30](2026-12-30.md) — 89 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
@@ -70,21 +70,21 @@
 - **ai** — 541 notizie
 - **altro** — 95 notizie
 - **analisi** — 2 notizie
-- **breach** — 427 notizie
+- **breach** — 429 notizie
 - **cloud** — 234 notizie
 - **crypto** — 157 notizie
 - **difesa** — 399 notizie
-- **identita** — 175 notizie
-- **malware** — 739 notizie
+- **identita** — 177 notizie
+- **malware** — 740 notizie
 - **mobile** — 107 notizie
 - **network** — 231 notizie
 - **ot** — 50 notizie
 - **policy** — 172 notizie
-- **redteam** — 708 notizie
+- **redteam** — 709 notizie
 - **ricerca** — 273 notizie
 - **supply** — 58 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 964 notizie
+- **vulnerabilita** — 965 notizie
 - **webapp** — 316 notizie
 
 ## Fonti
@@ -141,7 +141,7 @@
 - **thecyberexpress** — 29 notizie
 - **thedfirreport** — 1 notizie
 - **theregister** — 57 notizie
-- **thn** — 138 notizie
+- **thn** — 140 notizie
 - **trailofbits** — 9 notizie
 - **unit42** — 22 notizie
 - **watchtowr** — 1 notizie
@@ -524,9 +524,11 @@
 
 | Data | Stato | Categoria | Fonte | Titolo |
 | --- | --- | --- | --- | --- |
+| [2027-01-01](2027-01-01.md) | Selezionata | breach | thn | Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens |
 | [2027-01-01](2027-01-01.md) | Selezionata | ricerca | osssec | Re: US Government advisory on cryptographic algorithms |
 | [2027-01-01](2027-01-01.md) | Selezionata | cloud | osssec | Northstar, abuse of supply chain infrastructure, and social engineering tactics against multiple Linux distributions |
 | [2027-01-01](2027-01-01.md) | Selezionata | difesa | agendadigitale | NIS2, quali incidenti segnalare dal 1° gennaio e come evitare sanzioni |
+| [2027-01-01](2027-01-01.md) | Selezionata | breach | thn | Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets |
 | [2027-01-01](2027-01-01.md) | Selezionata | vulnerabilita | thn | CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | osssec | lz4 1.12.0 released with security fixes |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | osssec | libnet for Perl (6 CVEs) |
