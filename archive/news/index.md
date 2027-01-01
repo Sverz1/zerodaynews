@@ -1,6 +1,6 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2027-01-01T00:01:20.411068Z
+- Snapshot: 2027-01-01T00:11:28.102721Z
 - Notizie: 2236 · selezionate: 2064 · scartate: 172
 - Notizie con PoC: 175 · link PoC archiviati: 4652
 - PoC locali: 1426
@@ -1339,8 +1339,8 @@
 | [2026-12-22](2026-12-22.md) | Selezionata | difesa | helpnet | Approving AI requests all day? The fix is fewer approvals, not more attention |
 | [2026-12-22](2026-12-22.md) | Selezionata | mobile | theregister | Apple wraps up another iPhone zero-day just in time for Christmas |
 | [2026-12-22](2026-12-22.md) | Selezionata | mobile | cyberscoop | Apple patches iPhone flaws, including one suspected in targeted attacks |
-| [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | bleeping_mobile | Apple patches MobileBackup zero-day flaw exploited in attacks |
 | [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | bleeping_gnews | Apple patches MobileBackup zero-day flaw exploited in attacks |
+| [2026-12-22](2026-12-22.md) | Selezionata | vulnerabilita | bleeping_mobile | Apple patches MobileBackup zero-day flaw exploited in attacks |
 | [2026-12-22](2026-12-22.md) | Selezionata | mobile | securityweek_gnews | Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack |
 | [2026-12-22](2026-12-22.md) | Selezionata | mobile | thn | Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks |
 | [2026-12-22](2026-12-22.md) | Selezionata | mobile | securityaffairs | Apple Fixes Exploited iPhone Zero-Day and Serious TLS Security Flaw |
