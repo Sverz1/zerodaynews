@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2027-01-01T18:50:46.215334Z
-- Notizie: 2260 · selezionate: 2086 · scartate: 174
+- Snapshot: 2027-01-01T19:01:20.940507Z
+- Notizie: 2261 · selezionate: 2087 · scartate: 174
 - Notizie con PoC: 179 · link PoC archiviati: 4705
 - PoC locali: 1444
 
 ## Giorni
 
-- [2027-01-01](2027-01-01.md) — 23 notizie
+- [2027-01-01](2027-01-01.md) — 24 notizie
 - [2026-12-31](2026-12-31.md) — 84 notizie
 - [2026-12-30](2026-12-30.md) — 89 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
@@ -68,7 +68,7 @@
 ## Categorie
 
 - **ai** — 547 notizie
-- **altro** — 96 notizie
+- **altro** — 97 notizie
 - **analisi** — 2 notizie
 - **breach** — 432 notizie
 - **cloud** — 235 notizie
@@ -106,7 +106,7 @@
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 42 notizie
 - **githubsecurity** — 5 notizie
-- **hackernews** — 99 notizie
+- **hackernews** — 100 notizie
 - **hackread** — 44 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 72 notizie
@@ -538,6 +538,7 @@
 | [2027-01-01](2027-01-01.md) | Selezionata | mobile | bleeping_mobile | New iOS exploit kit "d0wnp0ur" targets iPhones to steal session cookies |
 | [2027-01-01](2027-01-01.md) | Selezionata | ricerca | hackread | NSA and CISA Identify 4 Cryptographic Algorithm Groups for Priority Replacement |
 | [2027-01-01](2027-01-01.md) | Selezionata | difesa | agendadigitale | NIS2, quali incidenti segnalare dal 1° gennaio e come evitare sanzioni |
+| [2027-01-01](2027-01-01.md) | Selezionata | altro | hackernews | How not to release historic source code (2024) |
 | [2027-01-01](2027-01-01.md) | Selezionata | malware | hackread | German Police Hunt Russian Hacker Olga Evstratova Linked to NoName057(16) |
 | [2027-01-01](2027-01-01.md) | Selezionata | malware | hackread | German Police Hunt Russian Hacker Linked to NoName057(16) |
 | [2027-01-01](2027-01-01.md) | Selezionata | breach | thn | Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets |
