@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2027-01-01T10:31:04.155486Z
-- Notizie: 2245 · selezionate: 2072 · scartate: 173
+- Snapshot: 2027-01-01T10:40:47.753380Z
+- Notizie: 2246 · selezionate: 2073 · scartate: 173
 - Notizie con PoC: 176 · link PoC archiviati: 4658
 - PoC locali: 1428
 
 ## Giorni
 
-- [2027-01-01](2027-01-01.md) — 8 notizie
+- [2027-01-01](2027-01-01.md) — 9 notizie
 - [2026-12-31](2026-12-31.md) — 84 notizie
 - [2026-12-30](2026-12-30.md) — 89 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
@@ -67,13 +67,13 @@
 
 ## Categorie
 
-- **ai** — 541 notizie
+- **ai** — 542 notizie
 - **altro** — 96 notizie
 - **analisi** — 2 notizie
 - **breach** — 429 notizie
 - **cloud** — 235 notizie
 - **crypto** — 157 notizie
-- **difesa** — 399 notizie
+- **difesa** — 400 notizie
 - **identita** — 177 notizie
 - **malware** — 740 notizie
 - **mobile** — 107 notizie
@@ -81,7 +81,7 @@
 - **ot** — 50 notizie
 - **policy** — 173 notizie
 - **redteam** — 709 notizie
-- **ricerca** — 273 notizie
+- **ricerca** — 274 notizie
 - **supply** — 58 notizie
 - **threatintel** — 6 notizie
 - **vulnerabilita** — 965 notizie
@@ -141,7 +141,7 @@
 - **thecyberexpress** — 29 notizie
 - **thedfirreport** — 1 notizie
 - **theregister** — 57 notizie
-- **thn** — 140 notizie
+- **thn** — 141 notizie
 - **trailofbits** — 9 notizie
 - **unit42** — 22 notizie
 - **watchtowr** — 1 notizie
@@ -532,6 +532,7 @@
 | [2027-01-01](2027-01-01.md) | Selezionata | altro | hackernews | Codex Desktop sends raw Git diffs to analytics with analytics disabled |
 | [2027-01-01](2027-01-01.md) | Scartata | cloud | cybersecurity360 | Cloud storage a vita Internxt: prezzi, spazio e funzioni dei piani disponibili |
 | [2027-01-01](2027-01-01.md) | Selezionata | vulnerabilita | thn | CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation |
+| [2027-01-01](2027-01-01.md) | Selezionata | ricerca | thn | Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | osssec | lz4 1.12.0 released with security fixes |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | osssec | libnet for Perl (6 CVEs) |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | osssec | gst123 0.1.3 through 0.5.0: stack-based buffer overflow in HTTP playlist handling |
