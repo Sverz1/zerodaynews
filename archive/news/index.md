@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2027-01-01T09:10:56.046385Z
-- Notizie: 2244 · selezionate: 2071 · scartate: 173
+- Snapshot: 2027-01-01T09:20:50.538170Z
+- Notizie: 2245 · selezionate: 2072 · scartate: 173
 - Notizie con PoC: 176 · link PoC archiviati: 4654
 - PoC locali: 1426
 
 ## Giorni
 
-- [2027-01-01](2027-01-01.md) — 7 notizie
+- [2027-01-01](2027-01-01.md) — 8 notizie
 - [2026-12-31](2026-12-31.md) — 84 notizie
 - [2026-12-30](2026-12-30.md) — 89 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
@@ -68,7 +68,7 @@
 ## Categorie
 
 - **ai** — 541 notizie
-- **altro** — 95 notizie
+- **altro** — 96 notizie
 - **analisi** — 2 notizie
 - **breach** — 429 notizie
 - **cloud** — 235 notizie
@@ -106,7 +106,7 @@
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 42 notizie
 - **githubsecurity** — 5 notizie
-- **hackernews** — 98 notizie
+- **hackernews** — 99 notizie
 - **hackread** — 41 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 72 notizie
@@ -529,6 +529,7 @@
 | [2027-01-01](2027-01-01.md) | Selezionata | cloud | osssec | Northstar, abuse of supply chain infrastructure, and social engineering tactics against multiple Linux distributions |
 | [2027-01-01](2027-01-01.md) | Selezionata | difesa | agendadigitale | NIS2, quali incidenti segnalare dal 1° gennaio e come evitare sanzioni |
 | [2027-01-01](2027-01-01.md) | Selezionata | breach | thn | Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets |
+| [2027-01-01](2027-01-01.md) | Selezionata | altro | hackernews | Codex Desktop sends raw Git diffs to analytics with analytics disabled |
 | [2027-01-01](2027-01-01.md) | Scartata | cloud | cybersecurity360 | Cloud storage a vita Internxt: prezzi, spazio e funzioni dei piani disponibili |
 | [2027-01-01](2027-01-01.md) | Selezionata | vulnerabilita | thn | CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | osssec | lz4 1.12.0 released with security fixes |
