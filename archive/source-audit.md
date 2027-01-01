@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2027-01-01T13:23:31Z
+Generated: 2027-01-01T13:33:32Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -38,11 +38,11 @@ Generated: 2027-01-01T13:23:31Z
 | OffSec (offsec) | research | supplemental | 16 | 14 | 2 | 0 | 0 | 1 | 29.8 | 1 |
 | Securelist (securelist) | commercial_research | supplemental | 14 | 14 | 0 | 0 | 1 | 1 | 34.5 | 0 |
 | Snyk (snyk) | commercial_research | supplemental | 20 | 14 | 6 | 0 | 0 | 0 | 21.1 | 0 |
+| SANS ISC (sansisc) | research | supplemental | 15 | 13 | 2 | 0 | 0 | 0 | 22.5 | 0 |
 | Sonatype (sonatype) | commercial_research | supplemental | 13 | 13 | 0 | 0 | 1 | 2 | 37.6 | 0 |
 | Tenable (tenable) | commercial_research | supplemental | 15 | 13 | 2 | 1 | 3 | 6 | 46.9 | 4 |
 | Citizen Lab (citizenlab) | research | supplemental | 12 | 12 | 0 | 0 | 0 | 0 | 29.1 | 0 |
 | Cloudflare Blog (cloudflareblog) | official_vendor | core | 15 | 12 | 3 | 0 | 0 | 0 | 27.7 | 1 |
-| SANS ISC (sansisc) | research | supplemental | 14 | 12 | 2 | 0 | 0 | 0 | 21.3 | 0 |
 | CrowdStrike (crowdstrike) | commercial_research | supplemental | 14 | 11 | 3 | 0 | 2 | 2 | 30.4 | 0 |
 | KrebsOnSecurity (krebsonsecurity) | specialist_press | supplemental | 12 | 11 | 1 | 0 | 0 | 0 | 28.4 | 1 |
 | Qualys (qualys) | commercial_research | supplemental | 13 | 11 | 2 | 0 | 0 | 2 | 31.0 | 1 |

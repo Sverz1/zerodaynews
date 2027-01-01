@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2027-01-01T13:20:55.162698Z
-- Notizie: 2252 · selezionate: 2078 · scartate: 174
+- Snapshot: 2027-01-01T13:31:07.318038Z
+- Notizie: 2253 · selezionate: 2079 · scartate: 174
 - Notizie con PoC: 177 · link PoC archiviati: 4679
 - PoC locali: 1428
 
 ## Giorni
 
-- [2027-01-01](2027-01-01.md) — 15 notizie
+- [2027-01-01](2027-01-01.md) — 16 notizie
 - [2026-12-31](2026-12-31.md) — 84 notizie
 - [2026-12-30](2026-12-30.md) — 89 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
@@ -75,7 +75,7 @@
 - **crypto** — 157 notizie
 - **difesa** — 401 notizie
 - **identita** — 178 notizie
-- **malware** — 743 notizie
+- **malware** — 744 notizie
 - **mobile** — 108 notizie
 - **network** — 231 notizie
 - **ot** — 50 notizie
@@ -128,7 +128,7 @@
 - **qualys** — 13 notizie
 - **rapid7** — 21 notizie
 - **record** — 50 notizie
-- **sansisc** — 14 notizie
+- **sansisc** — 15 notizie
 - **securelist** — 14 notizie
 - **securityaffairs** — 72 notizie
 - **securityweek_gnews** — 166 notizie
@@ -538,6 +538,7 @@
 | [2027-01-01](2027-01-01.md) | Selezionata | vulnerabilita | thn | CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation |
 | [2027-01-01](2027-01-01.md) | Selezionata | ricerca | securityaffairs | Anthropic Admits Sharing Claude Users’ Chat Titles and Location Data With Fraud Detection Vendor |
 | [2027-01-01](2027-01-01.md) | Selezionata | ricerca | thn | Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years |
+| [2027-01-01](2027-01-01.md) | Selezionata | malware | sansisc | Another site impersonating a legitimate software company to distribute malware, (Fri, Jan 1st) |
 | [2027-01-01](2027-01-01.md) | Selezionata | vulnerabilita | thn | AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | osssec | lz4 1.12.0 released with security fixes |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | osssec | libnet for Perl (6 CVEs) |
