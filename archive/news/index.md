@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2027-01-01T13:01:17.647442Z
-- Notizie: 2251 · selezionate: 2077 · scartate: 174
-- Notizie con PoC: 176 · link PoC archiviati: 4658
+- Snapshot: 2027-01-01T13:10:45.798710Z
+- Notizie: 2252 · selezionate: 2078 · scartate: 174
+- Notizie con PoC: 177 · link PoC archiviati: 4679
 - PoC locali: 1428
 
 ## Giorni
 
-- [2027-01-01](2027-01-01.md) — 14 notizie
+- [2027-01-01](2027-01-01.md) — 15 notizie
 - [2026-12-31](2026-12-31.md) — 84 notizie
 - [2026-12-30](2026-12-30.md) — 89 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
@@ -67,24 +67,24 @@
 
 ## Categorie
 
-- **ai** — 546 notizie
+- **ai** — 547 notizie
 - **altro** — 96 notizie
 - **analisi** — 2 notizie
-- **breach** — 430 notizie
+- **breach** — 431 notizie
 - **cloud** — 235 notizie
 - **crypto** — 157 notizie
 - **difesa** — 401 notizie
 - **identita** — 178 notizie
-- **malware** — 742 notizie
-- **mobile** — 107 notizie
+- **malware** — 743 notizie
+- **mobile** — 108 notizie
 - **network** — 231 notizie
 - **ot** — 50 notizie
 - **policy** — 175 notizie
-- **redteam** — 711 notizie
+- **redteam** — 712 notizie
 - **ricerca** — 275 notizie
 - **supply** — 58 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 967 notizie
+- **vulnerabilita** — 968 notizie
 - **webapp** — 316 notizie
 
 ## Fonti
@@ -138,7 +138,7 @@
 - **sysdig** — 23 notizie
 - **talos** — 15 notizie
 - **tenable** — 15 notizie
-- **thecyberexpress** — 29 notizie
+- **thecyberexpress** — 30 notizie
 - **thedfirreport** — 1 notizie
 - **theregister** — 57 notizie
 - **thn** — 143 notizie
@@ -214,7 +214,7 @@
 - **CVE-2026-113806** — 1 notizie
 - **CVE-2026-113807** — 1 notizie
 - **CVE-2026-113878** — 1 notizie
-- **CVE-2026-114015** — 2 notizie
+- **CVE-2026-114015** — 3 notizie
 - **CVE-2026-114632** — 1 notizie
 - **CVE-2026-114938** — 3 notizie
 - **CVE-2026-115560** — 1 notizie
@@ -525,6 +525,7 @@
 | Data | Stato | Categoria | Fonte | Titolo |
 | --- | --- | --- | --- | --- |
 | [2027-01-01](2027-01-01.md) | Selezionata | breach | thn | Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens |
+| [2027-01-01](2027-01-01.md) | Selezionata | malware | thecyberexpress | The Cyber Express Weekly Roundup: Coinbase Theft, Woolworths’ A$1 Billion Loss, and More |
 | [2027-01-01](2027-01-01.md) | Scartata | malware | malwarebytes | The 30-minute New Year security reset |
 | [2027-01-01](2027-01-01.md) | Selezionata | ricerca | osssec | Re: US Government advisory on cryptographic algorithms |
 | [2027-01-01](2027-01-01.md) | Selezionata | identita | thn | ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates |
