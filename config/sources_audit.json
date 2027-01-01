@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T15:33:47Z",
+  "generatedAt": "2027-01-01T15:51:05Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.5,
@@ -306,7 +306,7 @@
       "weight": 68
     },
     "fulldisclosure": {
-      "avg_score": 28.4,
+      "avg_score": 28.3,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
@@ -420,7 +420,7 @@
       "weight": 72
     },
     "helpnet": {
-      "avg_score": 27.5,
+      "avg_score": 27.4,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 2,
@@ -1047,7 +1047,7 @@
       "weight": 78
     },
     "theregister": {
-      "avg_score": 32.4,
+      "avg_score": 32.3,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 3,
