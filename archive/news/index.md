@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2027-01-01T14:31:37.426487Z
-- Notizie: 2254 · selezionate: 2080 · scartate: 174
+- Snapshot: 2027-01-01T14:42:30.899444Z
+- Notizie: 2255 · selezionate: 2081 · scartate: 174
 - Notizie con PoC: 177 · link PoC archiviati: 4696
 - PoC locali: 1437
 
 ## Giorni
 
-- [2027-01-01](2027-01-01.md) — 17 notizie
+- [2027-01-01](2027-01-01.md) — 18 notizie
 - [2026-12-31](2026-12-31.md) — 84 notizie
 - [2026-12-30](2026-12-30.md) — 89 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
@@ -75,7 +75,7 @@
 - **crypto** — 157 notizie
 - **difesa** — 401 notizie
 - **identita** — 178 notizie
-- **malware** — 744 notizie
+- **malware** — 745 notizie
 - **mobile** — 109 notizie
 - **network** — 231 notizie
 - **ot** — 50 notizie
@@ -107,7 +107,7 @@
 - **fulldisclosure** — 42 notizie
 - **githubsecurity** — 5 notizie
 - **hackernews** — 99 notizie
-- **hackread** — 41 notizie
+- **hackread** — 42 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 72 notizie
 - **helpnet_mobile** — 6 notizie
@@ -532,6 +532,7 @@
 | [2027-01-01](2027-01-01.md) | Selezionata | cloud | osssec | Northstar, abuse of supply chain infrastructure, and social engineering tactics against multiple Linux distributions |
 | [2027-01-01](2027-01-01.md) | Selezionata | mobile | bleeping_mobile | New iOS exploit kit "d0wnp0ur" targets iPhones to steal session cookies |
 | [2027-01-01](2027-01-01.md) | Selezionata | difesa | agendadigitale | NIS2, quali incidenti segnalare dal 1° gennaio e come evitare sanzioni |
+| [2027-01-01](2027-01-01.md) | Selezionata | malware | hackread | German Police Hunt Russian Hacker Linked to NoName057(16) |
 | [2027-01-01](2027-01-01.md) | Selezionata | breach | thn | Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets |
 | [2027-01-01](2027-01-01.md) | Selezionata | policy | securityaffairs | Cyberattacks Disrupt Services of European Banks |
 | [2027-01-01](2027-01-01.md) | Selezionata | altro | hackernews | Codex Desktop sends raw Git diffs to analytics with analytics disabled |
