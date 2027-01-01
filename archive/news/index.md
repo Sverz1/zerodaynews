@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2027-01-01T21:40:49.282204Z
-- Notizie: 2268 · selezionate: 2091 · scartate: 177
+- Snapshot: 2027-01-01T21:50:57.843790Z
+- Notizie: 2269 · selezionate: 2092 · scartate: 177
 - Notizie con PoC: 179 · link PoC archiviati: 4705
 - PoC locali: 1444
 
 ## Giorni
 
-- [2027-01-01](2027-01-01.md) — 31 notizie
+- [2027-01-01](2027-01-01.md) — 32 notizie
 - [2026-12-31](2026-12-31.md) — 84 notizie
 - [2026-12-30](2026-12-30.md) — 89 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
@@ -70,11 +70,11 @@
 - **ai** — 547 notizie
 - **altro** — 98 notizie
 - **analisi** — 2 notizie
-- **breach** — 433 notizie
+- **breach** — 434 notizie
 - **cloud** — 235 notizie
 - **crypto** — 160 notizie
 - **difesa** — 402 notizie
-- **identita** — 179 notizie
+- **identita** — 180 notizie
 - **malware** — 749 notizie
 - **mobile** — 109 notizie
 - **network** — 233 notizie
@@ -131,7 +131,7 @@
 - **record** — 50 notizie
 - **sansisc** — 15 notizie
 - **securelist** — 14 notizie
-- **securityaffairs** — 75 notizie
+- **securityaffairs** — 76 notizie
 - **securityweek_gnews** — 166 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 20 notizie
@@ -530,6 +530,7 @@
 | Data | Stato | Categoria | Fonte | Titolo |
 | --- | --- | --- | --- | --- |
 | [2027-01-01](2027-01-01.md) | Selezionata | malware | nuclei | v3.12.0 |
+| [2027-01-01](2027-01-01.md) | Selezionata | identita | securityaffairs | Zoho Confirms Employee Credentials Stolen in Social Engineering Attack |
 | [2027-01-01](2027-01-01.md) | Selezionata | breach | thn | Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens |
 | [2027-01-01](2027-01-01.md) | Selezionata | vulnerabilita | securityaffairs | U.S. CISA adds Halo Service Solutions HaloPSA flaw to its Known Exploited Vulnerabilities catalog |
 | [2027-01-01](2027-01-01.md) | Selezionata | malware | thecyberexpress | The Cyber Express Weekly Roundup: Coinbase Theft, Woolworths’ A$1 Billion Loss, and More |
