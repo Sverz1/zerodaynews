@@ -1,19 +1,19 @@
 # 0DayNews · Source audit
 
-Generated: 2027-01-01T19:50:06Z
+Generated: 2027-01-01T20:00:34Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 217 | 215 | 2 | 0 | 1 | 1 | 32.2 | 11 |
 | BleepingComputer (bleeping_gnews) | aggregator | discovery | 213 | 194 | 19 | 0 | 0 | 0 | 27.5 | 36 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 166 | 157 | 9 | 0 | 0 | 0 | 27.7 | 22 |
-| oss-sec (osssec) | community | supplemental | 149 | 146 | 3 | 0 | 0 | 7 | 46.4 | 7 |
+| oss-sec (osssec) | community | supplemental | 149 | 146 | 3 | 0 | 0 | 7 | 46.3 | 7 |
 | The Hacker News (thn) | specialist_press | supplemental | 143 | 142 | 1 | 3 | 12 | 22 | 41.6 | 33 |
 | CISA KEV (kev) | authority | core | 97 | 97 | 0 | 0 | 4 | 63 | 73.4 | 11 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 77 | 71 | 6 | 0 | 1 | 1 | 30.1 | 4 |
-| Security Affairs (securityaffairs) | independent_press | supplemental | 74 | 69 | 5 | 4 | 10 | 15 | 40.6 | 20 |
+| Security Affairs (securityaffairs) | independent_press | supplemental | 75 | 70 | 5 | 4 | 10 | 15 | 40.6 | 20 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 72 | 63 | 9 | 0 | 2 | 2 | 27.4 | 6 |
-| Hacker News (hackernews) | aggregator | discovery | 101 | 60 | 41 | 0 | 0 | 0 | 14.1 | 7 |
+| Hacker News (hackernews) | aggregator | discovery | 101 | 60 | 41 | 0 | 0 | 0 | 14.0 | 7 |
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 62 | 54 | 8 | 0 | 0 | 0 | 27.4 | 3 |
 | The Register (theregister) | independent_press | supplemental | 57 | 52 | 5 | 0 | 2 | 3 | 32.3 | 9 |
 | The Record (record) | independent_press | supplemental | 50 | 49 | 1 | 0 | 0 | 1 | 32.6 | 9 |
@@ -60,7 +60,7 @@ Generated: 2027-01-01T19:50:06Z
 | Amnesty Security Lab (amnesty) | research | supplemental | 3 | 3 | 0 | 0 | 0 | 0 | 31.1 | 0 |
 | SentinelLabs (sentinellabs) | commercial_research | supplemental | 3 | 3 | 0 | 0 | 0 | 0 | 31.0 | 0 |
 | Exploit-DB (exploitdb) | reference_archive | supplemental | 1 | 1 | 0 | 0 | 0 | 0 | 30.1 | 0 |
-| ProjectDiscovery Nuclei (nuclei) | commercial_research | core | 1 | 1 | 0 | 0 | 0 | 1 | 68.0 | 0 |
+| ProjectDiscovery Nuclei (nuclei) | commercial_research | core | 1 | 1 | 0 | 0 | 0 | 1 | 67.9 | 0 |
 | ProjectDiscovery (projectdiscovery) | commercial_research | supplemental | 1 | 1 | 0 | 0 | 0 | 0 | 28.8 | 0 |
 | The DFIR Report (thedfirreport) | specialist_press | core | 1 | 1 | 0 | 0 | 0 | 1 | 78.1 | 0 |
 | watchTowr Labs (watchtowr) | commercial_research | core | 1 | 1 | 0 | 0 | 0 | 1 | 77.3 | 0 |

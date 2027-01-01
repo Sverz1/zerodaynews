@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2027-01-01T19:41:19.207389Z
-- Notizie: 2262 · selezionate: 2087 · scartate: 175
+- Snapshot: 2027-01-01T19:52:58.479403Z
+- Notizie: 2263 · selezionate: 2088 · scartate: 175
 - Notizie con PoC: 179 · link PoC archiviati: 4705
 - PoC locali: 1444
 
 ## Giorni
 
-- [2027-01-01](2027-01-01.md) — 25 notizie
+- [2027-01-01](2027-01-01.md) — 26 notizie
 - [2026-12-31](2026-12-31.md) — 84 notizie
 - [2026-12-30](2026-12-30.md) — 89 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
@@ -70,14 +70,14 @@
 - **ai** — 547 notizie
 - **altro** — 98 notizie
 - **analisi** — 2 notizie
-- **breach** — 432 notizie
+- **breach** — 433 notizie
 - **cloud** — 235 notizie
 - **crypto** — 159 notizie
 - **difesa** — 402 notizie
 - **identita** — 178 notizie
-- **malware** — 748 notizie
+- **malware** — 749 notizie
 - **mobile** — 109 notizie
-- **network** — 231 notizie
+- **network** — 232 notizie
 - **ot** — 50 notizie
 - **policy** — 175 notizie
 - **redteam** — 715 notizie
@@ -131,7 +131,7 @@
 - **record** — 50 notizie
 - **sansisc** — 15 notizie
 - **securelist** — 14 notizie
-- **securityaffairs** — 74 notizie
+- **securityaffairs** — 75 notizie
 - **securityweek_gnews** — 166 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 20 notizie
@@ -538,6 +538,7 @@
 | [2027-01-01](2027-01-01.md) | Selezionata | mobile | bleeping_mobile | New iOS exploit kit "d0wnp0ur" targets iPhones to steal session cookies |
 | [2027-01-01](2027-01-01.md) | Selezionata | ricerca | hackread | NSA and CISA Identify 4 Cryptographic Algorithm Groups for Priority Replacement |
 | [2027-01-01](2027-01-01.md) | Selezionata | difesa | agendadigitale | NIS2, quali incidenti segnalare dal 1° gennaio e come evitare sanzioni |
+| [2027-01-01](2027-01-01.md) | Selezionata | malware | securityaffairs | Linux/VC2: A New IoT Botnet Combines DDoS Attacks, Proxy Abuse and Remote Control |
 | [2027-01-01](2027-01-01.md) | Selezionata | altro | hackernews | How not to release historic source code (2024) |
 | [2027-01-01](2027-01-01.md) | Selezionata | malware | hackread | German Police Hunt Russian Hacker Olga Evstratova Linked to NoName057(16) |
 | [2027-01-01](2027-01-01.md) | Selezionata | malware | hackread | German Police Hunt Russian Hacker Linked to NoName057(16) |
