@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2027-01-01T17:24:01Z
+Generated: 2027-01-01T17:33:55Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -8,24 +8,24 @@ Generated: 2027-01-01T17:24:01Z
 | BleepingComputer (bleeping_gnews) | aggregator | discovery | 213 | 194 | 19 | 0 | 0 | 0 | 27.6 | 36 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 166 | 157 | 9 | 0 | 0 | 0 | 27.8 | 22 |
 | oss-sec (osssec) | community | supplemental | 149 | 146 | 3 | 0 | 0 | 7 | 46.4 | 7 |
-| The Hacker News (thn) | specialist_press | supplemental | 143 | 142 | 1 | 3 | 13 | 22 | 41.7 | 33 |
+| The Hacker News (thn) | specialist_press | supplemental | 143 | 142 | 1 | 3 | 13 | 22 | 41.6 | 33 |
 | CISA KEV (kev) | authority | core | 97 | 97 | 0 | 0 | 4 | 63 | 73.4 | 11 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 77 | 71 | 6 | 0 | 1 | 1 | 30.1 | 4 |
 | Security Affairs (securityaffairs) | independent_press | supplemental | 72 | 67 | 5 | 3 | 9 | 14 | 39.9 | 19 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 72 | 63 | 9 | 0 | 2 | 2 | 27.4 | 6 |
 | Hacker News (hackernews) | aggregator | discovery | 99 | 59 | 40 | 0 | 0 | 0 | 14.1 | 7 |
-| Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 62 | 54 | 8 | 0 | 0 | 0 | 27.5 | 3 |
+| Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 62 | 54 | 8 | 0 | 0 | 0 | 27.4 | 3 |
 | The Register (theregister) | independent_press | supplemental | 57 | 52 | 5 | 0 | 2 | 3 | 32.3 | 9 |
 | The Record (record) | independent_press | supplemental | 50 | 49 | 1 | 0 | 0 | 1 | 32.7 | 9 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 42 | 42 | 0 | 0 | 0 | 1 | 28.3 | 2 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 48 | 42 | 6 | 0 | 0 | 0 | 26.2 | 5 |
 | Wiz (wiz) | commercial_research | supplemental | 47 | 41 | 6 | 0 | 2 | 5 | 31.5 | 4 |
+| Hackread (hackread) | independent_press | supplemental | 43 | 34 | 9 | 0 | 0 | 1 | 27.0 | 5 |
 | CISA (cisa) | authority | core | 33 | 33 | 0 | 3 | 7 | 11 | 66.7 | 6 |
-| Hackread (hackread) | independent_press | supplemental | 42 | 33 | 9 | 0 | 0 | 1 | 26.6 | 5 |
 | Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 32 | 32 | 0 | 0 | 0 | 0 | 28.5 | 2 |
 | CyberScoop (cyberscoop) | independent_press | supplemental | 32 | 32 | 0 | 0 | 0 | 0 | 31.3 | 4 |
 | Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 36 | 30 | 6 | 0 | 0 | 0 | 24.2 | 6 |
-| Wired Security (wired) | independent_press | supplemental | 33 | 30 | 3 | 0 | 0 | 0 | 25.6 | 0 |
+| Wired Security (wired) | independent_press | supplemental | 33 | 30 | 3 | 0 | 0 | 0 | 25.5 | 0 |
 | The Cyber Express (thecyberexpress) | independent_press | supplemental | 30 | 29 | 1 | 0 | 3 | 6 | 39.9 | 7 |
 | BleepingComputer Mobile (bleeping_mobile) | specialist_press | supplemental | 28 | 27 | 1 | 0 | 0 | 0 | 32.5 | 16 |
 | Sysdig (sysdig) | commercial_research | supplemental | 23 | 21 | 2 | 0 | 0 | 2 | 29.8 | 2 |
@@ -60,7 +60,7 @@ Generated: 2027-01-01T17:24:01Z
 | Amnesty Security Lab (amnesty) | research | supplemental | 3 | 3 | 0 | 0 | 0 | 0 | 31.1 | 0 |
 | SentinelLabs (sentinellabs) | commercial_research | supplemental | 3 | 3 | 0 | 0 | 0 | 0 | 31.0 | 0 |
 | Exploit-DB (exploitdb) | reference_archive | supplemental | 1 | 1 | 0 | 0 | 0 | 0 | 30.1 | 0 |
-| ProjectDiscovery Nuclei (nuclei) | commercial_research | supplemental | 1 | 1 | 0 | 0 | 0 | 1 | 59.8 | 0 |
+| ProjectDiscovery Nuclei (nuclei) | commercial_research | supplemental | 1 | 1 | 0 | 0 | 0 | 1 | 59.7 | 0 |
 | ProjectDiscovery (projectdiscovery) | commercial_research | supplemental | 1 | 1 | 0 | 0 | 0 | 0 | 28.8 | 0 |
 | The DFIR Report (thedfirreport) | specialist_press | core | 1 | 1 | 0 | 0 | 0 | 1 | 78.1 | 0 |
 | watchTowr Labs (watchtowr) | commercial_research | core | 1 | 1 | 0 | 0 | 0 | 1 | 77.3 | 0 |
