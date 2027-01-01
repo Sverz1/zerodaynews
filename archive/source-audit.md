@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2027-01-01T00:34:03Z
+Generated: 2027-01-01T00:45:10Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -13,7 +13,7 @@ Generated: 2027-01-01T00:34:03Z
 | Dark Reading (darkreading) | specialist_press | supplemental | 77 | 71 | 6 | 0 | 1 | 1 | 30.3 | 4 |
 | Security Affairs (securityaffairs) | independent_press | supplemental | 70 | 65 | 5 | 3 | 9 | 14 | 40.4 | 18 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 72 | 63 | 9 | 0 | 2 | 2 | 27.7 | 6 |
-| Hacker News (hackernews) | aggregator | discovery | 97 | 57 | 40 | 0 | 0 | 0 | 14.2 | 7 |
+| Hacker News (hackernews) | aggregator | discovery | 98 | 58 | 40 | 0 | 0 | 0 | 14.4 | 7 |
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 61 | 54 | 7 | 0 | 0 | 0 | 28.5 | 3 |
 | The Register (theregister) | independent_press | supplemental | 57 | 52 | 5 | 0 | 2 | 3 | 32.5 | 9 |
 | The Record (record) | independent_press | supplemental | 50 | 49 | 1 | 0 | 0 | 1 | 33.5 | 9 |
@@ -27,10 +27,10 @@ Generated: 2027-01-01T00:34:03Z
 | Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 35 | 30 | 5 | 0 | 0 | 0 | 25.1 | 6 |
 | Wired Security (wired) | independent_press | supplemental | 33 | 30 | 3 | 0 | 0 | 0 | 25.7 | 0 |
 | The Cyber Express (thecyberexpress) | independent_press | supplemental | 29 | 28 | 1 | 0 | 3 | 5 | 40.4 | 7 |
-| BleepingComputer Mobile (bleeping_mobile) | specialist_press | supplemental | 26 | 25 | 1 | 0 | 0 | 0 | 32.5 | 16 |
+| BleepingComputer Mobile (bleeping_mobile) | specialist_press | supplemental | 27 | 26 | 1 | 0 | 0 | 0 | 32.7 | 16 |
 | Sysdig (sysdig) | commercial_research | supplemental | 23 | 21 | 2 | 0 | 0 | 2 | 29.8 | 2 |
 | Unit 42 (unit42) | commercial_research | supplemental | 22 | 21 | 1 | 0 | 1 | 2 | 34.6 | 3 |
-| Check Point Research (checkpoint) | commercial_research | supplemental | 18 | 18 | 0 | 0 | 1 | 2 | 32.8 | 0 |
+| Check Point Research (checkpoint) | commercial_research | supplemental | 18 | 18 | 0 | 0 | 1 | 2 | 32.7 | 0 |
 | Rapid7 (rapid7) | commercial_research | supplemental | 21 | 18 | 3 | 0 | 4 | 7 | 46.3 | 2 |
 | CERT-AGID (certagid) | authority | core | 16 | 16 | 0 | 0 | 0 | 0 | 34.5 | 0 |
 | Microsoft Security (microsoft_security) | official_vendor | core | 19 | 16 | 3 | 0 | 1 | 2 | 33.2 | 1 |

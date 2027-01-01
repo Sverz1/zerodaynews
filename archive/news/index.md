@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2027-01-01T00:31:07.265236Z
-- Notizie: 2236 · selezionate: 2064 · scartate: 172
+- Snapshot: 2027-01-01T00:40:52.167462Z
+- Notizie: 2238 · selezionate: 2066 · scartate: 172
 - Notizie con PoC: 175 · link PoC archiviati: 4652
 - PoC locali: 1426
 
 ## Giorni
 
-- [2026-12-31](2026-12-31.md) — 83 notizie
+- [2026-12-31](2026-12-31.md) — 85 notizie
 - [2026-12-30](2026-12-30.md) — 89 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
 - [2026-12-28](2026-12-28.md) — 118 notizie
@@ -66,7 +66,7 @@
 
 ## Categorie
 
-- **ai** — 538 notizie
+- **ai** — 540 notizie
 - **altro** — 95 notizie
 - **analisi** — 2 notizie
 - **breach** — 427 notizie
@@ -74,13 +74,13 @@
 - **crypto** — 157 notizie
 - **difesa** — 397 notizie
 - **identita** — 175 notizie
-- **malware** — 737 notizie
+- **malware** — 738 notizie
 - **mobile** — 107 notizie
 - **network** — 231 notizie
 - **ot** — 50 notizie
 - **policy** — 172 notizie
 - **redteam** — 706 notizie
-- **ricerca** — 272 notizie
+- **ricerca** — 273 notizie
 - **supply** — 57 notizie
 - **threatintel** — 6 notizie
 - **vulnerabilita** — 963 notizie
@@ -91,7 +91,7 @@
 - **agendadigitale** — 31 notizie
 - **amnesty** — 3 notizie
 - **bleeping_gnews** — 213 notizie
-- **bleeping_mobile** — 26 notizie
+- **bleeping_mobile** — 27 notizie
 - **certagid** — 16 notizie
 - **checkpoint** — 18 notizie
 - **cisa** — 33 notizie
@@ -105,7 +105,7 @@
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 42 notizie
 - **githubsecurity** — 5 notizie
-- **hackernews** — 97 notizie
+- **hackernews** — 98 notizie
 - **hackread** — 41 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 72 notizie
@@ -528,8 +528,8 @@
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | osssec | gst123 0.1.3 through 0.5.0: stack-based buffer overflow in HTTP playlist handling |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | tenable | glib*hit, ConfusedTCP, BunkerBuster and RootRelic: Frequently asked questions about four Linux vulnerabilities |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | osssec | [NotCVE-2026-0022] oFono 1.22 through 2.19 MBIM command_read_handler Heap-based Buffer Overflow Allows Code Execution via Malicious MBIM Device |
-| [2026-12-31](2026-12-31.md) | Selezionata | breach | bleeping_mobile | Zoho confirms data breach after hackers compromise employee accounts |
 | [2026-12-31](2026-12-31.md) | Selezionata | breach | bleeping_gnews | Zoho confirms data breach after hackers compromise employee accounts |
+| [2026-12-31](2026-12-31.md) | Selezionata | breach | bleeping_mobile | Zoho confirms data breach after hackers compromise employee accounts |
 | [2026-12-31](2026-12-31.md) | Selezionata | breach | securityweek_gnews | Zoho Customer Data Exfiltrated in Social Engineering Attack |
 | [2026-12-31](2026-12-31.md) | Selezionata | breach | thn | Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts |
 | [2026-12-31](2026-12-31.md) | Selezionata | breach | thecyberexpress | Zoho Confirms Customer Data Exposure, Says Passwords and Application Data Are Safe |
@@ -539,6 +539,7 @@
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | thecyberexpress | Woolworths Cyberattack Costs Retailer A$1 Billion in Lost Sales |
 | [2026-12-31](2026-12-31.md) | Selezionata | mobile | hackernews | WhatsApp's metadata collection undermines end-to-end encryption |
 | [2026-12-31](2026-12-31.md) | Selezionata | mobile | hackernews | WhatsApp's Metadata Collection Undermines End-to-End Encryption |
+| [2026-12-31](2026-12-31.md) | Selezionata | malware | bleeping_mobile | Virginia declares state of emergency over escalating AI cyberattacks |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | bleeping_gnews | Virginia declares state of emergency over escalating AI cyberattacks |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | bleeping_gnews | Vim flaw lets a crafted text file run commands when opened |
 | [2026-12-31](2026-12-31.md) | Selezionata | breach | bleeping_gnews | Vail Resorts data breach exposed personal info of 8.9 million guests |
@@ -573,6 +574,7 @@
 | [2026-12-31](2026-12-31.md) | Selezionata | breach | record | Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | securityweek_gnews | In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | cyberscoop | How to decide what to patch in a same-day exploitation era |
+| [2026-12-31](2026-12-31.md) | Selezionata | ricerca | hackernews | Honest errors or fraud? AI audits of scientific papers raise host of questions |
 | [2026-12-31](2026-12-31.md) | Scartata | vulnerabilita | bleeping_gnews | Hello all. Learning about dev, ai, security and found bleepingcomputer - Introductions |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | hackread | Hackers Use Fake Microsoft Updates to Install Data-Stealing Browser Extensions |
 | [2026-12-31](2026-12-31.md) | Selezionata | mobile | thn | Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices |

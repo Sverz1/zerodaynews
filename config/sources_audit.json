@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T00:34:03Z",
+  "generatedAt": "2027-01-01T00:45:10Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.5,
@@ -78,15 +78,15 @@
       "weight": 48
     },
     "bleeping_mobile": {
-      "avg_score": 32.5,
+      "avg_score": 32.7,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
       "discarded": 1,
       "hot": 0,
-      "items": 26,
-      "kept": 25,
-      "kept_ratio": 0.962,
+      "items": 27,
+      "kept": 26,
+      "kept_ratio": 0.963,
       "kind": "specialist_press",
       "name": "BleepingComputer Mobile",
       "poc_items": 0,
@@ -116,7 +116,7 @@
       "weight": 100
     },
     "checkpoint": {
-      "avg_score": 32.8,
+      "avg_score": 32.7,
       "breaking": 0,
       "commercial_interest": true,
       "cve_items": 2,
@@ -363,15 +363,15 @@
       "weight": 90
     },
     "hackernews": {
-      "avg_score": 14.2,
+      "avg_score": 14.4,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
       "discarded": 40,
       "hot": 0,
-      "items": 97,
-      "kept": 57,
-      "kept_ratio": 0.588,
+      "items": 98,
+      "kept": 58,
+      "kept_ratio": 0.592,
       "kind": "aggregator",
       "name": "Hacker News",
       "poc_items": 0,
