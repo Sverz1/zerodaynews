@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T14:55:21Z",
+  "generatedAt": "2027-01-01T15:04:10Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.5,
@@ -97,7 +97,7 @@
       "weight": 78
     },
     "certagid": {
-      "avg_score": 34.4,
+      "avg_score": 34.3,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -363,7 +363,7 @@
       "weight": 90
     },
     "hackernews": {
-      "avg_score": 14.2,
+      "avg_score": 14.1,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,

@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2027-01-01T14:55:21Z
+Generated: 2027-01-01T15:04:10Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -13,7 +13,7 @@ Generated: 2027-01-01T14:55:21Z
 | Dark Reading (darkreading) | specialist_press | supplemental | 77 | 71 | 6 | 0 | 1 | 1 | 30.1 | 4 |
 | Security Affairs (securityaffairs) | independent_press | supplemental | 72 | 67 | 5 | 3 | 9 | 14 | 40.0 | 19 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 72 | 63 | 9 | 0 | 2 | 2 | 27.5 | 6 |
-| Hacker News (hackernews) | aggregator | discovery | 99 | 59 | 40 | 0 | 0 | 0 | 14.2 | 7 |
+| Hacker News (hackernews) | aggregator | discovery | 99 | 59 | 40 | 0 | 0 | 0 | 14.1 | 7 |
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 62 | 54 | 8 | 0 | 0 | 0 | 27.5 | 3 |
 | The Register (theregister) | independent_press | supplemental | 57 | 52 | 5 | 0 | 2 | 3 | 32.4 | 9 |
 | The Record (record) | independent_press | supplemental | 50 | 49 | 1 | 0 | 0 | 1 | 32.8 | 9 |
@@ -32,7 +32,7 @@ Generated: 2027-01-01T14:55:21Z
 | Unit 42 (unit42) | commercial_research | supplemental | 22 | 21 | 1 | 0 | 1 | 2 | 34.4 | 3 |
 | Check Point Research (checkpoint) | commercial_research | supplemental | 18 | 18 | 0 | 0 | 1 | 2 | 32.7 | 0 |
 | Rapid7 (rapid7) | commercial_research | supplemental | 21 | 18 | 3 | 0 | 4 | 7 | 46.3 | 2 |
-| CERT-AGID (certagid) | authority | core | 16 | 16 | 0 | 0 | 0 | 0 | 34.4 | 0 |
+| CERT-AGID (certagid) | authority | core | 16 | 16 | 0 | 0 | 0 | 0 | 34.3 | 0 |
 | Microsoft Security (microsoft_security) | official_vendor | core | 19 | 16 | 3 | 0 | 1 | 2 | 33.1 | 1 |
 | Cisco Talos (talos) | commercial_research | supplemental | 15 | 15 | 0 | 0 | 1 | 2 | 36.5 | 0 |
 | OffSec (offsec) | research | supplemental | 16 | 14 | 2 | 0 | 0 | 1 | 29.8 | 1 |
