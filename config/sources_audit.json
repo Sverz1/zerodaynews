@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T18:43:53Z",
+  "generatedAt": "2027-01-01T18:53:42Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.4,
@@ -140,7 +140,7 @@
       "commercial_interest": false,
       "cve_items": 33,
       "discarded": 0,
-      "hot": 8,
+      "hot": 7,
       "items": 33,
       "kept": 33,
       "kept_ratio": 1.0,
@@ -857,26 +857,26 @@
       "weight": 72
     },
     "securityaffairs": {
-      "avg_score": 39.9,
-      "breaking": 3,
+      "avg_score": 40.6,
+      "breaking": 4,
       "commercial_interest": false,
-      "cve_items": 14,
+      "cve_items": 15,
       "discarded": 5,
-      "hot": 9,
-      "items": 73,
-      "kept": 68,
+      "hot": 10,
+      "items": 74,
+      "kept": 69,
       "kept_ratio": 0.932,
       "kind": "independent_press",
       "name": "Security Affairs",
-      "poc_items": 14,
+      "poc_items": 15,
       "primary_stories": 5,
       "role": "reporting",
       "status": "supplemental",
-      "stories": 19,
+      "stories": 20,
       "weight": 82
     },
     "securityweek_gnews": {
-      "avg_score": 27.8,
+      "avg_score": 27.7,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -991,7 +991,7 @@
     },
     "tenable": {
       "avg_score": 46.9,
-      "breaking": 1,
+      "breaking": 0,
       "commercial_interest": true,
       "cve_items": 6,
       "discarded": 2,

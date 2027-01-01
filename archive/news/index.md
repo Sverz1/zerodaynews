@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2027-01-01T18:41:12.460337Z
-- Notizie: 2259 · selezionate: 2085 · scartate: 174
-- Notizie con PoC: 178 · link PoC archiviati: 4703
+- Snapshot: 2027-01-01T18:50:46.215334Z
+- Notizie: 2260 · selezionate: 2086 · scartate: 174
+- Notizie con PoC: 179 · link PoC archiviati: 4705
 - PoC locali: 1444
 
 ## Giorni
 
-- [2027-01-01](2027-01-01.md) — 22 notizie
+- [2027-01-01](2027-01-01.md) — 23 notizie
 - [2026-12-31](2026-12-31.md) — 84 notizie
 - [2026-12-30](2026-12-30.md) — 89 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
@@ -80,11 +80,11 @@
 - **network** — 231 notizie
 - **ot** — 50 notizie
 - **policy** — 175 notizie
-- **redteam** — 714 notizie
+- **redteam** — 715 notizie
 - **ricerca** — 276 notizie
 - **supply** — 58 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 971 notizie
+- **vulnerabilita** — 972 notizie
 - **webapp** — 317 notizie
 
 ## Fonti
@@ -131,7 +131,7 @@
 - **record** — 50 notizie
 - **sansisc** — 15 notizie
 - **securelist** — 14 notizie
-- **securityaffairs** — 73 notizie
+- **securityaffairs** — 74 notizie
 - **securityweek_gnews** — 166 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 20 notizie
@@ -452,7 +452,7 @@
 - **CVE-2026-160616** — 2 notizie
 - **CVE-2026-160618** — 2 notizie
 - **CVE-2026-160619** — 2 notizie
-- **CVE-2026-160777** — 3 notizie
+- **CVE-2026-160777** — 4 notizie
 - **CVE-2026-160795** — 1 notizie
 - **CVE-2026-160808** — 1 notizie
 - **CVE-2026-160809** — 1 notizie
@@ -528,6 +528,7 @@
 | --- | --- | --- | --- | --- |
 | [2027-01-01](2027-01-01.md) | Selezionata | malware | nuclei | v3.12.0 |
 | [2027-01-01](2027-01-01.md) | Selezionata | breach | thn | Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens |
+| [2027-01-01](2027-01-01.md) | Selezionata | vulnerabilita | securityaffairs | U.S. CISA adds Halo Service Solutions HaloPSA flaw to its Known Exploited Vulnerabilities catalog |
 | [2027-01-01](2027-01-01.md) | Selezionata | malware | thecyberexpress | The Cyber Express Weekly Roundup: Coinbase Theft, Woolworths’ A$1 Billion Loss, and More |
 | [2027-01-01](2027-01-01.md) | Scartata | malware | malwarebytes | The 30-minute New Year security reset |
 | [2027-01-01](2027-01-01.md) | Selezionata | ricerca | osssec | Re: US Government advisory on cryptographic algorithms |
