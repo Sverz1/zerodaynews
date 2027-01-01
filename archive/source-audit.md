@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2027-01-01T14:01:30Z
+Generated: 2027-01-01T14:09:25Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -9,7 +9,7 @@ Generated: 2027-01-01T14:01:30Z
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 166 | 157 | 9 | 0 | 0 | 0 | 27.8 | 22 |
 | oss-sec (osssec) | community | supplemental | 149 | 146 | 3 | 0 | 0 | 7 | 46.5 | 7 |
 | The Hacker News (thn) | specialist_press | supplemental | 143 | 142 | 1 | 3 | 13 | 22 | 41.7 | 33 |
-| CISA KEV (kev) | authority | core | 97 | 97 | 0 | 0 | 4 | 63 | 73.5 | 11 |
+| CISA KEV (kev) | authority | core | 97 | 97 | 0 | 0 | 4 | 63 | 73.4 | 11 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 77 | 71 | 6 | 0 | 1 | 1 | 30.1 | 4 |
 | Security Affairs (securityaffairs) | independent_press | supplemental | 72 | 67 | 5 | 3 | 9 | 14 | 40.0 | 19 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 72 | 63 | 9 | 0 | 2 | 2 | 27.5 | 6 |
@@ -54,7 +54,7 @@ Generated: 2027-01-01T14:01:30Z
 | CISA News (cisanews) | authority | core | 5 | 5 | 0 | 0 | 0 | 0 | 34.9 | 1 |
 | Intruder (intruder) | commercial_research | supplemental | 5 | 5 | 0 | 0 | 0 | 1 | 39.5 | 0 |
 | Metasploit (metasploit) | commercial_research | supplemental | 7 | 5 | 2 | 0 | 0 | 0 | 17.9 | 0 |
-| GitHub Security (githubsecurity) | official_vendor | core | 5 | 4 | 1 | 0 | 0 | 0 | 29.5 | 0 |
+| GitHub Security (githubsecurity) | official_vendor | core | 5 | 4 | 1 | 0 | 0 | 0 | 29.4 | 0 |
 | Metasploit Blog (metasploit_blog) | commercial_research | supplemental | 4 | 4 | 0 | 0 | 0 | 1 | 41.3 | 0 |
 | Google Project Zero (projectzero) | research | supplemental | 4 | 4 | 0 | 0 | 0 | 1 | 41.2 | 1 |
 | Amnesty Security Lab (amnesty) | research | supplemental | 3 | 3 | 0 | 0 | 0 | 0 | 31.1 | 0 |
