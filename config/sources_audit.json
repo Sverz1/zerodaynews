@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T23:23:15Z",
+  "generatedAt": "2027-01-01T23:36:05Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.3,
@@ -78,7 +78,7 @@
       "weight": 48
     },
     "bleeping_mobile": {
-      "avg_score": 32.3,
+      "avg_score": 32.2,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -857,7 +857,7 @@
       "weight": 72
     },
     "securityaffairs": {
-      "avg_score": 40.6,
+      "avg_score": 40.5,
       "breaking": 4,
       "commercial_interest": false,
       "cve_items": 15,
