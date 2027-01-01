@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2027-01-01T20:20:49.366380Z
-- Notizie: 2264 · selezionate: 2089 · scartate: 175
+- Snapshot: 2027-01-01T20:31:09.153966Z
+- Notizie: 2267 · selezionate: 2091 · scartate: 176
 - Notizie con PoC: 179 · link PoC archiviati: 4705
 - PoC locali: 1444
 
 ## Giorni
 
-- [2027-01-01](2027-01-01.md) — 27 notizie
+- [2027-01-01](2027-01-01.md) — 30 notizie
 - [2026-12-31](2026-12-31.md) — 84 notizie
 - [2026-12-30](2026-12-30.md) — 89 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
@@ -74,18 +74,18 @@
 - **cloud** — 235 notizie
 - **crypto** — 160 notizie
 - **difesa** — 402 notizie
-- **identita** — 178 notizie
+- **identita** — 179 notizie
 - **malware** — 749 notizie
 - **mobile** — 109 notizie
 - **network** — 233 notizie
 - **ot** — 50 notizie
 - **policy** — 175 notizie
-- **redteam** — 716 notizie
+- **redteam** — 719 notizie
 - **ricerca** — 276 notizie
 - **supply** — 58 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 973 notizie
-- **webapp** — 317 notizie
+- **vulnerabilita** — 976 notizie
+- **webapp** — 319 notizie
 
 ## Fonti
 
@@ -122,7 +122,7 @@
 - **microsoft_security** — 19 notizie
 - **nuclei** — 1 notizie
 - **offsec** — 16 notizie
-- **osssec** — 150 notizie
+- **osssec** — 153 notizie
 - **portswiggerresearch** — 10 notizie
 - **projectdiscovery** — 1 notizie
 - **projectzero** — 4 notizie
@@ -187,6 +187,7 @@
 - **CVE-2026-101197** — 1 notizie
 - **CVE-2026-101198** — 1 notizie
 - **CVE-2026-101199** — 1 notizie
+- **CVE-2026-102617** — 1 notizie
 - **CVE-2026-102764** — 1 notizie
 - **CVE-2026-103406** — 1 notizie
 - **CVE-2026-103861** — 1 notizie
@@ -503,6 +504,7 @@
 - **CVE-2026-82384** — 1 notizie
 - **CVE-2026-86206** — 1 notizie
 - **CVE-2026-86207** — 1 notizie
+- **CVE-2026-86266** — 1 notizie
 - **CVE-2026-86934** — 1 notizie
 - **CVE-2026-87887** — 1 notizie
 - **CVE-2026-90774** — 1 notizie
@@ -535,6 +537,7 @@
 | [2027-01-01](2027-01-01.md) | Selezionata | ricerca | osssec | Re: US Government advisory on cryptographic algorithms |
 | [2027-01-01](2027-01-01.md) | Selezionata | identita | thn | ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates |
 | [2027-01-01](2027-01-01.md) | Selezionata | cloud | osssec | Northstar, abuse of supply chain infrastructure, and social engineering tactics against multiple Linux distributions |
+| [2027-01-01](2027-01-01.md) | Scartata | vulnerabilita | osssec | Northstar etc. |
 | [2027-01-01](2027-01-01.md) | Selezionata | malware | securityaffairs | North Korea, Where Cybercrime Pays the State’s Bills |
 | [2027-01-01](2027-01-01.md) | Selezionata | mobile | bleeping_mobile | New iOS exploit kit "d0wnp0ur" targets iPhones to steal session cookies |
 | [2027-01-01](2027-01-01.md) | Selezionata | ricerca | hackread | NSA and CISA Identify 4 Cryptographic Algorithm Groups for Priority Replacement |
@@ -548,6 +551,8 @@
 | [2027-01-01](2027-01-01.md) | Selezionata | altro | hackernews | Codex Desktop sends raw Git diffs to analytics with analytics disabled |
 | [2027-01-01](2027-01-01.md) | Scartata | cloud | cybersecurity360 | Cloud storage a vita Internxt: prezzi, spazio e funzioni dei piani disponibili |
 | [2027-01-01](2027-01-01.md) | Scartata | altro | hackernews | Chongqing on Cyberpunk 35mm |
+| [2027-01-01](2027-01-01.md) | Selezionata | vulnerabilita | osssec | CVE-2026-86266: Apache Kyuubi: LDAP authentication access-restriction bypass |
+| [2027-01-01](2027-01-01.md) | Selezionata | vulnerabilita | osssec | CVE-2026-102617: Apache Kyuubi: Remote code execution in the Hive JDBC driver |
 | [2027-01-01](2027-01-01.md) | Selezionata | vulnerabilita | osssec | CPython [CVE-2026-159501] asyncio.StreamWriter.start_tls() reads plaintext buffered before a client-side TLS upgrade as TLS-protected data |
 | [2027-01-01](2027-01-01.md) | Selezionata | vulnerabilita | thn | CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation |
 | [2027-01-01](2027-01-01.md) | Selezionata | ricerca | securityaffairs | Anthropic Admits Sharing Claude Users’ Chat Titles and Location Data With Fraud Detection Vendor |
