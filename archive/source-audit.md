@@ -1,15 +1,15 @@
 # 0DayNews · Source audit
 
-Generated: 2027-01-01T20:56:47Z
+Generated: 2027-01-01T21:04:33Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 217 | 215 | 2 | 0 | 1 | 1 | 32.2 | 11 |
 | BleepingComputer (bleeping_gnews) | aggregator | discovery | 213 | 194 | 19 | 0 | 0 | 0 | 27.5 | 36 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 166 | 157 | 9 | 0 | 0 | 0 | 27.7 | 22 |
-| oss-sec (osssec) | community | supplemental | 154 | 149 | 5 | 0 | 0 | 7 | 45.8 | 7 |
-| The Hacker News (thn) | specialist_press | supplemental | 143 | 142 | 1 | 3 | 12 | 22 | 41.6 | 33 |
-| CISA KEV (kev) | authority | core | 97 | 97 | 0 | 0 | 4 | 63 | 73.4 | 11 |
+| oss-sec (osssec) | community | supplemental | 154 | 149 | 5 | 0 | 0 | 7 | 45.7 | 7 |
+| The Hacker News (thn) | specialist_press | supplemental | 143 | 142 | 1 | 3 | 12 | 22 | 41.5 | 33 |
+| CISA KEV (kev) | authority | core | 97 | 97 | 0 | 0 | 4 | 63 | 73.3 | 11 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 77 | 71 | 6 | 0 | 1 | 1 | 30.1 | 4 |
 | Security Affairs (securityaffairs) | independent_press | supplemental | 75 | 70 | 5 | 4 | 10 | 15 | 40.6 | 20 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 72 | 63 | 9 | 0 | 2 | 2 | 27.4 | 6 |
@@ -27,7 +27,7 @@ Generated: 2027-01-01T20:56:47Z
 | Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 36 | 30 | 6 | 0 | 0 | 0 | 24.2 | 6 |
 | Wired Security (wired) | independent_press | supplemental | 33 | 30 | 3 | 0 | 0 | 0 | 25.5 | 0 |
 | The Cyber Express (thecyberexpress) | independent_press | supplemental | 30 | 29 | 1 | 0 | 2 | 6 | 39.8 | 7 |
-| BleepingComputer Mobile (bleeping_mobile) | specialist_press | supplemental | 28 | 27 | 1 | 0 | 0 | 0 | 32.4 | 16 |
+| BleepingComputer Mobile (bleeping_mobile) | specialist_press | supplemental | 28 | 27 | 1 | 0 | 0 | 0 | 32.3 | 16 |
 | Sysdig (sysdig) | commercial_research | supplemental | 23 | 21 | 2 | 0 | 0 | 2 | 29.8 | 2 |
 | Unit 42 (unit42) | commercial_research | supplemental | 22 | 21 | 1 | 0 | 1 | 2 | 34.3 | 3 |
 | Check Point Research (checkpoint) | commercial_research | supplemental | 18 | 18 | 0 | 0 | 1 | 2 | 32.7 | 0 |
