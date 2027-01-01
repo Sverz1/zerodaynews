@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T13:33:32Z",
+  "generatedAt": "2027-01-01T13:36:57Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.6,
@@ -78,15 +78,15 @@
       "weight": 48
     },
     "bleeping_mobile": {
-      "avg_score": 32.3,
+      "avg_score": 32.6,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
       "discarded": 1,
       "hot": 0,
-      "items": 27,
-      "kept": 26,
-      "kept_ratio": 0.963,
+      "items": 28,
+      "kept": 27,
+      "kept_ratio": 0.964,
       "kind": "specialist_press",
       "name": "BleepingComputer Mobile",
       "poc_items": 0,

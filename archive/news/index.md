@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2027-01-01T13:31:07.318038Z
-- Notizie: 2253 · selezionate: 2079 · scartate: 174
+- Snapshot: 2027-01-01T13:34:26.994870Z
+- Notizie: 2254 · selezionate: 2080 · scartate: 174
 - Notizie con PoC: 177 · link PoC archiviati: 4679
 - PoC locali: 1428
 
 ## Giorni
 
-- [2027-01-01](2027-01-01.md) — 16 notizie
+- [2027-01-01](2027-01-01.md) — 17 notizie
 - [2026-12-31](2026-12-31.md) — 84 notizie
 - [2026-12-30](2026-12-30.md) — 89 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
@@ -76,15 +76,15 @@
 - **difesa** — 401 notizie
 - **identita** — 178 notizie
 - **malware** — 744 notizie
-- **mobile** — 108 notizie
+- **mobile** — 109 notizie
 - **network** — 231 notizie
 - **ot** — 50 notizie
 - **policy** — 175 notizie
-- **redteam** — 712 notizie
+- **redteam** — 713 notizie
 - **ricerca** — 275 notizie
 - **supply** — 58 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 968 notizie
+- **vulnerabilita** — 969 notizie
 - **webapp** — 316 notizie
 
 ## Fonti
@@ -92,7 +92,7 @@
 - **agendadigitale** — 32 notizie
 - **amnesty** — 3 notizie
 - **bleeping_gnews** — 213 notizie
-- **bleeping_mobile** — 27 notizie
+- **bleeping_mobile** — 28 notizie
 - **certagid** — 16 notizie
 - **checkpoint** — 18 notizie
 - **cisa** — 33 notizie
@@ -530,6 +530,7 @@
 | [2027-01-01](2027-01-01.md) | Selezionata | ricerca | osssec | Re: US Government advisory on cryptographic algorithms |
 | [2027-01-01](2027-01-01.md) | Selezionata | identita | thn | ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates |
 | [2027-01-01](2027-01-01.md) | Selezionata | cloud | osssec | Northstar, abuse of supply chain infrastructure, and social engineering tactics against multiple Linux distributions |
+| [2027-01-01](2027-01-01.md) | Selezionata | mobile | bleeping_mobile | New iOS exploit kit "d0wnp0ur" targets iPhones to steal session cookies |
 | [2027-01-01](2027-01-01.md) | Selezionata | difesa | agendadigitale | NIS2, quali incidenti segnalare dal 1° gennaio e come evitare sanzioni |
 | [2027-01-01](2027-01-01.md) | Selezionata | breach | thn | Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets |
 | [2027-01-01](2027-01-01.md) | Selezionata | policy | securityaffairs | Cyberattacks Disrupt Services of European Banks |
@@ -614,8 +615,8 @@
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | thn | CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | cisa | CISA Adds One Known Exploited Vulnerability to Catalog |
 | [2026-12-31](2026-12-31.md) | Selezionata | difesa | cybersecurity360 | Attacco ad Alpitour, il falso hotel conosce i dettagli della vacanza |
-| [2026-12-31](2026-12-31.md) | Selezionata | breach | bleeping_mobile | Anthropic confirms failed cyberattacks amid Google AI breach |
 | [2026-12-31](2026-12-31.md) | Selezionata | breach | bleeping_gnews | Anthropic confirms failed cyberattacks amid Google AI breach |
+| [2026-12-31](2026-12-31.md) | Selezionata | breach | bleeping_mobile | Anthropic confirms failed cyberattacks amid Google AI breach |
 | [2026-12-31](2026-12-31.md) | Selezionata | breach | thecyberexpress | Anthropic Cyberattack Fails Day After Google Gemini Breach, Says Dario Amodei |
 | [2026-12-31](2026-12-31.md) | Selezionata | policy | hackernews | Anthropic Claude Desktop Privacy Class Action Complaint |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | thn | Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft |
