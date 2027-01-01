@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2027-01-01T19:52:58.479403Z
-- Notizie: 2263 · selezionate: 2088 · scartate: 175
+- Snapshot: 2027-01-01T20:01:16.825417Z
+- Notizie: 2264 · selezionate: 2089 · scartate: 175
 - Notizie con PoC: 179 · link PoC archiviati: 4705
 - PoC locali: 1444
 
 ## Giorni
 
-- [2027-01-01](2027-01-01.md) — 26 notizie
+- [2027-01-01](2027-01-01.md) — 27 notizie
 - [2026-12-31](2026-12-31.md) — 84 notizie
 - [2026-12-30](2026-12-30.md) — 89 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
@@ -72,19 +72,19 @@
 - **analisi** — 2 notizie
 - **breach** — 433 notizie
 - **cloud** — 235 notizie
-- **crypto** — 159 notizie
+- **crypto** — 160 notizie
 - **difesa** — 402 notizie
 - **identita** — 178 notizie
 - **malware** — 749 notizie
 - **mobile** — 109 notizie
-- **network** — 232 notizie
+- **network** — 233 notizie
 - **ot** — 50 notizie
 - **policy** — 175 notizie
-- **redteam** — 715 notizie
+- **redteam** — 716 notizie
 - **ricerca** — 276 notizie
 - **supply** — 58 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 972 notizie
+- **vulnerabilita** — 973 notizie
 - **webapp** — 317 notizie
 
 ## Fonti
@@ -122,7 +122,7 @@
 - **microsoft_security** — 19 notizie
 - **nuclei** — 1 notizie
 - **offsec** — 16 notizie
-- **osssec** — 149 notizie
+- **osssec** — 150 notizie
 - **portswiggerresearch** — 10 notizie
 - **projectdiscovery** — 1 notizie
 - **projectzero** — 4 notizie
@@ -442,6 +442,7 @@
 - **CVE-2026-159125** — 1 notizie
 - **CVE-2026-159126** — 1 notizie
 - **CVE-2026-159183** — 1 notizie
+- **CVE-2026-159501** — 1 notizie
 - **CVE-2026-159651** — 2 notizie
 - **CVE-2026-160301** — 1 notizie
 - **CVE-2026-160349** — 1 notizie
@@ -547,6 +548,7 @@
 | [2027-01-01](2027-01-01.md) | Selezionata | altro | hackernews | Codex Desktop sends raw Git diffs to analytics with analytics disabled |
 | [2027-01-01](2027-01-01.md) | Scartata | cloud | cybersecurity360 | Cloud storage a vita Internxt: prezzi, spazio e funzioni dei piani disponibili |
 | [2027-01-01](2027-01-01.md) | Scartata | altro | hackernews | Chongqing on Cyberpunk 35mm |
+| [2027-01-01](2027-01-01.md) | Selezionata | vulnerabilita | osssec | CPython [CVE-2026-159501] asyncio.StreamWriter.start_tls() reads plaintext buffered before a client-side TLS upgrade as TLS-protected data |
 | [2027-01-01](2027-01-01.md) | Selezionata | vulnerabilita | thn | CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation |
 | [2027-01-01](2027-01-01.md) | Selezionata | ricerca | securityaffairs | Anthropic Admits Sharing Claude Users’ Chat Titles and Location Data With Fraud Detection Vendor |
 | [2027-01-01](2027-01-01.md) | Selezionata | ricerca | thn | Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years |
