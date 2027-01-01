@@ -358,7 +358,7 @@
     "last_checked": "2027-01-01",
     "local": "archive/pocs/0xSpuddy/cve-2026-98432-check.md",
     "origin": "PoC-in-GitHub",
-    "remote_alive": true,
+    "remote_alive": false,
     "repo": "0xSpuddy/cve-2026-98432-check",
     "size": 307,
     "snapshot_kind": "readme",
@@ -30053,7 +30053,7 @@
     "archive_uploaded_at": "2027-01-01T00:04:45Z",
     "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/5b77baef0f0e42019c8b43ed85f8a0b9.md",
     "captured_at": "2027-01-01",
-    "captured_time": "2027-01-01T07:53:12Z",
+    "captured_time": "2027-01-01T08:03:56Z",
     "cves": [
       "CVE-2020-1472"
     ],
