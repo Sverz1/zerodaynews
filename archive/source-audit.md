@@ -1,12 +1,12 @@
 # 0DayNews · Source audit
 
-Generated: 2027-01-01T08:04:04Z
+Generated: 2027-01-01T08:16:43Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 217 | 215 | 2 | 0 | 1 | 1 | 32.2 | 11 |
 | BleepingComputer (bleeping_gnews) | aggregator | discovery | 213 | 194 | 19 | 0 | 0 | 0 | 27.7 | 36 |
-| SecurityWeek (securityweek_gnews) | aggregator | discovery | 166 | 157 | 9 | 0 | 0 | 0 | 27.9 | 22 |
+| SecurityWeek (securityweek_gnews) | aggregator | discovery | 166 | 157 | 9 | 0 | 0 | 0 | 27.8 | 22 |
 | oss-sec (osssec) | community | supplemental | 149 | 146 | 3 | 0 | 0 | 7 | 46.7 | 7 |
 | The Hacker News (thn) | specialist_press | supplemental | 140 | 139 | 1 | 3 | 13 | 22 | 42.0 | 32 |
 | CISA KEV (kev) | authority | core | 97 | 97 | 0 | 0 | 4 | 63 | 73.3 | 11 |
@@ -14,7 +14,7 @@ Generated: 2027-01-01T08:04:04Z
 | Security Affairs (securityaffairs) | independent_press | supplemental | 70 | 65 | 5 | 3 | 9 | 14 | 40.2 | 18 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 72 | 63 | 9 | 0 | 2 | 2 | 27.6 | 6 |
 | Hacker News (hackernews) | aggregator | discovery | 98 | 58 | 40 | 0 | 0 | 0 | 14.1 | 7 |
-| Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 62 | 54 | 8 | 0 | 0 | 0 | 27.8 | 3 |
+| Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 62 | 54 | 8 | 0 | 0 | 0 | 27.7 | 3 |
 | The Register (theregister) | independent_press | supplemental | 57 | 52 | 5 | 0 | 2 | 3 | 32.4 | 9 |
 | The Record (record) | independent_press | supplemental | 50 | 49 | 1 | 0 | 0 | 1 | 33.1 | 9 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 42 | 42 | 0 | 0 | 0 | 1 | 28.5 | 2 |
