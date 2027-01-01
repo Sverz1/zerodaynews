@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2027-01-01T11:43:54Z
+Generated: 2027-01-01T12:25:00Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -11,7 +11,7 @@ Generated: 2027-01-01T11:43:54Z
 | The Hacker News (thn) | specialist_press | supplemental | 143 | 142 | 1 | 3 | 13 | 22 | 41.8 | 32 |
 | CISA KEV (kev) | authority | core | 97 | 97 | 0 | 0 | 4 | 63 | 73.5 | 11 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 77 | 71 | 6 | 0 | 1 | 1 | 30.2 | 4 |
-| Security Affairs (securityaffairs) | independent_press | supplemental | 70 | 65 | 5 | 3 | 9 | 14 | 40.1 | 18 |
+| Security Affairs (securityaffairs) | independent_press | supplemental | 71 | 66 | 5 | 3 | 9 | 14 | 40.1 | 18 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 72 | 63 | 9 | 0 | 2 | 2 | 27.5 | 6 |
 | Hacker News (hackernews) | aggregator | discovery | 99 | 59 | 40 | 0 | 0 | 0 | 14.2 | 7 |
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 62 | 54 | 8 | 0 | 0 | 0 | 27.6 | 3 |
@@ -20,10 +20,10 @@ Generated: 2027-01-01T11:43:54Z
 | Full Disclosure (fulldisclosure) | community | supplemental | 42 | 42 | 0 | 0 | 0 | 1 | 28.4 | 2 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 48 | 42 | 6 | 0 | 0 | 0 | 26.2 | 5 |
 | Wiz (wiz) | commercial_research | supplemental | 47 | 41 | 6 | 0 | 2 | 5 | 31.5 | 4 |
-| CISA (cisa) | authority | core | 33 | 33 | 0 | 4 | 7 | 11 | 66.8 | 6 |
+| CISA (cisa) | authority | core | 33 | 33 | 0 | 3 | 7 | 11 | 66.8 | 6 |
 | Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 32 | 32 | 0 | 0 | 0 | 0 | 28.6 | 2 |
 | CyberScoop (cyberscoop) | independent_press | supplemental | 32 | 32 | 0 | 0 | 0 | 0 | 31.4 | 4 |
-| Hackread (hackread) | independent_press | supplemental | 41 | 32 | 9 | 0 | 0 | 1 | 26.4 | 5 |
+| Hackread (hackread) | independent_press | supplemental | 41 | 32 | 9 | 0 | 0 | 1 | 26.3 | 5 |
 | Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 35 | 30 | 5 | 0 | 0 | 0 | 25.0 | 6 |
 | Wired Security (wired) | independent_press | supplemental | 33 | 30 | 3 | 0 | 0 | 0 | 25.6 | 0 |
 | The Cyber Express (thecyberexpress) | independent_press | supplemental | 29 | 28 | 1 | 0 | 3 | 5 | 40.0 | 7 |
@@ -38,8 +38,8 @@ Generated: 2027-01-01T11:43:54Z
 | OffSec (offsec) | research | supplemental | 16 | 14 | 2 | 0 | 0 | 1 | 29.8 | 1 |
 | Securelist (securelist) | commercial_research | supplemental | 14 | 14 | 0 | 0 | 1 | 1 | 34.5 | 0 |
 | Snyk (snyk) | commercial_research | supplemental | 20 | 14 | 6 | 0 | 0 | 0 | 21.1 | 0 |
-| Sonatype (sonatype) | commercial_research | supplemental | 13 | 13 | 0 | 0 | 1 | 2 | 37.7 | 0 |
-| Tenable (tenable) | commercial_research | supplemental | 15 | 13 | 2 | 0 | 3 | 6 | 47.0 | 4 |
+| Sonatype (sonatype) | commercial_research | supplemental | 13 | 13 | 0 | 0 | 1 | 2 | 37.6 | 0 |
+| Tenable (tenable) | commercial_research | supplemental | 15 | 13 | 2 | 1 | 3 | 6 | 47.0 | 4 |
 | Citizen Lab (citizenlab) | research | supplemental | 12 | 12 | 0 | 0 | 0 | 0 | 29.1 | 0 |
 | Cloudflare Blog (cloudflareblog) | official_vendor | core | 15 | 12 | 3 | 0 | 0 | 0 | 27.7 | 1 |
 | SANS ISC (sansisc) | research | supplemental | 14 | 12 | 2 | 0 | 0 | 0 | 21.3 | 0 |
@@ -51,7 +51,7 @@ Generated: 2027-01-01T11:43:54Z
 | Hack The Box (hackthebox) | commercial_research | supplemental | 10 | 9 | 1 | 0 | 1 | 1 | 31.2 | 1 |
 | Trail of Bits (trailofbits) | research | supplemental | 9 | 9 | 0 | 0 | 0 | 2 | 40.0 | 2 |
 | Help Net Security Mobile (helpnet_mobile) | specialist_press | supplemental | 6 | 6 | 0 | 0 | 0 | 0 | 30.2 | 0 |
-| CISA News (cisanews) | authority | core | 5 | 5 | 0 | 0 | 0 | 0 | 35.0 | 1 |
+| CISA News (cisanews) | authority | core | 5 | 5 | 0 | 0 | 0 | 0 | 34.9 | 1 |
 | Intruder (intruder) | commercial_research | supplemental | 5 | 5 | 0 | 0 | 0 | 1 | 39.5 | 0 |
 | Metasploit (metasploit) | commercial_research | supplemental | 7 | 5 | 2 | 0 | 0 | 0 | 17.9 | 0 |
 | GitHub Security (githubsecurity) | official_vendor | core | 5 | 4 | 1 | 0 | 0 | 0 | 29.5 | 0 |

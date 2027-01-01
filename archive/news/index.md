@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2027-01-01T11:40:49.138754Z
-- Notizie: 2248 · selezionate: 2075 · scartate: 173
+- Snapshot: 2027-01-01T12:16:24.231787Z
+- Notizie: 2249 · selezionate: 2076 · scartate: 173
 - Notizie con PoC: 176 · link PoC archiviati: 4658
 - PoC locali: 1428
 
 ## Giorni
 
-- [2027-01-01](2027-01-01.md) — 11 notizie
+- [2027-01-01](2027-01-01.md) — 12 notizie
 - [2026-12-31](2026-12-31.md) — 84 notizie
 - [2026-12-30](2026-12-30.md) — 89 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
@@ -67,10 +67,10 @@
 
 ## Categorie
 
-- **ai** — 544 notizie
+- **ai** — 545 notizie
 - **altro** — 96 notizie
 - **analisi** — 2 notizie
-- **breach** — 429 notizie
+- **breach** — 430 notizie
 - **cloud** — 235 notizie
 - **crypto** — 157 notizie
 - **difesa** — 400 notizie
@@ -79,7 +79,7 @@
 - **mobile** — 107 notizie
 - **network** — 231 notizie
 - **ot** — 50 notizie
-- **policy** — 173 notizie
+- **policy** — 174 notizie
 - **redteam** — 711 notizie
 - **ricerca** — 274 notizie
 - **supply** — 58 notizie
@@ -130,7 +130,7 @@
 - **record** — 50 notizie
 - **sansisc** — 14 notizie
 - **securelist** — 14 notizie
-- **securityaffairs** — 70 notizie
+- **securityaffairs** — 71 notizie
 - **securityweek_gnews** — 166 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 20 notizie
@@ -530,6 +530,7 @@
 | [2027-01-01](2027-01-01.md) | Selezionata | cloud | osssec | Northstar, abuse of supply chain infrastructure, and social engineering tactics against multiple Linux distributions |
 | [2027-01-01](2027-01-01.md) | Selezionata | difesa | agendadigitale | NIS2, quali incidenti segnalare dal 1° gennaio e come evitare sanzioni |
 | [2027-01-01](2027-01-01.md) | Selezionata | breach | thn | Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets |
+| [2027-01-01](2027-01-01.md) | Selezionata | policy | securityaffairs | Cyberattacks Disrupt Services of European Banks |
 | [2027-01-01](2027-01-01.md) | Selezionata | altro | hackernews | Codex Desktop sends raw Git diffs to analytics with analytics disabled |
 | [2027-01-01](2027-01-01.md) | Scartata | cloud | cybersecurity360 | Cloud storage a vita Internxt: prezzi, spazio e funzioni dei piani disponibili |
 | [2027-01-01](2027-01-01.md) | Selezionata | vulnerabilita | thn | CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation |
