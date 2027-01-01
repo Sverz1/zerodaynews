@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2027-01-01T22:10:49.540154Z
-- Notizie: 2269 · selezionate: 2092 · scartate: 177
+- Snapshot: 2027-01-01T22:20:47.520080Z
+- Notizie: 2270 · selezionate: 2092 · scartate: 178
 - Notizie con PoC: 179 · link PoC archiviati: 4705
 - PoC locali: 1444
 
 ## Giorni
 
-- [2027-01-01](2027-01-01.md) — 32 notizie
+- [2027-01-01](2027-01-01.md) — 33 notizie
 - [2026-12-31](2026-12-31.md) — 84 notizie
 - [2026-12-30](2026-12-30.md) — 89 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
@@ -80,12 +80,12 @@
 - **network** — 233 notizie
 - **ot** — 50 notizie
 - **policy** — 175 notizie
-- **redteam** — 720 notizie
+- **redteam** — 721 notizie
 - **ricerca** — 276 notizie
 - **supply** — 58 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 977 notizie
-- **webapp** — 320 notizie
+- **vulnerabilita** — 978 notizie
+- **webapp** — 321 notizie
 
 ## Fonti
 
@@ -122,7 +122,7 @@
 - **microsoft_security** — 19 notizie
 - **nuclei** — 1 notizie
 - **offsec** — 16 notizie
-- **osssec** — 154 notizie
+- **osssec** — 155 notizie
 - **portswiggerresearch** — 10 notizie
 - **projectdiscovery** — 1 notizie
 - **projectzero** — 4 notizie
@@ -536,6 +536,7 @@
 | [2027-01-01](2027-01-01.md) | Selezionata | malware | thecyberexpress | The Cyber Express Weekly Roundup: Coinbase Theft, Woolworths’ A$1 Billion Loss, and More |
 | [2027-01-01](2027-01-01.md) | Scartata | malware | malwarebytes | The 30-minute New Year security reset |
 | [2027-01-01](2027-01-01.md) | Selezionata | ricerca | osssec | Re: US Government advisory on cryptographic algorithms |
+| [2027-01-01](2027-01-01.md) | Scartata | vulnerabilita | osssec | Re: Northstar web browser |
 | [2027-01-01](2027-01-01.md) | Selezionata | identita | thn | ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates |
 | [2027-01-01](2027-01-01.md) | Selezionata | cloud | osssec | Northstar, abuse of supply chain infrastructure, and social engineering tactics against multiple Linux distributions |
 | [2027-01-01](2027-01-01.md) | Scartata | vulnerabilita | osssec | Northstar web browser |
