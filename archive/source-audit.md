@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2027-01-01T12:41:19Z
+Generated: 2027-01-01T12:44:30Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -8,15 +8,15 @@ Generated: 2027-01-01T12:41:19Z
 | BleepingComputer (bleeping_gnews) | aggregator | discovery | 213 | 194 | 19 | 0 | 0 | 0 | 27.6 | 36 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 166 | 157 | 9 | 0 | 0 | 0 | 27.8 | 22 |
 | oss-sec (osssec) | community | supplemental | 149 | 146 | 3 | 0 | 0 | 7 | 46.5 | 7 |
-| The Hacker News (thn) | specialist_press | supplemental | 143 | 142 | 1 | 3 | 13 | 22 | 41.8 | 32 |
+| The Hacker News (thn) | specialist_press | supplemental | 143 | 142 | 1 | 3 | 13 | 22 | 41.8 | 33 |
 | CISA KEV (kev) | authority | core | 97 | 97 | 0 | 0 | 4 | 63 | 73.5 | 11 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 77 | 71 | 6 | 0 | 1 | 1 | 30.2 | 4 |
-| Security Affairs (securityaffairs) | independent_press | supplemental | 71 | 66 | 5 | 3 | 9 | 14 | 40.1 | 18 |
+| Security Affairs (securityaffairs) | independent_press | supplemental | 72 | 67 | 5 | 3 | 9 | 14 | 40.0 | 19 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 72 | 63 | 9 | 0 | 2 | 2 | 27.5 | 6 |
 | Hacker News (hackernews) | aggregator | discovery | 99 | 59 | 40 | 0 | 0 | 0 | 14.2 | 7 |
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 62 | 54 | 8 | 0 | 0 | 0 | 27.6 | 3 |
 | The Register (theregister) | independent_press | supplemental | 57 | 52 | 5 | 0 | 2 | 3 | 32.4 | 9 |
-| The Record (record) | independent_press | supplemental | 50 | 49 | 1 | 0 | 0 | 1 | 32.9 | 9 |
+| The Record (record) | independent_press | supplemental | 50 | 49 | 1 | 0 | 0 | 1 | 32.8 | 9 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 42 | 42 | 0 | 0 | 0 | 1 | 28.4 | 2 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 48 | 42 | 6 | 0 | 0 | 0 | 26.2 | 5 |
 | Wiz (wiz) | commercial_research | supplemental | 47 | 41 | 6 | 0 | 2 | 5 | 31.5 | 4 |

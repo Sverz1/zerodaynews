@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2027-01-01T12:37:23.617706Z
-- Notizie: 2250 · selezionate: 2076 · scartate: 174
+- Snapshot: 2027-01-01T12:41:42.639045Z
+- Notizie: 2251 · selezionate: 2077 · scartate: 174
 - Notizie con PoC: 176 · link PoC archiviati: 4658
 - PoC locali: 1428
 
 ## Giorni
 
-- [2027-01-01](2027-01-01.md) — 13 notizie
+- [2027-01-01](2027-01-01.md) — 14 notizie
 - [2026-12-31](2026-12-31.md) — 84 notizie
 - [2026-12-30](2026-12-30.md) — 89 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
@@ -67,21 +67,21 @@
 
 ## Categorie
 
-- **ai** — 545 notizie
+- **ai** — 546 notizie
 - **altro** — 96 notizie
 - **analisi** — 2 notizie
 - **breach** — 430 notizie
 - **cloud** — 235 notizie
 - **crypto** — 157 notizie
-- **difesa** — 400 notizie
+- **difesa** — 401 notizie
 - **identita** — 178 notizie
 - **malware** — 742 notizie
 - **mobile** — 107 notizie
 - **network** — 231 notizie
 - **ot** — 50 notizie
-- **policy** — 174 notizie
+- **policy** — 175 notizie
 - **redteam** — 711 notizie
-- **ricerca** — 274 notizie
+- **ricerca** — 275 notizie
 - **supply** — 58 notizie
 - **threatintel** — 6 notizie
 - **vulnerabilita** — 967 notizie
@@ -130,7 +130,7 @@
 - **record** — 50 notizie
 - **sansisc** — 14 notizie
 - **securelist** — 14 notizie
-- **securityaffairs** — 71 notizie
+- **securityaffairs** — 72 notizie
 - **securityweek_gnews** — 166 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 20 notizie
@@ -535,6 +535,7 @@
 | [2027-01-01](2027-01-01.md) | Selezionata | altro | hackernews | Codex Desktop sends raw Git diffs to analytics with analytics disabled |
 | [2027-01-01](2027-01-01.md) | Scartata | cloud | cybersecurity360 | Cloud storage a vita Internxt: prezzi, spazio e funzioni dei piani disponibili |
 | [2027-01-01](2027-01-01.md) | Selezionata | vulnerabilita | thn | CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation |
+| [2027-01-01](2027-01-01.md) | Selezionata | ricerca | securityaffairs | Anthropic Admits Sharing Claude Users’ Chat Titles and Location Data With Fraud Detection Vendor |
 | [2027-01-01](2027-01-01.md) | Selezionata | ricerca | thn | Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years |
 | [2027-01-01](2027-01-01.md) | Selezionata | vulnerabilita | thn | AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | osssec | lz4 1.12.0 released with security fixes |

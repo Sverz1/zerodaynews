@@ -10942,7 +10942,7 @@
     "last_checked": "2027-01-01",
     "local": "archive/pocs/aduli198/CVE-2026-123007_nginx2root.md",
     "origin": "PoC-in-GitHub",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "aduli198/CVE-2026-123007_nginx2root",
     "size": 319,
     "snapshot_kind": "readme",
@@ -30096,7 +30096,7 @@
     "archive_uploaded_at": "2027-01-01T00:04:45Z",
     "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/5b77baef0f0e42019c8b43ed85f8a0b9.md",
     "captured_at": "2027-01-01",
-    "captured_time": "2027-01-01T12:40:55Z",
+    "captured_time": "2027-01-01T12:44:05Z",
     "cves": [
       "CVE-2020-1472"
     ],
