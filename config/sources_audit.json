@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T06:23:58Z",
+  "generatedAt": "2027-01-01T06:33:53Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.4,
@@ -135,7 +135,7 @@
       "weight": 72
     },
     "cisa": {
-      "avg_score": 66.9,
+      "avg_score": 66.8,
       "breaking": 4,
       "commercial_interest": false,
       "cve_items": 33,
@@ -781,7 +781,7 @@
       "weight": 72
     },
     "record": {
-      "avg_score": 33.2,
+      "avg_score": 33.1,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
@@ -1161,7 +1161,7 @@
       "weight": 78
     },
     "wired": {
-      "avg_score": 25.7,
+      "avg_score": 25.6,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
