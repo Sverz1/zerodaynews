@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2027-01-01T08:23:20Z
+Generated: 2027-01-01T08:34:40Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -22,12 +22,12 @@ Generated: 2027-01-01T08:23:20Z
 | Wiz (wiz) | commercial_research | supplemental | 47 | 41 | 6 | 0 | 2 | 5 | 31.5 | 4 |
 | CISA (cisa) | authority | core | 33 | 33 | 0 | 4 | 7 | 11 | 66.8 | 6 |
 | Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 32 | 32 | 0 | 0 | 0 | 0 | 28.7 | 2 |
-| CyberScoop (cyberscoop) | independent_press | supplemental | 32 | 32 | 0 | 0 | 0 | 0 | 31.6 | 4 |
+| CyberScoop (cyberscoop) | independent_press | supplemental | 32 | 32 | 0 | 0 | 0 | 0 | 31.5 | 4 |
 | Hackread (hackread) | independent_press | supplemental | 41 | 32 | 9 | 0 | 0 | 1 | 26.4 | 5 |
 | Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 35 | 30 | 5 | 0 | 0 | 0 | 25.0 | 6 |
 | Wired Security (wired) | independent_press | supplemental | 33 | 30 | 3 | 0 | 0 | 0 | 25.6 | 0 |
 | The Cyber Express (thecyberexpress) | independent_press | supplemental | 29 | 28 | 1 | 0 | 3 | 5 | 40.1 | 7 |
-| BleepingComputer Mobile (bleeping_mobile) | specialist_press | supplemental | 27 | 26 | 1 | 0 | 0 | 0 | 32.5 | 16 |
+| BleepingComputer Mobile (bleeping_mobile) | specialist_press | supplemental | 27 | 26 | 1 | 0 | 0 | 0 | 32.4 | 16 |
 | Sysdig (sysdig) | commercial_research | supplemental | 23 | 21 | 2 | 0 | 0 | 2 | 29.8 | 2 |
 | Unit 42 (unit42) | commercial_research | supplemental | 22 | 21 | 1 | 0 | 1 | 2 | 34.5 | 3 |
 | Check Point Research (checkpoint) | commercial_research | supplemental | 18 | 18 | 0 | 0 | 1 | 2 | 32.7 | 0 |

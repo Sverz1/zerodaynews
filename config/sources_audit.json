@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T08:23:20Z",
+  "generatedAt": "2027-01-01T08:34:40Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.7,
@@ -78,7 +78,7 @@
       "weight": 48
     },
     "bleeping_mobile": {
-      "avg_score": 32.5,
+      "avg_score": 32.4,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -230,7 +230,7 @@
       "weight": 72
     },
     "cyberscoop": {
-      "avg_score": 31.6,
+      "avg_score": 31.5,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
