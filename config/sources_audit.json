@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T17:51:01Z",
+  "generatedAt": "2027-01-01T17:54:07Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.4,
@@ -230,7 +230,7 @@
       "weight": 72
     },
     "cyberscoop": {
-      "avg_score": 31.3,
+      "avg_score": 31.2,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -781,7 +781,7 @@
       "weight": 72
     },
     "record": {
-      "avg_score": 32.7,
+      "avg_score": 32.6,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
@@ -863,9 +863,9 @@
       "cve_items": 14,
       "discarded": 5,
       "hot": 9,
-      "items": 72,
-      "kept": 67,
-      "kept_ratio": 0.931,
+      "items": 73,
+      "kept": 68,
+      "kept_ratio": 0.932,
       "kind": "independent_press",
       "name": "Security Affairs",
       "poc_items": 14,
