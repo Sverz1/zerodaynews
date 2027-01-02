@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2027-01-02T16:31:09.612578Z
-- Notizie: 2297 · selezionate: 2118 · scartate: 179
+- Snapshot: 2027-01-02T16:40:47.687674Z
+- Notizie: 2299 · selezionate: 2119 · scartate: 180
 - Notizie con PoC: 180 · link PoC archiviati: 4710
 - PoC locali: 1450
 
 ## Giorni
 
-- [2027-01-02](2027-01-02.md) — 31 notizie
+- [2027-01-02](2027-01-02.md) — 33 notizie
 - [2027-01-01](2027-01-01.md) — 36 notizie
 - [2026-12-31](2026-12-31.md) — 84 notizie
 - [2026-12-30](2026-12-30.md) — 89 notizie
@@ -75,7 +75,7 @@
 - **crypto** — 163 notizie
 - **difesa** — 399 notizie
 - **identita** — 183 notizie
-- **malware** — 749 notizie
+- **malware** — 751 notizie
 - **mobile** — 113 notizie
 - **network** — 237 notizie
 - **ot** — 50 notizie
@@ -91,8 +91,8 @@
 
 - **agendadigitale** — 32 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 214 notizie
-- **bleeping_mobile** — 28 notizie
+- **bleeping_gnews** — 215 notizie
+- **bleeping_mobile** — 29 notizie
 - **certagid** — 16 notizie
 - **checkpoint** — 18 notizie
 - **cisa** — 33 notizie
@@ -532,10 +532,12 @@
 | --- | --- | --- | --- | --- |
 | [2027-01-02](2027-01-02.md) | Selezionata | vulnerabilita | fulldisclosure | dnsmasq Heap Buffer Overflow While Caching an Expanded CNAME Target |
 | [2027-01-02](2027-01-02.md) | Selezionata | malware | fulldisclosure | [NotCVE-2026-0022] oFono 1.22 through 2.19 MBIM command_read_handler Heap-based Buffer Overflow Allows Code Execution via Malicious MBIM Device |
+| [2027-01-02](2027-01-02.md) | Scartata | malware | bleeping_mobile | The biggest cybersecurity and cyberattack stories of 2026 |
 | [2027-01-02](2027-01-02.md) | Selezionata | vulnerabilita | osssec | Secureboot bypass using shim >=15.7 |
 | [2027-01-02](2027-01-02.md) | Selezionata | vulnerabilita | fulldisclosure | Ruby on Rails All Supported Versions -- ActionCable Cross-Channel Confused Deputy Primitive |
 | [2027-01-02](2027-01-02.md) | Selezionata | vulnerabilita | fulldisclosure | Ruby on Rails All Supported Versions -- Action Cable Zombie Subscription Bypasses Channel Authorisation After an #subscribed Exception |
 | [2027-01-02](2027-01-02.md) | Selezionata | vulnerabilita | fulldisclosure | Ruby on Rails <= 7.2.4 / <= 8.0.5 / <= 8.1.4.1 - Session Hijack and CSP Header Injection via Documented request.session.id Nonce Generator |
+| [2027-01-02](2027-01-02.md) | Selezionata | malware | bleeping_gnews | Roblox warns of malicious games that can hack players' Windows PCs |
 | [2027-01-02](2027-01-02.md) | Selezionata | vulnerabilita | osssec | Re: LLMs reviewing LLM authored code and security gates (was: Northstar web browser) |
 | [2027-01-02](2027-01-02.md) | Selezionata | vulnerabilita | fulldisclosure | RTL8XXXU C2H Handler Length Underflow Causes Out-of-Bounds Read |
 | [2027-01-02](2027-01-02.md) | Selezionata | mobile | securityaffairs | One in Three iPhones Exposed as d0wnp0ur Exploit Kit Goes Live |
@@ -613,8 +615,8 @@
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | thecyberexpress | Woolworths Cyberattack Costs Retailer A$1 Billion in Lost Sales |
 | [2026-12-31](2026-12-31.md) | Selezionata | mobile | hackernews | WhatsApp's metadata collection undermines end-to-end encryption |
 | [2026-12-31](2026-12-31.md) | Selezionata | mobile | hackernews | WhatsApp's Metadata Collection Undermines End-to-End Encryption |
-| [2026-12-31](2026-12-31.md) | Selezionata | malware | bleeping_mobile | Virginia declares state of emergency over escalating AI cyberattacks |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | bleeping_gnews | Virginia declares state of emergency over escalating AI cyberattacks |
+| [2026-12-31](2026-12-31.md) | Selezionata | malware | bleeping_mobile | Virginia declares state of emergency over escalating AI cyberattacks |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | bleeping_gnews | Vim flaw lets a crafted text file run commands when opened |
 | [2026-12-31](2026-12-31.md) | Selezionata | breach | bleeping_gnews | Vail Resorts data breach exposed personal info of 8.9 million guests |
 | [2026-12-31](2026-12-31.md) | Scartata | difesa | cybersecurity360 | VPN economica, Surfshark parte da 2,09 euro al mese: offerta invernale fino al 4 gennaio 2027 |

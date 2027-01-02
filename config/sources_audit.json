@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T16:34:17Z",
+  "generatedAt": "2027-01-02T16:44:28Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.0,
@@ -65,9 +65,9 @@
       "cve_items": 0,
       "discarded": 19,
       "hot": 0,
-      "items": 214,
-      "kept": 195,
-      "kept_ratio": 0.911,
+      "items": 215,
+      "kept": 196,
+      "kept_ratio": 0.912,
       "kind": "aggregator",
       "name": "BleepingComputer",
       "poc_items": 0,
@@ -78,15 +78,15 @@
       "weight": 48
     },
     "bleeping_mobile": {
-      "avg_score": 31.7,
+      "avg_score": 30.7,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
-      "discarded": 1,
+      "discarded": 2,
       "hot": 0,
-      "items": 28,
+      "items": 29,
       "kept": 27,
-      "kept_ratio": 0.964,
+      "kept_ratio": 0.931,
       "kind": "specialist_press",
       "name": "BleepingComputer Mobile",
       "poc_items": 0,
@@ -97,7 +97,7 @@
       "weight": 78
     },
     "certagid": {
-      "avg_score": 34.1,
+      "avg_score": 34.0,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -990,7 +990,7 @@
       "weight": 72
     },
     "tenable": {
-      "avg_score": 46.8,
+      "avg_score": 46.7,
       "breaking": 1,
       "commercial_interest": true,
       "cve_items": 6,
