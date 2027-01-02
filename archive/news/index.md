@@ -1,12 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2027-01-02T02:20:48.495761Z
-- Notizie: 2266 · selezionate: 2088 · scartate: 178
+- Snapshot: 2027-01-02T02:31:03.042776Z
+- Notizie: 2267 · selezionate: 2089 · scartate: 178
 - Notizie con PoC: 180 · link PoC archiviati: 4710
 - PoC locali: 1447
 
 ## Giorni
 
+- [2027-01-02](2027-01-02.md) — 1 notizie
 - [2027-01-01](2027-01-01.md) — 36 notizie
 - [2026-12-31](2026-12-31.md) — 84 notizie
 - [2026-12-30](2026-12-30.md) — 89 notizie
@@ -66,7 +67,7 @@
 
 ## Categorie
 
-- **ai** — 546 notizie
+- **ai** — 547 notizie
 - **altro** — 98 notizie
 - **analisi** — 2 notizie
 - **breach** — 433 notizie
@@ -76,15 +77,15 @@
 - **identita** — 179 notizie
 - **malware** — 744 notizie
 - **mobile** — 109 notizie
-- **network** — 234 notizie
+- **network** — 235 notizie
 - **ot** — 50 notizie
 - **policy** — 174 notizie
-- **redteam** — 723 notizie
+- **redteam** — 724 notizie
 - **ricerca** — 275 notizie
 - **supply** — 58 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 981 notizie
-- **webapp** — 322 notizie
+- **vulnerabilita** — 982 notizie
+- **webapp** — 323 notizie
 
 ## Fonti
 
@@ -121,7 +122,7 @@
 - **microsoft_security** — 19 notizie
 - **nuclei** — 1 notizie
 - **offsec** — 16 notizie
-- **osssec** — 157 notizie
+- **osssec** — 158 notizie
 - **portswiggerresearch** — 10 notizie
 - **projectdiscovery** — 1 notizie
 - **projectzero** — 4 notizie
@@ -528,6 +529,7 @@
 
 | Data | Stato | Categoria | Fonte | Titolo |
 | --- | --- | --- | --- | --- |
+| [2027-01-02](2027-01-02.md) | Selezionata | vulnerabilita | osssec | Re: LLMs reviewing LLM authored code and security gates (was: Northstar web browser) |
 | [2027-01-01](2027-01-01.md) | Selezionata | malware | nuclei | v3.12.0 |
 | [2027-01-01](2027-01-01.md) | Selezionata | identita | securityaffairs | Zoho Confirms Employee Credentials Stolen in Social Engineering Attack |
 | [2027-01-01](2027-01-01.md) | Selezionata | breach | thn | Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens |
