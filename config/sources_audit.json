@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T20:46:12Z",
+  "generatedAt": "2027-01-02T20:53:07Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 27.9,
@@ -515,12 +515,12 @@
       "weight": 72
     },
     "kev": {
-      "avg_score": 73.1,
+      "avg_score": 73.0,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 97,
       "discarded": 0,
-      "hot": 4,
+      "hot": 6,
       "items": 97,
       "kept": 97,
       "kept_ratio": 1.0,
@@ -1047,12 +1047,12 @@
       "weight": 78
     },
     "theregister": {
-      "avg_score": 32.2,
+      "avg_score": 32.1,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 3,
       "discarded": 5,
-      "hot": 2,
+      "hot": 1,
       "items": 57,
       "kept": 52,
       "kept_ratio": 0.912,
@@ -1071,7 +1071,7 @@
       "commercial_interest": false,
       "cve_items": 26,
       "discarded": 1,
-      "hot": 11,
+      "hot": 10,
       "items": 149,
       "kept": 148,
       "kept_ratio": 0.993,
