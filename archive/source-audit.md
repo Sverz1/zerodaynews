@@ -1,22 +1,22 @@
 # 0DayNews · Source audit
 
-Generated: 2027-01-02T07:04:08Z
+Generated: 2027-01-02T07:38:56Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 211 | 210 | 1 | 0 | 1 | 1 | 32.2 | 11 |
 | BleepingComputer (bleeping_gnews) | aggregator | discovery | 214 | 195 | 19 | 0 | 0 | 0 | 27.4 | 37 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 166 | 157 | 9 | 0 | 0 | 0 | 27.6 | 22 |
-| oss-sec (osssec) | community | supplemental | 158 | 151 | 7 | 0 | 0 | 8 | 45.0 | 7 |
-| The Hacker News (thn) | specialist_press | supplemental | 144 | 143 | 1 | 3 | 12 | 23 | 41.6 | 33 |
+| oss-sec (osssec) | community | supplemental | 159 | 152 | 7 | 0 | 0 | 8 | 44.9 | 7 |
+| The Hacker News (thn) | specialist_press | supplemental | 144 | 143 | 1 | 2 | 12 | 23 | 41.6 | 33 |
 | CISA KEV (kev) | authority | core | 97 | 97 | 0 | 0 | 3 | 63 | 73.2 | 11 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 77 | 71 | 6 | 0 | 1 | 1 | 30.0 | 4 |
 | Security Affairs (securityaffairs) | independent_press | supplemental | 76 | 71 | 5 | 4 | 10 | 15 | 40.3 | 20 |
-| Help Net Security (helpnet) | specialist_press | supplemental | 72 | 63 | 9 | 0 | 2 | 2 | 27.3 | 6 |
+| Help Net Security (helpnet) | specialist_press | supplemental | 72 | 63 | 9 | 0 | 2 | 2 | 27.2 | 6 |
 | Hacker News (hackernews) | aggregator | discovery | 102 | 61 | 41 | 0 | 0 | 0 | 14.0 | 8 |
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 62 | 54 | 8 | 0 | 0 | 0 | 27.0 | 3 |
 | The Register (theregister) | independent_press | supplemental | 57 | 52 | 5 | 0 | 2 | 3 | 32.3 | 9 |
-| The Record (record) | independent_press | supplemental | 50 | 49 | 1 | 0 | 0 | 1 | 32.2 | 9 |
+| The Record (record) | independent_press | supplemental | 50 | 49 | 1 | 0 | 0 | 1 | 32.1 | 9 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 42 | 42 | 0 | 0 | 0 | 1 | 28.1 | 2 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 47 | 41 | 6 | 0 | 0 | 0 | 26.1 | 5 |
 | Wiz (wiz) | commercial_research | supplemental | 46 | 40 | 6 | 0 | 2 | 5 | 31.5 | 4 |
@@ -40,7 +40,7 @@ Generated: 2027-01-02T07:04:08Z
 | Snyk (snyk) | commercial_research | supplemental | 20 | 14 | 6 | 0 | 0 | 0 | 21.1 | 0 |
 | SANS ISC (sansisc) | research | supplemental | 15 | 13 | 2 | 0 | 0 | 0 | 22.3 | 0 |
 | Sonatype (sonatype) | commercial_research | supplemental | 13 | 13 | 0 | 0 | 1 | 2 | 37.5 | 0 |
-| Tenable (tenable) | commercial_research | supplemental | 15 | 13 | 2 | 0 | 4 | 6 | 46.8 | 4 |
+| Tenable (tenable) | commercial_research | supplemental | 15 | 13 | 2 | 1 | 4 | 6 | 46.8 | 4 |
 | Citizen Lab (citizenlab) | research | supplemental | 12 | 12 | 0 | 0 | 0 | 0 | 29.1 | 0 |
 | Cloudflare Blog (cloudflareblog) | official_vendor | core | 15 | 12 | 3 | 0 | 0 | 0 | 27.7 | 1 |
 | CrowdStrike (crowdstrike) | commercial_research | supplemental | 14 | 11 | 3 | 0 | 2 | 2 | 30.4 | 0 |
@@ -60,7 +60,7 @@ Generated: 2027-01-02T07:04:08Z
 | Amnesty Security Lab (amnesty) | research | supplemental | 3 | 3 | 0 | 0 | 0 | 0 | 31.1 | 0 |
 | SentinelLabs (sentinellabs) | commercial_research | supplemental | 3 | 3 | 0 | 0 | 0 | 0 | 31.0 | 0 |
 | Exploit-DB (exploitdb) | reference_archive | supplemental | 1 | 1 | 0 | 0 | 0 | 0 | 30.1 | 0 |
-| ProjectDiscovery Nuclei (nuclei) | commercial_research | core | 1 | 1 | 0 | 0 | 0 | 1 | 66.8 | 0 |
+| ProjectDiscovery Nuclei (nuclei) | commercial_research | core | 1 | 1 | 0 | 0 | 0 | 1 | 66.7 | 0 |
 | ProjectDiscovery (projectdiscovery) | commercial_research | supplemental | 1 | 1 | 0 | 0 | 0 | 0 | 28.8 | 0 |
 | The DFIR Report (thedfirreport) | specialist_press | core | 1 | 1 | 0 | 0 | 0 | 1 | 78.1 | 0 |
 | watchTowr Labs (watchtowr) | commercial_research | core | 1 | 1 | 0 | 0 | 0 | 1 | 77.3 | 0 |

@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2027-01-02T07:01:19.271615Z
-- Notizie: 2268 · selezionate: 2090 · scartate: 178
+- Snapshot: 2027-01-02T07:36:15.258347Z
+- Notizie: 2269 · selezionate: 2091 · scartate: 178
 - Notizie con PoC: 181 · link PoC archiviati: 4713
 - PoC locali: 1450
 
 ## Giorni
 
-- [2027-01-02](2027-01-02.md) — 2 notizie
+- [2027-01-02](2027-01-02.md) — 3 notizie
 - [2027-01-01](2027-01-01.md) — 36 notizie
 - [2026-12-31](2026-12-31.md) — 84 notizie
 - [2026-12-30](2026-12-30.md) — 89 notizie
@@ -72,7 +72,7 @@
 - **analisi** — 2 notizie
 - **breach** — 433 notizie
 - **cloud** — 235 notizie
-- **crypto** — 160 notizie
+- **crypto** — 161 notizie
 - **difesa** — 398 notizie
 - **identita** — 179 notizie
 - **malware** — 745 notizie
@@ -80,11 +80,11 @@
 - **network** — 235 notizie
 - **ot** — 50 notizie
 - **policy** — 174 notizie
-- **redteam** — 725 notizie
+- **redteam** — 726 notizie
 - **ricerca** — 275 notizie
 - **supply** — 58 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 983 notizie
+- **vulnerabilita** — 984 notizie
 - **webapp** — 324 notizie
 
 ## Fonti
@@ -122,7 +122,7 @@
 - **microsoft_security** — 19 notizie
 - **nuclei** — 1 notizie
 - **offsec** — 16 notizie
-- **osssec** — 158 notizie
+- **osssec** — 159 notizie
 - **portswiggerresearch** — 10 notizie
 - **projectdiscovery** — 1 notizie
 - **projectzero** — 4 notizie
@@ -530,6 +530,7 @@
 
 | Data | Stato | Categoria | Fonte | Titolo |
 | --- | --- | --- | --- | --- |
+| [2027-01-02](2027-01-02.md) | Selezionata | vulnerabilita | osssec | Secureboot bypass using shim >=15.7 |
 | [2027-01-02](2027-01-02.md) | Selezionata | vulnerabilita | osssec | Re: LLMs reviewing LLM authored code and security gates (was: Northstar web browser) |
 | [2027-01-02](2027-01-02.md) | Selezionata | mobile | thn | New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction |
 | [2027-01-01](2027-01-01.md) | Selezionata | malware | nuclei | v3.12.0 |
