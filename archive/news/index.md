@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2027-01-02T09:40:51.657015Z
-- Notizie: 2269 · selezionate: 2091 · scartate: 178
+- Snapshot: 2027-01-02T09:50:46.415126Z
+- Notizie: 2270 · selezionate: 2092 · scartate: 178
 - Notizie con PoC: 181 · link PoC archiviati: 4713
 - PoC locali: 1450
 
 ## Giorni
 
-- [2027-01-02](2027-01-02.md) — 3 notizie
+- [2027-01-02](2027-01-02.md) — 4 notizie
 - [2027-01-01](2027-01-01.md) — 36 notizie
 - [2026-12-31](2026-12-31.md) — 84 notizie
 - [2026-12-30](2026-12-30.md) — 89 notizie
@@ -70,21 +70,21 @@
 - **ai** — 547 notizie
 - **altro** — 98 notizie
 - **analisi** — 2 notizie
-- **breach** — 433 notizie
+- **breach** — 434 notizie
 - **cloud** — 235 notizie
 - **crypto** — 161 notizie
 - **difesa** — 398 notizie
 - **identita** — 179 notizie
 - **malware** — 745 notizie
-- **mobile** — 110 notizie
+- **mobile** — 111 notizie
 - **network** — 235 notizie
 - **ot** — 50 notizie
 - **policy** — 174 notizie
-- **redteam** — 726 notizie
+- **redteam** — 727 notizie
 - **ricerca** — 275 notizie
 - **supply** — 58 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 984 notizie
+- **vulnerabilita** — 985 notizie
 - **webapp** — 324 notizie
 
 ## Fonti
@@ -131,7 +131,7 @@
 - **record** — 50 notizie
 - **sansisc** — 15 notizie
 - **securelist** — 14 notizie
-- **securityaffairs** — 76 notizie
+- **securityaffairs** — 77 notizie
 - **securityweek_gnews** — 166 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 20 notizie
@@ -532,6 +532,7 @@
 | --- | --- | --- | --- | --- |
 | [2027-01-02](2027-01-02.md) | Selezionata | vulnerabilita | osssec | Secureboot bypass using shim >=15.7 |
 | [2027-01-02](2027-01-02.md) | Selezionata | vulnerabilita | osssec | Re: LLMs reviewing LLM authored code and security gates (was: Northstar web browser) |
+| [2027-01-02](2027-01-02.md) | Selezionata | mobile | securityaffairs | One in Three iPhones Exposed as d0wnp0ur Exploit Kit Goes Live |
 | [2027-01-02](2027-01-02.md) | Selezionata | mobile | thn | New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction |
 | [2027-01-01](2027-01-01.md) | Selezionata | malware | nuclei | v3.12.0 |
 | [2027-01-01](2027-01-01.md) | Selezionata | identita | securityaffairs | Zoho Confirms Employee Credentials Stolen in Social Engineering Attack |
@@ -1179,8 +1180,8 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | mobile | infosecuritymag | MOTT Botnet Targets Exposed Android Devices in 83 Countries |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | infosecuritymag | Ivanti Takes ITSM Service Offline After ARTEX Attack |
 | [2026-12-23](2026-12-23.md) | Selezionata | ricerca | trailofbits | It’s 10 p.m. Do you know what your crypto is doing? |
-| [2026-12-23](2026-12-23.md) | Selezionata | malware | bleeping_gnews | InfraTrust warns of exploited network device flaws, AI-powered attacks |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | bleeping_mobile | InfraTrust warns of exploited network device flaws, AI-powered attacks |
+| [2026-12-23](2026-12-23.md) | Selezionata | malware | bleeping_gnews | InfraTrust warns of exploited network device flaws, AI-powered attacks |
 | [2026-12-23](2026-12-23.md) | Selezionata | breach | thecyberexpress | IKEA Data Breach: Customer Review Data Copied in Third-Party Cyberattack |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | cybersecurity360 | IIS2Bleed, oltre la patch: anatomia dell’exploit e strategie di difesa per i server IIS |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | cyberscoop | House leaders press financial industry on quantum-era encryption |

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T09:43:34Z",
+  "generatedAt": "2027-01-02T09:53:46Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.1,
@@ -863,16 +863,16 @@
       "cve_items": 15,
       "discarded": 5,
       "hot": 10,
-      "items": 76,
-      "kept": 71,
-      "kept_ratio": 0.934,
+      "items": 77,
+      "kept": 72,
+      "kept_ratio": 0.935,
       "kind": "independent_press",
       "name": "Security Affairs",
       "poc_items": 15,
       "primary_stories": 5,
       "role": "reporting",
       "status": "supplemental",
-      "stories": 20,
+      "stories": 21,
       "weight": 82
     },
     "securityweek_gnews": {
@@ -1066,7 +1066,7 @@
       "weight": 82
     },
     "thn": {
-      "avg_score": 41.6,
+      "avg_score": 41.5,
       "breaking": 2,
       "commercial_interest": false,
       "cve_items": 27,
