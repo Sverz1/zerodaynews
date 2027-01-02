@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2027-01-02T17:40:48.204383Z
-- Notizie: 2301 · selezionate: 2121 · scartate: 180
+- Snapshot: 2027-01-02T17:50:52.169062Z
+- Notizie: 2302 · selezionate: 2122 · scartate: 180
 - Notizie con PoC: 180 · link PoC archiviati: 4710
 - PoC locali: 1450
 
 ## Giorni
 
-- [2027-01-02](2027-01-02.md) — 35 notizie
+- [2027-01-02](2027-01-02.md) — 36 notizie
 - [2027-01-01](2027-01-01.md) — 36 notizie
 - [2026-12-31](2026-12-31.md) — 84 notizie
 - [2026-12-30](2026-12-30.md) — 89 notizie
@@ -67,16 +67,16 @@
 
 ## Categorie
 
-- **ai** — 550 notizie
+- **ai** — 551 notizie
 - **altro** — 100 notizie
 - **analisi** — 2 notizie
 - **breach** — 438 notizie
-- **cloud** — 243 notizie
+- **cloud** — 244 notizie
 - **crypto** — 163 notizie
 - **difesa** — 399 notizie
 - **identita** — 183 notizie
-- **malware** — 752 notizie
-- **mobile** — 113 notizie
+- **malware** — 753 notizie
+- **mobile** — 114 notizie
 - **network** — 237 notizie
 - **ot** — 50 notizie
 - **policy** — 175 notizie
@@ -131,7 +131,7 @@
 - **record** — 50 notizie
 - **sansisc** — 15 notizie
 - **securelist** — 14 notizie
-- **securityaffairs** — 79 notizie
+- **securityaffairs** — 80 notizie
 - **securityweek_gnews** — 166 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 20 notizie
@@ -558,6 +558,7 @@
 | [2027-01-02](2027-01-02.md) | Selezionata | altro | hackernews | France Wants More ID Checks. Its ID Agency Just Got Hacked. Again |
 | [2027-01-02](2027-01-02.md) | Selezionata | breach | thn | Foxit Breach May Have Exposed Identity Provider Credentials for Up to 5,000 Organizations |
 | [2027-01-02](2027-01-02.md) | Scartata | altro | hackernews | CoMaps release 2026.12.27 - Indoor maps |
+| [2027-01-02](2027-01-02.md) | Selezionata | mobile | securityaffairs | CloudSEK Finds AI Agents Behind Mass WhatsApp Business Token Theft |
 | [2027-01-02](2027-01-02.md) | Selezionata | vulnerabilita | fulldisclosure | CVE-2026-113346: NEC UC Suite unauthenticated remote code execution |
 | [2027-01-02](2027-01-02.md) | Selezionata | vulnerabilita | fulldisclosure | CRuby (MRI) All Supported Versions -- Out-of-Bounds Read in st_general_foreach() |
 | [2027-01-02](2027-01-02.md) | Selezionata | vulnerabilita | fulldisclosure | Apache Struts2 <=7.5.1 and <=6.13.0 -- EmailValidator/URLValidator Field Validators Uncaught StackOverflowError Denial of Service |
