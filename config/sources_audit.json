@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T01:47:13Z",
+  "generatedAt": "2027-01-02T01:52:10Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.3,
@@ -154,7 +154,7 @@
       "weight": 100
     },
     "cisanews": {
-      "avg_score": 34.7,
+      "avg_score": 34.6,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -667,7 +667,7 @@
       "weight": 84
     },
     "osssec": {
-      "avg_score": 45.1,
+      "avg_score": 45.2,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 114,
@@ -678,7 +678,7 @@
       "kept_ratio": 0.955,
       "kind": "community",
       "name": "oss-sec",
-      "poc_items": 7,
+      "poc_items": 8,
       "primary_stories": 4,
       "role": "community",
       "status": "supplemental",
@@ -781,7 +781,7 @@
       "weight": 72
     },
     "record": {
-      "avg_score": 32.4,
+      "avg_score": 32.3,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,

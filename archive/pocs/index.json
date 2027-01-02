@@ -22405,6 +22405,27 @@
     "snapshot_kind": "readme",
     "url": "https://github.com/minasemengesha/java4shell-analysis"
   },
+  "https://github.com/minasemengesha/php2shell-analysis": {
+    "archive_key": "p/e8065f697ad8c35db84459a612e1f1c4.md",
+    "archive_sha256": "d5000250038454f84dc2457fe58ec668dc44c918f20aaeadac982b44b05a71a0",
+    "archive_size": 5973,
+    "archive_uid": "e8065f697ad8c35db84459a612e1f1c4",
+    "archive_uploaded_at": "2027-01-02T01:52:10Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/e8065f697ad8c35db84459a612e1f1c4.md",
+    "captured_at": "2027-01-02",
+    "captured_time": "2027-01-02T01:52:01Z",
+    "cves": [
+      "CVE-2026-109618"
+    ],
+    "last_checked": "2027-01-02",
+    "local": "archive/pocs/minasemengesha/php2shell-analysis.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "minasemengesha/php2shell-analysis",
+    "size": 5973,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/minasemengesha/php2shell-analysis"
+  },
   "https://github.com/miracle438/node2shell-two-stage": {
     "archive_key": "p/92ca1c8b75c9f9d21fa21dcf0d7d91e0.zip",
     "archive_sha256": "4b1ea25a08555c28fa8b2d906f70d9cb9cb1e6a35747110636582a970a664e90",
@@ -26921,6 +26942,48 @@
     "snapshot_kind": "zip",
     "url": "https://github.com/suominen/CVE-2026-145930"
   },
+  "https://github.com/suominen/CVE-2026-157840": {
+    "archive_key": "p/413008ad46136486abfb659ac0179300.md",
+    "archive_sha256": "072196b89f5a4d60387d1f3b734c859d7f67765fc99017456fc3f13c1481f509",
+    "archive_size": 2389,
+    "archive_uid": "413008ad46136486abfb659ac0179300",
+    "archive_uploaded_at": "2027-01-02T01:52:09Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/413008ad46136486abfb659ac0179300.md",
+    "captured_at": "2027-01-02",
+    "captured_time": "2027-01-02T01:52:01Z",
+    "cves": [
+      "CVE-2026-157840"
+    ],
+    "last_checked": "2027-01-02",
+    "local": "archive/pocs/suominen/CVE-2026-157840.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "suominen/CVE-2026-157840",
+    "size": 2389,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/suominen/CVE-2026-157840"
+  },
+  "https://github.com/suominen/CVE-2026-160808": {
+    "archive_key": "p/a806a55ed6e3ae9d0514256209c43cee.md",
+    "archive_sha256": "e366ee89eb8ac9e92ec8d533cdc5d1f4c020b7dd8316df2b51b2cb6fa4e9bdc3",
+    "archive_size": 5838,
+    "archive_uid": "a806a55ed6e3ae9d0514256209c43cee",
+    "archive_uploaded_at": "2027-01-02T01:52:10Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/a806a55ed6e3ae9d0514256209c43cee.md",
+    "captured_at": "2027-01-02",
+    "captured_time": "2027-01-02T01:52:01Z",
+    "cves": [
+      "CVE-2026-160808"
+    ],
+    "last_checked": "2027-01-02",
+    "local": "archive/pocs/suominen/CVE-2026-160808.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "suominen/CVE-2026-160808",
+    "size": 5838,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/suominen/CVE-2026-160808"
+  },
   "https://github.com/suominen/CVE-2026-98432": {
     "archive_key": "p/34cb904e11618cef1958b01c2dd51618.zip",
     "archive_sha256": "cd189dd09a8b3ed31cdf6dd3a1d7201a9785d878a6ed67afb2e85c7006524899",
@@ -30432,7 +30495,7 @@
     "archive_uploaded_at": "2027-01-02T00:04:36Z",
     "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/5b77baef0f0e42019c8b43ed85f8a0b9.md",
     "captured_at": "2027-01-02",
-    "captured_time": "2027-01-02T01:43:37Z",
+    "captured_time": "2027-01-02T01:52:01Z",
     "cves": [
       "CVE-2020-1472"
     ],
