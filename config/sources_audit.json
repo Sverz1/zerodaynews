@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T15:44:27Z",
+  "generatedAt": "2027-01-02T15:51:46Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.0,
@@ -306,22 +306,22 @@
       "weight": 68
     },
     "fulldisclosure": {
-      "avg_score": 27.9,
+      "avg_score": 29.9,
       "breaking": 0,
       "commercial_interest": false,
-      "cve_items": 1,
+      "cve_items": 3,
       "discarded": 0,
       "hot": 0,
-      "items": 42,
-      "kept": 42,
+      "items": 48,
+      "kept": 48,
       "kept_ratio": 1.0,
       "kind": "community",
       "name": "Full Disclosure",
       "poc_items": 1,
-      "primary_stories": 2,
+      "primary_stories": 3,
       "role": "community",
       "status": "supplemental",
-      "stories": 2,
+      "stories": 3,
       "weight": 62
     },
     "githubsecurity": {
@@ -682,7 +682,7 @@
       "primary_stories": 4,
       "role": "community",
       "status": "supplemental",
-      "stories": 7,
+      "stories": 8,
       "weight": 62
     },
     "portswiggerresearch": {
@@ -863,9 +863,9 @@
       "cve_items": 15,
       "discarded": 5,
       "hot": 10,
-      "items": 78,
-      "kept": 73,
-      "kept_ratio": 0.936,
+      "items": 79,
+      "kept": 74,
+      "kept_ratio": 0.937,
       "kind": "independent_press",
       "name": "Security Affairs",
       "poc_items": 15,
