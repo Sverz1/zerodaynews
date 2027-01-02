@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T05:53:49Z",
+  "generatedAt": "2027-01-02T06:06:12Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.2,
@@ -876,7 +876,7 @@
       "weight": 82
     },
     "securityweek_gnews": {
-      "avg_score": 27.7,
+      "avg_score": 27.6,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
