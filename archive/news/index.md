@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2027-01-02T16:20:55.207988Z
-- Notizie: 2296 · selezionate: 2117 · scartate: 179
+- Snapshot: 2027-01-02T16:31:09.612578Z
+- Notizie: 2297 · selezionate: 2118 · scartate: 179
 - Notizie con PoC: 180 · link PoC archiviati: 4710
 - PoC locali: 1450
 
 ## Giorni
 
-- [2027-01-02](2027-01-02.md) — 30 notizie
+- [2027-01-02](2027-01-02.md) — 31 notizie
 - [2027-01-01](2027-01-01.md) — 36 notizie
 - [2026-12-31](2026-12-31.md) — 84 notizie
 - [2026-12-30](2026-12-30.md) — 89 notizie
@@ -70,11 +70,11 @@
 - **ai** — 549 notizie
 - **altro** — 99 notizie
 - **analisi** — 2 notizie
-- **breach** — 437 notizie
+- **breach** — 438 notizie
 - **cloud** — 242 notizie
 - **crypto** — 163 notizie
 - **difesa** — 399 notizie
-- **identita** — 182 notizie
+- **identita** — 183 notizie
 - **malware** — 749 notizie
 - **mobile** — 113 notizie
 - **network** — 237 notizie
@@ -142,7 +142,7 @@
 - **thecyberexpress** — 30 notizie
 - **thedfirreport** — 1 notizie
 - **theregister** — 57 notizie
-- **thn** — 147 notizie
+- **thn** — 148 notizie
 - **trailofbits** — 9 notizie
 - **unit42** — 22 notizie
 - **watchtowr** — 1 notizie
@@ -552,6 +552,7 @@
 | [2027-01-02](2027-01-02.md) | Selezionata | breach | securityaffairs | Italian Utility A2A Confirms Data Theft After AI-Assisted Cyberattack, Italian Customers Face Fraud Risks |
 | [2027-01-02](2027-01-02.md) | Selezionata | mobile | thn | Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses |
 | [2027-01-02](2027-01-02.md) | Selezionata | breach | thn | Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software |
+| [2027-01-02](2027-01-02.md) | Selezionata | breach | thn | Foxit Breach May Have Exposed Identity Provider Credentials for Up to 5,000 Organizations |
 | [2027-01-02](2027-01-02.md) | Scartata | altro | hackernews | CoMaps release 2026.12.27 - Indoor maps |
 | [2027-01-02](2027-01-02.md) | Selezionata | vulnerabilita | fulldisclosure | CVE-2026-113346: NEC UC Suite unauthenticated remote code execution |
 | [2027-01-02](2027-01-02.md) | Selezionata | vulnerabilita | fulldisclosure | CRuby (MRI) All Supported Versions -- Out-of-Bounds Read in st_general_foreach() |
