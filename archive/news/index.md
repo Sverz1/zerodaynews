@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2027-01-02T20:01:15.205058Z
-- Notizie: 2309 · selezionate: 2125 · scartate: 184
+- Snapshot: 2027-01-02T20:11:00.265712Z
+- Notizie: 2310 · selezionate: 2126 · scartate: 184
 - Notizie con PoC: 180 · link PoC archiviati: 4714
 - PoC locali: 1452
 
 ## Giorni
 
-- [2027-01-02](2027-01-02.md) — 43 notizie
+- [2027-01-02](2027-01-02.md) — 44 notizie
 - [2027-01-01](2027-01-01.md) — 36 notizie
 - [2026-12-31](2026-12-31.md) — 84 notizie
 - [2026-12-30](2026-12-30.md) — 89 notizie
@@ -75,7 +75,7 @@
 - **crypto** — 164 notizie
 - **difesa** — 399 notizie
 - **identita** — 184 notizie
-- **malware** — 754 notizie
+- **malware** — 755 notizie
 - **mobile** — 114 notizie
 - **network** — 237 notizie
 - **ot** — 50 notizie
@@ -92,7 +92,7 @@
 - **agendadigitale** — 32 notizie
 - **amnesty** — 3 notizie
 - **bleeping_gnews** — 215 notizie
-- **bleeping_mobile** — 29 notizie
+- **bleeping_mobile** — 30 notizie
 - **certagid** — 16 notizie
 - **checkpoint** — 18 notizie
 - **cisa** — 33 notizie
@@ -539,6 +539,7 @@
 | [2027-01-02](2027-01-02.md) | Selezionata | vulnerabilita | fulldisclosure | Ruby on Rails All Supported Versions -- ActionCable Cross-Channel Confused Deputy Primitive |
 | [2027-01-02](2027-01-02.md) | Selezionata | vulnerabilita | fulldisclosure | Ruby on Rails All Supported Versions -- Action Cable Zombie Subscription Bypasses Channel Authorisation After an #subscribed Exception |
 | [2027-01-02](2027-01-02.md) | Selezionata | vulnerabilita | fulldisclosure | Ruby on Rails <= 7.2.4 / <= 8.0.5 / <= 8.1.4.1 - Session Hijack and CSP Header Injection via Documented request.session.id Nonce Generator |
+| [2027-01-02](2027-01-02.md) | Selezionata | malware | bleeping_mobile | Roblox warns of malicious games that can hack players' Windows PCs |
 | [2027-01-02](2027-01-02.md) | Selezionata | malware | bleeping_gnews | Roblox warns of malicious games that can hack players' Windows PCs |
 | [2027-01-02](2027-01-02.md) | Selezionata | vulnerabilita | osssec | Re: LLMs reviewing LLM authored code and security gates (was: Northstar web browser) |
 | [2027-01-02](2027-01-02.md) | Selezionata | vulnerabilita | fulldisclosure | RTL8XXXU C2H Handler Length Underflow Causes Out-of-Bounds Read |
@@ -588,8 +589,8 @@
 | [2027-01-01](2027-01-01.md) | Scartata | vulnerabilita | osssec | Northstar web browser |
 | [2027-01-01](2027-01-01.md) | Scartata | vulnerabilita | osssec | Northstar etc. |
 | [2027-01-01](2027-01-01.md) | Selezionata | malware | securityaffairs | North Korea, Where Cybercrime Pays the State’s Bills |
-| [2027-01-01](2027-01-01.md) | Selezionata | mobile | bleeping_mobile | New iOS exploit kit "d0wnp0ur" targets iPhones to steal session cookies |
 | [2027-01-01](2027-01-01.md) | Selezionata | mobile | bleeping_gnews | New iOS exploit kit "d0wnp0ur" targets iPhones to steal session cookies |
+| [2027-01-01](2027-01-01.md) | Selezionata | mobile | bleeping_mobile | New iOS exploit kit "d0wnp0ur" targets iPhones to steal session cookies |
 | [2027-01-01](2027-01-01.md) | Selezionata | ricerca | hackread | NSA and CISA Identify 4 Cryptographic Algorithm Groups for Priority Replacement |
 | [2027-01-01](2027-01-01.md) | Selezionata | difesa | agendadigitale | NIS2, quali incidenti segnalare dal 1° gennaio e come evitare sanzioni |
 | [2027-01-01](2027-01-01.md) | Selezionata | malware | securityaffairs | Linux/VC2: A New IoT Botnet Combines DDoS Attacks, Proxy Abuse and Remote Control |

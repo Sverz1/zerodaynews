@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T20:04:08Z",
+  "generatedAt": "2027-01-02T20:18:56Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.0,
@@ -71,29 +71,29 @@
       "kind": "aggregator",
       "name": "BleepingComputer",
       "poc_items": 0,
-      "primary_stories": 33,
+      "primary_stories": 34,
       "role": "discovery",
       "status": "discovery",
-      "stories": 37,
+      "stories": 38,
       "weight": 48
     },
     "bleeping_mobile": {
-      "avg_score": 30.6,
+      "avg_score": 30.9,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
       "discarded": 2,
       "hot": 0,
-      "items": 29,
-      "kept": 27,
-      "kept_ratio": 0.931,
+      "items": 30,
+      "kept": 28,
+      "kept_ratio": 0.933,
       "kind": "specialist_press",
       "name": "BleepingComputer Mobile",
       "poc_items": 0,
       "primary_stories": 0,
       "role": "reporting",
       "status": "supplemental",
-      "stories": 17,
+      "stories": 18,
       "weight": 78
     },
     "certagid": {
@@ -306,7 +306,7 @@
       "weight": 68
     },
     "fulldisclosure": {
-      "avg_score": 31.3,
+      "avg_score": 31.2,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 3,
@@ -629,7 +629,7 @@
       "weight": 90
     },
     "nuclei": {
-      "avg_score": 65.4,
+      "avg_score": 65.3,
       "breaking": 0,
       "commercial_interest": true,
       "cve_items": 1,
