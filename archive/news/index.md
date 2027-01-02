@@ -1,6 +1,6 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2027-01-02T10:01:17.535528Z
+- Snapshot: 2027-01-02T10:10:50.673344Z
 - Notizie: 2270 · selezionate: 2092 · scartate: 178
 - Notizie con PoC: 181 · link PoC archiviati: 4713
 - PoC locali: 1450
@@ -1101,8 +1101,8 @@
 | [2026-12-24](2026-12-24.md) | Scartata | malware | malwarebytes | Malwarebytes earns top certification in all 6 MRG Effitas tests of 2026 |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | Lemonldap-NG-Portal for Perl (14 CVEs) |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | Lemonldap-NG-Common for Perl (2 CVEs) |
-| [2026-12-24](2026-12-24.md) | Selezionata | breach | bleeping_gnews | KFC Japan warns of data breach affecting up to 17.45 million customers |
 | [2026-12-24](2026-12-24.md) | Selezionata | breach | bleeping_mobile | KFC Japan warns of data breach affecting up to 17.45 million customers |
+| [2026-12-24](2026-12-24.md) | Selezionata | breach | bleeping_gnews | KFC Japan warns of data breach affecting up to 17.45 million customers |
 | [2026-12-24](2026-12-24.md) | Selezionata | breach | securityaffairs | KFC Japan Data Breach May Expose Personal Information of 17.45 Million Users |
 | [2026-12-24](2026-12-24.md) | Selezionata | vulnerabilita | osssec | JSON-Schema-Validate versions before 0.9.3 for Perl (5 CVEs) |
 | [2026-12-24](2026-12-24.md) | Selezionata | difesa | malwarebytes | How to set up your new phone safely this Christmas |
