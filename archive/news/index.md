@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2027-01-02T18:11:02.664442Z
-- Notizie: 2302 · selezionate: 2122 · scartate: 180
+- Snapshot: 2027-01-02T18:20:48.652909Z
+- Notizie: 2303 · selezionate: 2123 · scartate: 180
 - Notizie con PoC: 180 · link PoC archiviati: 4710
 - PoC locali: 1450
 
 ## Giorni
 
-- [2027-01-02](2027-01-02.md) — 36 notizie
+- [2027-01-02](2027-01-02.md) — 37 notizie
 - [2027-01-01](2027-01-01.md) — 36 notizie
 - [2026-12-31](2026-12-31.md) — 84 notizie
 - [2026-12-30](2026-12-30.md) — 89 notizie
@@ -84,7 +84,7 @@
 - **ricerca** — 278 notizie
 - **supply** — 58 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 1002 notizie
+- **vulnerabilita** — 1003 notizie
 - **webapp** — 329 notizie
 
 ## Fonti
@@ -107,7 +107,7 @@
 - **fulldisclosure** — 62 notizie
 - **githubsecurity** — 5 notizie
 - **hackernews** — 104 notizie
-- **hackread** — 44 notizie
+- **hackread** — 45 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 72 notizie
 - **helpnet_mobile** — 6 notizie
@@ -541,6 +541,7 @@
 | [2027-01-02](2027-01-02.md) | Selezionata | vulnerabilita | osssec | Re: LLMs reviewing LLM authored code and security gates (was: Northstar web browser) |
 | [2027-01-02](2027-01-02.md) | Selezionata | vulnerabilita | fulldisclosure | RTL8XXXU C2H Handler Length Underflow Causes Out-of-Bounds Read |
 | [2027-01-02](2027-01-02.md) | Selezionata | vulnerabilita | thn | ProjectDiscovery Reveals How Its AI Agents Chained GitHub Actions Flaws to Gain Cloud RCE |
+| [2027-01-02](2027-01-02.md) | Selezionata | vulnerabilita | hackread | Pink Power Ranger Hacker Martha Root Wipes 75,000 Voyeur Videos |
 | [2027-01-02](2027-01-02.md) | Selezionata | mobile | securityaffairs | One in Three iPhones Exposed as d0wnp0ur Exploit Kit Goes Live |
 | [2027-01-02](2027-01-02.md) | Selezionata | mobile | thn | New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction |
 | [2027-01-02](2027-01-02.md) | Selezionata | vulnerabilita | fulldisclosure | Linux Kernel Out-of-Bounds Read in the vmxnet3 RX Data-Ring XDP Path |
