@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2027-01-02T18:43:33Z
+Generated: 2027-01-02T18:54:27Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -9,12 +9,12 @@ Generated: 2027-01-02T18:43:33Z
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 166 | 157 | 9 | 0 | 0 | 0 | 27.6 | 22 |
 | oss-sec (osssec) | community | supplemental | 159 | 152 | 7 | 0 | 0 | 8 | 44.6 | 8 |
 | The Hacker News (thn) | specialist_press | supplemental | 149 | 148 | 1 | 3 | 11 | 22 | 41.2 | 34 |
-| CISA KEV (kev) | authority | core | 97 | 97 | 0 | 0 | 3 | 63 | 73.1 | 11 |
+| CISA KEV (kev) | authority | core | 97 | 97 | 0 | 0 | 4 | 63 | 73.1 | 11 |
 | Security Affairs (securityaffairs) | independent_press | supplemental | 80 | 75 | 5 | 3 | 10 | 15 | 40.1 | 22 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 77 | 71 | 6 | 0 | 1 | 1 | 29.9 | 4 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 72 | 63 | 9 | 0 | 2 | 2 | 27.1 | 6 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 62 | 62 | 0 | 0 | 0 | 1 | 31.3 | 3 |
-| Hacker News (hackernews) | aggregator | discovery | 105 | 62 | 43 | 0 | 0 | 0 | 13.8 | 8 |
+| Hacker News (hackernews) | aggregator | discovery | 106 | 62 | 44 | 0 | 0 | 0 | 13.6 | 8 |
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 62 | 54 | 8 | 0 | 0 | 0 | 26.8 | 3 |
 | The Register (theregister) | independent_press | supplemental | 57 | 52 | 5 | 0 | 2 | 3 | 32.2 | 9 |
 | The Record (record) | independent_press | supplemental | 50 | 49 | 1 | 0 | 0 | 1 | 31.8 | 9 |
@@ -40,7 +40,7 @@ Generated: 2027-01-02T18:43:33Z
 | Snyk (snyk) | commercial_research | supplemental | 20 | 14 | 6 | 0 | 0 | 0 | 21.1 | 0 |
 | SANS ISC (sansisc) | research | supplemental | 15 | 13 | 2 | 0 | 0 | 0 | 22.2 | 0 |
 | Sonatype (sonatype) | commercial_research | supplemental | 13 | 13 | 0 | 0 | 1 | 2 | 37.4 | 0 |
-| Tenable (tenable) | commercial_research | supplemental | 15 | 13 | 2 | 1 | 5 | 6 | 46.7 | 4 |
+| Tenable (tenable) | commercial_research | supplemental | 15 | 13 | 2 | 1 | 4 | 6 | 46.7 | 4 |
 | Citizen Lab (citizenlab) | research | supplemental | 12 | 12 | 0 | 0 | 0 | 0 | 29.1 | 0 |
 | Cloudflare Blog (cloudflareblog) | official_vendor | core | 15 | 12 | 3 | 0 | 0 | 0 | 27.7 | 1 |
 | CrowdStrike (crowdstrike) | commercial_research | supplemental | 14 | 11 | 3 | 0 | 2 | 2 | 30.4 | 0 |

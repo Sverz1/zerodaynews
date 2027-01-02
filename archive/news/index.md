@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2027-01-02T18:40:49.588128Z
-- Notizie: 2304 · selezionate: 2123 · scartate: 181
+- Snapshot: 2027-01-02T18:50:50.514925Z
+- Notizie: 2305 · selezionate: 2123 · scartate: 182
 - Notizie con PoC: 180 · link PoC archiviati: 4710
 - PoC locali: 1450
 
 ## Giorni
 
-- [2027-01-02](2027-01-02.md) — 38 notizie
+- [2027-01-02](2027-01-02.md) — 39 notizie
 - [2027-01-01](2027-01-01.md) — 36 notizie
 - [2026-12-31](2026-12-31.md) — 84 notizie
 - [2026-12-30](2026-12-30.md) — 89 notizie
@@ -67,15 +67,15 @@
 
 ## Categorie
 
-- **ai** — 551 notizie
-- **altro** — 101 notizie
+- **ai** — 552 notizie
+- **altro** — 102 notizie
 - **analisi** — 2 notizie
 - **breach** — 438 notizie
 - **cloud** — 244 notizie
-- **crypto** — 163 notizie
+- **crypto** — 164 notizie
 - **difesa** — 399 notizie
 - **identita** — 183 notizie
-- **malware** — 753 notizie
+- **malware** — 754 notizie
 - **mobile** — 114 notizie
 - **network** — 237 notizie
 - **ot** — 50 notizie
@@ -106,7 +106,7 @@
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 62 notizie
 - **githubsecurity** — 5 notizie
-- **hackernews** — 105 notizie
+- **hackernews** — 106 notizie
 - **hackread** — 45 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 72 notizie
@@ -533,6 +533,7 @@
 | [2027-01-02](2027-01-02.md) | Selezionata | vulnerabilita | fulldisclosure | dnsmasq Heap Buffer Overflow While Caching an Expanded CNAME Target |
 | [2027-01-02](2027-01-02.md) | Selezionata | malware | fulldisclosure | [NotCVE-2026-0022] oFono 1.22 through 2.19 MBIM command_read_handler Heap-based Buffer Overflow Allows Code Execution via Malicious MBIM Device |
 | [2027-01-02](2027-01-02.md) | Scartata | malware | bleeping_mobile | The biggest cybersecurity and cyberattack stories of 2026 |
+| [2027-01-02](2027-01-02.md) | Scartata | altro | hackernews | Tell HN: Going back to hand coding feels great in 2027 |
 | [2027-01-02](2027-01-02.md) | Selezionata | vulnerabilita | osssec | Secureboot bypass using shim >=15.7 |
 | [2027-01-02](2027-01-02.md) | Selezionata | vulnerabilita | fulldisclosure | Ruby on Rails All Supported Versions -- ActionCable Cross-Channel Confused Deputy Primitive |
 | [2027-01-02](2027-01-02.md) | Selezionata | vulnerabilita | fulldisclosure | Ruby on Rails All Supported Versions -- Action Cable Zombie Subscription Bypasses Channel Authorisation After an #subscribed Exception |
