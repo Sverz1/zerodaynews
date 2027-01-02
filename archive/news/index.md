@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2027-01-02T19:20:50.340773Z
-- Notizie: 2305 · selezionate: 2123 · scartate: 182
+- Snapshot: 2027-01-02T19:31:06.923127Z
+- Notizie: 2307 · selezionate: 2124 · scartate: 183
 - Notizie con PoC: 180 · link PoC archiviati: 4710
 - PoC locali: 1450
 
 ## Giorni
 
-- [2027-01-02](2027-01-02.md) — 39 notizie
+- [2027-01-02](2027-01-02.md) — 41 notizie
 - [2027-01-01](2027-01-01.md) — 36 notizie
 - [2026-12-31](2026-12-31.md) — 84 notizie
 - [2026-12-30](2026-12-30.md) — 89 notizie
@@ -68,7 +68,7 @@
 ## Categorie
 
 - **ai** — 552 notizie
-- **altro** — 102 notizie
+- **altro** — 104 notizie
 - **analisi** — 2 notizie
 - **breach** — 438 notizie
 - **cloud** — 244 notizie
@@ -106,7 +106,7 @@
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 62 notizie
 - **githubsecurity** — 5 notizie
-- **hackernews** — 106 notizie
+- **hackernews** — 108 notizie
 - **hackread** — 45 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 72 notizie
@@ -557,8 +557,10 @@
 | [2027-01-02](2027-01-02.md) | Selezionata | breach | securityaffairs | Italian Utility A2A Confirms Data Theft After AI-Assisted Cyberattack, Italian Customers Face Fraud Risks |
 | [2027-01-02](2027-01-02.md) | Selezionata | mobile | thn | Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses |
 | [2027-01-02](2027-01-02.md) | Selezionata | breach | thn | Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software |
+| [2027-01-02](2027-01-02.md) | Selezionata | altro | hackernews | France wants more ID checks. Its ID agency just got hacked again |
 | [2027-01-02](2027-01-02.md) | Selezionata | altro | hackernews | France Wants More ID Checks. Its ID Agency Just Got Hacked. Again |
 | [2027-01-02](2027-01-02.md) | Selezionata | breach | thn | Foxit Breach May Have Exposed Identity Provider Credentials for Up to 5,000 Organizations |
+| [2027-01-02](2027-01-02.md) | Scartata | altro | hackernews | ElbowsApp: Built for the Canada. Nothing is encrypted and nothing is deleted |
 | [2027-01-02](2027-01-02.md) | Scartata | altro | hackernews | CoMaps release 2026.12.27 - Indoor maps |
 | [2027-01-02](2027-01-02.md) | Selezionata | mobile | securityaffairs | CloudSEK Finds AI Agents Behind Mass WhatsApp Business Token Theft |
 | [2027-01-02](2027-01-02.md) | Selezionata | vulnerabilita | fulldisclosure | CVE-2026-113346: NEC UC Suite unauthenticated remote code execution |
