@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T15:55:31Z",
+  "generatedAt": "2027-01-02T16:04:37Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.0,
@@ -306,14 +306,14 @@
       "weight": 68
     },
     "fulldisclosure": {
-      "avg_score": 29.9,
+      "avg_score": 30.9,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 3,
       "discarded": 0,
       "hot": 0,
-      "items": 48,
-      "kept": 48,
+      "items": 55,
+      "kept": 55,
       "kept_ratio": 1.0,
       "kind": "community",
       "name": "Full Disclosure",

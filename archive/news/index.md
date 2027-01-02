@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2027-01-02T15:52:08.239241Z
-- Notizie: 2282 · selezionate: 2103 · scartate: 179
+- Snapshot: 2027-01-02T16:01:19.545461Z
+- Notizie: 2289 · selezionate: 2110 · scartate: 179
 - Notizie con PoC: 180 · link PoC archiviati: 4710
 - PoC locali: 1450
 
 ## Giorni
 
-- [2027-01-02](2027-01-02.md) — 16 notizie
+- [2027-01-02](2027-01-02.md) — 23 notizie
 - [2027-01-01](2027-01-01.md) — 36 notizie
 - [2026-12-31](2026-12-31.md) — 84 notizie
 - [2026-12-30](2026-12-30.md) — 89 notizie
@@ -71,21 +71,21 @@
 - **altro** — 99 notizie
 - **analisi** — 2 notizie
 - **breach** — 437 notizie
-- **cloud** — 237 notizie
+- **cloud** — 238 notizie
 - **crypto** — 162 notizie
 - **difesa** — 398 notizie
 - **identita** — 181 notizie
 - **malware** — 749 notizie
 - **mobile** — 113 notizie
-- **network** — 235 notizie
+- **network** — 237 notizie
 - **ot** — 50 notizie
-- **policy** — 174 notizie
-- **redteam** — 734 notizie
+- **policy** — 175 notizie
+- **redteam** — 741 notizie
 - **ricerca** — 278 notizie
 - **supply** — 58 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 992 notizie
-- **webapp** — 324 notizie
+- **vulnerabilita** — 998 notizie
+- **webapp** — 328 notizie
 
 ## Fonti
 
@@ -104,7 +104,7 @@
 - **cybersecurity360** — 62 notizie
 - **darkreading** — 77 notizie
 - **exploitdb** — 1 notizie
-- **fulldisclosure** — 48 notizie
+- **fulldisclosure** — 55 notizie
 - **githubsecurity** — 5 notizie
 - **hackernews** — 103 notizie
 - **hackread** — 44 notizie
@@ -530,19 +530,26 @@
 
 | Data | Stato | Categoria | Fonte | Titolo |
 | --- | --- | --- | --- | --- |
+| [2027-01-02](2027-01-02.md) | Selezionata | vulnerabilita | fulldisclosure | dnsmasq Heap Buffer Overflow While Caching an Expanded CNAME Target |
 | [2027-01-02](2027-01-02.md) | Selezionata | malware | fulldisclosure | [NotCVE-2026-0022] oFono 1.22 through 2.19 MBIM command_read_handler Heap-based Buffer Overflow Allows Code Execution via Malicious MBIM Device |
 | [2027-01-02](2027-01-02.md) | Selezionata | vulnerabilita | osssec | Secureboot bypass using shim >=15.7 |
+| [2027-01-02](2027-01-02.md) | Selezionata | vulnerabilita | fulldisclosure | Ruby on Rails All Supported Versions -- ActionCable Cross-Channel Confused Deputy Primitive |
+| [2027-01-02](2027-01-02.md) | Selezionata | vulnerabilita | fulldisclosure | Ruby on Rails All Supported Versions -- Action Cable Zombie Subscription Bypasses Channel Authorisation After an #subscribed Exception |
 | [2027-01-02](2027-01-02.md) | Selezionata | vulnerabilita | osssec | Re: LLMs reviewing LLM authored code and security gates (was: Northstar web browser) |
 | [2027-01-02](2027-01-02.md) | Selezionata | vulnerabilita | fulldisclosure | RTL8XXXU C2H Handler Length Underflow Causes Out-of-Bounds Read |
 | [2027-01-02](2027-01-02.md) | Selezionata | mobile | securityaffairs | One in Three iPhones Exposed as d0wnp0ur Exploit Kit Goes Live |
 | [2027-01-02](2027-01-02.md) | Selezionata | mobile | thn | New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction |
 | [2027-01-02](2027-01-02.md) | Selezionata | vulnerabilita | fulldisclosure | Linux Kernel Out-of-Bounds Read in the vmxnet3 RX Data-Ring XDP Path |
+| [2027-01-02](2027-01-02.md) | Selezionata | cloud | fulldisclosure | Linux Kernel Double-Free of an anon_vma Object During RCU-Delayed SLUB Processing |
+| [2027-01-02](2027-01-02.md) | Selezionata | vulnerabilita | fulldisclosure | Linux Kernel All Supported Versions -- Out-of-Bounds Slab Read in Broadcom FullMAC (brcmfmac) BSS Information Element Parsing |
 | [2027-01-02](2027-01-02.md) | Selezionata | vulnerabilita | fulldisclosure | Linux Kernel - BIO Vector Slab Out-of-Bounds Read in Generic Block I/O Subsystem |
 | [2027-01-02](2027-01-02.md) | Selezionata | breach | securityaffairs | Italian Utility A2A Confirms Data Theft After AI-Assisted Cyberattack, Italian Customers Face Fraud Risks |
 | [2027-01-02](2027-01-02.md) | Selezionata | mobile | thn | Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses |
 | [2027-01-02](2027-01-02.md) | Selezionata | breach | thn | Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software |
 | [2027-01-02](2027-01-02.md) | Scartata | altro | hackernews | CoMaps release 2026.12.27 - Indoor maps |
 | [2027-01-02](2027-01-02.md) | Selezionata | vulnerabilita | fulldisclosure | CVE-2026-113346: NEC UC Suite unauthenticated remote code execution |
+| [2027-01-02](2027-01-02.md) | Selezionata | vulnerabilita | fulldisclosure | Apache Struts2 <=7.5.1 and <=6.13.0 -- EmailValidator/URLValidator Field Validators Uncaught StackOverflowError Denial of Service |
+| [2027-01-02](2027-01-02.md) | Selezionata | vulnerabilita | fulldisclosure | Apache Hadoop YARN Unsafe Deserialisation in Indexed Log Metadata Allows Execution Before Validation |
 | [2027-01-02](2027-01-02.md) | Selezionata | vulnerabilita | fulldisclosure | Any account on Curio's children's AI toy could add a prompt to another family's device |
 | [2027-01-02](2027-01-02.md) | Selezionata | mobile | securityaffairs | Anubis Leak Exposes Part of the French Criminal File Against Telegram Founder Pavel Durov |
 | [2027-01-02](2027-01-02.md) | Selezionata | ricerca | thn | Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down |
