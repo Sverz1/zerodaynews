@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2027-01-02T18:20:48.652909Z
-- Notizie: 2303 · selezionate: 2123 · scartate: 180
+- Snapshot: 2027-01-02T18:31:19.266644Z
+- Notizie: 2304 · selezionate: 2123 · scartate: 181
 - Notizie con PoC: 180 · link PoC archiviati: 4710
 - PoC locali: 1450
 
 ## Giorni
 
-- [2027-01-02](2027-01-02.md) — 37 notizie
+- [2027-01-02](2027-01-02.md) — 38 notizie
 - [2027-01-01](2027-01-01.md) — 36 notizie
 - [2026-12-31](2026-12-31.md) — 84 notizie
 - [2026-12-30](2026-12-30.md) — 89 notizie
@@ -68,7 +68,7 @@
 ## Categorie
 
 - **ai** — 551 notizie
-- **altro** — 100 notizie
+- **altro** — 101 notizie
 - **analisi** — 2 notizie
 - **breach** — 438 notizie
 - **cloud** — 244 notizie
@@ -106,7 +106,7 @@
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 62 notizie
 - **githubsecurity** — 5 notizie
-- **hackernews** — 104 notizie
+- **hackernews** — 105 notizie
 - **hackread** — 45 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 72 notizie
@@ -567,6 +567,7 @@
 | [2027-01-02](2027-01-02.md) | Selezionata | vulnerabilita | fulldisclosure | Any account on Curio's children's AI toy could add a prompt to another family's device |
 | [2027-01-02](2027-01-02.md) | Selezionata | mobile | securityaffairs | Anubis Leak Exposes Part of the French Criminal File Against Telegram Founder Pavel Durov |
 | [2027-01-02](2027-01-02.md) | Selezionata | ricerca | thn | Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down |
+| [2027-01-02](2027-01-02.md) | Scartata | altro | hackernews | 'Dracula,' 'Frankenstein,' and More Classics Enter the Public Domain in 2027 |
 | [2027-01-01](2027-01-01.md) | Selezionata | malware | nuclei | v3.12.0 |
 | [2027-01-01](2027-01-01.md) | Selezionata | identita | securityaffairs | Zoho Confirms Employee Credentials Stolen in Social Engineering Attack |
 | [2027-01-01](2027-01-01.md) | Selezionata | breach | thn | Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens |
