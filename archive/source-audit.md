@@ -1,11 +1,11 @@
 # 0DayNews · Source audit
 
-Generated: 2027-01-02T06:53:43Z
+Generated: 2027-01-02T07:04:08Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 211 | 210 | 1 | 0 | 1 | 1 | 32.2 | 11 |
-| BleepingComputer (bleeping_gnews) | aggregator | discovery | 214 | 195 | 19 | 0 | 0 | 0 | 27.5 | 37 |
+| BleepingComputer (bleeping_gnews) | aggregator | discovery | 214 | 195 | 19 | 0 | 0 | 0 | 27.4 | 37 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 166 | 157 | 9 | 0 | 0 | 0 | 27.6 | 22 |
 | oss-sec (osssec) | community | supplemental | 158 | 151 | 7 | 0 | 0 | 8 | 45.0 | 7 |
 | The Hacker News (thn) | specialist_press | supplemental | 144 | 143 | 1 | 3 | 12 | 23 | 41.6 | 33 |
@@ -23,10 +23,10 @@ Generated: 2027-01-02T06:53:43Z
 | Hackread (hackread) | independent_press | supplemental | 44 | 35 | 9 | 0 | 0 | 1 | 27.0 | 5 |
 | CISA (cisa) | authority | core | 33 | 33 | 0 | 3 | 8 | 11 | 66.6 | 6 |
 | Agenda Digitale Sicurezza (agendadigitale) | specialist_press | supplemental | 32 | 32 | 0 | 0 | 0 | 0 | 28.1 | 2 |
-| CyberScoop (cyberscoop) | independent_press | supplemental | 32 | 32 | 0 | 0 | 0 | 0 | 30.9 | 4 |
+| CyberScoop (cyberscoop) | independent_press | supplemental | 32 | 32 | 0 | 0 | 0 | 0 | 30.8 | 4 |
 | Malwarebytes Labs (malwarebytes) | specialist_press | supplemental | 36 | 30 | 6 | 0 | 0 | 0 | 24.1 | 6 |
 | Wired Security (wired) | independent_press | supplemental | 33 | 30 | 3 | 0 | 0 | 0 | 25.5 | 0 |
-| The Cyber Express (thecyberexpress) | independent_press | supplemental | 30 | 29 | 1 | 0 | 2 | 6 | 39.5 | 7 |
+| The Cyber Express (thecyberexpress) | independent_press | supplemental | 30 | 29 | 1 | 0 | 2 | 6 | 39.4 | 7 |
 | BleepingComputer Mobile (bleeping_mobile) | specialist_press | supplemental | 28 | 27 | 1 | 0 | 0 | 0 | 32.0 | 17 |
 | Sysdig (sysdig) | commercial_research | supplemental | 23 | 21 | 2 | 0 | 0 | 2 | 29.8 | 2 |
 | Unit 42 (unit42) | commercial_research | supplemental | 22 | 21 | 1 | 0 | 1 | 2 | 34.2 | 3 |
