@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2027-01-02T17:10:55.689223Z
-- Notizie: 2300 · selezionate: 2120 · scartate: 180
+- Snapshot: 2027-01-02T17:24:37.886476Z
+- Notizie: 2301 · selezionate: 2121 · scartate: 180
 - Notizie con PoC: 180 · link PoC archiviati: 4710
 - PoC locali: 1450
 
 ## Giorni
 
-- [2027-01-02](2027-01-02.md) — 34 notizie
+- [2027-01-02](2027-01-02.md) — 35 notizie
 - [2027-01-01](2027-01-01.md) — 36 notizie
 - [2026-12-31](2026-12-31.md) — 84 notizie
 - [2026-12-30](2026-12-30.md) — 89 notizie
@@ -67,24 +67,24 @@
 
 ## Categorie
 
-- **ai** — 549 notizie
+- **ai** — 550 notizie
 - **altro** — 100 notizie
 - **analisi** — 2 notizie
 - **breach** — 438 notizie
-- **cloud** — 242 notizie
+- **cloud** — 243 notizie
 - **crypto** — 163 notizie
 - **difesa** — 399 notizie
 - **identita** — 183 notizie
-- **malware** — 751 notizie
+- **malware** — 752 notizie
 - **mobile** — 113 notizie
 - **network** — 237 notizie
 - **ot** — 50 notizie
 - **policy** — 175 notizie
-- **redteam** — 748 notizie
+- **redteam** — 749 notizie
 - **ricerca** — 278 notizie
 - **supply** — 58 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 1001 notizie
+- **vulnerabilita** — 1002 notizie
 - **webapp** — 329 notizie
 
 ## Fonti
@@ -142,7 +142,7 @@
 - **thecyberexpress** — 30 notizie
 - **thedfirreport** — 1 notizie
 - **theregister** — 57 notizie
-- **thn** — 148 notizie
+- **thn** — 149 notizie
 - **trailofbits** — 9 notizie
 - **unit42** — 22 notizie
 - **watchtowr** — 1 notizie
@@ -540,6 +540,7 @@
 | [2027-01-02](2027-01-02.md) | Selezionata | malware | bleeping_gnews | Roblox warns of malicious games that can hack players' Windows PCs |
 | [2027-01-02](2027-01-02.md) | Selezionata | vulnerabilita | osssec | Re: LLMs reviewing LLM authored code and security gates (was: Northstar web browser) |
 | [2027-01-02](2027-01-02.md) | Selezionata | vulnerabilita | fulldisclosure | RTL8XXXU C2H Handler Length Underflow Causes Out-of-Bounds Read |
+| [2027-01-02](2027-01-02.md) | Selezionata | vulnerabilita | thn | ProjectDiscovery Reveals How Its AI Agents Chained GitHub Actions Flaws to Gain Cloud RCE |
 | [2027-01-02](2027-01-02.md) | Selezionata | mobile | securityaffairs | One in Three iPhones Exposed as d0wnp0ur Exploit Kit Goes Live |
 | [2027-01-02](2027-01-02.md) | Selezionata | mobile | thn | New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction |
 | [2027-01-02](2027-01-02.md) | Selezionata | vulnerabilita | fulldisclosure | Linux Kernel Out-of-Bounds Read in the vmxnet3 RX Data-Ring XDP Path |

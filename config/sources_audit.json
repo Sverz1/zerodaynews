@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T17:19:35Z",
+  "generatedAt": "2027-01-02T17:32:19Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.0,
@@ -629,7 +629,7 @@
       "weight": 90
     },
     "nuclei": {
-      "avg_score": 65.7,
+      "avg_score": 65.6,
       "breaking": 0,
       "commercial_interest": true,
       "cve_items": 1,
@@ -1072,8 +1072,8 @@
       "cve_items": 26,
       "discarded": 1,
       "hot": 11,
-      "items": 148,
-      "kept": 147,
+      "items": 149,
+      "kept": 148,
       "kept_ratio": 0.993,
       "kind": "specialist_press",
       "name": "The Hacker News",
