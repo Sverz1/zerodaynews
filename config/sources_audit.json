@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T15:14:45Z",
+  "generatedAt": "2027-01-02T15:27:25Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.0,
@@ -249,7 +249,7 @@
       "weight": 82
     },
     "cybersecurity360": {
-      "avg_score": 26.9,
+      "avg_score": 26.8,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
