@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2027-01-02T00:13:35Z
+Generated: 2027-01-02T00:23:27Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
