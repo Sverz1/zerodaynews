@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2027-01-02T16:14:46Z
+Generated: 2027-01-02T16:29:19Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -8,13 +8,13 @@ Generated: 2027-01-02T16:14:46Z
 | BleepingComputer (bleeping_gnews) | aggregator | discovery | 214 | 195 | 19 | 0 | 0 | 0 | 27.4 | 37 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 166 | 157 | 9 | 0 | 0 | 0 | 27.6 | 22 |
 | oss-sec (osssec) | community | supplemental | 159 | 152 | 7 | 0 | 0 | 8 | 44.7 | 8 |
-| The Hacker News (thn) | specialist_press | supplemental | 147 | 146 | 1 | 3 | 12 | 22 | 41.2 | 33 |
-| CISA KEV (kev) | authority | core | 97 | 97 | 0 | 0 | 2 | 63 | 73.1 | 11 |
+| The Hacker News (thn) | specialist_press | supplemental | 147 | 146 | 1 | 3 | 11 | 22 | 41.2 | 33 |
+| CISA KEV (kev) | authority | core | 97 | 97 | 0 | 0 | 3 | 63 | 73.1 | 11 |
 | Security Affairs (securityaffairs) | independent_press | supplemental | 79 | 74 | 5 | 3 | 10 | 15 | 40.2 | 21 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 77 | 71 | 6 | 0 | 1 | 1 | 30.0 | 4 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 72 | 63 | 9 | 0 | 2 | 2 | 27.2 | 6 |
+| Full Disclosure (fulldisclosure) | community | supplemental | 62 | 62 | 0 | 0 | 0 | 1 | 31.4 | 3 |
 | Hacker News (hackernews) | aggregator | discovery | 103 | 61 | 42 | 0 | 0 | 0 | 13.7 | 8 |
-| Full Disclosure (fulldisclosure) | community | supplemental | 55 | 55 | 0 | 0 | 0 | 1 | 30.9 | 3 |
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 62 | 54 | 8 | 0 | 0 | 0 | 26.8 | 3 |
 | The Register (theregister) | independent_press | supplemental | 57 | 52 | 5 | 0 | 2 | 3 | 32.2 | 9 |
 | The Record (record) | independent_press | supplemental | 50 | 49 | 1 | 0 | 0 | 1 | 31.9 | 9 |

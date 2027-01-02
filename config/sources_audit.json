@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T16:14:46Z",
+  "generatedAt": "2027-01-02T16:29:19Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.0,
@@ -306,14 +306,14 @@
       "weight": 68
     },
     "fulldisclosure": {
-      "avg_score": 30.9,
+      "avg_score": 31.4,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 3,
       "discarded": 0,
       "hot": 0,
-      "items": 55,
-      "kept": 55,
+      "items": 62,
+      "kept": 62,
       "kept_ratio": 1.0,
       "kind": "community",
       "name": "Full Disclosure",
@@ -520,7 +520,7 @@
       "commercial_interest": false,
       "cve_items": 97,
       "discarded": 0,
-      "hot": 2,
+      "hot": 3,
       "items": 97,
       "kept": 97,
       "kept_ratio": 1.0,
@@ -1071,7 +1071,7 @@
       "commercial_interest": false,
       "cve_items": 26,
       "discarded": 1,
-      "hot": 12,
+      "hot": 11,
       "items": 147,
       "kept": 146,
       "kept_ratio": 0.993,
