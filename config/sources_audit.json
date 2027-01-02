@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T10:14:48Z",
+  "generatedAt": "2027-01-02T10:24:53Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.1,
@@ -781,7 +781,7 @@
       "weight": 72
     },
     "record": {
-      "avg_score": 32.1,
+      "avg_score": 32.0,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
@@ -858,7 +858,7 @@
     },
     "securityaffairs": {
       "avg_score": 40.3,
-      "breaking": 4,
+      "breaking": 3,
       "commercial_interest": false,
       "cve_items": 15,
       "discarded": 5,
@@ -1067,7 +1067,7 @@
     },
     "thn": {
       "avg_score": 41.5,
-      "breaking": 2,
+      "breaking": 3,
       "commercial_interest": false,
       "cve_items": 27,
       "discarded": 1,
