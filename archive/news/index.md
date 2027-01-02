@@ -1,7 +1,7 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2027-01-02T01:20:51.470034Z
-- Notizie: 2265 · selezionate: 2087 · scartate: 178
+- Snapshot: 2027-01-02T01:31:04.628174Z
+- Notizie: 2266 · selezionate: 2088 · scartate: 178
 - Notizie con PoC: 179 · link PoC archiviati: 4705
 - PoC locali: 1444
 
@@ -11,7 +11,7 @@
 - [2026-12-31](2026-12-31.md) — 84 notizie
 - [2026-12-30](2026-12-30.md) — 89 notizie
 - [2026-12-29](2026-12-29.md) — 116 notizie
-- [2026-12-28](2026-12-28.md) — 118 notizie
+- [2026-12-28](2026-12-28.md) — 119 notizie
 - [2026-12-27](2026-12-27.md) — 19 notizie
 - [2026-12-26](2026-12-26.md) — 33 notizie
 - [2026-12-25](2026-12-25.md) — 35 notizie
@@ -83,7 +83,7 @@
 - **ricerca** — 275 notizie
 - **supply** — 58 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 980 notizie
+- **vulnerabilita** — 981 notizie
 - **webapp** — 322 notizie
 
 ## Fonti
@@ -105,7 +105,7 @@
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 42 notizie
 - **githubsecurity** — 5 notizie
-- **hackernews** — 101 notizie
+- **hackernews** — 102 notizie
 - **hackread** — 44 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 72 notizie
@@ -858,6 +858,7 @@
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | osssec | [vim-security] security advisories for Vim |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | osssec | Xen Security Advisory 553 v1 (CVE-2026-161219) - x86: PV emulation may invoke NULL put-FPU hook |
 | [2026-12-28](2026-12-28.md) | Selezionata | breach | hackread | Vodafone Data Breach Affects Up to 25,000 UK Customers |
+| [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | hackernews | Vim flaw allows Linux, macOS command execution when opening files |
 | [2026-12-28](2026-12-28.md) | Selezionata | vulnerabilita | thn | Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks |
 | [2026-12-28](2026-12-28.md) | Selezionata | malware | record | University of Arizona delays classes after cyberattack |
 | [2026-12-28](2026-12-28.md) | Selezionata | altro | hackernews | University of Arizona Systems Down After Cybersecurity Incident |
