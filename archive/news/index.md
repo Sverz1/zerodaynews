@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2027-01-02T15:01:22.475955Z
-- Notizie: 2274 · selezionate: 2096 · scartate: 178
+- Snapshot: 2027-01-02T15:10:53.570897Z
+- Notizie: 2275 · selezionate: 2096 · scartate: 179
 - Notizie con PoC: 181 · link PoC archiviati: 4713
 - PoC locali: 1450
 
 ## Giorni
 
-- [2027-01-02](2027-01-02.md) — 8 notizie
+- [2027-01-02](2027-01-02.md) — 9 notizie
 - [2027-01-01](2027-01-01.md) — 36 notizie
 - [2026-12-31](2026-12-31.md) — 84 notizie
 - [2026-12-30](2026-12-30.md) — 89 notizie
@@ -68,7 +68,7 @@
 ## Categorie
 
 - **ai** — 548 notizie
-- **altro** — 98 notizie
+- **altro** — 99 notizie
 - **analisi** — 2 notizie
 - **breach** — 436 notizie
 - **cloud** — 237 notizie
@@ -106,7 +106,7 @@
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 42 notizie
 - **githubsecurity** — 5 notizie
-- **hackernews** — 102 notizie
+- **hackernews** — 103 notizie
 - **hackread** — 44 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 72 notizie
@@ -537,6 +537,7 @@
 | [2027-01-02](2027-01-02.md) | Selezionata | breach | securityaffairs | Italian Utility A2A Confirms Data Theft After AI-Assisted Cyberattack, Italian Customers Face Fraud Risks |
 | [2027-01-02](2027-01-02.md) | Selezionata | mobile | thn | Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses |
 | [2027-01-02](2027-01-02.md) | Selezionata | breach | thn | Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software |
+| [2027-01-02](2027-01-02.md) | Scartata | altro | hackernews | CoMaps release 2026.12.27 - Indoor maps |
 | [2027-01-02](2027-01-02.md) | Selezionata | ricerca | thn | Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down |
 | [2027-01-01](2027-01-01.md) | Selezionata | malware | nuclei | v3.12.0 |
 | [2027-01-01](2027-01-01.md) | Selezionata | identita | securityaffairs | Zoho Confirms Employee Credentials Stolen in Social Engineering Attack |
