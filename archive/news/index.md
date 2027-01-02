@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2027-01-02T11:41:20.540599Z
-- Notizie: 2270 · selezionate: 2092 · scartate: 178
+- Snapshot: 2027-01-02T11:53:36.470879Z
+- Notizie: 2271 · selezionate: 2093 · scartate: 178
 - Notizie con PoC: 181 · link PoC archiviati: 4713
 - PoC locali: 1450
 
 ## Giorni
 
-- [2027-01-02](2027-01-02.md) — 4 notizie
+- [2027-01-02](2027-01-02.md) — 5 notizie
 - [2027-01-01](2027-01-01.md) — 36 notizie
 - [2026-12-31](2026-12-31.md) — 84 notizie
 - [2026-12-30](2026-12-30.md) — 89 notizie
@@ -67,10 +67,10 @@
 
 ## Categorie
 
-- **ai** — 547 notizie
+- **ai** — 548 notizie
 - **altro** — 98 notizie
 - **analisi** — 2 notizie
-- **breach** — 434 notizie
+- **breach** — 435 notizie
 - **cloud** — 235 notizie
 - **crypto** — 161 notizie
 - **difesa** — 398 notizie
@@ -131,7 +131,7 @@
 - **record** — 50 notizie
 - **sansisc** — 15 notizie
 - **securelist** — 14 notizie
-- **securityaffairs** — 77 notizie
+- **securityaffairs** — 78 notizie
 - **securityweek_gnews** — 166 notizie
 - **sentinellabs** — 3 notizie
 - **snyk** — 20 notizie
@@ -534,6 +534,7 @@
 | [2027-01-02](2027-01-02.md) | Selezionata | vulnerabilita | osssec | Re: LLMs reviewing LLM authored code and security gates (was: Northstar web browser) |
 | [2027-01-02](2027-01-02.md) | Selezionata | mobile | securityaffairs | One in Three iPhones Exposed as d0wnp0ur Exploit Kit Goes Live |
 | [2027-01-02](2027-01-02.md) | Selezionata | mobile | thn | New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction |
+| [2027-01-02](2027-01-02.md) | Selezionata | breach | securityaffairs | Italian Utility A2A Confirms Data Theft After AI-Assisted Cyberattack, Italian Customers Face Fraud Risks |
 | [2027-01-01](2027-01-01.md) | Selezionata | malware | nuclei | v3.12.0 |
 | [2027-01-01](2027-01-01.md) | Selezionata | identita | securityaffairs | Zoho Confirms Employee Credentials Stolen in Social Engineering Attack |
 | [2027-01-01](2027-01-01.md) | Selezionata | breach | thn | Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens |

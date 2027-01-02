@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T11:48:33Z",
+  "generatedAt": "2027-01-02T11:57:39Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.1,
@@ -515,7 +515,7 @@
       "weight": 72
     },
     "kev": {
-      "avg_score": 73.2,
+      "avg_score": 73.1,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 97,
@@ -863,9 +863,9 @@
       "cve_items": 15,
       "discarded": 5,
       "hot": 10,
-      "items": 77,
-      "kept": 72,
-      "kept_ratio": 0.935,
+      "items": 78,
+      "kept": 73,
+      "kept_ratio": 0.936,
       "kind": "independent_press",
       "name": "Security Affairs",
       "poc_items": 15,
@@ -933,7 +933,7 @@
       "weight": 72
     },
     "sonatype": {
-      "avg_score": 37.5,
+      "avg_score": 37.4,
       "breaking": 0,
       "commercial_interest": true,
       "cve_items": 2,
