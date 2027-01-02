@@ -1,8 +1,8 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2027-01-02T15:31:10.469905Z
+- Snapshot: 2027-01-02T15:40:47.109261Z
 - Notizie: 2275 · selezionate: 2096 · scartate: 179
-- Notizie con PoC: 181 · link PoC archiviati: 4713
+- Notizie con PoC: 180 · link PoC archiviati: 4710
 - PoC locali: 1450
 
 ## Giorni
@@ -291,7 +291,6 @@
 - **CVE-2026-131914** — 1 notizie
 - **CVE-2026-132165** — 1 notizie
 - **CVE-2026-132224** — 1 notizie
-- **CVE-2026-132519** — 1 notizie
 - **CVE-2026-132613** — 1 notizie
 - **CVE-2026-133110** — 1 notizie
 - **CVE-2026-133125** — 1 notizie
@@ -1055,8 +1054,8 @@
 | [2026-12-25](2026-12-25.md) | Selezionata | vulnerabilita | securityweek_gnews | In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw |
 | [2026-12-25](2026-12-25.md) | Selezionata | malware | thn | INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects |
 | [2026-12-25](2026-12-25.md) | Selezionata | malware | thn | Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds |
-| [2026-12-25](2026-12-25.md) | Selezionata | malware | bleeping_gnews | Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux |
 | [2026-12-25](2026-12-25.md) | Selezionata | malware | bleeping_mobile | Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux |
+| [2026-12-25](2026-12-25.md) | Selezionata | malware | bleeping_gnews | Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux |
 | [2026-12-25](2026-12-25.md) | Selezionata | malware | thn | Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian |
 | [2026-12-25](2026-12-25.md) | Selezionata | malware | securityaffairs | From the Russian Business Network to Modern Cybercrime Empires |
 | [2026-12-25](2026-12-25.md) | Selezionata | vulnerabilita | tenable | Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities |

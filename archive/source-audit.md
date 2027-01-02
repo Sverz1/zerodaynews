@@ -1,6 +1,6 @@
 # 0DayNews · Source audit
 
-Generated: 2027-01-02T15:34:17Z
+Generated: 2027-01-02T15:44:27Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -8,7 +8,7 @@ Generated: 2027-01-02T15:34:17Z
 | BleepingComputer (bleeping_gnews) | aggregator | discovery | 214 | 195 | 19 | 0 | 0 | 0 | 27.4 | 37 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 166 | 157 | 9 | 0 | 0 | 0 | 27.6 | 22 |
 | oss-sec (osssec) | community | supplemental | 159 | 152 | 7 | 0 | 0 | 8 | 44.7 | 7 |
-| The Hacker News (thn) | specialist_press | supplemental | 147 | 146 | 1 | 3 | 12 | 23 | 41.5 | 33 |
+| The Hacker News (thn) | specialist_press | supplemental | 147 | 146 | 1 | 3 | 12 | 22 | 41.2 | 33 |
 | CISA KEV (kev) | authority | core | 97 | 97 | 0 | 0 | 2 | 63 | 73.1 | 11 |
 | Security Affairs (securityaffairs) | independent_press | supplemental | 78 | 73 | 5 | 3 | 10 | 15 | 40.2 | 21 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 77 | 71 | 6 | 0 | 1 | 1 | 30.0 | 4 |
@@ -60,7 +60,7 @@ Generated: 2027-01-02T15:34:17Z
 | Amnesty Security Lab (amnesty) | research | supplemental | 3 | 3 | 0 | 0 | 0 | 0 | 31.1 | 0 |
 | SentinelLabs (sentinellabs) | commercial_research | supplemental | 3 | 3 | 0 | 0 | 0 | 0 | 31.0 | 0 |
 | Exploit-DB (exploitdb) | reference_archive | supplemental | 1 | 1 | 0 | 0 | 0 | 0 | 30.1 | 0 |
-| ProjectDiscovery Nuclei (nuclei) | commercial_research | core | 1 | 1 | 0 | 0 | 0 | 1 | 65.9 | 0 |
+| ProjectDiscovery Nuclei (nuclei) | commercial_research | core | 1 | 1 | 0 | 0 | 0 | 1 | 65.8 | 0 |
 | ProjectDiscovery (projectdiscovery) | commercial_research | supplemental | 1 | 1 | 0 | 0 | 0 | 0 | 28.8 | 0 |
 | The DFIR Report (thedfirreport) | specialist_press | core | 1 | 1 | 0 | 0 | 0 | 1 | 78.1 | 0 |
 | watchTowr Labs (watchtowr) | commercial_research | core | 1 | 1 | 0 | 0 | 0 | 1 | 77.3 | 0 |
