@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2027-01-02T12:51:16.935329Z
-- Notizie: 2271 · selezionate: 2093 · scartate: 178
+- Snapshot: 2027-01-02T13:01:22.781429Z
+- Notizie: 2274 · selezionate: 2096 · scartate: 178
 - Notizie con PoC: 181 · link PoC archiviati: 4713
 - PoC locali: 1450
 
 ## Giorni
 
-- [2027-01-02](2027-01-02.md) — 5 notizie
+- [2027-01-02](2027-01-02.md) — 8 notizie
 - [2027-01-01](2027-01-01.md) — 36 notizie
 - [2026-12-31](2026-12-31.md) — 84 notizie
 - [2026-12-30](2026-12-30.md) — 89 notizie
@@ -70,21 +70,21 @@
 - **ai** — 548 notizie
 - **altro** — 98 notizie
 - **analisi** — 2 notizie
-- **breach** — 435 notizie
-- **cloud** — 235 notizie
-- **crypto** — 161 notizie
+- **breach** — 436 notizie
+- **cloud** — 237 notizie
+- **crypto** — 162 notizie
 - **difesa** — 398 notizie
-- **identita** — 179 notizie
-- **malware** — 745 notizie
-- **mobile** — 111 notizie
+- **identita** — 181 notizie
+- **malware** — 747 notizie
+- **mobile** — 112 notizie
 - **network** — 235 notizie
 - **ot** — 50 notizie
 - **policy** — 174 notizie
-- **redteam** — 727 notizie
-- **ricerca** — 275 notizie
+- **redteam** — 728 notizie
+- **ricerca** — 276 notizie
 - **supply** — 58 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 985 notizie
+- **vulnerabilita** — 986 notizie
 - **webapp** — 324 notizie
 
 ## Fonti
@@ -142,7 +142,7 @@
 - **thecyberexpress** — 30 notizie
 - **thedfirreport** — 1 notizie
 - **theregister** — 57 notizie
-- **thn** — 144 notizie
+- **thn** — 147 notizie
 - **trailofbits** — 9 notizie
 - **unit42** — 22 notizie
 - **watchtowr** — 1 notizie
@@ -535,6 +535,9 @@
 | [2027-01-02](2027-01-02.md) | Selezionata | mobile | securityaffairs | One in Three iPhones Exposed as d0wnp0ur Exploit Kit Goes Live |
 | [2027-01-02](2027-01-02.md) | Selezionata | mobile | thn | New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction |
 | [2027-01-02](2027-01-02.md) | Selezionata | breach | securityaffairs | Italian Utility A2A Confirms Data Theft After AI-Assisted Cyberattack, Italian Customers Face Fraud Risks |
+| [2027-01-02](2027-01-02.md) | Selezionata | mobile | thn | Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses |
+| [2027-01-02](2027-01-02.md) | Selezionata | breach | thn | Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software |
+| [2027-01-02](2027-01-02.md) | Selezionata | ricerca | thn | Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down |
 | [2027-01-01](2027-01-01.md) | Selezionata | malware | nuclei | v3.12.0 |
 | [2027-01-01](2027-01-01.md) | Selezionata | identita | securityaffairs | Zoho Confirms Employee Credentials Stolen in Social Engineering Attack |
 | [2027-01-01](2027-01-01.md) | Selezionata | breach | thn | Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens |
