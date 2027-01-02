@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2027-01-02T20:11:00.265712Z
-- Notizie: 2310 · selezionate: 2126 · scartate: 184
+- Snapshot: 2027-01-02T20:19:20.883117Z
+- Notizie: 2311 · selezionate: 2127 · scartate: 184
 - Notizie con PoC: 180 · link PoC archiviati: 4714
 - PoC locali: 1452
 
 ## Giorni
 
-- [2027-01-02](2027-01-02.md) — 44 notizie
+- [2027-01-02](2027-01-02.md) — 45 notizie
 - [2027-01-01](2027-01-01.md) — 36 notizie
 - [2026-12-31](2026-12-31.md) — 84 notizie
 - [2026-12-30](2026-12-30.md) — 89 notizie
@@ -67,8 +67,8 @@
 
 ## Categorie
 
-- **ai** — 553 notizie
-- **altro** — 105 notizie
+- **ai** — 554 notizie
+- **altro** — 106 notizie
 - **analisi** — 2 notizie
 - **breach** — 438 notizie
 - **cloud** — 245 notizie
@@ -106,7 +106,7 @@
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 62 notizie
 - **githubsecurity** — 5 notizie
-- **hackernews** — 109 notizie
+- **hackernews** — 110 notizie
 - **hackread** — 45 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 72 notizie
@@ -574,6 +574,7 @@
 | [2027-01-02](2027-01-02.md) | Selezionata | vulnerabilita | fulldisclosure | Any account on Curio's children's AI toy could add a prompt to another family's device |
 | [2027-01-02](2027-01-02.md) | Selezionata | mobile | securityaffairs | Anubis Leak Exposes Part of the French Criminal File Against Telegram Founder Pavel Durov |
 | [2027-01-02](2027-01-02.md) | Selezionata | ricerca | thn | Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down |
+| [2027-01-02](2027-01-02.md) | Selezionata | altro | hackernews | 6 Years of Work Stolen with AI: Felt Like "A Stab in the Chest" |
 | [2027-01-02](2027-01-02.md) | Scartata | altro | hackernews | 'Dracula,' 'Frankenstein,' and More Classics Enter the Public Domain in 2027 |
 | [2027-01-01](2027-01-01.md) | Selezionata | malware | nuclei | v3.12.0 |
 | [2027-01-01](2027-01-01.md) | Selezionata | identita | securityaffairs | Zoho Confirms Employee Credentials Stolen in Social Engineering Attack |

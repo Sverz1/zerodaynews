@@ -21149,7 +21149,7 @@
     "last_checked": "2027-01-02",
     "local": "archive/pocs/ligHthoUse-951/CVE-2020-1472.md",
     "origin": "PoC-in-GitHub",
-    "remote_alive": false,
+    "remote_alive": true,
     "repo": "ligHthoUse-951/CVE-2020-1472",
     "size": 305,
     "snapshot_kind": "readme",
@@ -30600,7 +30600,7 @@
     "archive_uploaded_at": "2027-01-02T00:04:36Z",
     "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/5b77baef0f0e42019c8b43ed85f8a0b9.md",
     "captured_at": "2027-01-02",
-    "captured_time": "2027-01-02T20:13:38Z",
+    "captured_time": "2027-01-02T20:21:47Z",
     "cves": [
       "CVE-2020-1472"
     ],
