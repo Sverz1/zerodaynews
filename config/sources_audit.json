@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T20:53:07Z",
+  "generatedAt": "2027-01-02T21:03:43Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 27.9,
@@ -65,8 +65,8 @@
       "cve_items": 0,
       "discarded": 19,
       "hot": 0,
-      "items": 215,
-      "kept": 196,
+      "items": 216,
+      "kept": 197,
       "kept_ratio": 0.912,
       "kind": "aggregator",
       "name": "BleepingComputer",
@@ -515,12 +515,12 @@
       "weight": 72
     },
     "kev": {
-      "avg_score": 73.0,
+      "avg_score": 73.1,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 97,
       "discarded": 0,
-      "hot": 6,
+      "hot": 4,
       "items": 97,
       "kept": 97,
       "kept_ratio": 1.0,
@@ -629,7 +629,7 @@
       "weight": 90
     },
     "nuclei": {
-      "avg_score": 65.3,
+      "avg_score": 65.2,
       "breaking": 0,
       "commercial_interest": true,
       "cve_items": 1,
@@ -1047,12 +1047,12 @@
       "weight": 78
     },
     "theregister": {
-      "avg_score": 32.1,
+      "avg_score": 32.2,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 3,
       "discarded": 5,
-      "hot": 1,
+      "hot": 2,
       "items": 57,
       "kept": 52,
       "kept_ratio": 0.912,
@@ -1071,7 +1071,7 @@
       "commercial_interest": false,
       "cve_items": 26,
       "discarded": 1,
-      "hot": 10,
+      "hot": 11,
       "items": 149,
       "kept": 148,
       "kept_ratio": 0.993,

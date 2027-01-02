@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2027-01-02T20:50:43.583822Z
-- Notizie: 2311 · selezionate: 2127 · scartate: 184
+- Snapshot: 2027-01-02T21:01:15.812985Z
+- Notizie: 2312 · selezionate: 2128 · scartate: 184
 - Notizie con PoC: 180 · link PoC archiviati: 4714
 - PoC locali: 1452
 
 ## Giorni
 
-- [2027-01-02](2027-01-02.md) — 45 notizie
+- [2027-01-02](2027-01-02.md) — 46 notizie
 - [2027-01-01](2027-01-01.md) — 36 notizie
 - [2026-12-31](2026-12-31.md) — 84 notizie
 - [2026-12-30](2026-12-30.md) — 89 notizie
@@ -70,11 +70,11 @@
 - **ai** — 554 notizie
 - **altro** — 106 notizie
 - **analisi** — 2 notizie
-- **breach** — 438 notizie
+- **breach** — 439 notizie
 - **cloud** — 245 notizie
 - **crypto** — 164 notizie
 - **difesa** — 399 notizie
-- **identita** — 184 notizie
+- **identita** — 185 notizie
 - **malware** — 755 notizie
 - **mobile** — 114 notizie
 - **network** — 237 notizie
@@ -91,7 +91,7 @@
 
 - **agendadigitale** — 32 notizie
 - **amnesty** — 3 notizie
-- **bleeping_gnews** — 215 notizie
+- **bleeping_gnews** — 216 notizie
 - **bleeping_mobile** — 30 notizie
 - **certagid** — 16 notizie
 - **checkpoint** — 18 notizie
@@ -562,6 +562,7 @@
 | [2027-01-02](2027-01-02.md) | Selezionata | breach | thn | Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software |
 | [2027-01-02](2027-01-02.md) | Selezionata | altro | hackernews | France wants more ID checks. Its ID agency just got hacked again |
 | [2027-01-02](2027-01-02.md) | Selezionata | altro | hackernews | France Wants More ID Checks. Its ID Agency Just Got Hacked. Again |
+| [2027-01-02](2027-01-02.md) | Selezionata | breach | bleeping_gnews | Foxit cyberattack exposes credentials for up to 5,000 organizations |
 | [2027-01-02](2027-01-02.md) | Selezionata | breach | thn | Foxit Breach May Have Exposed Identity Provider Credentials for Up to 5,000 Organizations |
 | [2027-01-02](2027-01-02.md) | Scartata | altro | hackernews | ElbowsApp: Built for the Canada. Nothing is encrypted and nothing is deleted |
 | [2027-01-02](2027-01-02.md) | Scartata | altro | hackernews | CoMaps release 2026.12.27 - Indoor maps |
