@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T02:34:05Z",
+  "generatedAt": "2027-01-02T02:44:24Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.2,
@@ -363,7 +363,7 @@
       "weight": 90
     },
     "hackernews": {
-      "avg_score": 14.1,
+      "avg_score": 14.0,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
@@ -1066,18 +1066,18 @@
       "weight": 82
     },
     "thn": {
-      "avg_score": 41.4,
+      "avg_score": 41.7,
       "breaking": 3,
       "commercial_interest": false,
-      "cve_items": 26,
+      "cve_items": 27,
       "discarded": 1,
       "hot": 12,
-      "items": 143,
-      "kept": 142,
+      "items": 144,
+      "kept": 143,
       "kept_ratio": 0.993,
       "kind": "specialist_press",
       "name": "The Hacker News",
-      "poc_items": 22,
+      "poc_items": 23,
       "primary_stories": 25,
       "role": "reporting",
       "status": "supplemental",

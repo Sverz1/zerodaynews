@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2027-01-02T02:31:03.042776Z
-- Notizie: 2267 · selezionate: 2089 · scartate: 178
-- Notizie con PoC: 180 · link PoC archiviati: 4710
-- PoC locali: 1447
+- Snapshot: 2027-01-02T02:40:52.292527Z
+- Notizie: 2268 · selezionate: 2090 · scartate: 178
+- Notizie con PoC: 181 · link PoC archiviati: 4713
+- PoC locali: 1450
 
 ## Giorni
 
-- [2027-01-02](2027-01-02.md) — 1 notizie
+- [2027-01-02](2027-01-02.md) — 2 notizie
 - [2027-01-01](2027-01-01.md) — 36 notizie
 - [2026-12-31](2026-12-31.md) — 84 notizie
 - [2026-12-30](2026-12-30.md) — 89 notizie
@@ -75,17 +75,17 @@
 - **crypto** — 160 notizie
 - **difesa** — 398 notizie
 - **identita** — 179 notizie
-- **malware** — 744 notizie
-- **mobile** — 109 notizie
+- **malware** — 745 notizie
+- **mobile** — 110 notizie
 - **network** — 235 notizie
 - **ot** — 50 notizie
 - **policy** — 174 notizie
-- **redteam** — 724 notizie
+- **redteam** — 725 notizie
 - **ricerca** — 275 notizie
 - **supply** — 58 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 982 notizie
-- **webapp** — 323 notizie
+- **vulnerabilita** — 983 notizie
+- **webapp** — 324 notizie
 
 ## Fonti
 
@@ -142,7 +142,7 @@
 - **thecyberexpress** — 30 notizie
 - **thedfirreport** — 1 notizie
 - **theregister** — 57 notizie
-- **thn** — 143 notizie
+- **thn** — 144 notizie
 - **trailofbits** — 9 notizie
 - **unit42** — 22 notizie
 - **watchtowr** — 1 notizie
@@ -291,6 +291,7 @@
 - **CVE-2026-131914** — 1 notizie
 - **CVE-2026-132165** — 1 notizie
 - **CVE-2026-132224** — 1 notizie
+- **CVE-2026-132519** — 1 notizie
 - **CVE-2026-132613** — 1 notizie
 - **CVE-2026-133110** — 1 notizie
 - **CVE-2026-133125** — 1 notizie
@@ -530,6 +531,7 @@
 | Data | Stato | Categoria | Fonte | Titolo |
 | --- | --- | --- | --- | --- |
 | [2027-01-02](2027-01-02.md) | Selezionata | vulnerabilita | osssec | Re: LLMs reviewing LLM authored code and security gates (was: Northstar web browser) |
+| [2027-01-02](2027-01-02.md) | Selezionata | mobile | thn | New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction |
 | [2027-01-01](2027-01-01.md) | Selezionata | malware | nuclei | v3.12.0 |
 | [2027-01-01](2027-01-01.md) | Selezionata | identita | securityaffairs | Zoho Confirms Employee Credentials Stolen in Social Engineering Attack |
 | [2027-01-01](2027-01-01.md) | Selezionata | breach | thn | Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens |
