@@ -1,13 +1,13 @@
 # 0DayNews · Source audit
 
-Generated: 2027-01-02T13:27:40Z
+Generated: 2027-01-02T13:39:06Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 211 | 210 | 1 | 0 | 1 | 1 | 32.2 | 11 |
 | BleepingComputer (bleeping_gnews) | aggregator | discovery | 214 | 195 | 19 | 0 | 0 | 0 | 27.4 | 37 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 166 | 157 | 9 | 0 | 0 | 0 | 27.6 | 22 |
-| oss-sec (osssec) | community | supplemental | 159 | 152 | 7 | 0 | 0 | 8 | 44.8 | 7 |
+| oss-sec (osssec) | community | supplemental | 159 | 152 | 7 | 0 | 0 | 8 | 44.7 | 7 |
 | The Hacker News (thn) | specialist_press | supplemental | 147 | 146 | 1 | 3 | 12 | 23 | 41.5 | 33 |
 | CISA KEV (kev) | authority | core | 97 | 97 | 0 | 0 | 3 | 63 | 73.1 | 11 |
 | Security Affairs (securityaffairs) | independent_press | supplemental | 78 | 73 | 5 | 3 | 10 | 15 | 40.3 | 21 |
@@ -17,7 +17,7 @@ Generated: 2027-01-02T13:27:40Z
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 62 | 54 | 8 | 0 | 0 | 0 | 26.9 | 3 |
 | The Register (theregister) | independent_press | supplemental | 57 | 52 | 5 | 0 | 2 | 3 | 32.2 | 9 |
 | The Record (record) | independent_press | supplemental | 50 | 49 | 1 | 0 | 0 | 1 | 32.0 | 9 |
-| Full Disclosure (fulldisclosure) | community | supplemental | 42 | 42 | 0 | 0 | 0 | 1 | 28.0 | 2 |
+| Full Disclosure (fulldisclosure) | community | supplemental | 42 | 42 | 0 | 0 | 0 | 1 | 27.9 | 2 |
 | ESET WeLiveSecurity (welivesecurity) | specialist_press | supplemental | 47 | 41 | 6 | 0 | 0 | 0 | 26.1 | 5 |
 | Wiz (wiz) | commercial_research | supplemental | 46 | 40 | 6 | 0 | 2 | 5 | 31.5 | 4 |
 | Hackread (hackread) | independent_press | supplemental | 44 | 35 | 9 | 0 | 0 | 1 | 26.9 | 5 |
