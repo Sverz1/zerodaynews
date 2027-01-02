@@ -1,6 +1,6 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2027-01-02T00:01:22.820629Z
+- Snapshot: 2027-01-02T00:10:49.762382Z
 - Notizie: 2265 · selezionate: 2087 · scartate: 178
 - Notizie con PoC: 179 · link PoC archiviati: 4705
 - PoC locali: 1444
@@ -542,8 +542,8 @@
 | [2027-01-01](2027-01-01.md) | Scartata | vulnerabilita | osssec | Northstar web browser |
 | [2027-01-01](2027-01-01.md) | Scartata | vulnerabilita | osssec | Northstar etc. |
 | [2027-01-01](2027-01-01.md) | Selezionata | malware | securityaffairs | North Korea, Where Cybercrime Pays the State’s Bills |
-| [2027-01-01](2027-01-01.md) | Selezionata | mobile | bleeping_gnews | New iOS exploit kit "d0wnp0ur" targets iPhones to steal session cookies |
 | [2027-01-01](2027-01-01.md) | Selezionata | mobile | bleeping_mobile | New iOS exploit kit "d0wnp0ur" targets iPhones to steal session cookies |
+| [2027-01-01](2027-01-01.md) | Selezionata | mobile | bleeping_gnews | New iOS exploit kit "d0wnp0ur" targets iPhones to steal session cookies |
 | [2027-01-01](2027-01-01.md) | Selezionata | ricerca | hackread | NSA and CISA Identify 4 Cryptographic Algorithm Groups for Priority Replacement |
 | [2027-01-01](2027-01-01.md) | Selezionata | difesa | agendadigitale | NIS2, quali incidenti segnalare dal 1° gennaio e come evitare sanzioni |
 | [2027-01-01](2027-01-01.md) | Selezionata | malware | securityaffairs | Linux/VC2: A New IoT Botnet Combines DDoS Attacks, Proxy Abuse and Remote Control |
@@ -580,8 +580,8 @@
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | thecyberexpress | Woolworths Cyberattack Costs Retailer A$1 Billion in Lost Sales |
 | [2026-12-31](2026-12-31.md) | Selezionata | mobile | hackernews | WhatsApp's metadata collection undermines end-to-end encryption |
 | [2026-12-31](2026-12-31.md) | Selezionata | mobile | hackernews | WhatsApp's Metadata Collection Undermines End-to-End Encryption |
-| [2026-12-31](2026-12-31.md) | Selezionata | malware | bleeping_gnews | Virginia declares state of emergency over escalating AI cyberattacks |
 | [2026-12-31](2026-12-31.md) | Selezionata | malware | bleeping_mobile | Virginia declares state of emergency over escalating AI cyberattacks |
+| [2026-12-31](2026-12-31.md) | Selezionata | malware | bleeping_gnews | Virginia declares state of emergency over escalating AI cyberattacks |
 | [2026-12-31](2026-12-31.md) | Selezionata | vulnerabilita | bleeping_gnews | Vim flaw lets a crafted text file run commands when opened |
 | [2026-12-31](2026-12-31.md) | Selezionata | breach | bleeping_gnews | Vail Resorts data breach exposed personal info of 8.9 million guests |
 | [2026-12-31](2026-12-31.md) | Scartata | difesa | cybersecurity360 | VPN economica, Surfshark parte da 2,09 euro al mese: offerta invernale fino al 4 gennaio 2027 |
