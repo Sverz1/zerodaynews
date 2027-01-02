@@ -1,6 +1,6 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2027-01-02T08:50:47.563958Z
+- Snapshot: 2027-01-02T09:01:19.545926Z
 - Notizie: 2269 · selezionate: 2091 · scartate: 178
 - Notizie con PoC: 181 · link PoC archiviati: 4713
 - PoC locali: 1450
@@ -1179,8 +1179,8 @@
 | [2026-12-23](2026-12-23.md) | Selezionata | mobile | infosecuritymag | MOTT Botnet Targets Exposed Android Devices in 83 Countries |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | infosecuritymag | Ivanti Takes ITSM Service Offline After ARTEX Attack |
 | [2026-12-23](2026-12-23.md) | Selezionata | ricerca | trailofbits | It’s 10 p.m. Do you know what your crypto is doing? |
-| [2026-12-23](2026-12-23.md) | Selezionata | malware | bleeping_gnews | InfraTrust warns of exploited network device flaws, AI-powered attacks |
 | [2026-12-23](2026-12-23.md) | Selezionata | malware | bleeping_mobile | InfraTrust warns of exploited network device flaws, AI-powered attacks |
+| [2026-12-23](2026-12-23.md) | Selezionata | malware | bleeping_gnews | InfraTrust warns of exploited network device flaws, AI-powered attacks |
 | [2026-12-23](2026-12-23.md) | Selezionata | breach | thecyberexpress | IKEA Data Breach: Customer Review Data Copied in Third-Party Cyberattack |
 | [2026-12-23](2026-12-23.md) | Selezionata | vulnerabilita | cybersecurity360 | IIS2Bleed, oltre la patch: anatomia dell’exploit e strategie di difesa per i server IIS |
 | [2026-12-23](2026-12-23.md) | Selezionata | difesa | cyberscoop | House leaders press financial industry on quantum-era encryption |

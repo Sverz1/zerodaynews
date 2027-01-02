@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T08:53:56Z",
+  "generatedAt": "2027-01-02T09:04:16Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.1,
@@ -382,7 +382,7 @@
       "weight": 48
     },
     "hackread": {
-      "avg_score": 27.0,
+      "avg_score": 26.9,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 1,
