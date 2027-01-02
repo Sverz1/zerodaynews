@@ -1,18 +1,18 @@
 # 0DayNews · Source audit
 
-Generated: 2027-01-02T19:43:19Z
+Generated: 2027-01-02T19:53:00Z
 
 | Source | Kind | Status | Items | Kept | Discarded | Breaking | HOT | PoC | Avg score | Stories |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Infosecurity Magazine (infosecuritymag) | independent_press | supplemental | 211 | 210 | 1 | 0 | 1 | 1 | 32.2 | 11 |
 | BleepingComputer (bleeping_gnews) | aggregator | discovery | 215 | 196 | 19 | 0 | 0 | 0 | 27.4 | 37 |
 | SecurityWeek (securityweek_gnews) | aggregator | discovery | 166 | 157 | 9 | 0 | 0 | 0 | 27.6 | 22 |
-| oss-sec (osssec) | community | supplemental | 159 | 152 | 7 | 0 | 0 | 8 | 44.6 | 8 |
+| oss-sec (osssec) | community | supplemental | 160 | 153 | 7 | 0 | 0 | 8 | 44.6 | 8 |
 | The Hacker News (thn) | specialist_press | supplemental | 149 | 148 | 1 | 3 | 11 | 22 | 41.1 | 34 |
 | CISA KEV (kev) | authority | core | 97 | 97 | 0 | 0 | 4 | 63 | 73.1 | 11 |
 | Security Affairs (securityaffairs) | independent_press | supplemental | 80 | 75 | 5 | 3 | 10 | 15 | 40.1 | 22 |
 | Dark Reading (darkreading) | specialist_press | supplemental | 77 | 71 | 6 | 0 | 1 | 1 | 29.9 | 4 |
-| Hacker News (hackernews) | aggregator | discovery | 108 | 63 | 45 | 0 | 0 | 0 | 13.7 | 9 |
+| Hacker News (hackernews) | aggregator | discovery | 109 | 63 | 46 | 0 | 0 | 0 | 13.6 | 9 |
 | Help Net Security (helpnet) | specialist_press | supplemental | 72 | 63 | 9 | 0 | 2 | 2 | 27.1 | 6 |
 | Full Disclosure (fulldisclosure) | community | supplemental | 62 | 62 | 0 | 0 | 0 | 1 | 31.3 | 3 |
 | Cybersecurity360 (cybersecurity360) | specialist_press | supplemental | 62 | 54 | 8 | 0 | 0 | 0 | 26.8 | 3 |

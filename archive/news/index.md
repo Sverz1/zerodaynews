@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2027-01-02T19:40:48.184972Z
-- Notizie: 2307 · selezionate: 2124 · scartate: 183
-- Notizie con PoC: 180 · link PoC archiviati: 4710
-- PoC locali: 1450
+- Snapshot: 2027-01-02T19:50:46.346988Z
+- Notizie: 2309 · selezionate: 2125 · scartate: 184
+- Notizie con PoC: 180 · link PoC archiviati: 4714
+- PoC locali: 1452
 
 ## Giorni
 
-- [2027-01-02](2027-01-02.md) — 41 notizie
+- [2027-01-02](2027-01-02.md) — 43 notizie
 - [2027-01-01](2027-01-01.md) — 36 notizie
 - [2026-12-31](2026-12-31.md) — 84 notizie
 - [2026-12-30](2026-12-30.md) — 89 notizie
@@ -67,25 +67,25 @@
 
 ## Categorie
 
-- **ai** — 552 notizie
-- **altro** — 104 notizie
+- **ai** — 553 notizie
+- **altro** — 105 notizie
 - **analisi** — 2 notizie
 - **breach** — 438 notizie
-- **cloud** — 244 notizie
+- **cloud** — 245 notizie
 - **crypto** — 164 notizie
 - **difesa** — 399 notizie
-- **identita** — 183 notizie
+- **identita** — 184 notizie
 - **malware** — 754 notizie
 - **mobile** — 114 notizie
 - **network** — 237 notizie
 - **ot** — 50 notizie
 - **policy** — 175 notizie
-- **redteam** — 749 notizie
+- **redteam** — 750 notizie
 - **ricerca** — 278 notizie
 - **supply** — 58 notizie
 - **threatintel** — 6 notizie
-- **vulnerabilita** — 1003 notizie
-- **webapp** — 329 notizie
+- **vulnerabilita** — 1004 notizie
+- **webapp** — 330 notizie
 
 ## Fonti
 
@@ -106,7 +106,7 @@
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 62 notizie
 - **githubsecurity** — 5 notizie
-- **hackernews** — 108 notizie
+- **hackernews** — 109 notizie
 - **hackread** — 45 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 72 notizie
@@ -122,7 +122,7 @@
 - **microsoft_security** — 19 notizie
 - **nuclei** — 1 notizie
 - **offsec** — 16 notizie
-- **osssec** — 159 notizie
+- **osssec** — 160 notizie
 - **portswiggerresearch** — 10 notizie
 - **projectdiscovery** — 1 notizie
 - **projectzero** — 4 notizie
@@ -362,6 +362,7 @@
 - **CVE-2026-146857** — 3 notizie
 - **CVE-2026-146859** — 3 notizie
 - **CVE-2026-146868** — 3 notizie
+- **CVE-2026-146873** — 1 notizie
 - **CVE-2026-146879** — 2 notizie
 - **CVE-2026-146888** — 2 notizie
 - **CVE-2026-146959** — 1 notizie
@@ -543,6 +544,7 @@
 | [2027-01-02](2027-01-02.md) | Selezionata | vulnerabilita | fulldisclosure | RTL8XXXU C2H Handler Length Underflow Causes Out-of-Bounds Read |
 | [2027-01-02](2027-01-02.md) | Selezionata | vulnerabilita | thn | ProjectDiscovery Reveals How Its AI Agents Chained GitHub Actions Flaws to Gain Cloud RCE |
 | [2027-01-02](2027-01-02.md) | Selezionata | vulnerabilita | hackread | Pink Power Ranger Hacker Martha Root Wipes 75,000 Voyeur Videos |
+| [2027-01-02](2027-01-02.md) | Scartata | altro | hackernews | PewDiePie releases ‘uncensored’ AI model he trained at home |
 | [2027-01-02](2027-01-02.md) | Selezionata | mobile | securityaffairs | One in Three iPhones Exposed as d0wnp0ur Exploit Kit Goes Live |
 | [2027-01-02](2027-01-02.md) | Selezionata | mobile | thn | New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction |
 | [2027-01-02](2027-01-02.md) | Selezionata | vulnerabilita | fulldisclosure | Linux Kernel Out-of-Bounds Read in the vmxnet3 RX Data-Ring XDP Path |
@@ -563,6 +565,7 @@
 | [2027-01-02](2027-01-02.md) | Scartata | altro | hackernews | ElbowsApp: Built for the Canada. Nothing is encrypted and nothing is deleted |
 | [2027-01-02](2027-01-02.md) | Scartata | altro | hackernews | CoMaps release 2026.12.27 - Indoor maps |
 | [2027-01-02](2027-01-02.md) | Selezionata | mobile | securityaffairs | CloudSEK Finds AI Agents Behind Mass WhatsApp Business Token Theft |
+| [2027-01-02](2027-01-02.md) | Selezionata | vulnerabilita | osssec | CVE-2026-146873: Apache Airflow Microsoft Azure provider: Connections API: Azure Service Bus connection string in schema returned unmasked to readers |
 | [2027-01-02](2027-01-02.md) | Selezionata | vulnerabilita | fulldisclosure | CVE-2026-113346: NEC UC Suite unauthenticated remote code execution |
 | [2027-01-02](2027-01-02.md) | Selezionata | vulnerabilita | fulldisclosure | CRuby (MRI) All Supported Versions -- Out-of-Bounds Read in st_general_foreach() |
 | [2027-01-02](2027-01-02.md) | Selezionata | vulnerabilita | fulldisclosure | Apache Struts2 <=7.5.1 and <=6.13.0 -- EmailValidator/URLValidator Field Validators Uncaught StackOverflowError Denial of Service |

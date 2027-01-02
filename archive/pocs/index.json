@@ -914,6 +914,27 @@
     "title": "NemesIIS-CVE-2026-142748-Exploit",
     "url": "https://github.com/AabyssZG/NemesIIS-CVE-2026-142748"
   },
+  "https://github.com/Aayushbankar/cve-2026-160591-vim-ledger": {
+    "archive_key": "p/d0511aede2db8aef0e4b4e0120402ed6.md",
+    "archive_sha256": "bb1f399348f1f3fff9794e97d1e96b33f73b97d80ce3a3281672daa04b21570b",
+    "archive_size": 2083,
+    "archive_uid": "d0511aede2db8aef0e4b4e0120402ed6",
+    "archive_uploaded_at": "2027-01-02T19:52:59Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/d0511aede2db8aef0e4b4e0120402ed6.md",
+    "captured_at": "2027-01-02",
+    "captured_time": "2027-01-02T19:52:52Z",
+    "cves": [
+      "CVE-2026-160591"
+    ],
+    "last_checked": "2027-01-02",
+    "local": "archive/pocs/Aayushbankar/cve-2026-160591-vim-ledger.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "Aayushbankar/cve-2026-160591-vim-ledger",
+    "size": 2083,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/Aayushbankar/cve-2026-160591-vim-ledger"
+  },
   "https://github.com/Abin-Sec/PHP2Shell-Security-Checker": {
     "archive_key": "p/fc97bb5965d0f34ea9550d04d83891de.zip",
     "archive_sha256": "c6aba29b42af8adec7ab87e1e5a0d4028331f837ca45e8f02f896bf45ff3f4e7",
@@ -17709,6 +17730,27 @@
     "snapshot_kind": "readme",
     "url": "https://github.com/gewenbo01-debug/kernelguard-x402"
   },
+  "https://github.com/gewenbo01-debug/modeguard-x402": {
+    "archive_key": "p/048ca5e42e4b1aee0a867fcb6c419e86.md",
+    "archive_sha256": "9529c8c4720d554a3fc765be95588b2c2aea9c3fc11c249bbe7610fd87a4074f",
+    "archive_size": 2303,
+    "archive_uid": "048ca5e42e4b1aee0a867fcb6c419e86",
+    "archive_uploaded_at": "2027-01-02T19:52:59Z",
+    "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/048ca5e42e4b1aee0a867fcb6c419e86.md",
+    "captured_at": "2027-01-02",
+    "captured_time": "2027-01-02T19:52:52Z",
+    "cves": [
+      "CVE-2026-160591"
+    ],
+    "last_checked": "2027-01-02",
+    "local": "archive/pocs/gewenbo01-debug/modeguard-x402.md",
+    "origin": "PoC-in-GitHub",
+    "remote_alive": true,
+    "repo": "gewenbo01-debug/modeguard-x402",
+    "size": 2303,
+    "snapshot_kind": "readme",
+    "url": "https://github.com/gewenbo01-debug/modeguard-x402"
+  },
   "https://github.com/ghostn4444/PHP2Shell": {
     "archive_key": "p/b14d1591dae2bb96fc5b149422b7aa53.zip",
     "archive_sha256": "70fe98b622b1f2d66f4b72794338970475a0e3e6417e05b66a4dd14e2b24a8cf",
@@ -30558,7 +30600,7 @@
     "archive_uploaded_at": "2027-01-02T00:04:36Z",
     "archive_url": "https://0daynews-pocs.sverz1-0daynews.workers.dev/p/5b77baef0f0e42019c8b43ed85f8a0b9.md",
     "captured_at": "2027-01-02",
-    "captured_time": "2027-01-02T19:43:10Z",
+    "captured_time": "2027-01-02T19:52:52Z",
     "cves": [
       "CVE-2020-1472"
     ],
