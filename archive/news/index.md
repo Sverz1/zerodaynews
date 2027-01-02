@@ -1,13 +1,13 @@
 # 0DayNews · Archivio notizie indicizzato
 
-- Snapshot: 2027-01-02T16:50:50.562989Z
-- Notizie: 2299 · selezionate: 2119 · scartate: 180
+- Snapshot: 2027-01-02T17:01:23.300809Z
+- Notizie: 2300 · selezionate: 2120 · scartate: 180
 - Notizie con PoC: 180 · link PoC archiviati: 4710
 - PoC locali: 1450
 
 ## Giorni
 
-- [2027-01-02](2027-01-02.md) — 33 notizie
+- [2027-01-02](2027-01-02.md) — 34 notizie
 - [2027-01-01](2027-01-01.md) — 36 notizie
 - [2026-12-31](2026-12-31.md) — 84 notizie
 - [2026-12-30](2026-12-30.md) — 89 notizie
@@ -68,7 +68,7 @@
 ## Categorie
 
 - **ai** — 549 notizie
-- **altro** — 99 notizie
+- **altro** — 100 notizie
 - **analisi** — 2 notizie
 - **breach** — 438 notizie
 - **cloud** — 242 notizie
@@ -106,7 +106,7 @@
 - **exploitdb** — 1 notizie
 - **fulldisclosure** — 62 notizie
 - **githubsecurity** — 5 notizie
-- **hackernews** — 103 notizie
+- **hackernews** — 104 notizie
 - **hackread** — 44 notizie
 - **hackthebox** — 10 notizie
 - **helpnet** — 72 notizie
@@ -554,6 +554,7 @@
 | [2027-01-02](2027-01-02.md) | Selezionata | breach | securityaffairs | Italian Utility A2A Confirms Data Theft After AI-Assisted Cyberattack, Italian Customers Face Fraud Risks |
 | [2027-01-02](2027-01-02.md) | Selezionata | mobile | thn | Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses |
 | [2027-01-02](2027-01-02.md) | Selezionata | breach | thn | Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software |
+| [2027-01-02](2027-01-02.md) | Selezionata | altro | hackernews | France Wants More ID Checks. Its ID Agency Just Got Hacked. Again |
 | [2027-01-02](2027-01-02.md) | Selezionata | breach | thn | Foxit Breach May Have Exposed Identity Provider Credentials for Up to 5,000 Organizations |
 | [2027-01-02](2027-01-02.md) | Scartata | altro | hackernews | CoMaps release 2026.12.27 - Indoor maps |
 | [2027-01-02](2027-01-02.md) | Selezionata | vulnerabilita | fulldisclosure | CVE-2026-113346: NEC UC Suite unauthenticated remote code execution |

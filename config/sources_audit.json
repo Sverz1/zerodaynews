@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T17:00:09Z",
+  "generatedAt": "2027-01-02T17:04:04Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.0,
@@ -363,15 +363,15 @@
       "weight": 90
     },
     "hackernews": {
-      "avg_score": 13.7,
+      "avg_score": 13.9,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
       "discarded": 42,
       "hot": 0,
-      "items": 103,
-      "kept": 61,
-      "kept_ratio": 0.592,
+      "items": 104,
+      "kept": 62,
+      "kept_ratio": 0.596,
       "kind": "aggregator",
       "name": "Hacker News",
       "poc_items": 0,
