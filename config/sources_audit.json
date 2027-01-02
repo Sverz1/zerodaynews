@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T19:53:00Z",
+  "generatedAt": "2027-01-02T20:04:08Z",
   "sources": {
     "agendadigitale": {
       "avg_score": 28.0,
@@ -154,7 +154,7 @@
       "weight": 100
     },
     "cisanews": {
-      "avg_score": 34.3,
+      "avg_score": 34.2,
       "breaking": 0,
       "commercial_interest": false,
       "cve_items": 0,
